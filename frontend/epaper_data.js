@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Indian Bank Apprentice Recruitment 2026, Today is Last Date To Apply For 1500 Vacancies",
+    "title": "RRB NTPC Application Status 2026 Out at rrbapply.gov.in, Check CEN 06/2026 Accepted or Rejected",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "Adda247 • 26 November 2026",
-    "content": "Indian Bank Apprentice Recruitment 2026, Today is Last Date To Apply For 1500 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "RRB NTPC Application Status 2026 Out at rrbapply.gov.in, Check CEN 06/2026 Accepted or Rejected. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,59 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8920038904757438835",
+      "id": "art-top-2406355208526651746",
       "category": "Jobs & Recruitment Desk",
-      "title": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here",
+      "title": "CONCOR Exam Date 2026 Out for 77 Management Trainee and Assistant Officer Posts",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "TNRD Village Panchayat Secretary Recruitment 2026 Notification Out; Check Eligibility & Vacancy Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "CONCOR Exam Date 2026 Out for 77 Management Trainee and Assistant Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: Adda247",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1356248698127478237",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SSC CGL 2027 Notification, Vacancies and Apply Online Latest Updates",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "SSC CGL 2027 Notification, Vacancies and Apply Online Latest Updates. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-183054849144521725",
+      "id": "art-top-2677733441805960342",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online Till 27 November",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "MPSC Group C Recruitment 2026 Notification Out for 16,797 Posts, Apply Online Till 27 November. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5623139009724146784",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BPSC Agriculture Department Recruitment 2026 Notification Out For 147 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "BPSC Agriculture Department Recruitment 2026 Notification Out For 147 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7200951331509996978",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -272,12 +311,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2341224601412698063",
+      "id": "art-top-1804442013245267229",
       "category": "Jobs & Recruitment Desk",
-      "title": "Bihar Vidhan Sabha Junior Secretariat Assistant Recruitment 2026 Notification Out For 15 Posts, Apply Online Starts",
+      "title": "RPSC RAS Exam Date 2026 Out at rpsc.rajasthan.gov.in, Check Exam City & Admit Card Dates",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "Bihar Vidhan Sabha Junior Secretariat Assistant Recruitment 2026 Notification Out For 15 Posts, Apply Online Starts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "RPSC RAS Exam Date 2026 Out at rpsc.rajasthan.gov.in, Check Exam City & Admit Card Dates. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
         "Reported: 2 hours ago",
@@ -285,59 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9034231498917970502",
+      "id": "art-top-8984427349257508439",
       "category": "Jobs & Recruitment Desk",
-      "title": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027",
+      "title": "JK Bank Recruitment 2026 Out, Apply Online Ends Today For 1,397 PO and Clerk Vacancies",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "JK Bank Recruitment 2026 Out, Apply Online Ends Today For 1,397 PO and Clerk Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Source: Adda247",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5526695490343551036",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4587356089914376006",
-      "category": "Jobs & Recruitment Desk",
-      "title": "WAMUL Recruitment 2026 – Apply Online for 3 Senior Assistant/Supervisor, Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "WAMUL Recruitment 2026 – Apply Online for 3 Senior Assistant/Supervisor, Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5417349552123205437",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Panjab University Recruitment 2026: Walk-in for 7 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Panjab University Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2820740670952449430",
+      "id": "art-edt-2533361153278400070",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5289215336860804023",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS Prelims admit card 2026: Where and how to download",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "UPPSC PCS Prelims admit card 2026: Where and how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4049584592015412644",
+      "id": "art-edt-2573762326344507751",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET 2026: Admit Card When? Check Exam Day Guidelines",
       "tag": "REPORTED",
@@ -369,11 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET 2026: Admit Card When? Check Exam Day Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-8711957059299164351",
+      "id": "art-edt-6046614431320312975",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPPSC PCS Prelims admit card 2026: Check where and how to download",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "UPPSC PCS Prelims admit card 2026: Check where and how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-260367717216377575",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6338573603120558557",
+      "id": "art-edt-6907919005787913713",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 OUT: Download Hall Ticket at recruitment.rajasthan.gov.in- Get Direct Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8642026266615196803",
+      "id": "art-edt-5521428576381632813",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB CET 12th Level Admit Card 2026: Hall ticket available from November 26, Check download link and exam dates",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2596213101846417297",
+      "id": "art-eco-5812882798598433358",
       "category": "Economy & Industry Hiring",
       "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6642306102958922919",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s manufacturing is growing, but factory jobs aren’t keeping pace",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India’s manufacturing is growing, but factory jobs aren’t keeping pace. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8331242337868294456",
+      "id": "art-eco-4010871404904649083",
       "category": "Economy & Industry Hiring",
       "title": "Modi questions corporate India on jobs and wages. Will business leaders do more?",
       "tag": "REPORTED",
@@ -441,11 +429,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Modi questions corporate India on jobs and wages. Will business leaders do more?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: South China Morning Post",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-8744346591203502919",
+      "id": "art-eco-2013798513158398075",
+      "category": "Economy & Industry Hiring",
+      "title": "Stay In US Or Return To India? IBM's Visa Move Puts Indians In A Fix",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Stay In US Or Return To India? IBM's Visa Move Puts Indians In A Fix. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3829374511260759591",
       "category": "Economy & Industry Hiring",
       "title": "India's unincorporated sector adds 1.5 crore establishments, employment rises 17%",
       "tag": "REPORTED",
@@ -453,23 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's unincorporated sector adds 1.5 crore establishments, employment rises 17%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 13 hours ago"
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-8891542157721755815",
-      "category": "Economy & Industry Hiring",
-      "title": "Google Cloud Cuts 30 Jobs In India, Denies Mass Layoffs",
-      "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "Google Cloud Cuts 30 Jobs In India, Denies Mass Layoffs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW People",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-507706618560442040",
+      "id": "art-eco-8452273471036855315",
       "category": "Economy & Industry Hiring",
       "title": "Air India examines potential workforce surplus of up to 10,000 employees amid restructuring",
       "tag": "REPORTED",
@@ -481,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2437142911003895899",
-      "category": "Governance & Schemes Desk",
-      "title": "CSPDCL Recruitment 2026: Last Date Extended to Dec 3",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "CSPDCL Recruitment 2026: Last Date Extended to Dec 3. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-808919546011197060",
+      "category": "Economy & Industry Hiring",
+      "title": "Wipro to take over 3,000 BP finance employees in India, Hungary and Malaysia - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "Wipro to take over 3,000 BP finance employees in India, Hungary and Malaysia - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: PW",
-        "Update: 7 hours ago"
+        "Source: People Matters - HR News",
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-5765838989878151874",
+      "id": "art-gov-3433733154799269744",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -501,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 18 minutes ago"
+        "Update: 29 minutes ago"
       ]
     },
     {
-      "id": "art-gov-4332838122745720703",
+      "id": "art-gov-8072525916588817484",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal Budget 2026-27 – One Lakh Government Jobs: Public Recruitment as an Employment Strategy - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
@@ -517,7 +505,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1757159795367928957",
+      "id": "art-gov-8056214798997349656",
+      "category": "Governance & Schemes Desk",
+      "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7218775134062512331",
+      "category": "Governance & Schemes Desk",
+      "title": "JNVST Class 6 Admit Card 2026 Out: जेएनवीएसटी कक्षा 6 एडमिट कार्ड जारी, डायरेक्ट लिंक से हॉल टिकट डाउनलोड करें",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JNVST Class 6 Admit Card 2026 Out: जेएनवीएसटी कक्षा 6 एडमिट कार्ड जारी, डायरेक्ट लिंक से हॉल टिकट डाउनलोड करें. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5864448313312000036",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5023656320143761738",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -526,30 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3632598869342621166",
-      "category": "Governance & Schemes Desk",
-      "title": "THSTI Recruitment 2026: Walk-in for 4 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "THSTI Recruitment 2026: Walk-in for 4 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 51 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-2674901804987972220",
-      "category": "Governance & Schemes Desk",
-      "title": "Mazagon Dock Recruitment 2026: Director Technical Vacancy, Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "PSU Connect",
-      "body": "Mazagon Dock Recruitment 2026: Director Technical Vacancy, Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PSU Connect",
-        "Update: 1 hour ago"
       ]
     }
   ]
