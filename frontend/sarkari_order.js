@@ -81,6 +81,7 @@ window.SARKARI_SLUG_ORDER = {
     "drdo-ceptam-11"
   ],
   "answer_keys": [
+    "concor-mt-assistant-officer",
     "mp-high-court-assistant-grade-iii",
     "upsssc-havildar-instructor",
     "upsssc-platoon-commander-block-organizer",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "mp-police-si-subedar",
     "rrb-je",
     "upsssc-pet",
-    "ssc-cgl",
-    "bsf-hc-ro-rm"
+    "ssc-cgl"
   ],
   "syllabus": [
     "ukpsc-lower-pcs",
