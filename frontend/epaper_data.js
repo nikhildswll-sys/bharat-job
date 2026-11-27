@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4206018605662324998",
+      "id": "art-top-5509374977597933014",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8352198452902645285",
+      "id": "art-top-6678949392584499412",
       "category": "Jobs & Recruitment Desk",
       "title": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-553151142230210828",
+      "id": "art-top-4806664980084348960",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Junior Research Fellow (JRF) Recruitment 2026 – Apply Online for 2 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1478910036780937161",
+      "id": "art-top-5475177571023533993",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1200176369358285773",
+      "id": "art-top-351974660290388547",
       "category": "Jobs & Recruitment Desk",
       "title": "WAMUL Recruitment 2026 – Apply Online for 3 Senior Assistant/Supervisor, Assistant Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8472330735422659577",
+      "id": "art-top-961776359327092750",
       "category": "Jobs & Recruitment Desk",
       "title": "Panjab University Recruitment 2026: Walk-in for 7 Vacancies",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8844056092725750401",
+      "id": "art-top-9190785174164433409",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Jammu Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8311206860463045276",
+      "id": "art-edt-6507686368542161935",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
       "tag": "REPORTED",
@@ -349,19 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7725598387819049413",
+      "id": "art-edt-2394717021513280530",
       "category": "Admit Cards & Exam Desk",
-      "title": "Rajasthan CET Admit Card 2026 (OUT): How to Correct a Mistake in the Admit Card? Check Steps Here",
+      "title": "Rajasthan CET 12th Level Admit Card 2026 OUT: Download Hall Ticket at recruitment.rajasthan.gov.in- Get Direct Link",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "Rajasthan CET Admit Card 2026 (OUT): How to Correct a Mistake in the Admit Card? Check Steps Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Rajasthan CET 12th Level Admit Card 2026 OUT: Download Hall Ticket at recruitment.rajasthan.gov.in- Get Direct Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 15 hours ago"
+        "Published: 37 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1049654232612624596",
+      "id": "art-edt-3560907261059230513",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Prelims admit card 2026: Check where and how to download",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS Prelims admit card 2026: Check where and how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 19 hours ago"
+        "Published: 20 hours ago"
       ]
     },
     {
-      "id": "art-edt-2626747952226183272",
+      "id": "art-edt-6437243035845233680",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-229373790164835793",
+      "id": "art-edt-4200601808690513970",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET 2026: Admit Card When? Check Exam Day Guidelines",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7536468477925944772",
+      "id": "art-edt-3312034128413229109",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB CET 12th Level Admit Card 2026: Hall ticket available from November 26, Check download link and exam dates",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB CET 12th Level Admit Card 2026: Hall ticket available from November 26, Check download link and exam dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 20 hours ago"
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-5921044862145475677",
+      "id": "art-eco-318313398952828311",
       "category": "Economy & Industry Hiring",
       "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2758239619618592428",
-      "category": "Economy & Industry Hiring",
-      "title": "Stay In US Or Return To India? IBM's Visa Move Puts Indians In A Fix",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Stay In US Or Return To India? IBM's Visa Move Puts Indians In A Fix. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5978630611929176791",
+      "id": "art-eco-3113576130361884066",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -441,59 +429,59 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Is India Inc to blame for low wages and unemployment?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hindu",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-3299077756422774935",
+      "id": "art-eco-6894038990589983938",
       "category": "Economy & Industry Hiring",
-      "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
+      "title": "Occupational Shortage Index: Strengthening India's Youth Employment Through Data-Driven Planning - IMPRI Impact and Policy Research Institute",
       "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "Air India looks to restructure workforce of 30,000 employees - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "IMPRI Impact and Policy Research Institute",
+      "body": "Occupational Shortage Index: Strengthening India's Youth Employment Through Data-Driven Planning - IMPRI Impact and Policy Research Institute. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 2 hours ago"
+        "Source: IMPRI Impact and Policy Research Institute",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-1686625276956790710",
+      "id": "art-eco-7110468928985370917",
       "category": "Economy & Industry Hiring",
-      "title": "HSBC reorganises India support roles, impacting hundreds of jobs",
+      "title": "Stay In US Or Return To India? IBM's Visa Move Puts Indians In A Fix",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "HSBC reorganises India support roles, impacting hundreds of jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "Stay In US Or Return To India? IBM's Visa Move Puts Indians In A Fix. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 1 hour ago"
+        "Source: NDTV",
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-3228026780869582055",
+      "id": "art-eco-5054323864285137897",
       "category": "Economy & Industry Hiring",
-      "title": "India needs 80 lakh jobs a year: Can cheaper imports be the answer?",
+      "title": "India’s manufacturing is growing, but factory jobs aren’t keeping pace",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India’s manufacturing is growing, but factory jobs aren’t keeping pace. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7376618784187297857",
+      "category": "Economy & Industry Hiring",
+      "title": "Kroger announces 3,000 job cuts, Bengaluru operations linked to layoff drive",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "India needs 80 lakh jobs a year: Can cheaper imports be the answer?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Kroger announces 3,000 job cuts, Bengaluru operations linked to layoff drive. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: Yesterday"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-6620544867817728086",
-      "category": "Governance & Schemes Desk",
-      "title": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UPCISB Junior Manager Grade 2 Main Exam Result 2026 Released, 1524 Candidates Shortlisted. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4993251623234175222",
+      "id": "art-gov-2445887573326933213",
       "category": "Governance & Schemes Desk",
       "title": "Odisha Govt Jobs: CM proposes single recruitment test for similar posts across departments",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3707003956389986954",
+      "id": "art-gov-122677010746192872",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -513,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PESB Director (Finance) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 16 hours ago"
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-2835535053222093380",
+      "id": "art-gov-5408971475404679440",
       "category": "Governance & Schemes Desk",
       "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2580185969913372132",
+      "id": "art-gov-8771416203140607391",
       "category": "Governance & Schemes Desk",
       "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3249367891433960482",
+      "id": "art-gov-7024093220998043778",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Personnel) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7326546604512058299",
+      "category": "Governance & Schemes Desk",
+      "title": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar",
+      "tag": "CONFIRMED",
+      "sources": "Pragativadi",
+      "body": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Pragativadi",
+        "Update: Yesterday"
       ]
     }
   ]
