@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1184030810761821726",
+      "id": "art-top-8069143066657988151",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2127863874672939981",
+      "id": "art-top-2736511119998840498",
       "category": "Jobs & Recruitment Desk",
       "title": "RSSB CET Exam City 2026 Out @recruitment.rajasthan.gov.in, Check 12th level City Intimation, Shift Timings",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5665302389646537475",
+      "id": "art-top-7619886623071645998",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Kurukshetra Internship Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7702509572127123265",
+      "id": "art-top-324912160732827726",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2362283019710871133",
+      "id": "art-top-4583302983730422387",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB Laboratory Technician Recruitment 2026 – Apply Online for 227 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1864686404894427949",
+      "id": "art-top-5622998008893412470",
       "category": "Jobs & Recruitment Desk",
       "title": "WAMUL Recruitment 2026 – Apply Online for 3 Senior Assistant/Supervisor, Assistant Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1406600979803438835",
+      "id": "art-top-6635739148234473372",
       "category": "Jobs & Recruitment Desk",
       "title": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027",
       "tag": "CONFIRMED",
@@ -337,79 +337,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6163636037266077746",
+      "id": "art-edt-147118717658281488",
       "category": "Admit Cards & Exam Desk",
-      "title": "Rajasthan CET 12th Level Admit Card 2026 Out: Check Exam Details Here",
+      "title": "Constitution Day 2026: Why November 26 Is Celebrated as Samvidhan Diwas in India",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Rajasthan CET 12th Level Admit Card 2026 Out: Check Exam Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "Constitution Day 2026: Why November 26 Is Celebrated as Samvidhan Diwas in India. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 11 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-6447369509312069854",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how...",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4064909972507914973",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CISF Admit Card 2026 Out: Download Hall Ticket for Constable Fire, Tradesmen, Driver & ASI CBE at cisfrectt.cisf.gov.in",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "CISF Admit Card 2026 Out: Download Hall Ticket for Constable Fire, Tradesmen, Driver & ASI CBE at cisfrectt.cisf.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 51 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-4208577645906186471",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8297308206165963593",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
+        "Source: StudyIQ",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-7464453681241911387",
+      "id": "art-edt-749881017742177313",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS Prelims admit card 2026: Check where and how to download",
+      "title": "UPPSC PCS 2025 Final Result, Latest Updates and Merit List Details",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "UPPSC PCS Prelims admit card 2026: Check where and how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPPSC PCS 2025 Final Result, Latest Updates and Merit List Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Indian Express",
-        "Published: 23 hours ago"
+        "Source: PW",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-6223147589476227935",
+      "id": "art-eco-3802405543259311060",
       "category": "Economy & Industry Hiring",
       "title": "HSBC Reorganizes India Support Roles, Impacting Hundreds of Jobs",
       "tag": "REPORTED",
@@ -421,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-997522727622126224",
+      "id": "art-eco-5548439027559616522",
       "category": "Economy & Industry Hiring",
       "title": "Europe's biggest technology company SAP is planning to cut 10,000 jobs, as it prepares for ...",
       "tag": "REPORTED",
@@ -433,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1211915549730001752",
+      "id": "art-eco-8330613737508236304",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -445,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3163818156162038625",
+      "id": "art-eco-8178178445380635234",
       "category": "Economy & Industry Hiring",
       "title": "Occupational Shortage Index: Strengthening India's Youth Employment Through Data-Driven Planning - IMPRI Impact and Policy Research Institute",
       "tag": "REPORTED",
@@ -457,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1077387711047009536",
+      "id": "art-eco-3720277692689824800",
       "category": "Economy & Industry Hiring",
       "title": "SAP may lay off 10,000 employees in AI-led restructuring, report says",
       "tag": "REPORTED",
@@ -469,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4707669426250230381",
+      "id": "art-eco-5328338670940977371",
       "category": "Economy & Industry Hiring",
       "title": "Stay In US Or Return To India? IBM's Visa Move Puts Indians In A Fix",
       "tag": "REPORTED",
@@ -481,75 +433,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5267349633589521905",
+      "id": "art-gov-7397311162858822978",
       "category": "Governance & Schemes Desk",
-      "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
+      "title": "Number of young people out of work or training still stubbornly high, data shows",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "BBC",
+      "body": "Number of young people out of work or training still stubbornly high, data shows. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 1 hour ago"
+        "Source: BBC",
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-2763109086091392491",
+      "id": "art-gov-4833512098253698219",
       "category": "Governance & Schemes Desk",
-      "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
+      "title": "Akhilesh Yadav releases SP manifesto for 2027 UP polls, says \"Bure Din\" going to end",
       "tag": "CONFIRMED",
-      "sources": "Hindusthan Samachar English",
-      "body": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ANI News",
+      "body": "Akhilesh Yadav releases SP manifesto for 2027 UP polls, says \"Bure Din\" going to end. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hindusthan Samachar English",
-        "Update: 16 hours ago"
+        "Source: ANI News",
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-7148509529803211386",
+      "id": "art-gov-7486659029934930429",
       "category": "Governance & Schemes Desk",
-      "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
+      "title": "PM Modi launches nationwide HPV drive, unveils Rs. 17,000 crore projects in Ajmer",
       "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DD News",
+      "body": "PM Modi launches nationwide HPV drive, unveils Rs. 17,000 crore projects in Ajmer. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Times of India",
-        "Update: 4 hours ago"
+        "Source: DD News",
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-107338200340486582",
+      "id": "art-gov-5035858668949446451",
       "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here",
+      "title": "Uttarakhand CM Dhami presents five-year report card, says BJP is poised for third consecutive term",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The New Indian Express",
+      "body": "Uttarakhand CM Dhami presents five-year report card, says BJP is poised for third consecutive term. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: The New Indian Express",
+        "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-212917448008427460",
+      "category": "Governance & Schemes Desk",
+      "title": "Akhilesh Promises 25 Lakh Jobs, Rs 5,000 Monthly Allowance for Unemployed Graduates in UP Manifesto",
+      "tag": "CONFIRMED",
+      "sources": "The Indian Awaaz",
+      "body": "Akhilesh Promises 25 Lakh Jobs, Rs 5,000 Monthly Allowance for Unemployed Graduates in UP Manifesto. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Indian Awaaz",
         "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-5983578714805311070",
+      "id": "art-gov-8489214467988815663",
       "category": "Governance & Schemes Desk",
-      "title": "CISF Admit Card 2026 Out: सीआईएसएफ कॉन्स्टेबल फायर, ड्राइवर और ट्रेडमैन का डमिट कार्ड जारी, हॉल टिकट डाउनलोड करें",
+      "title": "KTR calls job calendar youth mockery",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CISF Admit Card 2026 Out: सीआईएसएफ कॉन्स्टेबल फायर, ड्राइवर और ट्रेडमैन का डमिट कार्ड जारी, हॉल टिकट डाउनलोड करें. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Telangana Today",
+      "body": "KTR calls job calendar youth mockery. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 29 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-8967034658789165967",
-      "category": "Governance & Schemes Desk",
-      "title": "AECS Recruitment 2026 – Walkin for TGT, PRT Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AECS Recruitment 2026 – Walkin for TGT, PRT Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 22 minutes ago"
+        "Source: Telangana Today",
+        "Update: Yesterday"
       ]
     }
   ]
