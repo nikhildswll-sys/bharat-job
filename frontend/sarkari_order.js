@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-board-class-10th-12th-2027"
   ],
   "results": [
+    "ibps-po-mt-xvi-2026",
     "upsssc-junior-analyst-food-result-2025",
     "rpsc-1st-grade-teacher-2025",
     "sbi-bank-clerk-mains-2025",
@@ -68,7 +69,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-veterinary-pharmacist-2026",
     "up-special-tet-2026",
     "upessc-principal-2026",
-    "ibps-po-mt-xvi-2026",
     "bpsc-apo-2026",
     "ssc-je-2026",
     "uppsc-lt-grade-assistant-teacher-2026",
