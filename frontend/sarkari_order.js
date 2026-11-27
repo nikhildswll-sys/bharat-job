@@ -2,8 +2,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "bpsc-aedo-nov26",
-    "uppsc-ro-aro-oct26",
-    "ukpsc-lower-pcs-2026",
     "uksssc-police-constable-2026",
     "isro-sdsc-shar-apprentice-2026",
     "uptet-2027-feb-exam",
@@ -24,7 +22,9 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
-    "asrb-icar-technical-assistant-2026"
+    "asrb-icar-technical-assistant-2026",
+    "rssb-junior-engineer-2026",
+    "exim-bank-mt-manager-2026"
   ],
   "admit_cards": [
     "rssb-cet-12th-level-2026",
@@ -98,7 +98,6 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-cgl"
   ],
   "syllabus": [
-    "ukpsc-lower-pcs",
     "asrb-icar-technical-assistant",
     "rrb-je",
     "rrb-isolated-categories",

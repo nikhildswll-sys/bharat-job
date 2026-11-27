@@ -1,20 +1,7 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "27 November 2026, 04:41 IST",
-  "total": 12,
+  "updated_at": "27 November 2026, 04:51 IST",
+  "total": 11,
   "syllabus": [
-    {
-      "title": "UKPSC Lower PCS Online Form 2026 – Last Date Today",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/ukpsc-lower-pcs-2026/",
-      "slug": "ukpsc-lower-pcs",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
     {
       "title": "ASRB ICAR Technical Assistant Online Form 2026",
       "category": "Official Exam Syllabus",
