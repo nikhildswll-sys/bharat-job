@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5383499700730425909",
+      "id": "art-top-4595728294255966999",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2330175347331651657",
+      "id": "art-top-2398049530700795363",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RSSB CET Exam City 2026 Out @recruitment.rajasthan.gov.in, Check 12th level City Intimation, Shift Timings",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RSSB CET Exam City 2026 Out @recruitment.rajasthan.gov.in, Check 12th level City Intimation, Shift Timings. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1414823622481034003",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIT Rourkela Junior Research Fellow (JRF) Recruitment 2026 – Apply Online for 2 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIT Rourkela Junior Research Fellow (JRF) Recruitment 2026 – Apply Online for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3750271525286930154",
       "category": "Jobs & Recruitment Desk",
       "title": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027",
       "tag": "CONFIRMED",
@@ -272,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3269851242120212987",
+      "id": "art-top-2469686038686489522",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1511991674699460585",
+      "id": "art-top-1033498700285076285",
       "category": "Jobs & Recruitment Desk",
       "title": "WAMUL Recruitment 2026 – Apply Online for 3 Senior Assistant/Supervisor, Assistant Posts",
       "tag": "CONFIRMED",
@@ -298,25 +324,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4221304882072634674",
+      "id": "art-top-4907697283705637467",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Jammu Project Associate I Recruitment 2026 – Apply Online",
+      "title": "Panjab University Recruitment 2026: Walk-in for 7 Vacancies",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIT Jammu Project Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8464046985607733469",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APS Kota Recruitment 2026 – Apply Online for UDC, LDC and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APS Kota Recruitment 2026 – Apply Online for UDC, LDC and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Panjab University Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 19 hours ago",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2239990576895011000",
-      "category": "Jobs & Recruitment Desk",
-      "title": "OFBL Danger Building Worker Recruitment 2026 – Apply Offline for 70 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "OFBL Danger Building Worker Recruitment 2026 – Apply Offline for 70 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6030862660473850843",
+      "id": "art-edt-3235261349826940978",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 OUT: Download Hall Ticket at recruitment.rajasthan.gov.in- Get Direct Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7763066534451268960",
+      "id": "art-edt-1635781424433464287",
       "category": "Admit Cards & Exam Desk",
       "title": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how...",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 34 minutes ago"
+        "Published: 45 minutes ago"
       ]
     },
     {
-      "id": "art-edt-7625495839450276978",
+      "id": "art-edt-4605921345638165396",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2642679483856164401",
+      "id": "art-edt-3101350730742372611",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Prelims admit card 2026: Check where and how to download",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4758862268327730145",
+      "id": "art-edt-3824202111573941220",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-1034089156718454733",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET 2026: Admit Card When? Check Exam Day Guidelines",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4955697956622217654",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5855149182488209634",
+      "id": "art-eco-176508760256762069",
       "category": "Economy & Industry Hiring",
       "title": "Europe's biggest technology company SAP is planning to cut 10,000 jobs, as it prepares for ...",
       "tag": "REPORTED",
@@ -421,19 +421,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6234006077259532917",
+      "id": "art-eco-8186681093083126383",
       "category": "Economy & Industry Hiring",
-      "title": "Is India Inc to blame for low wages and unemployment?",
+      "title": "Occupational Shortage Index: Strengthening India's Youth Employment Through Data-Driven Planning - IMPRI Impact and Policy Research Institute",
       "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "Is India Inc to blame for low wages and unemployment?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "IMPRI Impact and Policy Research Institute",
+      "body": "Occupational Shortage Index: Strengthening India's Youth Employment Through Data-Driven Planning - IMPRI Impact and Policy Research Institute. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hindu",
-        "Timeline: 10 hours ago"
+        "Source: IMPRI Impact and Policy Research Institute",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-625708978853330986",
+      "id": "art-eco-6826196055298564293",
+      "category": "Economy & Industry Hiring",
+      "title": "HSBC reorganises support roles in India, impacting over 20,000 jobs",
+      "tag": "REPORTED",
+      "sources": "BusinessLine",
+      "body": "HSBC reorganises support roles in India, impacting over 20,000 jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BusinessLine",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-147421966656521088",
+      "category": "Economy & Industry Hiring",
+      "title": "SAP may lay off 10,000 employees in AI-led restructuring, report says",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "SAP may lay off 10,000 employees in AI-led restructuring, report says. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5204386481182130633",
       "category": "Economy & Industry Hiring",
       "title": "Stay In US Or Return To India? IBM's Visa Move Puts Indians In A Fix",
       "tag": "REPORTED",
@@ -445,111 +469,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5013563848621317289",
+      "id": "art-eco-5584377824576122967",
       "category": "Economy & Industry Hiring",
-      "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
+      "title": "India’s manufacturing is growing, but factory jobs aren’t keeping pace",
       "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "Air India looks to restructure workforce of 30,000 employees - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "India’s manufacturing is growing, but factory jobs aren’t keeping pace. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 3 hours ago"
+        "Source: Business Standard",
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-852985563509470880",
-      "category": "Economy & Industry Hiring",
-      "title": "HSBC reorganises India support roles, impacting hundreds of jobs",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "HSBC reorganises India support roles, impacting hundreds of jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3503259852086461047",
-      "category": "Economy & Industry Hiring",
-      "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2426104860482457",
+      "id": "art-gov-2575429340510634487",
       "category": "Governance & Schemes Desk",
-      "title": "Odisha Govt Jobs: CM proposes single recruitment test for similar posts across departments",
+      "title": "Number of young people out of work or training still stubbornly high, data shows",
       "tag": "CONFIRMED",
-      "sources": "EdexLive",
-      "body": "Odisha Govt Jobs: CM proposes single recruitment test for similar posts across departments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "BBC",
+      "body": "Number of young people out of work or training still stubbornly high, data shows. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: EdexLive",
-        "Update: 20 hours ago"
+        "Source: BBC",
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-2953833377513224781",
+      "id": "art-gov-6721496106169550621",
       "category": "Governance & Schemes Desk",
-      "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
+      "title": "Akhilesh Yadav releases SP manifesto for 2027 UP polls, says \"Bure Din\" going to end",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Finance) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ANI News",
+      "body": "Akhilesh Yadav releases SP manifesto for 2027 UP polls, says \"Bure Din\" going to end. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 18 hours ago"
+        "Source: ANI News",
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-1267987817383648800",
+      "id": "art-gov-39511181490891950",
       "category": "Governance & Schemes Desk",
-      "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
+      "title": "PM Modi launches nationwide HPV drive, unveils Rs. 17,000 crore projects in Ajmer",
       "tag": "CONFIRMED",
-      "sources": "The News Insight",
-      "body": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DD News",
+      "body": "PM Modi launches nationwide HPV drive, unveils Rs. 17,000 crore projects in Ajmer. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The News Insight",
-        "Update: Yesterday"
+        "Source: DD News",
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-4302546297818880961",
+      "id": "art-gov-1798738593985768543",
       "category": "Governance & Schemes Desk",
-      "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
+      "title": "KTR calls job calendar youth mockery",
       "tag": "CONFIRMED",
-      "sources": "ETV Bharat",
-      "body": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Telangana Today",
+      "body": "KTR calls job calendar youth mockery. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ETV Bharat",
-        "Update: Yesterday"
+        "Source: Telangana Today",
+        "Update: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-589023707655912822",
+      "id": "art-gov-3092930287313159903",
       "category": "Governance & Schemes Desk",
-      "title": "PESB Director (Personnel) Recruitment 2026 – Apply Online",
+      "title": "Uttarakhand CM Dhami presents five-year report card, says BJP is poised for third consecutive term",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Personnel) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The New Indian Express",
+      "body": "Uttarakhand CM Dhami presents five-year report card, says BJP is poised for third consecutive term. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 16 hours ago"
+        "Source: The New Indian Express",
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-4559568396708824591",
+      "id": "art-gov-6835285725601781571",
       "category": "Governance & Schemes Desk",
-      "title": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar",
+      "title": "Akhilesh Promises 25 Lakh Jobs, Rs 5,000 Monthly Allowance for Unemployed Graduates in UP Manifesto",
       "tag": "CONFIRMED",
-      "sources": "Pragativadi",
-      "body": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Indian Awaaz",
+      "body": "Akhilesh Promises 25 Lakh Jobs, Rs 5,000 Monthly Allowance for Unemployed Graduates in UP Manifesto. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Pragativadi",
-        "Update: Yesterday"
+        "Source: The Indian Awaaz",
+        "Update: 13 hours ago"
       ]
     }
   ]

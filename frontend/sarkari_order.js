@@ -29,10 +29,10 @@ window.SARKARI_SLUG_ORDER = {
   "admit_cards": [
     "rssb-cet-12th-level-2026",
     "uppsc-scientific-officer-2023-admit-card",
-    "school-lecturer-special-june26",
-    "uppsc-atp-november25",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
+    "school-lecturer-special-june26",
+    "uppsc-atp-november25",
     "rrb-ntpc-graduate-level-06-2026",
     "ssc-cpo-si-paper-i-2025",
     "nta-ugc-net-december2026",
