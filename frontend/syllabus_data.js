@@ -1,7 +1,20 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "27 November 2026, 11:31 IST",
+  "updated_at": "27 November 2026, 11:41 IST",
   "total": 11,
   "syllabus": [
+    {
+      "title": "CTET September Exam City Details 2026 – Out",
+      "category": "Official Exam Syllabus",
+      "url": "https://sarkariresult.com.cm/ctet-september-2026/",
+      "slug": "ctet-september",
+      "pattern": "Tier 1 & Tier 2 / Scheme",
+      "subjects": [
+        "General Awareness",
+        "Reasoning",
+        "Quantitative Aptitude",
+        "Technical Subject"
+      ]
+    },
     {
       "title": "ASRB ICAR Technical Assistant Online Form 2026",
       "category": "Official Exam Syllabus",
@@ -111,19 +124,6 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "posts/2026-bank-of-baroda-lbo-aug26.html",
       "slug": "2026-bank-of-baroda-lbo-aug26",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "CTET September Exam Date 2026",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/ctet-september-2026/",
-      "slug": "ctet-september",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",

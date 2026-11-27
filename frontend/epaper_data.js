@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7506244152140220912",
+      "id": "art-top-3817376305824802337",
       "category": "Jobs & Recruitment Desk",
       "title": "MeitY Scientist B Recruitment 2026 Notification Out – Apply Online for 20 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1757067362512687413",
+      "id": "art-top-2193260691564923891",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-524643562691977913",
+      "id": "art-top-6341477896160930686",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB Laboratory Technician Recruitment 2026 – Apply Online for 227 Posts",
       "tag": "CONFIRMED",
@@ -280,25 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GSSSB Laboratory Technician Recruitment 2026 – Apply Online for 227 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
+        "Reported: 21 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2518189535424941207",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 23 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4452839707881753377",
+      "id": "art-top-7041445327917523960",
       "category": "Jobs & Recruitment Desk",
       "title": "Akola Nagar Parishad Recruitment 2026 – Apply Online for 103 Peon, Driver and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7868528691451179338",
+      "id": "art-top-5258662300746774223",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 23 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6776755578515189391",
       "category": "Jobs & Recruitment Desk",
       "title": "EdCIL Recruitment 2026 – Apply Online for 40 Computer Science/ICT, Mathematics Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6458715392487815079",
+      "id": "art-top-8264645514486369494",
       "category": "Jobs & Recruitment Desk",
       "title": "PAU Teaching and Non Teaching Recruitment 2026 – Apply Online for Packer, Assistant Professor and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7459294818965938939",
+      "id": "art-edt-9207975650843262053",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 Out: Check Exam Details Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3606852467893610532",
+      "id": "art-edt-7057695818652861236",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB SI admit card 2026 released: Hall ticket to be released today for November 29 exam at jkssb.nic.in,",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JKSSB SI admit card 2026 released: Hall ticket to be released today for November 29 exam at jkssb.nic.in,. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 58 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-5397790493929738589",
+      "id": "art-edt-1331022852950067125",
       "category": "Admit Cards & Exam Desk",
       "title": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how...",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2782938362906147989",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-7667661713551336796",
+      "id": "art-edt-7640277077600554860",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5652945121910023639",
+      "id": "art-edt-4323565336172493224",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPPSC PCS Prelims admit card 2026: Check where and how to download",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "UPPSC PCS Prelims admit card 2026: Check where and how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-4305068669794261912",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC School Lecturer Admit Card 2026 at rpsc.rajasthan.gov.in: Download Hall Ticket PDF Link Here Soon",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8061547976533533124",
+      "id": "art-eco-8445251904582640227",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6559038530884778488",
+      "id": "art-eco-2649879930850151698",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4834570076697242527",
+      "id": "art-eco-7908838429775912874",
       "category": "Economy & Industry Hiring",
       "title": "HSBC Reorganizes India Support Roles, Impacting Hundreds of Jobs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6111110844581311216",
+      "id": "art-eco-6094764467686181676",
       "category": "Economy & Industry Hiring",
       "title": "US grocery giant Kroger to cut 3,000 jobs in America, expands hiring in India: What's behind the...",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "US grocery giant Kroger to cut 3,000 jobs in America, expands hiring in India: What's behind the.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-2043603884701199179",
+      "id": "art-eco-4260299610040012362",
       "category": "Economy & Industry Hiring",
       "title": "Europe's biggest technology company SAP is planning to cut 10,000 jobs, as it prepares for ...",
       "tag": "REPORTED",
@@ -465,23 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Europe's biggest technology company SAP is planning to cut 10,000 jobs, as it prepares for .... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-5456462644172942918",
+      "id": "art-eco-3211862719399938129",
       "category": "Economy & Industry Hiring",
-      "title": "Another Tech Layoff Wave? Software Giant SAP Plans 10,000 Job Cuts",
+      "title": "CII focusing on Centers of Excellence to upskill India, boost manufacturing employment",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Another Tech Layoff Wave? Software Giant SAP Plans 10,000 Job Cuts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "ANI News",
+      "body": "CII focusing on Centers of Excellence to upskill India, boost manufacturing employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
-        "Timeline: 6 hours ago"
+        "Source: ANI News",
+        "Timeline: 5 minutes ago"
       ]
     },
     {
-      "id": "art-gov-1799266107170915194",
+      "id": "art-gov-5859766991019830620",
       "category": "Governance & Schemes Desk",
       "title": "CHANGING ASPIRATIONS: Vacancy numbers, wider career choices alter UPSC Interview shortlist",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-312297398339825031",
+      "id": "art-gov-7126693904105524272",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2236836738277571259",
+      "id": "art-gov-3731667574053775227",
       "category": "Governance & Schemes Desk",
       "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
       "tag": "CONFIRMED",
@@ -513,43 +513,43 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Hindusthan Samachar English",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4040866002177149250",
+      "category": "Governance & Schemes Desk",
+      "title": "Odisha Govt Jobs: CM proposes single recruitment test for similar posts across departments",
+      "tag": "CONFIRMED",
+      "sources": "EdexLive",
+      "body": "Odisha Govt Jobs: CM proposes single recruitment test for similar posts across departments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: EdexLive",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2865779033442866256",
+      "category": "Governance & Schemes Desk",
+      "title": "THSTI Recruitment 2026: Walk-in for 4 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "THSTI Recruitment 2026: Walk-in for 4 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-8613298936445057322",
+      "id": "art-gov-8618171255642376693",
       "category": "Governance & Schemes Desk",
-      "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
+      "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
       "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The News Insight",
+      "body": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Times of India",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3129981194405296117",
-      "category": "Governance & Schemes Desk",
-      "title": "Tamil Nadu introduces 15 days of Paternity Leave: Who is eligible and how fathers can take off after childbirth?",
-      "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "Tamil Nadu introduces 15 days of Paternity Leave: Who is eligible and how fathers can take off after childbirth?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Education Times",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-322359035719999236",
-      "category": "Governance & Schemes Desk",
-      "title": "GSSSB Laboratory Technician Recruitment 2026: Notification Out for 227 Vacancies, Check Eligibility and Other Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "GSSSB Laboratory Technician Recruitment 2026: Notification Out for 227 Vacancies, Check Eligibility and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 3 hours ago"
+        "Source: The News Insight",
+        "Update: Yesterday"
       ]
     }
   ]
