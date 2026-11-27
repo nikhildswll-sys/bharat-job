@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "allahabad-high-court-ro-aro-ca-2026",
     "exim-bank-mt-manager-2026",
     "haryana-htet-online-form-2026",
     "upsssc-junior-engineer-je-electrical-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "asrb-icar-technical-assistant-2026",
-    "rssb-junior-engineer-2026",
-    "upsc-13-2026-various-posts-2026"
+    "rssb-junior-engineer-2026"
   ],
   "admit_cards": [
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
