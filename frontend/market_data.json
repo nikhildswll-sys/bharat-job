@@ -1,5 +1,5 @@
 {
-  "timestamp": "27 Nov 2026 | 09:01 AM IST",
+  "timestamp": "27 Nov 2026 | 09:11 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -15,23 +15,23 @@
     },
     {
       "name": "NIFTY 50",
-      "price": "25,884.50",
-      "change": "+534.80",
-      "percent": "+2.11%",
+      "price": "25,839.25",
+      "change": "+489.55",
+      "percent": "+1.93%",
       "is_up": true
     },
     {
       "name": "BANK NIFTY",
-      "price": "63,535.30",
-      "change": "+949.90",
-      "percent": "+1.52%",
+      "price": "63,326.20",
+      "change": "+740.80",
+      "percent": "+1.18%",
       "is_up": true
     },
     {
       "name": "NIFTY IT",
-      "price": "33,386.95",
-      "change": "+1,536.15",
-      "percent": "+4.82%",
+      "price": "33,368.70",
+      "change": "+1,517.90",
+      "percent": "+4.77%",
       "is_up": true
     },
     {
@@ -47,70 +47,70 @@
       "name": "US Dollar (USD)",
       "code": "USD",
       "symbol": "$",
-      "rate": 92.5,
-      "change": "+0.06",
-      "percent": "+0.07%",
+      "rate": 92.46,
+      "change": "+0.03",
+      "percent": "+0.03%",
       "is_up": true
     },
     {
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 101.58,
-      "change": "+0.12",
-      "percent": "+0.12%",
+      "rate": 101.51,
+      "change": "+0.05",
+      "percent": "+0.05%",
       "is_up": true
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 121.35,
-      "change": "+0.21",
-      "percent": "+0.17%",
+      "rate": 121.33,
+      "change": "+0.18",
+      "percent": "+0.15%",
       "is_up": true
     },
     {
       "name": "UAE Dirham (AED)",
       "code": "AED",
       "symbol": "د.إ",
-      "rate": 25.14,
-      "change": "+0.01",
-      "percent": "+0.05%",
+      "rate": 25.12,
+      "change": "+0.00",
+      "percent": "+0.01%",
       "is_up": true
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 64.96,
-      "change": "+0.08",
-      "percent": "+0.13%",
+      "rate": 64.92,
+      "change": "+0.04",
+      "percent": "+0.06%",
       "is_up": true
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 61.63,
-      "change": "+0.32",
-      "percent": "+0.52%",
+      "rate": 61.6,
+      "change": "+0.28",
+      "percent": "+0.46%",
       "is_up": true
     },
     {
       "name": "Singapore Dollar (SGD)",
       "code": "SGD",
       "symbol": "S$",
-      "rate": 71.74,
-      "change": "+0.09",
-      "percent": "+0.13%",
+      "rate": 71.71,
+      "change": "+0.06",
+      "percent": "+0.09%",
       "is_up": true
     },
     {
       "name": "Saudi Riyal (SAR)",
       "code": "SAR",
       "symbol": "﷼",
-      "rate": 24.67,
+      "rate": 24.66,
       "change": "-0.08",
       "percent": "-0.32%",
       "is_up": false
@@ -119,7 +119,7 @@
       "name": "Kuwaiti Dinar (KWD)",
       "code": "KWD",
       "symbol": "KD",
-      "rate": 300.62,
+      "rate": 300.5,
       "change": "-1.05",
       "percent": "-0.34%",
       "is_up": false
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹123,990",
-      "raw_price": 123990.0,
-      "percent": "+2.56%",
+      "price": "₹124,000",
+      "raw_price": 124000.0,
+      "percent": "+2.46%",
       "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹113,570",
-      "raw_price": 113570.0,
-      "percent": "+2.56%",
+      "price": "₹113,580",
+      "raw_price": 113580.0,
+      "percent": "+2.46%",
       "is_up": true
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "+8.18%",
+      "percent": "+8.10%",
       "is_up": true
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$92.35 (₹8,542)",
-      "raw_price": 92.35,
-      "percent": "+1.89%",
+      "price": "$92.23 (₹8,528)",
+      "raw_price": 92.23,
+      "percent": "+1.75%",
       "is_up": true
     }
   ],
