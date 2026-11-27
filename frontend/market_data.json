@@ -1,5 +1,5 @@
 {
-  "timestamp": "27 Nov 2026 | 04:01 PM IST",
+  "timestamp": "27 Nov 2026 | 04:11 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -56,18 +56,18 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 101.92,
-      "change": "+0.45",
-      "percent": "+0.45%",
+      "rate": 101.94,
+      "change": "+0.48",
+      "percent": "+0.47%",
       "is_up": true
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 122.07,
-      "change": "+0.92",
-      "percent": "+0.76%",
+      "rate": 122.09,
+      "change": "+0.94",
+      "percent": "+0.78%",
       "is_up": true
     },
     {
@@ -92,9 +92,9 @@
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 62.04,
-      "change": "+0.72",
-      "percent": "+1.18%",
+      "rate": 62.05,
+      "change": "+0.73",
+      "percent": "+1.20%",
       "is_up": true
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹126,170",
-      "raw_price": 126170.0,
-      "percent": "+3.78%",
+      "price": "₹126,380",
+      "raw_price": 126380.0,
+      "percent": "+3.79%",
       "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹115,570",
-      "raw_price": 115570.0,
-      "percent": "+3.78%",
+      "price": "₹115,760",
+      "raw_price": 115760.0,
+      "percent": "+3.79%",
       "is_up": true
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "+9.66%",
+      "percent": "+9.87%",
       "is_up": true
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$92.38 (₹8,589)",
-      "raw_price": 92.38,
-      "percent": "+1.92%",
+      "price": "$92.42 (₹8,593)",
+      "raw_price": 92.42,
+      "percent": "+1.96%",
       "is_up": true
     }
   ],
