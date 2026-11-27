@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8285775906005017922",
+      "id": "art-top-5383499700730425909",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Recruitment 2026 Out, Last Date to Apply Is 25 November For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6064123965024659379",
+      "id": "art-top-2330175347331651657",
       "category": "Jobs & Recruitment Desk",
       "title": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Reported: 17 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5014707776540810635",
+      "id": "art-top-3269851242120212987",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2614424103450446545",
+      "id": "art-top-1511991674699460585",
       "category": "Jobs & Recruitment Desk",
       "title": "WAMUL Recruitment 2026 – Apply Online for 3 Senior Assistant/Supervisor, Assistant Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5433281540994354413",
+      "id": "art-top-4221304882072634674",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Jammu Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8614210126038195479",
+      "id": "art-top-8464046985607733469",
       "category": "Jobs & Recruitment Desk",
       "title": "APS Kota Recruitment 2026 – Apply Online for UDC, LDC and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5396876713096752126",
+      "id": "art-top-2239990576895011000",
       "category": "Jobs & Recruitment Desk",
       "title": "OFBL Danger Building Worker Recruitment 2026 – Apply Offline for 70 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3905173450746249534",
+      "id": "art-edt-6030862660473850843",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 OUT: Download Hall Ticket at recruitment.rajasthan.gov.in- Get Direct Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1556797429890078213",
+      "id": "art-edt-7763066534451268960",
       "category": "Admit Cards & Exam Desk",
       "title": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how...",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 25 minutes ago"
+        "Published: 34 minutes ago"
       ]
     },
     {
-      "id": "art-edt-92072585087796676",
+      "id": "art-edt-7625495839450276978",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7861763335180364020",
+      "id": "art-edt-2642679483856164401",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Prelims admit card 2026: Check where and how to download",
       "tag": "REPORTED",
@@ -381,23 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS Prelims admit card 2026: Check where and how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 20 hours ago"
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-edt-1862240153348842564",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2942410117798056272",
+      "id": "art-edt-4758862268327730145",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET 2026: Admit Card When? Check Exam Day Guidelines",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7353256673941634076",
+      "id": "art-edt-4955697956622217654",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5855149182488209634",
       "category": "Economy & Industry Hiring",
       "title": "Europe's biggest technology company SAP is planning to cut 10,000 jobs, as it prepares for ...",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3165051532053664258",
+      "id": "art-eco-6234006077259532917",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Is India Inc to blame for low wages and unemployment?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hindu",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-4659412625898164788",
+      "id": "art-eco-625708978853330986",
       "category": "Economy & Industry Hiring",
       "title": "Stay In US Or Return To India? IBM's Visa Move Puts Indians In A Fix",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Stay In US Or Return To India? IBM's Visa Move Puts Indians In A Fix. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 15 hours ago"
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-234553506550799305",
+      "id": "art-eco-5013563848621317289",
       "category": "Economy & Industry Hiring",
       "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7701499212448678420",
+      "id": "art-eco-852985563509470880",
       "category": "Economy & Industry Hiring",
       "title": "HSBC reorganises India support roles, impacting hundreds of jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4963194271823389157",
+      "id": "art-eco-3503259852086461047",
       "category": "Economy & Industry Hiring",
       "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-162867752492245221",
+      "id": "art-gov-2426104860482457",
       "category": "Governance & Schemes Desk",
-      "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
+      "title": "Odisha Govt Jobs: CM proposes single recruitment test for similar posts across departments",
       "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "EdexLive",
+      "body": "Odisha Govt Jobs: CM proposes single recruitment test for similar posts across departments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Times of India",
-        "Update: 2 hours ago"
+        "Source: EdexLive",
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-984499680805067164",
+      "id": "art-gov-2953833377513224781",
       "category": "Governance & Schemes Desk",
-      "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
+      "title": "PESB Director (Finance) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Hindusthan Samachar English",
-      "body": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "PESB Director (Finance) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hindusthan Samachar English",
-        "Update: 14 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-7103431148321468800",
+      "id": "art-gov-1267987817383648800",
       "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here",
+      "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The News Insight",
+      "body": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6575264703757468816",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Cooperative Bank Result 2026: यूपी कोऑपरेटिव बैंक रिजल्ट जारी, मेरिट लिस्ट Pdf डाउनलोड करें",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Cooperative Bank Result 2026: यूपी कोऑपरेटिव बैंक रिजल्ट जारी, मेरिट लिस्ट Pdf डाउनलोड करें. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
+        "Source: The News Insight",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7335075388041734425",
+      "id": "art-gov-4302546297818880961",
       "category": "Governance & Schemes Desk",
-      "title": "THSTI Recruitment 2026: Walk-in for 4 Vacancies",
+      "title": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "THSTI Recruitment 2026: Walk-in for 4 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ETV Bharat",
+      "body": "Looking For A Job? Govt's NCS ONE Portal Offers AI-Powered Job Matching, Career Guidance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 14 hours ago"
+        "Source: ETV Bharat",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7862285362730140692",
+      "id": "art-gov-589023707655912822",
       "category": "Governance & Schemes Desk",
-      "title": "Mazagon Dock Recruitment 2026: Director Technical Vacancy, Eligibility",
+      "title": "PESB Director (Personnel) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "PSU Connect",
-      "body": "Mazagon Dock Recruitment 2026: Director Technical Vacancy, Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "PESB Director (Personnel) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PSU Connect",
-        "Update: 14 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4559568396708824591",
+      "category": "Governance & Schemes Desk",
+      "title": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar",
+      "tag": "CONFIRMED",
+      "sources": "Pragativadi",
+      "body": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Pragativadi",
+        "Update: Yesterday"
       ]
     }
   ]
