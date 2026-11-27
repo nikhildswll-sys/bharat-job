@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "NIT Kurukshetra Internship Recruitment 2026 – Apply Online",
+    "title": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 27 November 2026",
-    "content": "NIT Kurukshetra Internship Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,46 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6143047768903176182",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIT Rourkela Junior Research Fellow (JRF) Recruitment 2026 – Apply Online for 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIT Rourkela Junior Research Fellow (JRF) Recruitment 2026 – Apply Online for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3859523445264829467",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NFSU Recruitment 2026 – Walkin for 2 Research Assistant, Field Investigator Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NFSU Recruitment 2026 – Walkin for 2 Research Assistant, Field Investigator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 19 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4286607379659178219",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GSSSB Laboratory Technician Recruitment 2026 – Apply Online for 227 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GSSSB Laboratory Technician Recruitment 2026 – Apply Online for 227 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 19 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2840987269625540676",
+      "id": "art-top-4769034360821140735",
       "category": "Jobs & Recruitment Desk",
       "title": "WAMUL Recruitment 2026 – Apply Online for 3 Senior Assistant/Supervisor, Assistant Posts",
       "tag": "CONFIRMED",
@@ -298,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2042919433517425398",
+      "id": "art-top-482587649283552511",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GSSSB Laboratory Technician Recruitment 2026 – Apply Online for 227 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GSSSB Laboratory Technician Recruitment 2026 – Apply Online for 227 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 19 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8285871950860912998",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 23 hours ago",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-425232655293015324",
+      "id": "art-top-550334053432556744",
       "category": "Jobs & Recruitment Desk",
       "title": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027",
       "tag": "CONFIRMED",
@@ -324,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8650019270278057135",
+      "id": "art-top-7904926548895084750",
       "category": "Jobs & Recruitment Desk",
       "title": "RCC Assistant Public Relations Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1123286446098840472",
+      "id": "art-top-4843891376317505060",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Panjab University Recruitment 2026: Walk-in for 7 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Panjab University Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 23 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5093872418409673663",
+      "category": "Jobs & Recruitment Desk",
+      "title": "EdCIL Recruitment 2026 – Apply Online for 40 Computer Science/ICT, Mathematics Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "EdCIL Recruitment 2026 – Apply Online for 40 Computer Science/ICT, Mathematics Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4740752714858844100",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 Out: Check Exam Details Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3700116081761425325",
+      "id": "art-edt-19045935679990529",
       "category": "Admit Cards & Exam Desk",
       "title": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how...",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-81667233833488835",
+      "id": "art-edt-8203273396578395216",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC School Lecturer Admit Card 2026 at rpsc.rajasthan.gov.in: Download Hall Ticket PDF Link Here Soon",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RPSC School Lecturer Admit Card 2026 at rpsc.rajasthan.gov.in: Download Hall Ticket PDF Link Here Soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 54 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-1203223940498707636",
+      "id": "art-edt-9001654333843447061",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6824339256668619283",
+      "id": "art-edt-6182090758018241782",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level admit card 2026 to be released today: Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1989153312213567549",
+      "id": "art-edt-5966553167977010873",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Prelims admit card 2026: Check where and how to download",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7888544604284749730",
+      "id": "art-eco-7639325411822414352",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1168605859068032801",
+      "id": "art-eco-8658676104716332743",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8688248600883430077",
+      "id": "art-eco-4476831759399706844",
       "category": "Economy & Industry Hiring",
       "title": "HSBC Reorganizes India Support Roles, Impacting Hundreds of Jobs",
       "tag": "REPORTED",
@@ -441,11 +441,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HSBC Reorganizes India Support Roles, Impacting Hundreds of Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Bloomberg.com",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-2725784491612158209",
+      "id": "art-eco-8927058820119229812",
+      "category": "Economy & Industry Hiring",
+      "title": "US grocery giant Kroger to cut 3,000 jobs in America, expands hiring in India: What's behind the...",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "US grocery giant Kroger to cut 3,000 jobs in America, expands hiring in India: What's behind the.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 24 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-1435044150867759751",
       "category": "Economy & Industry Hiring",
       "title": "Europe's biggest technology company SAP is planning to cut 10,000 jobs, as it prepares for ...",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2260422207654091829",
+      "id": "art-eco-1887540465707916336",
       "category": "Economy & Industry Hiring",
       "title": "Another Tech Layoff Wave? Software Giant SAP Plans 10,000 Job Cuts",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2735012790736564116",
-      "category": "Economy & Industry Hiring",
-      "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
-      "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "Air India looks to restructure workforce of 30,000 employees - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2800252549760502437",
+      "id": "art-gov-5663532523548183173",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2970948775190423479",
+      "id": "art-gov-4381513209563568583",
       "category": "Governance & Schemes Desk",
       "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7855252704625139436",
+      "id": "art-gov-866759264792987661",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
       "tag": "CONFIRMED",
@@ -517,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8195560859186943715",
+      "id": "art-gov-9186542727135743513",
+      "category": "Governance & Schemes Desk",
+      "title": "SSC CGL 2027 Notification, Vacancies and Apply Online Latest Updates",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "SSC CGL 2027 Notification, Vacancies and Apply Online Latest Updates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8560845713833092936",
       "category": "Governance & Schemes Desk",
       "title": "GSSSB Laboratory Technician Recruitment 2026: Notification Out for 227 Vacancies, Check Eligibility and Other Details Here",
       "tag": "CONFIRMED",
@@ -529,19 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7183617769030716087",
-      "category": "Governance & Schemes Desk",
-      "title": "AECS Recruitment 2026 – Walkin for TGT, PRT Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AECS Recruitment 2026 – Walkin for TGT, PRT Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1742305737535820738",
+      "id": "art-gov-8580505886141890518",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
