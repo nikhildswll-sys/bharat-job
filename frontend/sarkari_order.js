@@ -27,12 +27,12 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-13-2026-various-posts-2026"
   ],
   "admit_cards": [
+    "uppsc-scientific-officer-2023-admit-card",
     "allahabad-high-court-ro-aro-ca-2026",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "rssb-cet-12th-level-2026",
-    "uppsc-scientific-officer-2023-admit-card",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
     "school-lecturer-special-june26",
