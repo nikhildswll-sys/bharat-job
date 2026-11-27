@@ -1,38 +1,49 @@
 [
   {
-    "id": "bpsc-aedo-nov26",
-    "slug": "bpsc-aedo-nov26",
-    "source_url": "https://sarkariresult.com.cm/bpsc-aedo-nov26/",
+    "id": "haryana-htet-online-form-2026",
+    "slug": "haryana-htet-online-form-2026",
+    "source_url": "https://sarkariresult.com.cm/haryana-htet-online-form-2026/",
     "category_id": "latest_jobs",
-    "title": "BPSC AEDO Recruitment 2026",
-    "short_title": "BPSC AEDO Online Form 2026",
-    "organization": "Bihar Public Service Commission (BPSC)",
+    "title": "Haryana HTET Online Form 2026",
+    "short_title": "Haryana HTET Online Form 2026",
+    "organization": "Haryana HTET",
     "post_date": "",
     "update_date": "",
-    "short_info": "Bihar Public Service Commission (BPSC)has releaseda Notificationon itsofficial websitefor the recruitment ofAssistant Education Development Officer (AEDO)posts.This recruitment is for935 positions.TheBPSC application processwill start on01 December 2026, and candidates were able to submit their applications until31 December 2026. The minimum age is21 Years & the maximum age is 37 – 42 years as on 01 August 2026.Candidates must check the complete details for theBPSC AEDO Recruitment 2026provided below.(Advt. No. 16/2026)",
-    "total_vacancies": "935 Posts",
+    "short_info": "Board of School Education (BSEH),has released aNotificationon itsofficial websitefor the recruitment ofPRT, TGT, PGT Posts.The exam will be conducted on26 – 27 December 2026. TheHTET application processstarted on18 November 2026, and the candidates can apply until27 November 2026. Candidates must check the complete details forHaryana HTET Online Form 2026.Link are given below.",
+    "total_vacancies": "NA",
     "important_dates": {
-      "Online Apply Start Date": "01 December 2026",
-      "Online Apply Last Date": "31 December 2026",
-      "Last Date For Fee Payment": "31 December 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
+      "Online Apply Start Date": "18 November 2026",
+      "Online Apply Last Date": "27 November 2026",
+      "Fee Payment Last Date": "27 November 2026",
+      "Correction Form": "28 – 29 November 2026",
+      "Exam Date": "26 – 27 December 2026",
+      "Admit Card": "Notify Soon",
+      "Answer Key": "Notify Soon",
+      "Result": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "All Candidates": "₹ 100/"
+      "General, OBC, EWS": "Rs. 2600/",
+      "Other State (Including SC & PH)": "Rs. 2600/",
+      "SC, PH Candidates of Haryana": "Rs. 1400/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
     },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "42 Years (SC/ ST-Male & Female)",
-      "Age Rule": "Bihar BPSC provides age relaxation for the AEDO position as per their regulations."
-    },
+    "age_limit": {},
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "Assistant District Education Officer (AEDO)",
-        "total": "935 Posts",
-        "eligibility": "Candidates must have a graduate degree from a recognized university or an equivalent qualification. For complete details, please check the official notification."
+        "post_name": "Level 1 (Primary Teacher)",
+        "total": "NA",
+        "eligibility": "10+2 Intermediate with 50% Marks and Passed / Appearing 2 Year Diploma in Elementary Education / Special Education / B.E.Ed OR 10+2 Intermediate with 45% Marks and Passed / Appearing 2 Year Diploma in Elementary Education / Special Education / B.E.Ed OR Bachelor Degree in Any Stream and Passed / Appearing 2 Year Diploma in Elementary Education / Special Education / B.E.Ed"
+      },
+      {
+        "post_name": "Level 2 (TGT Teacher)",
+        "total": "NA",
+        "eligibility": "Bachelor Degree in Any Stream with 50% Marks and 2 Year Diploma in Elementary Education OR Bachelor Degree with 50% Marks and B.Ed / Special B.Ed Degree OR 10+2 with 50% Marks and 4 Year BA B.Ed / B.Com B.Ed Degree. For More Details Read Full Notification."
+      },
+      {
+        "post_name": "Level 3 (PGT Lecturer)",
+        "total": "NA",
+        "eligibility": "Master Degree in Concerned Subject with 50% Marks and B.Ed Degree. For Subject Wise Eligibility Details Read the Notification."
       }
     ],
     "category_wise_vacancies": [],
@@ -40,21 +51,22 @@
     "how_to_apply": [],
     "selection_procedure": "Written Exam Document Verification Medical Examination",
     "important_links": {
-      "apply_online": [],
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://htet2026.org/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
       "download_notification": [
         {
-          "label": "Check Short Notice",
+          "label": "Official Notification",
           "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice_BPSC-20261126-zjoft8.pdf",
+          "url": "https://htet2026.org/htet2023/Information_Bulletin%20HTET-2026.pdf",
           "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Official Notification",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
+          "is_official_portal": false
         }
       ],
       "download_admit_card": [],
@@ -63,9 +75,16 @@
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "Bihar BPSC Official Website",
+          "label": "official website of Haryana HTET BSEH",
           "text": "Click Here",
-          "url": "https://bpsc.bihar.gov.in/",
+          "url": "https://rrb.indianrailways.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "HTET Official Website",
+          "text": "Click Here",
+          "url": "https://bseh.org.in/home",
           "is_pdf": false,
           "is_official_portal": true
         }
@@ -81,30 +100,37 @@
         "is_official_portal": false
       },
       {
-        "label": "Bihar Public Service Commission (BPSC)",
+        "label": "Board of School Education (BSEH),",
         "text": "Click Here",
-        "url": "http://www.bpsc.bih.nic.in/",
+        "url": "https://bseh.org.in/home",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Check Short Notice",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice_BPSC-20261126-zjoft8.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Official Notification",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Bihar BPSC Official Website",
+        "label": "official website of Haryana HTET BSEH",
         "text": "Click Here",
-        "url": "https://bpsc.bihar.gov.in/",
+        "url": "https://rrb.indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://htet2026.org/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Official Notification",
+        "text": "Download PDF",
+        "url": "https://htet2026.org/htet2023/Information_Bulletin%20HTET-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "HTET Official Website",
+        "text": "Click Here",
+        "url": "https://bseh.org.in/home",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -112,228 +138,75 @@
     "status": "Application Open"
   },
   {
-    "id": "uksssc-police-constable-2026",
-    "slug": "uksssc-police-constable-2026",
-    "source_url": "https://sarkariresult.com.cm/uksssc-police-constable-2026/",
+    "id": "upsssc-junior-engineer-je-electrical-2026",
+    "slug": "upsssc-junior-engineer-je-electrical-2026",
+    "source_url": "https://sarkariresult.com.cm/upsssc-junior-engineer-je-electrical-2026/",
     "category_id": "latest_jobs",
-    "title": "UKSSSC Constable Various Post Recruitment 2026",
-    "short_title": "UKSSSC Constable Various Post Online Form 2026",
+    "title": "UPSSSC Junior Engineer JE (Electrical) Recruitment 2026",
+    "short_title": "UPSSSC Junior Engineer JE (Electrical) Online Form 2026",
     "organization": "Staff Selection Commission (SSC)",
     "post_date": "",
     "update_date": "",
-    "short_info": "Uttarakhand Subordinate Service Selection Commission (UKSSSC),has releaseda notificationon itsofficial websitefor the Recruitment ofUttarakhand Police Constable, PAC/IRB, Fireman, Forest Guard, Jail Warder & Other Various Posts.This recruitment is for1694 positions.TheUKSSSCapplication form will start on25 November 2026,and candidates can apply until25 December 2026.The minimum age required is18 -21 years & the maximum age is 25 – 35 years as of 01 July 2026.Candidates must check the complete details for theUKSSSC Constable & OtherPost Recruitment 2026provided below.(Advt. No. 84/UKSSSC/2026)",
-    "total_vacancies": "1694 Posts",
+    "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC),has released anotificationon itsofficial websitefor the recruitment ofJunior Engineer JE (Electrical)Posts.This recruitment is for380 posts.UPSSSCApplication Form has started on06 November 2026& the candidates can apply until27 November 2026. TheMinimum age required is 18 – 21 Years Post Wise & The Maximum Age Is 40 Years as on 01 July 2026.Candidates must check the complete details forUPSSSC Junior Engineer JE (Electrical) Recruitment 2026which has given below.(Advt. No. 25-Exam/2026)",
+    "total_vacancies": "380 Posts",
     "important_dates": {
-      "Online Apply Start Date": "25 November 2026",
-      "Online Apply Last Date": "25 December 2026",
-      "Fee Payment Last Date": "25 December 2026",
-      "Correction Date": "28 – 30 December 2026",
-      "PET / PST Exam Date": "Notify Later",
+      "Online Apply Start Date": "06 November 2026",
+      "Online Apply Last Date": "27 November 2026",
+      "Fee Payment Last Date": "27 November 2026",
+      "Correction Last Date": "04 December 2026",
+      "Exam Date": "Notify Later",
       "Admit Card Available": "Before Exam",
-      "Written Exam Date": "Notify Later",
-      "Written Admit Card": "Before Exam",
-      "Result Declared Date": "Will Be Updated Here Soon"
+      "Result Declared": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "General / OBC Candidates": "₹ 300/–",
-      "EWS / SC / ST / PWD Candidates": "₹ 150/",
+      "General, OBC, EWS": "₹ 25/",
+      "SC, ST": "₹ 25/",
+      "PH Candidates": "₹ 25/",
       "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
     },
     "age_limit": {
-      "Minimum Age": "18 – 21 Years",
-      "Maximum Age": "25 – 35 years Post Wise",
-      "Age Rule": "Uttarakhand provides age relaxation for the Police Constable Various position as per their regulations."
+      "For Minimum Age": "18 – 21 Years (Post Wise)",
+      "For Maximum Age": "40 Years",
+      "Age Rule": "Age Relaxation Extra As Per Rules Of UPSSSC Bharti 2026"
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "Constable",
-        "total": "1410",
-        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+        "post_name": "General",
+        "total": "177",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + High School (10th) or equivalent from a recognized board + 3-Year Diploma in Electrical Engineering from UP Board of Technical Education or an equivalent AICTE-approved qualification. For More Details Read Official Notification."
       },
       {
-        "post_name": "Constable IRB / PAC",
-        "total": "284",
-        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+        "post_name": "EWS",
+        "total": "33",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + High School (10th) or equivalent from a recognized board + 3-Year Diploma in Electrical Engineering from UP Board of Technical Education or an equivalent AICTE-approved qualification. For More Details Read Official Notification."
       },
       {
-        "post_name": "Height (Male)",
-        "total": "165 CMS",
-        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+        "post_name": "OBC",
+        "total": "85",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + High School (10th) or equivalent from a recognized board + 3-Year Diploma in Electrical Engineering from UP Board of Technical Education or an equivalent AICTE-approved qualification. For More Details Read Official Notification."
       },
       {
-        "post_name": "Height (Female)",
-        "total": "152 CMS",
-        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+        "post_name": "SC",
+        "total": "78",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + High School (10th) or equivalent from a recognized board + 3-Year Diploma in Electrical Engineering from UP Board of Technical Education or an equivalent AICTE-approved qualification. For More Details Read Official Notification."
       },
       {
-        "post_name": "Chest",
-        "total": "78.8-83.8 CMS",
-        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+        "post_name": "ST",
+        "total": "07",
+        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + High School (10th) or equivalent from a recognized board + 3-Year Diploma in Electrical Engineering from UP Board of Technical Education or an equivalent AICTE-approved qualification. For More Details Read Official Notification."
       }
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [],
     "how_to_apply": [],
-    "selection_procedure": "Written Exam Physical Test (PET/ PST) Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of UKSSSC",
-          "text": "Click Here",
-          "url": "https://sssc.uk.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "UKSSSC Official Website",
-          "text": "Click Here",
-          "url": "https://sssc.uk.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
-        "text": "Click Here",
-        "url": "https://sssc.uk.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of UKSSSC",
-        "text": "Click Here",
-        "url": "https://sssc.uk.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "UKSSSC Official Website",
-        "text": "Click Here",
-        "url": "https://sssc.uk.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
-    "id": "isro-sdsc-shar-apprentice-2026",
-    "slug": "isro-sdsc-shar-apprentice-2026",
-    "source_url": "https://sarkariresult.com.cm/isro-sdsc-shar-apprentice-2026/",
-    "category_id": "latest_jobs",
-    "title": "ISRO SDSC SHAR Apprentice Recruitment 2026",
-    "short_title": "ISRO SDSC SHAR Apprentice Online Form 2026",
-    "organization": "Indian Space Research Organisation (ISRO)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Indian Space Research Organization ISROhas releaseda notificationon itsofficial websitefor the Recruitment ofExamination of Apprentice Posts.This recruitment is for400positions.TheISRO application formwill start on06 November 2026, and candidates can apply until26 November 2026. Candidates must check the complete details forISRO SDSC SHAR Apprentice Recruitment 2026Provided below.(Advt. No. SDSC SHAR/SCF/P&GA-II/Apprentice/2026)",
-    "total_vacancies": "400 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "06 November 2026",
-      "Online Apply Last Date": "26 November 2026",
-      "Last Date For Fee Payment": "26 November 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, OBC, EWS": "Rs. 00/",
-      "SC, ST, PH, Women": "Rs. 00/"
-    },
-    "age_limit": {
-      "Minimum Age": "N/A",
-      "Maximum Age": "N/A",
-      "Age Rule": "ISRO provides age relaxation for the Apprentice position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Engineering Graduate Apprentice",
-        "total": "50",
-        "eligibility": "Candidates must have a Bachelor’s Degree in Engineering or Technology (B.E. / B.Tech) with first class with a minimum of 60% marks or 6.32 CGPA from a recognized University / Institution."
-      },
-      {
-        "post_name": "Non-Engineering Graduate Apprentice",
-        "total": "60",
-        "eligibility": "Candidates must have a Bachelor’s Degree in Science (B.Sc. in Mathematics, Physics, Chemistry, Electronics, or Computer Science), Commerce (B.Com.), or Arts (B.A.) with first class with at least 60% marks or 6.32 CGPA from a recognized University / Institution."
-      },
-      {
-        "post_name": "Technician Apprentice (Diploma)",
-        "total": "35",
-        "eligibility": "Candidates must have a Diploma in the relevant engineering discipline with first class and a minimum of 60% marks or 6.32 CGPA from a recognized University / Institution"
-      },
-      {
-        "post_name": "Diploma (DCCP)",
-        "total": "60",
-        "eligibility": "Candidates must have a Diploma in Commercial & Computer Practice recognized by State/Central Government."
-      },
-      {
-        "post_name": "Trade Apprentice",
-        "total": "180",
-        "eligibility": "Candidates must have SSLC / SSC along with an ITI or National Trade Certificate (NTC) in the relevant trade from NCVT in Relevant Trade from a recognized Board / Institution."
-      },
-      {
-        "post_name": "Vocational Apprentice",
-        "total": "15",
-        "eligibility": "Candidates must hold a certificate in a vocational course involving a two-year study duration after the secondary school stage from a recognized Board / Institution."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Merit List Medical Examination Document Verification",
+    "selection_procedure": "UP PET 2025 Shortlisting Mains Examination Document Verification Final Merit List",
     "important_links": {
       "apply_online": [
         {
-          "label": "Online Registration",
-          "text": "Click Here",
-          "url": "https://nats.education.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Online Registration",
-          "text": "Click Here",
-          "url": "https://www.apprenticeship.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
           "label": "Apply Online Link",
           "text": "Click Here",
-          "url": "https://web.umang.gov.in/landing/",
+          "url": "https://upsssc.gov.in/AllNotifications.aspx",
           "is_pdf": false,
           "is_official_portal": true
         }
@@ -342,9 +215,9 @@
         {
           "label": "Check Official Notification",
           "text": "Download PDF",
-          "url": "https://apps.shar.gov.in/sdscshar/apprentice/Apprenticeship2026.pdf",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/ViewPdf-3.pdf",
           "is_pdf": true,
-          "is_official_portal": true
+          "is_official_portal": false
         }
       ],
       "download_admit_card": [],
@@ -353,16 +226,16 @@
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "official website of ISRO",
+          "label": "official website of UPSSSC",
           "text": "Click Here",
-          "url": "https://apps.shar.gov.in/",
+          "url": "https://upsssc.gov.in//default.aspx",
           "is_pdf": false,
           "is_official_portal": true
         },
         {
-          "label": "ISRO Official Website",
+          "label": "UPSSSC Official Website",
           "text": "Click Here",
-          "url": "https://apps.shar.gov.in/",
+          "url": "http://upsssc.gov.in/Default.aspx",
           "is_pdf": false,
           "is_official_portal": true
         }
@@ -378,56 +251,174 @@
         "is_official_portal": false
       },
       {
-        "label": "Indian Space Research Organization ISRO",
+        "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
         "text": "Click Here",
-        "url": "https://apps.shar.gov.in/",
+        "url": "http://upsssc.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "official website of ISRO",
+        "label": "official website of UPSSSC",
         "text": "Click Here",
-        "url": "https://apps.shar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Online Registration",
-        "text": "Click Here",
-        "url": "https://nats.education.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Online Registration",
-        "text": "Click Here",
-        "url": "https://www.apprenticeship.gov.in/",
+        "url": "https://upsssc.gov.in//default.aspx",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
         "label": "Apply Online Link",
         "text": "Click Here",
-        "url": "https://web.umang.gov.in/landing/",
+        "url": "https://upsssc.gov.in/AllNotifications.aspx",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
         "label": "Check Official Notification",
         "text": "Download PDF",
-        "url": "https://apps.shar.gov.in/sdscshar/apprentice/Apprenticeship2026.pdf",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/ViewPdf-3.pdf",
         "is_pdf": true,
-        "is_official_portal": true
+        "is_official_portal": false
       },
       {
-        "label": "ISRO Official Website",
+        "label": "UPSSSC Official Website",
         "text": "Click Here",
-        "url": "https://apps.shar.gov.in/",
+        "url": "http://upsssc.gov.in/Default.aspx",
         "is_pdf": false,
         "is_official_portal": true
       }
     ],
     "status": "Application Open"
+  },
+  {
+    "id": "upessc-up-tgt-2026",
+    "slug": "upessc-up-tgt-2026",
+    "source_url": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+    "category_id": "latest_jobs",
+    "title": "UPESSC UP TGT Recruitment 2026",
+    "short_title": "UPESSC UP TGT Online Form 2026 (17,735 Posts)",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Trained Graduate Grade) Posts.This recruitment is for17,735positions.UPESSC Application Formhas started on24 October 2026& the candidates can apply until the23 November 2026. Minimum age is21 Years& The Maximum Age Is 62 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC UP TGT Recruitment 2026.Link are given below.(Advt. No. 07/2026)",
+    "total_vacancies": "17,735 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "24 October 2026",
+      "Online Apply Last Date": "23 November 2026",
+      "Last Date For Fee Payment": "23 November 2026",
+      "Correction Last Date": "26 November 2026",
+      "Exam Date": "23 – 24 December 2026",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, EWS, OBC": "₹ 1000/",
+      "SC, ST": "₹ 500/",
+      "PH": "₹ 300/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "62 Years For Assistant Teacher (Attached Primary)",
+      "Age Rule": "UPESSC provides age relaxation for the UP TGT Assistant Teacher position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "UPESSC UP TGT Recruitment 2026",
+        "total": "17,735 Posts",
+        "eligibility": "Bachelor Degree in Related Subject with B.Ed and State / Central TET Qualified."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://apply.upessc.org/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of UPESSC",
+          "text": "Click Here",
+          "url": "https://upessc.up.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "UPESSC Official Website",
+          "text": "Click Here",
+          "url": "https://upessc.up.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttar Pradesh Education Service Selection Commission UPESSC",
+        "text": "Click Here",
+        "url": "https://upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of UPESSC",
+        "text": "Click Here",
+        "url": "https://upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://apply.upessc.org/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UPESSC Official Website",
+        "text": "Click Here",
+        "url": "https://upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open",
+    "deadline": "2026-11-23",
+    "deadline_display": "23 November 2026"
   },
   {
     "id": "uptet-2027-feb-exam",
@@ -805,43 +796,119 @@
     "status": "Application Open"
   },
   {
-    "id": "upessc-up-tgt-2026",
-    "slug": "upessc-up-tgt-2026",
-    "source_url": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+    "id": "assam-rifles-technical-tradesman-2026",
+    "slug": "assam-rifles-technical-tradesman-2026",
+    "source_url": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
     "category_id": "latest_jobs",
-    "title": "UPESSC UP TGT Recruitment 2026",
-    "short_title": "UPESSC UP TGT Online Form 2026 (17,735 Posts)",
-    "organization": "Staff Selection Commission (SSC)",
+    "title": "Assam Rifles Technical / Tradesman Recruitment 2026",
+    "short_title": "Assam Rifles Technical / Tradesman Online Form 2026 - Last Date Today",
+    "organization": "Assam Rifles Technical / Tradesman",
     "post_date": "",
     "update_date": "",
-    "short_info": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Trained Graduate Grade) Posts.This recruitment is for17,735positions.UPESSC Application Formhas started on24 October 2026& the candidates can apply until the23 November 2026. Minimum age is21 Years& The Maximum Age Is 62 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC UP TGT Recruitment 2026.Link are given below.(Advt. No. 07/2026)",
-    "total_vacancies": "17,735 Posts",
+    "short_info": "Assam Rifles,has released anotificationon itsofficial websitefor the recruitment ofAssam Rifles Technical / Tradesman Posts. This recruitment is for354 positions.TheAssam Riflesapplication form has started on28 September 2026,and candidates can apply until28 October 2026.The minimum age is18 Years & the maximum age is 30 years as on 01 July 2026.Candidates must check the complete details for theAssam Rifles Technical / Tradesman Recruitment 2026provided below.",
+    "total_vacancies": "354 Posts",
     "important_dates": {
-      "Online Apply Start Date": "24 October 2026",
-      "Online Apply Last Date": "23 November 2026",
-      "Last Date For Fee Payment": "23 November 2026",
-      "Correction Last Date": "26 November 2026",
-      "Exam Date": "23 – 24 December 2026",
+      "Online Apply Start Date": "28 September 2026",
+      "Online Apply Last Date": "28 October 2026",
+      "Last Date For Fee Payment": "28 October 2026",
+      "Rally Date": "Notify Later",
       "Admit Card": "Before Exam",
       "Result Date": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "General, EWS, OBC": "₹ 1000/",
-      "SC, ST": "₹ 500/",
-      "PH": "₹ 300/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+      "All Candidates Candidates": "₹ 100/"
     },
     "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "62 Years For Assistant Teacher (Attached Primary)",
-      "Age Rule": "UPESSC provides age relaxation for the UP TGT Assistant Teacher position as per their regulations."
+      "Minimum Age": "18 Years",
+      "Maximum Age": "30 Years",
+      "Age Rule": "Read Post Wise Age Limit & Relaxation On Assam Rifles Technical / Tradesman Official Website."
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "UPESSC UP TGT Recruitment 2026",
-        "total": "17,735 Posts",
-        "eligibility": "Bachelor Degree in Related Subject with B.Ed and State / Central TET Qualified."
+        "post_name": "Warrant Officer (Cipher)",
+        "total": "124",
+        "eligibility": "Candidates must have passed Class 12th in Science with Physics, Mathematics, and English, along with a 2-year ITI course (NSQF Level 4 or above) in ICT, IT, Electronics Engineering, Computer Science, Computer Engineering, Electrical Engineering, or Instrumentation Technology."
+      },
+      {
+        "post_name": "Rifleman (Lineman Field)",
+        "total": "21",
+        "eligibility": "Candidates must have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Electronics Engineering, Electronics Mechanic, Electrical Engineering, Electrician Power Distribution, Electrician, Instrumentation Technology, Instrument Mechanic, Technician Power Electronic System, Technician Electronic System Design & Repair, Fibre to Home Technician, or OFC Technician."
+      },
+      {
+        "post_name": "Rifleman (Engineer Equipment Mechanic)",
+        "total": "10",
+        "eligibility": "Candidates msut have passed Class 10th with 2 years of technical training from ITI in Power Electric Systems Mechanic or Mechanic Diesel. Alternatively, candidates can have a 2 or 3-year Diploma in Engineering Equipment Mechanic from a recognized institution."
+      },
+      {
+        "post_name": "Rifleman (Electrician Motor Vehicle)",
+        "total": "22",
+        "eligibility": "Candidates msut have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Electrician, Electrical Engineering, Technical, Power Electronics, or Communication System from a recognized institution."
+      },
+      {
+        "post_name": "Rifleman (Metalsmith)",
+        "total": "19",
+        "eligibility": "Candidates must have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Metalsmith or Metallurgy from a recognized institution."
+      },
+      {
+        "post_name": "Rifleman Store Keeper Technical (EME)",
+        "total": "16",
+        "eligibility": "Candidates must have passed Class 10th from a recognized board or institution."
+      },
+      {
+        "post_name": "Rifleman (Welder)",
+        "total": "02",
+        "eligibility": "Candidates must have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a Diploma in Welder or Metallurgy from a recognized institution."
+      },
+      {
+        "post_name": "Warrant Officer (Operation Theatre Technician)",
+        "total": "01",
+        "eligibility": "Candidates must have passed Class 12th and hold a minimum 2-year Diploma in Operation Theatre Technician."
+      },
+      {
+        "post_name": "Rifleman (Mason)",
+        "total": "29",
+        "eligibility": "Candidates must have passed Class 10th, qualify the required Trade Test, and provide a self-certification/undertaking confirming at least 1 year of work experience in the relevant trade."
+      },
+      {
+        "post_name": "Rifleman (Electrical Fitter Signal)",
+        "total": "32",
+        "eligibility": "Candidates must have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Electrical Engineering, Electrician Power Distribution, Electrician, Instrumentation Technology, Instrument Mechanic, Technician Power Electronic System, or Technician Electronic System Design & Repair."
+      },
+      {
+        "post_name": "Rifleman (Armorer)",
+        "total": "29",
+        "eligibility": "Candidates must have passed Class 10th and hold an ITI certificate in the Welding trade from a recognized institution."
+      },
+      {
+        "post_name": "Rifleman (Recovery Vehicle Mechanic)",
+        "total": "13",
+        "eligibility": "Candidates must have passed Class 10th and hold a 2-year ITI certificate in Recovery Vehicle Mechanic, along with a valid Heavy Motor Vehicle (HMV)/Transport Vehicle Driving License. Alternatively, candidates with Class 10th pass and a valid HMV/Transport Vehicle Driving License are also eligible."
+      },
+      {
+        "post_name": "Havildar (Instrument Mechanic)",
+        "total": "06",
+        "eligibility": "Candidates must have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Instrument Mechanic, Instrument Technology, Electronic Mechanic, or Electronic Technology from a recognized institution."
+      },
+      {
+        "post_name": "Rifleman (Upholster)",
+        "total": "03",
+        "eligibility": "Candidates must have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Upholstery/Upholster Trade from a recognized institution."
+      },
+      {
+        "post_name": "Rifleman (Vehicle Mechanic)",
+        "total": "23",
+        "eligibility": "Candidates must have passed Class 10th with a minimum 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Mechanic Motor Vehicle, Mechanic, Mechanic Diesel, Fitter, Mechanic Engineering Technology, or Automobile Engineering from a recognized institution."
+      },
+      {
+        "post_name": "Warrant Officer (Draughtsman)",
+        "total": "02",
+        "eligibility": "Candidates must have passed Class 10th and hold a 3-year Diploma in Architectural Assistantship from any recognized Polytechnic College or Institution."
+      },
+      {
+        "post_name": "Warrant Officer (Physiotherapist)",
+        "total": "02",
+        "eligibility": "Candidates must have passed Class 12th and hold a minimum 2-year Diploma in Physiotherapy. They must also have at least 1 year of work experience as a Physiotherapist in a recognized hospital or physiotherapy centre with a minimum capacity of 50 beds."
       }
     ],
     "category_wise_vacancies": [],
@@ -852,18 +919,18 @@
         {
           "label": "Apply Online Link",
           "text": "Click Here",
-          "url": "https://apply.upessc.org/",
+          "url": "https://www.assamrifles.gov.in/onlineapp/Default.aspx",
           "is_pdf": false,
-          "is_official_portal": false
+          "is_official_portal": true
         }
       ],
       "download_notification": [
         {
           "label": "Check Official Notification",
           "text": "Download PDF",
-          "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Assam-Rifles-Technical-Tradesman-Notification-2026.pdf",
           "is_pdf": true,
-          "is_official_portal": true
+          "is_official_portal": false
         }
       ],
       "download_admit_card": [],
@@ -872,16 +939,16 @@
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "official website of UPESSC",
+          "label": "official website of Assam Rifles",
           "text": "Click Here",
-          "url": "https://upessc.up.gov.in/",
+          "url": "https://www.assamrifles.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         },
         {
-          "label": "UPESSC Official Website",
+          "label": "Assam Rifles Official Website",
           "text": "Click Here",
-          "url": "https://upessc.up.gov.in/",
+          "url": "https://www.assamrifles.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         }
@@ -897,44 +964,572 @@
         "is_official_portal": false
       },
       {
-        "label": "Uttar Pradesh Education Service Selection Commission UPESSC",
+        "label": "Assam Rifles,",
         "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
+        "url": "https://www.assamrifles.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "official website of UPESSC",
+        "label": "official website of Assam Rifles",
         "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
+        "url": "https://www.assamrifles.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
         "label": "Apply Online Link",
         "text": "Click Here",
-        "url": "https://apply.upessc.org/",
+        "url": "https://www.assamrifles.gov.in/onlineapp/Default.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Assam-Rifles-Technical-Tradesman-Notification-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Assam Rifles Official Website",
+        "text": "Click Here",
+        "url": "https://www.assamrifles.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open",
+    "deadline": "2026-10-28",
+    "deadline_display": "28 October 2026"
+  },
+  {
+    "id": "exim-bank-mt-manager-2026",
+    "slug": "exim-bank-mt-manager-2026",
+    "source_url": "https://sarkariresult.com.cm/exim-bank-mt-manager-2026/",
+    "category_id": "latest_jobs",
+    "title": "Exim Bank Management Trainee, Manager Recruitment 2026",
+    "short_title": "Exim Bank Management Trainee, Manager Online Form 2026",
+    "organization": "Exim Bank Management Trainee, Manager",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Indian Exim Bankhas released aNotificationon itsofficial websitefor the recruitment ofManagement Trainee (MT) / Manager posts.This recruitment is for120 posts.Exim BankApplication Form will start on27 November 2026& the candidates can apply until11 December 2026. TheMinimum age required is 21 – 24 Years Post Wise & The Maximum Age Is 28 – 30 Years as on 01 November 2026.Candidates must check the complete details forExim Bank Management Trainee, Manager Recruitment 2026which has given below.(Advt.No: HRM/ MT/M/ 2026-27/ 05)",
+    "total_vacancies": "120 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "27 November 2026",
+      "Online Apply Last Date": "11 December 2026",
+      "Last Date For Fee Payment": "11 December 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General/ OBC": "₹ 600/",
+      "SC/ ST/ PwBD/ EWS": "₹ 100/"
+    },
+    "age_limit": {},
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Management Trainee (MT)",
+        "total": "120 Posts",
+        "eligibility": "Candidates must have secured minimum 60% aggregate marks or equivalent CGPA in Graduation, which should be a full-time course of at least 3 years duration."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Interview",
+    "important_links": {
+      "apply_online": [],
+      "download_notification": [
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "Exim Bank Official Website",
+          "text": "Click Here",
+          "url": "https://www.eximbankindia.in/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Indian Exim Bank",
+        "text": "Click Here",
+        "url": "https://www.eximbankindia.in/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "11 December 2026.",
+        "text": "Click Here",
+        "url": "https://www.eximbankindia.in/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Exim Bank Official Website",
+        "text": "Click Here",
+        "url": "https://www.eximbankindia.in/",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
+    "id": "aees-teaching-various-post-2026",
+    "slug": "aees-teaching-various-post-2026",
+    "source_url": "https://sarkariresult.com.cm/aees-teaching-various-post-2026/",
+    "category_id": "latest_jobs",
+    "title": "AEES Teaching Various Post Recruitment 2026",
+    "short_title": "AEES Teaching Various Post Online Form 2026",
+    "organization": "AEES Teaching Various Post",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Atomic Energy Education Society (AEES)has releaseda notificationon itsofficial websitefor the Recruitment ofExamination of Teaching & Non-Teaching Various Posts.This recruitment is for254positions.TheAEES application formhas started on02 November 2026, and candidates can apply until22 November 2026. Candidates must check the complete details forAEES Teaching Various Post Recruitment 2026Provided below.(Advt. No. 01/2026)",
+    "total_vacancies": "254 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "02 November 2026",
+      "Online Apply Last Date": "22 November 2026",
+      "Last Date For Fee Payment": "22 November 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General/ OBC/ EWS": "₹ 1000/",
+      "SC, ST, PH, Women": "₹ 250/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 – 35 Years",
+      "Maximum Age": "50 Years (Principal)",
+      "Age Rule": "AEES provides age relaxation for the Teaching & Non-Teaching Various Post position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Principal (Group A)",
+        "total": "04",
+        "eligibility": "Candidates must have a Master’s Degree with at least 50% marks & B.Ed. with (50% Marks) from recognized Institution/University. Working as Principal (Level 12) & 03 Years as Vice Principal (Level 10) Combined service of 12 years as PGT (Entry Level 8 as per 7th CPC) and Vice Principal (Entry Level 10 as per 7th CPC) Computer Knowledge"
+      },
+      {
+        "post_name": "Post Graduate Teacher (PGT)",
+        "total": "27",
+        "eligibility": "Candidates must have a Master’s Degree in Related Subject with (50% Marks) and B.Ed. with (50% Marks). MCA Computer Science :- M.Sc. / M.E. / M.Tech in (Computer Science / IT) with (50% Marks) and B.Ed. with (50% Marks)."
+      },
+      {
+        "post_name": "Librarian",
+        "total": "13",
+        "eligibility": "Candidates must have a Bachelor’s Degree in Library Science / Library & Information Science with (50% Marks) Computer Knowledge."
+      },
+      {
+        "post_name": "Primary Teacher (Music)",
+        "total": "10",
+        "eligibility": "Candidates must have a passed class 12th with (50% Marks) and Degree in Music / Performing Arts"
+      },
+      {
+        "post_name": "Vice Principal (Group A)",
+        "total": "01",
+        "eligibility": "Candidates must have a Master’s Degree with (50% Marks) and B.Ed. with (50% Marks) with Working as Vice Principal (Level 10) 06 Years as PGT / Lecturer (Level 8) Computer Knowledge."
+      },
+      {
+        "post_name": "Trained Graduate Teacher (TGT)",
+        "total": "102",
+        "eligibility": "Candidates must have a Graduation in Related Subject with (50% Marks) and B.Ed. with (50% Marks) and CTET (Paper-II) Passed. & B.P.Ed. / B.P.E.S. with (50% Marks). Graduation in Drawing and Painting/ Sculpture /Graphic Art / Fine Arts with (50% Marks) and B.Ed. with (50% Marks). Computer Science :- BCA OR B.Sc. / B.E. / B.Tech in (Computer Science / IT) with (50% Marks) and B.Ed. with (50% Marks)."
+      },
+      {
+        "post_name": "Primary Teacher (PRT)",
+        "total": "89",
+        "eligibility": "Candidates must have a 12th Passed with (50% Marks) and D.El.Ed. / B.El.Ed. with CTET (Paper-I) Passed."
+      },
+      {
+        "post_name": "Balvatika Teacher",
+        "total": "08",
+        "eligibility": "Candidates must have a 12th Passed with (50% Marks) and 02 Years Diploma in Nursery / Pre-School / Early Childhood Education (D.E.C.Ed.) OR B.Ed. (Nursery)."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Examination Skill Test / Skill Test (Post Wise) Medical Examination Document Verification",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://aees.onlineregistrationforms.com/#/home",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.aees.gov.in/DOCUMENTS/rv/2.(%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80%20%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%A6)%20AEES_Recruitment_Notice_01_2026_29.10.2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.aees.gov.in/DOCUMENTS/rv/1.%20AEES_Recruitment_Notice_01_2026_29.10.2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of AEES",
+          "text": "Click Here",
+          "url": "https://www.aees.gov.in/recruitment.html",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "AEES Official Website",
+          "text": "Click Here",
+          "url": "https://www.aees.gov.in/recruitment.html",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Atomic Energy Education Society (AEES)",
+        "text": "Click Here",
+        "url": "https://www.aees.gov.in/recruitment.html",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of AEES",
+        "text": "Click Here",
+        "url": "https://www.aees.gov.in/recruitment.html",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://aees.onlineregistrationforms.com/#/home",
         "is_pdf": false,
         "is_official_portal": false
       },
       {
         "label": "Check Official Notification",
         "text": "Download PDF",
-        "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
+        "url": "https://www.aees.gov.in/DOCUMENTS/rv/2.(%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80%20%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%A6)%20AEES_Recruitment_Notice_01_2026_29.10.2026.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "UPESSC Official Website",
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.aees.gov.in/DOCUMENTS/rv/1.%20AEES_Recruitment_Notice_01_2026_29.10.2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "AEES Official Website",
         "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
+        "url": "https://www.aees.gov.in/recruitment.html",
         "is_pdf": false,
         "is_official_portal": true
       }
     ],
-    "status": "Application Open",
-    "deadline": "2026-11-23",
-    "deadline_display": "23 November 2026"
+    "status": "Application Open"
+  },
+  {
+    "id": "bpsc-aedo-nov26",
+    "slug": "bpsc-aedo-nov26",
+    "source_url": "https://sarkariresult.com.cm/bpsc-aedo-nov26/",
+    "category_id": "latest_jobs",
+    "title": "BPSC AEDO Recruitment 2026",
+    "short_title": "BPSC AEDO Online Form 2026",
+    "organization": "Bihar Public Service Commission (BPSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Bihar Public Service Commission (BPSC)has releaseda Notificationon itsofficial websitefor the recruitment ofAssistant Education Development Officer (AEDO)posts.This recruitment is for935 positions.TheBPSC application processwill start on01 December 2026, and candidates were able to submit their applications until31 December 2026. The minimum age is21 Years & the maximum age is 37 – 42 years as on 01 August 2026.Candidates must check the complete details for theBPSC AEDO Recruitment 2026provided below.(Advt. No. 16/2026)",
+    "total_vacancies": "935 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "01 December 2026",
+      "Online Apply Last Date": "31 December 2026",
+      "Last Date For Fee Payment": "31 December 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "All Candidates": "₹ 100/"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "42 Years (SC/ ST-Male & Female)",
+      "Age Rule": "Bihar BPSC provides age relaxation for the AEDO position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Assistant District Education Officer (AEDO)",
+        "total": "935 Posts",
+        "eligibility": "Candidates must have a graduate degree from a recognized university or an equivalent qualification. For complete details, please check the official notification."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [],
+      "download_notification": [
+        {
+          "label": "Check Short Notice",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice_BPSC-20261126-zjoft8.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "Bihar BPSC Official Website",
+          "text": "Click Here",
+          "url": "https://bpsc.bihar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Bihar Public Service Commission (BPSC)",
+        "text": "Click Here",
+        "url": "http://www.bpsc.bih.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice_BPSC-20261126-zjoft8.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Bihar BPSC Official Website",
+        "text": "Click Here",
+        "url": "https://bpsc.bihar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
+    "id": "uksssc-police-constable-2026",
+    "slug": "uksssc-police-constable-2026",
+    "source_url": "https://sarkariresult.com.cm/uksssc-police-constable-2026/",
+    "category_id": "latest_jobs",
+    "title": "UKSSSC Constable Various Post Recruitment 2026",
+    "short_title": "UKSSSC Constable Various Post Online Form 2026",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttarakhand Subordinate Service Selection Commission (UKSSSC),has releaseda notificationon itsofficial websitefor the Recruitment ofUttarakhand Police Constable, PAC/IRB, Fireman, Forest Guard, Jail Warder & Other Various Posts.This recruitment is for1694 positions.TheUKSSSCapplication form will start on25 November 2026,and candidates can apply until25 December 2026.The minimum age required is18 -21 years & the maximum age is 25 – 35 years as of 01 July 2026.Candidates must check the complete details for theUKSSSC Constable & OtherPost Recruitment 2026provided below.(Advt. No. 84/UKSSSC/2026)",
+    "total_vacancies": "1694 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "25 November 2026",
+      "Online Apply Last Date": "25 December 2026",
+      "Fee Payment Last Date": "25 December 2026",
+      "Correction Date": "28 – 30 December 2026",
+      "PET / PST Exam Date": "Notify Later",
+      "Admit Card Available": "Before Exam",
+      "Written Exam Date": "Notify Later",
+      "Written Admit Card": "Before Exam",
+      "Result Declared Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General / OBC Candidates": "₹ 300/–",
+      "EWS / SC / ST / PWD Candidates": "₹ 150/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 – 21 Years",
+      "Maximum Age": "25 – 35 years Post Wise",
+      "Age Rule": "Uttarakhand provides age relaxation for the Police Constable Various position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Constable",
+        "total": "1410",
+        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+      },
+      {
+        "post_name": "Constable IRB / PAC",
+        "total": "284",
+        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+      },
+      {
+        "post_name": "Height (Male)",
+        "total": "165 CMS",
+        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+      },
+      {
+        "post_name": "Height (Female)",
+        "total": "152 CMS",
+        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+      },
+      {
+        "post_name": "Chest",
+        "total": "78.8-83.8 CMS",
+        "eligibility": "Indian Citizens aged 18 years and above with proof of age and standard residential address."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Physical Test (PET/ PST) Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of UKSSSC",
+          "text": "Click Here",
+          "url": "https://sssc.uk.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "UKSSSC Official Website",
+          "text": "Click Here",
+          "url": "https://sssc.uk.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+        "text": "Click Here",
+        "url": "https://sssc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of UKSSSC",
+        "text": "Click Here",
+        "url": "https://sssc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UKSSSC Official Website",
+        "text": "Click Here",
+        "url": "https://sssc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
   },
   {
     "id": "ecil-graduates-diploma-apprentices-2026",
@@ -1069,295 +1664,6 @@
         "url": "https://www.ecil.co.in/home",
         "is_pdf": false,
         "is_official_portal": false
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
-    "id": "upsssc-junior-engineer-je-electrical-2026",
-    "slug": "upsssc-junior-engineer-je-electrical-2026",
-    "source_url": "https://sarkariresult.com.cm/upsssc-junior-engineer-je-electrical-2026/",
-    "category_id": "latest_jobs",
-    "title": "UPSSSC Junior Engineer JE (Electrical) Recruitment 2026",
-    "short_title": "UPSSSC Junior Engineer JE (Electrical) Online Form 2026",
-    "organization": "Staff Selection Commission (SSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC),has released anotificationon itsofficial websitefor the recruitment ofJunior Engineer JE (Electrical)Posts.This recruitment is for380 posts.UPSSSCApplication Form has started on06 November 2026& the candidates can apply until27 November 2026. TheMinimum age required is 18 – 21 Years Post Wise & The Maximum Age Is 40 Years as on 01 July 2026.Candidates must check the complete details forUPSSSC Junior Engineer JE (Electrical) Recruitment 2026which has given below.(Advt. No. 25-Exam/2026)",
-    "total_vacancies": "380 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "06 November 2026",
-      "Online Apply Last Date": "27 November 2026",
-      "Fee Payment Last Date": "27 November 2026",
-      "Correction Last Date": "04 December 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card Available": "Before Exam",
-      "Result Declared": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, OBC, EWS": "₹ 25/",
-      "SC, ST": "₹ 25/",
-      "PH Candidates": "₹ 25/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "For Minimum Age": "18 – 21 Years (Post Wise)",
-      "For Maximum Age": "40 Years",
-      "Age Rule": "Age Relaxation Extra As Per Rules Of UPSSSC Bharti 2026"
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "General",
-        "total": "177",
-        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + High School (10th) or equivalent from a recognized board + 3-Year Diploma in Electrical Engineering from UP Board of Technical Education or an equivalent AICTE-approved qualification. For More Details Read Official Notification."
-      },
-      {
-        "post_name": "EWS",
-        "total": "33",
-        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + High School (10th) or equivalent from a recognized board + 3-Year Diploma in Electrical Engineering from UP Board of Technical Education or an equivalent AICTE-approved qualification. For More Details Read Official Notification."
-      },
-      {
-        "post_name": "OBC",
-        "total": "85",
-        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + High School (10th) or equivalent from a recognized board + 3-Year Diploma in Electrical Engineering from UP Board of Technical Education or an equivalent AICTE-approved qualification. For More Details Read Official Notification."
-      },
-      {
-        "post_name": "SC",
-        "total": "78",
-        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + High School (10th) or equivalent from a recognized board + 3-Year Diploma in Electrical Engineering from UP Board of Technical Education or an equivalent AICTE-approved qualification. For More Details Read Official Notification."
-      },
-      {
-        "post_name": "ST",
-        "total": "07",
-        "eligibility": "Candidates must have UPSSSC PET 2025 Qualified + High School (10th) or equivalent from a recognized board + 3-Year Diploma in Electrical Engineering from UP Board of Technical Education or an equivalent AICTE-approved qualification. For More Details Read Official Notification."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "UP PET 2025 Shortlisting Mains Examination Document Verification Final Merit List",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://upsssc.gov.in/AllNotifications.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/ViewPdf-3.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of UPSSSC",
-          "text": "Click Here",
-          "url": "https://upsssc.gov.in//default.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "UPSSSC Official Website",
-          "text": "Click Here",
-          "url": "http://upsssc.gov.in/Default.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
-        "text": "Click Here",
-        "url": "http://upsssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of UPSSSC",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in//default.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/AllNotifications.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/ViewPdf-3.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "UPSSSC Official Website",
-        "text": "Click Here",
-        "url": "http://upsssc.gov.in/Default.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
-    "id": "haryana-htet-online-form-2026",
-    "slug": "haryana-htet-online-form-2026",
-    "source_url": "https://sarkariresult.com.cm/haryana-htet-online-form-2026/",
-    "category_id": "latest_jobs",
-    "title": "Haryana HTET Online Form 2026",
-    "short_title": "Haryana HTET Online Form 2026",
-    "organization": "Haryana HTET",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Board of School Education (BSEH),has released aNotificationon itsofficial websitefor the recruitment ofPRT, TGT, PGT Posts.The exam will be conducted on26 – 27 December 2026. TheHTET application processstarted on18 November 2026, and the candidates can apply until27 November 2026. Candidates must check the complete details forHaryana HTET Online Form 2026.Link are given below.",
-    "total_vacancies": "NA",
-    "important_dates": {
-      "Online Apply Start Date": "18 November 2026",
-      "Online Apply Last Date": "27 November 2026",
-      "Fee Payment Last Date": "27 November 2026",
-      "Correction Form": "28 – 29 November 2026",
-      "Exam Date": "26 – 27 December 2026",
-      "Admit Card": "Notify Soon",
-      "Answer Key": "Notify Soon",
-      "Result": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, OBC, EWS": "Rs. 2600/",
-      "Other State (Including SC & PH)": "Rs. 2600/",
-      "SC, PH Candidates of Haryana": "Rs. 1400/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {},
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Level 1 (Primary Teacher)",
-        "total": "NA",
-        "eligibility": "10+2 Intermediate with 50% Marks and Passed / Appearing 2 Year Diploma in Elementary Education / Special Education / B.E.Ed OR 10+2 Intermediate with 45% Marks and Passed / Appearing 2 Year Diploma in Elementary Education / Special Education / B.E.Ed OR Bachelor Degree in Any Stream and Passed / Appearing 2 Year Diploma in Elementary Education / Special Education / B.E.Ed"
-      },
-      {
-        "post_name": "Level 2 (TGT Teacher)",
-        "total": "NA",
-        "eligibility": "Bachelor Degree in Any Stream with 50% Marks and 2 Year Diploma in Elementary Education OR Bachelor Degree with 50% Marks and B.Ed / Special B.Ed Degree OR 10+2 with 50% Marks and 4 Year BA B.Ed / B.Com B.Ed Degree. For More Details Read Full Notification."
-      },
-      {
-        "post_name": "Level 3 (PGT Lecturer)",
-        "total": "NA",
-        "eligibility": "Master Degree in Concerned Subject with 50% Marks and B.Ed Degree. For Subject Wise Eligibility Details Read the Notification."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Exam Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online",
-          "text": "Click Here",
-          "url": "https://htet2026.org/",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Official Notification",
-          "text": "Download PDF",
-          "url": "https://htet2026.org/htet2023/Information_Bulletin%20HTET-2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of Haryana HTET BSEH",
-          "text": "Click Here",
-          "url": "https://rrb.indianrailways.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "HTET Official Website",
-          "text": "Click Here",
-          "url": "https://bseh.org.in/home",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Board of School Education (BSEH),",
-        "text": "Click Here",
-        "url": "https://bseh.org.in/home",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of Haryana HTET BSEH",
-        "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online",
-        "text": "Click Here",
-        "url": "https://htet2026.org/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Official Notification",
-        "text": "Download PDF",
-        "url": "https://htet2026.org/htet2023/Information_Bulletin%20HTET-2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "HTET Official Website",
-        "text": "Click Here",
-        "url": "https://bseh.org.in/home",
-        "is_pdf": false,
-        "is_official_portal": true
       }
     ],
     "status": "Application Open"
@@ -1894,183 +2200,6 @@
     "status": "Application Open"
   },
   {
-    "id": "aees-teaching-various-post-2026",
-    "slug": "aees-teaching-various-post-2026",
-    "source_url": "https://sarkariresult.com.cm/aees-teaching-various-post-2026/",
-    "category_id": "latest_jobs",
-    "title": "AEES Teaching Various Post Recruitment 2026",
-    "short_title": "AEES Teaching Various Post Online Form 2026",
-    "organization": "AEES Teaching Various Post",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Atomic Energy Education Society (AEES)has releaseda notificationon itsofficial websitefor the Recruitment ofExamination of Teaching & Non-Teaching Various Posts.This recruitment is for254positions.TheAEES application formhas started on02 November 2026, and candidates can apply until22 November 2026. Candidates must check the complete details forAEES Teaching Various Post Recruitment 2026Provided below.(Advt. No. 01/2026)",
-    "total_vacancies": "254 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "02 November 2026",
-      "Online Apply Last Date": "22 November 2026",
-      "Last Date For Fee Payment": "22 November 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General/ OBC/ EWS": "₹ 1000/",
-      "SC, ST, PH, Women": "₹ 250/"
-    },
-    "age_limit": {
-      "Minimum Age": "18 – 35 Years",
-      "Maximum Age": "50 Years (Principal)",
-      "Age Rule": "AEES provides age relaxation for the Teaching & Non-Teaching Various Post position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Principal (Group A)",
-        "total": "04",
-        "eligibility": "Candidates must have a Master’s Degree with at least 50% marks & B.Ed. with (50% Marks) from recognized Institution/University. Working as Principal (Level 12) & 03 Years as Vice Principal (Level 10) Combined service of 12 years as PGT (Entry Level 8 as per 7th CPC) and Vice Principal (Entry Level 10 as per 7th CPC) Computer Knowledge"
-      },
-      {
-        "post_name": "Post Graduate Teacher (PGT)",
-        "total": "27",
-        "eligibility": "Candidates must have a Master’s Degree in Related Subject with (50% Marks) and B.Ed. with (50% Marks). MCA Computer Science :- M.Sc. / M.E. / M.Tech in (Computer Science / IT) with (50% Marks) and B.Ed. with (50% Marks)."
-      },
-      {
-        "post_name": "Librarian",
-        "total": "13",
-        "eligibility": "Candidates must have a Bachelor’s Degree in Library Science / Library & Information Science with (50% Marks) Computer Knowledge."
-      },
-      {
-        "post_name": "Primary Teacher (Music)",
-        "total": "10",
-        "eligibility": "Candidates must have a passed class 12th with (50% Marks) and Degree in Music / Performing Arts"
-      },
-      {
-        "post_name": "Vice Principal (Group A)",
-        "total": "01",
-        "eligibility": "Candidates must have a Master’s Degree with (50% Marks) and B.Ed. with (50% Marks) with Working as Vice Principal (Level 10) 06 Years as PGT / Lecturer (Level 8) Computer Knowledge."
-      },
-      {
-        "post_name": "Trained Graduate Teacher (TGT)",
-        "total": "102",
-        "eligibility": "Candidates must have a Graduation in Related Subject with (50% Marks) and B.Ed. with (50% Marks) and CTET (Paper-II) Passed. & B.P.Ed. / B.P.E.S. with (50% Marks). Graduation in Drawing and Painting/ Sculpture /Graphic Art / Fine Arts with (50% Marks) and B.Ed. with (50% Marks). Computer Science :- BCA OR B.Sc. / B.E. / B.Tech in (Computer Science / IT) with (50% Marks) and B.Ed. with (50% Marks)."
-      },
-      {
-        "post_name": "Primary Teacher (PRT)",
-        "total": "89",
-        "eligibility": "Candidates must have a 12th Passed with (50% Marks) and D.El.Ed. / B.El.Ed. with CTET (Paper-I) Passed."
-      },
-      {
-        "post_name": "Balvatika Teacher",
-        "total": "08",
-        "eligibility": "Candidates must have a 12th Passed with (50% Marks) and 02 Years Diploma in Nursery / Pre-School / Early Childhood Education (D.E.C.Ed.) OR B.Ed. (Nursery)."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Examination Skill Test / Skill Test (Post Wise) Medical Examination Document Verification",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://aees.onlineregistrationforms.com/#/home",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://www.aees.gov.in/DOCUMENTS/rv/2.(%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80%20%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%A6)%20AEES_Recruitment_Notice_01_2026_29.10.2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://www.aees.gov.in/DOCUMENTS/rv/1.%20AEES_Recruitment_Notice_01_2026_29.10.2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of AEES",
-          "text": "Click Here",
-          "url": "https://www.aees.gov.in/recruitment.html",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "AEES Official Website",
-          "text": "Click Here",
-          "url": "https://www.aees.gov.in/recruitment.html",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Atomic Energy Education Society (AEES)",
-        "text": "Click Here",
-        "url": "https://www.aees.gov.in/recruitment.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of AEES",
-        "text": "Click Here",
-        "url": "https://www.aees.gov.in/recruitment.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://aees.onlineregistrationforms.com/#/home",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://www.aees.gov.in/DOCUMENTS/rv/2.(%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80%20%E0%A4%85%E0%A4%A8%E0%A5%81%E0%A4%B5%E0%A4%BE%E0%A4%A6)%20AEES_Recruitment_Notice_01_2026_29.10.2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://www.aees.gov.in/DOCUMENTS/rv/1.%20AEES_Recruitment_Notice_01_2026_29.10.2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "AEES Official Website",
-        "text": "Click Here",
-        "url": "https://www.aees.gov.in/recruitment.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
     "id": "sidbi-bank-grade-a-b-2026",
     "slug": "sidbi-bank-grade-a-b-2026",
     "source_url": "https://sarkariresult.com.cm/sidbi-bank-grade-a-b-2026/",
@@ -2497,214 +2626,6 @@
       }
     ],
     "status": "Application Open"
-  },
-  {
-    "id": "assam-rifles-technical-tradesman-2026",
-    "slug": "assam-rifles-technical-tradesman-2026",
-    "source_url": "https://sarkariresult.com.cm/assam-rifles-technical-tradesman-2026/",
-    "category_id": "latest_jobs",
-    "title": "Assam Rifles Technical / Tradesman Recruitment 2026",
-    "short_title": "Assam Rifles Technical / Tradesman Online Form 2026 - Last Date Today",
-    "organization": "Assam Rifles Technical / Tradesman",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Assam Rifles,has released anotificationon itsofficial websitefor the recruitment ofAssam Rifles Technical / Tradesman Posts. This recruitment is for354 positions.TheAssam Riflesapplication form has started on28 September 2026,and candidates can apply until28 October 2026.The minimum age is18 Years & the maximum age is 30 years as on 01 July 2026.Candidates must check the complete details for theAssam Rifles Technical / Tradesman Recruitment 2026provided below.",
-    "total_vacancies": "354 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "28 September 2026",
-      "Online Apply Last Date": "28 October 2026",
-      "Last Date For Fee Payment": "28 October 2026",
-      "Rally Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "All Candidates Candidates": "₹ 100/"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "30 Years",
-      "Age Rule": "Read Post Wise Age Limit & Relaxation On Assam Rifles Technical / Tradesman Official Website."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Warrant Officer (Cipher)",
-        "total": "124",
-        "eligibility": "Candidates must have passed Class 12th in Science with Physics, Mathematics, and English, along with a 2-year ITI course (NSQF Level 4 or above) in ICT, IT, Electronics Engineering, Computer Science, Computer Engineering, Electrical Engineering, or Instrumentation Technology."
-      },
-      {
-        "post_name": "Rifleman (Lineman Field)",
-        "total": "21",
-        "eligibility": "Candidates must have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Electronics Engineering, Electronics Mechanic, Electrical Engineering, Electrician Power Distribution, Electrician, Instrumentation Technology, Instrument Mechanic, Technician Power Electronic System, Technician Electronic System Design & Repair, Fibre to Home Technician, or OFC Technician."
-      },
-      {
-        "post_name": "Rifleman (Engineer Equipment Mechanic)",
-        "total": "10",
-        "eligibility": "Candidates msut have passed Class 10th with 2 years of technical training from ITI in Power Electric Systems Mechanic or Mechanic Diesel. Alternatively, candidates can have a 2 or 3-year Diploma in Engineering Equipment Mechanic from a recognized institution."
-      },
-      {
-        "post_name": "Rifleman (Electrician Motor Vehicle)",
-        "total": "22",
-        "eligibility": "Candidates msut have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Electrician, Electrical Engineering, Technical, Power Electronics, or Communication System from a recognized institution."
-      },
-      {
-        "post_name": "Rifleman (Metalsmith)",
-        "total": "19",
-        "eligibility": "Candidates must have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Metalsmith or Metallurgy from a recognized institution."
-      },
-      {
-        "post_name": "Rifleman Store Keeper Technical (EME)",
-        "total": "16",
-        "eligibility": "Candidates must have passed Class 10th from a recognized board or institution."
-      },
-      {
-        "post_name": "Rifleman (Welder)",
-        "total": "02",
-        "eligibility": "Candidates must have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a Diploma in Welder or Metallurgy from a recognized institution."
-      },
-      {
-        "post_name": "Warrant Officer (Operation Theatre Technician)",
-        "total": "01",
-        "eligibility": "Candidates must have passed Class 12th and hold a minimum 2-year Diploma in Operation Theatre Technician."
-      },
-      {
-        "post_name": "Rifleman (Mason)",
-        "total": "29",
-        "eligibility": "Candidates must have passed Class 10th, qualify the required Trade Test, and provide a self-certification/undertaking confirming at least 1 year of work experience in the relevant trade."
-      },
-      {
-        "post_name": "Rifleman (Electrical Fitter Signal)",
-        "total": "32",
-        "eligibility": "Candidates must have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Electrical Engineering, Electrician Power Distribution, Electrician, Instrumentation Technology, Instrument Mechanic, Technician Power Electronic System, or Technician Electronic System Design & Repair."
-      },
-      {
-        "post_name": "Rifleman (Armorer)",
-        "total": "29",
-        "eligibility": "Candidates must have passed Class 10th and hold an ITI certificate in the Welding trade from a recognized institution."
-      },
-      {
-        "post_name": "Rifleman (Recovery Vehicle Mechanic)",
-        "total": "13",
-        "eligibility": "Candidates must have passed Class 10th and hold a 2-year ITI certificate in Recovery Vehicle Mechanic, along with a valid Heavy Motor Vehicle (HMV)/Transport Vehicle Driving License. Alternatively, candidates with Class 10th pass and a valid HMV/Transport Vehicle Driving License are also eligible."
-      },
-      {
-        "post_name": "Havildar (Instrument Mechanic)",
-        "total": "06",
-        "eligibility": "Candidates must have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Instrument Mechanic, Instrument Technology, Electronic Mechanic, or Electronic Technology from a recognized institution."
-      },
-      {
-        "post_name": "Rifleman (Upholster)",
-        "total": "03",
-        "eligibility": "Candidates must have passed Class 10th with 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Upholstery/Upholster Trade from a recognized institution."
-      },
-      {
-        "post_name": "Rifleman (Vehicle Mechanic)",
-        "total": "23",
-        "eligibility": "Candidates must have passed Class 10th with a minimum 2 years of technical training from ITI. Alternatively, candidates can have a 2 or 3-year Diploma in Mechanic Motor Vehicle, Mechanic, Mechanic Diesel, Fitter, Mechanic Engineering Technology, or Automobile Engineering from a recognized institution."
-      },
-      {
-        "post_name": "Warrant Officer (Draughtsman)",
-        "total": "02",
-        "eligibility": "Candidates must have passed Class 10th and hold a 3-year Diploma in Architectural Assistantship from any recognized Polytechnic College or Institution."
-      },
-      {
-        "post_name": "Warrant Officer (Physiotherapist)",
-        "total": "02",
-        "eligibility": "Candidates must have passed Class 12th and hold a minimum 2-year Diploma in Physiotherapy. They must also have at least 1 year of work experience as a Physiotherapist in a recognized hospital or physiotherapy centre with a minimum capacity of 50 beds."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://www.assamrifles.gov.in/onlineapp/Default.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Assam-Rifles-Technical-Tradesman-Notification-2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of Assam Rifles",
-          "text": "Click Here",
-          "url": "https://www.assamrifles.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Assam Rifles Official Website",
-          "text": "Click Here",
-          "url": "https://www.assamrifles.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Assam Rifles,",
-        "text": "Click Here",
-        "url": "https://www.assamrifles.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of Assam Rifles",
-        "text": "Click Here",
-        "url": "https://www.assamrifles.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://www.assamrifles.gov.in/onlineapp/Default.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/Assam-Rifles-Technical-Tradesman-Notification-2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Assam Rifles Official Website",
-        "text": "Click Here",
-        "url": "https://www.assamrifles.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open",
-    "deadline": "2026-10-28",
-    "deadline_display": "28 October 2026"
   },
   {
     "id": "rrc-cr-apprentice-2026",
@@ -5091,51 +5012,87 @@
     "status": "Application Open"
   },
   {
-    "id": "exim-bank-mt-manager-2026",
-    "slug": "exim-bank-mt-manager-2026",
-    "source_url": "https://sarkariresult.com.cm/exim-bank-mt-manager-2026/",
+    "id": "upsc-13-2026-various-posts-2026",
+    "slug": "upsc-13-2026-various-posts-2026",
+    "source_url": "https://sarkariresult.com.cm/upsc-13-2026-various-posts-2026/",
     "category_id": "latest_jobs",
-    "title": "Exim Bank Management Trainee, Manager Recruitment 2026",
-    "short_title": "Exim Bank Management Trainee, Manager Online Form 2026",
-    "organization": "Exim Bank Management Trainee, Manager",
+    "title": "UPSC 13/2026 Various Posts Recruitment 2026",
+    "short_title": "UPSC 13/2026 Various Posts Online Form 2026",
+    "organization": "Union Public Service Commission (UPSC)",
     "post_date": "",
     "update_date": "",
-    "short_info": "Indian Exim Bankhas released aNotificationon itsofficial websitefor the recruitment ofManagement Trainee (MT) / Manager posts.This recruitment is for120 posts.Exim BankApplication Form will start on27 November 2026& the candidates can apply until11 December 2026. TheMinimum age required is 21 – 24 Years Post Wise & The Maximum Age Is 28 – 30 Years as on 01 November 2026.Candidates must check the complete details forExim Bank Management Trainee, Manager Recruitment 2026which has given below.(Advt.No: HRM/ MT/M/ 2026-27/ 05)",
-    "total_vacancies": "120 Posts",
+    "short_info": "Union Public Service Commission (UPSC),has releaseda Notificationfor the recruitment of13/2026 Dental Surgeon, Ayurveda Physician, Homeopathic Physician & Scientist B Postson itsofficial website.This recruitment is being conducted for13 vacancies.TheUPSCApplication Form has started on14 November 2026& the candidates can apply until04 December 2026.Candidates must check the complete details forUPSC 13/2026 Various Posts Recruitment 2026which are given below.(Advt No : 13/2026)",
+    "total_vacancies": "13 Posts",
     "important_dates": {
-      "Online Apply Start Date": "27 November 2026",
-      "Online Apply Last Date": "11 December 2026",
-      "Last Date For Fee Payment": "11 December 2026",
+      "Online Apply Start Date": "14 November 2026",
+      "Online Apply Last Date": "04 December 2026",
+      "Fee Payment Last Date": "04 December 2026",
       "Exam Date": "Notify Later",
       "Admit Card": "Before Exam",
       "Result Date": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "General/ OBC": "₹ 600/",
-      "SC/ ST/ PwBD/ EWS": "₹ 100/"
+      "General / OBC / EWS": "₹ 25/",
+      "SC / ST / All Female": "₹ 00/",
+      "PH": "₹ 00/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
     },
-    "age_limit": {},
+    "age_limit": {
+      "Minimum Age": "Post Wise",
+      "Maximum Age": "Post Wise Check Notification…Click Here",
+      "Age Rule": "UPSC provides age relaxation for the 13/2026 Various position as per their regulations."
+    },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "Management Trainee (MT)",
-        "total": "120 Posts",
-        "eligibility": "Candidates must have secured minimum 60% aggregate marks or equivalent CGPA in Graduation, which should be a full-time course of at least 3 years duration."
+        "post_name": "Dental Surgeon",
+        "total": "13 Posts",
+        "eligibility": "Candidates must possess a recognized Bachelor of Dental Surgery (BDS) degree or an eligible dental qualification under the Dentists Act, 1948. Candidates with foreign dental qualifications must meet the prescribed eligibility conditions, including passing the Screening Test Examination, wherever applicable. They must also be registered with any State Dental Council or Tribunal in India and complete the Compulsory Rotating Internship (CRI) before appointment."
+      },
+      {
+        "post_name": "Ayurveda Physician",
+        "total": "13 Posts",
+        "eligibility": "Candidates must possess a Degree in Ayurveda from a recognized university or institution approved under the Indian Medicine Central Council Act, 1970. They must also be enrolled in the Central or State Register for Indian Medicine."
+      },
+      {
+        "post_name": "Homeopathic Physician",
+        "total": "13 Posts",
+        "eligibility": "Degree in Homoeopathy of a Recognised University/Statutory State Board /Council or equivalent recognised under the Homoeopathic Central Council Act, 1973 (59 of 1973). Enrolment on the Central Register of Homoeopathy or State Register of Homoeopathy."
+      },
+      {
+        "post_name": "Scientist B",
+        "total": "13 Posts",
+        "eligibility": "Master’s Degree in Botany or Horticulture or Chemistry (Organic) from a recognised University or Institute. DESIRABLE QUALIFICATIONS : Doctorate in Botany or Horticulture or Chemistry (Organic) from a recognized University or Institute."
       }
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [],
     "how_to_apply": [],
-    "selection_procedure": "Written Exam Interview",
+    "selection_procedure": "Written Exam Interview Document Verification Medical Examination",
     "important_links": {
-      "apply_online": [],
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/login-actions/authenticate?client_id=account&tab_id=X1Xa5OxHdxo&client_data=eyJydSI6Imh0dHBzOi8vdXBzY29ubGluZS5uaWMuaW4vY2FuZGlkYXRlL3JlYWxtcy9jYW5kaWRhdGUtcG9ydGFsL2FjY291bnQvbG9naW4tcmVkaXJlY3QiLCJydCI6ImNvZGUiLCJzdCI6IjAvMTdiNzg1YzQtODUzNy0zMzI2LTIyZTUtNmRkNmRmNGE2MDk5In0",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
       "download_notification": [
         {
-          "label": "Download Official Notification",
+          "label": "Post Wise Check Notification…Click Here",
           "text": "Download PDF",
-          "url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf",
+          "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-11-2026-Engl-100926.pdf",
           "is_pdf": true,
-          "is_official_portal": false
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-13-2026-Engl-131126_0.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
         }
       ],
       "download_admit_card": [],
@@ -5144,11 +5101,18 @@
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "Exim Bank Official Website",
+          "label": "official website of UPSC",
           "text": "Click Here",
-          "url": "https://www.eximbankindia.in/",
+          "url": "https://www.upsc.gov.in/",
           "is_pdf": false,
-          "is_official_portal": false
+          "is_official_portal": true
+        },
+        {
+          "label": "UPSC Official Website",
+          "text": "Click Here",
+          "url": "https://upsc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
         }
       ],
       "other_links": []
@@ -5162,32 +5126,46 @@
         "is_official_portal": false
       },
       {
-        "label": "Indian Exim Bank",
+        "label": "Union Public Service Commission (UPSC),",
         "text": "Click Here",
-        "url": "https://www.eximbankindia.in/",
+        "url": "https://upsc.gov.in/",
         "is_pdf": false,
-        "is_official_portal": false
+        "is_official_portal": true
       },
       {
-        "label": "11 December 2026.",
-        "text": "Click Here",
-        "url": "https://www.eximbankindia.in/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Official Notification",
+        "label": "Post Wise Check Notification…Click Here",
         "text": "Download PDF",
-        "url": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf",
+        "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-11-2026-Engl-100926.pdf",
         "is_pdf": true,
-        "is_official_portal": false
+        "is_official_portal": true
       },
       {
-        "label": "Exim Bank Official Website",
+        "label": "official website of UPSC",
         "text": "Click Here",
-        "url": "https://www.eximbankindia.in/",
+        "url": "https://www.upsc.gov.in/",
         "is_pdf": false,
-        "is_official_portal": false
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/login-actions/authenticate?client_id=account&tab_id=X1Xa5OxHdxo&client_data=eyJydSI6Imh0dHBzOi8vdXBzY29ubGluZS5uaWMuaW4vY2FuZGlkYXRlL3JlYWxtcy9jYW5kaWRhdGUtcG9ydGFsL2FjY291bnQvbG9naW4tcmVkaXJlY3QiLCJydCI6ImNvZGUiLCJzdCI6IjAvMTdiNzg1YzQtODUzNy0zMzI2LTIyZTUtNmRkNmRmNGE2MDk5In0",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-13-2026-Engl-131126_0.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UPSC Official Website",
+        "text": "Click Here",
+        "url": "https://upsc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
       }
     ],
     "status": "Application Open"
@@ -21887,6 +21865,187 @@
     "status": "Syllabus Available"
   },
   {
+    "id": "isro-sdsc-shar-apprentice-2026",
+    "slug": "isro-sdsc-shar-apprentice-2026",
+    "source_url": "https://sarkariresult.com.cm/isro-sdsc-shar-apprentice-2026/",
+    "category_id": "latest_jobs",
+    "title": "ISRO SDSC SHAR Apprentice Recruitment 2026",
+    "short_title": "ISRO SDSC SHAR Apprentice Online Form 2026",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Indian Space Research Organization ISROhas releaseda notificationon itsofficial websitefor the Recruitment ofExamination of Apprentice Posts.This recruitment is for400positions.TheISRO application formwill start on06 November 2026, and candidates can apply until26 November 2026. Candidates must check the complete details forISRO SDSC SHAR Apprentice Recruitment 2026Provided below.(Advt. No. SDSC SHAR/SCF/P&GA-II/Apprentice/2026)",
+    "total_vacancies": "400 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "06 November 2026",
+      "Online Apply Last Date": "26 November 2026",
+      "Last Date For Fee Payment": "26 November 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "Rs. 00/",
+      "SC, ST, PH, Women": "Rs. 00/"
+    },
+    "age_limit": {
+      "Minimum Age": "N/A",
+      "Maximum Age": "N/A",
+      "Age Rule": "ISRO provides age relaxation for the Apprentice position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Engineering Graduate Apprentice",
+        "total": "50",
+        "eligibility": "Candidates must have a Bachelor’s Degree in Engineering or Technology (B.E. / B.Tech) with first class with a minimum of 60% marks or 6.32 CGPA from a recognized University / Institution."
+      },
+      {
+        "post_name": "Non-Engineering Graduate Apprentice",
+        "total": "60",
+        "eligibility": "Candidates must have a Bachelor’s Degree in Science (B.Sc. in Mathematics, Physics, Chemistry, Electronics, or Computer Science), Commerce (B.Com.), or Arts (B.A.) with first class with at least 60% marks or 6.32 CGPA from a recognized University / Institution."
+      },
+      {
+        "post_name": "Technician Apprentice (Diploma)",
+        "total": "35",
+        "eligibility": "Candidates must have a Diploma in the relevant engineering discipline with first class and a minimum of 60% marks or 6.32 CGPA from a recognized University / Institution"
+      },
+      {
+        "post_name": "Diploma (DCCP)",
+        "total": "60",
+        "eligibility": "Candidates must have a Diploma in Commercial & Computer Practice recognized by State/Central Government."
+      },
+      {
+        "post_name": "Trade Apprentice",
+        "total": "180",
+        "eligibility": "Candidates must have SSLC / SSC along with an ITI or National Trade Certificate (NTC) in the relevant trade from NCVT in Relevant Trade from a recognized Board / Institution."
+      },
+      {
+        "post_name": "Vocational Apprentice",
+        "total": "15",
+        "eligibility": "Candidates must hold a certificate in a vocational course involving a two-year study duration after the secondary school stage from a recognized Board / Institution."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Merit List Medical Examination Document Verification",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Online Registration",
+          "text": "Click Here",
+          "url": "https://nats.education.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Online Registration",
+          "text": "Click Here",
+          "url": "https://www.apprenticeship.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://web.umang.gov.in/landing/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://apps.shar.gov.in/sdscshar/apprentice/Apprenticeship2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of ISRO",
+          "text": "Click Here",
+          "url": "https://apps.shar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "ISRO Official Website",
+          "text": "Click Here",
+          "url": "https://apps.shar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Indian Space Research Organization ISRO",
+        "text": "Click Here",
+        "url": "https://apps.shar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of ISRO",
+        "text": "Click Here",
+        "url": "https://apps.shar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Registration",
+        "text": "Click Here",
+        "url": "https://nats.education.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Registration",
+        "text": "Click Here",
+        "url": "https://www.apprenticeship.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://web.umang.gov.in/landing/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://apps.shar.gov.in/sdscshar/apprentice/Apprenticeship2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "ISRO Official Website",
+        "text": "Click Here",
+        "url": "https://apps.shar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
     "id": "uppsc-ro-aro-oct26",
     "slug": "uppsc-ro-aro-oct26",
     "source_url": "https://sarkariresult.com.cm/uppsc-ro-aro-oct26/",
@@ -34721,165 +34880,6 @@
       }
     ],
     "status": "Admit Card Out"
-  },
-  {
-    "id": "upsc-13-2026-various-posts-2026",
-    "slug": "upsc-13-2026-various-posts-2026",
-    "source_url": "https://sarkariresult.com.cm/upsc-13-2026-various-posts-2026/",
-    "category_id": "latest_jobs",
-    "title": "UPSC 13/2026 Various Posts Recruitment 2026",
-    "short_title": "UPSC 13/2026 Various Posts Online Form 2026",
-    "organization": "Union Public Service Commission (UPSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Union Public Service Commission (UPSC),has releaseda Notificationfor the recruitment of13/2026 Dental Surgeon, Ayurveda Physician, Homeopathic Physician & Scientist B Postson itsofficial website.This recruitment is being conducted for13 vacancies.TheUPSCApplication Form has started on14 November 2026& the candidates can apply until04 December 2026.Candidates must check the complete details forUPSC 13/2026 Various Posts Recruitment 2026which are given below.(Advt No : 13/2026)",
-    "total_vacancies": "13 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "14 November 2026",
-      "Online Apply Last Date": "04 December 2026",
-      "Fee Payment Last Date": "04 December 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General / OBC / EWS": "₹ 25/",
-      "SC / ST / All Female": "₹ 00/",
-      "PH": "₹ 00/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "Post Wise",
-      "Maximum Age": "Post Wise Check Notification…Click Here",
-      "Age Rule": "UPSC provides age relaxation for the 13/2026 Various position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Dental Surgeon",
-        "total": "13 Posts",
-        "eligibility": "Candidates must possess a recognized Bachelor of Dental Surgery (BDS) degree or an eligible dental qualification under the Dentists Act, 1948. Candidates with foreign dental qualifications must meet the prescribed eligibility conditions, including passing the Screening Test Examination, wherever applicable. They must also be registered with any State Dental Council or Tribunal in India and complete the Compulsory Rotating Internship (CRI) before appointment."
-      },
-      {
-        "post_name": "Ayurveda Physician",
-        "total": "13 Posts",
-        "eligibility": "Candidates must possess a Degree in Ayurveda from a recognized university or institution approved under the Indian Medicine Central Council Act, 1970. They must also be enrolled in the Central or State Register for Indian Medicine."
-      },
-      {
-        "post_name": "Homeopathic Physician",
-        "total": "13 Posts",
-        "eligibility": "Degree in Homoeopathy of a Recognised University/Statutory State Board /Council or equivalent recognised under the Homoeopathic Central Council Act, 1973 (59 of 1973). Enrolment on the Central Register of Homoeopathy or State Register of Homoeopathy."
-      },
-      {
-        "post_name": "Scientist B",
-        "total": "13 Posts",
-        "eligibility": "Master’s Degree in Botany or Horticulture or Chemistry (Organic) from a recognised University or Institute. DESIRABLE QUALIFICATIONS : Doctorate in Botany or Horticulture or Chemistry (Organic) from a recognized University or Institute."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Exam Interview Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/login-actions/authenticate?client_id=account&tab_id=X1Xa5OxHdxo&client_data=eyJydSI6Imh0dHBzOi8vdXBzY29ubGluZS5uaWMuaW4vY2FuZGlkYXRlL3JlYWxtcy9jYW5kaWRhdGUtcG9ydGFsL2FjY291bnQvbG9naW4tcmVkaXJlY3QiLCJydCI6ImNvZGUiLCJzdCI6IjAvMTdiNzg1YzQtODUzNy0zMzI2LTIyZTUtNmRkNmRmNGE2MDk5In0",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Post Wise Check Notification…Click Here",
-          "text": "Download PDF",
-          "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-11-2026-Engl-100926.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-13-2026-Engl-131126_0.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of UPSC",
-          "text": "Click Here",
-          "url": "https://www.upsc.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "UPSC Official Website",
-          "text": "Click Here",
-          "url": "https://upsc.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Union Public Service Commission (UPSC),",
-        "text": "Click Here",
-        "url": "https://upsc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Post Wise Check Notification…Click Here",
-        "text": "Download PDF",
-        "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-11-2026-Engl-100926.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of UPSC",
-        "text": "Click Here",
-        "url": "https://www.upsc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/login-actions/authenticate?client_id=account&tab_id=X1Xa5OxHdxo&client_data=eyJydSI6Imh0dHBzOi8vdXBzY29ubGluZS5uaWMuaW4vY2FuZGlkYXRlL3JlYWxtcy9jYW5kaWRhdGUtcG9ydGFsL2FjY291bnQvbG9naW4tcmVkaXJlY3QiLCJydCI6ImNvZGUiLCJzdCI6IjAvMTdiNzg1YzQtODUzNy0zMzI2LTIyZTUtNmRkNmRmNGE2MDk5In0",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-13-2026-Engl-131126_0.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "UPSC Official Website",
-        "text": "Click Here",
-        "url": "https://upsc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open"
   },
   {
     "id": "ongc-apprentice-2026",
