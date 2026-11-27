@@ -29,6 +29,8 @@ window.SARKARI_SLUG_ORDER = {
   "admit_cards": [
     "ssc-chsl-sep-2026",
     "uppsc-scientific-officer-2023-admit-card",
+    "bihar-bssc-stenographer-recruitment-2025-chk",
+    "2026-ssc-cpo-si-sep26",
     "allahabad-high-court-ro-aro-ca-2026",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
@@ -45,12 +47,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-moharir-2022",
     "rrvunl-je-junior-assistant-2026",
     "gims-noida-staff-nurse-2026",
-    "bihar-bssc-stenographer-recruitment-2025-chk",
     "bhel-artisan-various-trade-post-2026",
     "rrb-ntpc-inter-level-2025",
     "2026-mp-police-constable-sep26",
-    "delhi-high-court-spa-pa-2026",
-    "bihar-board-class-10th-12th-2027"
+    "delhi-high-court-spa-pa-2026"
   ],
   "results": [
     "ibps-po-mt-xvi-2026",
