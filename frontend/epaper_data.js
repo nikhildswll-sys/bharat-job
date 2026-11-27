@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "AIIMS Recruitment 2026: 2 Vacancies, Apply Online",
+    "title": "RRB Station Master Exam Date 2026, Check Schedule For 1265 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 27 November 2026",
-    "content": "AIIMS Recruitment 2026: 2 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 27 November 2026",
+    "content": "RRB Station Master Exam Date 2026, Check Schedule For 1265 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4105407957427879849",
+      "id": "art-top-4223788668283562881",
       "category": "Jobs & Recruitment Desk",
-      "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
+      "title": "RRB NTPC Application Status 2026 Out at rrbapply.gov.in, Check CEN 06/2026 Accepted or Rejected",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC Application Status 2026 Out at rrbapply.gov.in, Check CEN 06/2026 Accepted or Rejected. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Source: Adda247",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6111710770758370769",
+      "id": "art-top-52731067222908101",
       "category": "Jobs & Recruitment Desk",
-      "title": "AMC Project Research Scientist Recruitment 2026 – Apply Online",
+      "title": "CSIR NCL MTS Exam Date 2026 For 24 Posts, Check Selection Process and Exam Pattern",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AMC Project Research Scientist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "CSIR NCL MTS Exam Date 2026 For 24 Posts, Check Selection Process and Exam Pattern. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7031635132400976615",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-218212130444838040",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TMC Recruitment 2026: 2 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TMC Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5235445019772186630",
+      "id": "art-top-6577663711100474919",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
+      "title": "JK Bank Exam Date 2026, Check Exam Schedule For PO and Clerk Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "JK Bank Exam Date 2026, Check Exam Schedule For PO and Clerk Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7809616445467253993",
+      "id": "art-top-5531491700677190333",
       "category": "Jobs & Recruitment Desk",
-      "title": "Exim Bank Recruitment 2026 - Apply Online for 120 Management Trainee & Manager Posts",
+      "title": "AP Police SI Notification 2026 Out For 378 Civil, AR & SPF Posts, Apply Online Starts On 27 Nov",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Exim Bank Recruitment 2026 - Apply Online for 120 Management Trainee & Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "AP Police SI Notification 2026 Out For 378 Civil, AR & SPF Posts, Apply Online Starts On 27 Nov. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Source: Adda247",
+        "Reported: 17 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2381185264026914799",
+      "id": "art-top-2337013802743051076",
       "category": "Jobs & Recruitment Desk",
-      "title": "MeitY Scientist B Recruitment 2026 Notification Out – Apply Online for 20 Posts",
+      "title": "RRB NTPC Graduate Application Status 2026 OUT at rrbapply.gov.in",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MeitY Scientist B Recruitment 2026 Notification Out – Apply Online for 20 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate Application Status 2026 OUT at rrbapply.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Shiksha.com",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2889299306078541283",
+      "id": "art-top-4018030571346659028",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BPSC AEDO Recruitment 2026 Notification Out For 935 सहायक शिक्षा विकास अधिकारी Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "BPSC AEDO Recruitment 2026 Notification Out For 935 सहायक शिक्षा विकास अधिकारी Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8668320161694479491",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Gujarat Police Vacancy 2026 Out For 13,152, Apply Online Starts For LRD & Other Posts at gprb.gujarat.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Gujarat Police Vacancy 2026 Out For 13,152, Apply Online Starts For LRD & Other Posts at gprb.gujarat.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2402146550103152373",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 Out: Check Exam Details Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5216313559295259191",
+      "id": "art-edt-7315988895487984507",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB SI admit card 2026 released: Hall ticket to be released today for November 29 exam at jkssb.nic.in,",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3924550294386473689",
+      "id": "art-edt-7738514444464797759",
       "category": "Admit Cards & Exam Desk",
       "title": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6337626734190317277",
+      "id": "art-edt-7025932264698241299",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details",
       "tag": "REPORTED",
@@ -381,35 +381,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-9066869784844289876",
+      "id": "art-edt-8654327866245114819",
       "category": "Admit Cards & Exam Desk",
-      "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines",
+      "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Business Standard",
+      "body": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
+        "Source: Business Standard",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-5400129778654391685",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JKSSB SI Admit Card 2026 out today for Nov 29 exam at jkssb.nic.in",
+      "tag": "REPORTED",
+      "sources": "FlipItMoney",
+      "body": "JKSSB SI Admit Card 2026 out today for Nov 29 exam at jkssb.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: FlipItMoney",
         "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-413919795055872929",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP PCS Exam City Slip 2026 released, admit card on December 1; check prelims schedule: Direct link",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UP PCS Exam City Slip 2026 released, admit card on December 1; check prelims schedule: Direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6921616457222118614",
+      "id": "art-eco-6825005697858753269",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Is India Inc to blame for low wages and unemployment?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hindu",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-3674005399089701742",
+      "id": "art-eco-7515276192382219405",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4845126702458192294",
+      "id": "art-eco-8380458585733163173",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -441,11 +441,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HSBC to cut hundreds of jobs in India as part of restructuring: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-4076689638688485034",
+      "id": "art-eco-8177899951532811210",
+      "category": "Economy & Industry Hiring",
+      "title": "Swiggy cuts 340 jobs at Instamart",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Swiggy cuts 340 jobs at Instamart. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-4940001071961381994",
+      "category": "Economy & Industry Hiring",
+      "title": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-111149165281583273",
       "category": "Economy & Industry Hiring",
       "title": "Dream Job Abroad, Tougher Reality: Why Indian Professionals Are Struggling To Get Hired",
       "tag": "REPORTED",
@@ -457,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3534959212709221025",
-      "category": "Economy & Industry Hiring",
-      "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "SAP's global job cuts likely to affect nearly 1,000 employees in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-243970082098367262",
-      "category": "Economy & Industry Hiring",
-      "title": "HSBC Reorganizes India Support Roles, Impacting Hundreds of Jobs",
-      "tag": "REPORTED",
-      "sources": "Bloomberg.com",
-      "body": "HSBC Reorganizes India Support Roles, Impacting Hundreds of Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Bloomberg.com",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3034207860606279313",
+      "id": "art-gov-1986313421387915183",
       "category": "Governance & Schemes Desk",
       "title": "CHANGING ASPIRATIONS: Vacancy numbers, wider career choices alter UPSC Interview shortlist",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-743014605355422372",
+      "id": "art-gov-2554096120520478243",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4555767370289156623",
+      "id": "art-gov-4643355892315507423",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2344376806848953400",
+      "id": "art-gov-7097370735880165876",
       "category": "Governance & Schemes Desk",
       "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
       "tag": "CONFIRMED",
@@ -529,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1124432951618415869",
+      "id": "art-gov-2702483780442229575",
+      "category": "Governance & Schemes Desk",
+      "title": "Central government holiday list 2027: Compulsory, optional and restricted holidays for Delhi and outside Delhi offices, with full dates and rules",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "Central government holiday list 2027: Compulsory, optional and restricted holidays for Delhi and outside Delhi offices, with full dates and rules. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-480254938369729597",
       "category": "Governance & Schemes Desk",
       "title": "JEE Main 2027 correction window opens today; check editable fields, steps to make changes",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Education Times",
         "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5318903015872719716",
-      "category": "Governance & Schemes Desk",
-      "title": "KPSC KAS Prelims Result 2026 Released: Candidate-wise marks published for first time, 4,697 qualify for Mains",
-      "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "KPSC KAS Prelims Result 2026 Released: Candidate-wise marks published for first time, 4,697 qualify for Mains. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Education Times",
-        "Update: 7 hours ago"
       ]
     }
   ]
