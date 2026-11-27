@@ -32,6 +32,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "cisf-constable-fire-dv-pet-pst-exam-date",
+    "dsssb-admit-card-download",
     "rssb-cet-12th-level-2026",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-mp-police-constable-sep26",
     "delhi-high-court-spa-pa-2026",
     "bihar-board-class-10th-12th-2027",
-    "uiicl-ao-2026",
-    "clat-2026"
+    "uiicl-ao-2026"
   ],
   "results": [
     "upsssc-junior-analyst-food-result-2025",
