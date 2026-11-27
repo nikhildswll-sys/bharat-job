@@ -1,5 +1,5 @@
 {
-  "timestamp": "27 Nov 2026 | 10:21 PM IST",
+  "timestamp": "27 Nov 2026 | 10:32 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -56,18 +56,18 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 101.74,
-      "change": "+0.27",
-      "percent": "+0.27%",
+      "rate": 101.73,
+      "change": "+0.26",
+      "percent": "+0.26%",
       "is_up": true
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 121.81,
+      "rate": 121.8,
       "change": "+0.66",
-      "percent": "+0.55%",
+      "percent": "+0.54%",
       "is_up": true
     },
     {
@@ -84,7 +84,7 @@
       "code": "CAD",
       "symbol": "C$",
       "rate": 65.27,
-      "change": "+0.39",
+      "change": "+0.40",
       "percent": "+0.61%",
       "is_up": true
     },
@@ -103,7 +103,7 @@
       "symbol": "S$",
       "rate": 72.08,
       "change": "+0.43",
-      "percent": "+0.59%",
+      "percent": "+0.60%",
       "is_up": true
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹124,720",
-      "raw_price": 124720.0,
-      "percent": "+2.56%",
+      "price": "₹124,830",
+      "raw_price": 124830.0,
+      "percent": "+2.63%",
       "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹114,240",
-      "raw_price": 114240.0,
-      "percent": "+2.56%",
+      "price": "₹114,340",
+      "raw_price": 114340.0,
+      "percent": "+2.63%",
       "is_up": true
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "+7.82%",
+      "percent": "+8.01%",
       "is_up": true
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$90.06 (₹8,374)",
-      "raw_price": 90.06,
-      "percent": "-0.64%",
+      "price": "$90.00 (₹8,368)",
+      "raw_price": 90.0,
+      "percent": "-0.71%",
       "is_up": false
     }
   ],
