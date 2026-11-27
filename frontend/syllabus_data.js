@@ -1,9 +1,9 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "27 November 2026, 11:41 IST",
+  "updated_at": "27 November 2026, 11:51 IST",
   "total": 11,
   "syllabus": [
     {
-      "title": "CTET September Exam City Details 2026 – Out",
+      "title": "CTET December Exam City Details 2026 – Out",
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/ctet-september-2026/",
       "slug": "ctet-september",

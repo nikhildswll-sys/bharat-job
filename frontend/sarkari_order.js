@@ -27,7 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-junior-engineer-2026"
   ],
   "admit_cards": [
-    "ssc-chsl-sep-2026",
+    "nta-ugc-net-december-2026-2",
     "uppsc-scientific-officer-2023-admit-card",
     "allahabad-high-court-ro-aro-ca-2026",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
@@ -35,6 +35,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "dsssb-admit-card-download",
     "rssb-cet-12th-level-2026",
+    "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
     "school-lecturer-special-june26",
     "uppsc-atp-november25",
