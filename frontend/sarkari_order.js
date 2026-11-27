@@ -8,6 +8,7 @@ window.SARKARI_SLUG_ORDER = {
     "uptet-2027-feb-exam",
     "upsssc-inter-12th-level-2026",
     "assam-rifles-technical-tradesman-2026",
+    "bpsc-agriculture-various-post-2026",
     "aees-teaching-various-post-2026",
     "bpsc-aedo-nov26",
     "uksssc-police-constable-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "asrb-icar-technical-assistant-2026",
-    "rssb-junior-engineer-2026",
-    "upsc-13-2026-various-posts-2026"
+    "rssb-junior-engineer-2026"
   ],
   "admit_cards": [
     "uppsc-scientific-officer-2023-admit-card",
