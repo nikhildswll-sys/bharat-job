@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1086023010453765945",
+      "id": "art-top-3776681626858180569",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3267551671132074257",
+      "id": "art-top-6975411173352074342",
       "category": "Jobs & Recruitment Desk",
       "title": "AMC Project Research Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6504791870655244554",
+      "id": "art-top-7348591045714097818",
       "category": "Jobs & Recruitment Desk",
       "title": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1179245254415471627",
+      "id": "art-top-373908628512609122",
       "category": "Jobs & Recruitment Desk",
       "title": "Exim Bank Recruitment 2026 - Apply Online for 120 Management Trainee & Manager Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-142675922499945920",
+      "id": "art-top-6007758869804032568",
       "category": "Jobs & Recruitment Desk",
       "title": "MeitY Scientist B Recruitment 2026 Notification Out – Apply Online for 20 Posts",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6331631456464737635",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIT Kurukshetra Internship Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIT Kurukshetra Internship Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6939734665323604089",
+      "id": "art-top-1326761643829408686",
       "category": "Jobs & Recruitment Desk",
       "title": "UPMRC Project Director Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,67 +324,92 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4407620612373530770",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Kerala Judicial Service Exam 2026 Notification Out: 21 Civil Judge Posts",
-      "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Kerala Judicial Service Exam 2026 Notification Out: 21 Civil Judge Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: StudyIQ",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2289789901388343038",
-      "category": "Admit Cards & Exam Desk",
-      "title": "J&K Judiciary Recruitment 2026: District Judge Application Deadline Extended to 28 November, 16 Vacancies",
-      "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "J&K Judiciary Recruitment 2026: District Judge Application Deadline Extended to 28 November, 16 Vacancies. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: StudyIQ",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7747763884724895279",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS Prelims City Intimation 2026 (27 Nov), Check Exam District and Slip Link",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPPSC PCS Prelims City Intimation 2026 (27 Nov), Check Exam District and Slip Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7366241992522231872",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP ADPO 2027 Exam Date Announced: MPPSC Tentative Calendar, 18 April Exam Date and Preparation Strategy",
-      "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "MP ADPO 2027 Exam Date Announced: MPPSC Tentative Calendar, 18 April Exam Date and Preparation Strategy. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: StudyIQ",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3527708289244984102",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MyGov Researcher Recruitment 2026: 4 Posts, Apply Online",
-      "tag": "REPORTED",
+      "id": "art-top-8363503075015928149",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "MyGov Researcher Recruitment 2026: 4 Posts, Apply Online. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Published: Yesterday"
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-eco-6777501817216598399",
+      "id": "art-edt-3883773467512064687",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Rajasthan CET 12th Level Admit Card 2026 Out: Check Exam Details Here",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Rajasthan CET 12th Level Admit Card 2026 Out: Check Exam Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5592050879610876259",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JKSSB SI admit card 2026 released: Hall ticket to be released today for November 29 exam at jkssb.nic.in,",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "JKSSB SI admit card 2026 released: Hall ticket to be released today for November 29 exam at jkssb.nic.in,. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4323639417921758343",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how to download",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6532966162640182268",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7941838004104083303",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-2668104170750155536",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CISF Admit Card 2026 released for ASI, Constable Fire, Tradesmen and Driver examinations; download here",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CISF Admit Card 2026 released for ASI, Constable Fire, Tradesmen and Driver examinations; download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9165488529866989615",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -409,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3411123592113887190",
-      "category": "Economy & Industry Hiring",
-      "title": "Dream Job Abroad, Tougher Reality: Why Indian Professionals Are Struggling To Get Hired",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Dream Job Abroad, Tougher Reality: Why Indian Professionals Are Struggling To Get Hired. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-7637627513493509019",
+      "id": "art-eco-2282145153355854212",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6648926951760558545",
+      "id": "art-eco-2748423567081626905",
+      "category": "Economy & Industry Hiring",
+      "title": "Dream Job Abroad, Tougher Reality: Why Indian Professionals Are Struggling To Get Hired",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Dream Job Abroad, Tougher Reality: Why Indian Professionals Are Struggling To Get Hired. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-4715380018410329147",
       "category": "Economy & Industry Hiring",
       "title": "HSBC Reorganizes India Support Roles, Impacting Hundreds of Jobs",
       "tag": "REPORTED",
@@ -445,31 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2986350846622943413",
+      "id": "art-eco-227642920864367408",
       "category": "Economy & Industry Hiring",
-      "title": "Europe's biggest technology company SAP is planning to cut 10,000 jobs, as it prepares for ...",
+      "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Europe's biggest technology company SAP is planning to cut 10,000 jobs, as it prepares for .... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "SAP's global job cuts likely to affect nearly 1,000 employees in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 10 hours ago"
+        "Source: Business Standard",
+        "Timeline: 22 minutes ago"
       ]
     },
     {
-      "id": "art-eco-4354126002752907473",
+      "id": "art-eco-4969013820270478075",
       "category": "Economy & Industry Hiring",
-      "title": "AI Job Cuts Come to SAP, 10,000 Roles to be Restructured: Report",
+      "title": "CII focusing on Centers of Excellence to upskill India, boost manufacturing employment",
       "tag": "REPORTED",
-      "sources": "Analytics India Magazine",
-      "body": "AI Job Cuts Come to SAP, 10,000 Roles to be Restructured: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Devdiscourse",
+      "body": "CII focusing on Centers of Excellence to upskill India, boost manufacturing employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Analytics India Magazine",
-        "Timeline: 6 hours ago"
+        "Source: Devdiscourse",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-6237430248682852571",
+      "id": "art-gov-6483932498513541494",
       "category": "Governance & Schemes Desk",
       "title": "CHANGING ASPIRATIONS: Vacancy numbers, wider career choices alter UPSC Interview shortlist",
       "tag": "CONFIRMED",
@@ -481,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4735391282740249537",
+      "id": "art-gov-4389983169103947745",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1530115817525157018",
+      "id": "art-gov-4301204176793112665",
       "category": "Governance & Schemes Desk",
       "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
       "tag": "CONFIRMED",
@@ -501,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Hindusthan Samachar English",
-        "Update: 22 hours ago"
+        "Update: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-8126117220571176823",
+      "id": "art-gov-905560733980967590",
       "category": "Governance & Schemes Desk",
       "title": "Odisha Govt Jobs: CM proposes single recruitment test for similar posts across departments",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4036351523176170426",
+      "id": "art-gov-4928422947122670399",
       "category": "Governance & Schemes Desk",
       "title": "CM Mohan Majhi Proposes Common Recruitment Test for Similar Government Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3961773296723686339",
+      "id": "art-gov-8311568373113966877",
       "category": "Governance & Schemes Desk",
       "title": "THSTI Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
