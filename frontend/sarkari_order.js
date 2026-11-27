@@ -1,13 +1,13 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "exim-bank-mt-manager-2026",
     "haryana-htet-online-form-2026",
     "upsssc-junior-engineer-je-electrical-2026",
     "upessc-up-tgt-2026",
     "uptet-2027-feb-exam",
     "upsssc-inter-12th-level-2026",
     "assam-rifles-technical-tradesman-2026",
-    "exim-bank-mt-manager-2026",
     "aees-teaching-various-post-2026",
     "bpsc-aedo-nov26",
     "uksssc-police-constable-2026",
@@ -27,6 +27,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-13-2026-various-posts-2026"
   ],
   "admit_cards": [
+    "cisf-constable-driver-trade-test-dv-admit-card-2025",
+    "cisf-constable-fire-dv-pet-pst-exam-date",
     "rssb-cet-12th-level-2026",
     "uppsc-scientific-officer-2023-admit-card",
     "ssc-chsl-sep-2026",
@@ -49,9 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "uiicl-ao-2026",
     "clat-2026",
     "sbi-po-2026",
-    "mp-high-court-stenographer-assistant-2026",
-    "nta-swayam-2026-2",
-    "nta-csir-ugc-net-december-2026"
+    "mp-high-court-stenographer-assistant-2026"
   ],
   "results": [
     "upsssc-junior-analyst-food-result-2025",

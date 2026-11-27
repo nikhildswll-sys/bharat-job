@@ -4,11 +4,11 @@
   "source_url": "https://sarkariresult.com.cm/exim-bank-mt-manager-2026/",
   "category_id": "latest_jobs",
   "title": "Exim Bank Management Trainee, Manager Recruitment 2026",
-  "short_title": "Exim Bank Management Trainee, Manager Online Form 2026",
+  "short_title": "Exim Bank Management Trainee, Manager Online Form 2026 - Start",
   "organization": "Exim Bank Management Trainee, Manager",
   "post_date": "",
   "update_date": "",
-  "short_info": "Indian Exim Bankhas released aNotificationon itsofficial websitefor the recruitment ofManagement Trainee (MT) / Manager posts.This recruitment is for120 posts.Exim BankApplication Form will start on27 November 2026& the candidates can apply until11 December 2026. TheMinimum age required is 21 – 24 Years Post Wise & The Maximum Age Is 28 – 30 Years as on 01 November 2026.Candidates must check the complete details forExim Bank Management Trainee, Manager Recruitment 2026which has given below.(Advt.No: HRM/ MT/M/ 2026-27/ 05)",
+  "short_info": "Indian Exim Bankhas released aNotificationon itsofficial websitefor the recruitment ofManagement Trainee (MT) / Manager posts.This recruitment is for120 posts.Exim BankApplication Form has started on27 November 2026& the candidates can apply until11 December 2026. TheMinimum age required is 21 – 24 Years Post Wise & The Maximum Age Is 28 – 30 Years as on 01 November 2026.Candidates must check the complete details forExim Bank Management Trainee, Manager Recruitment 2026which has given below.(Advt.No: HRM/ MT/M/ 2026-27/ 05)",
   "total_vacancies": "120 Posts",
   "important_dates": {
     "Online Apply Start Date": "27 November 2026",
@@ -36,7 +36,15 @@
   "how_to_apply": [],
   "selection_procedure": "Written Exam Interview",
   "important_links": {
-    "apply_online": [],
+    "apply_online": [
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/iebmtmnov26/",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
     "download_notification": [
       {
         "label": "Download Official Notification",
@@ -80,6 +88,13 @@
       "label": "11 December 2026.",
       "text": "Click Here",
       "url": "https://www.eximbankindia.in/",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Apply Online Link",
+      "text": "Click Here",
+      "url": "https://ibpsreg.ibps.in/iebmtmnov26/",
       "is_pdf": false,
       "is_official_portal": false
     },
