@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 9
+        "count": 8
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -688,23 +688,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS",
         "notification_url": "https://www.igims.org/resources/uploads/TenderManagement/179421839322.pdf",
         "apply_url": "https://www.igims.org/resources/uploads/TenderManagement/179421839322.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-bihar-vidhan-sabha-09-11-2609-11-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "09/11/2609/11/2026",
-        "title": "Bihar Vidhan Sabha",
-        "post_name": "Bihar Vidhan Sabha Vacancy 2026 - 54 Assistant Section Officer, Assistant Caretaker PostsBihar Vidhan Sabha Vacancy 2026",
-        "vacancies": "Assistant Section Officer, Assistant Caretaker – 54 Posts",
-        "qualification": "54 Posts",
-        "last_date": "Graduate",
-        "notification_url": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No.-01-2024%20(ASO%20and%20ACT).pdf",
-        "apply_url": "https://vidhansabha.bihar.gov.in",
         "status": "Application Open"
     },
     {
