@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "BSSC Steno Admit Card 2026 OUT: बिहार स्टेनोग्राफर एडमिट कार्ड जारी, ये रहा Direct Link",
+    "title": "RRB Station Master Exam Date 2026, Check Schedule For 1265 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 27 November 2026",
-    "content": "BSSC Steno Admit Card 2026 OUT: बिहार स्टेनोग्राफर एडमिट कार्ड जारी, ये रहा Direct Link. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 27 November 2026",
+    "content": "RRB Station Master Exam Date 2026, Check Schedule For 1265 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9191747419478229959",
+      "id": "art-top-5651156226261267188",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online",
+      "title": "BSSC Steno Admit Card 2026 OUT: बिहार स्टेनोग्राफर एडमिट कार्ड जारी, ये रहा Direct Link",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "BSSC Steno Admit Card 2026 OUT: बिहार स्टेनोग्राफर एडमिट कार्ड जारी, ये रहा Direct Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Jagran Josh",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-56550634318452920",
+      "id": "art-top-6017541779276082631",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5002160829169133214",
+      "id": "art-top-3963709406604361180",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2880582501883027874",
+      "id": "art-top-5153835005133525940",
       "category": "Jobs & Recruitment Desk",
       "title": "AMC Project Research Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4972559377467249803",
+      "id": "art-top-4335027947111559028",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4435888762084167110",
+      "id": "art-top-7058692843369656370",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2138048539113556125",
+      "id": "art-top-4767314429816572760",
       "category": "Jobs & Recruitment Desk",
       "title": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2875730395932907024",
+      "id": "art-edt-5260555853401334017",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 Out: Check Exam Details Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6052264719639027165",
+      "id": "art-edt-6492164039751473787",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB SI admit card 2026 released: Hall ticket to be released today for November 29 exam at jkssb.nic.in,",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-887593622443130378",
+      "id": "art-edt-6040792147054838156",
       "category": "Admit Cards & Exam Desk",
       "title": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-256536384518753263",
+      "id": "art-edt-3748504710814576981",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-9163369910035774500",
+      "id": "art-edt-8012810729913570650",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3628743097963282043",
+      "id": "art-edt-3110524853606912047",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB SI Admit Card 2026 out today for Nov 29 exam at jkssb.nic.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5604099140876660300",
+      "id": "art-eco-8583878914533934898",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1127597791540066426",
+      "id": "art-eco-218007503328965266",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HSBC to cut hundreds of jobs in India as part of restructuring: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-7924841768545110520",
+      "id": "art-eco-119210918478604015",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7194157234336223294",
+      "id": "art-eco-5350706008656410430",
       "category": "Economy & Industry Hiring",
       "title": "Swiggy cuts 340 jobs at Instamart",
       "tag": "REPORTED",
@@ -457,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6542557652178303488",
+      "id": "art-eco-3422777175052820855",
+      "category": "Economy & Industry Hiring",
+      "title": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1376999289123063486",
       "category": "Economy & Industry Hiring",
       "title": "Dream Job Abroad, Tougher Reality: Why Indian Professionals Are Struggling To Get Hired",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6217277248871549038",
-      "category": "Economy & Industry Hiring",
-      "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "SAP's global job cuts likely to affect nearly 1,000 employees in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4388352636381861255",
+      "id": "art-gov-5252502733018435193",
       "category": "Governance & Schemes Desk",
       "title": "CHANGING ASPIRATIONS: Vacancy numbers, wider career choices alter UPSC Interview shortlist",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-112528326241013074",
-      "category": "Governance & Schemes Desk",
-      "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
-      "tag": "CONFIRMED",
-      "sources": "Hindusthan Samachar English",
-      "body": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Hindusthan Samachar English",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1654835851021377465",
+      "id": "art-gov-3787764619810407198",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -517,39 +505,51 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3312364621468089991",
+      "id": "art-gov-5665481160813936722",
       "category": "Governance & Schemes Desk",
-      "title": "Odisha Govt Jobs: CM proposes single recruitment test for similar posts across departments",
+      "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
       "tag": "CONFIRMED",
-      "sources": "EdexLive",
-      "body": "Odisha Govt Jobs: CM proposes single recruitment test for similar posts across departments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: EdexLive",
+        "Source: The Times of India",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2590621774886159179",
+      "category": "Governance & Schemes Desk",
+      "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
+      "tag": "CONFIRMED",
+      "sources": "Hindusthan Samachar English",
+      "body": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hindusthan Samachar English",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2716991466525622446",
+      "id": "art-gov-1451927195264993679",
       "category": "Governance & Schemes Desk",
-      "title": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar",
+      "title": "Central government holiday list 2027: Compulsory, optional and restricted holidays for Delhi and outside Delhi offices, with full dates and rules",
       "tag": "CONFIRMED",
-      "sources": "Pragativadi",
-      "body": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Education Times",
+      "body": "Central government holiday list 2027: Compulsory, optional and restricted holidays for Delhi and outside Delhi offices, with full dates and rules. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Pragativadi",
-        "Update: 2 hours ago"
+        "Source: Education Times",
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-5074252531344008996",
+      "id": "art-gov-595959941717733933",
       "category": "Governance & Schemes Desk",
-      "title": "Government Jobs Notification Released: Check Vacancies and Eligibility",
+      "title": "JEE Main 2027 correction window opens today; check editable fields, steps to make changes",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "Government Jobs Notification Released: Check Vacancies and Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Education Times",
+      "body": "JEE Main 2027 correction window opens today; check editable fields, steps to make changes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: 4 hours ago"
+        "Source: Education Times",
+        "Update: 11 hours ago"
       ]
     }
   ]
