@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "28 Nov 2026 | 03:32 AM IST",
+    "timestamp": "28 Nov 2026 | 03:42 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -89,8 +89,8 @@ window.ROZGAR_MARKET = {
             "code": "CAD",
             "symbol": "C$",
             "rate": 65.25,
-            "change": "+0.37",
-            "percent": "+0.57%",
+            "change": "+0.38",
+            "percent": "+0.58%",
             "is_up": true
         },
         {
