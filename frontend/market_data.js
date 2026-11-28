@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "28 Nov 2026 | 09:32 AM IST",
+    "timestamp": "28 Nov 2026 | 09:41 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,8 +13,8 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "83,339.26",
-            "change": "-989.33",
+            "price": "83,339.30",
+            "change": "-989.30",
             "percent": "-1.17%",
             "is_up": false
         },
@@ -35,7 +35,7 @@ window.ROZGAR_MARKET = {
         {
             "name": "NIFTY IT",
             "price": "32,758.10",
-            "change": "-628.85",
+            "change": "-628.80",
             "percent": "-1.88%",
             "is_up": false
         },

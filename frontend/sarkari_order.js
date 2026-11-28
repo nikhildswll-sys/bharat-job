@@ -2,7 +2,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "exim-bank-mt-manager-2026",
-    "haryana-htet-online-form-2026",
     "upsssc-junior-engineer-je-electrical-2026",
     "upessc-up-tgt-2026",
     "uptet-2027-feb-exam",
@@ -13,8 +12,8 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-aedo-nov26",
     "uksssc-police-constable-2026",
     "ecil-graduates-diploma-apprentices-2026",
-    "upsc-cds-i-2027",
     "coconut-development-various-post-2026",
+    "upsc-cds-i-2027",
     "upsc-nda-na-i-2027",
     "sidbi-bank-grade-a-b-2026",
     "uppsc-civil-judge-pcs-j-2026",
@@ -24,7 +23,8 @@ window.SARKARI_SLUG_ORDER = {
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "asrb-icar-technical-assistant-2026",
-    "rssb-junior-engineer-2026"
+    "rssb-junior-engineer-2026",
+    "upsc-13-2026-various-posts-2026"
   ],
   "admit_cards": [
     "ssc-chsl-sep-2026",
