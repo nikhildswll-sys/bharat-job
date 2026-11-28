@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3212635566471937378",
+      "id": "art-top-7832352397603484628",
       "category": "Jobs & Recruitment Desk",
       "title": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4328997510495845221",
+      "id": "art-top-4186442922882064158",
       "category": "Jobs & Recruitment Desk",
       "title": "LIC Assistant Notification 2026, Latest Updates About Vacancy and Application Process",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4299238225792310443",
+      "id": "art-top-1408261423884972599",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3931404562088950521",
+      "id": "art-top-295952155936256926",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1415414912171661829",
+      "id": "art-top-1712904992651049151",
       "category": "Jobs & Recruitment Desk",
       "title": "Innovsource Phlebotomist Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8120276219548527982",
+      "id": "art-top-3369897215568425988",
       "category": "Jobs & Recruitment Desk",
       "title": "NIAMT Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7605236424833361682",
+      "id": "art-top-233088923170842307",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
       "tag": "CONFIRMED",
@@ -337,7 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3904277701614922720",
+      "id": "art-edt-3514306756507725919",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5082473234673642646",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Sainik School admit card 2026 out at upsainikschool.org; entrance exam on December 20",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "UP Sainik School admit card 2026 out at upsainikschool.org; entrance exam on December 20. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-5461778626506730191",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4348400732960872674",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Sainik School admit card 2026 released at upsainikschool.org: Direct link to download hall tickets her",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "UP Sainik School admit card 2026 released at upsainikschool.org: Direct link to download hall tickets her. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8125087128152461773",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-313208481960296128",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7507736853278561763",
       "category": "Economy & Industry Hiring",
       "title": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring",
       "tag": "REPORTED",
@@ -349,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1249843865078191396",
+      "id": "art-eco-6774321287202582787",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -361,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3621800111506609873",
-      "category": "Economy & Industry Hiring",
-      "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-5985130156329463347",
+      "id": "art-eco-7682668294830355322",
       "category": "Economy & Industry Hiring",
       "title": "One country, many inequalities",
       "tag": "REPORTED",
@@ -385,31 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3475360142299415195",
+      "id": "art-eco-5412555240721967006",
       "category": "Economy & Industry Hiring",
-      "title": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video",
+      "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Moneycontrol.com",
+        "Source: The Times of India",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-eco-5600722890955290765",
+      "category": "Economy & Industry Hiring",
+      "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-3325899426247279974",
+      "id": "art-eco-7509323572254465916",
       "category": "Economy & Industry Hiring",
-      "title": "Occupational Shortage Index: Strengthening India's Youth Employment Through Data-Driven Planning - IMPRI Impact and Policy Research Institute",
+      "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
       "tag": "REPORTED",
-      "sources": "IMPRI Impact and Policy Research Institute",
-      "body": "Occupational Shortage Index: Strengthening India's Youth Employment Through Data-Driven Planning - IMPRI Impact and Policy Research Institute. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "SAP's global job cuts likely to affect nearly 1,000 employees in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: IMPRI Impact and Policy Research Institute",
-        "Timeline: Yesterday"
+        "Source: Business Standard",
+        "Timeline: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-1806633692574811123",
+      "id": "art-gov-5989477347212248013",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -421,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5487133175493174244",
+      "id": "art-gov-1343578454320233982",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
       "tag": "CONFIRMED",
@@ -433,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3365719322528586252",
+      "id": "art-gov-8836776414041258538",
       "category": "Governance & Schemes Desk",
       "title": "Kashmir Recruitment: Another Racket",
       "tag": "CONFIRMED",
@@ -445,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3098258833104574937",
+      "id": "art-gov-6320886191232244462",
       "category": "Governance & Schemes Desk",
       "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
       "tag": "CONFIRMED",
@@ -457,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9214307593824323333",
+      "id": "art-gov-5119897771187136353",
       "category": "Governance & Schemes Desk",
       "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
       "tag": "CONFIRMED",
@@ -469,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6678529645187808617",
+      "id": "art-gov-4946342108957279263",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments",
       "tag": "CONFIRMED",
