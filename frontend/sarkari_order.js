@@ -27,9 +27,10 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-vidhan-sabha-office-attendant-2026"
   ],
   "admit_cards": [
-    "bsf-constable-tradesman-2025",
     "ssc-chsl-sep-2026",
+    "nta-ugc-net-december-2026-2",
     "uppsc-scientific-officer-2023-admit-card",
+    "bsf-constable-tradesman-2025",
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "2026-ssc-cpo-si-sep26",
     "allahabad-high-court-ro-aro-ca-2026",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrvunl-je-junior-assistant-2026",
     "gims-noida-staff-nurse-2026",
     "bhel-artisan-various-trade-post-2026",
-    "rrb-ntpc-inter-level-2025",
-    "2026-mp-police-constable-sep26"
+    "rrb-ntpc-inter-level-2025"
   ],
   "results": [
     "ibps-po-mt-xvi-2026",
