@@ -334,23 +334,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-upessc-27-11-2627-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "27/11/2627/11/2026",
-        "title": "UPESSC",
-        "post_name": "UPESSC Vacancy 2026 - 17735 Assistant Teacher (Graduate Pay Scale) PostsUPESSC Assistant Teacher (Graduate Pay Scale) Vacancy 2026",
-        "vacancies": "Assistant Teacher (Graduate Pay Scale) – 17735 Posts",
-        "qualification": "17735 Posts",
-        "last_date": "Any Graduate, B.Ed, Diploma, 12TH, BPEd, Intermediate",
-        "notification_url": "https://upessc.up.gov.in/Notice/1a99-45fb-4883-4b80-2663.pdf",
-        "apply_url": "https://upessc.up.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "up-kgbv-maharajganj-26-11-2626-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -586,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "M.Phil/Ph.D, Post Graduate",
         "notification_url": "https://rlbcau.ac.in/wp-content/uploads/2026/11/Advt_09_26.pdf",
         "apply_url": "https://rlbcau.ac.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-cmp-degree-college-17-11-2617-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "17/11/2617/11/2026",
+        "title": "CMP Degree College",
+        "post_name": "CMP Degree College Vacancy 2026 - 33 Assistant Professor PostsCMP Degree College Assistant Professor Vacancy 2026",
+        "vacancies": "Assistant Professor – 33 Posts",
+        "qualification": "33 Posts",
+        "last_date": "M.Phil/Ph.D",
+        "notification_url": "https://cmpcollege.ac.in/storage/uploads/media//1794849857_kFz15Q.pdf",
+        "apply_url": "https://www.cmpcollege.ac.in",
         "status": "Application Open"
     },
     {

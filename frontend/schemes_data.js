@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-11-28 18:31:44 UTC
+ * Last Updated: 2026-11-28 18:41:22 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3262,283 +3262,303 @@ window.ROZGAR_SCHEMES_DATA = [
         "ministry_url": "https://tn.gov.in/"
     },
     {
-        "id": "up-special-tet-exam",
-        "title": "UPESSC UP Special TET E Certificate Download 2026",
-        "hindi_title": "UPESSC UP Special TET E Certificate Download 2026",
+        "id": "up-special-tet-2026",
+        "title": "UP Special TET E-Certificate 2026 – Out",
+        "hindi_title": "UP Special TET E-Certificate 2026 – Out",
         "category": "student",
         "ministry": "Government of India / State Administration",
         "badge": "Student Welfare",
         "stipend": "Official Online Certificate / Degree Download",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "UPESSC UP Special TET E Certificate Download 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://certificates.upessc.org/",
-        "status_url": "https://certificates.upessc.org/",
-        "guidelines_pdf": "https://certificates.upessc.org/",
+        "summary": "UP Special TET E-Certificate 2026 – Out ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
         "tags": [
             "student",
             "yojana",
             "sarkari",
-            "up special tet exam"
+            "up special tet 2026"
         ]
     },
     {
-        "id": "nta-rms-cet-2027-admissions27",
-        "title": "NTA RMS CET 2027 Admissions Exam City Details 2026",
-        "hindi_title": "NTA RMS CET 2027 Admissions Exam City Details 2026",
-        "category": "student",
+        "id": "nielit-ccc-exam-2026",
+        "title": "NIELIT CCC Online Form, Admit Card, Result 2026",
+        "hindi_title": "NIELIT CCC Online Form, Admit Card, Result 2026",
+        "category": "youth",
         "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
-        "stipend": "Direct Central / State Entrance & Admission Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "NTA RMS CET 2027 Admissions Exam City Details 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=rdUmL6PNexWcC3CaEX87Ig%3D%3D&examAttempt=01",
-        "status_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=rdUmL6PNexWcC3CaEX87Ig%3D%3D&examAttempt=01",
-        "guidelines_pdf": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=rdUmL6PNexWcC3CaEX87Ig%3D%3D&examAttempt=01",
-        "tags": [
-            "student",
-            "yojana",
-            "sarkari",
-            "nta rms cet 2027 admissions27"
-        ]
-    },
-    {
-        "id": "clat-admission-jul26",
-        "title": "CLAT Common Law Admission Test Admit Card 2027",
-        "hindi_title": "CLAT Common Law Admission Test Admit Card 2027",
-        "category": "student",
-        "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
-        "stipend": "Direct Central / State Entrance & Admission Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "CLAT Common Law Admission Test Admit Card 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://consortiumofnlus.ac.in/clat-2027",
-        "status_url": "https://consortiumofnlus.ac.in/clat-2027",
-        "guidelines_pdf": "https://consortiumofnlus.ac.in/clat-2027",
-        "tags": [
-            "student",
-            "yojana",
-            "sarkari",
-            "clat admission jul26"
-        ]
-    },
-    {
-        "id": "nta-jeemain-session1-jan27",
-        "title": "NTA JEEMAIN Session I Correction / Edit Form 2027",
-        "hindi_title": "NTA JEEMAIN Session I Correction / Edit Form 2027",
-        "category": "student",
-        "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
+        "badge": "Youth & Skills",
         "stipend": "Government Scheme / Verification Portal",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "NTA JEEMAIN Session I Correction / Edit Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://examinationservices.nic.in/JeeMaink2027/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
-        "status_url": "https://examinationservices.nic.in/JeeMaink2027/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
-        "guidelines_pdf": "https://examinationservices.nic.in/JeeMaink2027/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
+        "summary": "NIELIT CCC Online Form, Admit Card, Result 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
         "tags": [
-            "student",
+            "youth",
             "yojana",
             "sarkari",
-            "nta jeemain session1 jan27"
+            "nielit ccc exam 2026"
         ]
     },
     {
-        "id": "atal-samiti-prayagraj-nov-2026",
-        "title": "Atal Awasiya School Prayagraj Class 6th, 9th Admissions 2026",
-        "hindi_title": "Atal Awasiya School Prayagraj Class 6th, 9th Admissions 2026",
-        "category": "student",
-        "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
-        "stipend": "Direct Central / State Entrance & Admission Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "Atal Awasiya School Prayagraj Class 6th, 9th Admissions 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://avs.upbocw.in/",
-        "status_url": "https://avs.upbocw.in/",
-        "guidelines_pdf": "https://avs.upbocw.in/",
-        "tags": [
-            "student",
-            "yojana",
-            "sarkari",
-            "atal samiti prayagraj nov 2026"
-        ]
-    },
-    {
-        "id": "nta-shrestha-nets-admission-nov26",
-        "title": "NTA SHRESTHA (NETS) Admission Online Form 2027",
-        "hindi_title": "NTA SHRESTHA (NETS) Admission Online Form 2027",
-        "category": "student",
-        "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
-        "stipend": "Direct Central / State Entrance & Admission Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "NTA SHRESTHA (NETS) Admission Online Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFbmsWIFp8cP+EcNin38f52oS3UsiWAPZA/Er8UiK3Jum",
-        "status_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFbmsWIFp8cP+EcNin38f52oS3UsiWAPZA/Er8UiK3Jum",
-        "guidelines_pdf": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFbmsWIFp8cP+EcNin38f52oS3UsiWAPZA/Er8UiK3Jum",
-        "tags": [
-            "student",
-            "yojana",
-            "sarkari",
-            "nta shrestha nets admission nov26"
-        ]
-    },
-    {
-        "id": "nta-niftee-admission",
-        "title": "NTA NIFTEE Admission Online Form 2027",
-        "hindi_title": "NTA NIFTEE Admission Online Form 2027",
-        "category": "student",
-        "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
-        "stipend": "Direct Central / State Entrance & Admission Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "NTA NIFTEE Admission Online Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://exams.nta.nic.in/niftee/",
-        "status_url": "https://exams.nta.nic.in/niftee/",
-        "guidelines_pdf": "https://exams.nta.nic.in/niftee/",
-        "tags": [
-            "student",
-            "yojana",
-            "sarkari",
-            "nta niftee admission"
-        ]
-    },
-    {
-        "id": "nta-acccee-admission-2027",
-        "title": "NTA Army Cadet College ACCCEE Admission Online Form 2027",
-        "hindi_title": "NTA Army Cadet College ACCCEE Admission Online Form 2027",
-        "category": "student",
-        "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
-        "stipend": "Direct Central / State Entrance & Admission Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "NTA Army Cadet College ACCCEE Admission Online Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFfIReqOof7MN8tkaESfXyg/s7G78rXRxW2Yu2swQwi3h",
-        "status_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFfIReqOof7MN8tkaESfXyg/s7G78rXRxW2Yu2swQwi3h",
-        "guidelines_pdf": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFfIReqOof7MN8tkaESfXyg/s7G78rXRxW2Yu2swQwi3h",
-        "tags": [
-            "student",
-            "yojana",
-            "sarkari",
-            "nta acccee admission 2027"
-        ]
-    },
-    {
-        "id": "up-scholarship-postmatric-jul26",
-        "title": "UP Scholarship Online Form 2026 (All Course)",
-        "hindi_title": "UP Scholarship Online Form 2026 (All Course)",
+        "id": "up-scholarship-2026",
+        "title": "UP Scholarship Online Form 2026-27",
+        "hindi_title": "UP Scholarship Online Form 2026-27",
         "category": "student",
         "ministry": "Government of India / State Administration",
         "badge": "Student Welfare",
         "stipend": "Annual Financial Assistance & Tuition Fee Waiver",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "UP Scholarship Online Form 2026 (All Course) ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://scholarship.up.gov.in/Popup.aspx",
-        "status_url": "https://scholarship.up.gov.in/Popup.aspx",
-        "guidelines_pdf": "https://scholarship.up.gov.in/Popup.aspx",
+        "summary": "UP Scholarship Online Form 2026-27 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
         "tags": [
             "student",
             "yojana",
             "sarkari",
-            "up scholarship postmatric jul26"
+            "up scholarship 2026"
         ]
     },
     {
-        "id": "gate-2027",
-        "title": "IIT GATE 2027 Online Form | Re-Open",
-        "hindi_title": "IIT GATE 2027 Online Form | Re-Open",
+        "id": "rajasthan-uttar-matric-scholarship-2026",
+        "title": "Rajasthan Uttar Matric Scholarship 2026",
+        "hindi_title": "Rajasthan Uttar Matric Scholarship 2026",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Annual Financial Assistance & Tuition Fee Waiver",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Rajasthan Uttar Matric Scholarship 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "rajasthan uttar matric scholarship 2026"
+        ]
+    },
+    {
+        "id": "up-income-cast-residential-certificate-online-verification-2026",
+        "title": "UP Income, Cast, Residential Certificate Online Verification 2026",
+        "hindi_title": "UP Income, Cast, Residential Certificate Online Verification 2026",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Official Online Certificate / Degree Download",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "UP Income, Cast, Residential Certificate Online Verification 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "up income cast residential certificate online verification 2026"
+        ]
+    },
+    {
+        "id": "bihar-income-cast-residential-certificate-online-apply-verification-2026",
+        "title": "Bihar Income, Cast, Residential Certificate Online Apply & Verification 2026",
+        "hindi_title": "Bihar Income, Cast, Residential Certificate Online Apply & Verification 2026",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Official Online Certificate / Degree Download",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Bihar Income, Cast, Residential Certificate Online Apply & Verification 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "bihar income cast residential certificate online apply verification 2026"
+        ]
+    },
+    {
+        "id": "voter-id-registration-other-voter-service-2026",
+        "title": "Voter ID Registration & Other Voter Service 2026",
+        "hindi_title": "Voter ID Registration & Other Voter Service 2026",
+        "category": "all",
+        "ministry": "Government of India / State Administration",
+        "badge": "Public Service",
+        "stipend": "Free Digital EPIC Voter Identity Card Download",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Voter ID Registration & Other Voter Service 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "all",
+            "yojana",
+            "sarkari",
+            "voter id registration other voter service 2026"
+        ]
+    },
+    {
+        "id": "delhi-laxmi-yojana-2026",
+        "title": "Delhi Laxmi Yojana Form 2026",
+        "hindi_title": "Delhi Laxmi Yojana Form 2026",
+        "category": "all",
+        "ministry": "Government of India / State Administration",
+        "badge": "Public Service",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Delhi Laxmi Yojana Form 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "all",
+            "yojana",
+            "sarkari",
+            "delhi laxmi yojana 2026"
+        ]
+    },
+    {
+        "id": "up-police-upprpb-one-time-registration-otr-online-form-2025",
+        "title": "UP Police OTR Registration 2025",
+        "hindi_title": "UP Police OTR Registration 2025",
+        "category": "youth",
+        "ministry": "Government of India / State Administration",
+        "badge": "Youth & Skills",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "UP Police OTR Registration 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "youth",
+            "yojana",
+            "sarkari",
+            "up police upprpb one time registration otr online form 2025"
+        ]
+    },
+    {
+        "id": "bihar-bseb-deled-spot-admission-2025-27",
+        "title": "Bihar BSEB DELED Spot Admission 2025-27",
+        "hindi_title": "Bihar BSEB DELED Spot Admission 2025-27",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Bihar BSEB DELED Spot Admission 2025-27 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "bihar bseb deled spot admission 2025 27"
+        ]
+    },
+    {
+        "id": "bcece-online-mop-up-counselling-2025",
+        "title": "BCECE Mop-Up Revised Counselling Schedule 2025",
+        "hindi_title": "BCECE Mop-Up Revised Counselling Schedule 2025",
+        "category": "all",
+        "ministry": "Government of India / State Administration",
+        "badge": "Public Service",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "BCECE Mop-Up Revised Counselling Schedule 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "all",
+            "yojana",
+            "sarkari",
+            "bcece online mop up counselling 2025"
+        ]
+    },
+    {
+        "id": "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
+        "title": "Bihar ITI CAT Offline Mop-Up Counselling 2025",
+        "hindi_title": "Bihar ITI CAT Offline Mop-Up Counselling 2025",
         "category": "student",
         "ministry": "Government of India / State Administration",
         "badge": "Student Welfare",
         "stipend": "Government Scheme / Verification Portal",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "IIT GATE 2027 Online Form | Re-Open ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://goaps.iitm.ac.in/login",
-        "status_url": "https://goaps.iitm.ac.in/login",
-        "guidelines_pdf": "https://goaps.iitm.ac.in/login",
+        "summary": "Bihar ITI CAT Offline Mop-Up Counselling 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
         "tags": [
             "student",
             "yojana",
             "sarkari",
-            "gate 2027"
+            "bihar iti cat 2025 offline mop up counselling date extended"
         ]
     },
     {
-        "id": "uprtou-ph-d-entrance-exam-sep26",
-        "title": "UPRTOU Ph.D Entrance Exam Admission Online Form 2026",
-        "hindi_title": "UPRTOU Ph.D Entrance Exam Admission Online Form 2026",
+        "id": "muit-diploma-admissions-online-form-2025",
+        "title": "MUIT Diploma Admissions Online Form 2025",
+        "hindi_title": "MUIT Diploma Admissions Online Form 2025",
         "category": "student",
         "ministry": "Government of India / State Administration",
         "badge": "Student Welfare",
         "stipend": "Direct Central / State Entrance & Admission Portal",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "UPRTOU Ph.D Entrance Exam Admission Online Form 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://uprtouphd.co.in/api/phdentrance/",
-        "status_url": "https://uprtouphd.co.in/api/phdentrance/",
-        "guidelines_pdf": "https://uprtouphd.co.in/api/phdentrance/",
+        "summary": "MUIT Diploma Admissions Online Form 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
         "tags": [
             "student",
             "yojana",
             "sarkari",
-            "uprtou ph d entrance exam sep26"
+            "muit diploma admissions online form 2025"
         ]
     },
     {
-        "id": "iim-cat-jul26",
-        "title": "IIM CAT Admission Online Form 2026 Date Extended",
-        "hindi_title": "IIM CAT Admission Online Form 2026 Date Extended",
+        "id": "muit-admissions-online-form-2025",
+        "title": "MUIT Admissions Online Form 2025",
+        "hindi_title": "MUIT Admissions Online Form 2025",
         "category": "student",
         "ministry": "Government of India / State Administration",
         "badge": "Student Welfare",
         "stipend": "Direct Central / State Entrance & Admission Portal",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "IIM CAT Admission Online Form 2026 Date Extended ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://cdn.digialm.com/EForms/configuredHtml/32842/101262/login.html",
-        "status_url": "https://cdn.digialm.com/EForms/configuredHtml/32842/101262/login.html",
-        "guidelines_pdf": "https://cdn.digialm.com/EForms/configuredHtml/32842/101262/login.html",
+        "summary": "MUIT Admissions Online Form 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
         "tags": [
             "student",
             "yojana",
             "sarkari",
-            "iim cat jul26"
+            "muit admissions online form 2025"
         ]
     },
     {
-        "id": "nta-rimcee-class-8th-sep26",
-        "title": "NTA RIMCEE Class 8th Admissions Online Form 2027",
-        "hindi_title": "NTA RIMCEE Class 8th Admissions Online Form 2027",
-        "category": "student",
+        "id": "mp-rojgar-panjiyan-online-form-2025",
+        "title": "MP Rojgar Panjiyan Online Form 2025",
+        "hindi_title": "MP Rojgar Panjiyan Online Form 2025",
+        "category": "youth",
         "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
-        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "badge": "Youth & Skills",
+        "stipend": "Government Scheme / Verification Portal",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "NTA RIMCEE Class 8th Admissions Online Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=YTYa771G1rmrpe2LjZ%2B9OQ%3D%3D&examAttempt=01",
-        "status_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=YTYa771G1rmrpe2LjZ%2B9OQ%3D%3D&examAttempt=01",
-        "guidelines_pdf": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=YTYa771G1rmrpe2LjZ%2B9OQ%3D%3D&examAttempt=01",
+        "summary": "MP Rojgar Panjiyan Online Form 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
         "tags": [
-            "student",
+            "youth",
             "yojana",
             "sarkari",
-            "nta rimcee class 8th sep26"
-        ]
-    },
-    {
-        "id": "university-of-allahabad-au-sep26",
-        "title": "Allahabad University PHd Admissions Online Form 2026",
-        "hindi_title": "Allahabad University PHd Admissions Online Form 2026",
-        "category": "student",
-        "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
-        "stipend": "Direct Central / State Entrance & Admission Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "Allahabad University PHd Admissions Online Form 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://aupravesh2026.cbtexam.in/Home/Applicationform.aspx",
-        "status_url": "https://aupravesh2026.cbtexam.in/Home/Applicationform.aspx",
-        "guidelines_pdf": "https://aupravesh2026.cbtexam.in/Home/Applicationform.aspx",
-        "tags": [
-            "student",
-            "yojana",
-            "sarkari",
-            "university of allahabad au sep26"
+            "mp rojgar panjiyan online form 2025"
         ]
     }
 ];
