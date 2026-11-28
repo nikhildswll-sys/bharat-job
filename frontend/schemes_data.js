@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-11-28 13:51:24 UTC
+ * Last Updated: 2026-11-28 14:01:52 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3260,6 +3260,26 @@ window.ROZGAR_SCHEMES_DATA = [
         "status_url": "https://kmut.tn.gov.in/",
         "guidelines_pdf": "https://kmut.tn.gov.in/",
         "ministry_url": "https://tn.gov.in/"
+    },
+    {
+        "id": "up-special-tet-2026",
+        "title": "UP Special TET E-Certificate 2026 – Out",
+        "hindi_title": "UP Special TET E-Certificate 2026 – Out",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Official Online Certificate / Degree Download",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "UP Special TET E-Certificate 2026 – Out ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "up special tet 2026"
+        ]
     },
     {
         "id": "nielit-ccc-exam-2026",

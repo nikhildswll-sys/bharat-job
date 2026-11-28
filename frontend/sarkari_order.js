@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-ntpc-inter-level-2025"
   ],
   "results": [
+    "up-special-tet-2026",
     "indian-army-agniveer-cee-2026",
     "ibps-po-mt-xvi-2026",
     "upsssc-junior-analyst-food-result-2025",
@@ -67,7 +68,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-computer-operator-2026",
     "upsssc-leo-2026",
     "upsssc-veterinary-pharmacist-2026",
-    "up-special-tet-2026",
     "upessc-principal-2026",
     "bpsc-apo-2026",
     "ssc-je-2026",
