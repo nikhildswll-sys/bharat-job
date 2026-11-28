@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8626563876264743576",
+      "id": "art-top-867819464650940661",
       "category": "Jobs & Recruitment Desk",
       "title": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-817253625264649237",
+      "id": "art-top-1766393083110110853",
       "category": "Jobs & Recruitment Desk",
       "title": "LIC Assistant Notification 2026, Latest Updates About Vacancy and Application Process",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "LIC Assistant Notification 2026, Latest Updates About Vacancy and Application Process. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 29 minutes ago",
+        "Reported: 37 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5393052851980877768",
+      "id": "art-top-7971891265207912785",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3930579154149911395",
+      "id": "art-top-7723277617223581382",
       "category": "Jobs & Recruitment Desk",
       "title": "NIAMT Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6494086435449967185",
+      "id": "art-top-699807963999069268",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6133280093613177920",
+      "id": "art-top-4675129411602080867",
       "category": "Jobs & Recruitment Desk",
       "title": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4879898772136669799",
+      "id": "art-top-7166671206768778458",
       "category": "Jobs & Recruitment Desk",
       "title": "AMC Project Research Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4863033397500365032",
+      "id": "art-edt-6769623216113335390",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7819140711240136901",
+      "id": "art-edt-5581699231701748185",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Sainik School admit card 2026 out at upsainikschool.org; entrance exam on December 20",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "UP Sainik School admit card 2026 out at upsainikschool.org; entrance exam on December 20. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-1535466676464998931",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here",
       "tag": "REPORTED",
@@ -357,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-3410617148747079216",
+      "id": "art-edt-953727437783010881",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School admit card 2026 released at upsainikschool.org: Direct link to download hall tickets her",
       "tag": "REPORTED",
@@ -373,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2637609774274486072",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Sainik School Admit Card 2026 Out at upsainikschool.org: Download Hall Ticket PDF Link Active",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UP Sainik School Admit Card 2026 Out at upsainikschool.org: Download Hall Ticket PDF Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5764817999107627645",
+      "id": "art-edt-4987826924335244955",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-625208354525781087",
+      "id": "art-edt-2909899827575192898",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET 2026 City Intimation Slip LIVE: CBSE December hall ticket soon for paper 1, 2; exam pattern",
+      "title": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "CTET 2026 City Intimation Slip LIVE: CBSE December hall ticket soon for paper 1, 2; exam pattern. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 25 minutes ago"
+        "Source: Jagran Josh",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-1983057367390505871",
+      "id": "art-eco-3455121109167407764",
       "category": "Economy & Industry Hiring",
       "title": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-827270374593347888",
+      "id": "art-eco-4158164175164433709",
+      "category": "Economy & Industry Hiring",
+      "title": "One country, many inequalities",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "One country, many inequalities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9201427175755477544",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -433,67 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6161682635105200909",
+      "id": "art-eco-6556873106061461372",
       "category": "Economy & Industry Hiring",
-      "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
+      "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "SAP's global job cuts likely to affect nearly 1,000 employees in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4125947926648963713",
+      "category": "Economy & Industry Hiring",
+      "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "Air India looks to restructure workforce of 30,000 employees - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2661883320818836621",
+      "category": "Economy & Industry Hiring",
+      "title": "Swiggy cuts 340 jobs at Instamart",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Swiggy cuts 340 jobs at Instamart. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 2 days ago"
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-6247794503766070778",
-      "category": "Economy & Industry Hiring",
-      "title": "One country, many inequalities",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "One country, many inequalities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1478244127643873875",
-      "category": "Economy & Industry Hiring",
-      "title": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2825174473145775560",
-      "category": "Economy & Industry Hiring",
-      "title": "Dream Job Abroad, Tougher Reality: Why Indian Professionals Are Struggling To Get Hired",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Dream Job Abroad, Tougher Reality: Why Indian Professionals Are Struggling To Get Hired. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1694247266182146765",
-      "category": "Governance & Schemes Desk",
-      "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
-      "tag": "CONFIRMED",
-      "sources": "Hindusthan Samachar English",
-      "body": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Hindusthan Samachar English",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4896562525832322840",
+      "id": "art-gov-3405328722454059836",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -505,51 +493,63 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6261202899799894790",
+      "id": "art-gov-4073239634663859768",
       "category": "Governance & Schemes Desk",
-      "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
+      "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BHEL Recruitment 2026: 33 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 7 hours ago"
+        "Source: The Times of India",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7561436842601167441",
+      "id": "art-gov-6394011748060158007",
       "category": "Governance & Schemes Desk",
-      "title": "Government Jobs – UPSC Announces Recruitment For 8 Medical Specialists",
+      "title": "Kashmir Recruitment: Another Racket",
       "tag": "CONFIRMED",
-      "sources": "Times Bull",
-      "body": "Government Jobs – UPSC Announces Recruitment For 8 Medical Specialists. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Kashmir Life",
+      "body": "Kashmir Recruitment: Another Racket. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Times Bull",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2106347236325980194",
-      "category": "Governance & Schemes Desk",
-      "title": "Government Jobs Notification Released: Check Vacancies and Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "Government Jobs Notification Released: Check Vacancies and Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4304309660632396096",
-      "category": "Governance & Schemes Desk",
-      "title": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar",
-      "tag": "CONFIRMED",
-      "sources": "Pragativadi",
-      "body": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Pragativadi",
+        "Source: Kashmir Life",
         "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1580574563921704877",
+      "category": "Governance & Schemes Desk",
+      "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
+      "tag": "CONFIRMED",
+      "sources": "Hindusthan Samachar English",
+      "body": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hindusthan Samachar English",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6779206322476710014",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2898464108099188745",
+      "category": "Governance & Schemes Desk",
+      "title": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments",
+      "tag": "CONFIRMED",
+      "sources": "The Times of India",
+      "body": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Times of India",
+        "Update: 22 hours ago"
       ]
     }
   ]
