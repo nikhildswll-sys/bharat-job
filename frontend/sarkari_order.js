@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-13-2026-various-posts-2026"
   ],
   "admit_cards": [
+    "ibps-rrb-15th-august26",
     "ssc-chsl-sep-2026",
     "nta-ugc-net-december-2026-2",
     "uppsc-scientific-officer-2023-admit-card",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-moharir-2022",
     "rrvunl-je-junior-assistant-2026",
     "gims-noida-staff-nurse-2026",
-    "bhel-artisan-various-trade-post-2026",
-    "rrb-ntpc-inter-level-2025"
+    "bhel-artisan-various-trade-post-2026"
   ],
   "results": [
     "upcisb-cooperative-bank-2026",
