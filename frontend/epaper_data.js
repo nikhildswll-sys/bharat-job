@@ -246,46 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7589361681835929353",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIAMT Guest Faculty Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIAMT Guest Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-9003715717580255268",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-671461665423138747",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MDU Project Assistant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MDU Project Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3033480032865196085",
+      "id": "art-top-7921778735495500676",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-358260687057492861",
+      "id": "art-top-4152565135153607517",
       "category": "Jobs & Recruitment Desk",
       "title": "AMC Project Research Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8412931454946913256",
+      "id": "art-top-3362878850985126896",
       "category": "Jobs & Recruitment Desk",
       "title": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts",
       "tag": "CONFIRMED",
@@ -324,20 +285,59 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1442060242549058393",
+      "id": "art-top-1686434907931364109",
       "category": "Jobs & Recruitment Desk",
-      "title": "TMC Recruitment 2026: 2 Vacancies, Apply Online",
+      "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "TMC Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1531471797584359144",
+      "id": "art-top-7825357195477475192",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1468086812294754090",
+      "category": "Jobs & Recruitment Desk",
+      "title": "EdCIL Recruitment 2026 – Apply Online for 40 Computer Science/ICT, Mathematics Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "EdCIL Recruitment 2026 – Apply Online for 40 Computer Science/ICT, Mathematics Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3827007663483483233",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BPSC Agriculture Recruitment 2026: 147 Posts, Apply by 12 Jan 2027. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-5492165098950649003",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB SI admit card 2026 released: Hall ticket to be released today for November 29 exam at jkssb.nic.in,",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JKSSB SI admit card 2026 released: Hall ticket to be released today for November 29 exam at jkssb.nic.in,. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 15 hours ago"
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-edt-2163670840543655974",
+      "id": "art-edt-1465963892799566845",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 Out: Check Exam Details Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8519994227035495083",
+      "id": "art-edt-4256149888755584591",
       "category": "Admit Cards & Exam Desk",
       "title": "CISF ASI Admit Card 2026: Hall Ticket today @cisfrectt.cisf.gov.in, check direct link, exam date and how to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7914233403376699921",
+      "id": "art-edt-7461511133104002356",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab ETT Admit Card 2026: Download Link, Release Date and Exam Details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6623549635868677433",
+      "id": "art-edt-9064020586858274328",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS admit card 2026: How to download hall ticket PDF for prelims",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5616954631867999682",
+      "id": "art-edt-5743723003819874626",
       "category": "Admit Cards & Exam Desk",
       "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3385783039662171258",
+      "id": "art-eco-4375412555299061152",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-465001964989358825",
+      "id": "art-eco-2846425912606308486",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 17 hours ago"
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-2503576851780322005",
+      "id": "art-eco-6107867250067830676",
       "category": "Economy & Industry Hiring",
       "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1616804403184766301",
+      "id": "art-eco-6945157451292722118",
       "category": "Economy & Industry Hiring",
       "title": "Swiggy cuts 340 jobs at Instamart",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6285814974183651622",
+      "id": "art-eco-326128725097914152",
       "category": "Economy & Industry Hiring",
       "title": "Dream Job Abroad, Tougher Reality: Why Indian Professionals Are Struggling To Get Hired",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1528609250845200914",
+      "id": "art-eco-4736229812369670924",
       "category": "Economy & Industry Hiring",
       "title": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5989790383444753762",
+      "id": "art-gov-201602145511915991",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Class 12 Board Exam 2027: Registrations hit a record 19 Lakh; Chemistry up 70%, Physics up 58%",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3637241074833439054",
+      "id": "art-gov-415484014369376649",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7217515837993795354",
+      "id": "art-gov-5254745683345632067",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-853816430236517531",
+      "id": "art-gov-7522303408923378900",
       "category": "Governance & Schemes Desk",
       "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7998877605032775152",
+      "id": "art-gov-1631517488905870805",
       "category": "Governance & Schemes Desk",
       "title": "CBSE makes vocational education mandatory for classes 9 and 10; Students can choose from 22 skill-based subjects",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4432247723177389102",
+      "id": "art-gov-3833294883810869609",
       "category": "Governance & Schemes Desk",
       "title": "CBSE THREE LANGUAGE FORMULA: SC allows students to retain existing choices",
       "tag": "CONFIRMED",
