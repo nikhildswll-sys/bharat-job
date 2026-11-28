@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "railway-rrb-station-master-2026",
     "upessc-up-tgt-2026",
     "uptet-2027-feb-exam",
     "upsssc-inter-12th-level-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "dsssb-mts-je-2026",
     "asrb-icar-technical-assistant-2026",
     "rssb-junior-engineer-2026",
-    "upsc-13-2026-various-posts-2026",
-    "bihar-vidhan-sabha-office-attendant-2026"
+    "upsc-13-2026-various-posts-2026"
   ],
   "admit_cards": [
     "ssc-chsl-sep-2026",
