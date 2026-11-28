@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4965038634026928262",
+      "id": "art-top-5896871890543490080",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3282401683175325958",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7027922746324765084",
+      "id": "art-top-1218226729288615658",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2573244266454982696",
+      "id": "art-top-2157740592591973194",
       "category": "Jobs & Recruitment Desk",
       "title": "NIAMT Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-478912273586966607",
+      "id": "art-top-2572500195960667729",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 23 hours ago",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-131930419557253671",
+      "id": "art-top-1998105106003528582",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-548736101780043563",
+      "id": "art-top-4098902202976978632",
       "category": "Jobs & Recruitment Desk",
       "title": "DH&FWS Birbhum Recruitment 2026 – Apply Online for 52 LDC, Accountant and More Posts",
       "tag": "CONFIRMED",
@@ -324,92 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8799672097982792868",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-685835535887509824",
+      "id": "art-edt-4317548857108674052",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details",
+      "title": "UPSC Interview Venue 2026, Dholpur House Address & Travel Guide",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC Interview Venue 2026, Dholpur House Address & Travel Guide. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 3 hours ago"
+        "Source: PW",
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-1364209277481641797",
+      "id": "art-edt-3502365047191115030",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here",
+      "title": "Kerala Judicial Service Exam 2026 Notification Out: 21 Civil Judge Posts",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "Kerala Judicial Service Exam 2026 Notification Out: 21 Civil Judge Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 4 hours ago"
+        "Source: StudyIQ",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-456566548281393135",
+      "id": "art-edt-7519897206814952690",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Sainik School admit card 2026 released at upsainikschool.org: Direct link to download hall tickets her",
+      "title": "J&K Judiciary Recruitment 2026: District Judge Application Deadline Extended to 28 November, 16 Vacancies",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UP Sainik School admit card 2026 released at upsainikschool.org: Direct link to download hall tickets her. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "J&K Judiciary Recruitment 2026: District Judge Application Deadline Extended to 28 November, 16 Vacancies. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: 4 hours ago"
+        "Source: StudyIQ",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-2429448311681859048",
+      "id": "art-edt-3952948917085621659",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam",
+      "title": "UPPSC PCS 2025 Final Result, Latest Updates and Merit List Details",
       "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPPSC PCS 2025 Final Result, Latest Updates and Merit List Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Telegraph India",
-        "Published: 2 hours ago"
+        "Source: PW",
+        "Published: 20 hours ago"
       ]
     },
     {
-      "id": "art-edt-7102867777823835383",
+      "id": "art-edt-6782527113142958312",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Sainik School Admit Card 2026 Out at upsainikschool.org: Download Hall Ticket PDF Link Active",
+      "title": "Odisha APO Exam Date 2026 Postponed, Check Revised Date & Fresh Admit Card",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UP Sainik School Admit Card 2026 Out at upsainikschool.org: Download Hall Ticket PDF Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "Odisha APO Exam Date 2026 Postponed, Check Revised Date & Fresh Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 6 hours ago"
+        "Source: StudyIQ",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-602848912983811140",
+      "id": "art-edt-6443405244722226607",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET 2026 City Intimation Slip LIVE: CBSE December hall ticket soon for paper 1, 2; exam pattern",
+      "title": "MP ADPO 2027 Exam Date Announced: MPPSC Tentative Calendar, 18 April Exam Date and Preparation Strategy",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "CTET 2026 City Intimation Slip LIVE: CBSE December hall ticket soon for paper 1, 2; exam pattern. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "MP ADPO 2027 Exam Date Announced: MPPSC Tentative Calendar, 18 April Exam Date and Preparation Strategy. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 5 minutes ago"
+        "Source: StudyIQ",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-7371482399314684741",
+      "id": "art-eco-8242807897848540990",
       "category": "Economy & Industry Hiring",
       "title": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Exchange4Media",
-        "Timeline: 50 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-2876649163724729417",
+      "id": "art-eco-3688979725311547345",
       "category": "Economy & Industry Hiring",
       "title": "One country, many inequalities",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2530072068050934393",
+      "id": "art-eco-4889522515430029415",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7122219350893499489",
-      "category": "Economy & Industry Hiring",
-      "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
-      "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-6040268656901276023",
+      "id": "art-eco-9088670891595837105",
       "category": "Economy & Industry Hiring",
       "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1177669298845886173",
+      "id": "art-eco-6959382061203815288",
+      "category": "Economy & Industry Hiring",
+      "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "Air India looks to restructure workforce of 30,000 employees - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-5860687336865435972",
       "category": "Economy & Industry Hiring",
       "title": "Swiggy cuts 340 jobs at Instamart",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-186408191227064859",
-      "category": "Governance & Schemes Desk",
-      "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
-      "tag": "CONFIRMED",
-      "sources": "Hindusthan Samachar English",
-      "body": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Hindusthan Samachar English",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3071217865339380366",
+      "id": "art-gov-4538456595806330985",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -505,51 +493,63 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8995005152236794583",
+      "id": "art-gov-2840134117605072105",
       "category": "Governance & Schemes Desk",
-      "title": "PESB Director (Defence Production) Recruitment 2026 – Apply Online",
+      "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Defence Production) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 2 hours ago"
+        "Source: The Times of India",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6495815599349912528",
+      "id": "art-gov-5368966026059614540",
       "category": "Governance & Schemes Desk",
-      "title": "Government Jobs – UPSC Announces Recruitment For 8 Medical Specialists",
+      "title": "Kashmir Recruitment: Another Racket",
       "tag": "CONFIRMED",
-      "sources": "Times Bull",
-      "body": "Government Jobs – UPSC Announces Recruitment For 8 Medical Specialists. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Kashmir Life",
+      "body": "Kashmir Recruitment: Another Racket. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Times Bull",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-530814557254637971",
-      "category": "Governance & Schemes Desk",
-      "title": "Government Jobs Notification Released: Check Vacancies and Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "Government Jobs Notification Released: Check Vacancies and Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6508603206056870051",
-      "category": "Governance & Schemes Desk",
-      "title": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar",
-      "tag": "CONFIRMED",
-      "sources": "Pragativadi",
-      "body": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Pragativadi",
+        "Source: Kashmir Life",
         "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4040565743406132663",
+      "category": "Governance & Schemes Desk",
+      "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
+      "tag": "CONFIRMED",
+      "sources": "Hindusthan Samachar English",
+      "body": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hindusthan Samachar English",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5222825234772474023",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2642610790814174266",
+      "category": "Governance & Schemes Desk",
+      "title": "GSSSB Laboratory Technician Recruitment 2026: Notification Out for 227 Vacancies, Check Eligibility and Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "GSSSB Laboratory Technician Recruitment 2026: Notification Out for 227 Vacancies, Check Eligibility and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     }
   ]
