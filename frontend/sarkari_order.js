@@ -80,6 +80,7 @@ window.SARKARI_SLUG_ORDER = {
     "drdo-ceptam-11"
   ],
   "answer_keys": [
+    "skau-non-teaching",
     "concor-mt-assistant-officer",
     "mp-high-court-assistant-grade-iii",
     "upsssc-havildar-instructor",
@@ -93,8 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "isro-icrb-scientist-engineer",
     "mp-police-si-subedar",
     "rrb-je",
-    "upsssc-pet",
-    "ssc-cgl"
+    "upsssc-pet"
   ],
   "syllabus": [
     "ctet-september",
