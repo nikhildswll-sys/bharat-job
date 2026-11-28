@@ -246,12 +246,12 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6940788003879569075",
+      "id": "art-top-4706816464886079206",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIAMT Guest Faculty Recruitment 2026 – Apply Online",
+      "title": "NIAMT Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NIAMT Guest Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NIAMT Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 16 hours ago",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1352667769784159157",
+      "id": "art-top-8871196423881645456",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1818413550356372676",
+      "id": "art-top-2588641706490656845",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3983112958566830002",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MDU Project Assistant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MDU Project Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1463151580119051330",
+      "id": "art-top-4763132080718400908",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7793487914033090657",
+      "id": "art-top-4406197564553291334",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7131885900393561740",
+      "id": "art-top-5612579706800905805",
       "category": "Jobs & Recruitment Desk",
       "title": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4624342965710671478",
+      "id": "art-top-8219476211354281069",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7324505558194768737",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 42 minutes ago"
+        "Published: 52 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5737959855742837358",
+      "id": "art-edt-8633817791883460733",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3666432382738954386",
+      "id": "art-edt-3477987401643219561",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School admit card 2026 released at upsainikschool.org: Direct link to download hall tickets her",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Sainik School admit card 2026 released at upsainikschool.org: Direct link to download hall tickets her. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-5949799432452420655",
+      "id": "art-edt-247138258709885730",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out at upsainikschool.org: Download Hall Ticket PDF Link Active",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6908087093732320513",
+      "id": "art-edt-879412252148174459",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CAT 2026 exam tomorrow: Check last-day guidelines, dress code, documents to carry",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "CAT 2026 exam tomorrow: Check last-day guidelines, dress code, documents to carry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: 13 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-3268354286613934611",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School 2026 admit card out at upsainikschool.org; download link here",
       "tag": "REPORTED",
@@ -393,23 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Sainik School 2026 admit card out at upsainikschool.org; download link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: FlipItMoney",
-        "Published: 11 minutes ago"
+        "Published: 21 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3569110815733605602",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5580170930519405516",
+      "id": "art-eco-4069012068901612253",
       "category": "Economy & Industry Hiring",
       "title": "One country, many inequalities",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1550540006523713569",
+      "id": "art-eco-3879329578830480069",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3697396811491257202",
+      "id": "art-eco-3435571538916374374",
       "category": "Economy & Industry Hiring",
       "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2850293660853168551",
-      "category": "Economy & Industry Hiring",
-      "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-1829316972464566380",
+      "id": "art-eco-1523022849548203446",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1099224322160495815",
+      "id": "art-eco-3024568522463371757",
+      "category": "Economy & Industry Hiring",
+      "title": "Swiggy cuts 340 jobs at Instamart",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Swiggy cuts 340 jobs at Instamart. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6186105676714679510",
       "category": "Economy & Industry Hiring",
       "title": "Swiggy To Lay Off 340 Employees At Instamart Amid Restructuring: Report",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1994568281825058739",
+      "id": "art-gov-7609031378539363656",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4673148852683638043",
+      "id": "art-gov-1547633327278981162",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1290505604522168510",
+      "id": "art-gov-8848034577684827888",
       "category": "Governance & Schemes Desk",
       "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7118399320111896830",
+      "id": "art-gov-6071653226336523014",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3151389029888284952",
+      "id": "art-gov-168439529296076199",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2760228837092856202",
+      "id": "art-gov-3215861786986662918",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026: Applications for 1,534 SI, Constable Posts Open Today; Exam dates announced",
       "tag": "CONFIRMED",
