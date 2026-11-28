@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1960412943024349401",
+      "id": "art-top-5649009866084310348",
       "category": "Jobs & Recruitment Desk",
       "title": "NIAMT Guest Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,12 +259,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1125506183888813698",
+      "id": "art-top-7124765893011765570",
       "category": "Jobs & Recruitment Desk",
-      "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
+      "title": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 17 hours ago",
@@ -272,7 +272,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3419254260153366681",
+      "id": "art-top-7732601263748460375",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MDU Project Assistant Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MDU Project Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 17 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2190958860771202012",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 18 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5120601693147303313",
       "category": "Jobs & Recruitment Desk",
       "title": "AMC Project Research Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1521768266360446283",
+      "id": "art-top-1006176283926743110",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TMC Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Reported: 17 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-346572452091330601",
+      "id": "art-top-3951246194054122493",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-210491095045760165",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2287731852805383331",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Delhi University Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6184257705224211948",
+      "id": "art-edt-4401999963639576639",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out at upsainikschool.org: Download Hall Ticket PDF Link Active",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Sainik School Admit Card 2026 Out at upsainikschool.org: Download Hall Ticket PDF Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 7 minutes ago"
+        "Published: 16 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8591533684881534505",
+      "id": "art-edt-8661642320757925967",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB SI admit card 2026 released: Hall ticket to be released today for November 29 exam at jkssb.nic.in,",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4623933892099899191",
+      "id": "art-edt-6108638836741429717",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 Out: Check Exam Details Here",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-954533453209189870",
-      "category": "Admit Cards & Exam Desk",
-      "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3727051689039785834",
+      "id": "art-edt-7892901204218329118",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET City Intimation Slip 2026 RELEASED! Download exam city details at ctet.nic.in",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1706136904887877361",
+      "id": "art-edt-8098916756045914061",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8967165423269893333",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Exam City Intimation Slip 2026 Out at ctet.nic.in - Board Releases Multiple Download Links",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7701857653204637021",
+      "id": "art-eco-7274895931300653740",
       "category": "Economy & Industry Hiring",
       "title": "One country, many inequalities",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7323145291737882690",
+      "id": "art-eco-8943875209702312724",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3403517715849778639",
+      "id": "art-eco-5211989391744262281",
       "category": "Economy & Industry Hiring",
       "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4732728847636984480",
+      "id": "art-eco-4617400795858333625",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5706236788068078954",
+      "id": "art-eco-6236730274318668753",
       "category": "Economy & Industry Hiring",
       "title": "Swiggy cuts 340 jobs at Instamart",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8307894201547228036",
+      "id": "art-eco-7774499508446371982",
       "category": "Economy & Industry Hiring",
       "title": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-886457298642875827",
-      "category": "Governance & Schemes Desk",
-      "title": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar",
-      "tag": "CONFIRMED",
-      "sources": "Pragativadi",
-      "body": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Pragativadi",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5503468773883775630",
+      "id": "art-gov-1461960266657535265",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -501,35 +489,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6494997327791746553",
-      "category": "Governance & Schemes Desk",
-      "title": "CBSE Class 12 Board Exam 2027: Registrations hit a record 19 Lakh; Chemistry up 70%, Physics up 58%",
-      "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "CBSE Class 12 Board Exam 2027: Registrations hit a record 19 Lakh; Chemistry up 70%, Physics up 58%. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Education Times",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7052338563071726934",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha CM Suggests Annual Recruitment Calendar, Single Exam For Similar Posts",
-      "tag": "CONFIRMED",
-      "sources": "News18",
-      "body": "Odisha CM Suggests Annual Recruitment Calendar, Single Exam For Similar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: News18",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1071321411371734657",
+      "id": "art-gov-2311968006021979462",
+      "category": "Governance & Schemes Desk",
+      "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
+      "tag": "CONFIRMED",
+      "sources": "The Times of India",
+      "body": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Times of India",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7404219977673683888",
       "category": "Governance & Schemes Desk",
       "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
       "tag": "CONFIRMED",
@@ -541,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-706431386042354547",
+      "id": "art-gov-6195848791091023554",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE THREE LANGUAGE FORMULA: SC allows students to retain existing choices",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "CBSE THREE LANGUAGE FORMULA: SC allows students to retain existing choices. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2741092979380943359",
       "category": "Governance & Schemes Desk",
       "title": "Odisha Govt Jobs: CM proposes single recruitment test for similar posts across departments",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: EdexLive",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7804595397201605673",
+      "category": "Governance & Schemes Desk",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: 22 hours ago"
       ]
     }
   ]
