@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8259798754186892813",
+      "id": "art-top-969103905720169594",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Exam Date 2026, Check Schedule For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4710393688404473065",
+      "id": "art-top-3907142717747015094",
       "category": "Jobs & Recruitment Desk",
       "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3407774708485046461",
+      "id": "art-top-8856189771663420731",
       "category": "Jobs & Recruitment Desk",
       "title": "DHGMCH Recruitment 2026: 12 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1303512884203074752",
+      "id": "art-top-5563545584561615991",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4303162151030916141",
+      "id": "art-top-7005235919203077366",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6293830407197517340",
+      "id": "art-top-1765160007035063814",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6475318262763780319",
+      "id": "art-top-3984940935159648820",
       "category": "Jobs & Recruitment Desk",
-      "title": "Innovsource Phlebotomist Recruitment 2026 – Walkin",
+      "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Innovsource Phlebotomist Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "BHEL Recruitment 2026: 33 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 15 hours ago",
+        "Reported: 18 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8313915486008537141",
+      "id": "art-edt-7964067841168654776",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2100603423897165968",
+      "id": "art-edt-5018274902486702309",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School admit card 2026 out at upsainikschool.org; entrance exam on December 20",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Sainik School admit card 2026 out at upsainikschool.org; entrance exam on December 20. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-1840621062385026355",
+      "id": "art-edt-8652382039629940056",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download Office Assistant prelims hall ticket for December",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3094340450881526877",
+      "id": "art-edt-7605427639656954488",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 15 hours ago"
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-edt-1322801561155349657",
+      "id": "art-edt-6910527722074183326",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7365321081125394031",
+      "id": "art-edt-3540938664461054498",
       "category": "Admit Cards & Exam Desk",
       "title": "CAT 2026 exam tomorrow: Check last-day guidelines, dress code, documents to carry",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8455239697117099791",
+      "id": "art-eco-4414443594814248622",
       "category": "Economy & Industry Hiring",
       "title": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1828334362482951715",
+      "id": "art-eco-4156882410638662819",
       "category": "Economy & Industry Hiring",
       "title": "One country, many inequalities",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "One country, many inequalities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Telegraph India",
-        "Timeline: 19 hours ago"
+        "Timeline: 20 hours ago"
       ]
     },
     {
-      "id": "art-eco-3570326075628065452",
+      "id": "art-eco-5340104658811554492",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7066502048729198448",
+      "id": "art-eco-3824508813417146670",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3186745017947577534",
+      "id": "art-eco-7779800051291219452",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-502872414608710905",
+      "id": "art-eco-692650640861137885",
       "category": "Economy & Industry Hiring",
       "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3579038170993897497",
+      "id": "art-gov-2233108191042653835",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
       "tag": "CONFIRMED",
@@ -493,31 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4439561244123945805",
-      "category": "Governance & Schemes Desk",
-      "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
-      "tag": "CONFIRMED",
-      "sources": "TheWire.in",
-      "body": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: TheWire.in",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7135011873159985433",
-      "category": "Governance & Schemes Desk",
-      "title": "Kashmir Recruitment: Another Racket",
-      "tag": "CONFIRMED",
-      "sources": "Kashmir Life",
-      "body": "Kashmir Recruitment: Another Racket. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Kashmir Life",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5833314060264326205",
+      "id": "art-gov-3042075757579361322",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -529,7 +505,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-457242102436642250",
+      "id": "art-gov-7708878717287299831",
+      "category": "Governance & Schemes Desk",
+      "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
+      "tag": "CONFIRMED",
+      "sources": "TheWire.in",
+      "body": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: TheWire.in",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-171586561076465143",
+      "category": "Governance & Schemes Desk",
+      "title": "Kashmir Recruitment: Another Racket",
+      "tag": "CONFIRMED",
+      "sources": "Kashmir Life",
+      "body": "Kashmir Recruitment: Another Racket. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Kashmir Life",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2875900282357902472",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7691796189699000359",
+      "id": "art-gov-5737547397431672839",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026: Applications for 1,534 SI, Constable Posts Open Today; Exam dates announced",
       "tag": "CONFIRMED",
