@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2473684656327790373",
+      "id": "art-top-1427207844989544214",
       "category": "Jobs & Recruitment Desk",
       "title": "Gujarat Police Recruitment 2026: Apply Online Begins for 13152 for Lokrakshak Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5994473670774539685",
+      "id": "art-top-4713864853904768947",
       "category": "Jobs & Recruitment Desk",
       "title": "LIC Assistant Notification 2026, Latest Updates About Vacancy and Application Process",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7833496305099907653",
+      "id": "art-top-4768499155656039536",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8198738607892199186",
+      "id": "art-top-7690517423795435144",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4393445324404315228",
+      "id": "art-top-1082907457344797172",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BHEL Recruitment 2026: 33 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8705734493338537290",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Innovsource Phlebotomist Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Innovsource Phlebotomist Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7971857824106599245",
       "category": "Jobs & Recruitment Desk",
       "title": "NIAMT Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -306,38 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIAMT Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 hours ago",
+        "Reported: 22 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3476499233795231359",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3379261182220396380",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-340709852379261098",
+      "id": "art-edt-1732480081573771381",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-1885028021096467807",
+      "id": "art-edt-6452792299913582260",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School admit card 2026 out at upsainikschool.org; entrance exam on December 20",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2157562975109572279",
+      "id": "art-edt-2629174594454403732",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2172704891033330692",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8237044335583817796",
+      "id": "art-edt-1671378065605076537",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School admit card 2026 released at upsainikschool.org: Direct link to download hall tickets her",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-40686735917917056",
+      "id": "art-edt-6907305642313441543",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7256022782532454883",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8036861960477563768",
+      "id": "art-eco-1762147943096928557",
       "category": "Economy & Industry Hiring",
       "title": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5412556851907750185",
+      "id": "art-eco-5121540998408969398",
       "category": "Economy & Industry Hiring",
       "title": "One country, many inequalities",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8314744927501631",
+      "id": "art-eco-1516164589411752063",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4283122687918490696",
-      "category": "Economy & Industry Hiring",
-      "title": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment",
-      "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: DD News",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-754109127429788234",
+      "id": "art-eco-4829288069298295352",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -469,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8134287823742570133",
+      "id": "art-eco-2227233848473031034",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -481,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7152946459843895979",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-6014026822407512627",
+      "category": "Economy & Industry Hiring",
+      "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "SAP's global job cuts likely to affect nearly 1,000 employees in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Source: Business Standard",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1649321340684129814",
+      "id": "art-gov-1105178389207064643",
       "category": "Governance & Schemes Desk",
       "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
       "tag": "CONFIRMED",
@@ -505,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6479014431250248659",
+      "id": "art-gov-8168159991452035555",
+      "category": "Governance & Schemes Desk",
+      "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7489338551372358294",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,39 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4472564002604364955",
+      "id": "art-gov-826173698844172834",
       "category": "Governance & Schemes Desk",
-      "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
+      "title": "Andhra Medical College Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Andhra Medical College Recruitment 2026: Walk-in for 5 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Times of India",
+        "Source: FreeJobAlert.Com",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6689867911310013907",
+      "category": "Governance & Schemes Desk",
+      "title": "Government Jobs Notification Released: Check Vacancies and Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "Government Jobs Notification Released: Check Vacancies and Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-9101544105777268086",
+      "id": "art-gov-8276233171251808570",
       "category": "Governance & Schemes Desk",
-      "title": "Kashmir Recruitment: Another Racket",
+      "title": "THSTI Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Kashmir Life",
-      "body": "Kashmir Recruitment: Another Racket. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "THSTI Recruitment 2026: Walk-in for 3 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Kashmir Life",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2100492679208178556",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments",
-      "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Times of India",
-        "Update: Yesterday"
+        "Source: FreeJobAlert.Com",
+        "Update: 9 hours ago"
       ]
     }
   ]
