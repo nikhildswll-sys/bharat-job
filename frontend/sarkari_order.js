@@ -1,32 +1,33 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "exim-bank-mt-manager-2026",
-    "upsssc-junior-engineer-je-electrical-2026",
     "upessc-up-tgt-2026",
     "uptet-2027-feb-exam",
     "upsssc-inter-12th-level-2026",
-    "assam-rifles-technical-tradesman-2026",
-    "bpsc-agriculture-various-post-2026",
-    "aees-teaching-various-post-2026",
-    "bpsc-aedo-nov26",
     "uksssc-police-constable-2026",
+    "aees-teaching-various-post-2026",
+    "assam-rifles-technical-tradesman-2026",
+    "railway-rrc-nr-apprentice-2026",
+    "exim-bank-mt-manager-2026",
+    "bpsc-agriculture-various-post-2026",
+    "bpsc-aedo-nov26",
     "ecil-graduates-diploma-apprentices-2026",
-    "coconut-development-various-post-2026",
     "upsc-cds-i-2027",
+    "coconut-development-various-post-2026",
     "upsc-nda-na-i-2027",
     "sidbi-bank-grade-a-b-2026",
     "uppsc-civil-judge-pcs-j-2026",
-    "railway-rrc-nr-apprentice-2026",
     "sbi-specialist-officer-sco-2026",
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "asrb-icar-technical-assistant-2026",
     "rssb-junior-engineer-2026",
-    "upsc-13-2026-various-posts-2026"
+    "upsc-13-2026-various-posts-2026",
+    "bihar-vidhan-sabha-office-attendant-2026"
   ],
   "admit_cards": [
+    "bsf-constable-tradesman-2025",
     "ssc-chsl-sep-2026",
     "uppsc-scientific-officer-2023-admit-card",
     "bihar-bssc-stenographer-recruitment-2025-chk",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "gims-noida-staff-nurse-2026",
     "bhel-artisan-various-trade-post-2026",
     "rrb-ntpc-inter-level-2025",
-    "2026-mp-police-constable-sep26",
-    "delhi-high-court-spa-pa-2026"
+    "2026-mp-police-constable-sep26"
   ],
   "results": [
     "ibps-po-mt-xvi-2026",
