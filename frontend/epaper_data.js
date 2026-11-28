@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-998489640516134955",
+      "id": "art-top-2941296168656966214",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Exam Date 2026, Check Schedule For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5263676227679764287",
+      "id": "art-top-5105368263900650242",
       "category": "Jobs & Recruitment Desk",
       "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Nalanda University Placement Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4325213614820403794",
+      "id": "art-top-2904425989881964095",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6168549737669124231",
+      "id": "art-top-7474404033994012088",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4066809039036161142",
+      "id": "art-top-3163780290920248540",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-160727823465091089",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Innovsource Phlebotomist Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Innovsource Phlebotomist Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8518080113925864766",
+      "id": "art-top-3928756345001853776",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1715985418126076625",
+      "id": "art-top-3209877340044671085",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIAMT Recruitment 2026: 2 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIAMT Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4235669181500744285",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1379181281348555243",
+      "id": "art-edt-1007728405980369919",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School admit card 2026 out at upsainikschool.org; entrance exam on December 20",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-114763327763225435",
+      "id": "art-edt-3369105432338235276",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download Office Assistant prelims hall ticket for December",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2070160601946476732",
+      "id": "art-edt-5622603360323095397",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7499368865101649823",
+      "id": "art-edt-8226386849121451230",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Telegraph India",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-2798650886616648302",
+      "id": "art-edt-8382338725411599125",
       "category": "Admit Cards & Exam Desk",
       "title": "HS 3rd semester exam date 2026-27 West Bengal Board (OUT): Check Exam Schedule & Guidelines",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4892069028566634517",
+      "id": "art-eco-663828365130641571",
       "category": "Economy & Industry Hiring",
       "title": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring",
       "tag": "REPORTED",
@@ -421,55 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1230071001011312590",
-      "category": "Economy & Industry Hiring",
-      "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "HSBC to cut hundreds of jobs in India as part of restructuring: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-3396271629306286702",
-      "category": "Economy & Industry Hiring",
-      "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-6989962552973086603",
-      "category": "Economy & Industry Hiring",
-      "title": "Is India Inc to blame for low wages and unemployment?",
-      "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "Is India Inc to blame for low wages and unemployment?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Hindu",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-6867912251974202864",
-      "category": "Economy & Industry Hiring",
-      "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
-      "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-6175197641672075037",
+      "id": "art-eco-2317229983500175976",
       "category": "Economy & Industry Hiring",
       "title": "One country, many inequalities",
       "tag": "REPORTED",
@@ -481,43 +433,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1048541067891353786",
-      "category": "Governance & Schemes Desk",
-      "title": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies",
-      "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "AP Police Constable Recruitment 2026: Applications open today at slprb.ap.gov.in for 1,156 vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-6619977297009825824",
+      "category": "Economy & Industry Hiring",
+      "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "HSBC to cut hundreds of jobs in India as part of restructuring: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
+        "Source: India Today",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2542917134344483316",
+      "category": "Economy & Industry Hiring",
+      "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-7412583305171739617",
+      "category": "Economy & Industry Hiring",
+      "title": "Is India Inc to blame for low wages and unemployment?",
+      "tag": "REPORTED",
+      "sources": "The Hindu",
+      "body": "Is India Inc to blame for low wages and unemployment?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Hindu",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-eco-8713046017583763002",
+      "category": "Economy & Industry Hiring",
+      "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "SAP's global job cuts likely to affect nearly 1,000 employees in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-116804683088473041",
+      "category": "Governance & Schemes Desk",
+      "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
+      "tag": "CONFIRMED",
+      "sources": "BioTecNika",
+      "body": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: BioTecNika",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5114709911951867784",
-      "category": "Governance & Schemes Desk",
-      "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
-      "tag": "CONFIRMED",
-      "sources": "TheWire.in",
-      "body": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: TheWire.in",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1958588676942225883",
-      "category": "Governance & Schemes Desk",
-      "title": "Kashmir Recruitment: Another Racket",
-      "tag": "CONFIRMED",
-      "sources": "Kashmir Life",
-      "body": "Kashmir Recruitment: Another Racket. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Kashmir Life",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2447808574775204507",
+      "id": "art-gov-652031804174923662",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -529,27 +505,51 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4804321979942699769",
+      "id": "art-gov-7738269197044079240",
       "category": "Governance & Schemes Desk",
-      "title": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments",
+      "title": "Andhra Medical College Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Andhra Medical College Recruitment 2026: Walk-in for 5 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Times of India",
+        "Source: FreeJobAlert.Com",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4061115283088114313",
+      "category": "Governance & Schemes Desk",
+      "title": "Government Jobs Notification Released: Check Vacancies and Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "Government Jobs Notification Released: Check Vacancies and Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2302239835955072816",
+      "id": "art-gov-3059705202998154177",
       "category": "Governance & Schemes Desk",
-      "title": "AP Police Recruitment 2026: Applications for 1,534 SI, Constable Posts Open Today; Exam dates announced",
+      "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "EdexLive",
-      "body": "AP Police Recruitment 2026: Applications for 1,534 SI, Constable Posts Open Today; Exam dates announced. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "BHEL Recruitment 2026: 33 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: EdexLive",
-        "Update: Yesterday"
+        "Source: FreeJobAlert.Com",
+        "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6133627068379104844",
+      "category": "Governance & Schemes Desk",
+      "title": "THSTI Recruitment 2026: Walk-in for 3 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "THSTI Recruitment 2026: Walk-in for 3 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 16 hours ago"
       ]
     }
   ]
