@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-ntpc-inter-level-2025"
   ],
   "results": [
+    "upcisb-cooperative-bank-2026",
     "up-special-tet-2026",
     "indian-army-agniveer-cee-2026",
     "ibps-po-mt-xvi-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "upsssc-auditor-assistant-accountant-2026",
     "ssc-chsl-2026",
-    "railway-rrb-group-d-level-1-recruitment-2026-online",
-    "up-police-constable"
+    "railway-rrb-group-d-level-1-recruitment-2026-online"
   ],
   "answer_keys": [
     "skau-non-teaching",
