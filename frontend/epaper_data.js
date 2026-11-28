@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9104708837389148558",
+      "id": "art-top-8046585168116017964",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BHEL Recruitment 2026: 33 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8498749990822136658",
       "category": "Jobs & Recruitment Desk",
       "title": "NIAMT Guest Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7249212277498643887",
+      "id": "art-top-6839418065991920004",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8184146912228359047",
+      "id": "art-top-4533437191766510913",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6993665436891485037",
+      "id": "art-top-3826828313855343296",
       "category": "Jobs & Recruitment Desk",
       "title": "MDU Project Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,46 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9027500588069716856",
+      "id": "art-top-2497963777864873881",
       "category": "Jobs & Recruitment Desk",
-      "title": "TMC Recruitment 2026: 2 Vacancies, Apply Online",
+      "title": "DH&FWS Birbhum Recruitment 2026 – Apply Online for 52 LDC, Accountant and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "TMC Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "DH&FWS Birbhum Recruitment 2026 – Apply Online for 52 LDC, Accountant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
+        "Reported: 22 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5512949279817092801",
+      "id": "art-top-176936439730612452",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
+      "title": "AMC Project Research Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AMC Project Research Scientist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 19 hours ago",
+        "Reported: 22 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-671491512556485613",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TRAI Recruitment 2026 - Apply Online for Section Officer, Junior Hindi Translator and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8050736265714943332",
+      "id": "art-edt-4149221324615975816",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 21 minutes ago"
+        "Published: 32 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4569478070495596808",
+      "id": "art-edt-5152285963349290861",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-5149199267739329755",
+      "id": "art-edt-1111164524047753616",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School admit card 2026 released at upsainikschool.org: Direct link to download hall tickets her",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2602855705334600368",
+      "id": "art-edt-1567991867687851283",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Out at upsainikschool.org: Download Hall Ticket PDF Link Active",
       "tag": "REPORTED",
@@ -385,31 +385,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2185307370023945057",
+      "id": "art-edt-2038052427020308494",
       "category": "Admit Cards & Exam Desk",
-      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
+      "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 3 hours ago"
+        "Source: Careers360",
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-2476522196611201987",
+      "id": "art-edt-8695947962321269950",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET 2026 Exam City Slip Released: Check Allotted Cities, Admit Card To Be Out Soon",
+      "title": "UP Sainik School 2026 admit card out at upsainikschool.org; download link here",
       "tag": "REPORTED",
-      "sources": "شبكة تواصل الإخبارية",
-      "body": "CTET 2026 Exam City Slip Released: Check Allotted Cities, Admit Card To Be Out Soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "FlipItMoney",
+      "body": "UP Sainik School 2026 admit card out at upsainikschool.org; download link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: شبكة تواصل الإخبارية",
-        "Published: 2 hours ago"
+        "Source: FlipItMoney",
+        "Published: 1 minute ago"
       ]
     },
     {
-      "id": "art-eco-7914536607952742344",
+      "id": "art-eco-2823072238856707215",
       "category": "Economy & Industry Hiring",
       "title": "One country, many inequalities",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "One country, many inequalities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Telegraph India",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-830176527038985471",
+      "id": "art-eco-7752430014695892402",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2104241930695854791",
+      "id": "art-eco-3025433111427861546",
       "category": "Economy & Industry Hiring",
       "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
       "tag": "REPORTED",
@@ -445,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7242827205034890424",
+      "id": "art-eco-6288556489103888116",
+      "category": "Economy & Industry Hiring",
+      "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-1073435434556409919",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -457,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3369670802010121860",
-      "category": "Economy & Industry Hiring",
-      "title": "Swiggy cuts 340 jobs at Instamart",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Swiggy cuts 340 jobs at Instamart. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7923389115372343775",
+      "id": "art-eco-6072423894036143460",
       "category": "Economy & Industry Hiring",
       "title": "Swiggy To Lay Off 340 Employees At Instamart Amid Restructuring: Report",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5149512100488063806",
+      "id": "art-gov-1939040036209713374",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8725702620262177696",
+      "id": "art-gov-5839012884503590396",
       "category": "Governance & Schemes Desk",
       "title": "UP CM meets Nandan Nilekani, emphasizes state's efforts to establish transparent, fair, and accountable system for youth",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7234780495459188668",
+      "id": "art-gov-5049242483879078558",
       "category": "Governance & Schemes Desk",
       "title": "Odisha Govt Jobs: CM proposes single recruitment test for similar posts across departments",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8247373522696667918",
+      "id": "art-gov-5805584667605408443",
       "category": "Governance & Schemes Desk",
       "title": "PESB Director (Technical) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PESB Director (Technical) Recruitment 2026: Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 11 minutes ago"
+        "Update: 21 minutes ago"
       ]
     },
     {
-      "id": "art-gov-1511615861515133411",
+      "id": "art-gov-5798841785821205920",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs Notification Released: Check Vacancies and Eligibility",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3420791506367192580",
+      "id": "art-gov-7541058373230050991",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs – UPSC Announces Recruitment For 8 Medical Specialists",
       "tag": "CONFIRMED",
