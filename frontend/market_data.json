@@ -1,5 +1,5 @@
 {
-  "timestamp": "28 Nov 2026 | 09:11 AM IST",
+  "timestamp": "28 Nov 2026 | 09:21 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -9,30 +9,30 @@
     {
       "name": "BSE SENSEX",
       "price": "83,339.26",
-      "change": "-599.04",
-      "percent": "-0.71%",
+      "change": "-989.33",
+      "percent": "-1.17%",
       "is_up": false
     },
     {
       "name": "NIFTY 50",
       "price": "25,607.20",
-      "change": "-212.00",
-      "percent": "-0.82%",
+      "change": "-277.30",
+      "percent": "-1.07%",
       "is_up": false
     },
     {
       "name": "BANK NIFTY",
       "price": "63,040.90",
-      "change": "-662.30",
-      "percent": "-1.04%",
+      "change": "-494.40",
+      "percent": "-0.78%",
       "is_up": false
     },
     {
       "name": "NIFTY IT",
       "price": "32,758.10",
-      "change": "+550.50",
-      "percent": "+1.71%",
-      "is_up": true
+      "change": "-628.85",
+      "percent": "-1.88%",
+      "is_up": false
     },
     {
       "name": "BSE MIDCAP",
