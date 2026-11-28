@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-ntpc-inter-level-2025"
   ],
   "results": [
+    "indian-army-agniveer-cee-2026",
     "ibps-po-mt-xvi-2026",
     "upsssc-junior-analyst-food-result-2025",
     "rpsc-1st-grade-teacher-2025",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-auditor-assistant-accountant-2026",
     "ssc-chsl-2026",
     "railway-rrb-group-d-level-1-recruitment-2026-online",
-    "up-police-constable",
-    "drdo-ceptam-11"
+    "up-police-constable"
   ],
   "answer_keys": [
     "skau-non-teaching",
