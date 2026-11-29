@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-387943170444899205",
+      "id": "art-top-4176512052209587945",
       "category": "Jobs & Recruitment Desk",
       "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2693633946347826534",
+      "id": "art-top-3991478356649714497",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-474257510301009832",
+      "id": "art-top-7191636587121737172",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4394826344988076111",
+      "id": "art-top-4333141473668842395",
       "category": "Jobs & Recruitment Desk",
       "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7194466942772224760",
+      "id": "art-top-756820711680357770",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM TN Staff Nurse Recruitment 2026 – Apply Offline for 13 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5428053766923490456",
+      "id": "art-top-1562762928437478164",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Jhansi Anganwadi Sahayika Recruitment 2026 – Apply Online for 57 Posts",
       "tag": "CONFIRMED",
@@ -324,12 +324,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3686518372149018298",
+      "id": "art-top-8093182490159224503",
       "category": "Jobs & Recruitment Desk",
-      "title": "Innovsource Phlebotomist Recruitment 2026 – Walkin",
+      "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Innovsource Phlebotomist Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-377056338013183766",
+      "id": "art-edt-2409850711501455274",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC RAS Prelims 2026 exam city details released; admit card on December 3: Direct link to download here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6241241806833244869",
+      "id": "art-edt-5374096917273712517",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5145733755294711593",
+      "id": "art-edt-4549776069582894998",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2813373403712716295",
+      "id": "art-edt-8855132087841514532",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7467365708920249833",
+      "id": "art-edt-4015888639197019600",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School admit card 2026 out at upsainikschool.org; entrance exam on December 20",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-105604282903277771",
+      "id": "art-edt-3471500934640309996",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET City Intimation Slip 2026 (OUT): Download Exam City Details at ctet.nic.in",
+      "title": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET City Intimation Slip 2026 (OUT): Download Exam City Details at ctet.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 4 hours ago"
+        "Source: PW",
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-3907568976384013740",
+      "id": "art-eco-7734353516542695912",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -417,71 +417,71 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The New York Times",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-1994075567372499563",
+      "id": "art-eco-8074474673596155948",
       "category": "Economy & Industry Hiring",
-      "title": "Women's Pay in India: Data From 500,000 Job Ads",
-      "tag": "REPORTED",
-      "sources": "WageIndicator",
-      "body": "Women's Pay in India: Data From 500,000 Job Ads. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: WageIndicator",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-3047267258405250195",
-      "category": "Economy & Industry Hiring",
-      "title": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-1405400763634694008",
-      "category": "Economy & Industry Hiring",
-      "title": "Beyond salary and job security: Why respect and recognition are more essential in today's—and tomorrow’s—",
+      "title": "US long-term unemployment hits highest level since 2016 as jobless Americans take nearly seven months to",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "Beyond salary and job security: Why respect and recognition are more essential in today's—and tomorrow’s—. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "US long-term unemployment hits highest level since 2016 as jobless Americans take nearly seven months to. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: Yesterday"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-4118745244248166755",
+      "id": "art-eco-1289339458880021635",
       "category": "Economy & Industry Hiring",
-      "title": "The job looks good. But 31% are asking AI to investigate employers",
+      "title": "India to create 50 lakh manufacturing jobs in 5 years: Skills you will need",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "The job looks good. But 31% are asking AI to investigate employers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India to create 50 lakh manufacturing jobs in 5 years: Skills you will need. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6172029452562032313",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s informal sector clocks 17 pc rise in employment in July-Sep",
+      "tag": "REPORTED",
+      "sources": "EdexLive",
+      "body": "India’s informal sector clocks 17 pc rise in employment in July-Sep. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: EdexLive",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7350155681734135757",
+      "category": "Economy & Industry Hiring",
+      "title": "IBM Employee Faces 80% Pay Cut or Relocation Deadline by Year-End",
+      "tag": "REPORTED",
+      "sources": "RS Web Solutions",
+      "body": "IBM Employee Faces 80% Pay Cut or Relocation Deadline by Year-End. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: RS Web Solutions",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6394584747624573347",
+      "category": "Economy & Industry Hiring",
+      "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
         "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-7861484546419131177",
-      "category": "Economy & Industry Hiring",
-      "title": "One country, many inequalities",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "One country, many inequalities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8774494257765995564",
+      "id": "art-gov-2228810595735452587",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 3 hours ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-9125231905553567332",
+      "id": "art-gov-4761617124997488160",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6534541754520153713",
+      "id": "art-gov-5052063254707886102",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2168626568214261630",
+      "id": "art-gov-7471973905972399302",
       "category": "Governance & Schemes Desk",
       "title": "Yogi Adityanath meets Nandan Nilekani-led task force, reviews UP exam reforms",
       "tag": "CONFIRMED",
@@ -529,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6491744520003729828",
+      "id": "art-gov-2867228950922548538",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-108098396906312202",
       "category": "Governance & Schemes Desk",
       "title": "AIIMS Jammu Recruitment 2027: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -537,19 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Jammu Recruitment 2027: 2 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4362160203471926319",
-      "category": "Governance & Schemes Desk",
-      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 3 hours ago"
+        "Update: 17 hours ago"
       ]
     }
   ]
