@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
+    "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 29 November 2026",
-    "content": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 29 November 2026",
+    "content": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,110 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4826051682823841220",
+      "id": "art-top-8875980629317977267",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket for Re-Exam",
+      "title": "GOVT ITI(W) Temporary Contract Instructor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket for Re-Exam. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "GOVT ITI(W) Temporary Contract Instructor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 5 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 20 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7357264336622389572",
+      "id": "art-top-6775898527742992375",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Group D Physical Test Date 2026, Check Exam Schedule",
+      "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Group D Physical Test Date 2026, Check Exam Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Nalanda University Placement Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 9 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 20 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7278609113800011894",
+      "id": "art-top-6305472019756271821",
       "category": "Jobs & Recruitment Desk",
-      "title": "RPSC RAS Exam City 2026 Out at rpsc.rajasthan.gov.in, परीक्षा स्लिप यहाँ से डाउनलोड करें",
+      "title": "DHGMCH Recruitment 2026: 12 Posts, Offline Form",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RPSC RAS Exam City 2026 Out at rpsc.rajasthan.gov.in, परीक्षा स्लिप यहाँ से डाउनलोड करें. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "DHGMCH Recruitment 2026: 12 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 7 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 20 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2747559646271026454",
+      "id": "art-top-6699460245832199062",
       "category": "Jobs & Recruitment Desk",
-      "title": "Indian Army Agniveer Result 2026 Out at joinindianarmy.nic.in. Download Zone-wise Merit List PDF",
+      "title": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Indian Army Agniveer Result 2026 Out at joinindianarmy.nic.in. Download Zone-wise Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8449056997099456777",
+      "id": "art-top-3289575377002630198",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Location",
+      "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Location. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "BHEL Recruitment 2026: 33 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6864084180293635730",
+      "id": "art-top-3445309598904955660",
       "category": "Jobs & Recruitment Desk",
-      "title": "SIDBI Grade A Notification 2026 Out, Download Official PDF, Apply Online Started Now",
+      "title": "NHM TN Staff Nurse Recruitment 2026 – Apply Offline for 13 Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SIDBI Grade A Notification 2026 Out, Download Official PDF, Apply Online Started Now. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHM TN Staff Nurse Recruitment 2026 – Apply Offline for 13 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 5 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9221383233461228114",
+      "id": "art-top-3806255369031997841",
       "category": "Jobs & Recruitment Desk",
-      "title": "Allahabad High Court RO ARO Exam City 2026 Out at allahabadhighcourt.in, Download City Intimation Slip",
+      "title": "Innovsource Phlebotomist Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Allahabad High Court RO ARO Exam City 2026 Out at allahabadhighcourt.in, Download City Intimation Slip. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Innovsource Phlebotomist Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5460420401146884824",
+      "id": "art-edt-1163566525865337417",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RPSC RAS Prelims 2026 exam city details released; admit card on December 3: Direct link to download here",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "RPSC RAS Prelims 2026 exam city details released; admit card on December 3: Direct link to download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 26 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-7448152833457592386",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details",
       "tag": "REPORTED",
@@ -349,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8596850819566519277",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RPSC RAS Prelims 2026 exam city details released; admit card on December 3: Direct link to download here",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "RPSC RAS Prelims 2026 exam city details released; admit card on December 3: Direct link to download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 17 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-8781719962371512544",
+      "id": "art-edt-2334705491743494300",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-9064285991161338559",
+      "id": "art-edt-8103524853845461008",
       "category": "Admit Cards & Exam Desk",
       "title": "DSSSB PET Admit Card 2026 at dsssb.delhi.gov.in: Download Physical Education Teacher Hall Ticket Link shortly",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB PET Admit Card 2026 at dsssb.delhi.gov.in: Download Physical Education Teacher Hall Ticket Link shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-4659641298067059829",
+      "id": "art-edt-4642784346422204905",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET City Intimation Slip 2026 (OUT): Download Exam City Details at ctet.nic.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2063703498924952547",
+      "id": "art-edt-817888309584421903",
       "category": "Admit Cards & Exam Desk",
       "title": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5613928378538705087",
+      "id": "art-eco-4330006824266588529",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7980945840027012584",
+      "id": "art-eco-8728830090534778938",
       "category": "Economy & Industry Hiring",
       "title": "India to create 50 lakh manufacturing jobs in 5 years: Skills you will need",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8637997747880292022",
+      "id": "art-eco-1109725969001496422",
       "category": "Economy & Industry Hiring",
       "title": "India’s informal sector clocks 17 pc rise in employment in July-Sep",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-45654438291914148",
+      "id": "art-eco-7132605301532399872",
       "category": "Economy & Industry Hiring",
       "title": "Jobs, joy & reels: Koshala Litfest puts New India in focus",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8914461723010304439",
+      "id": "art-eco-8965558140514697347",
       "category": "Economy & Industry Hiring",
       "title": "IBM Employee Faces 80% Pay Cut or Relocation Deadline by Year-End",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5978266021380158878",
+      "id": "art-eco-7538737313497866502",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7137710200913228365",
+      "id": "art-gov-1793130296144553569",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8892637583197008427",
+      "id": "art-gov-3886204831362557577",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5918033181329480581",
+      "id": "art-gov-5080454990478292197",
       "category": "Governance & Schemes Desk",
       "title": "Kashmir Recruitment: Another Racket",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2083320303979274735",
+      "id": "art-gov-2507183749321488787",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments",
       "tag": "CONFIRMED",
@@ -529,27 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4344687568470550049",
+      "id": "art-gov-6242248887255143845",
       "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-256168333263511844",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4247942017563546886",
+      "category": "Governance & Schemes Desk",
+      "title": "AP Police Constable Notification 2026 Out, Online Form Starts for 1156 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "AP Police Constable Notification 2026 Out, Online Form Starts for 1156 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 2 hours ago"
       ]
     }
   ]
