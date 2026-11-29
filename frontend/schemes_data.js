@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-11-29 04:21:19 UTC
+ * Last Updated: 2026-11-29 04:31:37 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
