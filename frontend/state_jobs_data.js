@@ -249,23 +249,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-ongc-20-11-2620-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "20/11/2620/11/2026",
-        "title": "ONGC",
-        "post_name": "ONGC Vacancy 2026 - 3047 Apprentice PostsONGC Apprentice Vacancy 2026",
-        "vacancies": "Apprentice – 3047 Posts",
-        "qualification": "3047 Posts",
-        "last_date": "Diploma, ITI, 12TH, 10TH",
-        "notification_url": "https://ongcindia.com/documents/77751/2660534/Advertisement-engagement-Apprentices2026-27.pdf/e926a825-c08b-6403-60f1-ea0232bcaab8",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-nfsu-20-11-2620-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, CA, ICWA",
         "notification_url": "https://careers.ntpc.co.in/recruitment/",
         "apply_url": "https://careers.ntpc.co.in/recruitment/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-vmmc-safdarjung-hospital-19-11-2619-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "19/11/2619/11/2026",
+        "title": "VMMC & Safdarjung Hospital",
+        "post_name": "VMMC & Safdarjung Hospital Vacancy 2026 - 470 Senior Resident PostsVMMC & Safdarjung Hospital Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 470 Posts",
+        "qualification": "470 Posts",
+        "last_date": "MBBS, Diploma, DNB",
+        "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2006.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Senior%20Resident%20on%20Regular%20basis.pdf",
+        "apply_url": "https://www.vmmc-sjh.mohfw.gov.in",
         "status": "Application Open"
     },
     {
