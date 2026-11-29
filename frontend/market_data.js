@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "29 Nov 2026 | 09:11 AM IST",
+    "timestamp": "29 Nov 2026 | 09:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -35,7 +35,7 @@ window.ROZGAR_MARKET = {
         {
             "name": "NIFTY IT",
             "price": "32,758.10",
-            "change": "-628.80",
+            "change": "-628.85",
             "percent": "-1.88%",
             "is_up": false
         },
