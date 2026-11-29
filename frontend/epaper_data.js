@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4388621067312131103",
+      "id": "art-top-5850478997670240774",
       "category": "Jobs & Recruitment Desk",
       "title": "GOVT ITI(W) Temporary Contract Instructor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2388840832075970054",
+      "id": "art-top-7258729971711340206",
       "category": "Jobs & Recruitment Desk",
       "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8984494099073589024",
+      "id": "art-top-9019189849671499189",
       "category": "Jobs & Recruitment Desk",
       "title": "DHGMCH Recruitment 2026: 12 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5200899168440447689",
+      "id": "art-top-1345147232550682043",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4951116278659200770",
+      "id": "art-top-9098709614364613935",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6372404444546288709",
-      "category": "Jobs & Recruitment Desk",
-      "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 23 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1292595556222504968",
+      "id": "art-top-2864286467905005175",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM TN Staff Nurse Recruitment 2026 – Apply Offline for 13 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8326434043215191787",
+      "id": "art-top-6914296198539556646",
+      "category": "Jobs & Recruitment Desk",
+      "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 23 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-9222166884092936640",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6145595193040468909",
+      "id": "art-edt-5840750635657067934",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions",
       "tag": "REPORTED",
@@ -361,43 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8381099194622146572",
-      "category": "Admit Cards & Exam Desk",
-      "title": "DSSSB PET Admit Card 2026 at dsssb.delhi.gov.in: Download Physical Education Teacher Hall Ticket Link shortly",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "DSSSB PET Admit Card 2026 at dsssb.delhi.gov.in: Download Physical Education Teacher Hall Ticket Link shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4625954384301633751",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET City Intimation Slip 2026 (OUT): Download Exam City Details at ctet.nic.in",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET City Intimation Slip 2026 (OUT): Download Exam City Details at ctet.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 49 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-2827959298032727942",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1506975837654961376",
+      "id": "art-edt-4870993623148165509",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSSSC Assistant Accountant Admit Card 2026: Download Mains Exam Hall Ticket PDF Link Soon",
       "tag": "REPORTED",
@@ -409,7 +373,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4269317700127719636",
+      "id": "art-edt-3562144711853294725",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET City Intimation Slip 2026 (OUT): Download Exam City Details at ctet.nic.in",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CTET City Intimation Slip 2026 (OUT): Download Exam City Details at ctet.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 59 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-4288854127284375210",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CAT 2026 exam today: Check shift timings, dress code and important instructions for candidates",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CAT 2026 exam today: Check shift timings, dress code and important instructions for candidates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2772009261833463186",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4760693824740222675",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8109523725285856016",
+      "id": "art-eco-4459078111030050062",
       "category": "Economy & Industry Hiring",
       "title": "India to create 50 lakh manufacturing jobs in 5 years: Skills you will need",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-568579420552756264",
+      "id": "art-eco-1957165296825035425",
       "category": "Economy & Industry Hiring",
       "title": "Jobs, joy & reels: Koshala Litfest puts New India in focus",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7997673538182338236",
+      "id": "art-eco-1041798218859391329",
       "category": "Economy & Industry Hiring",
       "title": "IBM Employee Faces 80% Pay Cut or Relocation Deadline by Year-End",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-257919660343704424",
+      "id": "art-eco-307308142923138675",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3560181748541292774",
+      "id": "art-eco-4744559224796322914",
       "category": "Economy & Industry Hiring",
-      "title": "Is India Inc to blame for low wages and unemployment?",
+      "title": "One country, many inequalities",
       "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "Is India Inc to blame for low wages and unemployment?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Telegraph India",
+      "body": "One country, many inequalities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hindu",
-        "Timeline: 2 days ago"
+        "Source: Telegraph India",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2005440047378184673",
+      "id": "art-gov-659524647917868904",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2117424890842411343",
+      "id": "art-gov-3424885321701193478",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6424660354001063206",
+      "id": "art-gov-1944013245934900913",
       "category": "Governance & Schemes Desk",
       "title": "AIIMS Jammu Recruitment 2027: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7111364124295041519",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1680315478457416555",
+      "id": "art-gov-7805903357199855536",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs Notification Released: Check Vacancies and Eligibility",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3835983506385789946",
+      "id": "art-gov-8155726084923887450",
       "category": "Governance & Schemes Desk",
       "title": "CM Majhi Pushes Single-Exam Model and Annual Hiring Calendar During High-Level Task Force Meet in Bhubaneswar",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Pragativadi",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4666909045850487777",
+      "category": "Governance & Schemes Desk",
+      "title": "Andhra Medical College Recruitment 2026: Walk-in for 5 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Andhra Medical College Recruitment 2026: Walk-in for 5 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 23 hours ago"
       ]
     }
   ]
