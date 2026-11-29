@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "30 Nov 2026 | 01:51 AM IST",
+    "timestamp": "30 Nov 2026 | 02:01 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -152,7 +152,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+7.81%",
+            "percent": "+0.00%",
             "is_up": true
         },
         {
@@ -160,7 +160,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Barrel",
             "price": "$90.84 (₹8,446)",
             "raw_price": 90.84,
-            "percent": "+0.22%",
+            "percent": "+0.00%",
             "is_up": true
         }
     ],
