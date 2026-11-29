@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-programme-officer-pratapga-29-11-2629-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "29/11/2629/11/2026",
+        "title": "District Programme Officer, Pratapgarh",
+        "post_name": "District Programme Officer, Pratapgarh Vacancy 2026 - 328 Anganwadi Sahayika PostsDistrict Programme Officer, Pratapgarh Anganwadi Sahayika Vacancy 2026",
+        "vacancies": "Anganwadi Sahayika – 328 Posts",
+        "qualification": "328 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795850080.pdf",
+        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795850080.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-kgbv-maharajganj-26-11-2626-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "M.Phil/Ph.D, Post Graduate",
         "notification_url": "https://rlbcau.ac.in/wp-content/uploads/2026/11/Advt_09_26.pdf",
         "apply_url": "https://rlbcau.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-cmp-degree-college-17-11-2617-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "17/11/2617/11/2026",
-        "title": "CMP Degree College",
-        "post_name": "CMP Degree College Vacancy 2026 - 33 Assistant Professor PostsCMP Degree College Assistant Professor Vacancy 2026",
-        "vacancies": "Assistant Professor – 33 Posts",
-        "qualification": "33 Posts",
-        "last_date": "M.Phil/Ph.D",
-        "notification_url": "https://cmpcollege.ac.in/storage/uploads/media//1794849857_kFz15Q.pdf",
-        "apply_url": "https://www.cmpcollege.ac.in",
         "status": "Application Open"
     },
     {
