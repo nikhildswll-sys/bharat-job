@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8454742660243857394",
+      "id": "art-top-2160108180621821886",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GOVT ITI(W) Temporary Contract Instructor Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GOVT ITI(W) Temporary Contract Instructor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 18 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3004323987036788907",
       "category": "Jobs & Recruitment Desk",
       "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3645510061069038765",
+      "id": "art-top-6479256981641235212",
       "category": "Jobs & Recruitment Desk",
       "title": "DHGMCH Recruitment 2026: 12 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DHGMCH Recruitment 2026: 12 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
+        "Reported: 18 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1088487425363074587",
+      "id": "art-top-8634078024749862470",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts",
       "tag": "CONFIRMED",
@@ -285,33 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7800478480673407751",
-      "category": "Jobs & Recruitment Desk",
-      "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 22 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4019956728420663257",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1442879601315836265",
+      "id": "art-top-4855554858086596892",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7078962218683052816",
+      "id": "art-top-1648534130730863163",
       "category": "Jobs & Recruitment Desk",
-      "title": "NHM TN Staff Nurse Recruitment 2026 – Apply Offline for 13 Posts",
+      "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NHM TN Staff Nurse Recruitment 2026 – Apply Offline for 13 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
+        "Reported: 22 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6948876731407567340",
+      "id": "art-top-3310243029836900850",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 22 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-6229961491361845400",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5187925881602295128",
+      "id": "art-edt-7204829433021907356",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7092455550562017508",
+      "id": "art-edt-7169381664068766976",
       "category": "Admit Cards & Exam Desk",
       "title": "DSSSB PET Admit Card 2026 at dsssb.delhi.gov.in: Download Physical Education Teacher Hall Ticket Link shortly",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6638225131041269035",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CAT 2026 exam today: Check shift timings, dress code and important instructions for candidates",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "CAT 2026 exam today: Check shift timings, dress code and important instructions for candidates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5795946358777725853",
+      "id": "art-edt-8143776024442861143",
       "category": "Admit Cards & Exam Desk",
       "title": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in",
       "tag": "REPORTED",
@@ -393,23 +381,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 4 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3976730727131883938",
+      "id": "art-edt-6589804750013996160",
       "category": "Admit Cards & Exam Desk",
-      "title": "MP Police Constable Admit Card 2026: Download MPESB Police Constable Hall Ticket PDF Soon at esb.mp.gov.in",
+      "title": "Navodaya Vidyalaya Admit Card 2027 Out, Download JNVST Class 6 Hall Ticket",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "MP Police Constable Admit Card 2026: Download MPESB Police Constable Hall Ticket PDF Soon at esb.mp.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "Navodaya Vidyalaya Admit Card 2027 Out, Download JNVST Class 6 Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: Adda247",
         "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-3795077773225597268",
+      "id": "art-edt-320064101431134783",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-5153632376826946100",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5043488507771791275",
+      "id": "art-eco-734220114296452528",
       "category": "Economy & Industry Hiring",
       "title": "India to create 50 lakh manufacturing jobs in 5 years: Skills you will need",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India to create 50 lakh manufacturing jobs in 5 years: Skills you will need. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-1085608020136601792",
+      "id": "art-eco-6788746494260078182",
       "category": "Economy & Industry Hiring",
       "title": "Jobs, joy & reels: Koshala Litfest puts New India in focus",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Jobs, joy & reels: Koshala Litfest puts New India in focus. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-229781340408688647",
+      "id": "art-eco-1086132075420141761",
       "category": "Economy & Industry Hiring",
       "title": "IBM Employee Faces 80% Pay Cut or Relocation Deadline by Year-End",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2901818810166843041",
+      "id": "art-eco-6416814044571210674",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5253605513093941800",
+      "id": "art-eco-3190914228212881380",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6313585871941672610",
+      "id": "art-gov-3577366709989927153",
       "category": "Governance & Schemes Desk",
       "title": "Odisha proposes one common recruitment exam for multiple government jobs: What aspirants should know",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5162357222199612046",
+      "id": "art-gov-848671429756528227",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4307234013116542328",
+      "id": "art-gov-6715488083835001983",
       "category": "Governance & Schemes Desk",
       "title": "Kashmir Recruitment: Another Racket",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8186649555561741172",
+      "id": "art-gov-2522515109601905028",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments",
       "tag": "CONFIRMED",
@@ -529,19 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8159500148035875960",
+      "id": "art-gov-8378061515361089205",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 20 hours ago"
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6149315915184577746",
+      "id": "art-gov-1110050556428859304",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
