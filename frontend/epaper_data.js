@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1177705528276721541",
+      "id": "art-top-3334812028841909683",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Exam Date 2026, Check Schedule For 1265 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8521122515758844564",
+      "id": "art-top-424678900180331773",
       "category": "Jobs & Recruitment Desk",
       "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7227745307408823017",
+      "id": "art-top-7883116565966038328",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2975699743228556732",
+      "id": "art-top-1279960729208561658",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
+        "Reported: 16 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6185901016688697841",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7226457604845324810",
+      "id": "art-top-1365262590828028983",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BHEL Recruitment 2026: 33 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 23 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1250560736786518288",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
       "tag": "CONFIRMED",
@@ -311,105 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1343262344396521113",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIAMT Recruitment 2026: 2 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIAMT Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7509654999872710492",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7801998556340286721",
+      "id": "art-edt-6518291317362310316",
       "category": "Admit Cards & Exam Desk",
-      "title": "Union Public Service Commission at 100: A century of meritocracy and inclusion",
+      "title": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details",
       "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "Union Public Service Commission at 100: A century of meritocracy and inclusion. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: DD News",
-        "Published: Yesterday"
+        "Source: NDTV",
+        "Published: 19 hours ago"
       ]
     },
     {
-      "id": "art-edt-5624857742394240923",
+      "id": "art-edt-151654810440756645",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Interview Venue 2026, Dholpur House Address & Travel Guide",
+      "title": "UP Sainik School admit card 2026 out at upsainikschool.org; entrance exam on December 20",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC Interview Venue 2026, Dholpur House Address & Travel Guide. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "UP Sainik School admit card 2026 out at upsainikschool.org; entrance exam on December 20. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 15 hours ago"
+        "Source: Careers360",
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-edt-4264419840511567401",
+      "id": "art-edt-656944704039718515",
       "category": "Admit Cards & Exam Desk",
-      "title": "Kerala Judicial Service Exam 2026 Notification Out: 21 Civil Judge Posts",
+      "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download Office Assistant prelims hall ticket for December",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Kerala Judicial Service Exam 2026 Notification Out: 21 Civil Judge Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download Office Assistant prelims hall ticket for December. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
+        "Source: The Times of India",
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-6553378425035567642",
+      "id": "art-edt-5216255571703454650",
       "category": "Admit Cards & Exam Desk",
-      "title": "J&K Judiciary Recruitment 2026: District Judge Application Deadline Extended to 28 November, 16 Vacancies",
+      "title": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "J&K Judiciary Recruitment 2026: District Judge Application Deadline Extended to 28 November, 16 Vacancies. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "UP Sainik School Admit Card 2026 Out @upsainikschool.org: Hall ticket PDF ink active; Check details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
+        "Source: Education Times",
+        "Published: 20 hours ago"
       ]
     },
     {
-      "id": "art-edt-3276247092303213199",
+      "id": "art-edt-794334047104541150",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS 2025 Final Result, Latest Updates and Merit List Details",
+      "title": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPPSC PCS 2025 Final Result, Latest Updates and Merit List Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Telegraph India",
+      "body": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
+        "Source: Telegraph India",
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-6104328411299418142",
+      "id": "art-edt-2300643933225722078",
       "category": "Admit Cards & Exam Desk",
-      "title": "Odisha APO Exam Date 2026 Postponed, Check Revised Date & Fresh Admit Card",
+      "title": "CAT 2026 exam tomorrow: Check last-day guidelines, dress code, documents to carry",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Odisha APO Exam Date 2026 Postponed, Check Revised Date & Fresh Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Indian Express",
+      "body": "CAT 2026 exam tomorrow: Check last-day guidelines, dress code, documents to carry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
+        "Source: The Indian Express",
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-4311866938138795390",
+      "id": "art-eco-8464049032953437628",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1029644223082198841",
+      "id": "art-eco-2830970536853735047",
       "category": "Economy & Industry Hiring",
       "title": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8532307023158331562",
-      "category": "Economy & Industry Hiring",
-      "title": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "IT sector employees seek national AI layoff policy as automation threatens jobs; unions and experts want. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-1055258182833430305",
+      "id": "art-eco-326070529451869026",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1974569301210476022",
+      "id": "art-eco-2228052335358010302",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4883968306023773033",
+      "id": "art-eco-9158025776759555893",
+      "category": "Economy & Industry Hiring",
+      "title": "One country, many inequalities",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "One country, many inequalities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-1526685095299090750",
       "category": "Economy & Industry Hiring",
       "title": "SAP's global job cuts likely to affect nearly 1,000 employees in India",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2255093994922716123",
+      "id": "art-gov-500782916207408096",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM Plans Common Recruitment Exam for Government Jobs; Lists Anti-Cheating Law & Age Limit Increase",
       "tag": "CONFIRMED",
@@ -493,19 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5756150375595129076",
+      "id": "art-gov-5040069101449100993",
       "category": "Governance & Schemes Desk",
-      "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-1778349856430965012",
+      "id": "art-gov-2442358506900791678",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1325351612691200659",
+      "id": "art-gov-2928131202031431102",
       "category": "Governance & Schemes Desk",
       "title": "Kashmir Recruitment: Another Racket",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-966162202626817244",
+      "id": "art-gov-3877669210365355861",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments",
       "tag": "CONFIRMED",
@@ -541,14 +541,14 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3599815989044861847",
+      "id": "art-gov-8037747839532393096",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "title": "AP Police Recruitment 2026: Applications for 1,534 SI, Constable Posts Open Today; Exam dates announced",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "EdexLive",
+      "body": "AP Police Recruitment 2026: Applications for 1,534 SI, Constable Posts Open Today; Exam dates announced. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
+        "Source: EdexLive",
         "Update: Yesterday"
       ]
     }
