@@ -246,33 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-812289251516133519",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District Programme Officer, Pratapgarh Recruitment 2026 – Apply Online for 328 Anganwadi Sahayika Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Programme Officer, Pratapgarh Recruitment 2026 – Apply Online for 328 Anganwadi Sahayika Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2132200215054048978",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Nalanda University Placement Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 23 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3892073989689594849",
+      "id": "art-top-451466804705412327",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7470396283676231571",
+      "id": "art-top-2195629027481932527",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Nalanda University Placement Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 23 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4313751562100595855",
       "category": "Jobs & Recruitment Desk",
       "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -298,33 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7293878892486381712",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1066897041316670197",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District Programme Officer, Jhansi Anganwadi Sahayika Recruitment 2026 – Apply Online for 57 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Programme Officer, Jhansi Anganwadi Sahayika Recruitment 2026 – Apply Online for 57 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5788570743205677368",
+      "id": "art-top-968987853331756447",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM TN Staff Nurse Recruitment 2026 – Apply Offline for 13 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +298,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5990027082073555004",
+      "id": "art-top-8650281234242512417",
+      "category": "Jobs & Recruitment Desk",
+      "title": "District Programme Officer, Jhansi Anganwadi Sahayika Recruitment 2026 – Apply Online for 57 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Programme Officer, Jhansi Anganwadi Sahayika Recruitment 2026 – Apply Online for 57 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4365795347871429945",
+      "category": "Jobs & Recruitment Desk",
+      "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2924893734363868979",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Innovsource Phlebotomist Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Innovsource Phlebotomist Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-5438180427674277629",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1176786635512434143",
+      "id": "art-edt-3723198570940084419",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC RAS Prelims 2026 exam city details released; admit card on December 3: Direct link to download here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RPSC RAS Prelims 2026 exam city details released; admit card on December 3: Direct link to download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-872083703186083128",
+      "id": "art-edt-832019425959805501",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4822481396301811229",
+      "id": "art-edt-6392484999610686382",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8841673743167138203",
+      "id": "art-edt-3517247016443680063",
       "category": "Admit Cards & Exam Desk",
       "title": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-2732500273227512538",
+      "id": "art-edt-1181891841243170094",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School admit card 2026 out at upsainikschool.org; entrance exam on December 20",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6290592362496726080",
+      "id": "art-eco-5902536733254001688",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1712390337070103722",
+      "id": "art-eco-1037413118826621506",
       "category": "Economy & Industry Hiring",
       "title": "US long-term unemployment hits highest level since 2016 as jobless Americans take nearly seven months to",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6710503050148439360",
+      "id": "art-eco-2972848312243911171",
       "category": "Economy & Industry Hiring",
       "title": "India to create 50 lakh manufacturing jobs in 5 years: Skills you will need",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6289496665194763577",
+      "id": "art-eco-6477088917145763953",
       "category": "Economy & Industry Hiring",
       "title": "India’s informal sector clocks 17 pc rise in employment in July-Sep",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4257731560955070594",
+      "id": "art-eco-7476619136970344220",
       "category": "Economy & Industry Hiring",
       "title": "IBM Employee Faces 80% Pay Cut or Relocation Deadline by Year-End",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4916621471318483506",
+      "id": "art-eco-4932888113517180491",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2100391341886498618",
-      "category": "Governance & Schemes Desk",
-      "title": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-316979018708411366",
+      "id": "art-gov-574772009650550371",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1450945190070063944",
+      "id": "art-gov-1108461346200138405",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -517,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3856915885465016729",
+      "id": "art-gov-5328423874891936764",
+      "category": "Governance & Schemes Desk",
+      "title": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-587715346932283044",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8617277746793379208",
+      "id": "art-gov-1227948129866686603",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4433506073162485317",
+      "id": "art-gov-7336135444681184208",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
