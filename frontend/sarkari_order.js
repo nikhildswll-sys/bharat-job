@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-junior-engineer-2026"
   ],
   "admit_cards": [
+    "rpsc-physical-edu-teacher-08-2022",
     "ibps-rrb-15th-august26",
     "ssc-chsl-sep-2026",
     "nta-ugc-net-december-2026-2",
@@ -42,7 +43,6 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-cet-12th-level-2026",
     "upessc-prt-assistant-teacher-2026",
     "school-lecturer-special-june26",
-    "uppsc-atp-november25",
     "rrb-ntpc-graduate-level-06-2026",
     "ssc-cpo-si-paper-i-2025",
     "nta-ugc-net-december2026",
