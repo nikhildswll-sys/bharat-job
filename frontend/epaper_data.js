@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3594650940719461529",
+      "id": "art-top-8829569557020830587",
       "category": "Jobs & Recruitment Desk",
       "title": "DHGMCH Recruitment 2026: 12 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8997312629631657639",
+      "id": "art-top-3491274649581564284",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6570753939145372705",
+      "id": "art-top-5213686236263236028",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB MTS Recruitment 2026 Notification Out - Apply Online for 2863 MTS, Sanitation Worker Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-325687174569525870",
+      "id": "art-top-4388322406320019948",
       "category": "Jobs & Recruitment Desk",
       "title": "Innovsource Phlebotomist Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-357820738262672706",
+      "id": "art-top-6126473005073471362",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2026: Walk-in for 26 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-578685071147379464",
+      "id": "art-top-4459147702355333052",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JNCASR Secretarial Support Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JNCASR Secretarial Support Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3650683669418239407",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Guwahati Recruitment 2026: 21 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1958161463415843308",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AMC Project Research Scientist Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AMC Project Research Scientist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8830257712703530470",
+      "id": "art-edt-7070706028696065724",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6072506137671070757",
+      "id": "art-edt-1982827640471927989",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7315881716397402460",
+      "id": "art-edt-777095052366663523",
       "category": "Admit Cards & Exam Desk",
       "title": "DSSSB PET Admit Card 2026 at dsssb.delhi.gov.in: Download Physical Education Teacher Hall Ticket Link shortly",
       "tag": "REPORTED",
@@ -369,11 +369,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB PET Admit Card 2026 at dsssb.delhi.gov.in: Download Physical Education Teacher Hall Ticket Link shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 32 minutes ago"
+        "Published: 42 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3637773783942169106",
+      "id": "art-edt-8246928888920592020",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CAT 2026 exam today: Check shift timings, dress code and important instructions for candidates",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CAT 2026 exam today: Check shift timings, dress code and important instructions for candidates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6406347052583276628",
       "category": "Admit Cards & Exam Desk",
       "title": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6542559745056205989",
+      "id": "art-edt-3249477004941305958",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admit Card 2026 Released; Download Hall Ticket for December 20 Entrance Exam",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6825939195968955305",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UP Sainik School Admit Card 2026 Out: Know How To Download, Check Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-1094905345111612299",
+      "id": "art-eco-6153608392710892785",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6355153359835489893",
+      "id": "art-eco-620450196035579149",
       "category": "Economy & Industry Hiring",
       "title": "India to create 50 lakh manufacturing jobs in 5 years: Skills you will need",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6856191340701003796",
+      "id": "art-eco-6694478468315670355",
       "category": "Economy & Industry Hiring",
       "title": "IBM Employee Faces 80% Pay Cut or Relocation Deadline by Year-End",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-622137902617822018",
+      "id": "art-eco-9049445595048372120",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4838291731624501815",
+      "id": "art-eco-4409478712668322672",
       "category": "Economy & Industry Hiring",
       "title": "Is India Inc to blame for low wages and unemployment?",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3318251224720784458",
+      "id": "art-eco-6442740863766336161",
       "category": "Economy & Industry Hiring",
       "title": "One country, many inequalities",
       "tag": "REPORTED",
@@ -481,43 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7792435943475324666",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha proposes one common recruitment exam for multiple government jobs: What aspirants should know",
-      "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "Odisha proposes one common recruitment exam for multiple government jobs: What aspirants should know. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Education Times",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3084029441376628556",
-      "category": "Governance & Schemes Desk",
-      "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
-      "tag": "CONFIRMED",
-      "sources": "TheWire.in",
-      "body": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: TheWire.in",
-        "Update: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6956635291650212826",
-      "category": "Governance & Schemes Desk",
-      "title": "Kashmir Recruitment: Another Racket",
-      "tag": "CONFIRMED",
-      "sources": "Kashmir Life",
-      "body": "Kashmir Recruitment: Another Racket. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Kashmir Life",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7019560042587304081",
+      "id": "art-gov-1894936294159362003",
       "category": "Governance & Schemes Desk",
       "title": "Odisha CM proposes common recruitment exam for similar government posts, highlights 52,514 appointments",
       "tag": "CONFIRMED",
@@ -529,7 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7637970534167852070",
+      "id": "art-gov-8178496336350824570",
+      "category": "Governance & Schemes Desk",
+      "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
+      "tag": "CONFIRMED",
+      "sources": "TheWire.in",
+      "body": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: TheWire.in",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3874296022912254615",
+      "category": "Governance & Schemes Desk",
+      "title": "Kashmir Recruitment: Another Racket",
+      "tag": "CONFIRMED",
+      "sources": "Kashmir Life",
+      "body": "Kashmir Recruitment: Another Racket. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Kashmir Life",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-107751136680846606",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5538585015558082499",
+      "id": "art-gov-6483400984179819547",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Constable Notification 2026 Out, Online Form Starts for 1156 Posts",
       "tag": "CONFIRMED",
@@ -549,7 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AP Police Constable Notification 2026 Out, Online Form Starts for 1156 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 5 minutes ago"
+        "Update: 15 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-7312144446059912183",
+      "category": "Governance & Schemes Desk",
+      "title": "AIIMS Jammu Recruitment 2027: 2 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Jammu Recruitment 2027: 2 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 11 hours ago"
       ]
     }
   ]
