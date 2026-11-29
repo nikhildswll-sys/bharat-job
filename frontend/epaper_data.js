@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5582932874656884589",
+      "id": "art-top-2661202749024475759",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Kharagpur Research Associate (RA) - Analytics Recruitment 2026: 2 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Kharagpur Research Associate (RA) - Analytics Recruitment 2026: 2 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3477245893961560704",
       "category": "Jobs & Recruitment Desk",
       "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -254,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 22 hours ago",
+        "Reported: 23 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7142033576188023992",
+      "id": "art-top-8064016256866297057",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Pratapgarh Recruitment 2026 – Apply Online for 328 Anganwadi Sahayika Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3050495503420650345",
+      "id": "art-top-9018797487640239142",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5784516724875432685",
+      "id": "art-top-5452478097863308905",
+      "category": "Jobs & Recruitment Desk",
+      "title": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7596876534425610994",
       "category": "Jobs & Recruitment Desk",
       "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,20 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2435654983518980472",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3432144118282249211",
+      "id": "art-top-4394853351650126246",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Jhansi Anganwadi Sahayika Recruitment 2026 – Apply Online for 57 Posts",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "District Programme Officer, Jhansi Anganwadi Sahayika Recruitment 2026 – Apply Online for 57 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4738385600480735762",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NHM TN Staff Nurse Recruitment 2026 – Apply Offline for 13 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NHM TN Staff Nurse Recruitment 2026 – Apply Offline for 13 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-625678730627443000",
+      "id": "art-edt-9144185582925836562",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card 2026: CBSE hall ticket expected soon at ctet.nic.in; check download steps, exam dates and",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET admit card 2026: CBSE hall ticket expected soon at ctet.nic.in; check download steps, exam dates and. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-6649220340090997921",
+      "id": "art-edt-5231041664135786084",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4984972594348508027",
+      "id": "art-edt-3540608839065306542",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-730359049157940603",
+      "id": "art-edt-9043291856084295364",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4934956747623544348",
+      "id": "art-edt-8549450794311571880",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC RAS Prelims 2026 exam city details released; admit card on December 3: Direct link to download here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5067120145844220857",
+      "id": "art-edt-6264999461469488551",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6466258282852556120",
+      "id": "art-eco-3024378348917689785",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-385837531412585762",
+      "id": "art-eco-4222711036221860119",
       "category": "Economy & Industry Hiring",
       "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 6 minutes ago"
+        "Timeline: 16 minutes ago"
       ]
     },
     {
-      "id": "art-eco-5077850666582280685",
+      "id": "art-eco-3145403310679403377",
       "category": "Economy & Industry Hiring",
       "title": "US long-term unemployment hits highest level since 2016 as jobless Americans take nearly seven months to",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5207761051382850030",
+      "id": "art-eco-8005891236204902259",
       "category": "Economy & Industry Hiring",
       "title": "India to create 50 lakh manufacturing jobs in 5 years: Skills you will need",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3930564133238102027",
+      "id": "art-eco-4677262634389537963",
       "category": "Economy & Industry Hiring",
       "title": "India’s informal sector clocks 17 pc rise in employment in July-Sep",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4843931102480812500",
+      "id": "art-eco-557818268957988630",
       "category": "Economy & Industry Hiring",
       "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2434158666355260340",
+      "id": "art-gov-5266516267217967316",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9209348105908759291",
+      "id": "art-gov-71465462245627535",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8681706299549523568",
+      "id": "art-gov-1303316978100925812",
       "category": "Governance & Schemes Desk",
       "title": "Yogi Adityanath meets Nandan Nilekani-led task force, reviews UP exam reforms",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4307767023494737204",
+      "id": "art-gov-269893802713800280",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 3 hours ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-7793280553579377264",
+      "id": "art-gov-4669724033538083464",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -537,19 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 5 hours ago"
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-7019255775634055008",
+      "id": "art-gov-6629034291662352728",
       "category": "Governance & Schemes Desk",
-      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: Yesterday"
+        "Update: 4 hours ago"
       ]
     }
   ]
