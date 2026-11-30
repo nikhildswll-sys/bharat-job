@@ -246,20 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3437481495310085959",
+      "id": "art-top-5101016248520901902",
       "category": "Jobs & Recruitment Desk",
-      "title": "DoPT Administrative Member Recruitment 2026 – Apply Offline",
+      "title": "NHM Assam Specialist Doctor Recruitment 2026 – Apply Online for 106 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "DoPT Administrative Member Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NHM Assam Specialist Doctor Recruitment 2026 – Apply Online for 106 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4754199948193454887",
+      "id": "art-top-1783557148795412037",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GeM Assistant Manager - AI/ML Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GeM Assistant Manager - AI/ML Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7247949705836041205",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4063661172387603666",
+      "id": "art-top-4094194101492354663",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NNM Conservation Laboratory Assistant Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NNM Conservation Laboratory Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-826818065370953886",
       "category": "Jobs & Recruitment Desk",
       "title": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constbale, SI, Driver and More Posts",
       "tag": "CONFIRMED",
@@ -285,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2433193612281389700",
+      "id": "art-top-8826176573106427447",
       "category": "Jobs & Recruitment Desk",
       "title": "CRIS Project Assistant (AIMS) Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1515466680038655353",
+      "id": "art-top-8816136337471213386",
       "category": "Jobs & Recruitment Desk",
       "title": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6123195057145623250",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PSPCL Lineman Recruitment 2026 - Apply Online for 2500 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PSPCL Lineman Recruitment 2026 - Apply Online for 2500 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5687387713540290677",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NHM Assam Recruitment 2026 – Apply Online for 106 Specialist Doctor Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NHM Assam Recruitment 2026 – Apply Online for 106 Specialist Doctor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2719035273407437787",
+      "id": "art-edt-5419037721403109493",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7860362824551267168",
+      "id": "art-edt-8190061758063751645",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1187180935934784831",
+      "id": "art-edt-3454622737713021623",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December admit card 2026 to be released soon: Check expected date, download steps and details",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET December admit card 2026 to be released soon: Check expected date, download steps and details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-7366338174822643319",
+      "id": "art-edt-2907908203983356671",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4049121803795196925",
+      "id": "art-edt-7535048319189341201",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-1557661610923325435",
+      "id": "art-edt-9153106985088820047",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December admit card: Check expected date, download steps and details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7415139052336733756",
+      "id": "art-eco-3431729937224520703",
       "category": "Economy & Industry Hiring",
       "title": "90% of Indian employers are expanding tech teams for AI, but is the boom coming at the cost of freshers'",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5172966799262825619",
+      "id": "art-eco-5122767704878391283",
       "category": "Economy & Industry Hiring",
       "title": "Global media reports on cruel lottery of India’s job market, reopening of caste debate & Bisleri scare",
       "tag": "REPORTED",
@@ -433,43 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4928928794994920218",
-      "category": "Economy & Industry Hiring",
-      "title": "India's jobs crisis needs state action, not blame for business leaders",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-413828629945564922",
-      "category": "Economy & Industry Hiring",
-      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6942069363117444747",
-      "category": "Economy & Industry Hiring",
-      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
-      "tag": "REPORTED",
-      "sources": "The New York Times",
-      "body": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New York Times",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-7224221437321183812",
+      "id": "art-eco-519815186032669065",
       "category": "Economy & Industry Hiring",
       "title": "Jewar Aerocity emerges as a new hub for employment and investment",
       "tag": "REPORTED",
@@ -481,75 +445,111 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-273607860627563152",
-      "category": "Governance & Schemes Desk",
-      "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
-      "tag": "CONFIRMED",
-      "sources": "BioTecNika",
-      "body": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-8536993367338534369",
+      "category": "Economy & Industry Hiring",
+      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BioTecNika",
-        "Update: 6 hours ago"
+        "Source: TechGig",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-1404207622999034083",
-      "category": "Governance & Schemes Desk",
-      "title": "BOPT (ER) Officer on Special Duty (OSD) Recruitment 2026: 6 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BOPT (ER) Officer on Special Duty (OSD) Recruitment 2026: 6 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-7142653475682440208",
+      "category": "Economy & Industry Hiring",
+      "title": "India's jobs crisis needs state action, not blame for business leaders",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 1 hour ago"
+        "Source: Business Standard",
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-3009926668568361236",
-      "category": "Governance & Schemes Desk",
-      "title": "Coconut Development Board Recruitment 2026: Multiple Posts Announced",
-      "tag": "CONFIRMED",
-      "sources": "Dainik Jagran MP CG",
-      "body": "Coconut Development Board Recruitment 2026: Multiple Posts Announced. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-8063840515622874298",
+      "category": "Economy & Industry Hiring",
+      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+      "tag": "REPORTED",
+      "sources": "The New York Times",
+      "body": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Dainik Jagran MP CG",
+        "Source: The New York Times",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4597523618058104210",
+      "category": "Governance & Schemes Desk",
+      "title": "Want a job abroad? Telangana offers up to Rs 1.7 lakh subsidy for unemployed youth",
+      "tag": "CONFIRMED",
+      "sources": "ET Education",
+      "body": "Want a job abroad? Telangana offers up to Rs 1.7 lakh subsidy for unemployed youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ET Education",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-676200103370670901",
+      "category": "Governance & Schemes Desk",
+      "title": "Empowering Youth, Transforming India",
+      "tag": "CONFIRMED",
+      "sources": "pib.gov.in",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: pib.gov.in",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6283614454751244501",
+      "category": "Governance & Schemes Desk",
+      "title": "Yuvasree: Can Financial Assistance Improve Youth Employability? - IMPRI Impact and Policy Research Institute",
+      "tag": "CONFIRMED",
+      "sources": "IMPRI Impact and Policy Research Institute",
+      "body": "Yuvasree: Can Financial Assistance Improve Youth Employability? - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: IMPRI Impact and Policy Research Institute",
         "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-2415097495853287531",
+      "id": "art-gov-6812157663778736910",
       "category": "Governance & Schemes Desk",
-      "title": "CUTN Project Assistant (Music) Recruitment 2026 – Apply Online",
+      "title": "NDA 3.0 completes 200 days in Assam; CM Sarma highlights welfare schemes, jobs",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CUTN Project Assistant (Music) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Tripuratimes",
+      "body": "NDA 3.0 completes 200 days in Assam; CM Sarma highlights welfare schemes, jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Tripuratimes",
+        "Update: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-gov-6801812417024539771",
+      "category": "Governance & Schemes Desk",
+      "title": "Uasin Gishu youth briefed on government funding, training and jobs at two-day summit",
+      "tag": "CONFIRMED",
+      "sources": "Education News",
+      "body": "Uasin Gishu youth briefed on government funding, training and jobs at two-day summit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education News",
         "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-5607468421940131468",
+      "id": "art-gov-9162609948131373073",
       "category": "Governance & Schemes Desk",
-      "title": "Indian Museum Deputy Curator (Fine Arts and Crafts) Recruitment 2026: Apply Offline",
+      "title": "Niti Aayog Member Reviews Implementation Of Welfare Schemes In AP",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Indian Museum Deputy Curator (Fine Arts and Crafts) Recruitment 2026: Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Niti Aayog Member Reviews Implementation Of Welfare Schemes In AP. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-9128596863916014376",
-      "category": "Governance & Schemes Desk",
-      "title": "CUK Recruitment 2026 – Walkin for 2 Trainer, Master Artisan Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CUK Recruitment 2026 – Walkin for 2 Trainer, Master Artisan Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 4 hours ago"
+        "Source: Deccan Chronicle",
+        "Update: Yesterday"
       ]
     }
   ]

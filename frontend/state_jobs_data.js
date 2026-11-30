@@ -73,11 +73,28 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 4
+        "count": 5
     }
 };
 
 window.ROZGAR_STATE_JOBS = [
+    {
+        "id": "delhi-itpo-30-11-2630-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/11/2630/11/2026",
+        "title": "ITPO",
+        "post_name": "ITPO Vacancy 2026 - 46 Junior Steno, Assistant and More PostsITPO Vacancy 2026",
+        "vacancies": "Junior Steno, Assistant and More – 46 Posts",
+        "qualification": "46 Posts",
+        "last_date": "Diploma, B.Tech/B.E, Any Graduate",
+        "notification_url": "https://jobapply.in/itpo2026/Adv_Eng.pdf",
+        "apply_url": "https://www.itpo.gov.in/",
+        "status": "Application Open"
+    },
     {
         "id": "delhi-delhi-university-30-11-2630-11-2026",
         "state_id": "delhi",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma, BVSC, BFSc",
         "notification_url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
         "apply_url": "https://www.asrb.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ntpc-19-11-2619-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "19/11/2619/11/2026",
-        "title": "NTPC",
-        "post_name": "NTPC Vacancy 2026 - 40 Manager (Finance), Deputy Manager (Finance) PostsNTPC Vacancy 2026",
-        "vacancies": "Manager (Finance), Deputy Manager (Finance) – 40 Posts",
-        "qualification": "40 Posts",
-        "last_date": "Graduate, CA, ICWA",
-        "notification_url": "https://careers.ntpc.co.in/recruitment/",
-        "apply_url": "https://careers.ntpc.co.in/recruitment/",
         "status": "Application Open"
     },
     {
@@ -1453,6 +1453,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, MBA/PGDM",
         "notification_url": "https://rimsranchi.ac.in/",
         "apply_url": "https://rimsranchi.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-uksssc-30-11-2630-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "30/11/2630/11/2026",
+        "title": "UKSSSC",
+        "post_name": "UKSSSC Vacancy 2026 - 186 Draftsman, Surveyor and More PostsUKSSSC Vacancy 2026",
+        "vacancies": "Draftsman, Surveyor and More – 186 Posts",
+        "qualification": "186 Posts",
+        "last_date": "Diploma",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf",
+        "apply_url": "https://sssc.uk.gov.in/",
         "status": "Application Open"
     },
     {
