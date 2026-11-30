@@ -246,12 +246,12 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7415934026241516344",
+      "id": "art-top-639658369997125450",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIT Puducherry Recruitment 2026: 2 Quality Head & Project Manager Posts",
+      "title": "NIT Puducherry Recruitment 2026 – Apply Online for 2 Quality Head, Project Manager Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NIT Puducherry Recruitment 2026: 2 Quality Head & Project Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NIT Puducherry Recruitment 2026 – Apply Online for 2 Quality Head, Project Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8018685774931754458",
+      "id": "art-top-4779440335459291407",
       "category": "Jobs & Recruitment Desk",
       "title": "PSB Recruitment 2026: 171 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PSB Recruitment 2026: 171 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 52 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4711329903619908192",
+      "id": "art-top-6730325111809265033",
       "category": "Jobs & Recruitment Desk",
       "title": "NAM Ayurveda Pharmacist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NAM Ayurveda Pharmacist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 32 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1995017747063771907",
+      "id": "art-top-8337959705223296032",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BPCL Non Management Recruitment 2026 Last date Extended - Apply Online for 154 Technician & Operator Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BPCL Non Management Recruitment 2026 Last date Extended - Apply Online for 154 Technician & Operator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4406299538375821709",
       "category": "Jobs & Recruitment Desk",
       "title": "IOCL Recruitment 2026: 20 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1387413232909349950",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BPCL Non Management Recruitment 2026 Last date Extended - Apply Online for 154 Technician & Operator Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BPCL Non Management Recruitment 2026 Last date Extended - Apply Online for 154 Technician & Operator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7567860956788379224",
+      "id": "art-top-4366465162643452795",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Delhi District Courts Recruitment 2026 Vacancies Increased - Apply Online for 927 Peon, Personal Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3334795104496128844",
+      "id": "art-top-3347201891207798981",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6746658749352347254",
+      "id": "art-edt-6872179573596687348",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL Admit Card 2026 OUT at sol.du.ac.in; Direct Link to Download December Exam Hall Ticket PDF",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3249388539031292306",
+      "id": "art-edt-3530035189015822445",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5092854820776129349",
+      "id": "art-edt-7059505078987012752",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December admit card 2026 to be released soon: Check expected date, download steps and details",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET December admit card 2026 to be released soon: Check expected date, download steps and details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-8965922196596704494",
+      "id": "art-edt-1639073084648130923",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2554522022169011617",
+      "id": "art-edt-4696685012555017606",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December admit card: Check expected date, download steps and details",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2830958436915660925",
+      "id": "art-edt-7075353628883602048",
       "category": "Admit Cards & Exam Desk",
       "title": "JEECUP 2027 Exam Dates Out: Check Complete Schedule for Registration, Admit Card & Result Date",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2223312656949924982",
+      "id": "art-eco-2291864612980727187",
       "category": "Economy & Industry Hiring",
       "title": "India’s tech job openings surge 29% in 2026, led by IT cos: Report",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s tech job openings surge 29% in 2026, led by IT cos: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-7772091314238213570",
+      "id": "art-eco-4086855335888356484",
       "category": "Economy & Industry Hiring",
       "title": "Global media reports on cruel lottery of India’s job market, reopening of caste debate & Bisleri scare",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7280758837577049331",
+      "id": "art-eco-4680663218543477818",
       "category": "Economy & Industry Hiring",
       "title": "1.29 lakh tech job cuts by September: Could December and January bring another wave?",
       "tag": "REPORTED",
@@ -441,23 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "1.29 lakh tech job cuts by September: Could December and January bring another wave?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 16 hours ago"
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-3642882537144336755",
-      "category": "Economy & Industry Hiring",
-      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4300517897768892424",
+      "id": "art-eco-4961033887209782440",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7960360662488246414",
+      "id": "art-eco-376033881692549819",
+      "category": "Economy & Industry Hiring",
+      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: TechGig",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1177481237709641241",
       "category": "Economy & Industry Hiring",
       "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
@@ -481,19 +481,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-829248142491626703",
+      "id": "art-gov-564279406056764578",
       "category": "Governance & Schemes Desk",
-      "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
       "tag": "CONFIRMED",
-      "sources": "BioTecNika",
-      "body": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: BioTecNika",
-        "Update: 12 hours ago"
+        "Source: Telegraph India",
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-262655878004828090",
+      "id": "art-gov-4072621549039419642",
+      "category": "Governance & Schemes Desk",
+      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3073149815492244220",
       "category": "Governance & Schemes Desk",
       "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
       "tag": "CONFIRMED",
@@ -501,55 +513,43 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 7 hours ago"
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-2092920591390208448",
+      "id": "art-gov-22536822839626163",
       "category": "Governance & Schemes Desk",
-      "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-24594858284856689",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: ABC News - Breaking News, Latest News and Videos",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7181560657934227483",
+      "id": "art-gov-8233724798140444133",
       "category": "Governance & Schemes Desk",
-      "title": "CBI-SUAPS Recruitment 2026 – Apply Offline for 3 Faculty, Office Assistant Posts",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CBI-SUAPS Recruitment 2026 – Apply Offline for 3 Faculty, Office Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-4910917024391438249",
+      "id": "art-gov-2865804680837763465",
       "category": "Governance & Schemes Desk",
-      "title": "TDSAT Recruitment 2026: 13 Posts, Offline Form",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TDSAT Recruitment 2026: 13 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 3 hours ago"
+        "Source: Adda247",
+        "Update: Yesterday"
       ]
     }
   ]

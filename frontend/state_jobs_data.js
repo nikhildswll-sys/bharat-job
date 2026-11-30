@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 5
+        "count": 2
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1252,23 +1252,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-aiims-bathinda-10-11-2610-11-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "10/11/2610/11/2026",
-        "title": "AIIMS Bathinda",
-        "post_name": "AIIMS Bathinda Vacancy 2026 - 55 Professor, Assistant Professor and More PostsAIIMS Bathinda Vacancy 2026",
-        "vacancies": "Professor, Assistant Professor and More – 55 Posts",
-        "qualification": "55 Posts",
-        "last_date": "Post Graduate",
-        "notification_url": "https://aiimsbathinda.edu.in/images/Reqruitment/20261109052537.pdf",
-        "apply_url": "https://www.aiimsbathinda.edu.in",
-        "status": "Application Open"
-    },
-    {
         "id": "punjab-mbspsu-09-11-2609-11-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -1283,40 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Com, B.Tech/B.E, 12TH, Any Masters Degree, CA, M.Phil/Ph.D, M.Lib",
         "notification_url": "https://mbspsu.ac.in/api/assets/announcements/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7-1.pdf",
         "apply_url": "https://www.mbspsu.ac.in/careers",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-scl-02-11-2602-11-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "SCL",
-        "post_name": "SCL Vacancy 2026 - 83 Technician, Technical Assistant and More PostsSCL Vacancy 2026",
-        "vacancies": "Technician, Technical Assistant and More – 83 Posts",
-        "qualification": "83 Posts",
-        "last_date": "Any Graduate, BCA, B.Sc, Diploma, ITI, 12TH, Any Post Graduate, MBA/PGDM",
-        "notification_url": "https://www.scl.gov.in/career/Advertisement30102026.pdf",
-        "apply_url": "https://www.scl.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-bbmb-30-10-2630-10-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "30/10/2630/10/2026",
-        "title": "BBMB",
-        "post_name": "BBMB Vacancy 2026 - 58 Apprentice PostsBBMB Apprentice Vacancy 2026",
-        "vacancies": "Apprentice – 58 Posts",
-        "qualification": "58 Posts",
-        "last_date": "10TH, Graduate, B.A, B.Com, B.Sc, Diploma, ITI",
-        "notification_url": "https://bbmb.gov.in/writereaddata/Portal/JobOpening/130_1_Apprenticeship_training_Canal_Power_House.pdf",
-        "apply_url": "https://apprenticeshipindia.gov.in",
         "status": "Application Open"
     },
     {
