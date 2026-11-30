@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 3
+        "count": 4
     }
 };
 
@@ -1436,6 +1436,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, MBA/PGDM",
         "notification_url": "https://rimsranchi.ac.in/",
         "apply_url": "https://rimsranchi.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-irde-30-11-2630-11-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "30/11/2630/11/2026",
+        "title": "IRDE",
+        "post_name": "IRDE Vacancy 2026 - 45 Paid Intern PostsIRDE Paid Intern Vacancy 2026",
+        "vacancies": "Paid Intern – 45 Posts",
+        "qualification": "45 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtIRDE30112026.pdf",
+        "apply_url": "https://www.drdo.gov.in",
         "status": "Application Open"
     },
     {

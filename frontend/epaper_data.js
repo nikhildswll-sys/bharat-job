@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8297003645226449561",
+      "id": "art-top-1219161692303005502",
       "category": "Jobs & Recruitment Desk",
       "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1976823547086530429",
+      "id": "art-top-1362493900481534913",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Nalanda University Placement Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7828617039646611761",
       "category": "Jobs & Recruitment Desk",
       "title": "District Court, Thrissur Confidential Assistant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4173650418873314240",
+      "id": "art-top-7601827694620648088",
       "category": "Jobs & Recruitment Desk",
       "title": "Innovsource Phlebotomist Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1341979046878173640",
+      "id": "art-top-1998890900697449027",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6969376998975865739",
+      "id": "art-top-7420084996983589135",
+      "category": "Jobs & Recruitment Desk",
+      "title": "VNMKV Course Teacher Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "VNMKV Course Teacher Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-389678708940263297",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3997054829438925683",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SJU Recruitment 2026 – Apply Online for 2 Admission Office Intern, Human Resources Intern Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SJU Recruitment 2026 – Apply Online for 2 Admission Office Intern, Human Resources Intern Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3647304447462717916",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HBCHRC Visakhapatnam Technician (Transfusion Medicine) Recruitment 2026: Walk-in for 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HBCHRC Visakhapatnam Technician (Transfusion Medicine) Recruitment 2026: Walk-in for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-4831959651812547289",
+      "id": "art-edt-8356189567501987506",
       "category": "Admit Cards & Exam Desk",
       "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-508006333865979606",
+      "id": "art-edt-1662798643031331023",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 (OUT) at upessc.up.gov.in: Download Hall Ticket PDF Link Active Here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 (OUT) at upessc.up.gov.in: Download Hall Ticket PDF Link Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-5757267154907472525",
+      "id": "art-edt-1300305982493043673",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7967401513020656100",
+      "id": "art-edt-7080981139787970692",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 out at upessc.up.gov.in; exam on December 3",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET admit card 2026 out at upessc.up.gov.in; exam on December 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 24 minutes ago"
+        "Published: 34 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4698059706650338502",
+      "id": "art-edt-1863479532493102557",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET 2026 admit card released; check steps to download",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET 2026 admit card released; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 14 minutes ago"
+        "Published: 24 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1037445151378206554",
+      "id": "art-edt-2394373075028555274",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 OUT, Download Hall Ticket PDF @upessc.org",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5001011955854225492",
-      "category": "Economy & Industry Hiring",
-      "title": "India's jobs crisis needs state action, not blame for business leaders",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8684017550266829021",
+      "id": "art-eco-8535496904855296965",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -433,19 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9159210926246713359",
+      "id": "art-eco-4007883616590590926",
       "category": "Economy & Industry Hiring",
-      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
+      "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Telegraph India",
-        "Timeline: 3 hours ago"
+        "Source: Business Standard",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-2161658374542743636",
+      "id": "art-eco-5267686432656967595",
       "category": "Economy & Industry Hiring",
       "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7229869358150437603",
+      "id": "art-eco-4820174050758130847",
+      "category": "Economy & Industry Hiring",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3700470536934855817",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3559839533482269150",
+      "id": "art-eco-7315980275686464302",
       "category": "Economy & Industry Hiring",
       "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8485801928276822302",
+      "id": "art-gov-10189596498105736",
       "category": "Governance & Schemes Desk",
-      "title": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility",
+      "title": "Want a job abroad? Telangana offers up to Rs 1.7 lakh subsidy for unemployed youth",
       "tag": "CONFIRMED",
-      "sources": "YouTube",
-      "body": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ET Education",
+      "body": "Want a job abroad? Telangana offers up to Rs 1.7 lakh subsidy for unemployed youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: YouTube",
+        "Source: ET Education",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5857196772512731122",
+      "category": "Governance & Schemes Desk",
+      "title": "Empowering Youth, Transforming India",
+      "tag": "CONFIRMED",
+      "sources": "www.pib.gov.in",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: www.pib.gov.in",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2967997242735084270",
+      "id": "art-gov-7922968784753634547",
       "category": "Governance & Schemes Desk",
-      "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
+      "title": "Telangana Offers Up To Rs 1.75 Lakh Subsidy For Youth Seeking Jobs Abroad",
       "tag": "CONFIRMED",
-      "sources": "BioTecNika",
-      "body": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Telangana Offers Up To Rs 1.75 Lakh Subsidy For Youth Seeking Jobs Abroad. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: BioTecNika",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2506742464656239467",
+      "id": "art-gov-3562467797903449087",
       "category": "Governance & Schemes Desk",
-      "title": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov",
+      "title": "Rajasthan CM meets BJYM office-bearers urges stronger outreach among youth",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Week",
+      "body": "Rajasthan CM meets BJYM office-bearers urges stronger outreach among youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4112158067275648372",
-      "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
-      "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Source: The Week",
         "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-5902763212375779565",
+      "id": "art-gov-5057877611659301848",
       "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "title": "NDA 3.0 completes 200 days in Assam; CM Sarma highlights welfare schemes, jobs",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Tripuratimes",
+      "body": "NDA 3.0 completes 200 days in Assam; CM Sarma highlights welfare schemes, jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 17 hours ago"
+        "Source: Tripuratimes",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3947132820915404783",
+      "id": "art-gov-6258736150410747704",
       "category": "Governance & Schemes Desk",
-      "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
+      "title": "Toyota Kirloskar Motor Launches Technical Education Programme in Sikkim",
       "tag": "CONFIRMED",
-      "sources": "TheWire.in",
-      "body": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Machine Maker",
+      "body": "Toyota Kirloskar Motor Launches Technical Education Programme in Sikkim. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: TheWire.in",
-        "Update: Yesterday"
+        "Source: Machine Maker",
+        "Update: 21 minutes ago"
       ]
     }
   ]
