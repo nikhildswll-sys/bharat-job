@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-931660703760416303",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4305045476195849020",
+      "id": "art-top-7395029732226597543",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5852789072127582400",
+      "id": "art-top-5470319135934893601",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8134675717339678332",
       "category": "Jobs & Recruitment Desk",
       "title": "Innovsource Phlebotomist Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-879550236406815994",
+      "id": "art-top-2676658337005444830",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5979000737953802845",
+      "id": "art-top-2248424670777223115",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7985711439723509469",
+      "id": "art-top-2231258815462858151",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCHRC Visakhapatnam Technician (Transfusion Medicine) Recruitment 2026: Walk-in for 2 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3296759906682293149",
+      "id": "art-top-9049661207456095806",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM TN Staff Nurse Recruitment 2026 – Apply Offline for 13 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7385920527291634610",
+      "id": "art-edt-4227300698895016578",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 28 minutes ago"
+        "Published: 39 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4997895421550382560",
+      "id": "art-edt-1721926474807490148",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 (OUT) at upessc.up.gov.in: Download Hall Ticket PDF Link Active Here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 (OUT) at upessc.up.gov.in: Download Hall Ticket PDF Link Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 54 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-7063385724719606312",
+      "id": "art-edt-7997700390893195362",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 OUT, Download Hall Ticket PDF @upessc.org",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 OUT, Download Hall Ticket PDF @upessc.org. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 43 minutes ago"
+        "Published: 54 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8678032371677564245",
+      "id": "art-edt-1628503048973305925",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5741856428558009903",
+      "id": "art-edt-8528480251049911379",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7673035982480879867",
+      "id": "art-edt-9197911902446403236",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1519298172905453493",
+      "id": "art-eco-8353755456607360016",
       "category": "Economy & Industry Hiring",
       "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1148272250351566247",
+      "id": "art-eco-1814259645159032493",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7938832863030718547",
+      "id": "art-eco-496651856819928058",
       "category": "Economy & Industry Hiring",
       "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5026596930385541160",
-      "category": "Economy & Industry Hiring",
-      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-3070296715175181221",
+      "id": "art-eco-9090713231015334669",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5472992208378228945",
+      "id": "art-eco-1122116835380068293",
+      "category": "Economy & Industry Hiring",
+      "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "Air India looks to restructure workforce of 30,000 employees - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-eco-203957610689473310",
       "category": "Economy & Industry Hiring",
       "title": "India’s informal sector clocks 17 pc rise in employment in July-Sep",
       "tag": "REPORTED",
@@ -477,11 +477,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s informal sector clocks 17 pc rise in employment in July-Sep. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: EdexLive",
-        "Timeline: 15 hours ago"
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-6367770089597069922",
+      "id": "art-gov-192123290361011944",
+      "category": "Governance & Schemes Desk",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
+      "tag": "CONFIRMED",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-6614951251189195078",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility",
       "tag": "CONFIRMED",
@@ -493,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2046692465461841383",
-      "category": "Governance & Schemes Desk",
-      "title": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4215486183897244530",
+      "id": "art-gov-3766986695142155549",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4142503399168235042",
+      "id": "art-gov-9133788888494301840",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -529,27 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6417229516363631223",
+      "id": "art-gov-1222871292004527594",
       "category": "Governance & Schemes Desk",
-      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
+      "title": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: Yesterday"
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-3764901119915083177",
+      "id": "art-gov-8876013140366163781",
       "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 15 hours ago"
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: 16 hours ago"
       ]
     }
   ]
