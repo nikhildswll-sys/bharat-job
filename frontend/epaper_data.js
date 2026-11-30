@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
+    "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 30 November 2026",
-    "content": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 30 November 2026",
+    "content": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-843374965364154351",
+      "id": "art-top-6365317172343476178",
       "category": "Jobs & Recruitment Desk",
-      "title": "KEA FDA SDA Recruitment 2026 Out For 5431 Posts, Apply last Day Today (30 November)",
+      "title": "District Programme Officer, Jhansi Anganwadi Sahayika Recruitment 2026 – Apply Online for 57 Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KEA FDA SDA Recruitment 2026 Out For 5431 Posts, Apply last Day Today (30 November). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Programme Officer, Jhansi Anganwadi Sahayika Recruitment 2026 – Apply Online for 57 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 4 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8082492444591525289",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Group D Physical Test Date 2026, Check Exam Schedule",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Group D Physical Test Date 2026, Check Exam Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8776495560228811956",
+      "id": "art-top-575537217452490885",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket for Re-Exam",
+      "title": "District Programme Officer Raebareli Anganwadi Sahayika Recruitment 2026 – Apply Online for 172 Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CPO Admit Card 2026 Out at ssc.gov.in, Download Hall Ticket for Re-Exam. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Programme Officer Raebareli Anganwadi Sahayika Recruitment 2026 – Apply Online for 172 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9175247141549806874",
+      "id": "art-top-1265581185481891580",
       "category": "Jobs & Recruitment Desk",
-      "title": "Indian Army Agniveer Result 2026 Out at joinindianarmy.nic.in. Download Zone-wise Merit List PDF",
+      "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Indian Army Agniveer Result 2026 Out at joinindianarmy.nic.in. Download Zone-wise Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Nalanda University Placement Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-978199923407351107",
+      "id": "art-top-8417419641613774941",
       "category": "Jobs & Recruitment Desk",
-      "title": "UP District Programme Officer Recruitment 2026 Out, Apply for Anganwadi Sahayika & Other Posts",
+      "title": "District Court, Thrissur Confidential Assistant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP District Programme Officer Recruitment 2026 Out, Apply for Anganwadi Sahayika & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Court, Thrissur Confidential Assistant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 16 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-204112559608898849",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Location",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Location. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1418933711082928679",
+      "id": "art-top-4170467188892600627",
       "category": "Jobs & Recruitment Desk",
-      "title": "TSLPRB Police SI Question Paper 2026 Out, Download Telangana పోలీసు ఎస్.ఐ. Paper PDF",
+      "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "TSLPRB Police SI Question Paper 2026 Out, Download Telangana పోలీసు ఎస్.ఐ. Paper PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 27 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5749536702327725032",
+      "id": "art-top-6209077983789651825",
+      "category": "Jobs & Recruitment Desk",
+      "title": "VNMKV Course Teacher Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "VNMKV Course Teacher Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3186291844893600590",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-6981519901816568060",
       "category": "Admit Cards & Exam Desk",
       "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6399003999244805624",
+      "id": "art-edt-8351770764523855004",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
       "tag": "REPORTED",
@@ -357,23 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 38 minutes ago"
+        "Published: 47 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3635076050517359887",
+      "id": "art-edt-8217371718684379122",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET admit card 2026 out at upessc.up.gov.in; check how to download",
+      "title": "CTET December admit card: Check expected date, download steps and details",
       "tag": "REPORTED",
       "sources": "Business Standard",
-      "body": "UP Super TET admit card 2026 out at upessc.up.gov.in; check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "CTET December admit card: Check expected date, download steps and details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
         "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-8678657823134453480",
+      "id": "art-edt-4662790071058112912",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan CET 12th Level Admit Card 2026 OUT: Download Hall Ticket at recruitment.rajasthan.gov.in- Get Direct Link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1697170488469582029",
+      "id": "art-edt-7944027386627038359",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -397,31 +397,91 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2126068423748097763",
+      "id": "art-edt-6798064683760888019",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET 2026 admit card released; check steps to download",
+      "title": "UP Super TET admit card 2026 out at upessc.up.gov.in; exam on December 3",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "UP Super TET 2026 admit card released; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "UP Super TET admit card 2026 out at upessc.up.gov.in; exam on December 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Indian Express",
+        "Source: Careers360",
         "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-9075609060044280055",
-      "category": "Governance & Schemes Desk",
-      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
-      "tag": "CONFIRMED",
-      "sources": "Telegraph India",
-      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-4687869321338180407",
+      "category": "Economy & Industry Hiring",
+      "title": "India's jobs crisis needs state action, not blame for business leaders",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Telegraph India",
-        "Update: 5 hours ago"
+        "Source: Business Standard",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-5015929800974120784",
+      "id": "art-eco-255890997071034714",
+      "category": "Economy & Industry Hiring",
+      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+      "tag": "REPORTED",
+      "sources": "The New York Times",
+      "body": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The New York Times",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-4577585568801639608",
+      "category": "Economy & Industry Hiring",
+      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1118698773192688369",
+      "category": "Economy & Industry Hiring",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6692220988769102213",
+      "category": "Economy & Industry Hiring",
+      "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "HSBC to cut hundreds of jobs in India as part of restructuring: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-eco-5215634624782832709",
+      "category": "Economy & Industry Hiring",
+      "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-gov-3241396411535100970",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility",
       "tag": "CONFIRMED",
@@ -433,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1797490787253698936",
-      "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5568893168183824457",
+      "id": "art-gov-2170778367276251727",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -457,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6013723667786808040",
+      "id": "art-gov-272264123417794701",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -469,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5182662971901755392",
+      "id": "art-gov-2401324892509586371",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -478,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7751318305201597872",
+      "category": "Governance & Schemes Desk",
+      "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
+      "tag": "CONFIRMED",
+      "sources": "TheWire.in",
+      "body": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: TheWire.in",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7647267666566855070",
+      "category": "Governance & Schemes Desk",
+      "title": "UTDB Recruitment 2026 – Apply Offline for 8 DEO, Additional Project Director and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UTDB Recruitment 2026 – Apply Offline for 8 DEO, Additional Project Director and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 20 minutes ago"
       ]
     }
   ]
