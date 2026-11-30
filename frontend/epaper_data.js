@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4299823608850958503",
+      "id": "art-top-6459155794964642458",
       "category": "Jobs & Recruitment Desk",
       "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -259,12 +259,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3926580161097851972",
+      "id": "art-top-6331181739913324196",
       "category": "Jobs & Recruitment Desk",
-      "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
+      "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "BHEL Recruitment 2026: 33 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Nalanda University Placement Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-786921348753774084",
+      "id": "art-top-8014047801411986436",
       "category": "Jobs & Recruitment Desk",
       "title": "District Court, Thrissur Confidential Assistant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5989475806949034894",
+      "id": "art-top-2616222397160379709",
       "category": "Jobs & Recruitment Desk",
       "title": "Innovsource Phlebotomist Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2127961113968263359",
+      "id": "art-top-4952035389279083431",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3164983573182078299",
+      "id": "art-top-7318736679385415381",
+      "category": "Jobs & Recruitment Desk",
+      "title": "VNMKV Course Teacher Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "VNMKV Course Teacher Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4128121476588432167",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,20 +337,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8842777798972992828",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HBCHRC Visakhapatnam Technician (Transfusion Medicine) Recruitment 2026: Walk-in for 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HBCHRC Visakhapatnam Technician (Transfusion Medicine) Recruitment 2026: Walk-in for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "id": "art-edt-7102954820595624430",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Source: Education Times",
+        "Published: 18 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2876283449914610141",
+      "id": "art-edt-4572390110624075569",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Super TET Admit Card 2026 (OUT) at upessc.up.gov.in: Download Hall Ticket PDF Link Active Here",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "UP Super TET Admit Card 2026 (OUT) at upessc.up.gov.in: Download Hall Ticket PDF Link Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7299516747626630058",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -349,31 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5046961026523815175",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 6 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-8149433790601212639",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET Admit Card 2026 (OUT) at upessc.up.gov.in: Download Hall Ticket PDF Link Active Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UP Super TET Admit Card 2026 (OUT) at upessc.up.gov.in: Download Hall Ticket PDF Link Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-2375831440433958807",
+      "id": "art-edt-1433416428340959598",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 OUT at upessc.up.gov.in: Here's direct link, steps to download hall ticket",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 OUT at upessc.up.gov.in: Here's direct link, steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 35 minutes ago"
+        "Published: 47 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2083421509771154545",
+      "id": "art-edt-3556720664473786476",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-275732659916206877",
+      "id": "art-edt-7789475930386959327",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 OUT, Download Hall Ticket PDF @upessc.org",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7834517261294929496",
+      "id": "art-eco-7118183714818304895",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7266514899235789614",
+      "id": "art-eco-1954805804308582568",
       "category": "Economy & Industry Hiring",
       "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6775528520414023782",
+      "id": "art-eco-7930468878638073705",
       "category": "Economy & Industry Hiring",
       "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2057851545293726714",
+      "id": "art-eco-7218291650518503292",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2270262183191648887",
+      "id": "art-eco-3991573901067224278",
       "category": "Economy & Industry Hiring",
       "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2264776394857123012",
+      "id": "art-eco-760514358998744725",
       "category": "Economy & Industry Hiring",
       "title": "India’s informal sector clocks 17 pc rise in employment in July-Sep",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s informal sector clocks 17 pc rise in employment in July-Sep. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: EdexLive",
-        "Timeline: 16 hours ago"
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-8765953028304411685",
+      "id": "art-gov-4373030750802828534",
       "category": "Governance & Schemes Desk",
       "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6198020463822650954",
+      "id": "art-gov-8058810826609496649",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility",
       "tag": "CONFIRMED",
@@ -505,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6986773739315284799",
+      "id": "art-gov-3926727395554743237",
+      "category": "Governance & Schemes Desk",
+      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-804586574919178653",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8496604663230992429",
+      "id": "art-gov-7753459767118412266",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-931920780198706079",
+      "id": "art-gov-7869987659155288255",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4639747254953558412",
-      "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
-      "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: 16 hours ago"
       ]
     }
   ]
