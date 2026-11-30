@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-940235471776069676",
+      "id": "art-top-7136782771543029102",
       "category": "Jobs & Recruitment Desk",
       "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4737539480155737620",
+      "id": "art-top-9191026544237258178",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,33 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5348952956438602328",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Nalanda University Placement Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-766509762576263218",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District Court, Thrissur Confidential Assistant Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Court, Thrissur Confidential Assistant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2659744831762017778",
+      "id": "art-top-9008104151094665566",
       "category": "Jobs & Recruitment Desk",
       "title": "Innovsource Phlebotomist Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7477704954264402833",
+      "id": "art-top-5841880921336190243",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3315541770227240479",
+      "id": "art-top-8924525897133509508",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -337,7 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8471168365773010160",
+      "id": "art-top-6528476599128858271",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HBCHRC Visakhapatnam Technician (Transfusion Medicine) Recruitment 2026: Walk-in for 2 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "HBCHRC Visakhapatnam Technician (Transfusion Medicine) Recruitment 2026: Walk-in for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5648564809426209295",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NHM TN Staff Nurse Recruitment 2026 – Apply Offline for 13 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHM TN Staff Nurse Recruitment 2026 – Apply Offline for 13 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-8503779077946096202",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC RAS Prelims 2026 exam city details released; admit card on December 3: Direct link to download here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4848340903487006657",
+      "id": "art-edt-2565805292099667413",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8560622202488963513",
+      "id": "art-edt-3367893942471449332",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 17 hours ago"
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-4612147503313375866",
+      "id": "art-edt-7604635486346407082",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-6004126230422007671",
+      "id": "art-edt-5314778143013866561",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5331235885370309785",
+      "id": "art-edt-7737911690693505479",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET 2026 Admit Card to Be Released Soon at ctet.nic.in; Check Exam Details",
       "tag": "REPORTED",
@@ -409,7 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6788354718972659444",
+      "id": "art-eco-5611780086589097110",
+      "category": "Economy & Industry Hiring",
+      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+      "tag": "REPORTED",
+      "sources": "The New York Times",
+      "body": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The New York Times",
+        "Timeline: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2674403871889537715",
       "category": "Economy & Industry Hiring",
       "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
@@ -421,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7513346521411351271",
-      "category": "Economy & Industry Hiring",
-      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
-      "tag": "REPORTED",
-      "sources": "The New York Times",
-      "body": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New York Times",
-        "Timeline: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6635438443531145047",
+      "id": "art-eco-7009115514523871850",
       "category": "Economy & Industry Hiring",
       "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3672716906289903141",
+      "id": "art-eco-1781753190134897134",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2380474306347945890",
+      "id": "art-eco-7268518660265157941",
       "category": "Economy & Industry Hiring",
       "title": "India’s informal sector clocks 17 pc rise in employment in July-Sep",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1204294363283567379",
+      "id": "art-eco-5743563825835749985",
       "category": "Economy & Industry Hiring",
       "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7994089927588289577",
+      "id": "art-gov-8647840556596909232",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3635240290421137800",
+      "id": "art-gov-3934035558762254805",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-657480883796728305",
+      "id": "art-gov-8437531531599392669",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7070790666454473084",
+      "id": "art-gov-8278884933136517500",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-995321303038419106",
+      "id": "art-gov-200990602026121855",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4914467322934130483",
+      "id": "art-gov-4948451208959998605",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
