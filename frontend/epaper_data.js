@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7692428807623506259",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2460337810075356714",
+      "id": "art-top-8991596228118266830",
       "category": "Jobs & Recruitment Desk",
       "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -272,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9035671494018163149",
+      "id": "art-top-6344035809298032834",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Jhansi Anganwadi Sahayika Recruitment 2026 – Apply Online for 57 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6474066257132186919",
+      "id": "art-top-1392943755539087097",
       "category": "Jobs & Recruitment Desk",
       "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6494865946659414018",
+      "id": "art-top-3284736384020109863",
       "category": "Jobs & Recruitment Desk",
       "title": "District Court, Thrissur Confidential Assistant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5401794749324472378",
+      "id": "art-top-4476085654642451724",
       "category": "Jobs & Recruitment Desk",
       "title": "VNMKV Course Teacher Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-707226285449109776",
+      "id": "art-top-7637573099075462911",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2986644568165987239",
+      "id": "art-top-1596281659236743852",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-379896518719369978",
       "category": "Admit Cards & Exam Desk",
       "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
       "tag": "REPORTED",
@@ -349,55 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7340627226368057109",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-6620524202087039835",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET admit card 2026 out at upessc.up.gov.in; check how to download",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "UP Super TET admit card 2026 out at upessc.up.gov.in; check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-702131369544157748",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Rajasthan CET 12th Level Admit Card 2026 OUT: Download Hall Ticket at recruitment.rajasthan.gov.in- Get Direct Link",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Rajasthan CET 12th Level Admit Card 2026 OUT: Download Hall Ticket at recruitment.rajasthan.gov.in- Get Direct Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4668912288845457594",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET 2026 admit card released; check steps to download",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "UP Super TET 2026 admit card released; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-95560100044841551",
+      "id": "art-edt-3878921132777728241",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -409,7 +361,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5907117040815892725",
+      "id": "art-edt-3106943862371934759",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-5748707629997463272",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Super TET admit card 2026 out at upessc.up.gov.in; check how to download",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "UP Super TET admit card 2026 out at upessc.up.gov.in; check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-167595387101194273",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-6586798396967582454",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Rajasthan CET 12th Level Admit Card 2026 OUT: Download Hall Ticket at recruitment.rajasthan.gov.in- Get Direct Link",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "Rajasthan CET 12th Level Admit Card 2026 OUT: Download Hall Ticket at recruitment.rajasthan.gov.in- Get Direct Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7812636246144904534",
       "category": "Economy & Industry Hiring",
       "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8367109691077278734",
+      "id": "art-eco-5679406047171032645",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5981763614044615126",
+      "id": "art-eco-412175324849411048",
       "category": "Economy & Industry Hiring",
       "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3979667535094245117",
+      "id": "art-eco-8846631978423695837",
       "category": "Economy & Industry Hiring",
       "title": "Hema Malik Exits Omnicom Media India After 31-Year Career",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9169580501972920377",
+      "id": "art-eco-6432262831256959892",
       "category": "Economy & Industry Hiring",
       "title": "HSBC redraws its India finance workforce map, hundreds of jobs face potential cuts - People Matters",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6979398101947193602",
+      "id": "art-eco-507496700966613770",
       "category": "Economy & Industry Hiring",
       "title": "India to create 50 lakh manufacturing jobs in 5 years: Skills you will need",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-756340212752914657",
+      "id": "art-gov-7868617789787704995",
       "category": "Governance & Schemes Desk",
-      "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
+      "title": "Want a job abroad? Telangana offers up to Rs 1.7 lakh subsidy for unemployed youth",
       "tag": "CONFIRMED",
-      "sources": "BioTecNika",
-      "body": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ET Education",
+      "body": "Want a job abroad? Telangana offers up to Rs 1.7 lakh subsidy for unemployed youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: BioTecNika",
-        "Update: 1 hour ago"
+        "Source: ET Education",
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-4092599050669973021",
+      "id": "art-gov-139507099760327282",
       "category": "Governance & Schemes Desk",
-      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
+      "title": "Yuvasree: Can Financial Assistance Improve Youth Employability? - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
-      "sources": "Telegraph India",
-      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "IMPRI Impact and Policy Research Institute",
+      "body": "Yuvasree: Can Financial Assistance Improve Youth Employability? - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Telegraph India",
-        "Update: 6 hours ago"
+        "Source: IMPRI Impact and Policy Research Institute",
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-7365629723442770779",
+      "id": "art-gov-6415675029672977612",
       "category": "Governance & Schemes Desk",
-      "title": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility",
+      "title": "Union Ministers Smt. Annpurna Devi and Shri Jayant Chaudhary launch NAVYA 2.0 in Haridwar",
       "tag": "CONFIRMED",
-      "sources": "YouTube",
-      "body": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "www.pib.gov.in",
+      "body": "Union Ministers Smt. Annpurna Devi and Shri Jayant Chaudhary launch NAVYA 2.0 in Haridwar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: YouTube",
+        "Source: www.pib.gov.in",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8175662340293855233",
+      "id": "art-gov-5433679184264743703",
       "category": "Governance & Schemes Desk",
-      "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
+      "title": "Telangana Offers Up To Rs 1.75 Lakh Subsidy For Youth Seeking Jobs Abroad",
       "tag": "CONFIRMED",
-      "sources": "TheWire.in",
-      "body": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Telangana Offers Up To Rs 1.75 Lakh Subsidy For Youth Seeking Jobs Abroad. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: TheWire.in",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2544168968983337231",
+      "id": "art-gov-4941876965758905014",
       "category": "Governance & Schemes Desk",
-      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
+      "title": "NDA 3.0 completes 200 days in Assam; CM Sarma highlights welfare schemes, jobs",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Tripuratimes",
+      "body": "NDA 3.0 completes 200 days in Assam; CM Sarma highlights welfare schemes, jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
+        "Source: Tripuratimes",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7886531654523090801",
+      "id": "art-gov-7798534507060806836",
       "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "title": "Niti Aayog Member Reviews Implementation Of Welfare Schemes In AP",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Niti Aayog Member Reviews Implementation Of Welfare Schemes In AP. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 21 hours ago"
+        "Source: Deccan Chronicle",
+        "Update: Yesterday"
       ]
     }
   ]
