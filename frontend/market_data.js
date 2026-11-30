@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "01 Dec 2026 | 05:01 AM IST",
+    "timestamp": "01 Dec 2026 | 05:11 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -70,9 +70,9 @@ window.ROZGAR_MARKET = {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 120.34,
-            "change": "-1.43",
-            "percent": "-1.18%",
+            "rate": 120.36,
+            "change": "-1.42",
+            "percent": "-1.16%",
             "is_up": false
         },
         {
@@ -97,16 +97,16 @@ window.ROZGAR_MARKET = {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 61.06,
-            "change": "-0.77",
-            "percent": "-1.25%",
+            "rate": 61.07,
+            "change": "-0.76",
+            "percent": "-1.23%",
             "is_up": false
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 71.51,
+            "rate": 71.52,
             "change": "-0.54",
             "percent": "-0.75%",
             "is_up": false
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹124,720",
-            "raw_price": 124720.0,
-            "percent": "-0.23%",
+            "price": "₹124,690",
+            "raw_price": 124690.0,
+            "percent": "-0.29%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹114,240",
-            "raw_price": 114240.0,
-            "percent": "-0.23%",
+            "price": "₹114,220",
+            "raw_price": 114220.0,
+            "percent": "-0.29%",
             "is_up": false
         },
         {
@@ -152,7 +152,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-0.22%",
+            "percent": "-0.32%",
             "is_up": false
         },
         {
