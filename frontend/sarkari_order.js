@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-13-2026-various-posts-2026"
   ],
   "admit_cards": [
+    "ssc-mts-2024-new",
     "upessc-prt-assistant-teacher-2026",
     "ssc-chsl-sep-2026",
     "rpsc-physical-edu-teacher-08-2022",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-cane-supervisor-2026",
     "upsssc-moharir-2022",
     "rrvunl-je-junior-assistant-2026",
-    "gims-noida-staff-nurse-2026",
-    "bhel-artisan-various-trade-post-2026"
+    "gims-noida-staff-nurse-2026"
   ],
   "results": [
     "upcisb-cooperative-bank-2026",
