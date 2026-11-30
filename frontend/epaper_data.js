@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-927387988102336871",
+      "id": "art-top-2267969798373809373",
       "category": "Jobs & Recruitment Desk",
       "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5804671676077489812",
+      "id": "art-top-4772793240743652571",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6139370514245994304",
+      "id": "art-top-7250641017820995608",
       "category": "Jobs & Recruitment Desk",
       "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5505153166585781003",
+      "id": "art-top-1077331009641900908",
       "category": "Jobs & Recruitment Desk",
       "title": "District Court, Thrissur Confidential Assistant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6096598986116210863",
+      "id": "art-top-7004579460448849292",
       "category": "Jobs & Recruitment Desk",
       "title": "Innovsource Phlebotomist Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4566549074145177218",
+      "id": "art-top-6578094496020622255",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7829889042103573779",
+      "id": "art-top-5487310787039558984",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8819430631717907819",
+      "id": "art-edt-3340975922918389731",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC RAS Prelims 2026 exam city details released; admit card on December 3: Direct link to download here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7284388041487460169",
+      "id": "art-edt-7797069674301377666",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3173132242907143364",
+      "id": "art-edt-5743645375045361463",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5414115587409668737",
+      "id": "art-edt-6962228200412484625",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3001158994120122351",
+      "id": "art-edt-8120357155273296577",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6086587485332121192",
+      "id": "art-edt-1058840652500666369",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET 2026 Admit Card to Be Released Soon at ctet.nic.in; Check Exam Details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5860672533816577862",
+      "id": "art-eco-4386666259597098579",
       "category": "Economy & Industry Hiring",
       "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-412501042059552486",
+      "id": "art-eco-2149697253234272934",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8073304312273945636",
-      "category": "Economy & Industry Hiring",
-      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4417406546696113679",
+      "id": "art-eco-4579818534028386390",
       "category": "Economy & Industry Hiring",
       "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
@@ -457,19 +445,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3737387244408154407",
+      "id": "art-eco-8030904605119382376",
       "category": "Economy & Industry Hiring",
-      "title": "India’s informal sector clocks 17 pc rise in employment in July-Sep",
+      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
       "tag": "REPORTED",
-      "sources": "EdexLive",
-      "body": "India’s informal sector clocks 17 pc rise in employment in July-Sep. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: EdexLive",
-        "Timeline: 14 hours ago"
+        "Source: The Times of India",
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-1625403011022126862",
+      "id": "art-eco-2230755478963400722",
+      "category": "Economy & Industry Hiring",
+      "title": "One country, many inequalities",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "One country, many inequalities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-1095735137954284539",
       "category": "Economy & Industry Hiring",
       "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5591973030373228611",
+      "id": "art-gov-6506496886879109056",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7603626765305364009",
-      "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4073354777978581300",
+      "id": "art-gov-1834265464549471099",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1707120964122797712",
+      "id": "art-gov-3813256621381932542",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5264628240974551293",
+      "id": "art-gov-3137138531597758598",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov",
       "tag": "CONFIRMED",
@@ -541,15 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6366369828525907205",
+      "id": "art-gov-4533698606383492497",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5865885830889425752",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 13 hours ago"
+        "Update: 14 hours ago"
       ]
     }
   ]
