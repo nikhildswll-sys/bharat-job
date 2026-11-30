@@ -5190,12 +5190,12 @@
     "slug": "ssc-chsl-sep-2026",
     "source_url": "https://sarkariresult.com.cm/ssc-chsl-sep-2026/",
     "category_id": "admit_cards",
-    "title": "SSC CHSL 10+2 Tier-I Exam City Details 2026",
+    "title": "SSC CHSL 10+2 Tier-I Admit Card 2026",
     "short_title": "SSC CHSL 10+2 Tier-I Admit Card 2026",
     "organization": "Staff Selection Commission (SSC)",
     "post_date": "",
     "update_date": "",
-    "short_info": "Staff Selection Commission (SSC)has released theExam City Detailson itsofficial websitefor the recruitment of theCHSL (10+2) Examination 2026. Theexamwill be conducted on30 November – 31 December 2026,and the last date to submit the application form was07 October 2026.Candidates can also check theirExam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+    "short_info": "Staff Selection Commission (SSC)has released theAdmit Cardon itsofficial websitefor the recruitment of theCHSL (10+2) Examination 2026. Theexamwill be conducted on30 November – 31 December 2026,and the last date to submit the application form was07 October 2026.Candidates can also check theirAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
     "total_vacancies": "2536 Posts",
     "important_dates": {
       "Online Apply Start Date": "07 September 2026",
@@ -5203,8 +5203,8 @@
       "Last Date For Fee Payment": "08 October 2026",
       "Correction Date": "14 – 16 October 2026",
       "Exam Date": "30 November – 31 December 2026",
-      "Exam City Details": "23 November 2026 Available Now",
-      "Admit Card": "Available Soon",
+      "Exam City Details": "23 November 2026",
+      "Admit Card": "26 November 2026 Available Now",
       "Result Declared Date": "Will Be Updated Here Soon"
     },
     "application_fee": {
@@ -5267,7 +5267,15 @@
           "is_official_portal": true
         }
       ],
-      "download_admit_card": [],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
       "download_answer_key": [],
       "download_result": [],
       "download_syllabus": [],
@@ -5302,6 +5310,13 @@
         "label": "Staff Selection Commission (SSC)",
         "text": "Click Here",
         "url": "https://ssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
         "is_pdf": false,
         "is_official_portal": true
       },
@@ -5356,6 +5371,263 @@
       }
     ],
     "status": "Admit Card Out"
+  },
+  {
+    "id": "sav-bihar-class-6-2026",
+    "slug": "sav-bihar-class-6-2026",
+    "source_url": "https://sarkariresult.com.cm/sav-bihar-class-6-2026/",
+    "category_id": "results",
+    "title": "SAV Bihar Class 6 Pre Result 2027",
+    "short_title": "SAV Bihar Class 6 Pre Result 2027",
+    "organization": "SAV Bihar Class 6 Pre Result 2027",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Bihar School Examination Board (BSEB-SAV),has releasedthe Pre Resulton itsofficial websitefor admission toClass 6 (VI)inSimultala Awasiya Vidyalaya (SAV), Simultala, Jamui, Biharfor theacademic session 2027–28. This admission is for120 seats. TheSAVapplication form started on03 August 2026, and the last date to submit the application form was28 August 2026 Extended. Candidates must check the complete details for theSAV Bihar Class 6 Admission Form 2027–28given below.",
+    "total_vacancies": "120 Seats",
+    "important_dates": {
+      "Online Apply Start Date": "03 August 2026",
+      "Online Apply Last Date": "28 August 2026 Extended",
+      "Fee Payment Last Date": "28 September 2026",
+      "Pre Exam Date": "24 October 2026",
+      "Dummy Admit Card Available": "09 September 2026",
+      "Pre Admit Card Available": "09 October 2026",
+      "Pre Result Declared Date": "29 November 2026 Available Now"
+    },
+    "application_fee": {
+      "General, EBC, EWS, BC": "Rs. 200/",
+      "SC / ST Candidates": "Rs. 50/"
+    },
+    "age_limit": {
+      "Minimum Age": "10 years",
+      "Maximum Age": "12 years",
+      "Age Rule": "Age relaxations as per the rules mentioned on SAV notification."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "SAV Class-VI",
+        "total": "00 Posts",
+        "eligibility": "“The candidate must be studying in Class 5 in a recognized school of Bihar.”"
+      },
+      {
+        "post_name": "24",
+        "total": "02 Posts",
+        "eligibility": "“The candidate must be studying in Class 5 in a recognized school of Bihar.”"
+      }
+    ],
+    "category_wise_vacancies": [
+      [
+        "Category",
+        "UR",
+        "EBC",
+        "BC",
+        "EWS",
+        "SC",
+        "ST",
+        "BC Female"
+      ],
+      [
+        "SAV Class-VI",
+        "24",
+        "11",
+        "07",
+        "06",
+        "11",
+        "01",
+        "00"
+      ],
+      [
+        "24",
+        "11",
+        "07",
+        "06",
+        "09",
+        "01",
+        "02"
+      ]
+    ],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Pre Exam Mains Exam",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://www.biharsimultala.com/login",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Date Extend Notice",
+          "text": "Download PDF",
+          "url": "https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/simultala-6-noti-18-08-26.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/vigyapti.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Pre Admit Card",
+          "text": "Click Here",
+          "url": "https://www.biharsimultala.com/login",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Pre Admit Card Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SAB-Class-6-Pre-Admit-Card-2027-Notice.jpg",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Dummy Admit Card",
+          "text": "Click Here",
+          "url": "https://www.biharsimultala.com/login",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Dummy Admit Card Notice",
+          "text": "Download PDF",
+          "url": "https://d1jc693cg4vn2g.cloudfront.net/https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/KV+-759+Advt+for+Dummy+Admit+Card+SAV+2027.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Pre Result",
+          "text": "Download PDF",
+          "url": "https://api.biharsimultala.com/files/others/boy-selected.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Pre Result",
+          "text": "Download PDF",
+          "url": "https://api.biharsimultala.com/files/others/girl-selected.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "Bihar SAV Official Website",
+          "text": "Click Here",
+          "url": "http://www.savbihar.ac.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Bihar School Examination Board (BSEB-SAV),",
+        "text": "Click Here",
+        "url": "https://www.biharsimultala.com/login",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Pre Result",
+        "text": "Download PDF",
+        "url": "https://api.biharsimultala.com/files/others/boy-selected.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Pre Result",
+        "text": "Download PDF",
+        "url": "https://api.biharsimultala.com/files/others/girl-selected.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Pre Admit Card",
+        "text": "Click Here",
+        "url": "https://www.biharsimultala.com/login",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Pre Admit Card Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/SAB-Class-6-Pre-Admit-Card-2027-Notice.jpg",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Dummy Admit Card",
+        "text": "Click Here",
+        "url": "https://www.biharsimultala.com/login",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Dummy Admit Card Notice",
+        "text": "Download PDF",
+        "url": "https://d1jc693cg4vn2g.cloudfront.net/https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/KV+-759+Advt+for+Dummy+Admit+Card+SAV+2027.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://www.biharsimultala.com/login",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Date Extend Notice",
+        "text": "Download PDF",
+        "url": "https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/simultala-6-noti-18-08-26.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/vigyapti.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Declaration Form",
+        "text": "Download PDF",
+        "url": "https://d1jc693cg4vn2g.cloudfront.net/simultala-sixth/headmaster_declaration.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Bihar SAV Official Website",
+        "text": "Click Here",
+        "url": "http://www.savbihar.ac.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
   },
   {
     "id": "upcisb-cooperative-bank-2026",
@@ -11995,520 +12267,6 @@
         "label": "SSC Official Website",
         "text": "Click Here",
         "url": "https://ssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared"
-  },
-  {
-    "id": "railway-rrb-group-d-level-1-recruitment-2026-online",
-    "slug": "railway-rrb-group-d-level-1-recruitment-2026-online",
-    "source_url": "https://sarkariresult.com.cm/railway-rrb-group-d-level-1-recruitment-2026-online/",
-    "category_id": "results",
-    "title": "Railway RRB Group D CBT-I Result 2026",
-    "short_title": "Railway RRB Group D CBT-I Result 2026 - Out",
-    "organization": "Railway Recruitment Board (RRB)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Railway Recruitment Boards (RRB),has released theResulton itsofficial websitefor the recruitment ofGroup-D (Level-1) posts across various railway zones in India.Theexamwas conducted on03, 06, 09, 17, 21 & 25 August 2026.and thelast dateto submit the application form was09 March 2026.Candidates can also check theirResult Soonby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. CEN 09/2025)",
-    "total_vacancies": "22,195 Posts",
-    "important_dates": {
-      "Notification Date": "30 January 2026",
-      "Online Apply Start Date": "31 January 2026",
-      "Online Apply Last Date": "09 March 2026 Extended",
-      "Last Date For Fee Payment": "11 March 2026",
-      "Correction Date": "12 – 21 March 2026",
-      "CBT-I Exam Date": "03-21 August 2026",
-      "Revised Tentative Exam Schedule": "03, 06, 09, 17, 21 & 25 August 2026",
-      "Exam City Details": "24 July 2026",
-      "Admit Card": "31 July 2026",
-      "Answer Key": "07 September 2026",
-      "Result Date": "12 November 2026 Available Now"
-    },
-    "application_fee": {
-      "General, OBC,": "₹ 500/",
-      "SC/ ST/ EBC / Female / Transgender": "₹ 250/"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "33 Years",
-      "Age Rule": "RRB provides age relaxation for the Group D Various Posts in Level 1 position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "RRB Zone Name",
-        "total": "Check Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Mumbai",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Ranchi",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Patna",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Muzaffarpur",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Ahmedabad",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Allahabad",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Gorakhpur",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Bhopal",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Ajmer",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Chandigarh",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Guhawati",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Bilaspur",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Jammu-Srinagar",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Kolkata",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Siliguri",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Malda",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Bhubneshwar",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Thrivanthapuram",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Secunderabad",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Bangalore",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      },
-      {
-        "post_name": "RRB Chennai",
-        "total": "Result",
-        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Computer Based Test (CBT-1) Physical Efficiency Test Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://www.rrbapply.gov.in/#/auth/landing",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Revised Exam Schedule Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1785395249352REVISED_TENTATIVE_CBT_SCHEDULE_FOR_CEN_09_2025.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Date Extend Notice",
-          "text": "Download PDF",
-          "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/Corrigendum-4-CEN-09-2025-02.03.2026-Hindi.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Date Extend Notice",
-          "text": "Download PDF",
-          "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/Corrigendum-4-CEN-09-2025-02.03.2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/CEN_-09-2025_Hindi.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/CEN_-09-2025_English.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Revised Vacancy Notice",
-          "text": "Download PDF",
-          "url": "https://www.rrbjammu.nic.in/09-2025/Corrigendum-2%2009%202025.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Revised Date Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/RRB-Group-D-CEN-09_2025-Corrigendum-Notice.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Short Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/Railway-RRB-CEN-09_2025-Group-D-Recruitment-2025-26-Short-Notice-1_page-0001.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101714/login.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "RRB Ranchi",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1794501876575PET_Result-merged.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "RRB Patna",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1794489461686cbt_result_09_2025.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "RRB Allahabad",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "RRB Gorakhpur",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1794495634078LEVEL-1-09-2025_RESULT_PUBLICATION.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "RRB Bhopal",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/179448751636715-BHOPAL-RRB_Level1_CEN_09_2025_Provisional_Publishing_report-v1.0.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "RRB Group D Official Website",
-          "text": "Click Here",
-          "url": "https://indianrailways.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Download Answer Key",
-          "text": "Click Here",
-          "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101714/login.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Application Status Notice",
-          "text": "Click Here",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/6228549409771818973.jpg",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check CBT-I Exam Date Notice",
-          "text": "Click Here",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/1076dc8a-05be-4cfc-ba15-85e2e5bea34f.jpg",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Railway Recruitment Boards (RRB),",
-        "text": "Click Here",
-        "url": "https://indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check RRB Wise Vacancy Details….Click Here",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/CEN_-09-2025_English-59-74.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "RRB Ranchi",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1794501876575PET_Result-merged.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Ranchi",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1794501876575PET_Result-merged.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Patna",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1794489461686cbt_result_09_2025.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Patna",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1794489715525cbt_cutoff_09_2025.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Allahabad",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Allahabad",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Gorakhpur",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1794495634078LEVEL-1-09-2025_RESULT_PUBLICATION.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Gorakhpur",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1794495878263LEVEL-01-CUT-OFF.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Bhopal",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/179448751636715-BHOPAL-RRB_Level1_CEN_09_2025_Provisional_Publishing_report-v1.0.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Bhopal",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/179448751636815-BHOPAL-RRB_Level1_CEN_09_2025_Provisional_Publishing_report-v1.0_Cutoff.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Answer Key",
-        "text": "Click Here",
-        "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101714/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101714/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Exam City Details",
-        "text": "Click Here",
-        "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101714/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Revised Exam Schedule Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1785395249352REVISED_TENTATIVE_CBT_SCHEDULE_FOR_CEN_09_2025.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Online Mock Test Link",
-        "text": "Click Here",
-        "url": "https://dc4-g22.digialm.com/OnlineAssessment/index.html?33015@@M224",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Application Status",
-        "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/home",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Application Status Notice",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/6228549409771818973.jpg",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check CBT-I Exam Date Notice",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/1076dc8a-05be-4cfc-ba15-85e2e5bea34f.jpg",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/landing",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Date Extend Notice",
-        "text": "Download PDF",
-        "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/Corrigendum-4-CEN-09-2025-02.03.2026-Hindi.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Date Extend Notice",
-        "text": "Download PDF",
-        "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/Corrigendum-4-CEN-09-2025-02.03.2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/CEN_-09-2025_Hindi.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/CEN_-09-2025_English.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Revised Vacancy Notice",
-        "text": "Download PDF",
-        "url": "https://www.rrbjammu.nic.in/09-2025/Corrigendum-2%2009%202025.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Revised Date Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/RRB-Group-D-CEN-09_2025-Corrigendum-Notice.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Short Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/Railway-RRB-CEN-09_2025-Group-D-Recruitment-2025-26-Short-Notice-1_page-0001.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "RRB Group D Official Website",
-        "text": "Click Here",
-        "url": "https://indianrailways.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -22052,6 +21810,520 @@
       }
     ],
     "status": "Syllabus Available"
+  },
+  {
+    "id": "railway-rrb-group-d-level-1-recruitment-2026-online",
+    "slug": "railway-rrb-group-d-level-1-recruitment-2026-online",
+    "source_url": "https://sarkariresult.com.cm/railway-rrb-group-d-level-1-recruitment-2026-online/",
+    "category_id": "results",
+    "title": "Railway RRB Group D CBT-I Result 2026",
+    "short_title": "Railway RRB Group D CBT-I Result 2026 - Out",
+    "organization": "Railway Recruitment Board (RRB)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Railway Recruitment Boards (RRB),has released theResulton itsofficial websitefor the recruitment ofGroup-D (Level-1) posts across various railway zones in India.Theexamwas conducted on03, 06, 09, 17, 21 & 25 August 2026.and thelast dateto submit the application form was09 March 2026.Candidates can also check theirResult Soonby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. CEN 09/2025)",
+    "total_vacancies": "22,195 Posts",
+    "important_dates": {
+      "Notification Date": "30 January 2026",
+      "Online Apply Start Date": "31 January 2026",
+      "Online Apply Last Date": "09 March 2026 Extended",
+      "Last Date For Fee Payment": "11 March 2026",
+      "Correction Date": "12 – 21 March 2026",
+      "CBT-I Exam Date": "03-21 August 2026",
+      "Revised Tentative Exam Schedule": "03, 06, 09, 17, 21 & 25 August 2026",
+      "Exam City Details": "24 July 2026",
+      "Admit Card": "31 July 2026",
+      "Answer Key": "07 September 2026",
+      "Result Date": "12 November 2026 Available Now"
+    },
+    "application_fee": {
+      "General, OBC,": "₹ 500/",
+      "SC/ ST/ EBC / Female / Transgender": "₹ 250/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "33 Years",
+      "Age Rule": "RRB provides age relaxation for the Group D Various Posts in Level 1 position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "RRB Zone Name",
+        "total": "Check Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Mumbai",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Ranchi",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Patna",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Muzaffarpur",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Ahmedabad",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Allahabad",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Gorakhpur",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Bhopal",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Ajmer",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Chandigarh",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Guhawati",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Bilaspur",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Jammu-Srinagar",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Kolkata",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Siliguri",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Malda",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Bhubneshwar",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Thrivanthapuram",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Secunderabad",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Bangalore",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      },
+      {
+        "post_name": "RRB Chennai",
+        "total": "Result",
+        "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Computer Based Test (CBT-1) Physical Efficiency Test Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://www.rrbapply.gov.in/#/auth/landing",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Revised Exam Schedule Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1785395249352REVISED_TENTATIVE_CBT_SCHEDULE_FOR_CEN_09_2025.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Date Extend Notice",
+          "text": "Download PDF",
+          "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/Corrigendum-4-CEN-09-2025-02.03.2026-Hindi.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Date Extend Notice",
+          "text": "Download PDF",
+          "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/Corrigendum-4-CEN-09-2025-02.03.2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/CEN_-09-2025_Hindi.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/CEN_-09-2025_English.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Revised Vacancy Notice",
+          "text": "Download PDF",
+          "url": "https://www.rrbjammu.nic.in/09-2025/Corrigendum-2%2009%202025.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Revised Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/RRB-Group-D-CEN-09_2025-Corrigendum-Notice.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Short Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/Railway-RRB-CEN-09_2025-Group-D-Recruitment-2025-26-Short-Notice-1_page-0001.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101714/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "RRB Ranchi",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1794501876575PET_Result-merged.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "RRB Patna",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1794489461686cbt_result_09_2025.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "RRB Allahabad",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "RRB Gorakhpur",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1794495634078LEVEL-1-09-2025_RESULT_PUBLICATION.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "RRB Bhopal",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/179448751636715-BHOPAL-RRB_Level1_CEN_09_2025_Provisional_Publishing_report-v1.0.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "RRB Group D Official Website",
+          "text": "Click Here",
+          "url": "https://indianrailways.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Download Answer Key",
+          "text": "Click Here",
+          "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101714/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Application Status Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/6228549409771818973.jpg",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check CBT-I Exam Date Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/1076dc8a-05be-4cfc-ba15-85e2e5bea34f.jpg",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Railway Recruitment Boards (RRB),",
+        "text": "Click Here",
+        "url": "https://indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check RRB Wise Vacancy Details….Click Here",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/CEN_-09-2025_English-59-74.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "RRB Ranchi",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794501876575PET_Result-merged.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Ranchi",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794501876575PET_Result-merged.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Patna",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794489461686cbt_result_09_2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Patna",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794489715525cbt_cutoff_09_2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Allahabad",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Allahabad",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794499321205Level_1_result_and_cutoff_under_CEN_09_2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Gorakhpur",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794495634078LEVEL-1-09-2025_RESULT_PUBLICATION.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Gorakhpur",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794495878263LEVEL-01-CUT-OFF.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Bhopal",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/179448751636715-BHOPAL-RRB_Level1_CEN_09_2025_Provisional_Publishing_report-v1.0.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Bhopal",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/179448751636815-BHOPAL-RRB_Level1_CEN_09_2025_Provisional_Publishing_report-v1.0_Cutoff.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101714/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101714/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Exam City Details",
+        "text": "Click Here",
+        "url": "https://rrb.digialm.com/EForms/configuredHtml/33128/101714/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Revised Exam Schedule Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1785395249352REVISED_TENTATIVE_CBT_SCHEDULE_FOR_CEN_09_2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Mock Test Link",
+        "text": "Click Here",
+        "url": "https://dc4-g22.digialm.com/OnlineAssessment/index.html?33015@@M224",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Application Status",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/#/auth/home",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Application Status Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/6228549409771818973.jpg",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check CBT-I Exam Date Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/1076dc8a-05be-4cfc-ba15-85e2e5bea34f.jpg",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/#/auth/landing",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Date Extend Notice",
+        "text": "Download PDF",
+        "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/Corrigendum-4-CEN-09-2025-02.03.2026-Hindi.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Date Extend Notice",
+        "text": "Download PDF",
+        "url": "https://rrbahmedabad.gov.in/wp-content/uploads/2026/01/Corrigendum-4-CEN-09-2025-02.03.2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/CEN_-09-2025_Hindi.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/02/CEN_-09-2025_English.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Revised Vacancy Notice",
+        "text": "Download PDF",
+        "url": "https://www.rrbjammu.nic.in/09-2025/Corrigendum-2%2009%202025.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Revised Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/RRB-Group-D-CEN-09_2025-Corrigendum-Notice.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/Railway-RRB-CEN-09_2025-Group-D-Recruitment-2025-26-Short-Notice-1_page-0001.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "RRB Group D Official Website",
+        "text": "Click Here",
+        "url": "https://indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
   },
   {
     "id": "aees-teaching-various-post-2026",

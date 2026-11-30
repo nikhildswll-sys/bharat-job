@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6644398743337561479",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Kowad Arts, Commerce and Science College Principal Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Kowad Arts, Commerce and Science College Principal Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7057834432288946973",
+      "id": "art-top-1725000775905937821",
       "category": "Jobs & Recruitment Desk",
       "title": "PSPCL Lineman Recruitment 2026 - Apply Online for 2500 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5774861862629547720",
+      "id": "art-top-5380837877621172335",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Pratapgarh Recruitment 2026 – Apply Online for 328 Anganwadi Sahayika Posts",
       "tag": "CONFIRMED",
@@ -285,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1891610726403825785",
+      "id": "art-top-6645322980019705234",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Assam Recruitment 2026 – Apply Online for 106 Specialist Doctor Posts",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5793717270296612427",
+      "id": "art-top-7873828794504221233",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6277615338374545190",
+      "id": "art-top-6803232418061350605",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Jhansi Anganwadi Sahayika Recruitment 2026 – Apply Online for 57 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2680638405593389626",
+      "id": "art-top-8526122263719678047",
+      "category": "Jobs & Recruitment Desk",
+      "title": "District Programme Officer Raebareli Anganwadi Sahayika Recruitment 2026 – Apply Online for 172 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Programme Officer Raebareli Anganwadi Sahayika Recruitment 2026 – Apply Online for 172 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-733403102442443025",
       "category": "Jobs & Recruitment Desk",
       "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -337,151 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3241936986800066264",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6947884670428969072",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3170906655094780406",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8362156571997348200",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2969134463955612343",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET admit card 2026 out at upessc.up.gov.in; check how to download",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "UP Super TET admit card 2026 out at upessc.up.gov.in; check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8178050130954735118",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 56 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-7856681092033141274",
+      "id": "art-eco-5915099326520501380",
       "category": "Economy & Industry Hiring",
-      "title": "India's jobs crisis needs state action, not blame for business leaders",
+      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The New York Times",
+      "body": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 17 hours ago"
+        "Source: The New York Times",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-7580081464411986430",
+      "id": "art-eco-1533713477749361343",
       "category": "Economy & Industry Hiring",
-      "title": "Jewar Aerocity emerges as a new hub for employment and investment",
+      "title": "UNITE flags alleged job scam by Salem-based Stackly",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Jewar Aerocity emerges as a new hub for employment and investment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Hindu",
+      "body": "UNITE flags alleged job scam by Salem-based Stackly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 23 minutes ago"
+        "Source: The Hindu",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-5439640360382694092",
+      "id": "art-eco-742804095045580269",
       "category": "Economy & Industry Hiring",
-      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
+      "title": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video",
       "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: TechGig",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-3754546308527836343",
-      "category": "Economy & Industry Hiring",
-      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8271261790972298624",
-      "category": "Economy & Industry Hiring",
-      "title": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring",
-      "tag": "REPORTED",
-      "sources": "Exchange4Media",
-      "body": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Exchange4Media",
+        "Source: Moneycontrol.com",
         "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-8461683373580068708",
+      "id": "art-eco-6584229471979941559",
       "category": "Economy & Industry Hiring",
-      "title": "OpenAI employees reveal 5 skills candidates should have beyond coding",
+      "title": "Beyond salary and job security: Why respect and recognition are more essential in today's—and tomorrow’s—",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "OpenAI employees reveal 5 skills candidates should have beyond coding. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Beyond salary and job security: Why respect and recognition are more essential in today's—and tomorrow’s—. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 29 minutes ago"
+        "Source: The Times of India",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-4387635221073813968",
+      "id": "art-eco-8973139382856180920",
+      "category": "Economy & Industry Hiring",
+      "title": "35 years after liberalisation, India’s youth still prefer a sarkari naukri",
+      "tag": "REPORTED",
+      "sources": "ThePrint",
+      "body": "35 years after liberalisation, India’s youth still prefer a sarkari naukri. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ThePrint",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-4036790053600438346",
+      "category": "Economy & Industry Hiring",
+      "title": "Indian woman quits Rs 9 crore Meta job to launch own AI venture",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Indian woman quits Rs 9 crore Meta job to launch own AI venture. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1479018254142199522",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -493,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3029941298373218162",
+      "id": "art-gov-7502355878766884648",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
       "tag": "CONFIRMED",
@@ -505,7 +433,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4138391948514294457",
+      "id": "art-gov-4376536363984466619",
+      "category": "Governance & Schemes Desk",
+      "title": "RSSB Teaching Associate Exam Date 2026 Out, Check Shifts & Schedule",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RSSB Teaching Associate Exam Date 2026 Out, Check Shifts & Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3419163759880203457",
+      "category": "Governance & Schemes Desk",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
+      "tag": "CONFIRMED",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1899267115475068203",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility",
       "tag": "CONFIRMED",
@@ -517,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-86512598773484593",
+      "id": "art-gov-1357833334602636728",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -526,30 +478,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: TheWire.in",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4625061439328857214",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6013343202904270359",
-      "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
-      "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: 23 hours ago"
       ]
     }
   ]

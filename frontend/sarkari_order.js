@@ -27,23 +27,23 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-13-2026-various-posts-2026"
   ],
   "admit_cards": [
+    "upessc-prt-assistant-teacher-2026",
+    "allahabad-high-court-ro-aro-ca-2026",
+    "ssc-chsl-sep-2026",
+    "uppsc-scientific-officer-2023-admit-card",
+    "ibps-rrb-15th-august26",
+    "rssb-cet-12th-level-2026",
     "rrb-ntpc-graduate-level-06-2026",
     "ssc-mts-2024-new",
-    "upessc-prt-assistant-teacher-2026",
-    "ssc-chsl-sep-2026",
     "rpsc-physical-edu-teacher-08-2022",
-    "ibps-rrb-15th-august26",
     "nta-ugc-net-december-2026-2",
-    "uppsc-scientific-officer-2023-admit-card",
     "bsf-constable-tradesman-2025",
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "2026-ssc-cpo-si-sep26",
-    "allahabad-high-court-ro-aro-ca-2026",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "dsssb-admit-card-download",
-    "rssb-cet-12th-level-2026",
     "school-lecturer-special-june26",
     "ssc-cpo-si-paper-i-2025",
     "nta-ugc-net-december2026",
@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "gims-noida-staff-nurse-2026"
   ],
   "results": [
+    "sav-bihar-class-6-2026",
     "upcisb-cooperative-bank-2026",
     "up-special-tet-2026",
     "indian-army-agniveer-cee-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-first-2024",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "upsssc-auditor-assistant-accountant-2026",
-    "ssc-chsl-2026",
-    "railway-rrb-group-d-level-1-recruitment-2026-online"
+    "ssc-chsl-2026"
   ],
   "answer_keys": [
     "skau-non-teaching",

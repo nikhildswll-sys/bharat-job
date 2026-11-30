@@ -3,12 +3,12 @@
   "slug": "ssc-chsl-sep-2026",
   "source_url": "https://sarkariresult.com.cm/ssc-chsl-sep-2026/",
   "category_id": "admit_cards",
-  "title": "SSC CHSL 10+2 Tier-I Exam City Details 2026",
+  "title": "SSC CHSL 10+2 Tier-I Admit Card 2026",
   "short_title": "SSC CHSL 10+2 Tier-I Admit Card 2026",
   "organization": "Staff Selection Commission (SSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Staff Selection Commission (SSC)has released theExam City Detailson itsofficial websitefor the recruitment of theCHSL (10+2) Examination 2026. Theexamwill be conducted on30 November – 31 December 2026,and the last date to submit the application form was07 October 2026.Candidates can also check theirExam City Detailsusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+  "short_info": "Staff Selection Commission (SSC)has released theAdmit Cardon itsofficial websitefor the recruitment of theCHSL (10+2) Examination 2026. Theexamwill be conducted on30 November – 31 December 2026,and the last date to submit the application form was07 October 2026.Candidates can also check theirAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
   "total_vacancies": "2536 Posts",
   "important_dates": {
     "Online Apply Start Date": "07 September 2026",
@@ -16,8 +16,8 @@
     "Last Date For Fee Payment": "08 October 2026",
     "Correction Date": "14 – 16 October 2026",
     "Exam Date": "30 November – 31 December 2026",
-    "Exam City Details": "23 November 2026 Available Now",
-    "Admit Card": "Available Soon",
+    "Exam City Details": "23 November 2026",
+    "Admit Card": "26 November 2026 Available Now",
     "Result Declared Date": "Will Be Updated Here Soon"
   },
   "application_fee": {
@@ -80,7 +80,15 @@
         "is_official_portal": true
       }
     ],
-    "download_admit_card": [],
+    "download_admit_card": [
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
     "download_answer_key": [],
     "download_result": [],
     "download_syllabus": [],
@@ -115,6 +123,13 @@
       "label": "Staff Selection Commission (SSC)",
       "text": "Click Here",
       "url": "https://ssc.gov.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download Admit Card",
+      "text": "Click Here",
+      "url": "https://ssc.gov.in/login",
       "is_pdf": false,
       "is_official_portal": true
     },
