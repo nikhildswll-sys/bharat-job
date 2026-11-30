@@ -329,8 +329,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Senior Resident – 470 Posts",
         "qualification": "470 Posts",
         "last_date": "MBBS, Diploma, DNB",
-        "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2006.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Senior%20Resident%20on%20Regular%20basis.pdf",
-        "apply_url": "https://www.vmmc-sjh.mohfw.gov.in",
+        "notification_url": "https://dsssb.delhi.gov.in",
+        "apply_url": "https://dsssb.delhi.gov.in",
         "status": "Application Open"
     },
     {
