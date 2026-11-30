@@ -1077,8 +1077,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Junior Engineer, Clerk Typist and Other – 156 Posts",
         "qualification": "156 Posts",
         "last_date": "10TH, 12TH, Post Graduate, B.Lib, B.Sc, Diploma, ITI",
-        "notification_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
-        "apply_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
+        "notification_url": "https://mpsc.gov.in",
+        "apply_url": "https://mpsc.gov.in",
         "status": "Application Open"
     },
     {
