@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8678155921222521962",
+      "id": "art-top-6867189054980374817",
       "category": "Jobs & Recruitment Desk",
       "title": "Union Bank of India Chief Risk Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Union Bank of India Chief Risk Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1986268878075222596",
+      "id": "art-top-7407272748882403742",
       "category": "Jobs & Recruitment Desk",
       "title": "Zilla Parishad Dharashiv Contractual (Ad-hoc) Medical Officer Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5874802805063171816",
+      "id": "art-top-5249921594962422374",
       "category": "Jobs & Recruitment Desk",
       "title": "NITRD Technical Assistant (IT) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5453992313860374922",
+      "id": "art-top-1798316514582686234",
       "category": "Jobs & Recruitment Desk",
       "title": "NAM Ayurveda Pharmacist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2578566024063041293",
+      "id": "art-top-163817876732307558",
       "category": "Jobs & Recruitment Desk",
       "title": "PSB Recruitment 2026: 171 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3231924790784028529",
+      "id": "art-top-4725957829354959187",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Puducherry Recruitment 2026 – Apply Online for 2 Quality Head, Project Manager Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8169703695140872377",
+      "id": "art-top-2145815373983935971",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Lucknow Recruitment 2027: 36 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,139 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7415664127469231681",
+      "id": "art-edt-2224510763101577879",
       "category": "Admit Cards & Exam Desk",
-      "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
+      "title": "UPSC CSE 2025 Service Allocation List: 851 Candidates",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC CSE 2025 Service Allocation List: 851 Candidates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 16 hours ago"
+        "Source: PW",
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-8962219492734417501",
+      "id": "art-edt-3048608831715800222",
       "category": "Admit Cards & Exam Desk",
-      "title": "DU SOL Admit Card 2026 OUT at sol.du.ac.in; Direct Link to Download December Exam Hall Ticket PDF",
+      "title": "UKPSC PCS Answer Key 2026 at psc.uk.gov.in: Download Prelims Response Sheet PDF Link Soon",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "DU SOL Admit Card 2026 OUT at sol.du.ac.in; Direct Link to Download December Exam Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UKPSC PCS Answer Key 2026 at psc.uk.gov.in: Download Prelims Response Sheet PDF Link Soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 12 hours ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-8422819581865019089",
+      "id": "art-edt-1426204356422559611",
       "category": "Admit Cards & Exam Desk",
-      "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
+      "title": "Indian Geography Bangla | Coastal Plains PYQ Marathon #5 | WBPSC WBCS UPSC & SSC",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "YouTube",
+      "body": "Indian Geography Bangla | Coastal Plains PYQ Marathon #5 | WBPSC WBCS UPSC & SSC. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 19 hours ago"
+        "Source: YouTube",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-3286765744051062105",
+      "id": "art-edt-7677317291541806369",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
+      "title": "UPSC CSE 2025 Service Allocation List Released – Check IAS, IPS, IFS Allotment PDF",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "FreeJobAlert.Com",
+      "body": "UPSC CSE 2025 Service Allocation List Released – Check IAS, IPS, IFS Allotment PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
+        "Source: FreeJobAlert.Com",
+        "Published: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2267158770181914179",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Keralam Plans ‘Civil Services to Villages’ Initiative to Extend UPSC Coaching to Rural Students Across 14 Districts",
+      "tag": "REPORTED",
+      "sources": "Indian Masterminds",
+      "body": "Keralam Plans ‘Civil Services to Villages’ Initiative to Extend UPSC Coaching to Rural Students Across 14 Districts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Indian Masterminds",
         "Published: 20 hours ago"
       ]
     },
     {
-      "id": "art-edt-1407000265784240859",
+      "id": "art-edt-3202875213984328991",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET December admit card: Check expected date, download steps and details",
+      "title": "UKPSC PCS Question Paper 2026 Out, Download Prelims GS and GAT Memory-Based Paper PDF",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "CTET December admit card: Check expected date, download steps and details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Career Power",
+      "body": "UKPSC PCS Question Paper 2026 Out, Download Prelims GS and GAT Memory-Based Paper PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Business Standard",
-        "Published: 17 hours ago"
+        "Source: Career Power",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-6442600319197073987",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JEECUP 2027 Exam Dates Out: Check Complete Schedule for Registration, Admit Card & Result Date",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "JEECUP 2027 Exam Dates Out: Check Complete Schedule for Registration, Admit Card & Result Date. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4365164469869780502",
-      "category": "Economy & Industry Hiring",
-      "title": "2.4 jobs at risk? JP Morgan report flags AI's impact on employment",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "2.4 jobs at risk? JP Morgan report flags AI's impact on employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 57 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-4854957714965626522",
-      "category": "Economy & Industry Hiring",
-      "title": "90% of Indian employers are expanding tech teams for AI, but is the boom coming at the cost of freshers'",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "90% of Indian employers are expanding tech teams for AI, but is the boom coming at the cost of freshers'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7634093363239297297",
-      "category": "Economy & Industry Hiring",
-      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-257999169341595690",
-      "category": "Economy & Industry Hiring",
-      "title": "India's jobs crisis needs state action, not blame for business leaders",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-157971986391046502",
-      "category": "Economy & Industry Hiring",
-      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3079655383425517696",
+      "id": "art-eco-703902777283635378",
       "category": "Economy & Industry Hiring",
       "title": "India’s tech job openings surge 29% in 2026, led by IT cos: Report",
       "tag": "REPORTED",
@@ -481,7 +421,91 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3927683161757244668",
+      "id": "art-eco-2724885005181473800",
+      "category": "Economy & Industry Hiring",
+      "title": "Jewar Aerocity emerges as a new hub for employment and investment",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Jewar Aerocity emerges as a new hub for employment and investment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8213197391519072235",
+      "category": "Economy & Industry Hiring",
+      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: TechGig",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-575936651341135776",
+      "category": "Economy & Industry Hiring",
+      "title": "India's jobs crisis needs state action, not blame for business leaders",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2206245343649514566",
+      "category": "Economy & Industry Hiring",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Timeline: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5887146453120035062",
+      "category": "Economy & Industry Hiring",
+      "title": "'Quit Job Voluntarily, Get Rs 4.3 Crore': Mercedes-Benz Offers Huge Severance Package",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "'Quit Job Voluntarily, Get Rs 4.3 Crore': Mercedes-Benz Offers Huge Severance Package. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2902948493125789793",
+      "category": "Governance & Schemes Desk",
+      "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2033600077577548026",
+      "category": "Governance & Schemes Desk",
+      "title": "CG Vyapam Assistant Teacher Admit Card 2026 OUT: Download Hall Ticket PDF at cgssb.cgstate.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CG Vyapam Assistant Teacher Admit Card 2026 OUT: Download Hall Ticket PDF at cgssb.cgstate.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-562319293297036217",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -493,63 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8080999032275724467",
+      "id": "art-gov-2386090284716233571",
       "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "title": "RSSB Teaching Associate Exam Date 2026 Out, Check Shifts & Schedule",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "RSSB Teaching Associate Exam Date 2026 Out, Check Shifts & Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7931408162244441643",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab Lecturer Cadre Exam Date 2026 Out, Check Official Notice Here",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Punjab Lecturer Cadre Exam Date 2026 Out, Check Official Notice Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7234508416652094309",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3226686970756908979",
-      "category": "Governance & Schemes Desk",
-      "title": "TDSAT Recruitment 2026: 13 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TDSAT Recruitment 2026: 13 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-574810903058899814",
-      "category": "Governance & Schemes Desk",
-      "title": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5158408328508391750",
-      "category": "Governance & Schemes Desk",
-      "title": "ICMR Recruitment 2026: 5 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICMR Recruitment 2026: 5 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7726245634018640409",
-      "category": "Governance & Schemes Desk",
-      "title": "CRPF Recruitment 2026 – Walkin for 19 Specialist Medical Officer, Surgeon and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CRPF Recruitment 2026 – Walkin for 19 Specialist Medical Officer, Surgeon and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 11 hours ago"
       ]
     }
   ]
