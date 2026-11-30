@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-iiit-lucknow-01-12-2601-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "01/12/2601/12/2026",
+        "title": "IIIT Lucknow",
+        "post_name": "IIIT Lucknow Vacancy 2026 - 36 Professor, Associate Professor and More PostsIIIT Lucknow Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 36 Posts",
+        "qualification": "36 Posts",
+        "last_date": "M.Phil/Ph.D",
+        "notification_url": "https://iiitl.ac.in/wp-content/uploads/2026/11/Faculty-dvertisement.pdf",
+        "apply_url": "https://iiitl.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-gsvm-30-11-2630-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Post Graduate",
         "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/10/17926502502762.pdf",
         "apply_url": "https://www.asmcbrh.edu.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-programme-officer-icds-bal-21-11-2621-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "21/11/2621/11/2026",
-        "title": "District Programme Officer, ICDS, Ballia",
-        "post_name": "District Programme Officer, ICDS, Ballia Vacancy 2026 - 486 Anganwadi Sahayika PostsDistrict Programme Officer, ICDS, Ballia Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 486 Posts",
-        "qualification": "486 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17952599469186.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17952599469186.pdf",
         "status": "Application Open"
     },
     {
