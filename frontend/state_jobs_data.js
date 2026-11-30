@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 4
+        "count": 5
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1249,6 +1249,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Diploma, Graduate, ITI",
         "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c1ee9de273284203b8546936356b9787.pdf",
         "apply_url": "https://www.apprenticeshipindia.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-pspcl-30-11-2630-11-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "30/11/2630/11/2026",
+        "title": "PSPCL",
+        "post_name": "PSPCL Vacancy 2026 - 2500 Lineman PostsPSPCL Lineman Vacancy 2026",
+        "vacancies": "Lineman – 2500 Posts",
+        "qualification": "2500 Posts",
+        "last_date": "ITI",
+        "notification_url": "https://sssb.punjab.gov.in",
+        "apply_url": "https://sssb.punjab.gov.in",
         "status": "Application Open"
     },
     {
