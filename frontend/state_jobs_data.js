@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 9
+        "count": 8
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 7
+        "count": 6
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -759,23 +759,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-svsu-26-11-2626-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "26/11/2626/11/2026",
-        "title": "SVSU",
-        "post_name": "SVSU Vacancy 2026 - 45 Skill Instructor PostsSVSU Skill Instructor Vacancy 2026",
-        "vacancies": "Skill Instructor – 45 Posts",
-        "qualification": "45 Posts",
-        "last_date": "Graduate, Post Graduate, B.A, B.Des, B.Pharma, B.Sc, B.Tech/B.E, B.Voc, BCA, M.A, M.Des, M.E/M.Tech, M.Phil/Ph.D, M.Sc, M.Voc, MCA",
-        "notification_url": "https://svsu.ac.in/wp-content/uploads/2026/11/Corrigendum.pdf",
-        "apply_url": "https://svsu.ac.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "haryana-aft-chandigarh-26-11-2626-11-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1232,23 +1215,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 7th",
         "notification_url": "https://cdn.s3waas.gov.in/s3a760880003e7ddedfef56acb3b09697f/uploads/2026/11/17944722975418.pdf",
         "apply_url": "http://recruitment.Jharkhand.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-jrhms-12-11-2612-11-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "12/11/2612/11/2026",
-        "title": "JRHMS",
-        "post_name": "JRHMS Vacancy 2026 - 306 Specialist Medical Officer PostsJRHMS Specialist Medical Officer Vacancy 2026",
-        "vacancies": "Specialist Medical Officer – 306 Posts",
-        "qualification": "306 Posts",
-        "last_date": "DNB, PG Diploma, MS/MD",
-        "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/8eb2c9b9-8ae6-46a5-a103-dc8a48c2236d.pdf",
-        "apply_url": "https://recruitment.jharkhand.gov.in/",
         "status": "Application Open"
     },
     {
