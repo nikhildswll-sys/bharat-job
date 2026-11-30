@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-11-30 12:11:35 UTC
+ * Last Updated: 2026-11-30 12:21:37 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3442,6 +3442,26 @@ window.ROZGAR_SCHEMES_DATA = [
         ]
     },
     {
+        "id": "bseb-deled-2027",
+        "title": "Bihar BSEB DElEd 2027 Online Form",
+        "hindi_title": "Bihar BSEB DElEd 2027 Online Form",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Bihar BSEB DElEd 2027 Online Form ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "bseb deled 2027"
+        ]
+    },
+    {
         "id": "bihar-bseb-deled-spot-admission-2025-27",
         "title": "Bihar BSEB DELED Spot Admission 2025-27",
         "hindi_title": "Bihar BSEB DELED Spot Admission 2025-27",
@@ -3539,26 +3559,6 @@ window.ROZGAR_SCHEMES_DATA = [
             "yojana",
             "sarkari",
             "muit admissions online form 2025"
-        ]
-    },
-    {
-        "id": "mp-rojgar-panjiyan-online-form-2025",
-        "title": "MP Rojgar Panjiyan Online Form 2025",
-        "hindi_title": "MP Rojgar Panjiyan Online Form 2025",
-        "category": "youth",
-        "ministry": "Government of India / State Administration",
-        "badge": "Youth & Skills",
-        "stipend": "Government Scheme / Verification Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "MP Rojgar Panjiyan Online Form 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "tags": [
-            "youth",
-            "yojana",
-            "sarkari",
-            "mp rojgar panjiyan online form 2025"
         ]
     }
 ];

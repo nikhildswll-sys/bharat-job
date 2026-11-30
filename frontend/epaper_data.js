@@ -90,6 +90,13 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "Bihar BSEB DElEd Admission Form 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "UKSSSC SI & Other Post Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UP Anganwadi Bharti Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4322278354863076766",
+      "id": "art-top-7883658559536704230",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3240669788610865535",
+      "id": "art-top-520094462033126935",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constbale, SI, Driver and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constbale, SI, Driver and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3671848859452263927",
       "category": "Jobs & Recruitment Desk",
       "title": "CRIS Project Assistant (AIMS) Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2301545052484404308",
+      "id": "art-top-7787413191494409106",
       "category": "Jobs & Recruitment Desk",
       "title": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,12 +298,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2267575824436982822",
+      "id": "art-top-3361053248263902172",
       "category": "Jobs & Recruitment Desk",
-      "title": "PSPCL Lineman Recruitment 2026 - Apply Online for 2500 Posts",
+      "title": "APS Bangalore Post Graduate Teacher Mathematics Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "PSPCL Lineman Recruitment 2026 - Apply Online for 2500 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "APS Bangalore Post Graduate Teacher Mathematics Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 6 hours ago",
@@ -298,46 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4402022237381199106",
+      "id": "art-top-9143927007016319198",
       "category": "Jobs & Recruitment Desk",
-      "title": "District Programme Officer, Pratapgarh Recruitment 2026 – Apply Online for 328 Anganwadi Sahayika Posts",
+      "title": "PSPCL Lineman Recruitment 2026 - Apply Online for 2500 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "District Programme Officer, Pratapgarh Recruitment 2026 – Apply Online for 328 Anganwadi Sahayika Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "PSPCL Lineman Recruitment 2026 - Apply Online for 2500 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1291994487370614076",
+      "id": "art-top-6013558432082743388",
       "category": "Jobs & Recruitment Desk",
-      "title": "NHM Assam Recruitment 2026 – Apply Online for 106 Specialist Doctor Posts",
+      "title": "AIIMS Jammu Recruitment 2027: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NHM Assam Recruitment 2026 – Apply Online for 106 Specialist Doctor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AIIMS Jammu Recruitment 2027: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2195289092197980126",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6729105337604912670",
+      "id": "art-edt-4925765028115328462",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-111246303113236130",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET December admit card 2026 to be released soon: Check expected date, download steps and details",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CTET December admit card 2026 to be released soon: Check expected date, download steps and details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-7067781297496485805",
+      "id": "art-edt-6353043273881661232",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -373,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4371400809043694336",
+      "id": "art-edt-4994767038935239886",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET December admit card 2026 to be released soon: Check expected date, download steps and details",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "CTET December admit card 2026 to be released soon: Check expected date, download steps and details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-3905626366754329290",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7357250087611148916",
+      "id": "art-edt-7557383208837450314",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8677273980063961681",
+      "id": "art-edt-784806653670245185",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December admit card: Check expected date, download steps and details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7763015608294592032",
+      "id": "art-eco-8450060774986604462",
       "category": "Economy & Industry Hiring",
       "title": "90% of Indian employers are expanding tech teams for AI, but is the boom coming at the cost of freshers'",
       "tag": "REPORTED",
@@ -417,11 +417,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "90% of Indian employers are expanding tech teams for AI, but is the boom coming at the cost of freshers'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 56 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-2456734547039540589",
+      "id": "art-eco-3711525182911657006",
+      "category": "Economy & Industry Hiring",
+      "title": "Global media reports on cruel lottery of India’s job market, reopening of caste debate & Bisleri scare",
+      "tag": "REPORTED",
+      "sources": "ThePrint",
+      "body": "Global media reports on cruel lottery of India’s job market, reopening of caste debate & Bisleri scare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ThePrint",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-2416090852241175118",
       "category": "Economy & Industry Hiring",
       "title": "Jewar Aerocity emerges as a new hub for employment and investment",
       "tag": "REPORTED",
@@ -433,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6346357979175179310",
-      "category": "Economy & Industry Hiring",
-      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7345221976280151234",
+      "id": "art-eco-8766907773084740214",
       "category": "Economy & Industry Hiring",
       "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2232213861046864038",
+      "id": "art-eco-2374220699658631592",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8340093181066297774",
+      "id": "art-eco-7168853130920676289",
       "category": "Economy & Industry Hiring",
-      "title": "'Quit Job Voluntarily, Get Rs 4.3 Crore': Mercedes-Benz Offers Huge Severance Package",
+      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "'Quit Job Voluntarily, Get Rs 4.3 Crore': Mercedes-Benz Offers Huge Severance Package. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "TechGig",
+      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
-        "Timeline: 5 hours ago"
+        "Source: TechGig",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-6937156535178885540",
+      "id": "art-gov-4389109161026045804",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -493,19 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6981844610366649112",
+      "id": "art-gov-4961015455496931915",
       "category": "Governance & Schemes Desk",
-      "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 4 hours ago"
+        "Source: Telegraph India",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-8552307221000691836",
+      "id": "art-gov-1327774512209023490",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3078614252737130952",
+      "id": "art-gov-8130523245320970515",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4098843132203448045",
+      "id": "art-gov-1322921171349197385",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3342441505116519845",
+      "id": "art-gov-5862361236152451491",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "title": "BOPT (ER) Officer on Special Duty (OSD) Recruitment 2026: 6 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "BOPT (ER) Officer on Special Duty (OSD) Recruitment 2026: 6 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 22 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: 51 minutes ago"
       ]
     }
   ]

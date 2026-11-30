@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bseb-deled-2027",
     "uksssc-si-other-post-2026",
     "upessc-up-pgt-teacher-sept26",
     "semi-conductor-scl-various-post-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
-    "asrb-icar-technical-assistant-2026",
-    "rssb-junior-engineer-2026"
+    "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
     "upessc-prt-assistant-teacher-2026",
@@ -110,6 +110,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo"
   ],
   "admission": [
+    "bseb-deled",
     "haryana-htet-online-form",
     "nta-jee-mains-session-i",
     "nta-cmat",
@@ -123,7 +124,6 @@ window.SARKARI_SLUG_ORDER = {
     "muit-noida-majmc-bajmc-bachelor-of-animation-online-form",
     "central-sanskrit-university-csu-prak-shastri-online-form",
     "muit-admissions-online-form",
-    "rajasthan-b-ed-2025-online-form",
-    "mp-rojgar-panjiyan-online-form"
+    "rajasthan-b-ed-2025-online-form"
   ]
 };
