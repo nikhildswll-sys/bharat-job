@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7966278878798742301",
+      "id": "art-top-6153192348830642773",
       "category": "Jobs & Recruitment Desk",
       "title": "BPCL Non Management Recruitment 2026 Last date Extended - Apply Online for 154 Technician & Operator Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8633354332526342895",
+      "id": "art-top-431622941769723960",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB Delhi District Courts Recruitment 2026 Vacancies Increased - Apply Online for 927 Peon, Personal Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1804735545210767886",
+      "id": "art-top-5908716094000901997",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Assam Specialist Doctor Recruitment 2026 – Apply Online for 106 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6459203070043389722",
+      "id": "art-top-205793778273150395",
       "category": "Jobs & Recruitment Desk",
       "title": "NCERT DTP Operator Recruitment 2026 – Walkin for 19 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7918199146268646134",
+      "id": "art-top-2866080709448225354",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Junior Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-549404179138932352",
+      "id": "art-top-2077653486132964131",
       "category": "Jobs & Recruitment Desk",
       "title": "TNBB Young Professional Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-237981020827083168",
+      "id": "art-top-3551200353837148682",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Goa Junior Research Fellow (Mechanical Sciences) Recruitment 2026 – Apply Online",
+      "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIT Goa Junior Research Fellow (Mechanical Sciences) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8781062105969558598",
+      "id": "art-edt-2428662090181045108",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL Admit Card 2026 OUT at sol.du.ac.in; Direct Link to Download December Exam Hall Ticket PDF",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4148595542334236065",
+      "id": "art-edt-4258495034807481772",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
       "tag": "REPORTED",
@@ -361,19 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9154701179050768807",
+      "id": "art-edt-9087378481282185118",
       "category": "Admit Cards & Exam Desk",
-      "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
+      "title": "CTET December admit card 2026 to be released soon: Check expected date, download steps and details",
       "tag": "REPORTED",
       "sources": "Education Times",
-      "body": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "CTET December admit card 2026 to be released soon: Check expected date, download steps and details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 11 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-8524123381115023814",
+      "id": "art-edt-6207474126052554582",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-798618177109352156",
+      "id": "art-edt-833985464350955944",
       "category": "Admit Cards & Exam Desk",
       "title": "JEECUP 2027 Exam Dates Out: Check Complete Schedule for Registration, Admit Card & Result Date",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8576827892982488179",
+      "id": "art-edt-7665369043549335650",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December admit card: Check expected date, download steps and details",
       "tag": "REPORTED",
@@ -409,19 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2280599038699516860",
+      "id": "art-eco-7308428342789807856",
       "category": "Economy & Industry Hiring",
-      "title": "90% of Indian employers are expanding tech teams for AI, but is the boom coming at the cost of freshers'",
+      "title": "India’s tech job openings surge 29% in 2026, led by IT cos: Report",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "90% of Indian employers are expanding tech teams for AI, but is the boom coming at the cost of freshers'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India’s tech job openings surge 29% in 2026, led by IT cos: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 3 hours ago"
+        "Timeline: 22 minutes ago"
       ]
     },
     {
-      "id": "art-eco-6564451101620371965",
+      "id": "art-eco-5278882672326450409",
       "category": "Economy & Industry Hiring",
       "title": "Global media reports on cruel lottery of India’s job market, reopening of caste debate & Bisleri scare",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-851659435844680728",
+      "id": "art-eco-6833598393182321424",
       "category": "Economy & Industry Hiring",
       "title": "1.29 lakh tech job cuts by September: Could December and January bring another wave?",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3817427059757257361",
-      "category": "Economy & Industry Hiring",
-      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
-      "tag": "REPORTED",
-      "sources": "The New York Times",
-      "body": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New York Times",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-2408208376756636291",
+      "id": "art-eco-2959287636169079672",
       "category": "Economy & Industry Hiring",
       "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4521470278249657067",
+      "id": "art-eco-7978192622705549007",
+      "category": "Economy & Industry Hiring",
+      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+      "tag": "REPORTED",
+      "sources": "The New York Times",
+      "body": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The New York Times",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-6565749183129718737",
       "category": "Economy & Industry Hiring",
       "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-563405341951166237",
-      "category": "Governance & Schemes Desk",
-      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
-      "tag": "CONFIRMED",
-      "sources": "Telegraph India",
-      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2744570412986429253",
+      "id": "art-gov-8799559639690494256",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-298186137224460720",
+      "id": "art-gov-5919221650921988135",
       "category": "Governance & Schemes Desk",
       "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3450385781830639454",
+      "id": "art-gov-6748632585150803243",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2566929956740859404",
+      "id": "art-gov-11825922785756122",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4103562936632989583",
+      "id": "art-gov-7668050317473287563",
       "category": "Governance & Schemes Desk",
       "title": "CBI-SUAPS Recruitment 2026 – Apply Offline for 3 Faculty, Office Assistant Posts",
       "tag": "CONFIRMED",
@@ -549,7 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBI-SUAPS Recruitment 2026 – Apply Offline for 3 Faculty, Office Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 31 minutes ago"
+        "Update: 41 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-6809494637527764238",
+      "category": "Governance & Schemes Desk",
+      "title": "TDSAT Recruitment 2026: 13 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TDSAT Recruitment 2026: 13 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 21 minutes ago"
       ]
     }
   ]

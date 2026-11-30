@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-gsvm-30-11-2630-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "30/11/2630/11/2026",
+        "title": "GSVM",
+        "post_name": "GSVM Vacancy 2026 - 135 Senior Resident, Non PG JR (Hospital Administration) PostsGSVM Vacancy 2026",
+        "vacancies": "Senior Resident, Non PG JR (Hospital Administration) – 135 Posts",
+        "qualification": "135 Posts",
+        "last_date": "MBBS, MS/MD, BDS, DNB, DM",
+        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Sr-hospital-Adm-Interview.pdf",
+        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Sr-hospital-Adm-Interview.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-district-programme-officer-sambhal-30-11-2630-11-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://cdn.s3waas.gov.in/s392c8c96e4c37100777c7190b76d28233/uploads/2026/02/17952530719104.pdf",
         "apply_url": "https://hardoi.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-programme-officer-icds-bal-21-11-2621-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "21/11/2621/11/2026",
-        "title": "District Programme Officer, ICDS, Ballia",
-        "post_name": "District Programme Officer, ICDS, Ballia Vacancy 2026 - 486 Anganwadi Sahayika PostsDistrict Programme Officer, ICDS, Ballia Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 486 Posts",
-        "qualification": "486 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17952599469186.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/11/17952599469186.pdf",
         "status": "Application Open"
     },
     {
