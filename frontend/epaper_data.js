@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
+    "title": "NIT Goa Faculty (Civil Engineering) Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 01 December 2026",
-    "content": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 01 December 2026",
+    "content": "NIT Goa Faculty (Civil Engineering) Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1093516127317074584",
+      "id": "art-top-8678155921222521962",
       "category": "Jobs & Recruitment Desk",
-      "title": "KEA FDA SDA Recruitment 2026 Out For 5431 Posts, Apply last Day Today (30 November)",
+      "title": "Union Bank of India Chief Risk Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KEA FDA SDA Recruitment 2026 Out For 5431 Posts, Apply last Day Today (30 November). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Union Bank of India Chief Risk Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 20 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2044670481407128026",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UKSSSC Draftsman Recruitment 2026 Notification Out For 186 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UKSSSC Draftsman Recruitment 2026 Notification Out For 186 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 9 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-9089391926400979308",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Indian Army Agniveer Result 2026 Out at joinindianarmy.nic.in. Download Zone-wise Merit List PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Indian Army Agniveer Result 2026 Out at joinindianarmy.nic.in. Download Zone-wise Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1660568014872358799",
+      "id": "art-top-1986268878075222596",
       "category": "Jobs & Recruitment Desk",
-      "title": "WBPSC Veterinary Officer Recruitment 2026 Notification OUT For 237 Posts, Apply Online at psc.wb.gov.in",
+      "title": "Zilla Parishad Dharashiv Contractual (Ad-hoc) Medical Officer Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "WBPSC Veterinary Officer Recruitment 2026 Notification OUT For 237 Posts, Apply Online at psc.wb.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Zilla Parishad Dharashiv Contractual (Ad-hoc) Medical Officer Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 9 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7787779894399400002",
+      "id": "art-top-5874802805063171816",
       "category": "Jobs & Recruitment Desk",
-      "title": "WBPSC Veterinary Pharmacist Recruitment 2026 Notification OUT For 100 Posts, Apply Online at psc.wb.gov.in",
+      "title": "NITRD Technical Assistant (IT) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "WBPSC Veterinary Pharmacist Recruitment 2026 Notification OUT For 100 Posts, Apply Online at psc.wb.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "NITRD Technical Assistant (IT) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 10 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3279281527853777881",
+      "id": "art-top-5453992313860374922",
       "category": "Jobs & Recruitment Desk",
-      "title": "Andaman And Nicobar Forest Mazdoor Recruitment 2026 Notification Out For 64 Posts, Apply Online",
+      "title": "NAM Ayurveda Pharmacist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Andaman And Nicobar Forest Mazdoor Recruitment 2026 Notification Out For 64 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "NAM Ayurveda Pharmacist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 14 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1563365024115836732",
+      "id": "art-top-2578566024063041293",
       "category": "Jobs & Recruitment Desk",
-      "title": "UP District Programme Officer Recruitment 2026 Out, Apply for Anganwadi Sahayika & Other Posts",
+      "title": "PSB Recruitment 2026: 171 Vacancies, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP District Programme Officer Recruitment 2026 Out, Apply for Anganwadi Sahayika & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "PSB Recruitment 2026: 171 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 16 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4557491692312926497",
+      "id": "art-top-3231924790784028529",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIT Puducherry Recruitment 2026 – Apply Online for 2 Quality Head, Project Manager Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIT Puducherry Recruitment 2026 – Apply Online for 2 Quality Head, Project Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8169703695140872377",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIIT Lucknow Recruitment 2027: 36 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIIT Lucknow Recruitment 2027: 36 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7415664127469231681",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7961890610530126589",
+      "id": "art-edt-8962219492734417501",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL Admit Card 2026 OUT at sol.du.ac.in; Direct Link to Download December Exam Hall Ticket PDF",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DU SOL Admit Card 2026 OUT at sol.du.ac.in; Direct Link to Download December Exam Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-5428066686502856063",
+      "id": "art-edt-8422819581865019089",
       "category": "Admit Cards & Exam Desk",
       "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4502338391930220438",
+      "id": "art-edt-3286765744051062105",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4714902605372373582",
+      "id": "art-edt-1407000265784240859",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December admit card: Check expected date, download steps and details",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3886831628387974826",
+      "id": "art-edt-6442600319197073987",
       "category": "Admit Cards & Exam Desk",
       "title": "JEECUP 2027 Exam Dates Out: Check Complete Schedule for Registration, Admit Card & Result Date",
       "tag": "REPORTED",
@@ -405,11 +405,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JEECUP 2027 Exam Dates Out: Check Complete Schedule for Registration, Admit Card & Result Date. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 9 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-6409374020105714172",
+      "id": "art-eco-4365164469869780502",
+      "category": "Economy & Industry Hiring",
+      "title": "2.4 jobs at risk? JP Morgan report flags AI's impact on employment",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "2.4 jobs at risk? JP Morgan report flags AI's impact on employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 57 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-4854957714965626522",
       "category": "Economy & Industry Hiring",
       "title": "90% of Indian employers are expanding tech teams for AI, but is the boom coming at the cost of freshers'",
       "tag": "REPORTED",
@@ -421,63 +433,123 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8403105831209385539",
+      "id": "art-eco-7634093363239297297",
       "category": "Economy & Industry Hiring",
-      "title": "Global Labor Market Data: RPLS Launches Labor Market Data for 170+ Countries",
-      "tag": "REPORTED",
-      "sources": "Revelio Labs",
-      "body": "Global Labor Market Data: RPLS Launches Labor Market Data for 170+ Countries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Revelio Labs",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2712812827332233303",
-      "category": "Economy & Industry Hiring",
-      "title": "UNITE flags alleged job scam by Salem-based Stackly",
-      "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "UNITE flags alleged job scam by Salem-based Stackly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Hindu",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-7119244322833164467",
-      "category": "Economy & Industry Hiring",
-      "title": "Rs 2 crore-plus salaries likely at older IITs as high-frequency trading firms raise compensation for 2027",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Rs 2 crore-plus salaries likely at older IITs as high-frequency trading firms raise compensation for 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2595281920570918992",
-      "category": "Economy & Industry Hiring",
-      "title": "One country, many inequalities",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
       "tag": "REPORTED",
       "sources": "Telegraph India",
-      "body": "One country, many inequalities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Telegraph India",
-        "Timeline: 2 days ago"
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-3939193722780815456",
+      "id": "art-eco-257999169341595690",
       "category": "Economy & Industry Hiring",
-      "title": "IBM Employee Faces 80% Pay Cut or Relocation Deadline by Year-End",
+      "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
-      "sources": "RS Web Solutions",
-      "body": "IBM Employee Faces 80% Pay Cut or Relocation Deadline by Year-End. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: RS Web Solutions",
+        "Source: Business Standard",
         "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-157971986391046502",
+      "category": "Economy & Industry Hiring",
+      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: TechGig",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3079655383425517696",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s tech job openings surge 29% in 2026, led by IT cos: Report",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "India’s tech job openings surge 29% in 2026, led by IT cos: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3927683161757244668",
+      "category": "Governance & Schemes Desk",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8080999032275724467",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3226686970756908979",
+      "category": "Governance & Schemes Desk",
+      "title": "TDSAT Recruitment 2026: 13 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TDSAT Recruitment 2026: 13 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-574810903058899814",
+      "category": "Governance & Schemes Desk",
+      "title": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5158408328508391750",
+      "category": "Governance & Schemes Desk",
+      "title": "ICMR Recruitment 2026: 5 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ICMR Recruitment 2026: 5 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7726245634018640409",
+      "category": "Governance & Schemes Desk",
+      "title": "CRPF Recruitment 2026 – Walkin for 19 Specialist Medical Officer, Surgeon and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CRPF Recruitment 2026 – Walkin for 19 Specialist Medical Officer, Surgeon and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 11 hours ago"
       ]
     }
   ]
