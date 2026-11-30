@@ -33,6 +33,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-scientific-officer-2023-admit-card",
     "ibps-rrb-15th-august26",
     "rssb-cet-12th-level-2026",
+    "upsssc-teacher-03-exam-2026",
     "rrb-ntpc-graduate-level-06-2026",
     "ssc-mts-2024-new",
     "rpsc-physical-edu-teacher-08-2022",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "nta-ugc-net-december2026",
     "upsssc-cane-supervisor-2026",
     "upsssc-moharir-2022",
-    "rrvunl-je-junior-assistant-2026",
-    "gims-noida-staff-nurse-2026"
+    "rrvunl-je-junior-assistant-2026"
   ],
   "results": [
     "sav-bihar-class-6-2026",
