@@ -16,8 +16,8 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-agriculture-various-post-2026",
     "bpsc-aedo-nov26",
     "ecil-graduates-diploma-apprentices-2026",
-    "upsc-cds-i-2027",
     "coconut-development-various-post-2026",
+    "upsc-cds-i-2027",
     "upsc-nda-na-i-2027",
     "sidbi-bank-grade-a-b-2026",
     "uppsc-civil-judge-pcs-j-2026",
@@ -49,8 +49,8 @@ window.SARKARI_SLUG_ORDER = {
     "school-lecturer-special-june26",
     "ssc-cpo-si-paper-i-2025",
     "nta-ugc-net-december2026",
-    "upsssc-cane-supervisor-2026",
-    "upsssc-moharir-2022"
+    "rrvunl-je-junior-assistant-2026",
+    "gims-noida-staff-nurse-2026"
   ],
   "results": [
     "sav-bihar-class-6-2026",
@@ -80,6 +80,8 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-chsl-2026"
   ],
   "answer_keys": [
+    "upsssc-cane-supervisor",
+    "upsssc-moharir",
     "skau-non-teaching",
     "concor-mt-assistant-officer",
     "mp-high-court-assistant-grade-iii",
@@ -92,9 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-lower-pcs",
     "rrb-alp",
     "isro-icrb-scientist-engineer",
-    "mp-police-si-subedar",
-    "rrb-je",
-    "upsssc-pet"
+    "mp-police-si-subedar"
   ],
   "syllabus": [
     "ctet-september",
