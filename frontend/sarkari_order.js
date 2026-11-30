@@ -1,12 +1,11 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "aees-teaching-various-post-2026",
     "upessc-up-pgt-teacher-sept26",
-    "railway-rrb-station-master-2026",
-    "uptet-2027-feb-exam",
-    "upsssc-inter-12th-level-2026",
     "semi-conductor-scl-various-post-2026",
+    "railway-rrb-station-master-2026",
+    "upsssc-inter-12th-level-2026",
+    "uptet-2027-feb-exam",
     "uksssc-police-constable-2026",
     "assam-rifles-technical-tradesman-2026",
     "railway-rrc-nr-apprentice-2026",
@@ -24,13 +23,14 @@ window.SARKARI_SLUG_ORDER = {
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
     "asrb-icar-technical-assistant-2026",
-    "rssb-junior-engineer-2026"
+    "rssb-junior-engineer-2026",
+    "upsc-13-2026-various-posts-2026"
   ],
   "admit_cards": [
     "upessc-prt-assistant-teacher-2026",
+    "ssc-chsl-sep-2026",
     "rpsc-physical-edu-teacher-08-2022",
     "ibps-rrb-15th-august26",
-    "ssc-chsl-sep-2026",
     "nta-ugc-net-december-2026-2",
     "uppsc-scientific-officer-2023-admit-card",
     "bsf-constable-tradesman-2025",
