@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-13-2026-various-posts-2026"
   ],
   "admit_cards": [
+    "rrb-ntpc-graduate-level-06-2026",
     "ssc-mts-2024-new",
     "upessc-prt-assistant-teacher-2026",
     "ssc-chsl-sep-2026",
@@ -44,7 +45,6 @@ window.SARKARI_SLUG_ORDER = {
     "dsssb-admit-card-download",
     "rssb-cet-12th-level-2026",
     "school-lecturer-special-june26",
-    "rrb-ntpc-graduate-level-06-2026",
     "ssc-cpo-si-paper-i-2025",
     "nta-ugc-net-december2026",
     "upsssc-cane-supervisor-2026",
