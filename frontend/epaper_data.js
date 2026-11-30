@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1775538102325309665",
+      "id": "art-top-6644398743337561479",
       "category": "Jobs & Recruitment Desk",
       "title": "Kowad Arts, Commerce and Science College Principal Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4257226366538844872",
+      "id": "art-top-7057834432288946973",
       "category": "Jobs & Recruitment Desk",
       "title": "PSPCL Lineman Recruitment 2026 - Apply Online for 2500 Posts",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9016962664747243348",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NHM Assam Recruitment 2026 – Apply Online for 106 Specialist Doctor Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NHM Assam Recruitment 2026 – Apply Online for 106 Specialist Doctor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8710633220471826321",
+      "id": "art-top-5774861862629547720",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Pratapgarh Recruitment 2026 – Apply Online for 328 Anganwadi Sahayika Posts",
       "tag": "CONFIRMED",
@@ -298,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6566042461265156558",
+      "id": "art-top-1891610726403825785",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NHM Assam Recruitment 2026 – Apply Online for 106 Specialist Doctor Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHM Assam Recruitment 2026 – Apply Online for 106 Specialist Doctor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5793717270296612427",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6131642422172755205",
+      "id": "art-top-6277615338374545190",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Jhansi Anganwadi Sahayika Recruitment 2026 – Apply Online for 57 Posts",
       "tag": "CONFIRMED",
@@ -324,12 +324,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7097655642999926212",
+      "id": "art-top-2680638405593389626",
       "category": "Jobs & Recruitment Desk",
-      "title": "District Programme Officer Raebareli Anganwadi Sahayika Recruitment 2026 – Apply Online for 172 Posts",
+      "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "District Programme Officer Raebareli Anganwadi Sahayika Recruitment 2026 – Apply Online for 172 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8358744802026380587",
+      "id": "art-edt-3241936986800066264",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5433431220051682177",
+      "id": "art-edt-6947884670428969072",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8360452074867710900",
+      "id": "art-edt-3170906655094780406",
       "category": "Admit Cards & Exam Desk",
       "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-491255119984849285",
+      "id": "art-edt-8362156571997348200",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2297775323017048402",
+      "id": "art-edt-2969134463955612343",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 out at upessc.up.gov.in; check how to download",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3615981460936517357",
+      "id": "art-edt-8178050130954735118",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 46 minutes ago"
+        "Published: 56 minutes ago"
       ]
     },
     {
-      "id": "art-eco-3956237296937993605",
+      "id": "art-eco-7856681092033141274",
       "category": "Economy & Industry Hiring",
       "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-594397839013396968",
+      "id": "art-eco-7580081464411986430",
       "category": "Economy & Industry Hiring",
       "title": "Jewar Aerocity emerges as a new hub for employment and investment",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Jewar Aerocity emerges as a new hub for employment and investment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 13 minutes ago"
+        "Timeline: 23 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8568218197949192568",
+      "id": "art-eco-5439640360382694092",
       "category": "Economy & Industry Hiring",
       "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
       "tag": "REPORTED",
@@ -441,47 +441,47 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: TechGig",
-        "Timeline: 56 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-4272278183808825209",
+      "id": "art-eco-3754546308527836343",
       "category": "Economy & Industry Hiring",
-      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
       "tag": "REPORTED",
-      "sources": "The New York Times",
-      "body": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The New York Times",
-        "Timeline: Yesterday"
+        "Source: Telegraph India",
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-5600520110977809198",
+      "id": "art-eco-8271261790972298624",
       "category": "Economy & Industry Hiring",
-      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
+      "title": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Exchange4Media",
+      "body": "SAP's India workforce could face at least 1,000 job cuts amid global restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 17 hours ago"
+        "Source: Exchange4Media",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-2741804616345832045",
+      "id": "art-eco-8461683373580068708",
       "category": "Economy & Industry Hiring",
-      "title": "Hema Malik Exits Omnicom Media India After 31-Year Career",
+      "title": "OpenAI employees reveal 5 skills candidates should have beyond coding",
       "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "Hema Malik Exits Omnicom Media India After 31-Year Career. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "OpenAI employees reveal 5 skills candidates should have beyond coding. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BW People",
-        "Timeline: 6 hours ago"
+        "Source: India Today",
+        "Timeline: 29 minutes ago"
       ]
     },
     {
-      "id": "art-gov-6673852295667243841",
+      "id": "art-gov-4387635221073813968",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -493,63 +493,63 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6585357138183703696",
+      "id": "art-gov-3029941298373218162",
       "category": "Governance & Schemes Desk",
-      "title": "CUTN Project Assistant (Music) Recruitment 2026 – Apply Online",
+      "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CUTN Project Assistant (Music) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 1 hour ago"
+        "Source: Adda247",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-9074508697535245403",
+      "id": "art-gov-4138391948514294457",
       "category": "Governance & Schemes Desk",
-      "title": "CGSSB Sub Engineer Recruitment 2026 (Short Notice) – Apply Online for 215 Posts",
+      "title": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CGSSB Sub Engineer Recruitment 2026 (Short Notice) – Apply Online for 215 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "YouTube",
+      "body": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 5 hours ago"
+        "Source: YouTube",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5043522941301822473",
+      "id": "art-gov-86512598773484593",
       "category": "Governance & Schemes Desk",
-      "title": "Coconut Development Board Recruitment 2026: Multiple Posts Announced",
+      "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
-      "sources": "Dainik Jagran MP CG",
-      "body": "Coconut Development Board Recruitment 2026: Multiple Posts Announced. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TheWire.in",
+      "body": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Dainik Jagran MP CG",
-        "Update: 16 hours ago"
+        "Source: TheWire.in",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1358594544178204085",
+      "id": "art-gov-4625061439328857214",
       "category": "Governance & Schemes Desk",
-      "title": "Indian Museum Deputy Curator (Fine Arts and Crafts) Recruitment 2026: Apply Offline",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Indian Museum Deputy Curator (Fine Arts and Crafts) Recruitment 2026: Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 1 hour ago"
+        "Source: Adda247",
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-608353988999694528",
+      "id": "art-gov-6013343202904270359",
       "category": "Governance & Schemes Desk",
-      "title": "UIDAI Deputy Director General Recruitment 2026 – Apply Online",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UIDAI Deputy Director General Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 1 hour ago"
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: 23 hours ago"
       ]
     }
   ]
