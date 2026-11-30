@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-psb-30-11-2630-11-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/11/2630/11/2026",
+        "title": "PSB",
+        "post_name": "PSB Vacancy 2026 - 171 Manager, Senior Manager and More PostsPSB Vacancy 2026",
+        "vacancies": "Manager, Senior Manager and More – 171 Posts",
+        "qualification": "171 Posts",
+        "last_date": "B.Tech/B.E, MBA/PGDM, M.E/M.Tech, M.Sc, MCA, Diploma, CA, CS, ICWA, PGDBM, PGDBA, PGDM, ICSI, LLB, LLM",
+        "notification_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
+        "apply_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dop-30-11-2630-11-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202611181705251613.pdf",
         "apply_url": "https://www.sfio.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-nfsu-20-11-2620-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "20/11/2620/11/2026",
-        "title": "NFSU",
-        "post_name": "NFSU Vacancy 2026 - 42 Laboratory Assistant, Associate Professor and More PostsNFSU Vacancy 2026",
-        "vacancies": "Laboratory Assistant, Associate Professor and More – 42 Posts",
-        "qualification": "42 Posts",
-        "last_date": "B.Tech/B.E, M.Phil/Ph.D, M.Sc, M.A, MCA",
-        "notification_url": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/Advertisement%20for%20engagement%20of%20Teaching_technical_contractual.pdf",
-        "apply_url": "https://www.nfsu.ac.in",
         "status": "Application Open"
     },
     {
