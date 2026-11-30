@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7712820241910666764",
+      "id": "art-top-940235471776069676",
       "category": "Jobs & Recruitment Desk",
       "title": "MMMUT Recruitment 2026 – Apply Online for 7 Junior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6554365503502322710",
+      "id": "art-top-4737539480155737620",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Recruitment 2026: 33 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1978952419643247842",
+      "id": "art-top-5348952956438602328",
       "category": "Jobs & Recruitment Desk",
       "title": "Nalanda University Placement Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3831159171569936165",
+      "id": "art-top-766509762576263218",
       "category": "Jobs & Recruitment Desk",
       "title": "District Court, Thrissur Confidential Assistant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-88330707667221081",
+      "id": "art-top-2659744831762017778",
       "category": "Jobs & Recruitment Desk",
       "title": "Innovsource Phlebotomist Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8265020689015771651",
+      "id": "art-top-7477704954264402833",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7086867245906697720",
+      "id": "art-top-3315541770227240479",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Consultant ‘D’ (General Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -337,79 +337,91 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3368383157701069957",
+      "id": "art-edt-8471168365773010160",
       "category": "Admit Cards & Exam Desk",
-      "title": "Drishti IAS State PCS Current Affairs for PCS Exam Preparation",
+      "title": "RPSC RAS Prelims 2026 exam city details released; admit card on December 3: Direct link to download here",
       "tag": "REPORTED",
-      "sources": "Drishti IAS",
-      "body": "Drishti IAS State PCS Current Affairs for PCS Exam Preparation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "RPSC RAS Prelims 2026 exam city details released; admit card on December 3: Direct link to download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Drishti IAS",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-6988102394148274271",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UKPSC PCS Answer Key 2026 at psc.uk.gov.in: Download Prelims Response Sheet PDF Link Soon",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UKPSC PCS Answer Key 2026 at psc.uk.gov.in: Download Prelims Response Sheet PDF Link Soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
+        "Source: The Times of India",
         "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-edt-8034289472353051246",
+      "id": "art-edt-4848340903487006657",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Interview Venue 2026, Dholpur House Address & Travel Guide",
+      "title": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8560622202488963513",
+      "category": "Admit Cards & Exam Desk",
+      "title": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "IBPS Rural Regional Bank Clerk Admit Card 2026 Out: Check How To Access, Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4612147503313375866",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
       "tag": "REPORTED",
       "sources": "PW",
-      "body": "UPSC Interview Venue 2026, Dholpur House Address & Travel Guide. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: Yesterday"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-387340330734980053",
+      "id": "art-edt-6004126230422007671",
       "category": "Admit Cards & Exam Desk",
-      "title": "Delimitation in India 2026: Meaning, Constitutional Provisions, Challenges and Women's Reservation",
+      "title": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Delimitation in India 2026: Meaning, Constitutional Provisions, Challenges and Women's Reservation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "IBPS RRB Clerk admit card 2026 out at ibps.in: Download admit card, check exam dates, pattern, documents and instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
+        "Source: Education Times",
+        "Published: 20 hours ago"
       ]
     },
     {
-      "id": "art-edt-5950056303722713212",
+      "id": "art-edt-5331235885370309785",
       "category": "Admit Cards & Exam Desk",
-      "title": "Toilet Poverty in India: Meaning, Causes, Impact on Women and Way Forward",
+      "title": "CTET 2026 Admit Card to Be Released Soon at ctet.nic.in; Check Exam Details",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Toilet Poverty in India: Meaning, Causes, Impact on Women and Way Forward. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "FlipItMoney",
+      "body": "CTET 2026 Admit Card to Be Released Soon at ctet.nic.in; Check Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
+        "Source: FlipItMoney",
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-2643154857341924429",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Keralam Plans ‘Civil Services to Villages’ Initiative to Extend UPSC Coaching to Rural Students Across 14 Districts",
+      "id": "art-eco-6788354718972659444",
+      "category": "Economy & Industry Hiring",
+      "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
-      "sources": "Indian Masterminds",
-      "body": "Keralam Plans ‘Civil Services to Villages’ Initiative to Extend UPSC Coaching to Rural Students Across 14 Districts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Business Standard",
+      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Indian Masterminds",
-        "Published: Yesterday"
+        "Source: Business Standard",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-1417293184908722364",
+      "id": "art-eco-7513346521411351271",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -417,71 +429,59 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The New York Times",
-        "Timeline: 18 hours ago"
+        "Timeline: 20 hours ago"
       ]
     },
     {
-      "id": "art-eco-7898793703520293001",
+      "id": "art-eco-6635438443531145047",
       "category": "Economy & Industry Hiring",
-      "title": "UNITE flags alleged job scam by Salem-based Stackly",
+      "title": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week",
       "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "UNITE flags alleged job scam by Salem-based Stackly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Gold, silver outlook: What US jobs data, Fed signals mean for bullion prices this week. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hindu",
-        "Timeline: Yesterday"
+        "Source: The Times of India",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-1267266148791902951",
+      "id": "art-eco-3672716906289903141",
       "category": "Economy & Industry Hiring",
-      "title": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Wipro office in Hyderabad sees massive rush for jobs amid tough job market. Watch video. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-558694480302154067",
-      "category": "Economy & Industry Hiring",
-      "title": "The job looks good. But 31% are asking AI to investigate employers",
+      "title": "HSBC to cut hundreds of jobs in India as part of restructuring: Report",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "The job looks good. But 31% are asking AI to investigate employers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "HSBC to cut hundreds of jobs in India as part of restructuring: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
         "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-7127364156361435536",
+      "id": "art-eco-2380474306347945890",
       "category": "Economy & Industry Hiring",
-      "title": "Beyond salary and job security: Why respect and recognition are more essential in today's—and tomorrow’s—",
+      "title": "India’s informal sector clocks 17 pc rise in employment in July-Sep",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Beyond salary and job security: Why respect and recognition are more essential in today's—and tomorrow’s—. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "EdexLive",
+      "body": "India’s informal sector clocks 17 pc rise in employment in July-Sep. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: Yesterday"
+        "Source: EdexLive",
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-2341823882001662823",
+      "id": "art-eco-1204294363283567379",
       "category": "Economy & Industry Hiring",
-      "title": "One country, many inequalities",
+      "title": "Air India looks to restructure workforce of 30,000 employees - People Matters",
       "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "One country, many inequalities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "People Matters - HR News",
+      "body": "Air India looks to restructure workforce of 30,000 employees - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Telegraph India",
-        "Timeline: Yesterday"
+        "Source: People Matters - HR News",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-3777904387768235308",
+      "id": "art-gov-7994089927588289577",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5750070221321158300",
+      "id": "art-gov-3635240290421137800",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -505,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2316057436191343618",
-      "category": "Governance & Schemes Desk",
-      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Direct Link to Download Hall Ticket PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7671342205816878076",
+      "id": "art-gov-657480883796728305",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -529,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6020008870806817505",
-      "category": "Governance & Schemes Desk",
-      "title": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CTET Admit Card 2026 at ctet.nic.in: Download December Exam Hall Ticket PDF Link Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-9015692336768971647",
+      "id": "art-gov-7070790666454473084",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Last Date, Apply for 17,735 Posts Till 28 Nov",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-995321303038419106",
+      "category": "Governance & Schemes Desk",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4914467322934130483",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 14 hours ago"
       ]
     }
   ]
