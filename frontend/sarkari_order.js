@@ -2,11 +2,12 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "bseb-deled-2027",
-    "uksssc-si-other-post-2026",
     "upessc-up-pgt-teacher-sept26",
-    "semi-conductor-scl-various-post-2026",
     "railway-rrb-station-master-2026",
     "upsssc-inter-12th-level-2026",
+    "pspcl-lineman-apprentice-2026",
+    "uksssc-si-other-post-2026",
+    "semi-conductor-scl-various-post-2026",
     "uptet-2027-feb-exam",
     "uksssc-police-constable-2026",
     "assam-rifles-technical-tradesman-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-specialist-officer-sco-2026",
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
-    "dsssb-mts-je-2026",
-    "asrb-icar-technical-assistant-2026"
+    "dsssb-mts-je-2026"
   ],
   "admit_cards": [
     "upessc-prt-assistant-teacher-2026",
