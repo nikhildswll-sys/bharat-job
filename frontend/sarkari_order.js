@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "dsssb-mts-je-2026"
   ],
   "admit_cards": [
+    "rrb-concerns-form",
     "upessc-prt-assistant-teacher-2026",
     "allahabad-high-court-ro-aro-ca-2026",
     "ssc-chsl-sep-2026",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-cpo-si-paper-i-2025",
     "nta-ugc-net-december2026",
     "upsssc-cane-supervisor-2026",
-    "upsssc-moharir-2022",
-    "rrvunl-je-junior-assistant-2026"
+    "upsssc-moharir-2022"
   ],
   "results": [
     "sav-bihar-class-6-2026",
