@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1985903600982964105",
+      "id": "art-top-4322278354863076766",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Calcutta Student Intern Recruitment 2026 – Walkin for 116 Posts",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6846765904641196203",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NNM Conservation Laboratory Assistant Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NNM Conservation Laboratory Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8794203517497012765",
+      "id": "art-top-3240669788610865535",
       "category": "Jobs & Recruitment Desk",
       "title": "CRIS Project Assistant (AIMS) Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CRIS Project Assistant (AIMS) Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1667182704439512824",
+      "id": "art-top-2301545052484404308",
       "category": "Jobs & Recruitment Desk",
       "title": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5895970605985626980",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APS Bangalore Post Graduate Teacher Mathematics Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APS Bangalore Post Graduate Teacher Mathematics Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3507990786997972965",
+      "id": "art-top-2267575824436982822",
       "category": "Jobs & Recruitment Desk",
       "title": "PSPCL Lineman Recruitment 2026 - Apply Online for 2500 Posts",
       "tag": "CONFIRMED",
@@ -324,20 +298,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1438555621124876615",
+      "id": "art-top-4402022237381199106",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Jammu Recruitment 2027: 2 Posts, Offline Form",
+      "title": "District Programme Officer, Pratapgarh Recruitment 2026 – Apply Online for 328 Anganwadi Sahayika Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Jammu Recruitment 2027: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "District Programme Officer, Pratapgarh Recruitment 2026 – Apply Online for 328 Anganwadi Sahayika Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-9113824677280319499",
+      "id": "art-top-1291994487370614076",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NHM Assam Recruitment 2026 – Apply Online for 106 Specialist Doctor Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHM Assam Recruitment 2026 – Apply Online for 106 Specialist Doctor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2195289092197980126",
+      "category": "Jobs & Recruitment Desk",
+      "title": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Programme Officer, Sultanpur Anganwadi Sahayika Recruitment 2026 – Apply Online for 106 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-6729105337604912670",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3048467926858740659",
+      "id": "art-edt-111246303113236130",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET December admit card 2026 to be released soon: Check expected date, download steps and details",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "CTET December admit card 2026 to be released soon: Check expected date, download steps and details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-7067781297496485805",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here",
       "tag": "REPORTED",
@@ -357,23 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NMMS Admit Card 2026-27: Download State-Wise NMMS Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-1219417241359056956",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2886833072627512802",
+      "id": "art-edt-4371400809043694336",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1512066438154461030",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET December admit card: Check expected date, download steps and details",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "CTET December admit card: Check expected date, download steps and details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2283990043229777057",
+      "id": "art-edt-7357250087611148916",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6141379399780449003",
+      "id": "art-edt-8677273980063961681",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET December admit card: Check expected date, download steps and details",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "CTET December admit card: Check expected date, download steps and details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7763015608294592032",
       "category": "Economy & Industry Hiring",
       "title": "90% of Indian employers are expanding tech teams for AI, but is the boom coming at the cost of freshers'",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "90% of Indian employers are expanding tech teams for AI, but is the boom coming at the cost of freshers'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 47 minutes ago"
+        "Timeline: 56 minutes ago"
       ]
     },
     {
-      "id": "art-eco-937462356642873613",
+      "id": "art-eco-2456734547039540589",
       "category": "Economy & Industry Hiring",
       "title": "Jewar Aerocity emerges as a new hub for employment and investment",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4326901187047965583",
-      "category": "Economy & Industry Hiring",
-      "title": "India's jobs crisis needs state action, not blame for business leaders",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3935834000357437963",
+      "id": "art-eco-6346357979175179310",
       "category": "Economy & Industry Hiring",
       "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3616670324447458468",
+      "id": "art-eco-7345221976280151234",
+      "category": "Economy & Industry Hiring",
+      "title": "India's jobs crisis needs state action, not blame for business leaders",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2232213861046864038",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8897636573703885485",
+      "id": "art-eco-8340093181066297774",
       "category": "Economy & Industry Hiring",
       "title": "'Quit Job Voluntarily, Get Rs 4.3 Crore': Mercedes-Benz Offers Huge Severance Package",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2311806329273353484",
+      "id": "art-gov-6937156535178885540",
       "category": "Governance & Schemes Desk",
       "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-992349486639290446",
+      "id": "art-gov-6981844610366649112",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-3247499843106941933",
+      "id": "art-gov-8552307221000691836",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Jobs This Week | 4000+ Vacancies | BPSC, BHEL, Air Force & More |Check Eligibility",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1636123591312727720",
+      "id": "art-gov-3078614252737130952",
       "category": "Governance & Schemes Desk",
       "title": "Students, Activists Protesting Against Irregularities Detained Ahead of Exams for J&K Police Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7857548123655375422",
+      "id": "art-gov-4098843132203448045",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1358852549679601948",
+      "id": "art-gov-3342441505116519845",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
