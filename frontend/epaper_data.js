@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6674007092276091078",
+      "id": "art-top-5211945804586658860",
       "category": "Jobs & Recruitment Desk",
       "title": "Panjab University Recruitment 2026 – Walkin for 7 Part-time Clerk, Research Investigator and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2376939911910019903",
+      "id": "art-top-5897682260623959870",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CLUJ Recruitment 2026: 14 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CLUJ Recruitment 2026: 14 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5874156731280808343",
       "category": "Jobs & Recruitment Desk",
       "title": "DG MAP Recruitment 2026: 4 Legal Consultant & Techno Legal Consultant Posts",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DG MAP Recruitment 2026: 4 Legal Consultant & Techno Legal Consultant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1901181306524779728",
+      "id": "art-top-3603716256029838050",
       "category": "Jobs & Recruitment Desk",
       "title": "ICMR Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-177261912008938841",
+      "id": "art-top-14333098218918403",
       "category": "Jobs & Recruitment Desk",
       "title": "DIC UX Designer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DIC UX Designer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-263228392705762748",
+      "id": "art-top-7809860773567938571",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Senior Asst. Director / Asst. Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,20 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6750585299321174634",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DIC Recruitment 2026 – Apply Online for Senior Developer / Team Lead Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DIC Recruitment 2026 – Apply Online for Senior Developer / Team Lead Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6439714204409056840",
+      "id": "art-top-3108168764379376413",
       "category": "Jobs & Recruitment Desk",
       "title": "NIPER-G Project Scientist I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIPER-G Project Scientist I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5070028348760855773",
+      "id": "art-edt-6843701860145185535",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3739043606721847280",
+      "id": "art-edt-5084089200966071428",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC Entrance exam 2026 admit card released at exams.nta.nic.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4303401053821306749",
+      "id": "art-edt-8485714915851546677",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8489444853382779468",
+      "id": "art-edt-852322865169568467",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1889477144853120899",
+      "id": "art-edt-7555708142887797632",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RIMC 2026 Admit Card Out For December Entrance Exam: Check Download Link, Important Instructions",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "RIMC 2026 Admit Card Out For December Entrance Exam: Check Download Link, Important Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 8 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-1112198888741525646",
       "category": "Admit Cards & Exam Desk",
       "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
       "tag": "REPORTED",
@@ -397,19 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6574447373506722616",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in",
+      "id": "art-eco-4681973278596173569",
+      "category": "Economy & Industry Hiring",
+      "title": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "Telangana Special TGTET Admit Card 2026 Released at tgtet.aptonline.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: PW",
-        "Published: 1 hour ago"
+        "Source: The Times of India",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-4593269983938521256",
+      "id": "art-eco-7877538607017922142",
       "category": "Economy & Industry Hiring",
       "title": "24 million jobs at risk? JP Morgan report flags AI's impact on employment",
       "tag": "REPORTED",
@@ -421,31 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9112436517243998771",
+      "id": "art-eco-1393116418843233796",
       "category": "Economy & Industry Hiring",
-      "title": "90% of Indian employers are expanding tech teams for AI, but is the boom coming at the cost of freshers'",
+      "title": "Global media reports on cruel lottery of India’s job market, reopening of caste debate & Bisleri scare",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "90% of Indian employers are expanding tech teams for AI, but is the boom coming at the cost of freshers'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "ThePrint",
+      "body": "Global media reports on cruel lottery of India’s job market, reopening of caste debate & Bisleri scare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 20 hours ago"
+        "Source: ThePrint",
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-2673923703812667244",
-      "category": "Economy & Industry Hiring",
-      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-172142074154839911",
+      "id": "art-eco-6909347542264157610",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -457,99 +457,99 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2873460608284910529",
+      "id": "art-eco-1905870519501920349",
       "category": "Economy & Industry Hiring",
-      "title": "AI layoff protection: Why Indian IT workers want a national policy on job cuts",
+      "title": "India's renewable energy push: Bridging the green skills gap and building a future-ready workforce",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "AI layoff protection: Why Indian IT workers want a national policy on job cuts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "pv magazine India",
+      "body": "India's renewable energy push: Bridging the green skills gap and building a future-ready workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 6 hours ago"
+        "Source: pv magazine India",
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-1279667932415855448",
+      "id": "art-eco-8854156947769246941",
       "category": "Economy & Industry Hiring",
-      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
+      "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: TechGig",
-        "Timeline: 22 hours ago"
+        "Source: Business Standard",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4266274175647387762",
+      "id": "art-gov-7706106484567872828",
       "category": "Governance & Schemes Desk",
-      "title": "Want a job abroad? Telangana offers up to Rs 1.7 lakh subsidy for unemployed youth",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
       "tag": "CONFIRMED",
-      "sources": "ET Education",
-      "body": "Want a job abroad? Telangana offers up to Rs 1.7 lakh subsidy for unemployed youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ET Education",
+        "Source: Telegraph India",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7219190299330091324",
+      "id": "art-gov-2614980579121171179",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
       "tag": "CONFIRMED",
-      "sources": "pib.gov.in",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: pib.gov.in",
-        "Update: 23 hours ago"
+        "Source: Jagran Josh",
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-6231050284365108963",
+      "id": "art-gov-5085801900608771673",
       "category": "Governance & Schemes Desk",
-      "title": "‘Nanna Guruthu’ campaign opens doors to welfare benefits for 84 freed bonded labourers",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "‘Nanna Guruthu’ campaign opens doors to welfare benefits for 84 freed bonded labourers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Hindu",
-        "Update: 18 hours ago"
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7232673778424236688",
+      "id": "art-gov-3367376327129627862",
       "category": "Governance & Schemes Desk",
-      "title": "New scheme launched to help young people find work across Gloucestershire",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
-      "sources": "Stroud News and Journal",
-      "body": "New scheme launched to help young people find work across Gloucestershire. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Stroud News and Journal",
-        "Update: 2 hours ago"
+        "Source: Adda247",
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-4151032388186744070",
+      "id": "art-gov-5735016488674606655",
       "category": "Governance & Schemes Desk",
-      "title": "BILLIONS FOR BUNGALOWS, PENNIES FOR GRADUATES: INDIA’S YOUTH FACE JOB COLLAPSE AS PARLIAMENT EYES MASSIVE EXPANSION",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
-      "sources": "HimbuMail",
-      "body": "BILLIONS FOR BUNGALOWS, PENNIES FOR GRADUATES: INDIA’S YOUTH FACE JOB COLLAPSE AS PARLIAMENT EYES MASSIVE EXPANSION. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: HimbuMail",
-        "Update: 22 hours ago"
+        "Source: Adda247",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-427546903151064459",
+      "id": "art-gov-8113550247126859083",
       "category": "Governance & Schemes Desk",
-      "title": "Kenya News Agency - KNA. . 𝐏𝐫𝐢𝐧𝐜𝐢𝐩𝐚𝐥 𝐒𝐞𝐜𝐫𝐞𝐭𝐚𝐫𝐲 𝐟𝐨𝐫 𝐋𝐚𝐛𝐨𝐮𝐫 𝐚𝐧𝐝 𝐒𝐤𝐢𝐥𝐥𝐬 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭, 𝐒𝐡𝐚𝐝𝐫𝐚𝐜𝐤 𝐌𝐰𝐚𝐝𝐢𝐦𝐞, says Kenya produces approximately one million graduates annually, yet the economy absorbs only about 300,000 into",
+      "title": "AFT Registrar Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Facebook",
-      "body": "Kenya News Agency - KNA. . 𝐏𝐫𝐢𝐧𝐜𝐢𝐩𝐚𝐥 𝐒𝐞𝐜𝐫𝐞𝐭𝐚𝐫𝐲 𝐟𝐨𝐫 𝐋𝐚𝐛𝐨𝐮𝐫 𝐚𝐧𝐝 𝐒𝐤𝐢𝐥𝐥𝐬 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐦𝐞𝐧𝐭, 𝐒𝐡𝐚𝐝𝐫𝐚𝐜𝐤 𝐌𝐰𝐚𝐝𝐢𝐦𝐞, says Kenya produces approximately one million graduates annually, yet the economy absorbs only about 300,000 into. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "AFT Registrar Recruitment 2027 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Facebook",
-        "Update: 15 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: 19 hours ago"
       ]
     }
   ]
