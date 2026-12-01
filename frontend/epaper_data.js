@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6348499756447548627",
+      "id": "art-top-6029630628389016643",
       "category": "Jobs & Recruitment Desk",
       "title": "Burari Hospital Recruitment 2026: Walk-in for 17 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2747866044472925230",
+      "id": "art-top-3484857735804428646",
       "category": "Jobs & Recruitment Desk",
       "title": "SUOH Recruitment 2026: 7 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SUOH Recruitment 2026: 7 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4495045780578848295",
+      "id": "art-top-1876348663510951034",
       "category": "Jobs & Recruitment Desk",
       "title": "MoHFW Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-202140178972330915",
+      "id": "art-top-8985022959885783588",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AU Project Assistant (Electromagnetic Design & Power Electronics) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AU Project Assistant (Electromagnetic Design & Power Electronics) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2955190446298012552",
       "category": "Jobs & Recruitment Desk",
       "title": "Kannur University Recruitment 2026: 13 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2814258330724618742",
+      "id": "art-top-1988883756947280534",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SRHC Recruitment 2026: Walk-in for 6 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SRHC Recruitment 2026: Walk-in for 6 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4683181013617000629",
       "category": "Jobs & Recruitment Desk",
       "title": "KFRI Project Associate -I Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8933742474405902731",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Indore Field Worker Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Indore Field Worker Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2547982845824491470",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Maharashtra Environment and Climate Change Department Under Secretary/Section Officer Recruitment 2026: Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Maharashtra Environment and Climate Change Department Under Secretary/Section Officer Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2209339899313881016",
+      "id": "art-edt-2747061065626143577",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall ticke",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2069787753625542261",
+      "id": "art-edt-3302904392516398167",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8000419911310824119",
+      "id": "art-edt-8499892567191974638",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1418525701554656432",
+      "id": "art-edt-5557856417644953183",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8036936366744381785",
+      "id": "art-edt-4400255838221493070",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL Tier 1 Admit Card 2026 OUT: Download Hall Ticket PDF at ssc.gov.in, Link Active",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1039372991067850316",
+      "id": "art-edt-1076102928353624986",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 12 minutes ago"
+        "Published: 22 minutes ago"
       ]
     },
     {
-      "id": "art-eco-998075456544109691",
+      "id": "art-eco-8923668150771755334",
       "category": "Economy & Industry Hiring",
       "title": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4407160212032632996",
+      "id": "art-eco-4770211390196862855",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7252522904590325984",
+      "id": "art-eco-8608274824355394894",
       "category": "Economy & Industry Hiring",
       "title": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1406690906729511054",
+      "id": "art-eco-7969701175700335293",
       "category": "Economy & Industry Hiring",
       "title": "Why India's high input tariffs are holding back jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8907933112216023165",
+      "id": "art-eco-149429566361441418",
       "category": "Economy & Industry Hiring",
       "title": "New Open Dashboard Launched to Map India’s Jobs, Skills and Pay",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8027395294337358708",
+      "id": "art-eco-4777784387977194253",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6649000684450732844",
+      "id": "art-gov-3773262075068196984",
       "category": "Governance & Schemes Desk",
       "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9095093325605799985",
+      "id": "art-gov-3447233037344093347",
       "category": "Governance & Schemes Desk",
       "title": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates",
       "tag": "CONFIRMED",
@@ -501,11 +501,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 15 hours ago"
+        "Update: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-3573064736000332269",
+      "id": "art-gov-8514840241067426912",
+      "category": "Governance & Schemes Desk",
+      "title": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4",
+      "tag": "CONFIRMED",
+      "sources": "theopenpress.in",
+      "body": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: theopenpress.in",
+        "Update: 52 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-4027802257526516189",
       "category": "Governance & Schemes Desk",
       "title": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List",
       "tag": "CONFIRMED",
@@ -517,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6210832266134518697",
+      "id": "art-gov-1915481380991004077",
+      "category": "Governance & Schemes Desk",
+      "title": "AIISH Recruitment 2026: 3 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIISH Recruitment 2026: 3 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2902386917416376559",
       "category": "Governance & Schemes Desk",
       "title": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts",
       "tag": "CONFIRMED",
@@ -525,31 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3744849040302598659",
-      "category": "Governance & Schemes Desk",
-      "title": "MNLU Nagpur Recruitment 2026 – Apply Offline for 21 Driver cum Office Attendant, Hostel Warden and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MNLU Nagpur Recruitment 2026 – Apply Offline for 21 Driver cum Office Attendant, Hostel Warden and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5088979483194128507",
-      "category": "Governance & Schemes Desk",
-      "title": "ESIC Sanathnagar Faculty Recruitment 2026 – Walkin for 5 Professor, Associate & Assistant Professor Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ESIC Sanathnagar Faculty Recruitment 2026 – Walkin for 5 Professor, Associate & Assistant Professor Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 7 hours ago"
+        "Update: 9 hours ago"
       ]
     }
   ]
