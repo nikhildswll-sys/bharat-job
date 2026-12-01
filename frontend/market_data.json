@@ -1,5 +1,5 @@
 {
-  "timestamp": "02 Dec 2026 | 05:01 AM IST",
+  "timestamp": "02 Dec 2026 | 05:11 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -129,33 +129,33 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹123,200",
-      "raw_price": 123200.0,
-      "percent": "+0.07%",
-      "is_up": true
+      "price": "₹123,190",
+      "raw_price": 123190.0,
+      "percent": "-0.02%",
+      "is_up": false
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹112,850",
-      "raw_price": 112850.0,
-      "percent": "+0.07%",
-      "is_up": true
+      "price": "₹112,840",
+      "raw_price": 112840.0,
+      "percent": "-0.02%",
+      "is_up": false
     },
     {
       "name": "Silver (99.9% Fine)",
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "+0.17%",
+      "percent": "+0.07%",
       "is_up": true
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$92.00 (₹8,509)",
-      "raw_price": 92.0,
-      "percent": "-0.20%",
+      "price": "$91.82 (₹8,492)",
+      "raw_price": 91.82,
+      "percent": "-0.39%",
       "is_up": false
     }
   ],
