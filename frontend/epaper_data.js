@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "MoHFW Director Recruitment 2026 – Apply Online",
+    "title": "Burari Hospital Recruitment 2026: Walk-in for 17 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 01 December 2026",
-    "content": "MoHFW Director Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "Burari Hospital Recruitment 2026: Walk-in for 17 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8562644221933772339",
+      "id": "art-top-2642301041618999197",
       "category": "Jobs & Recruitment Desk",
-      "title": "Burari Hospital Recruitment 2026: Walk-in for 17 Vacancies",
+      "title": "MoHFW Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Burari Hospital Recruitment 2026: Walk-in for 17 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "MoHFW Director Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5819788060433339213",
+      "id": "art-top-612219704670194671",
       "category": "Jobs & Recruitment Desk",
       "title": "Kannur University Recruitment 2026: 13 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5005401435114592687",
+      "id": "art-top-9104889152848078577",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Indore Field Worker Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,33 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3403327033425498711",
+      "id": "art-top-765766926543287379",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Hyderabad Recruitment 2026: Walk-in for 2 Vacancies",
+      "title": "KFRI Project Associate -I Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIT Hyderabad Recruitment 2026: Walk-in for 2 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "KFRI Project Associate -I Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1145149900375600044",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TNRD Krishnagiri Village Panchayat Secretary Recruitment 2026 – Apply Online for 62 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNRD Krishnagiri Village Panchayat Secretary Recruitment 2026 – Apply Online for 62 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-92505911976826301",
+      "id": "art-top-2590153495549795485",
       "category": "Jobs & Recruitment Desk",
       "title": "DIC State Coordinator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +311,45 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-982686494482010195",
+      "id": "art-top-3679331487375720064",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Nagpur Recruitment 2026: 5 Vacancies, Apply Online",
+      "title": "TNRD Krishnagiri Village Panchayat Secretary Recruitment 2026 – Apply Online for 62 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Nagpur Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "TNRD Krishnagiri Village Panchayat Secretary Recruitment 2026 – Apply Online for 62 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3631399586799756697",
+      "id": "art-top-3119397189118663289",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JAU Recruitment 2026 – Apply Online for 14 Principal, Professor and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JAU Recruitment 2026 – Apply Online for 14 Principal, Professor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-5207829816973155463",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall ticke",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall ticke. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 55 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-2193815026495948205",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -349,67 +361,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-239705750440284803",
+      "id": "art-edt-6453631629031133296",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC CSE 2025 Service Allocation List Released, 851 Candidates Allotted IAS, IPS, IFS And Other Services",
+      "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UPSC CSE 2025 Service Allocation List Released, 851 Candidates Allotted IAS, IPS, IFS And Other Services. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: Yesterday"
+        "Source: NDTV",
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-139214912623042851",
+      "id": "art-edt-3832296867928315287",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC CSE 2025 Service Allocation List: 851 Candidates",
+      "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC CSE 2025 Service Allocation List: 851 Candidates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-2751876156410448106",
-      "category": "Admit Cards & Exam Desk",
-      "title": "World AIDS Day 2026: Theme, History, Significance and Key Facts",
-      "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "World AIDS Day 2026: Theme, History, Significance and Key Facts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: StudyIQ",
+        "Source: Moneycontrol.com",
         "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-6465169549968646184",
+      "id": "art-edt-1920462786949995515",
       "category": "Admit Cards & Exam Desk",
-      "title": "BPSC AEDO Notification 2026 Out for 935 Posts, Apply Online Begins",
+      "title": "SSC CHSL Tier 1 Admit Card 2026 OUT: Download Hall Ticket PDF at ssc.gov.in, Link Active",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "BPSC AEDO Notification 2026 Out for 935 Posts, Apply Online Begins. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "SSC CHSL Tier 1 Admit Card 2026 OUT: Download Hall Ticket PDF at ssc.gov.in, Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: 5 hours ago"
+        "Source: Education Times",
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-5216979442751487257",
+      "id": "art-edt-1921030731651872477",
       "category": "Admit Cards & Exam Desk",
-      "title": "Indian Geography Bangla | Coastal Plains PYQ Marathon #5 | WBPSC WBCS UPSC & SSC",
+      "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
-      "sources": "YouTube",
-      "body": "Indian Geography Bangla | Coastal Plains PYQ Marathon #5 | WBPSC WBCS UPSC & SSC. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: YouTube",
-        "Published: Yesterday"
+        "Source: Adda247",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-6262552685795815378",
+      "id": "art-eco-8394597635134142093",
+      "category": "Economy & Industry Hiring",
+      "title": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4466411691707491313",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -417,35 +429,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1678569533342874537",
-      "category": "Economy & Industry Hiring",
-      "title": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
         "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-8427379541944035758",
+      "id": "art-eco-8587503283046322762",
       "category": "Economy & Industry Hiring",
-      "title": "Quit Rs 8 lakh IT job for Karnataka government role, 26-year-old regrets decision: 'Feel stuck and...",
+      "title": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Quit Rs 8 lakh IT job for Karnataka government role, 26-year-old regrets decision: 'Feel stuck and.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 3 hours ago"
+        "Source: India Today",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-7637349108915305187",
+      "id": "art-eco-1601632935127289400",
       "category": "Economy & Industry Hiring",
       "title": "New Open Dashboard Launched to Map India’s Jobs, Skills and Pay",
       "tag": "REPORTED",
@@ -457,31 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5694009866720989800",
+      "id": "art-eco-6092785304894783121",
       "category": "Economy & Industry Hiring",
-      "title": "UNITE flags alleged job scam by Salem-based Stackly",
+      "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "UNITE flags alleged job scam by Salem-based Stackly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The New York Times",
+      "body": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hindu",
+        "Source: The New York Times",
         "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-7595890126406175259",
+      "id": "art-eco-1904788509028985583",
       "category": "Economy & Industry Hiring",
-      "title": "India-Denmark Partnership Opens New Opportunities for Indian Tech Professionals. Apply Now!",
+      "title": "India's renewable energy push: Bridging the green skills gap and building a future-ready workforce",
       "tag": "REPORTED",
-      "sources": "Y-Axis Overseas Careers",
-      "body": "India-Denmark Partnership Opens New Opportunities for Indian Tech Professionals. Apply Now!. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "pv magazine India",
+      "body": "India's renewable energy push: Bridging the green skills gap and building a future-ready workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Y-Axis Overseas Careers",
-        "Timeline: 6 hours ago"
+        "Source: pv magazine India",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-153446481256792665",
+      "id": "art-gov-1647054540037269139",
       "category": "Governance & Schemes Desk",
       "title": "Karnataka PU Lecturer Recruitment 2026 OUT, Apply for 814 Posts, Eligibility and Last Date",
       "tag": "CONFIRMED",
@@ -493,31 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-879394448934797514",
+      "id": "art-gov-712856123980841234",
       "category": "Governance & Schemes Desk",
-      "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
+      "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
       "tag": "CONFIRMED",
-      "sources": "BioTecNika",
-      "body": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: BioTecNika",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8300247281715860662",
-      "category": "Governance & Schemes Desk",
-      "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-2546272733173629442",
+      "id": "art-gov-5644773482267714820",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -529,7 +517,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5869456838754032548",
+      "id": "art-gov-6119046803820992520",
+      "category": "Governance & Schemes Desk",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
+      "tag": "CONFIRMED",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5303416395615150194",
+      "category": "Governance & Schemes Desk",
+      "title": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5398922575050650751",
       "category": "Governance & Schemes Desk",
       "title": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List",
       "tag": "CONFIRMED",
@@ -537,19 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 55 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-6582732368882213370",
-      "category": "Governance & Schemes Desk",
-      "title": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constable, SI, Driver and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constable, SI, Driver and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 4 hours ago"
+        "Update: 1 hour ago"
       ]
     }
   ]

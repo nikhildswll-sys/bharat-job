@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 5
+        "count": 6
     }
 };
 
@@ -1266,6 +1266,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, MBA/PGDM",
         "notification_url": "https://rimsranchi.ac.in/",
         "apply_url": "https://rimsranchi.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-uksssc-01-12-2601-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "01/12/2601/12/2026",
+        "title": "UKSSSC",
+        "post_name": "UKSSSC Vacancy 2026 - 293 Supervisor, Assistant Review Officer and Other Posts PostsUKSSSC Vacancy 2026",
+        "vacancies": "Supervisor, Assistant Review Officer and Other Posts – 293 Posts",
+        "qualification": "293 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011736894850.pdf",
+        "apply_url": "https://sssc.uk.gov.in/",
         "status": "Application Open"
     },
     {
