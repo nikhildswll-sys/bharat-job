@@ -878,6 +878,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-rbi-01-12-2601-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "01/12/2601/12/2026",
+        "title": "RBI",
+        "post_name": "RBI Vacancy 2026 - 40 Grade A Officer PostsRBI Grade A Officer Vacancy 2026",
+        "vacancies": "Grade A Officer – 40 Posts",
+        "qualification": "40 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://www.rbi.org.in/",
+        "apply_url": "https://www.rbi.org.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-rcf-28-11-2628-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1113,23 +1130,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://docs.westerncoal.in/strapi/uploads/2971_CLERK_DEO_STORE_CLERK_NOTIFICATION_16112026_80527043a0.pdf",
         "apply_url": "https://docs.westerncoal.in/strapi/uploads/2971_CLERK_DEO_STORE_CLERK_NOTIFICATION_16112026_80527043a0.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-iocl-06-11-2606-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "06/11/2606/11/2026",
-        "title": "IOCL",
-        "post_name": "IOCL Vacancy 2026 - 500 Technician Apprentice, Trade Apprentice and More PostsIOCL Vacancy 2026",
-        "vacancies": "Technician Apprentice, Trade Apprentice and More – 500 Posts",
-        "qualification": "500 Posts",
-        "last_date": "12TH, Diploma, Graduate, ITI",
-        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c1ee9de273284203b8546936356b9787.pdf",
-        "apply_url": "https://www.apprenticeshipindia.gov.in",
         "status": "Application Open"
     },
     {
