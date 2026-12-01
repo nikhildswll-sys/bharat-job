@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "MoHFW Recruitment 2026: 3 Vacancies, Apply Online",
+    "title": "MoHFW Director Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 01 December 2026",
-    "content": "MoHFW Recruitment 2026: 3 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "MoHFW Director Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -132,6 +132,13 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
+      "recruitment": "UKSSSC Draughtsman & Other Post Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "BPSC AEDO Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -154,13 +161,6 @@ window.ROZGAR_EPAPER_DATA = {
     },
     {
       "recruitment": "PSPCL Lineman Apprentice Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UKSSSC SI & Other Post Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -209,14 +209,14 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Coconut Development Board Various Post Recruitment 2026",
+      "recruitment": "UPSC CDS-I Final Result 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPSC CDS-I Final Result 2026",
+      "recruitment": "Coconut Development Board Various Post Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3636735507646251290",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CSIR-NPL Multi Tasking Staff Recruitment 2026 – Apply Offline for 25 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSIR-NPL Multi Tasking Staff Recruitment 2026 – Apply Offline for 25 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7899885931134822290",
+      "id": "art-top-222677324461508149",
       "category": "Jobs & Recruitment Desk",
       "title": "DIC State Coordinator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2662103746124003864",
+      "id": "art-top-2944082597366766891",
       "category": "Jobs & Recruitment Desk",
       "title": "FACT Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1017065725357544376",
+      "id": "art-top-5551992317679625791",
       "category": "Jobs & Recruitment Desk",
       "title": "DIBD Recruitment 2026 – Apply Online for 30 Intern Posts",
       "tag": "CONFIRMED",
@@ -298,20 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5607569526003709143",
+      "id": "art-top-1378951383548311223",
       "category": "Jobs & Recruitment Desk",
-      "title": "DIC Head Recruitment 2026 – Apply Online",
+      "title": "WBGEDCL Recruitment 2026 – Apply Offline for 6 Project Manager, Project Executive and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "DIC Head Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "WBGEDCL Recruitment 2026 – Apply Offline for 6 Project Manager, Project Executive and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 38 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-770246523544192377",
+      "id": "art-top-8922748878894823096",
       "category": "Jobs & Recruitment Desk",
       "title": "NIMS Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6882226344762303103",
+      "id": "art-top-6853139402388358019",
       "category": "Jobs & Recruitment Desk",
-      "title": "WBGEDCL Recruitment 2026 – Apply Offline for 6 Project Manager, Project Executive and More Posts",
+      "title": "DIC Head Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "WBGEDCL Recruitment 2026 – Apply Offline for 6 Project Manager, Project Executive and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "DIC Head Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 27 minutes ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2658938095049583861",
+      "id": "art-top-721120916221429020",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS Gorakhpur Project Scientist Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Gorakhpur Project Scientist Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 51 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-3196522427387371003",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5506267913057782380",
+      "id": "art-edt-7893975879213402016",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-3803803856153512547",
+      "id": "art-edt-6734914939492343770",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC Entrance exam 2026 admit card released at exams.nta.nic.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-827829694608493324",
+      "id": "art-edt-2006260481792863128",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-1680345383490565960",
+      "id": "art-edt-1683446838822950986",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -393,23 +393,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 58 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-7018312941424373398",
+      "id": "art-edt-5911482129235464561",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS admit card 2026 releasing today at uppsc.up.nic.in: Check steps to download hall ticket",
+      "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UPPSC PCS admit card 2026 releasing today at uppsc.up.nic.in: Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: 2 hours ago"
+        "Source: Education Times",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-8512114454976504457",
+      "id": "art-eco-7074396149300058271",
       "category": "Economy & Industry Hiring",
       "title": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7468916328685878919",
+      "id": "art-eco-6208200215143107068",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -433,19 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2257853041775912406",
+      "id": "art-eco-1156506068818868233",
       "category": "Economy & Industry Hiring",
-      "title": "Masters' Union layoffs reportedly hit over 350 employees amid university shift",
+      "title": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Masters' Union layoffs reportedly hit over 350 employees amid university shift. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 1 hour ago"
+        "Timeline: 7 minutes ago"
       ]
     },
     {
-      "id": "art-eco-81644360723731071",
+      "id": "art-eco-8844147602490673024",
       "category": "Economy & Industry Hiring",
       "title": "New Open Dashboard Launched to Map India’s Jobs, Skills and Pay",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4601933575233938291",
+      "id": "art-eco-8010456713126940070",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -469,87 +469,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7109516960337371689",
+      "id": "art-eco-1673573889099174286",
       "category": "Economy & Industry Hiring",
-      "title": "India's renewable energy push: Bridging the green skills gap and building a future-ready workforce",
+      "title": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin",
       "tag": "REPORTED",
-      "sources": "pv magazine India",
-      "body": "India's renewable energy push: Bridging the green skills gap and building a future-ready workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: pv magazine India",
-        "Timeline: 11 hours ago"
+        "Source: The Times of India",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-3858236857692290269",
+      "id": "art-gov-2752374719198519490",
       "category": "Governance & Schemes Desk",
-      "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
       "tag": "CONFIRMED",
-      "sources": "BioTecNika",
-      "body": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: BioTecNika",
+        "Source: Telegraph India",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-251022722040430690",
+      "id": "art-gov-562399242745919742",
       "category": "Governance & Schemes Desk",
-      "title": "Coconut Development Board Recruitment 2026: Multiple Posts Announced",
+      "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
       "tag": "CONFIRMED",
-      "sources": "Dainik Jagran MP CG",
-      "body": "Coconut Development Board Recruitment 2026: Multiple Posts Announced. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Dainik Jagran MP CG",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1643920346657431867",
+      "id": "art-gov-7830663571597833278",
       "category": "Governance & Schemes Desk",
-      "title": "TDSAT Recruitment 2026: 13 Posts, Offline Form",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TDSAT Recruitment 2026: 13 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 19 hours ago"
+        "Source: Adda247",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-985681267528172206",
+      "id": "art-gov-4387563941307594603",
       "category": "Governance & Schemes Desk",
-      "title": "TNBB Young Professional Recruitment 2026 – Apply Online",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNBB Young Professional Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 20 hours ago"
+        "Source: Adda247",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-8734461424378029862",
+      "id": "art-gov-361030669360634271",
       "category": "Governance & Schemes Desk",
-      "title": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online",
+      "title": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 23 hours ago"
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-626331779525119463",
+      "id": "art-gov-5282609123900074108",
       "category": "Governance & Schemes Desk",
-      "title": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts",
+      "title": "SAI Deputy Director Recruitment 2026 – Apply Offline for 11 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "SAI Deputy Director Recruitment 2026 – Apply Offline for 11 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 23 hours ago"
+        "Update: 6 hours ago"
       ]
     }
   ]
