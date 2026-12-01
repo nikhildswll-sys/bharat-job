@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constbale, SI, Driver and More Posts",
+    "title": "ESIC Recruitment 2026: Walk-in for 6 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 01 December 2026",
-    "content": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constbale, SI, Driver and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "ESIC Recruitment 2026: Walk-in for 6 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -90,6 +90,13 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "UP Polytechnic JEECUP Admission Exam Result 2022",
+      "posts": "Check Notice",
+      "key_date": "Application Closed",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "Bihar BSEB DElEd Admission Form 2027",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -100,13 +107,6 @@ window.ROZGAR_EPAPER_DATA = {
       "recruitment": "UPSSSC Inter (12th) Level Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UP Polytechnic JEECUP Admission Exam Result 2022",
-      "posts": "Check Notice",
-      "key_date": "Application Closed",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
@@ -246,33 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2795249535414165286",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIMA Manager-SAP Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIMA Manager-SAP Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5596747630130671134",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KAU Skilled Assistant Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KAU Skilled Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1983512739273725855",
+      "id": "art-top-3225884249595568361",
       "category": "Jobs & Recruitment Desk",
       "title": "IIMA Assistant General Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,51 +259,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2757651922208243972",
+      "id": "art-top-2991282063200454698",
       "category": "Jobs & Recruitment Desk",
-      "title": "ANGRAU Young Professional I Recruitment 2026 – Walkin for 8 Posts",
+      "title": "IIMA Manager-SAP Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "ANGRAU Young Professional I Recruitment 2026 – Walkin for 8 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 49 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2275156231382830525",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Union Bank of India Chief Risk Officer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Union Bank of India Chief Risk Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2563957916244112578",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ANGRAU Recruitment 2026 – Walkin for 2 Teaching Associate, Teaching Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ANGRAU Recruitment 2026 – Walkin for 2 Teaching Associate, Teaching Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 53 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-137146602371646691",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Utkal University Academic Coordinator Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Utkal University Academic Coordinator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIMA Manager-SAP Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -337,7 +272,72 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7065653404346437151",
+      "id": "art-top-5381490322366454620",
+      "category": "Jobs & Recruitment Desk",
+      "title": "INSA Recruitment 2026: 8 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "INSA Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8490236621829100663",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AEPC Manager Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AEPC Manager Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2595749091558146737",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ESIC Recruitment 2026: Walk-in for 58 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ESIC Recruitment 2026: Walk-in for 58 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1835803526425456202",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ANGRAU Young Professional I Recruitment 2026 – Walkin for 8 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ANGRAU Young Professional I Recruitment 2026 – Walkin for 8 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7971668537028101180",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constbale, SI, Driver and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constbale, SI, Driver and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-1227575901042283026",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-1470606769422577028",
+      "id": "art-edt-7446043422004186271",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC Entrance exam 2026 admit card released at exams.nta.nic.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RIMC Entrance exam 2026 admit card released at exams.nta.nic.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 39 minutes ago"
+        "Published: 50 minutes ago"
       ]
     },
     {
-      "id": "art-edt-214909203684039020",
+      "id": "art-edt-7802961109436020778",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 56 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-6158931906239514083",
+      "id": "art-edt-5351360515308978370",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7429802812177597915",
+      "id": "art-edt-6984196413129755913",
       "category": "Admit Cards & Exam Desk",
       "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8294311977001114461",
+      "id": "art-edt-5012562560437614655",
       "category": "Admit Cards & Exam Desk",
       "title": "JEECUP 2027 Exam Dates Out: Check Complete Schedule for Registration, Admit Card & Result Date",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2857921278281595713",
+      "id": "art-eco-3964388229137175624",
       "category": "Economy & Industry Hiring",
       "title": "AI layoff protection: Why Indian IT workers want a national policy on job cuts",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI layoff protection: Why Indian IT workers want a national policy on job cuts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-301541654095534026",
+      "id": "art-eco-7277026061781057941",
       "category": "Economy & Industry Hiring",
       "title": "India’s tech job openings surge 29% in 2026, led by IT cos: Report",
       "tag": "REPORTED",
@@ -429,23 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s tech job openings surge 29% in 2026, led by IT cos: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-2939710175258004342",
-      "category": "Economy & Industry Hiring",
-      "title": "Global media reports on cruel lottery of India’s job market, reopening of caste debate & Bisleri scare",
-      "tag": "REPORTED",
-      "sources": "ThePrint",
-      "body": "Global media reports on cruel lottery of India’s job market, reopening of caste debate & Bisleri scare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ThePrint",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5791818353552658695",
+      "id": "art-eco-8090307997385357097",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -457,43 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5423406805480807359",
+      "id": "art-eco-816710383116836048",
       "category": "Economy & Industry Hiring",
-      "title": "India's renewable energy push: Bridging the green skills gap and building a future-ready workforce",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
       "tag": "REPORTED",
-      "sources": "pv magazine India",
-      "body": "India's renewable energy push: Bridging the green skills gap and building a future-ready workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: pv magazine India",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3947194893434847615",
-      "category": "Economy & Industry Hiring",
-      "title": "India's jobs crisis needs state action, not blame for business leaders",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
+        "Source: Telegraph India",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8110351096248507158",
-      "category": "Governance & Schemes Desk",
-      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
-      "tag": "CONFIRMED",
-      "sources": "Telegraph India",
-      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-2476055537101830916",
+      "category": "Economy & Industry Hiring",
+      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Telegraph India",
-        "Update: Yesterday"
+        "Source: TechGig",
+        "Timeline: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-7451945284866332962",
+      "id": "art-eco-8284625840569736954",
+      "category": "Economy & Industry Hiring",
+      "title": "24 million jobs at risk? JP Morgan report flags AI's impact on employment",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "24 million jobs at risk? JP Morgan report flags AI's impact on employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3703334195357704859",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2889779769709752348",
+      "id": "art-gov-4604719565036039333",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -517,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3548806063990294296",
-      "category": "Governance & Schemes Desk",
-      "title": "TNBB Young Professional Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNBB Young Professional Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8278353065941646733",
+      "id": "art-gov-356306695306225612",
       "category": "Governance & Schemes Desk",
       "title": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -541,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5456019415450621609",
+      "id": "art-gov-8978858609868156570",
       "category": "Governance & Schemes Desk",
       "title": "AFT Registrar Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6147026848720295684",
+      "category": "Governance & Schemes Desk",
+      "title": "UIDAI Deputy Director General Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UIDAI Deputy Director General Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2130367238849677975",
+      "category": "Governance & Schemes Desk",
+      "title": "CUK Recruitment 2026 – Walkin for 2 Trainer, Master Artisan Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CUK Recruitment 2026 – Walkin for 2 Trainer, Master Artisan Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 21 hours ago"
       ]
     }
   ]

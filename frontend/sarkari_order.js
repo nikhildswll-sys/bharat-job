@@ -1,9 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "up-polytechnic-jeecup",
     "bseb-deled-2027",
     "upsssc-inter-12th-level-2026",
-    "up-polytechnic-jeecup",
     "bpsc-aedo-nov26",
     "rrc-cr-apprentice-2026",
     "railway-rrb-station-master-2026",
@@ -110,8 +110,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo"
   ],
   "admission": [
-    "bseb-deled",
     "up-polytechnic-jeecup",
+    "bseb-deled",
     "nta-jee-mains-session-i",
     "nta-cmat",
     "nta-niftee",

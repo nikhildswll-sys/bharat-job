@@ -4,11 +4,11 @@
   "source_url": "https://sarkariresult.com.cm/up-polytechnic-jeecup-2027/",
   "category_id": "latest_jobs",
   "title": "UP Polytechnic JEECUP Admission Form 2027",
-  "short_title": "UP Polytechnic JEECUP 2027 Online Form",
+  "short_title": "UP Polytechnic JEECUP 2027 Online Form - Start",
   "organization": "UP Polytechnic JEECUP Admission Form 2027",
   "post_date": "",
   "update_date": "",
-  "short_info": "UP Joint Entrance Examination,has releaseda Notificationon itsofficial websitefor theAdmission of the Uttar Pradesh Engineering Diploma Admission JEECUP 2027.The exam will be conducted on07 – 15 May 2027, TheJEECUP application processwill start on01 December 2026, and candidates were able to submit their applications until20 April 2027.Candidates must check the complete details forUP Polytechnic JEECUP Admission Form 2027,which are given below.",
+  "short_info": "UP Joint Entrance Examination,has releaseda Notificationon itsofficial websitefor theAdmission of the Uttar Pradesh Engineering Diploma Admission JEECUP 2027.The exam will be conducted on07 – 15 May 2027, TheJEECUP application processhas started on01 December 2026, and candidates were able to submit their applications until20 April 2027.Candidates must check the complete details forUP Polytechnic JEECUP Admission Form 2027,which are given below.",
   "total_vacancies": "NA",
   "important_dates": {
     "Online Apply Start Date": "01 December 2026",
@@ -136,7 +136,29 @@
   "how_to_apply": [],
   "selection_procedure": "",
   "important_links": {
-    "apply_online": [],
+    "apply_online": [
+      {
+        "label": "Apply Online (UPJEE Polytechnic)",
+        "text": "Click Here",
+        "url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online (UPJEE Diploma)",
+        "text": "Click Here",
+        "url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqKIo79ZXGCVhE/sU1C5qU+A==",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online (UPJEE Working Professional)",
+        "text": "Click Here",
+        "url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqveEWqq7Zxf7167fQmv8UyQ==",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
     "download_notification": [
       {
         "label": "Check Official Notification",
@@ -187,6 +209,27 @@
       "label": "official website of UP Polytechnic JEECUP",
       "text": "Click Here",
       "url": "https://jeecup.admissions.nic.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Apply Online (UPJEE Polytechnic)",
+      "text": "Click Here",
+      "url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Apply Online (UPJEE Diploma)",
+      "text": "Click Here",
+      "url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqKIo79ZXGCVhE/sU1C5qU+A==",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Apply Online (UPJEE Working Professional)",
+      "text": "Click Here",
+      "url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqveEWqq7Zxf7167fQmv8UyQ==",
       "is_pdf": false,
       "is_official_portal": true
     },
