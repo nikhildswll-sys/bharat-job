@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "MoHFW Recruitment 2026: 3 Vacancies, Apply Online",
+    "title": "CLUJ Recruitment 2026: 14 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 01 December 2026",
-    "content": "MoHFW Recruitment 2026: 3 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "CLUJ Recruitment 2026: 14 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8788431460346260587",
+      "id": "art-top-2762709061640617302",
       "category": "Jobs & Recruitment Desk",
-      "title": "CLUJ Recruitment 2026: 14 Vacancies, Apply Online",
+      "title": "NIMS Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CLUJ Recruitment 2026: 14 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NIMS Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-836696015430655311",
+      "id": "art-top-5156768449729700853",
       "category": "Jobs & Recruitment Desk",
       "title": "DIC Head Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-113418648506541595",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIMS Recruitment 2026: 2 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIMS Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5033483176419045806",
+      "id": "art-top-5749056460243702340",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-791262989716778063",
+      "id": "art-top-8038761618234174807",
       "category": "Jobs & Recruitment Desk",
       "title": "CUP Project Fellow Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -306,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CUP Project Fellow Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 34 minutes ago",
+        "Reported: 45 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5111088203770739098",
+      "id": "art-top-4326287709011220646",
       "category": "Jobs & Recruitment Desk",
       "title": "BBMKU Retired Personnel (Group-II and Group-III) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BBMKU Retired Personnel (Group-II and Group-III) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 52 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3993973345013621832",
+      "id": "art-top-1872947725892285151",
       "category": "Jobs & Recruitment Desk",
       "title": "ICMR Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -337,7 +324,32 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7278082643766933410",
+      "id": "art-top-2236638319382799601",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Panjab University Recruitment 2026 – Walkin for 7 Part-time Clerk, Research Investigator and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Panjab University Recruitment 2026 – Walkin for 7 Part-time Clerk, Research Investigator and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2876741672690017940",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1629596433855453041",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC Entrance exam 2026 admit card released at exams.nta.nic.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -349,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5410366235054205798",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-218236873387614361",
+      "id": "art-edt-3608590224726529307",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 37 minutes ago"
+        "Published: 47 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6890431790946556307",
+      "id": "art-edt-1725864814975515339",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-5301560065516056449",
+      "id": "art-edt-482159357687968597",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -397,55 +397,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7579632064614312514",
+      "id": "art-edt-1172704536002552999",
       "category": "Admit Cards & Exam Desk",
-      "title": "RIMC 2026 Admit Card Out For December Entrance Exam: Check Download Link, Important Instructions",
+      "title": "UPPSC PCS admit card 2026 releasing today at uppsc.up.nic.in: Check steps to download hall ticket",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RIMC 2026 Admit Card Out For December Entrance Exam: Check Download Link, Important Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "UPPSC PCS admit card 2026 releasing today at uppsc.up.nic.in: Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 48 minutes ago"
+        "Source: The Times of India",
+        "Published: 34 minutes ago"
       ]
     },
     {
-      "id": "art-eco-3297675618865462245",
+      "id": "art-eco-1909763248755805943",
       "category": "Economy & Industry Hiring",
-      "title": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin",
+      "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 21 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-5862847719734988752",
+      "category": "Economy & Industry Hiring",
+      "title": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
         "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-259371392971242296",
+      "id": "art-eco-2828370720507677554",
       "category": "Economy & Industry Hiring",
-      "title": "24 million jobs at risk? JP Morgan report flags AI's impact on employment",
+      "title": "AI layoff protection: Why Indian IT workers want a national policy on job cuts",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "24 million jobs at risk? JP Morgan report flags AI's impact on employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "AI layoff protection: Why Indian IT workers want a national policy on job cuts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 10 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-6046585485063542512",
-      "category": "Economy & Industry Hiring",
-      "title": "Global media reports on cruel lottery of India’s job market, reopening of caste debate & Bisleri scare",
-      "tag": "REPORTED",
-      "sources": "ThePrint",
-      "body": "Global media reports on cruel lottery of India’s job market, reopening of caste debate & Bisleri scare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ThePrint",
-        "Timeline: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8982979322894671743",
+      "id": "art-eco-6980935204864571496",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -457,99 +457,99 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1678987700035946630",
+      "id": "art-eco-5099009841227631913",
       "category": "Economy & Industry Hiring",
-      "title": "India's renewable energy push: Bridging the green skills gap and building a future-ready workforce",
+      "title": "He left Microsoft to help 9 lakh students prepare for careers beyond degrees",
       "tag": "REPORTED",
-      "sources": "pv magazine India",
-      "body": "India's renewable energy push: Bridging the green skills gap and building a future-ready workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "He left Microsoft to help 9 lakh students prepare for careers beyond degrees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: pv magazine India",
-        "Timeline: 9 hours ago"
+        "Source: India Today",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-280211940012369189",
+      "id": "art-eco-4641853930033054067",
       "category": "Economy & Industry Hiring",
-      "title": "India's jobs crisis needs state action, not blame for business leaders",
+      "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India's jobs crisis needs state action, not blame for business leaders. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "TechGig",
+      "body": "India's AI hiring to hit 3.8 lakh roles by 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: Yesterday"
+        "Source: TechGig",
+        "Timeline: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-2935666490975406177",
+      "id": "art-gov-1941942672641336927",
       "category": "Governance & Schemes Desk",
-      "title": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constbale, SI, Driver and More Posts",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constbale, SI, Driver and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 4 hours ago"
+        "Source: Telegraph India",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5420436619539912197",
+      "id": "art-gov-3239956711998705114",
       "category": "Governance & Schemes Desk",
-      "title": "Punjab & Sind Bank SO Recruitment 2026 Notification Out – Apply Online for 171 Manager, Senior Manager and More Posts",
+      "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Punjab & Sind Bank SO Recruitment 2026 Notification Out – Apply Online for 171 Manager, Senior Manager and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 2 hours ago"
+        "Source: Jagran Josh",
+        "Update: 22 hours ago"
       ]
     },
     {
-      "id": "art-gov-3849448866877391751",
+      "id": "art-gov-7092413964635617138",
       "category": "Governance & Schemes Desk",
-      "title": "TNBB Young Professional Recruitment 2026 – Apply Online",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNBB Young Professional Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 18 hours ago"
+        "Source: Adda247",
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-1505963058972752414",
+      "id": "art-gov-1618619068279255886",
       "category": "Governance & Schemes Desk",
-      "title": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6905295663543306590",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4101603604742956414",
+      "category": "Governance & Schemes Desk",
+      "title": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7964027839271561400",
-      "category": "Governance & Schemes Desk",
-      "title": "RRC North Central Railway Scouts and Guides Quota Recruitment 2026 – Apply Online for 8 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RRC North Central Railway Scouts and Guides Quota Recruitment 2026 – Apply Online for 8 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2207927588718564627",
-      "category": "Governance & Schemes Desk",
-      "title": "UIDAI Deputy Director General Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UIDAI Deputy Director General Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
       ]
     }
   ]
