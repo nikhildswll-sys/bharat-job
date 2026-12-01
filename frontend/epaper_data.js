@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline",
+    "title": "NSC Recruitment 2026: 2 Deputy Director General & Assistant Director Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 02 December 2026",
-    "content": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "NSC Recruitment 2026: 2 Deputy Director General & Assistant Director Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2700152702591160399",
+      "id": "art-top-5942395903170842124",
       "category": "Jobs & Recruitment Desk",
-      "title": "SAIL Director in-charge Recruitment 2026 – Apply Online",
+      "title": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "SAIL Director in-charge Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-127273053697386674",
+      "id": "art-top-2045667867180208946",
       "category": "Jobs & Recruitment Desk",
       "title": "DSHM Recruitment 2026: 800 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSHM Recruitment 2026: 800 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-508662671979640055",
+      "id": "art-top-6295494830067022383",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SAIL Director in-charge Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SAIL Director in-charge Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2895034614422227898",
       "category": "Jobs & Recruitment Desk",
       "title": "EdCIL Senior Consultant (IT) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "EdCIL Senior Consultant (IT) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7639091165988299190",
+      "id": "art-top-4468795042695447923",
       "category": "Jobs & Recruitment Desk",
       "title": "Balmer Lawrie Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Balmer Lawrie Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4658860604803594620",
+      "id": "art-top-1534581836953873834",
       "category": "Jobs & Recruitment Desk",
       "title": "EdCIL Consultant (Quality & Innovation) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "EdCIL Consultant (Quality & Innovation) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9116946169290163644",
+      "id": "art-top-2007092112956240384",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Para Legal Volunteers Recruitment 2026 – Apply Offline for 10 Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1883383217501046592",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GBU Director Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GBU Director Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7629671468755478982",
+      "id": "art-edt-2407423520718168846",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall ticke",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall ticke. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-381209718297077458",
+      "id": "art-edt-1715204789308708052",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8686754681436247081",
+      "id": "art-edt-4504837905381097411",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5136407868331510088",
+      "id": "art-edt-8098784405944041161",
       "category": "Admit Cards & Exam Desk",
       "title": "CMA Admit Card 2026 Released for December Exam; Download Hall Ticket Now at icmai.in",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CMA Admit Card 2026 Released for December Exam; Download Hall Ticket Now at icmai.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-7744758317940004078",
+      "id": "art-edt-1629735044758384816",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5089584301875068394",
+      "id": "art-edt-1130673844445598894",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 42 minutes ago"
+        "Published: 52 minutes ago"
       ]
     },
     {
-      "id": "art-eco-2338435941659582016",
+      "id": "art-eco-335561140812477134",
       "category": "Economy & Industry Hiring",
       "title": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2990442861267712511",
+      "id": "art-eco-1914157970281968713",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1153585595181904504",
+      "id": "art-eco-5185042521170628478",
       "category": "Economy & Industry Hiring",
       "title": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-662695696039991063",
+      "id": "art-eco-2353968045523880750",
       "category": "Economy & Industry Hiring",
       "title": "24 Million Jobs At Risk: JP Morgan Warns Of Major AI Shift. Why Freshers Could Feel The Heat",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6166381982866412385",
+      "id": "art-eco-5840067519230200018",
       "category": "Economy & Industry Hiring",
       "title": "Tired of 'Voluntary Retirement' Spin, India's IT Union Wants Hard Rules on AI Layoffs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-333290286720235801",
+      "id": "art-eco-4848187482176506046",
       "category": "Economy & Industry Hiring",
       "title": "Why India's high input tariffs are holding back jobs",
       "tag": "REPORTED",
@@ -481,7 +481,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1380443944015988667",
+      "id": "art-gov-7821284491392447649",
+      "category": "Governance & Schemes Desk",
+      "title": "RBI Grade A Notification 2026 OUT for General Officer Posts; Check Eligibility & Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RBI Grade A Notification 2026 OUT for General Officer Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3728424407407748204",
+      "category": "Governance & Schemes Desk",
+      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
+      "tag": "CONFIRMED",
+      "sources": "Telegraph India",
+      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1222616109003827428",
+      "category": "Governance & Schemes Desk",
+      "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5042613230787838062",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6450888963566881364",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -493,63 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8723072187989343571",
+      "id": "art-gov-6643861613779655987",
       "category": "Governance & Schemes Desk",
-      "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
+      "title": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3570265217434198795",
-      "category": "Governance & Schemes Desk",
-      "title": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4670221272839886161",
-      "category": "Governance & Schemes Desk",
-      "title": "AIISH Recruitment 2026: 3 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIISH Recruitment 2026: 3 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1053055370354275616",
-      "category": "Governance & Schemes Desk",
-      "title": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6398494785585347290",
-      "category": "Governance & Schemes Desk",
-      "title": "UTDB Recruitment 2026 – Apply Offline for 8 DEO, Additional Project Director and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UTDB Recruitment 2026 – Apply Offline for 8 DEO, Additional Project Director and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
+        "Source: PW",
+        "Update: 22 hours ago"
       ]
     }
   ]
