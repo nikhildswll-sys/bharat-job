@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8796233579740427675",
+      "id": "art-top-9184418594841156790",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Goa Faculty (Civil Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2611780859657468096",
+      "id": "art-top-2552682419058712343",
       "category": "Jobs & Recruitment Desk",
       "title": "Union Bank of India Chief Risk Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8638341576558892949",
+      "id": "art-top-465675497117387732",
       "category": "Jobs & Recruitment Desk",
       "title": "Zilla Parishad Dharashiv Contractual (Ad-hoc) Medical Officer Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7279315939097972054",
+      "id": "art-top-3669465537483139814",
       "category": "Jobs & Recruitment Desk",
       "title": "NITRD Technical Assistant (IT) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NITRD Technical Assistant (IT) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6803320724999093278",
+      "id": "art-top-189570155798016240",
       "category": "Jobs & Recruitment Desk",
       "title": "PSB Recruitment 2026: 171 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7437070775786774432",
+      "id": "art-top-5279651350857009829",
       "category": "Jobs & Recruitment Desk",
       "title": "NAM Ayurveda Pharmacist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NAM Ayurveda Pharmacist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6361867159130622261",
+      "id": "art-top-291577552769449377",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Puducherry Recruitment 2026 – Apply Online for 2 Quality Head, Project Manager Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5856227610781515395",
+      "id": "art-edt-3556945032093519617",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL Admit Card 2026 OUT at sol.du.ac.in; Direct Link to Download December Exam Hall Ticket PDF",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3359696292480403020",
+      "id": "art-edt-5796033266211812550",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 17 hours ago"
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-1242852230208447576",
+      "id": "art-edt-8759627404001472869",
       "category": "Admit Cards & Exam Desk",
       "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7567898196191034705",
+      "id": "art-edt-5602930889376738601",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December admit card: Check expected date, download steps and details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6132687092064023894",
+      "id": "art-edt-2539759560454793978",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET admit card 2026 released at upessc.up.gov.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 21 hours ago"
+        "Published: 22 hours ago"
       ]
     },
     {
-      "id": "art-edt-5171399250646652470",
+      "id": "art-edt-3982346265630577945",
       "category": "Admit Cards & Exam Desk",
       "title": "JEECUP 2027 Exam Dates Out: Check Complete Schedule for Registration, Admit Card & Result Date",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-869530854501224780",
+      "id": "art-eco-7466918371606477860",
       "category": "Economy & Industry Hiring",
       "title": "2.4 jobs at risk? JP Morgan report flags AI's impact on employment",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6827972387256691811",
+      "id": "art-eco-2005276420547881670",
       "category": "Economy & Industry Hiring",
       "title": "India’s tech job openings surge 29% in 2026, led by IT cos: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6571263125293540023",
+      "id": "art-eco-414410408246460909",
       "category": "Economy & Industry Hiring",
       "title": "Global media reports on cruel lottery of India’s job market, reopening of caste debate & Bisleri scare",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3399382264482400264",
+      "id": "art-eco-832634571239051127",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3900150920758147038",
+      "id": "art-eco-4717073387334532046",
       "category": "Economy & Industry Hiring",
       "title": "India's jobs crisis needs state action, not blame for business leaders",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3056630410969363358",
+      "id": "art-eco-7955683844922761624",
       "category": "Economy & Industry Hiring",
       "title": "India's AI hiring to hit 3.8 lakh roles by 2026",
       "tag": "REPORTED",
@@ -481,7 +481,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-396363540045945815",
+      "id": "art-gov-2840003982880145458",
+      "category": "Governance & Schemes Desk",
+      "title": "UPSC Recruitment: Check October 2026 Results",
+      "tag": "CONFIRMED",
+      "sources": "UdaipurTimes.com",
+      "body": "UPSC Recruitment: Check October 2026 Results. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: UdaipurTimes.com",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4738001621095647142",
+      "category": "Governance & Schemes Desk",
+      "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7643931925604315698",
+      "category": "Governance & Schemes Desk",
+      "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6654575460186466767",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-9175419902109725093",
       "category": "Governance & Schemes Desk",
       "title": "TNBB Young Professional Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -493,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8872202499687316155",
+      "id": "art-gov-34698572334965653",
       "category": "Governance & Schemes Desk",
       "title": "TDSAT Recruitment 2026: 13 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -502,54 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2008161852495527241",
-      "category": "Governance & Schemes Desk",
-      "title": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6953883926305830768",
-      "category": "Governance & Schemes Desk",
-      "title": "UIDAI Deputy Director General Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UIDAI Deputy Director General Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2073345551486613713",
-      "category": "Governance & Schemes Desk",
-      "title": "CUK Recruitment 2026 – Walkin for 2 Trainer, Master Artisan Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CUK Recruitment 2026 – Walkin for 2 Trainer, Master Artisan Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-383516505405619945",
-      "category": "Governance & Schemes Desk",
-      "title": "ICMR Recruitment 2026: 5 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICMR Recruitment 2026: 5 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 13 hours ago"
       ]
     }
   ]

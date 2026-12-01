@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "01 Dec 2026 | 05:51 AM IST",
+    "timestamp": "01 Dec 2026 | 06:02 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -53,35 +53,35 @@ window.ROZGAR_MARKET = {
             "code": "USD",
             "symbol": "$",
             "rate": 92.29,
-            "change": "-0.69",
-            "percent": "-0.74%",
-            "is_up": false
+            "change": "+0.00",
+            "percent": "+0.00%",
+            "is_up": true
         },
         {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
             "rate": 100.49,
-            "change": "-1.21",
-            "percent": "-1.19%",
-            "is_up": false
+            "change": "+0.03",
+            "percent": "+0.03%",
+            "is_up": true
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
             "rate": 120.36,
-            "change": "-1.42",
-            "percent": "-1.16%",
-            "is_up": false
+            "change": "+0.03",
+            "percent": "+0.02%",
+            "is_up": true
         },
         {
             "name": "UAE Dirham (AED)",
             "code": "AED",
             "symbol": "د.إ",
             "rate": 25.08,
-            "change": "-0.19",
-            "percent": "-0.74%",
+            "change": "-0.00",
+            "percent": "-0.00%",
             "is_up": false
         },
         {
@@ -89,26 +89,26 @@ window.ROZGAR_MARKET = {
             "code": "CAD",
             "symbol": "C$",
             "rate": 64.63,
-            "change": "-0.62",
-            "percent": "-0.95%",
-            "is_up": false
+            "change": "+0.00",
+            "percent": "+0.01%",
+            "is_up": true
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
             "rate": 61.07,
-            "change": "-0.76",
-            "percent": "-1.23%",
-            "is_up": false
+            "change": "+0.02",
+            "percent": "+0.04%",
+            "is_up": true
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
             "rate": 71.52,
-            "change": "-0.54",
-            "percent": "-0.75%",
+            "change": "-0.01",
+            "percent": "-0.01%",
             "is_up": false
         },
         {
@@ -136,7 +136,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹124,100",
             "raw_price": 124100.0,
-            "percent": "-0.90%",
+            "percent": "-0.79%",
             "is_up": false
         },
         {
@@ -144,7 +144,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹113,680",
             "raw_price": 113680.0,
-            "percent": "-0.90%",
+            "percent": "-0.79%",
             "is_up": false
         },
         {
@@ -152,7 +152,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-1.05%",
+            "percent": "-0.72%",
             "is_up": false
         },
         {
