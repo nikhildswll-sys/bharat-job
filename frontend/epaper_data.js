@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7777380260784102877",
+      "id": "art-top-7099220341659957253",
       "category": "Jobs & Recruitment Desk",
       "title": "SAIL Director in-charge Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SAIL Director in-charge Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7631500804508412712",
+      "id": "art-top-3427326612761427762",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Para Legal Volunteers Recruitment 2026 – Apply Offline for 10 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3649740674903169062",
+      "id": "art-top-3212715070454254198",
       "category": "Jobs & Recruitment Desk",
       "title": "DCPU Thiruvarur Support Person Recruitment 2026 – Apply Offline for 20 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5619920658097544562",
+      "id": "art-top-1489362862142880268",
       "category": "Jobs & Recruitment Desk",
       "title": "NGT Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7561356395084121096",
+      "id": "art-top-6111382676070219962",
       "category": "Jobs & Recruitment Desk",
       "title": "MPBDC Advisor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5584677749726587623",
+      "id": "art-top-7367111808031754703",
       "category": "Jobs & Recruitment Desk",
       "title": "Suryapet Collector Office Recruitment 2026: 17 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6681392699410824524",
+      "id": "art-top-7666611926969669261",
       "category": "Jobs & Recruitment Desk",
-      "title": "PWD Superintending Engineer Recruitment 2027 – Apply Offline",
+      "title": "GBU Director Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "PWD Superintending Engineer Recruitment 2027 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "GBU Director Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6166756962319362540",
+      "id": "art-edt-7094368628923142873",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall ticke",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall ticke. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-1105438795222965398",
+      "id": "art-edt-7681586430096325200",
       "category": "Admit Cards & Exam Desk",
       "title": "CMA Admit Card 2026 Released for December Exam; Download Hall Ticket Now at icmai.in",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CMA Admit Card 2026 Released for December Exam; Download Hall Ticket Now at icmai.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-6572991775717056895",
+      "id": "art-edt-2644769536535192525",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9056320468341719835",
+      "id": "art-edt-7948846057672082150",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5416184006927575478",
+      "id": "art-edt-5194161862446763949",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-320359547212084122",
+      "id": "art-edt-6652126785590030094",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4158661847685300290",
+      "id": "art-eco-5014953263841055151",
       "category": "Economy & Industry Hiring",
       "title": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4370508903277011727",
+      "id": "art-eco-3110969377623758529",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3592278381873872309",
+      "id": "art-eco-1006868302733908517",
       "category": "Economy & Industry Hiring",
       "title": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5405792874701472506",
+      "id": "art-eco-157044536672288410",
       "category": "Economy & Industry Hiring",
       "title": "24 Million Jobs At Risk: JP Morgan Warns Of Major AI Shift. Why Freshers Could Feel The Heat",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5111252242258234773",
+      "id": "art-eco-3501730614055852016",
       "category": "Economy & Industry Hiring",
       "title": "Why India's high input tariffs are holding back jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4152704640606853310",
+      "id": "art-eco-7342211236726203621",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7522224756048954129",
+      "id": "art-gov-2325408859909510594",
       "category": "Governance & Schemes Desk",
-      "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
+      "title": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DD News",
+      "body": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 3 hours ago"
+        "Source: DD News",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-8194526174241367216",
+      "id": "art-gov-6533669900726575693",
       "category": "Governance & Schemes Desk",
-      "title": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List",
+      "title": "Education is key to tackling England’s skills and youth employment challenges, new report argues",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "University of Oxford",
+      "body": "Education is key to tackling England’s skills and youth employment challenges, new report argues. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: 6 hours ago"
+        "Source: University of Oxford",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-7615211752609359119",
+      "id": "art-gov-770484561054828301",
       "category": "Governance & Schemes Desk",
-      "title": "AIISH Recruitment 2026: 3 Posts, Offline Form",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIISH Recruitment 2026: 3 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "pib.gov.in",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6144761454856104440",
-      "category": "Governance & Schemes Desk",
-      "title": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3975989698187932965",
-      "category": "Governance & Schemes Desk",
-      "title": "UTDB Recruitment 2026 – Apply Offline for 8 DEO, Additional Project Director and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UTDB Recruitment 2026 – Apply Offline for 8 DEO, Additional Project Director and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: pib.gov.in",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1187136560944335309",
+      "id": "art-gov-1214129242304665353",
       "category": "Governance & Schemes Desk",
-      "title": "CBSE Class 10 English Syllabus 2026-27 - Chapter-Wise Syllabus and Exam Pattern PDF",
+      "title": "Want a job abroad? Telangana offers up to Rs 1.7 lakh subsidy for unemployed youth",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CBSE Class 10 English Syllabus 2026-27 - Chapter-Wise Syllabus and Exam Pattern PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ET Education",
+      "body": "Want a job abroad? Telangana offers up to Rs 1.7 lakh subsidy for unemployed youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 4 hours ago"
+        "Source: ET Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4115373596774402935",
+      "category": "Governance & Schemes Desk",
+      "title": "Stakeholders discuss a full development plan for Belagavi",
+      "tag": "CONFIRMED",
+      "sources": "The Hindu",
+      "body": "Stakeholders discuss a full development plan for Belagavi. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Hindu",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-817398714777258677",
+      "category": "Governance & Schemes Desk",
+      "title": "Young People Put Forward Ideas On Education And Employment",
+      "tag": "CONFIRMED",
+      "sources": "Your Gibraltar TV",
+      "body": "Young People Put Forward Ideas On Education And Employment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Your Gibraltar TV",
+        "Update: 7 hours ago"
       ]
     }
   ]

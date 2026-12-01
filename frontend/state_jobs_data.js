@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dshm-01-12-2601-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "01/12/2601/12/2026",
+        "title": "DSHM",
+        "post_name": "DSHM Vacancy 2026 - 800 Pharmacist, Medical Officer and More PostsDSHM Vacancy 2026",
+        "vacancies": "Pharmacist, Medical Officer and More – 800 Posts",
+        "qualification": "800 Posts",
+        "last_date": "MBBS, 12TH, Diploma, B.Pharma, D.Pharm, ANM",
+        "notification_url": "https://dshm.delhi.gov.in/mis/PDF/052026_PMABHIM.pdf",
+        "apply_url": "https://www.dshm.delhi.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ucms-01-12-2601-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202611181705251613.pdf",
         "apply_url": "https://www.sfio.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-nfsu-20-11-2620-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "20/11/2620/11/2026",
-        "title": "NFSU",
-        "post_name": "NFSU Vacancy 2026 - 42 Laboratory Assistant, Associate Professor and More PostsNFSU Vacancy 2026",
-        "vacancies": "Laboratory Assistant, Associate Professor and More – 42 Posts",
-        "qualification": "42 Posts",
-        "last_date": "B.Tech/B.E, M.Phil/Ph.D, M.Sc, M.A, MCA",
-        "notification_url": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/Advertisement%20for%20engagement%20of%20Teaching_technical_contractual.pdf",
-        "apply_url": "https://www.nfsu.ac.in",
         "status": "Application Open"
     },
     {
