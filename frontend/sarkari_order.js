@@ -25,6 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-civil-judge-pcs-j-2026"
   ],
   "admit_cards": [
+    "rcfl-management-trainee-august26",
     "uppsc-atp-november25",
     "school-lecturer-special-june26",
     "ssc-chsl-sep-2026",
@@ -47,8 +48,7 @@ window.SARKARI_SLUG_ORDER = {
     "dsssb-admit-card-download",
     "ssc-cpo-si-paper-i-2025",
     "nta-ugc-net-december2026",
-    "rrvunl-je-junior-assistant-2026",
-    "gims-noida-staff-nurse-2026"
+    "rrvunl-je-junior-assistant-2026"
   ],
   "results": [
     "sav-bihar-class-6-2026",
