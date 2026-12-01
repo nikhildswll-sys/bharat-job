@@ -589,13 +589,13 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-bpsc-27-11-2627-11-2026",
+        "id": "bihar-bpsc-01-12-2601-12-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
         "state_color": "rose",
         "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "27/11/2627/11/2026",
+        "post_date": "01/12/2601/12/2026",
         "title": "BPSC",
         "post_name": "BPSC Vacancy 2026 - 935 Assistant Education Development Officer PostsBPSC Assistant Education Development Officer Vacancy 2026",
         "vacancies": "Assistant Education Development Officer – 935 Posts",
@@ -606,7 +606,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-bpsc-27-11-2627-11-2026-2",
+        "id": "bihar-bpsc-27-11-2627-11-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
