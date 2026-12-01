@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rbi-officer-grade-a-2026",
     "upsssc-inter-12th-level-2026",
     "up-polytechnic-jeecup",
     "bseb-deled-2027",
@@ -22,8 +23,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-na-i-2027",
     "sidbi-bank-grade-a-b-2026",
     "uppsc-civil-judge-pcs-j-2026",
-    "up-anganwadi-bharti-2026",
-    "afcat-01-2027-nov26"
+    "up-anganwadi-bharti-2026"
   ],
   "admit_cards": [
     "uppsc-atp-november25",
