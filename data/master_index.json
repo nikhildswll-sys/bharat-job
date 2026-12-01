@@ -1,63 +1,145 @@
 [
   {
-    "id": "sbi-sco-rajbhasha-adhikari-2026",
-    "slug": "sbi-sco-rajbhasha-adhikari-2026",
-    "source_url": "https://sarkariresult.com.cm/sbi-sco-rajbhasha-adhikari-2026/",
+    "id": "upsssc-inter-12th-level-2026",
+    "slug": "upsssc-inter-12th-level-2026",
+    "source_url": "https://sarkariresult.com.cm/upsssc-inter-12th-level-2026/",
     "category_id": "latest_jobs",
-    "title": "SBI Specialist Officer SCO Recruitment 2026",
-    "short_title": "SBI SCO Rajbhasha Adhikari Online Form 2026",
-    "organization": "SBI Specialist Officer SCO",
+    "title": "UPSSSC Inter (12th) Level Recruitment 2026",
+    "short_title": "UPSSSC Inter (12th) Level Online Form 2026",
+    "organization": "Staff Selection Commission (SSC)",
     "post_date": "",
     "update_date": "",
-    "short_info": "State Bank of India (SBI)has releaseda notificationon itsofficial websitefor the recruitment ofSpecialist Officer SCO Posts.This recruitment is for20positions.SBI Application Formhas started on20 November 2026& the candidates can apply until10 December 2026. The Minimum age required is24 – 27 Years & The Maximum Age Is 32 – 37 Years Post Wise as on 31 October 2026.Candidates must check the complete details forSBI Specialist Officer SCORecruitment 2026.The Direct link is Provided Below.(Advt No. CRPD/SCO/2026-27/31)",
-    "total_vacancies": "20 Posts",
+    "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC),has released anotificationon itsofficial websitefor the recruitment ofInter (12th) LevelPosts.This recruitment is for1784 posts.UPSSSCApplication Form has started on10 November 2026& the candidates can apply until01 December 2026. TheMinimum age required is 18 – 21 Years Post Wise & The Maximum Age Is 30 – 40 Years as on 01 July 2026.Candidates must check the complete details forUPSSSC Inter (12th) Level Recruitment 2026which has given below.(Advt. No. 26-Exam/2026)",
+    "total_vacancies": "1784 Posts",
     "important_dates": {
-      "Online Apply Start Date": "20 November 2026",
-      "Online Apply Last Date": "10 December 2026",
-      "Last Date For Fee Payment": "10 December 2026",
-      "Exam Date": "Notify Soon",
-      "Admit Card": "Before Exam",
-      "Result Declared Date": "Will Be Updated Here Soon"
+      "Online Apply Start Date": "10 November 2026",
+      "Online Apply Last Date": "01 December 2026",
+      "Fee Payment Last Date": "01 December 2026",
+      "Correction Last Date": "08 December 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card Available": "Before Exam",
+      "Result Declared": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "General, OBC, EWS": "₹ 750/",
-      "SC / ST, PwBD": "₹ 00/"
+      "General, OBC, EWS": "₹ 25/",
+      "SC, ST": "₹ 25/",
+      "PH Candidates": "₹ 25/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
     },
     "age_limit": {
-      "Chief Manager": "27 – 37 Years",
-      "Manager": "26 – 36 Years",
-      "Deputy Manager": "24 – 32 Years",
-      "Age Rule": "SBI provides age relaxation for the Specialist Officer SCO as per their regulations."
+      "For Minimum Age": "18 – 21 Years (Post Wise)",
+      "For Maximum Age": "30 – 40 Years",
+      "Age Rule": "Age Relaxation Extra As Per Rules Of UPSSSC Bharti 2026"
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "Specialist Officer SCO",
-        "total": "20 Posts",
-        "eligibility": "Candidates must have Graduation / Post Graduation in Minimum 60% marks with B.E. / B.Tech / M.Tech in Computer Science from recognized University/ Institution. For post wise full details check official notification."
+        "post_name": "General",
+        "total": "840",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "EWS",
+        "total": "144",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "OBC",
+        "total": "448",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "SC",
+        "total": "326",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "ST",
+        "total": "26",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Gram Panchayat Adhikari",
+        "total": "508",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Gram Vikas Adhikari (Samaj Kalyan)",
+        "total": "525",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Vanijya Kar Sangrah Amin",
+        "total": "235",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Bhandar Pal evam Lipik",
+        "total": "118",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Saraniyak",
+        "total": "14",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Farm Lipik",
+        "total": "02",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Samaj Kalyan Paryavekshak",
+        "total": "137",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Bhandar Pal evam Lipik (Special Selection)",
+        "total": "02",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Bhumi Arjan Amin",
+        "total": "187",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Sahkari Krishi Paryavekshak",
+        "total": "50",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Grihmata",
+        "total": "05",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+      },
+      {
+        "post_name": "Bikri Karta",
+        "total": "01",
+        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
       }
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [],
     "how_to_apply": [],
-    "selection_procedure": "Online written Test (For Manager & Deputy Manager) Shortlisting Interview Merit List",
+    "selection_procedure": "UP PET 2025 Shortlisting Mains Examination Document Verification Final Merit List",
     "important_links": {
       "apply_online": [
         {
           "label": "Apply Online Link",
           "text": "Click Here",
-          "url": "https://ibpsreg.ibps.in/sbifteoct26/",
+          "url": "https://upsssc.gov.in//AllNotifications.aspx",
           "is_pdf": false,
-          "is_official_portal": false
+          "is_official_portal": true
         }
       ],
       "download_notification": [
         {
           "label": "Check Official Notification",
           "text": "Download PDF",
-          "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?A1uALP5dVk8G3ajXHXgxzRj3GO5Wz2DUNIJtsUuMY2I=",
           "is_pdf": true,
-          "is_official_portal": false
+          "is_official_portal": true
         }
       ],
       "download_admit_card": [],
@@ -66,21 +148,29 @@
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "official website of SBI",
+          "label": "official website of UPSSSC",
           "text": "Click Here",
-          "url": "https://sbi.bank.in/web/careers/current-openings",
+          "url": "https://upsssc.gov.in//default.aspx",
           "is_pdf": false,
-          "is_official_portal": false
+          "is_official_portal": true
         },
         {
-          "label": "SBI Official Website",
+          "label": "UPSSSC Official Website",
           "text": "Click Here",
-          "url": "https://bank.sbi/web/careers/current-openings",
+          "url": "http://upsssc.gov.in/Default.aspx",
           "is_pdf": false,
-          "is_official_portal": false
+          "is_official_portal": true
         }
       ],
-      "other_links": []
+      "other_links": [
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/UPSSSC-Intermediate-Level-Recruitment-2026-Notification-PDF-18-27.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ]
     },
     "all_links": [
       {
@@ -91,39 +181,46 @@
         "is_official_portal": false
       },
       {
-        "label": "State Bank of India (SBI)",
+        "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
         "text": "Click Here",
-        "url": "https://bank.sbi/",
+        "url": "http://upsssc.gov.in/",
         "is_pdf": false,
-        "is_official_portal": false
+        "is_official_portal": true
       },
       {
-        "label": "official website of SBI",
+        "label": "official website of UPSSSC",
         "text": "Click Here",
-        "url": "https://sbi.bank.in/web/careers/current-openings",
+        "url": "https://upsssc.gov.in//default.aspx",
         "is_pdf": false,
-        "is_official_portal": false
+        "is_official_portal": true
       },
       {
         "label": "Apply Online Link",
         "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/sbifteoct26/",
+        "url": "https://upsssc.gov.in//AllNotifications.aspx",
         "is_pdf": false,
-        "is_official_portal": false
+        "is_official_portal": true
       },
       {
         "label": "Check Official Notification",
         "text": "Download PDF",
-        "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?A1uALP5dVk8G3ajXHXgxzRj3GO5Wz2DUNIJtsUuMY2I=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/UPSSSC-Intermediate-Level-Recruitment-2026-Notification-PDF-18-27.pdf",
         "is_pdf": true,
         "is_official_portal": false
       },
       {
-        "label": "SBI Official Website",
+        "label": "UPSSSC Official Website",
         "text": "Click Here",
-        "url": "https://bank.sbi/web/careers/current-openings",
+        "url": "http://upsssc.gov.in/Default.aspx",
         "is_pdf": false,
-        "is_official_portal": false
+        "is_official_portal": true
       }
     ],
     "status": "Application Open"
@@ -527,144 +624,59 @@
     "status": "Application Open"
   },
   {
-    "id": "upsssc-inter-12th-level-2026",
-    "slug": "upsssc-inter-12th-level-2026",
-    "source_url": "https://sarkariresult.com.cm/upsssc-inter-12th-level-2026/",
+    "id": "bpsc-ageqd-2026",
+    "slug": "bpsc-ageqd-2026",
+    "source_url": "https://sarkariresult.com.cm/bpsc-ageqd-2026/",
     "category_id": "latest_jobs",
-    "title": "UPSSSC Inter (12th) Level Recruitment 2026",
-    "short_title": "UPSSSC Inter (12th) Level Online Form 2026",
-    "organization": "Staff Selection Commission (SSC)",
+    "title": "BPSC AGEQD Recruitment 2026",
+    "short_title": "BPSC AGEQD Online Form 2026",
+    "organization": "Bihar Public Service Commission (BPSC)",
     "post_date": "",
     "update_date": "",
-    "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC),has released anotificationon itsofficial websitefor the recruitment ofInter (12th) LevelPosts.This recruitment is for1784 posts.UPSSSCApplication Form has started on10 November 2026& the candidates can apply until01 December 2026. TheMinimum age required is 18 – 21 Years Post Wise & The Maximum Age Is 30 – 40 Years as on 01 July 2026.Candidates must check the complete details forUPSSSC Inter (12th) Level Recruitment 2026which has given below.(Advt. No. 26-Exam/2026)",
-    "total_vacancies": "1784 Posts",
+    "short_info": "Bihar Public Service Commission (BPSC)has releaseda Notificationon itsofficial websitefor the recruitment ofAssistant Government Examiner of Questioned Documents (AGEQD)posts.This recruitment is for06 positions.TheBPSC application processwill start on15 December 2026, and the candidates can apply until14 January 2027. The minimum age is21 Years & the maximum age is 37 – 42 years as on 01 August 2026.Candidates must check the complete details for theBPSC AGEQD Recruitment 2026provided below.(Advt. No. 22/2026)",
+    "total_vacancies": "06 Posts",
     "important_dates": {
-      "Online Apply Start Date": "10 November 2026",
-      "Online Apply Last Date": "01 December 2026",
-      "Fee Payment Last Date": "01 December 2026",
-      "Correction Last Date": "08 December 2026",
+      "Online Apply Start Date": "15 December 2026",
+      "Online Apply Last Date": "14 January 2027",
+      "Last Date For Fee Payment": "13 January 2027",
       "Exam Date": "Notify Later",
-      "Admit Card Available": "Before Exam",
-      "Result Declared": "Will Be Updated Here Soon"
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "General, OBC, EWS": "₹ 25/",
-      "SC, ST": "₹ 25/",
-      "PH Candidates": "₹ 25/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+      "All Candidates": "₹ 100/"
     },
     "age_limit": {
-      "For Minimum Age": "18 – 21 Years (Post Wise)",
-      "For Maximum Age": "30 – 40 Years",
-      "Age Rule": "Age Relaxation Extra As Per Rules Of UPSSSC Bharti 2026"
+      "Minimum Age": "21 Years",
+      "Maximum Age": "42 Years (SC/ ST-Male & Female)",
+      "Age Rule": "Bihar BPSC provides age relaxation for the AGEQD position as per their regulations."
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "General",
-        "total": "840",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "EWS",
-        "total": "144",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "OBC",
-        "total": "448",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "SC",
-        "total": "326",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "ST",
-        "total": "26",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "Gram Panchayat Adhikari",
-        "total": "508",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "Gram Vikas Adhikari (Samaj Kalyan)",
-        "total": "525",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "Vanijya Kar Sangrah Amin",
-        "total": "235",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "Bhandar Pal evam Lipik",
-        "total": "118",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "Saraniyak",
-        "total": "14",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "Farm Lipik",
-        "total": "02",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "Samaj Kalyan Paryavekshak",
-        "total": "137",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "Bhandar Pal evam Lipik (Special Selection)",
-        "total": "02",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "Bhumi Arjan Amin",
-        "total": "187",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "Sahkari Krishi Paryavekshak",
-        "total": "50",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "Grihmata",
-        "total": "05",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
-      },
-      {
-        "post_name": "Bikri Karta",
-        "total": "01",
-        "eligibility": "UPSSSC Inter (12th) Level Online Form 2026 : Eligibility Criteria"
+        "post_name": "Assistant Government Examiner of Questioned Documents (AGEQD)",
+        "total": "06 Posts",
+        "eligibility": "Candidates must have a Master degree in Chemistry, Physics, Mathematics or Forensic Science from a recognized university or an equivalent qualification. For complete details, please check the official notification."
       }
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [],
     "how_to_apply": [],
-    "selection_procedure": "UP PET 2025 Shortlisting Mains Examination Document Verification Final Merit List",
+    "selection_procedure": "Written Exam Document Verification Medical Examination",
     "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://upsssc.gov.in//AllNotifications.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
+      "apply_online": [],
       "download_notification": [
         {
-          "label": "Check Official Notification",
+          "label": "Check Short Notice",
           "text": "Download PDF",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?A1uALP5dVk8G3ajXHXgxzRj3GO5Wz2DUNIJtsUuMY2I=",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-bz1fj2.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
           "is_pdf": true,
           "is_official_portal": true
         }
@@ -675,29 +687,21 @@
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "official website of UPSSSC",
+          "label": "official website of BPSC",
           "text": "Click Here",
-          "url": "https://upsssc.gov.in//default.aspx",
+          "url": "https://bpsc.bihar.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         },
         {
-          "label": "UPSSSC Official Website",
+          "label": "Bihar BPSC Official Website",
           "text": "Click Here",
-          "url": "http://upsssc.gov.in/Default.aspx",
+          "url": "https://bpsc.bihar.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         }
       ],
-      "other_links": [
-        {
-          "label": "Check Syllabus & Exam Pattern",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/UPSSSC-Intermediate-Level-Recruitment-2026-Notification-PDF-18-27.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ]
+      "other_links": []
     },
     "all_links": [
       {
@@ -708,46 +712,168 @@
         "is_official_portal": false
       },
       {
-        "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+        "label": "Bihar Public Service Commission (BPSC)",
         "text": "Click Here",
-        "url": "http://upsssc.gov.in/",
+        "url": "http://www.bpsc.bih.nic.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "official website of UPSSSC",
+        "label": "official website of BPSC",
         "text": "Click Here",
-        "url": "https://upsssc.gov.in//default.aspx",
+        "url": "https://bpsc.bihar.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-bz1fj2.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Bihar BPSC Official Website",
+        "text": "Click Here",
+        "url": "https://bpsc.bihar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
+    "id": "sbi-sco-rajbhasha-adhikari-2026",
+    "slug": "sbi-sco-rajbhasha-adhikari-2026",
+    "source_url": "https://sarkariresult.com.cm/sbi-sco-rajbhasha-adhikari-2026/",
+    "category_id": "latest_jobs",
+    "title": "SBI Specialist Officer SCO Recruitment 2026",
+    "short_title": "SBI SCO Rajbhasha Adhikari Online Form 2026",
+    "organization": "SBI Specialist Officer SCO",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "State Bank of India (SBI)has releaseda notificationon itsofficial websitefor the recruitment ofSpecialist Officer SCO Posts.This recruitment is for20positions.SBI Application Formhas started on20 November 2026& the candidates can apply until10 December 2026. The Minimum age required is24 – 27 Years & The Maximum Age Is 32 – 37 Years Post Wise as on 31 October 2026.Candidates must check the complete details forSBI Specialist Officer SCORecruitment 2026.The Direct link is Provided Below.(Advt No. CRPD/SCO/2026-27/31)",
+    "total_vacancies": "20 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "20 November 2026",
+      "Online Apply Last Date": "10 December 2026",
+      "Last Date For Fee Payment": "10 December 2026",
+      "Exam Date": "Notify Soon",
+      "Admit Card": "Before Exam",
+      "Result Declared Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 750/",
+      "SC / ST, PwBD": "₹ 00/"
+    },
+    "age_limit": {
+      "Chief Manager": "27 – 37 Years",
+      "Manager": "26 – 36 Years",
+      "Deputy Manager": "24 – 32 Years",
+      "Age Rule": "SBI provides age relaxation for the Specialist Officer SCO as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Specialist Officer SCO",
+        "total": "20 Posts",
+        "eligibility": "Candidates must have Graduation / Post Graduation in Minimum 60% marks with B.E. / B.Tech / M.Tech in Computer Science from recognized University/ Institution. For post wise full details check official notification."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Online written Test (For Manager & Deputy Manager) Shortlisting Interview Merit List",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ibpsreg.ibps.in/sbifteoct26/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of SBI",
+          "text": "Click Here",
+          "url": "https://sbi.bank.in/web/careers/current-openings",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "SBI Official Website",
+          "text": "Click Here",
+          "url": "https://bank.sbi/web/careers/current-openings",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "State Bank of India (SBI)",
+        "text": "Click Here",
+        "url": "https://bank.sbi/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "official website of SBI",
+        "text": "Click Here",
+        "url": "https://sbi.bank.in/web/careers/current-openings",
+        "is_pdf": false,
+        "is_official_portal": false
       },
       {
         "label": "Apply Online Link",
         "text": "Click Here",
-        "url": "https://upsssc.gov.in//AllNotifications.aspx",
+        "url": "https://ibpsreg.ibps.in/sbifteoct26/",
         "is_pdf": false,
-        "is_official_portal": true
+        "is_official_portal": false
       },
       {
         "label": "Check Official Notification",
         "text": "Download PDF",
-        "url": "https://upsssc.gov.in/ViewPdf.aspx?A1uALP5dVk8G3ajXHXgxzRj3GO5Wz2DUNIJtsUuMY2I=",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Syllabus & Exam Pattern",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/UPSSSC-Intermediate-Level-Recruitment-2026-Notification-PDF-18-27.pdf",
+        "url": "https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708",
         "is_pdf": true,
         "is_official_portal": false
       },
       {
-        "label": "UPSSSC Official Website",
+        "label": "SBI Official Website",
         "text": "Click Here",
-        "url": "http://upsssc.gov.in/Default.aspx",
+        "url": "https://bank.sbi/web/careers/current-openings",
         "is_pdf": false,
-        "is_official_portal": true
+        "is_official_portal": false
       }
     ],
     "status": "Application Open"
@@ -5108,148 +5234,6 @@
         "url": "https://afcat.cdac.in/AFCAT/",
         "is_pdf": false,
         "is_official_portal": false
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
-    "id": "dsssb-mts-je-2026",
-    "slug": "dsssb-mts-je-2026",
-    "source_url": "https://sarkariresult.com.cm/dsssb-mts-je-2026/",
-    "category_id": "latest_jobs",
-    "title": "DSSSB MTS & JE Recruitment 2026",
-    "short_title": "DSSSB MTS & JE Online Form 2026 - Start",
-    "organization": "DSSSB MTS & JE",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Delhi Subordinate Services Selection Board (DSSSB)has releaseda notificationon itsofficial websitefor the recruitment ofJunior Engineer (Electrical), Multi-Tasking Staff (MTS), MTS – Aaya (Female) and MTS (General Duty) in various departments Posts.This recruitment is for1260positions.DSSSB Application Formhas started on12 November 2026& the candidates can apply until11 December 2026. Minimum age required is18 Years & The Maximum Age Is 27 Years as on 01 June 2026.Candidates must check the complete details forDSSSB MTS & JE Recruitment 2026.which has given below.(Advt No. : 06/2026)",
-    "total_vacancies": "1260 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "12 November 2026",
-      "Online Apply Last Date": "11 December 2026",
-      "Last Date For Fee Payment": "11 December 2026",
-      "Exam Date": "Notify Soon",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, OBC, EWS": "₹ 100/",
-      "SC / ST, PH, Women": "₹ 00/"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "27 Years",
-      "Age Rule": "DSSSB provides age relaxation for the MTS & JE position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "MTS & JE",
-        "total": "1260 Posts",
-        "eligibility": "10th pass or Diploma / Degree in Electrical Engineering from a recognized board."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Online Written Exam (CBT) Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://dsssbonline.nic.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Short Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/DSSSB-MTS-JE-Short-Notice.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of DSSSB",
-          "text": "Click Here",
-          "url": "https://dsssb.delhi.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "DSSSB Official Website",
-          "text": "Click Here",
-          "url": "https://dsssb.delhi.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Delhi Subordinate Services Selection Board (DSSSB)",
-        "text": "Click Here",
-        "url": "https://dsssb.delhi.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of DSSSB",
-        "text": "Click Here",
-        "url": "https://dsssb.delhi.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://dsssbonline.nic.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Short Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/DSSSB-MTS-JE-Short-Notice.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "DSSSB Official Website",
-        "text": "Click Here",
-        "url": "https://dsssb.delhi.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
       }
     ],
     "status": "Application Open"
@@ -21777,6 +21761,148 @@
       }
     ],
     "status": "Syllabus Available"
+  },
+  {
+    "id": "dsssb-mts-je-2026",
+    "slug": "dsssb-mts-je-2026",
+    "source_url": "https://sarkariresult.com.cm/dsssb-mts-je-2026/",
+    "category_id": "latest_jobs",
+    "title": "DSSSB MTS & JE Recruitment 2026",
+    "short_title": "DSSSB MTS & JE Online Form 2026 - Start",
+    "organization": "DSSSB MTS & JE",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Delhi Subordinate Services Selection Board (DSSSB)has releaseda notificationon itsofficial websitefor the recruitment ofJunior Engineer (Electrical), Multi-Tasking Staff (MTS), MTS – Aaya (Female) and MTS (General Duty) in various departments Posts.This recruitment is for1260positions.DSSSB Application Formhas started on12 November 2026& the candidates can apply until11 December 2026. Minimum age required is18 Years & The Maximum Age Is 27 Years as on 01 June 2026.Candidates must check the complete details forDSSSB MTS & JE Recruitment 2026.which has given below.(Advt No. : 06/2026)",
+    "total_vacancies": "1260 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "12 November 2026",
+      "Online Apply Last Date": "11 December 2026",
+      "Last Date For Fee Payment": "11 December 2026",
+      "Exam Date": "Notify Soon",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 100/",
+      "SC / ST, PH, Women": "₹ 00/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "27 Years",
+      "Age Rule": "DSSSB provides age relaxation for the MTS & JE position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "MTS & JE",
+        "total": "1260 Posts",
+        "eligibility": "10th pass or Diploma / Degree in Electrical Engineering from a recognized board."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Online Written Exam (CBT) Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://dsssbonline.nic.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Short Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/DSSSB-MTS-JE-Short-Notice.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of DSSSB",
+          "text": "Click Here",
+          "url": "https://dsssb.delhi.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "DSSSB Official Website",
+          "text": "Click Here",
+          "url": "https://dsssb.delhi.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Delhi Subordinate Services Selection Board (DSSSB)",
+        "text": "Click Here",
+        "url": "https://dsssb.delhi.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of DSSSB",
+        "text": "Click Here",
+        "url": "https://dsssb.delhi.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://dsssbonline.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/DSSSB-MTS-JE-Short-Notice.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "DSSSB Official Website",
+        "text": "Click Here",
+        "url": "https://dsssb.delhi.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
   },
   {
     "id": "up-hapur-ecce-educator-2026",
