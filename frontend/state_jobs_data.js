@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 6
+        "count": 5
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -1231,23 +1231,6 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "637 Posts",
         "last_date": "MBA/PGDM, B.Tech/B.E, Post Graduate, B.Sc, M.Sc, M.Com, BCA, MCA, CA, Graduate",
         "notification_url": "https://recruitment.jharkhand.gov.in/RecruitmentDoc/Public/02-11-2026/02112026013436351JSHPS.PDF",
-        "apply_url": "https://recruitment.jharkhand.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-jharkhand-home-guard-31-10-2631-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "31/10/2631/10/2026",
-        "title": "Jharkhand Home Guard",
-        "post_name": "Jharkhand Home Guard Vacancy 2026 - 457 Rural Home Guard, Urban Home Guard PostsJharkhand Home Guard Vacancy 2026",
-        "vacancies": "Rural Home Guard, Urban Home Guard – 457 Posts",
-        "qualification": "457 Posts",
-        "last_date": "10TH, 7th",
-        "notification_url": "https://cdn.s3waas.gov.in/s3ba2fd310dcaa8781a9a652a31baf3c68/uploads/2026/10/17934359329247.pdf",
         "apply_url": "https://recruitment.jharkhand.gov.in/",
         "status": "Application Open"
     },
