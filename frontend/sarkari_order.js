@@ -17,8 +17,8 @@ window.SARKARI_SLUG_ORDER = {
     "exim-bank-mt-manager-2026",
     "bpsc-agriculture-various-post-2026",
     "ecil-graduates-diploma-apprentices-2026",
-    "upsc-cds-i-2027",
     "coconut-development-various-post-2026",
+    "upsc-cds-i-2027",
     "upsc-nda-na-i-2027",
     "sidbi-bank-grade-a-b-2026",
     "uppsc-civil-judge-pcs-j-2026",
@@ -26,9 +26,9 @@ window.SARKARI_SLUG_ORDER = {
     "afcat-01-2027-nov26"
   ],
   "admit_cards": [
+    "uppsc-atp-november25",
     "school-lecturer-special-june26",
     "ssc-chsl-sep-2026",
-    "uppsc-scientific-officer-2023-admit-card",
     "rrb-concerns-form",
     "upessc-prt-assistant-teacher-2026",
     "allahabad-high-court-ro-aro-ca-2026",
