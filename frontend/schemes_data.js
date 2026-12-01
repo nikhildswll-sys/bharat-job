@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-12-01 05:32:01 UTC
+ * Last Updated: 2026-12-01 05:41:29 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3443,14 +3443,14 @@ window.ROZGAR_SCHEMES_DATA = [
     },
     {
         "id": "bseb-deled-2027",
-        "title": "Bihar BSEB DElEd 2027 Online Form",
-        "hindi_title": "Bihar BSEB DElEd 2027 Online Form",
+        "title": "Bihar BSEB DElEd 2027 Online Form – Start",
+        "hindi_title": "Bihar BSEB DElEd 2027 Online Form – Start",
         "category": "student",
         "ministry": "Government of India / State Administration",
         "badge": "Student Welfare",
         "stipend": "Government Scheme / Verification Portal",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "Bihar BSEB DElEd 2027 Online Form ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "summary": "Bihar BSEB DElEd 2027 Online Form – Start ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
         "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
         "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
         "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",

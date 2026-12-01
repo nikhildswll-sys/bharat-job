@@ -1,5 +1,151 @@
 [
   {
+    "id": "bseb-deled-2027",
+    "slug": "bseb-deled-2027",
+    "source_url": "https://sarkariresult.com.cm/bseb-deled-2027/",
+    "category_id": "latest_jobs",
+    "title": "Bihar BSEB DElEd Admission Form 2027",
+    "short_title": "Bihar BSEB DElEd 2027 Online Form - Start",
+    "organization": "Bihar BSEB DElEd Admission Form 2027",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Bihar School Examination Board BSEB Patna,has released aNotificationon itsofficial websitefor theAdmissionOf Diploma In Elementary Education (D.El.Ed) For Two Years Course Program For Session 2027-29.ThroughCombined Entrance Examination-2027.TheBSEB application processhas started on01 December 2026, and candidates were able to submit their applications until10 December 2026.Candidates must check the complete details forBihar BSEB DElEd Admission Form 2027,which are given below.",
+    "total_vacancies": "Not Available",
+    "important_dates": {
+      "Online Apply Start Date": "01 December 2026",
+      "Online Apply Last Date": "10 December 2026",
+      "Last Date For Fee Payment": "10 December 2026",
+      "1st Dummy Admit Card": "Notify Later",
+      "1st Dummy Admit Card Correction Date": "Notify Later",
+      "2nd Dummy Admit Card": "Notify Later",
+      "2nd Dummy Admit Card Correction Date": "Notify Later",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, EBC, EWS, BC": "₹ 960/",
+      "SC / ST, Divyang": "₹ 760/"
+    },
+    "age_limit": {
+      "Minimum Age": "17 Years",
+      "Maximum Age": "NA Years",
+      "Age Rule": "BSEB Bihar provides age relaxation for the DELED position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "D.El.Ed (For Two Years Course Program) Admission For Year 2027 – 29",
+        "total": "Not Available",
+        "eligibility": "Candidates who have completed their Intermediate (Class 12) examination with a minimum of 50% marks (General/OBC) and 45% marks (SC/ST) from a recognized board are eligible for the Diploma in Elementary Education (D.El.Ed) program. All candidates must read the official information completely before applying."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Online Examination Written Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://deledregistration.cbrt.co.in/register",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://deledregistration.cbrt.co.in/login",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/DElEd-2027-Advt-English.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of Bihar BSEB DElEd",
+          "text": "Click Here",
+          "url": "http://biharboardonline.bihar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Bihar BSEB Official Website",
+          "text": "Click Here",
+          "url": "http://biharboardonline.bihar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Bihar School Examination Board BSEB Patna,",
+        "text": "Click Here",
+        "url": "http://biharboardonline.bihar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of Bihar BSEB DElEd",
+        "text": "Click Here",
+        "url": "http://biharboardonline.bihar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://deledregistration.cbrt.co.in/register",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://deledregistration.cbrt.co.in/login",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/DElEd-2027-Advt-English.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Bihar BSEB Official Website",
+        "text": "Click Here",
+        "url": "http://biharboardonline.bihar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
     "id": "upsssc-inter-12th-level-2026",
     "slug": "upsssc-inter-12th-level-2026",
     "source_url": "https://sarkariresult.com.cm/upsssc-inter-12th-level-2026/",
@@ -683,108 +829,6 @@
         "url": "http://www.rrccr.com/Home/Home",
         "is_pdf": false,
         "is_official_portal": false
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
-    "id": "bseb-deled-2027",
-    "slug": "bseb-deled-2027",
-    "source_url": "https://sarkariresult.com.cm/bseb-deled-2027/",
-    "category_id": "latest_jobs",
-    "title": "Bihar BSEB DElEd Admission Form 2027",
-    "short_title": "Bihar BSEB DElEd 2027 Online Form",
-    "organization": "Bihar BSEB DElEd Admission Form 2027",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Bihar School Examination Board BSEB Patna,has released aShort Noticeon itsofficial websitefor theAdmissionOf Diploma In Elementary Education (D.El.Ed) For Two Years Course Program For Session 2027-29.ThroughCombined Entrance Examination-2027.TheBSEB application processwill start on01 December 2026, and candidates were able to submit their applications until10 December 2026.Candidates must check the complete details forBihar BSEB DElEd Admission Form 2027,which are given below.",
-    "total_vacancies": "Not Available",
-    "important_dates": {
-      "Online Apply Start Date": "01 December 2026",
-      "Online Apply Last Date": "10 December 2026",
-      "Last Date For Fee Payment": "10 December 2026",
-      "1st Dummy Admit Card": "Notify Later",
-      "1st Dummy Admit Card Correction Date": "Notify Later",
-      "2nd Dummy Admit Card": "Notify Later",
-      "2nd Dummy Admit Card Correction Date": "Notify Later",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, EBC, EWS, BC": "₹ 960/",
-      "SC / ST, Divyang": "₹ 760/"
-    },
-    "age_limit": {
-      "Minimum Age": "17 Years",
-      "Maximum Age": "NA Years",
-      "Age Rule": "BSEB Bihar provides age relaxation for the DELED position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "D.El.Ed (For Two Years Course Program) Admission For Year 2027 – 29",
-        "total": "Not Available",
-        "eligibility": "Candidates who have completed their Intermediate (Class 12) examination with a minimum of 50% marks (General/OBC) and 45% marks (SC/ST) from a recognized board are eligible for the Diploma in Elementary Education (D.El.Ed) program. All candidates must read the official information completely before applying."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Online Examination Written Examination",
-    "important_links": {
-      "apply_online": [],
-      "download_notification": [],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of Bihar BSEB DElEd",
-          "text": "Click Here",
-          "url": "http://biharboardonline.bihar.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Bihar BSEB Official Website",
-          "text": "Click Here",
-          "url": "http://biharboardonline.bihar.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Bihar School Examination Board BSEB Patna,",
-        "text": "Click Here",
-        "url": "http://biharboardonline.bihar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of Bihar BSEB DElEd",
-        "text": "Click Here",
-        "url": "http://biharboardonline.bihar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Bihar BSEB Official Website",
-        "text": "Click Here",
-        "url": "http://biharboardonline.bihar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
       }
     ],
     "status": "Application Open"
