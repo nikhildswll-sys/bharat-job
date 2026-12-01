@@ -25,6 +25,10 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-civil-judge-pcs-j-2026"
   ],
   "admit_cards": [
+    "upsssc-vidhan-bhawan-guard-fire-guard-2026",
+    "upsssc-veterinary-18-exam-2026",
+    "upsssc-livestock-17-exam-2026",
+    "upsssc-computer-operator-2026",
     "rcfl-management-trainee-august26",
     "uppsc-atp-november25",
     "school-lecturer-special-june26",
@@ -44,11 +48,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-ssc-cpo-si-sep26",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
-    "cisf-constable-fire-dv-pet-pst-exam-date",
-    "dsssb-admit-card-download",
-    "ssc-cpo-si-paper-i-2025",
-    "nta-ugc-net-december2026",
-    "rrvunl-je-junior-assistant-2026"
+    "cisf-constable-fire-dv-pet-pst-exam-date"
   ],
   "results": [
     "sav-bihar-class-6-2026",
@@ -65,17 +65,17 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-excise-constable-2026",
     "bpsc-dso-ad-mains-admit-card-2026",
     "nicl-assistant-2026",
-    "upsssc-computer-operator-2026",
-    "upsssc-leo-2026",
-    "upsssc-veterinary-pharmacist-2026",
     "upessc-principal-2026",
     "bpsc-apo-2026",
     "ssc-je-2026",
     "uppsc-lt-grade-assistant-teacher-2026",
     "upsc-nda-first-2024",
-    "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "upsssc-auditor-assistant-accountant-2026",
-    "ssc-chsl-2026"
+    "ssc-chsl-2026",
+    "railway-rrb-group-d-level-1-recruitment-2026-online",
+    "up-police-constable",
+    "drdo-ceptam-11",
+    "utet-2026"
   ],
   "answer_keys": [
     "upsssc-cane-supervisor",

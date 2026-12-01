@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "MoHFW Director Recruitment 2026 – Apply Online",
+    "title": "MoHFW Recruitment 2026: 3 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 01 December 2026",
-    "content": "MoHFW Director Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "MoHFW Recruitment 2026: 3 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8337415802717580972",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CSIR-NPL Multi Tasking Staff Recruitment 2026 – Apply Offline for 25 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSIR-NPL Multi Tasking Staff Recruitment 2026 – Apply Offline for 25 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-750436160738677878",
+      "id": "art-top-2391109376789757207",
       "category": "Jobs & Recruitment Desk",
       "title": "DIC State Coordinator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DIC State Coordinator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1038120400534501605",
+      "id": "art-top-8373142151339925433",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Indore Field Worker Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Indore Field Worker Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-336537576628193406",
+      "id": "art-top-7275171205086024678",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Krishnagiri Village Panchayat Secretary Recruitment 2026 – Apply Online for 62 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TNRD Krishnagiri Village Panchayat Secretary Recruitment 2026 – Apply Online for 62 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 minutes ago",
+        "Reported: 16 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5500315649649801397",
+      "id": "art-top-8522212561455400315",
       "category": "Jobs & Recruitment Desk",
       "title": "FACT Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -311,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-333653597030475978",
+      "id": "art-top-398491053957628262",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TNRD Namakkal Village Panchayat Secretary Recruitment 2026 – Apply Online for 44 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TNRD Namakkal Village Panchayat Secretary Recruitment 2026 – Apply Online for 44 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 13 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5283470813950855596",
       "category": "Jobs & Recruitment Desk",
       "title": "JAU Recruitment 2026 – Apply Online for 14 Principal, Professor and More Posts",
       "tag": "CONFIRMED",
@@ -319,97 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JAU Recruitment 2026 – Apply Online for 14 Principal, Professor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 minutes ago",
+        "Reported: 15 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1410173939179320106",
+      "id": "art-top-141603466954142288",
       "category": "Jobs & Recruitment Desk",
-      "title": "DIBD Recruitment 2026 – Apply Online for 30 Intern Posts",
+      "title": "JUT Recruitment 2027: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "DIBD Recruitment 2026 – Apply Online for 30 Intern Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "JUT Recruitment 2027: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3972728417564302770",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8592579641024200325",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3777904003614130392",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RIMC Entrance exam 2026 admit card released at exams.nta.nic.in: Direct link to download hall ticket here",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "RIMC Entrance exam 2026 admit card released at exams.nta.nic.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4513714985147324959",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1416777323671009905",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-2582655395824971807",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Super TET admit card 2026 out at upessc.up.gov.in: How to download UP PRT hall ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-722261175484021517",
+      "id": "art-eco-8071749083036063227",
       "category": "Economy & Industry Hiring",
       "title": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin",
       "tag": "REPORTED",
@@ -421,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4406322588086495337",
+      "id": "art-eco-3005513921793735600",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -433,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6991981822931382943",
+      "id": "art-eco-1672329472264905693",
       "category": "Economy & Industry Hiring",
       "title": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs",
       "tag": "REPORTED",
@@ -441,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 26 minutes ago"
+        "Timeline: 36 minutes ago"
       ]
     },
     {
-      "id": "art-eco-888331868719637356",
+      "id": "art-eco-1828402645117617576",
       "category": "Economy & Industry Hiring",
       "title": "New Open Dashboard Launched to Map India’s Jobs, Skills and Pay",
       "tag": "REPORTED",
@@ -457,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1614013487093374707",
+      "id": "art-eco-7317920097687309947",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -469,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8491061492910381487",
+      "id": "art-eco-5773606943745867388",
       "category": "Economy & Industry Hiring",
       "title": "India's renewable energy push: Bridging the green skills gap and building a future-ready workforce",
       "tag": "REPORTED",
@@ -481,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5071055832158315936",
+      "id": "art-gov-411258087724833285",
       "category": "Governance & Schemes Desk",
       "title": "Karnataka PU Lecturer Recruitment 2026 OUT, Apply for 814 Posts, Eligibility and Last Date",
       "tag": "CONFIRMED",
@@ -489,35 +417,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Karnataka PU Lecturer Recruitment 2026 OUT, Apply for 814 Posts, Eligibility and Last Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 16 minutes ago"
+        "Update: 27 minutes ago"
       ]
     },
     {
-      "id": "art-gov-1829332792115094721",
+      "id": "art-gov-3361895611889935052",
       "category": "Governance & Schemes Desk",
-      "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
+      "title": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released",
       "tag": "CONFIRMED",
-      "sources": "Telegraph India",
-      "body": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "BioTecNika",
+      "body": "1,393 Government Vacancies! GOVT ASRB 2026 Exam Notification Released. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Telegraph India",
+        "Source: BioTecNika",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7392561442499439187",
+      "id": "art-gov-7317898157066363929",
       "category": "Governance & Schemes Desk",
-      "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
+      "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-3891510749218769580",
+      "id": "art-gov-9115250938521729951",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -525,31 +453,31 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 8 hours ago"
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-7069730345782229339",
+      "id": "art-gov-6034533764691783343",
       "category": "Governance & Schemes Desk",
-      "title": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts",
+      "title": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constable, SI, Driver and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constable, SI, Driver and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 6 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-5144616070065206271",
+      "id": "art-gov-6466176659033138723",
       "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "title": "Coconut Development Board Recruitment 2026: Multiple Posts Announced",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Dainik Jagran MP CG",
+      "body": "Coconut Development Board Recruitment 2026: Multiple Posts Announced. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 11 hours ago"
+        "Source: Dainik Jagran MP CG",
+        "Update: Yesterday"
       ]
     }
   ]
