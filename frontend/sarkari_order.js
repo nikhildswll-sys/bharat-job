@@ -1,18 +1,18 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "rbi-officer-grade-a-2026",
     "upsssc-inter-12th-level-2026",
+    "rbi-officer-grade-a-2026",
     "up-polytechnic-jeecup",
     "bseb-deled-2027",
+    "bpsc-aedo-nov26",
+    "railway-rrb-station-master-2026",
+    "uptet-2027-feb-exam",
     "bpsc-ageqd-2026",
     "sbi-sco-rajbhasha-adhikari-2026",
     "uksssc-draughtsman-other-post-2026",
-    "bpsc-aedo-nov26",
     "rrc-cr-apprentice-2026",
-    "railway-rrb-station-master-2026",
     "pspcl-lineman-apprentice-2026",
-    "uptet-2027-feb-exam",
     "uksssc-police-constable-2026",
     "assam-rifles-technical-tradesman-2026",
     "exim-bank-mt-manager-2026",
