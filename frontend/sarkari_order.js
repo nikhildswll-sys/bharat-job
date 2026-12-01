@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bpsc-aedo-nov26",
     "up-polytechnic-jeecup",
     "upsssc-inter-12th-level-2026",
     "rrc-cr-apprentice-2026",
@@ -13,7 +14,6 @@ window.SARKARI_SLUG_ORDER = {
     "assam-rifles-technical-tradesman-2026",
     "exim-bank-mt-manager-2026",
     "bpsc-agriculture-various-post-2026",
-    "bpsc-aedo-nov26",
     "ecil-graduates-diploma-apprentices-2026",
     "upsc-cds-i-2027",
     "coconut-development-various-post-2026",

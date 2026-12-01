@@ -4,11 +4,11 @@
   "source_url": "https://sarkariresult.com.cm/bpsc-aedo-nov26/",
   "category_id": "latest_jobs",
   "title": "BPSC AEDO Recruitment 2026",
-  "short_title": "BPSC AEDO Online Form 2026",
+  "short_title": "BPSC AEDO Online Form 2026 - Start",
   "organization": "Bihar Public Service Commission (BPSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Bihar Public Service Commission (BPSC)has releaseda Notificationon itsofficial websitefor the recruitment ofAssistant Education Development Officer (AEDO)posts.This recruitment is for935 positions.TheBPSC application processwill start on01 December 2026, and candidates were able to submit their applications until31 December 2026. The minimum age is21 Years & the maximum age is 37 – 42 years as on 01 August 2026.Candidates must check the complete details for theBPSC AEDO Recruitment 2026provided below.(Advt. No. 16/2026)",
+  "short_info": "Bihar Public Service Commission (BPSC)has releaseda Notificationon itsofficial websitefor the recruitment ofAssistant Education Development Officer (AEDO)posts.This recruitment is for935 positions.TheBPSC application processhas started on01 December 2026, and candidates were able to submit their applications until31 December 2026. The minimum age is21 Years & the maximum age is 37 – 42 years as on 01 August 2026.Candidates must check the complete details for theBPSC AEDO Recruitment 2026provided below.(Advt. No. 16/2026)",
   "total_vacancies": "935 Posts",
   "important_dates": {
     "Online Apply Start Date": "01 December 2026",
@@ -39,7 +39,15 @@
   "how_to_apply": [],
   "selection_procedure": "Written Exam Document Verification Medical Examination",
   "important_links": {
-    "apply_online": [],
+    "apply_online": [
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://bpsconline.bihar.gov.in/candidate/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
     "download_notification": [
       {
         "label": "Check Short Notice",
@@ -83,6 +91,13 @@
       "label": "Bihar Public Service Commission (BPSC)",
       "text": "Click Here",
       "url": "http://www.bpsc.bih.nic.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Apply Online",
+      "text": "Click Here",
+      "url": "https://bpsconline.bihar.gov.in/candidate/login",
       "is_pdf": false,
       "is_official_portal": true
     },
