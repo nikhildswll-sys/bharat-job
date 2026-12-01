@@ -25,6 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-civil-judge-pcs-j-2026"
   ],
   "admit_cards": [
+    "rrb-ntpc-graduate-level-06-2026",
     "uppsc-atp-november25",
     "ssc-chsl-sep-2026",
     "rrb-concerns-form",
@@ -40,7 +41,6 @@ window.SARKARI_SLUG_ORDER = {
     "ibps-rrb-15th-august26",
     "rssb-cet-12th-level-2026",
     "upsssc-teacher-03-exam-2026",
-    "rrb-ntpc-graduate-level-06-2026",
     "ssc-mts-2024-new",
     "rpsc-physical-edu-teacher-08-2022",
     "nta-ugc-net-december-2026-2",
