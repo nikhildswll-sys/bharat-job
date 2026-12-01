@@ -1,5 +1,5 @@
 {
-  "timestamp": "02 Dec 2026 | 03:21 AM IST",
+  "timestamp": "02 Dec 2026 | 03:32 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -65,9 +65,9 @@
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 120.36,
-      "change": "+0.03",
-      "percent": "+0.02%",
+      "rate": 120.37,
+      "change": "+0.04",
+      "percent": "+0.03%",
       "is_up": true
     },
     {
@@ -92,18 +92,18 @@
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 61.29,
-      "change": "+0.24",
-      "percent": "+0.40%",
+      "rate": 61.27,
+      "change": "+0.23",
+      "percent": "+0.38%",
       "is_up": true
     },
     {
       "name": "Singapore Dollar (SGD)",
       "code": "SGD",
       "symbol": "S$",
-      "rate": 71.54,
-      "change": "+0.02",
-      "percent": "+0.03%",
+      "rate": 71.53,
+      "change": "+0.01",
+      "percent": "+0.02%",
       "is_up": true
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹123,270",
-      "raw_price": 123270.0,
-      "percent": "-0.92%",
+      "price": "₹123,330",
+      "raw_price": 123330.0,
+      "percent": "-0.99%",
       "is_up": false
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹112,920",
-      "raw_price": 112920.0,
-      "percent": "-0.92%",
+      "price": "₹112,970",
+      "raw_price": 112970.0,
+      "percent": "-0.99%",
       "is_up": false
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-0.12%",
+      "percent": "-0.20%",
       "is_up": false
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$92.07 (₹8,516)",
-      "raw_price": 92.07,
-      "percent": "+4.67%",
+      "price": "$92.04 (₹8,513)",
+      "raw_price": 92.04,
+      "percent": "+4.64%",
       "is_up": true
     }
   ],
