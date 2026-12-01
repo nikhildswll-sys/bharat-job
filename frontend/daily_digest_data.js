@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "01 दिसंबर 2026",
   "date_en": "01 December 2026",
   "day_hi": "मंगलवार",
-  "updated_at": "2026-12-01 09:51:41 IST",
+  "updated_at": "2026-12-01 10:02:11 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (01 दिसंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (01 December 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
@@ -16,14 +16,14 @@ window.ROZGAR_DAILY_DIGEST = {
     {
       "badge": "TOP VACANCY",
       "badge_color": "emerald",
-      "title_hi": "Uttar Pradesh UPESSC UP Post Graduate Teacher Recruitment 2026 : Apply Correction / Edit Form 2026 for 2607 Post के लिए ऑनलाइन रजिस्ट्रेशन शुरू",
+      "title_hi": "Railway RRB Station Master Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू",
       "desc_hi": "कुल Various रिक्तियों के लिए शैक्षिक योग्यता और आयु सीमा की पूर्ण जानकारी पोर्टल पर उपलब्ध है।",
       "url": "https://rozgarone.online/latest-jobs"
     },
     {
       "badge": "STATE & TECHNICAL",
       "badge_color": "indigo",
-      "title_hi": "Railway RRB Station Master Recruitment 2026 भर्ती सूचना जारी",
+      "title_hi": "UPSSSC Inter (12th) Level Recruitment 2026 भर्ती सूचना जारी",
       "desc_hi": "पात्र युवा अंतिम तिथि से पूर्व आवेदन फॉर्म भरें ताकि सर्वर कंजेशन से बचा जा सके।",
       "url": "https://rozgarone.online/latest-jobs"
     },
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/ssc-chsl-sep-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 01 दिसंबर 2026 (मंगलवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *Bihar BSEB DElEd Admission Form 2027 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Uttar Pradesh UPESSC UP Post Graduate Teacher Recruitment 2026 : Apply Correction / Edit Form 2026 for 2607 Post के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Railway RRB Station Master Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *UPSC CDS-I Final Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/upsc-cds-i-2027\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 01 दिसंबर 2026 (मंगलवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *Bihar BSEB DElEd Admission Form 2027 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRB Station Master Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *UPSSSC Inter (12th) Level Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *UPSC CDS-I Final Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/upsc-cds-i-2027\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };

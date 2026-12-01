@@ -102,138 +102,6 @@
     "status": "Application Open"
   },
   {
-    "id": "upessc-up-tgt-2026",
-    "slug": "upessc-up-tgt-2026",
-    "source_url": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
-    "category_id": "latest_jobs",
-    "title": "UPESSC UP TGT Recruitment 2026",
-    "short_title": "UPESSC UP TGT Online Form 2026 (17,735 Posts)",
-    "organization": "Staff Selection Commission (SSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Trained Graduate Grade) Posts.This recruitment is for17,735positions.UPESSC Application Formhas started on24 October 2026& the candidates can apply until the23 November 2026. Minimum age is21 Years& The Maximum Age Is 62 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC UP TGT Recruitment 2026.Link are given below.(Advt. No. 07/2026)",
-    "total_vacancies": "17,735 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "24 October 2026",
-      "Online Apply Last Date": "23 November 2026",
-      "Last Date For Fee Payment": "23 November 2026",
-      "Correction Last Date": "26 November 2026",
-      "Exam Date": "23 – 24 December 2026",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, EWS, OBC": "₹ 1000/",
-      "SC, ST": "₹ 500/",
-      "PH": "₹ 300/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "62 Years For Assistant Teacher (Attached Primary)",
-      "Age Rule": "UPESSC provides age relaxation for the UP TGT Assistant Teacher position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "UPESSC UP TGT Recruitment 2026",
-        "total": "17,735 Posts",
-        "eligibility": "Bachelor Degree in Related Subject with B.Ed and State / Central TET Qualified."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://apply.upessc.org/",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of UPESSC",
-          "text": "Click Here",
-          "url": "https://upessc.up.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "UPESSC Official Website",
-          "text": "Click Here",
-          "url": "https://upessc.up.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Uttar Pradesh Education Service Selection Commission UPESSC",
-        "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of UPESSC",
-        "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://apply.upessc.org/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "UPESSC Official Website",
-        "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open",
-    "deadline": "2026-11-23",
-    "deadline_display": "23 November 2026"
-  },
-  {
     "id": "railway-rrb-station-master-2026",
     "slug": "railway-rrb-station-master-2026",
     "source_url": "https://sarkariresult.com.cm/railway-rrb-station-master-2026/",
@@ -5071,6 +4939,169 @@
         "label": "DSSSB Official Website",
         "text": "Click Here",
         "url": "https://dsssb.delhi.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
+    "id": "asrb-icar-technical-assistant-2026",
+    "slug": "asrb-icar-technical-assistant-2026",
+    "source_url": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
+    "category_id": "latest_jobs",
+    "title": "ASRB ICAR Technical Assistant Recruitment 2026",
+    "short_title": "ASRB ICAR Technical Assistant Online Form 2026",
+    "organization": "ASRB ICAR Technical Assistant",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Agricultural Scientists Recruitment Board (ASRB)has released aNotificationon itsofficial websitefor the recruitment ofTechnical Assistant posts.This recruitment is for1393 posts.ASRBApplication Form has started on18 November 2026& the candidates can apply until17 December 2026. TheMinimum age required is 21 Years & The Maximum Age Is 30 Years as on 17 December 2026.Candidates must check the complete details forASRB ICAR Technical Assistant Recruitment 2026which has given below.(Advt.No: 2(2)/2025-Exam)",
+    "total_vacancies": "1393 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "18 November 2026",
+      "Online Apply Last Date": "17 December 2026",
+      "Last Date For Fee Payment": "17 December 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General": "₹ 300/",
+      "OBC, EWS": "₹ 150/",
+      "SC, ST, PH": "₹ 0/"
+    },
+    "age_limit": {},
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Field Farm Technician & Laboratory Technician (Agriculture",
+        "total": "1393 Posts",
+        "eligibility": "Bachelor’s Degree in Agriculture/Horticulture/ Agriculture Engineering/ Agro-forestry/ Food Science/ Biotechnology/ Environmental Science / Home Science/ Community Science / Natural Farming."
+      },
+      {
+        "post_name": "Field Farm Technician & Laboratory Technician (Social Science-Home Science / Community Science)",
+        "total": "1393 Posts",
+        "eligibility": "Bachelor’s Degree in Home Science/Community Science."
+      },
+      {
+        "post_name": "Field Farm Technician & Laboratory Technician (Animal Science)",
+        "total": "1393 Posts",
+        "eligibility": "B.V.Sc & A.H. (Bachelor of Veterinary Science & Animal Husbandry)."
+      },
+      {
+        "post_name": "Field Farm Technician & Laboratory Technician (Fisheries Science)",
+        "total": "1393 Posts",
+        "eligibility": "B.F.Sc. (Bachelor of Fisheries Science)"
+      },
+      {
+        "post_name": "Workshop Staff (Civil Engineering)",
+        "total": "1393 Posts",
+        "eligibility": "B.Tech./B.E / Three years Diploma in (Civil Engineering) from a recognized University/Institutes."
+      },
+      {
+        "post_name": "Workshop Staff (Agricultural Engineering)",
+        "total": "1393 Posts",
+        "eligibility": "B.Tech./B.E./ Three years Diploma in (Agricultural Engineering /Mechanical Engineering/ Textile Technology/ Fiber Processing Engineering) from a recognized University/Institutes."
+      },
+      {
+        "post_name": "Workshop Staff (Electrical Engineering)",
+        "total": "1393 Posts",
+        "eligibility": "B.Tech./B.E./ Three years Diploma in (Electrical Engineering) from a recognized University/Institutes."
+      },
+      {
+        "post_name": "Workshop Staff (Electronics & Instru. Engineering)",
+        "total": "1393 Posts",
+        "eligibility": "B.Tech./B.E. / Three years Diploma in (Electronics Engineering / Electronics & Instrumentation Engineering) from a recognized University."
+      },
+      {
+        "post_name": "Library/Information Science/Documentation Staff",
+        "total": "1393 Posts",
+        "eligibility": "Bachelor’s degree in Library Science/Library & Information Science."
+      },
+      {
+        "post_name": "Information Technology",
+        "total": "1393 Posts",
+        "eligibility": "Bachelor’s Degree in Computer Application/ Computer Science/ IT or B.Tech /BE in IT/CS/ ECE (Electronics and Communication Engineering)."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "CBT Exam Written Exam Document Verification",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "ASRB ICAR Official Website",
+          "text": "Click Here",
+          "url": "https://asrb.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Agricultural Scientists Recruitment Board (ASRB)",
+        "text": "Click Here",
+        "url": "https://asrb.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "17 December 2026.",
+        "text": "Click Here",
+        "url": "https://asrb.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "ASRB ICAR Official Website",
+        "text": "Click Here",
+        "url": "https://asrb.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -20089,169 +20120,6 @@
     "deadline_display": "10/06/2026"
   },
   {
-    "id": "asrb-icar-technical-assistant-2026",
-    "slug": "asrb-icar-technical-assistant-2026",
-    "source_url": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
-    "category_id": "latest_jobs",
-    "title": "ASRB ICAR Technical Assistant Recruitment 2026",
-    "short_title": "ASRB ICAR Technical Assistant Online Form 2026",
-    "organization": "ASRB ICAR Technical Assistant",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Agricultural Scientists Recruitment Board (ASRB)has released aNotificationon itsofficial websitefor the recruitment ofTechnical Assistant posts.This recruitment is for1393 posts.ASRBApplication Form has started on18 November 2026& the candidates can apply until17 December 2026. TheMinimum age required is 21 Years & The Maximum Age Is 30 Years as on 17 December 2026.Candidates must check the complete details forASRB ICAR Technical Assistant Recruitment 2026which has given below.(Advt.No: 2(2)/2025-Exam)",
-    "total_vacancies": "1393 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "18 November 2026",
-      "Online Apply Last Date": "17 December 2026",
-      "Last Date For Fee Payment": "17 December 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General": "₹ 300/",
-      "OBC, EWS": "₹ 150/",
-      "SC, ST, PH": "₹ 0/"
-    },
-    "age_limit": {},
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Field Farm Technician & Laboratory Technician (Agriculture",
-        "total": "1393 Posts",
-        "eligibility": "Bachelor’s Degree in Agriculture/Horticulture/ Agriculture Engineering/ Agro-forestry/ Food Science/ Biotechnology/ Environmental Science / Home Science/ Community Science / Natural Farming."
-      },
-      {
-        "post_name": "Field Farm Technician & Laboratory Technician (Social Science-Home Science / Community Science)",
-        "total": "1393 Posts",
-        "eligibility": "Bachelor’s Degree in Home Science/Community Science."
-      },
-      {
-        "post_name": "Field Farm Technician & Laboratory Technician (Animal Science)",
-        "total": "1393 Posts",
-        "eligibility": "B.V.Sc & A.H. (Bachelor of Veterinary Science & Animal Husbandry)."
-      },
-      {
-        "post_name": "Field Farm Technician & Laboratory Technician (Fisheries Science)",
-        "total": "1393 Posts",
-        "eligibility": "B.F.Sc. (Bachelor of Fisheries Science)"
-      },
-      {
-        "post_name": "Workshop Staff (Civil Engineering)",
-        "total": "1393 Posts",
-        "eligibility": "B.Tech./B.E / Three years Diploma in (Civil Engineering) from a recognized University/Institutes."
-      },
-      {
-        "post_name": "Workshop Staff (Agricultural Engineering)",
-        "total": "1393 Posts",
-        "eligibility": "B.Tech./B.E./ Three years Diploma in (Agricultural Engineering /Mechanical Engineering/ Textile Technology/ Fiber Processing Engineering) from a recognized University/Institutes."
-      },
-      {
-        "post_name": "Workshop Staff (Electrical Engineering)",
-        "total": "1393 Posts",
-        "eligibility": "B.Tech./B.E./ Three years Diploma in (Electrical Engineering) from a recognized University/Institutes."
-      },
-      {
-        "post_name": "Workshop Staff (Electronics & Instru. Engineering)",
-        "total": "1393 Posts",
-        "eligibility": "B.Tech./B.E. / Three years Diploma in (Electronics Engineering / Electronics & Instrumentation Engineering) from a recognized University."
-      },
-      {
-        "post_name": "Library/Information Science/Documentation Staff",
-        "total": "1393 Posts",
-        "eligibility": "Bachelor’s degree in Library Science/Library & Information Science."
-      },
-      {
-        "post_name": "Information Technology",
-        "total": "1393 Posts",
-        "eligibility": "Bachelor’s Degree in Computer Application/ Computer Science/ IT or B.Tech /BE in IT/CS/ ECE (Electronics and Communication Engineering)."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "CBT Exam Written Exam Document Verification",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Download Official Notification",
-          "text": "Download PDF",
-          "url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "ASRB ICAR Official Website",
-          "text": "Click Here",
-          "url": "https://asrb.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Agricultural Scientists Recruitment Board (ASRB)",
-        "text": "Click Here",
-        "url": "https://asrb.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "17 December 2026.",
-        "text": "Click Here",
-        "url": "https://asrb.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://apps.cbexams.com/AsrbT3T4jkljReg2026/Default.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Official Notification",
-        "text": "Download PDF",
-        "url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "ASRB ICAR Official Website",
-        "text": "Click Here",
-        "url": "https://asrb.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
     "id": "rrb-je-2026",
     "slug": "rrb-je-2026",
     "source_url": "https://sarkariresult.com.cm/rrb-je-2026/",
@@ -21714,6 +21582,138 @@
       }
     ],
     "status": "Syllabus Available"
+  },
+  {
+    "id": "upessc-up-tgt-2026",
+    "slug": "upessc-up-tgt-2026",
+    "source_url": "https://sarkariresult.com.cm/upessc-up-tgt-2026/",
+    "category_id": "latest_jobs",
+    "title": "UPESSC UP TGT Recruitment 2026",
+    "short_title": "UPESSC UP TGT Online Form 2026 (17,735 Posts)",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttar Pradesh Education Service Selection Commission UPESSC,has releaseda notificationon itsofficial websitefor the recruitment ofAssistant Teacher (Trained Graduate Grade) Posts.This recruitment is for17,735positions.UPESSC Application Formhas started on24 October 2026& the candidates can apply until the23 November 2026. Minimum age is21 Years& The Maximum Age Is 62 Yearsas on01 July 2026.Candidates must check the complete details forUPESSC UP TGT Recruitment 2026.Link are given below.(Advt. No. 07/2026)",
+    "total_vacancies": "17,735 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "24 October 2026",
+      "Online Apply Last Date": "23 November 2026",
+      "Last Date For Fee Payment": "23 November 2026",
+      "Correction Last Date": "26 November 2026",
+      "Exam Date": "23 – 24 December 2026",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, EWS, OBC": "₹ 1000/",
+      "SC, ST": "₹ 500/",
+      "PH": "₹ 300/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "62 Years For Assistant Teacher (Attached Primary)",
+      "Age Rule": "UPESSC provides age relaxation for the UP TGT Assistant Teacher position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "UPESSC UP TGT Recruitment 2026",
+        "total": "17,735 Posts",
+        "eligibility": "Bachelor Degree in Related Subject with B.Ed and State / Central TET Qualified."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://apply.upessc.org/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of UPESSC",
+          "text": "Click Here",
+          "url": "https://upessc.up.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "UPESSC Official Website",
+          "text": "Click Here",
+          "url": "https://upessc.up.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttar Pradesh Education Service Selection Commission UPESSC",
+        "text": "Click Here",
+        "url": "https://upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of UPESSC",
+        "text": "Click Here",
+        "url": "https://upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://apply.upessc.org/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.upessc.up.gov.in/Notice/5520-7034-4820-d1bb-554c.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UPESSC Official Website",
+        "text": "Click Here",
+        "url": "https://upessc.up.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open",
+    "deadline": "2026-11-23",
+    "deadline_display": "23 November 2026"
   },
   {
     "id": "rssb-junior-engineer-2026",

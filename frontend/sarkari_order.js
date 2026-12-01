@@ -2,7 +2,6 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "bseb-deled-2027",
-    "upessc-up-pgt-teacher-sept26",
     "railway-rrb-station-master-2026",
     "upsssc-inter-12th-level-2026",
     "pspcl-lineman-apprentice-2026",
@@ -24,7 +23,8 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-specialist-officer-sco-2026",
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
-    "dsssb-mts-je-2026"
+    "dsssb-mts-je-2026",
+    "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
     "rrb-concerns-form",
