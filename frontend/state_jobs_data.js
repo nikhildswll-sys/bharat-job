@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dibd-01-12-2601-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "01/12/2601/12/2026",
+        "title": "DIBD",
+        "post_name": "DIBD Vacancy 2026 - 30 Intern PostsDIBD Intern Vacancy 2026",
+        "vacancies": "Intern – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "B.Tech/B.E, M.E/M.Tech, M.Sc, MBA/PGDM, MCA, CS, LLB",
+        "notification_url": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/12/Announcement-of-Internship-DIBDDecember-2026.pdf",
+        "apply_url": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/12/Announcement-of-Internship-DIBDDecember-2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-vmmc-safdarjung-hospital-01-12-2601-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma, BVSC, BFSc",
         "notification_url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
         "apply_url": "https://www.asrb.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ntpc-19-11-2619-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "19/11/2619/11/2026",
-        "title": "NTPC",
-        "post_name": "NTPC Vacancy 2026 - 40 Manager (Finance), Deputy Manager (Finance) PostsNTPC Vacancy 2026",
-        "vacancies": "Manager (Finance), Deputy Manager (Finance) – 40 Posts",
-        "qualification": "40 Posts",
-        "last_date": "Graduate, CA, ICWA",
-        "notification_url": "https://careers.ntpc.co.in/recruitment/",
-        "apply_url": "https://careers.ntpc.co.in/recruitment/",
         "status": "Application Open"
     },
     {

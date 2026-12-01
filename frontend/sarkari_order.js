@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "sbi-sco-rajbhasha-adhikari-2026",
     "up-polytechnic-jeecup",
     "bseb-deled-2027",
     "upsssc-inter-12th-level-2026",
@@ -15,16 +16,14 @@ window.SARKARI_SLUG_ORDER = {
     "exim-bank-mt-manager-2026",
     "bpsc-agriculture-various-post-2026",
     "ecil-graduates-diploma-apprentices-2026",
-    "upsc-cds-i-2027",
     "coconut-development-various-post-2026",
+    "upsc-cds-i-2027",
     "upsc-nda-na-i-2027",
     "sidbi-bank-grade-a-b-2026",
     "uppsc-civil-judge-pcs-j-2026",
-    "sbi-specialist-officer-sco-2026",
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
-    "dsssb-mts-je-2026",
-    "asrb-icar-technical-assistant-2026"
+    "dsssb-mts-je-2026"
   ],
   "admit_cards": [
     "school-lecturer-special-june26",
