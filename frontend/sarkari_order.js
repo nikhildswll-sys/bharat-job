@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
+    "school-lecturer-special-june26",
     "ssc-chsl-sep-2026",
     "uppsc-scientific-officer-2023-admit-card",
     "rrb-concerns-form",
@@ -46,7 +47,6 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "dsssb-admit-card-download",
-    "school-lecturer-special-june26",
     "ssc-cpo-si-paper-i-2025",
     "nta-ugc-net-december2026",
     "rrvunl-je-junior-assistant-2026",
