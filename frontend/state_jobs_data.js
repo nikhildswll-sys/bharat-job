@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-gsvm-01-12-2601-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "01/12/2601/12/2026",
+        "title": "GSVM",
+        "post_name": "GSVM Vacancy 2026 - 135 Senior Resident, Non PG JR (Hospital Administration) PostsGSVM Vacancy 2026",
+        "vacancies": "Senior Resident, Non PG JR (Hospital Administration) – 135 Posts",
+        "qualification": "135 Posts",
+        "last_date": "BDS, DM, DNB, M.Ch, MBBS, MS/MD",
+        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Sr-hospital-Adm-Interview.pdf",
+        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Sr-hospital-Adm-Interview.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-iiit-lucknow-01-12-2601-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -348,23 +365,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "M.Phil/Ph.D",
         "notification_url": "https://iiitl.ac.in/wp-content/uploads/2026/11/Faculty-dvertisement.pdf",
         "apply_url": "https://iiitl.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-gsvm-30-11-2630-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/11/2630/11/2026",
-        "title": "GSVM",
-        "post_name": "GSVM Vacancy 2026 - 135 Senior Resident, Non PG JR (Hospital Administration) PostsGSVM Vacancy 2026",
-        "vacancies": "Senior Resident, Non PG JR (Hospital Administration) – 135 Posts",
-        "qualification": "135 Posts",
-        "last_date": "MBBS, MS/MD, BDS, DNB, DM",
-        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Sr-hospital-Adm-Interview.pdf",
-        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/11/Sr-hospital-Adm-Interview.pdf",
         "status": "Application Open"
     },
     {
