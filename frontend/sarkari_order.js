@@ -1,16 +1,15 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upsssc-inter-12th-level-2026",
+    "rrc-cr-apprentice-2026",
     "bseb-deled-2027",
     "railway-rrb-station-master-2026",
-    "upsssc-inter-12th-level-2026",
     "pspcl-lineman-apprentice-2026",
     "uksssc-si-other-post-2026",
-    "semi-conductor-scl-various-post-2026",
     "uptet-2027-feb-exam",
     "uksssc-police-constable-2026",
     "assam-rifles-technical-tradesman-2026",
-    "railway-rrc-nr-apprentice-2026",
     "exim-bank-mt-manager-2026",
     "bpsc-agriculture-various-post-2026",
     "bpsc-aedo-nov26",
@@ -24,7 +23,8 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
     "dsssb-mts-je-2026",
-    "asrb-icar-technical-assistant-2026"
+    "asrb-icar-technical-assistant-2026",
+    "rssb-junior-engineer-2026"
   ],
   "admit_cards": [
     "rrb-concerns-form",
@@ -111,7 +111,6 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admission": [
     "bseb-deled",
-    "haryana-htet-online-form",
     "nta-jee-mains-session-i",
     "nta-cmat",
     "nta-niftee",
@@ -124,6 +123,7 @@ window.SARKARI_SLUG_ORDER = {
     "muit-noida-majmc-bajmc-bachelor-of-animation-online-form",
     "central-sanskrit-university-csu-prak-shastri-online-form",
     "muit-admissions-online-form",
-    "rajasthan-b-ed-2025-online-form"
+    "rajasthan-b-ed-2025-online-form",
+    "mp-rojgar-panjiyan-online-form"
   ]
 };
