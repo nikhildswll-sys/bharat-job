@@ -1,9 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "bpsc-aedo-nov26",
-    "up-polytechnic-jeecup",
     "upsssc-inter-12th-level-2026",
+    "up-polytechnic-jeecup",
+    "bpsc-aedo-nov26",
     "rrc-cr-apprentice-2026",
     "bseb-deled-2027",
     "railway-rrb-station-master-2026",
@@ -27,11 +27,11 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
+    "ssc-chsl-sep-2026",
+    "uppsc-scientific-officer-2023-admit-card",
     "rrb-concerns-form",
     "upessc-prt-assistant-teacher-2026",
     "allahabad-high-court-ro-aro-ca-2026",
-    "ssc-chsl-sep-2026",
-    "uppsc-scientific-officer-2023-admit-card",
     "ibps-rrb-15th-august26",
     "rssb-cet-12th-level-2026",
     "upsssc-teacher-03-exam-2026",
