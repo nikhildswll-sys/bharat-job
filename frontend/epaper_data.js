@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7322455836707432472",
+      "id": "art-top-8647311614376409927",
       "category": "Jobs & Recruitment Desk",
       "title": "SAIL Director in-charge Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4004289622053788135",
+      "id": "art-top-2018437117414661922",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DLSA Para Legal Volunteers Recruitment 2026 – Apply Offline for 10 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DLSA Para Legal Volunteers Recruitment 2026 – Apply Offline for 10 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2724073472966102095",
       "category": "Jobs & Recruitment Desk",
       "title": "DCPU Thiruvarur Support Person Recruitment 2026 – Apply Offline for 20 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2600475056641373316",
+      "id": "art-top-2512728869416397222",
       "category": "Jobs & Recruitment Desk",
       "title": "NGT Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3100878411194592601",
+      "id": "art-top-7246219328777191314",
       "category": "Jobs & Recruitment Desk",
       "title": "MPBDC Advisor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3803949712154523460",
+      "id": "art-top-600049266447446980",
       "category": "Jobs & Recruitment Desk",
       "title": "Suryapet Collector Office Recruitment 2026: 17 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -306,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Suryapet Collector Office Recruitment 2026: 17 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1447579087951776245",
+      "id": "art-top-4118205586054016936",
       "category": "Jobs & Recruitment Desk",
       "title": "PWD Superintending Engineer Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PWD Superintending Engineer Recruitment 2027 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8639952103305135539",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIIT-NR Temporary Faculty Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIIT-NR Temporary Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-748280523787740299",
+      "id": "art-edt-8932193289486653254",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall ticke",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4878053481521641430",
+      "id": "art-edt-4513414629581643716",
       "category": "Admit Cards & Exam Desk",
       "title": "CMA Admit Card 2026 Released for December Exam; Download Hall Ticket Now at icmai.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7136724236118025331",
+      "id": "art-edt-3392728215194323749",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8804434561806360108",
+      "id": "art-edt-9202223142109622008",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1201385183367804374",
+      "id": "art-edt-4205314718340754595",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 48 minutes ago"
+        "Published: 59 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6918945295497654691",
+      "id": "art-edt-369551900963702948",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5620630287485786852",
+      "id": "art-eco-4017157163668825498",
       "category": "Economy & Industry Hiring",
       "title": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2944130517629340323",
+      "id": "art-eco-4372097121035981604",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-545687474075327408",
+      "id": "art-eco-3557656835189766515",
       "category": "Economy & Industry Hiring",
       "title": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-540320872446583149",
+      "id": "art-eco-695358888025666719",
       "category": "Economy & Industry Hiring",
       "title": "24 Million Jobs At Risk: JP Morgan Warns Of Major AI Shift. Why Freshers Could Feel The Heat",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8980969578341903663",
+      "id": "art-eco-2388400018246598587",
       "category": "Economy & Industry Hiring",
       "title": "Why India's high input tariffs are holding back jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4088831095196862468",
+      "id": "art-eco-879441344705802082",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -481,7 +481,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6798972401694147233",
+      "id": "art-gov-2064216944569791499",
+      "category": "Governance & Schemes Desk",
+      "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 43 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-1032023594434228627",
+      "category": "Governance & Schemes Desk",
+      "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-5364882102909187151",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
       "tag": "CONFIRMED",
@@ -493,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7238222211110296496",
+      "id": "art-gov-3133637086189990057",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7718354488467591292",
       "category": "Governance & Schemes Desk",
       "title": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List",
       "tag": "CONFIRMED",
@@ -505,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4232434829695770598",
+      "id": "art-gov-7591321334706431080",
       "category": "Governance & Schemes Desk",
       "title": "AIISH Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -513,43 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIISH Recruitment 2026: 3 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3277262638483610438",
-      "category": "Governance & Schemes Desk",
-      "title": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4150454875299052986",
-      "category": "Governance & Schemes Desk",
-      "title": "UTDB Recruitment 2026 – Apply Offline for 8 DEO, Additional Project Director and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UTDB Recruitment 2026 – Apply Offline for 8 DEO, Additional Project Director and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-47372694103367242",
-      "category": "Governance & Schemes Desk",
-      "title": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BOPT (ER) Officer on Special Duty Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
+        "Update: 6 hours ago"
       ]
     }
   ]
