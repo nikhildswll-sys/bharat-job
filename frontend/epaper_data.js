@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2361257039650407151",
+      "id": "art-top-5158558347765761145",
       "category": "Jobs & Recruitment Desk",
       "title": "SAIL Director in-charge Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3789402509824721241",
+      "id": "art-top-833910550780840678",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NGT Consultant Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NGT Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5612420269735765301",
       "category": "Jobs & Recruitment Desk",
       "title": "MPBDC Advisor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,33 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6602000528366310270",
+      "id": "art-top-2340177412128110426",
       "category": "Jobs & Recruitment Desk",
-      "title": "NGT Consultant Recruitment 2026 – Apply Offline",
+      "title": "PWD Superintending Engineer Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NGT Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "PWD Superintending Engineer Recruitment 2027 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5909012370979791740",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CRIS Project Officer (Store) Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CRIS Project Officer (Store) Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-863249765685508485",
+      "id": "art-top-4701062330812554982",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Network Technician Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,20 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7952633917636229504",
+      "id": "art-top-6375901263671153347",
       "category": "Jobs & Recruitment Desk",
-      "title": "PWD Superintending Engineer Recruitment 2027: 2 Posts, Apply Offline",
+      "title": "CRIS Project Officer (Store) Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "PWD Superintending Engineer Recruitment 2027: 2 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "CRIS Project Officer (Store) Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3892686266678293549",
+      "id": "art-top-1840969099279717239",
       "category": "Jobs & Recruitment Desk",
       "title": "NHSRC Finance Analyst Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,19 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1952532898657278897",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall ticke",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall ticke. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3288546807345395101",
+      "id": "art-edt-1754936293986717622",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -361,55 +349,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8542052812929672681",
+      "id": "art-edt-7454856027312462011",
       "category": "Admit Cards & Exam Desk",
-      "title": "CMA Admit Card 2026 Released for December Exam; Download Hall Ticket Now at icmai.in",
+      "title": "UPSC CSE 2025 Service Allocation List Released, 851 Candidates Allotted IAS, IPS, IFS And Other Services",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CMA Admit Card 2026 Released for December Exam; Download Hall Ticket Now at icmai.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "UPSC CSE 2025 Service Allocation List Released, 851 Candidates Allotted IAS, IPS, IFS And Other Services. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 2 hours ago"
+        "Source: Jagran Josh",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-254133177953154849",
+      "id": "art-edt-4284875335800824632",
       "category": "Admit Cards & Exam Desk",
-      "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
+      "title": "SC directs JPSC to revise Sixth Civil Services results within 90 days",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "EdexLive",
+      "body": "SC directs JPSC to revise Sixth Civil Services results within 90 days. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
+        "Source: EdexLive",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5328708731422062561",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC CSE 2025 Service Allocation List: 851 Candidates",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "UPSC CSE 2025 Service Allocation List: 851 Candidates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-2905666572540347940",
+      "category": "Admit Cards & Exam Desk",
+      "title": "World AIDS Day 2026: Theme, History, Significance and Key Facts",
+      "tag": "REPORTED",
+      "sources": "StudyIQ",
+      "body": "World AIDS Day 2026: Theme, History, Significance and Key Facts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: StudyIQ",
         "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-5556948677523216152",
+      "id": "art-edt-8685745132043393410",
       "category": "Admit Cards & Exam Desk",
-      "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
+      "title": "BPSC AEDO Notification 2026 Out for 935 Posts, Apply Online Begins",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "BPSC AEDO Notification 2026 Out for 935 Posts, Apply Online Begins. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 10 hours ago"
+        "Source: StudyIQ",
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-3384919498051388504",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7532365352760056395",
+      "id": "art-eco-5750063482598239634",
       "category": "Economy & Industry Hiring",
       "title": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3148962819783963529",
+      "id": "art-eco-1666782993463622677",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2022346786601990386",
+      "id": "art-eco-1800506480154326727",
       "category": "Economy & Industry Hiring",
       "title": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-8050008564784046158",
+      "id": "art-eco-8409122129491717557",
       "category": "Economy & Industry Hiring",
       "title": "Why India's high input tariffs are holding back jobs",
       "tag": "REPORTED",
@@ -457,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3262301998699457327",
+      "id": "art-eco-1243116145172583434",
+      "category": "Economy & Industry Hiring",
+      "title": "New Open Dashboard Launched to Map India’s Jobs, Skills and Pay",
+      "tag": "REPORTED",
+      "sources": "EIN News",
+      "body": "New Open Dashboard Launched to Map India’s Jobs, Skills and Pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: EIN News",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5368428801394764584",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6341382127539237070",
-      "category": "Economy & Industry Hiring",
-      "title": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-9144935606321345012",
+      "id": "art-gov-7225916943317190507",
       "category": "Governance & Schemes Desk",
       "title": "Central govt job vacancies doubled between 2014 and 2024: Finance ministry report",
       "tag": "CONFIRMED",
@@ -493,7 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1404392465450776175",
+      "id": "art-gov-5458126178843051959",
+      "category": "Governance & Schemes Desk",
+      "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2407113237003334201",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-3080258338106529392",
       "category": "Governance & Schemes Desk",
       "title": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates",
       "tag": "CONFIRMED",
@@ -505,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6841614445595018094",
+      "id": "art-gov-2323749982717432726",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6490004182130813783",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -514,42 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3823531377938058583",
-      "category": "Governance & Schemes Desk",
-      "title": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1012242541911073147",
-      "category": "Governance & Schemes Desk",
-      "title": "AIISH Recruitment 2026: 3 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIISH Recruitment 2026: 3 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3824748335563681717",
-      "category": "Governance & Schemes Desk",
-      "title": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 11 hours ago"
       ]
     }
   ]
