@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1575479595579061763",
+      "id": "art-top-4710531959185228861",
       "category": "Jobs & Recruitment Desk",
       "title": "SAIL Director in-charge Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SAIL Director in-charge Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 42 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2409823487052445848",
+      "id": "art-top-2946759892170276509",
       "category": "Jobs & Recruitment Desk",
       "title": "MPBDC Advisor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3709488170333105958",
+      "id": "art-top-1890511221716079499",
       "category": "Jobs & Recruitment Desk",
       "title": "NGT Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NGT Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 32 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2296359716719527402",
+      "id": "art-top-2654738430243800557",
       "category": "Jobs & Recruitment Desk",
       "title": "CRIS Project Officer (Store) Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1764610985597959290",
+      "id": "art-top-3934388821979805856",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Network Technician Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8758490539310819114",
+      "id": "art-top-3829214346255224138",
       "category": "Jobs & Recruitment Desk",
       "title": "PWD Superintending Engineer Recruitment 2027: 2 Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PWD Superintending Engineer Recruitment 2027: 2 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8532401197509442377",
+      "id": "art-top-1207496558701745124",
       "category": "Jobs & Recruitment Desk",
       "title": "NHSRC Finance Analyst Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1216312874042906298",
+      "id": "art-edt-569679666822790567",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall ticke",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3282713144825280929",
+      "id": "art-edt-7264859841741989082",
       "category": "Admit Cards & Exam Desk",
       "title": "CMA Admit Card 2026 Released for December Exam; Download Hall Ticket Now at icmai.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5207358128815580274",
+      "id": "art-edt-6664866218990947062",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1954716058599961581",
+      "id": "art-edt-6207471521130132905",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8132325741744091976",
+      "id": "art-edt-312608748293576696",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2660328444526476250",
+      "id": "art-edt-108907745646535961",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8017722837061030515",
+      "id": "art-eco-4093415494876286842",
       "category": "Economy & Industry Hiring",
       "title": "Does India's tech job boom has a Bengaluru bias? Why freshers are struggling to find a place in the hirin",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1924540084811052012",
+      "id": "art-eco-8637013996591485392",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2226433776503791991",
+      "id": "art-eco-2482866145923059919",
       "category": "Economy & Industry Hiring",
       "title": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4062167527836520204",
+      "id": "art-eco-4142227854852988517",
       "category": "Economy & Industry Hiring",
       "title": "Why India's high input tariffs are holding back jobs",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7348843077964988024",
-      "category": "Economy & Industry Hiring",
-      "title": "New Open Dashboard Launched to Map India’s Jobs, Skills and Pay",
-      "tag": "REPORTED",
-      "sources": "EIN News",
-      "body": "New Open Dashboard Launched to Map India’s Jobs, Skills and Pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: EIN News",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7413420851925934204",
+      "id": "art-eco-8964553249174171525",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2364833709469316049",
+      "id": "art-eco-3588223915142992507",
+      "category": "Economy & Industry Hiring",
+      "title": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7549987603260199393",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6536521730219175595",
+      "id": "art-gov-395770829063586283",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 12 hours ago"
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-4718860034188024860",
+      "id": "art-gov-3661459499103562468",
       "category": "Governance & Schemes Desk",
       "title": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2984200221331470034",
+      "id": "art-gov-9051748697451927891",
       "category": "Governance & Schemes Desk",
       "title": "AIISH Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIISH Recruitment 2026: 3 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 3 hours ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-5926821585511232160",
+      "id": "art-gov-7705617336168637846",
       "category": "Governance & Schemes Desk",
       "title": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 10 hours ago"
+        "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-6329114849746844893",
+      "id": "art-gov-6974119980044664827",
       "category": "Governance & Schemes Desk",
       "title": "UTDB Recruitment 2026 – Apply Offline for 8 DEO, Additional Project Director and More Posts",
       "tag": "CONFIRMED",
