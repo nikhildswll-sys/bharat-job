@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ucms-01-12-2601-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "01/12/2601/12/2026",
+        "title": "UCMS",
+        "post_name": "UCMS Vacancy 2026 - 54 Assistant Professor PostsUCMS Assistant Professor Vacancy 2026",
+        "vacancies": "Assistant Professor – 54 Posts",
+        "qualification": "54 Posts",
+        "last_date": "MBBS, M.Phil/Ph.D, MS/MD, DNB, DM, M.Sc, M.Ed",
+        "notification_url": "https://ucms-bucket-mumbai.s3.ap-south-1.amazonaws.com/recruitment/2/194/ygxSqt4XPZGibHIsmMW2lms0q6fNmdXdJ0J9gjqd.pdf",
+        "apply_url": "https://www.ucms.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dibd-01-12-2601-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, M.Phil/Ph.D, M.Sc, M.A, MCA",
         "notification_url": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/Advertisement%20for%20engagement%20of%20Teaching_technical_contractual.pdf",
         "apply_url": "https://www.nfsu.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-asrb-19-11-2619-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "19/11/2619/11/2026",
-        "title": "ASRB",
-        "post_name": "ASRB Vacancy 2026 - 1393 Technical Assistant and Senior Technical Assistant PostsASRB Vacancy 2026",
-        "vacancies": "Technical Assistant and Senior Technical Assistant – 1393 Posts",
-        "qualification": "1393 Posts",
-        "last_date": "B.Tech/B.E, Diploma, BVSC, BFSc",
-        "notification_url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
-        "apply_url": "https://www.asrb.gov.in/",
         "status": "Application Open"
     },
     {
