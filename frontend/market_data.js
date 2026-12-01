@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "02 Dec 2026 | 04:21 AM IST",
+    "timestamp": "02 Dec 2026 | 04:32 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -62,7 +62,7 @@ window.ROZGAR_MARKET = {
             "code": "EUR",
             "symbol": "€",
             "rate": 100.45,
-            "change": "-0.02",
+            "change": "-0.01",
             "percent": "-0.01%",
             "is_up": false
         },
@@ -71,7 +71,7 @@ window.ROZGAR_MARKET = {
             "code": "GBP",
             "symbol": "£",
             "rate": 120.38,
-            "change": "+0.04",
+            "change": "+0.05",
             "percent": "+0.04%",
             "is_up": true
         },
@@ -89,8 +89,8 @@ window.ROZGAR_MARKET = {
             "code": "CAD",
             "symbol": "C$",
             "rate": 64.81,
-            "change": "+0.18",
-            "percent": "+0.28%",
+            "change": "+0.19",
+            "percent": "+0.29%",
             "is_up": true
         },
         {
@@ -106,8 +106,8 @@ window.ROZGAR_MARKET = {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 71.57,
-            "change": "+0.05",
+            "rate": 71.56,
+            "change": "+0.04",
             "percent": "+0.06%",
             "is_up": true
         },
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹123,330",
-            "raw_price": 123330.0,
+            "price": "₹123,310",
+            "raw_price": 123310.0,
             "percent": "+0.12%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹112,970",
-            "raw_price": 112970.0,
+            "price": "₹112,950",
+            "raw_price": 112950.0,
             "percent": "+0.12%",
             "is_up": true
         },
