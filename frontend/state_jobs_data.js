@@ -52,7 +52,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Maharashtra",
         "color": "blue",
         "portal": "https://mpsc.gov.in",
-        "count": 15
+        "count": 14
     },
     "punjab": {
         "name": "Punjab",
@@ -1014,23 +1014,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-bmc-26-11-2626-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "26/11/2626/11/2026",
-        "title": "BMC",
-        "post_name": "BMC Vacancy 2026 - 42 X-ray Assistant, Laboratory Technician and More PostsBMC Vacancy 2026",
-        "vacancies": "X-ray Assistant, Laboratory Technician and More – 42 Posts",
-        "qualification": "42 Posts",
-        "last_date": "12TH, Diploma, B.Sc, BPMT",
-        "notification_url": "https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Chief%20Personnel%20Officer/Recruitment%20Notice/advertise%202.11.26%20pdf.pdf",
-        "apply_url": "https://portal.mcgm.gov.in/For",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-akola-nagar-parishad-26-11-2626-11-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1062,23 +1045,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, Post Graduate, B.Lib, B.Sc, Diploma, ITI",
         "notification_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
         "apply_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-sbi-26-11-2626-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "26/11/2626/11/2026",
-        "title": "SBI",
-        "post_name": "SBI Vacancy 2026 - 60 Manager (Security), Deputy Manager (Security) PostsSBI Vacancy 2026",
-        "vacancies": "Manager (Security), Deputy Manager (Security) – 60 Posts",
-        "qualification": "60 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
-        "apply_url": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
         "status": "Application Open"
     },
     {
@@ -1147,6 +1113,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, BCA, B.Com, B.Sc",
         "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013754.pdf",
         "apply_url": "https://nats.education.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-mumbai-port-authority-19-11-2619-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "19/11/2619/11/2026",
+        "title": "Mumbai Port Authority",
+        "post_name": "Mumbai Port Authority Vacancy 2026 - 96 Computer Operator and Programming Assistant PostsMumbai Port Authority Vacancy 2026",
+        "vacancies": "Computer Operator and Programming Assistant – 96 Posts",
+        "qualification": "96 Posts",
+        "last_date": "10TH, ITI, 12TH",
+        "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013740.pdf",
+        "apply_url": "https://mumbaiport.gov.in",
         "status": "Application Open"
     },
     {

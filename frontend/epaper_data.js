@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7221599038558389396",
+      "id": "art-top-1789495943121969224",
       "category": "Jobs & Recruitment Desk",
       "title": "MAMC Recruitment 2026 – Apply Online for 10 DEO, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4284701328721375331",
+      "id": "art-top-1730393704574654144",
       "category": "Jobs & Recruitment Desk",
       "title": "National Library Principal Library and Information Officer Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "National Library Principal Library and Information Officer Recruitment 2027 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2756009261793478283",
+      "id": "art-top-4021845792276173721",
       "category": "Jobs & Recruitment Desk",
       "title": "VIT Faculty Positions Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5883242233640774216",
+      "id": "art-top-8193895731339175581",
       "category": "Jobs & Recruitment Desk",
       "title": "DIC Database Admin Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4387649228648129253",
+      "id": "art-top-5779435912082039091",
       "category": "Jobs & Recruitment Desk",
       "title": "Jadavpur University Project Associate I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5525062725617544497",
+      "id": "art-top-135822946732651598",
       "category": "Jobs & Recruitment Desk",
       "title": "BCKV Young Professional I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6946312579330993271",
+      "id": "art-top-239746178336810359",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa University Junior Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7620859322290233474",
+      "id": "art-edt-5624442194073984839",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6037371403673987053",
+      "id": "art-edt-1801807550860977839",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 Admit Card Link, Steps to Download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9218585255578261030",
+      "id": "art-edt-4690854258202909622",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9098426546087497424",
+      "id": "art-edt-800850305145456313",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2329235991891553864",
+      "id": "art-edt-8016840102485848143",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 16 hours ago"
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-edt-6418283051891022385",
+      "id": "art-edt-446166982135682622",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3201123441856787318",
+      "id": "art-eco-4533743896499127763",
       "category": "Economy & Industry Hiring",
       "title": "India to add 1 million jobs, 800 global capability centres by 2030: Report",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India to add 1 million jobs, 800 global capability centres by 2030: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-3398666908391636102",
+      "id": "art-eco-7242066333266859039",
       "category": "Economy & Industry Hiring",
       "title": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8686088640856082359",
+      "id": "art-eco-3611188008279507714",
       "category": "Economy & Industry Hiring",
       "title": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7679059654220490764",
+      "id": "art-eco-8079109814754885433",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -457,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4190819104627927826",
+      "id": "art-eco-2701021811208111118",
+      "category": "Economy & Industry Hiring",
+      "title": "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5712938307575010957",
       "category": "Economy & Industry Hiring",
       "title": "Tech hiring increase 29% in India; IT services jobs up by 88%",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2626635381024631512",
-      "category": "Economy & Industry Hiring",
-      "title": "8th Pay Commission: Government Employees May Get Rs 6 Lakh Extra In 17 Months, Here's The Calculation",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "8th Pay Commission: Government Employees May Get Rs 6 Lakh Extra In 17 Months, Here's The Calculation. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4287807238266281867",
+      "id": "art-gov-3382599580060226631",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in",
       "tag": "CONFIRMED",
@@ -489,23 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-2164511586551695110",
-      "category": "Governance & Schemes Desk",
-      "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4922746543257866183",
+      "id": "art-gov-345822780117887630",
       "category": "Governance & Schemes Desk",
       "title": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts",
       "tag": "CONFIRMED",
@@ -517,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2675108904214444167",
+      "id": "art-gov-641446417968776070",
+      "category": "Governance & Schemes Desk",
+      "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1905180209806726226",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -529,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-723492777578664555",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 56 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-7205606729632251142",
+      "id": "art-gov-194939587541135978",
       "category": "Governance & Schemes Desk",
       "title": "GIPMER Project Research Scientist I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -549,7 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GIPMER Project Research Scientist I Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3812435618878940819",
+      "category": "Governance & Schemes Desk",
+      "title": "VMMC & Safdarjung Hospital Recruitment 2026 – Walkin for 9 Assistant Professor Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "VMMC & Safdarjung Hospital Recruitment 2026 – Walkin for 9 Assistant Professor Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 14 hours ago"
       ]
     }
   ]
