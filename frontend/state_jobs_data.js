@@ -941,8 +941,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Nautical Faculty, Engineering Faculty and More – 37 Posts",
         "qualification": "37 Posts",
         "last_date": "B.Sc, ITI",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://www.shipindia.com/upload/Adv/Revised_Faculty_Empanelment_Advertisement.pdf",
+        "apply_url": "https://www.shipindia.com/upload/Adv/Revised_Faculty_Empanelment_Advertisement.pdf",
         "status": "Application Open"
     },
     {
