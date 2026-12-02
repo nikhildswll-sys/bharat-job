@@ -26,6 +26,8 @@ window.SARKARI_SLUG_ORDER = {
     "coconut-development-various-post-2026"
   ],
   "admit_cards": [
+    "bihar-bssc-stenographer-recruitment-2025-chk",
+    "bihar-bssc-field-assistant-pre-result-2026",
     "hppsc-hpas-aug26",
     "upsssc-calendar-apr22",
     "ssb-hc-ministerial-jul21",
@@ -48,9 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-mts-2024-new",
     "rpsc-physical-edu-teacher-08-2022",
     "nta-ugc-net-december-2026-2",
-    "bsf-constable-tradesman-2025",
-    "bihar-bssc-stenographer-recruitment-2025-chk",
-    "2026-ssc-cpo-si-sep26"
+    "bsf-constable-tradesman-2025"
   ],
   "results": [
     "ibps-clerk-16th-2026",

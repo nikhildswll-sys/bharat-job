@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-238942725548332370",
+      "id": "art-top-3274889865164743850",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Senior Assistant Director - States & Union Territories Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GeM Senior Assistant Director - States & Union Territories Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 22 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5825042384431234296",
+      "id": "art-top-983957204179773693",
       "category": "Jobs & Recruitment Desk",
       "title": "NHSRCL Recruitment 2026 – Apply Online for 4 Senior Manager, Assistant Manager Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7904842672862998782",
+      "id": "art-top-3450942024789038443",
       "category": "Jobs & Recruitment Desk",
       "title": "DSHM Recruitment 2026 Notification Out – Apply Online for 800 Medical Officer, MPHW and More Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3482550453968593088",
+      "id": "art-top-1833800101791014607",
       "category": "Jobs & Recruitment Desk",
       "title": "Mayiladuthurai District Administration Case Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2302795354184010453",
+      "id": "art-top-7089769063858187844",
       "category": "Jobs & Recruitment Desk",
       "title": "CSL Recruitment 2026: 15 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8262952995082973504",
+      "id": "art-top-5976145902260416186",
       "category": "Jobs & Recruitment Desk",
       "title": "SUOH Driver Recruitment 2026: Walk-in for 2 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2332563820324318791",
+      "id": "art-top-6657395828133395506",
       "category": "Jobs & Recruitment Desk",
       "title": "TISS Social Workers Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,79 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5777027367341421653",
+      "id": "art-edt-2977968603424615558",
       "category": "Admit Cards & Exam Desk",
-      "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
+      "title": "Why are UPPSC exam results being scrapped as aspirants protest and demand clarity on recruitment rules? | Explained",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Hindu",
+      "body": "Why are UPPSC exam results being scrapped as aspirants protest and demand clarity on recruitment rules? | Explained. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
+        "Source: The Hindu",
         "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-7861961322367715838",
+      "id": "art-edt-4795045999023338372",
       "category": "Admit Cards & Exam Desk",
-      "title": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in",
+      "title": "Lok Sabha Passes Delimitation Bill 2026: Will India’s Parliament Have 850 Members?",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "Lok Sabha Passes Delimitation Bill 2026: Will India’s Parliament Have 850 Members?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: India Today",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1656614624376052106",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-8330521846204176636",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3511315615472053208",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: StudyIQ",
         "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-3761501996017530107",
+      "id": "art-edt-7995861321326559071",
       "category": "Admit Cards & Exam Desk",
-      "title": "NTA SWAYAM July 2026 Semester Admit Card Released, Download PDF at exams.nta.nic.in",
+      "title": "UPSC IAS Cadre Allocation 2025, List, Top Rankers & PDF",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "NTA SWAYAM July 2026 Semester Admit Card Released, Download PDF at exams.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC IAS Cadre Allocation 2025, List, Top Rankers & PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 5 hours ago"
+        "Source: PW",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-7518887517906620261",
+      "id": "art-edt-2918380713758982936",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-3895402336496829372",
+      "category": "Admit Cards & Exam Desk",
+      "title": "SC directs JPSC to revise Sixth Civil Services results within 90 days",
+      "tag": "REPORTED",
+      "sources": "EdexLive",
+      "body": "SC directs JPSC to revise Sixth Civil Services results within 90 days. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: EdexLive",
+        "Published: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5313380325197311688",
+      "category": "Admit Cards & Exam Desk",
+      "title": "(OUT) UKPSC PCS Answer Key 2026 at psc.uk.gov.in: Download Prelims Response Sheet PDF Link Active Shortly",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "(OUT) UKPSC PCS Answer Key 2026 at psc.uk.gov.in: Download Prelims Response Sheet PDF Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-4728224136942145645",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Livemint",
-        "Timeline: 15 hours ago"
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-1198103377665886451",
+      "id": "art-eco-5112210271131536308",
       "category": "Economy & Industry Hiring",
       "title": "Amazon cuts jobs across Kindle, books and HR teams amid fresh layoffs",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3470811631062771206",
+      "id": "art-eco-2062420610595408913",
       "category": "Economy & Industry Hiring",
       "title": "Amazon layoffs continue, fresh job cuts hit multiple company units: ‘We've made the difficult …’",
       "tag": "REPORTED",
@@ -445,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4277499197806030294",
+      "id": "art-eco-6899573349380955675",
+      "category": "Economy & Industry Hiring",
+      "title": "The BMW Name Sets Expectations; Employee Experience Must Deliver: BMW TechWorks India CHRO",
+      "tag": "REPORTED",
+      "sources": "BW People",
+      "body": "The BMW Name Sets Expectations; Employee Experience Must Deliver: BMW TechWorks India CHRO. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW People",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7384959419808717726",
       "category": "Economy & Industry Hiring",
       "title": "8th Pay Commission: Government Employees May Get Rs 6 Lakh Extra In 17 Months, Here's The Calculation",
       "tag": "REPORTED",
@@ -457,31 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6268375656232375087",
+      "id": "art-eco-559117571483326470",
       "category": "Economy & Industry Hiring",
-      "title": "How McDonald’s India is building future leaders from frontline employees: Sandhydeep Purri - People Matters",
+      "title": "IBM ends US visa sponsorship for consultants, offers India roles",
       "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "How McDonald’s India is building future leaders from frontline employees: Sandhydeep Purri - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "TechGig",
+      "body": "IBM ends US visa sponsorship for consultants, offers India roles. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 2 hours ago"
+        "Source: TechGig",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-2318751778679256892",
-      "category": "Economy & Industry Hiring",
-      "title": "Bank strike on Dec 3: Services across India may be hit as employees protest IDBI Bank sale",
-      "tag": "REPORTED",
-      "sources": "Upstox",
-      "body": "Bank strike on Dec 3: Services across India may be hit as employees protest IDBI Bank sale. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Upstox",
-        "Timeline: 27 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-8647584495335275447",
+      "id": "art-gov-4660081006412307529",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -493,19 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5889211043652037583",
+      "id": "art-gov-226841611650461036",
       "category": "Governance & Schemes Desk",
-      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 4 hours ago"
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1695926931705421999",
+      "id": "art-gov-1070394739056573708",
+      "category": "Governance & Schemes Desk",
+      "title": "RBI Grade A Notification 2026 OUT for General Officer Posts; Check Eligibility & Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RBI Grade A Notification 2026 OUT for General Officer Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5634118609115716289",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -517,39 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9116808995177888046",
+      "id": "art-gov-5688156933520769242",
       "category": "Governance & Schemes Desk",
-      "title": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4",
+      "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
       "tag": "CONFIRMED",
-      "sources": "theopenpress.in",
-      "body": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Education Times",
+      "body": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: theopenpress.in",
-        "Update: 8 hours ago"
+        "Source: Education Times",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-8954832331159226011",
+      "id": "art-gov-8320148422027507130",
       "category": "Governance & Schemes Desk",
-      "title": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List",
+      "title": "US job openings increase to highest level in nearly 2.5 years",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Virginia Business",
+      "body": "US job openings increase to highest level in nearly 2.5 years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2339675330435316476",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
+        "Source: Virginia Business",
+        "Update: 15 hours ago"
       ]
     }
   ]
