@@ -26,6 +26,7 @@ window.SARKARI_SLUG_ORDER = {
     "coconut-development-various-post-2026"
   ],
   "admit_cards": [
+    "upsssc-calendar-apr22",
     "ssb-hc-ministerial-jul21",
     "ssc-chsl-sep-2026",
     "uppsc-atp-november25",
@@ -48,8 +49,7 @@ window.SARKARI_SLUG_ORDER = {
     "nta-ugc-net-december-2026-2",
     "bsf-constable-tradesman-2025",
     "bihar-bssc-stenographer-recruitment-2025-chk",
-    "2026-ssc-cpo-si-sep26",
-    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025"
+    "2026-ssc-cpo-si-sep26"
   ],
   "results": [
     "upsssc-health-worker-2026",
