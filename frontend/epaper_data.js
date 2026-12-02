@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "TISS Social Workers (Full Time) Recruitment 2026: 2 Posts, Apply Online",
+    "title": "RBI Grade A Recruitment 2026 Notification Out for 40 Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 02 December 2026",
-    "content": "TISS Social Workers (Full Time) Recruitment 2026: 2 Posts, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "RBI Grade A Recruitment 2026 Notification Out for 40 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4635725777675720959",
+      "id": "art-top-3591710521099854211",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TISS Social Workers (Full Time) Recruitment 2026: 2 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TISS Social Workers (Full Time) Recruitment 2026: 2 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 32 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5490452283849999741",
       "category": "Jobs & Recruitment Desk",
       "title": "Saraswati Law College Recruitment 2026: 18 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2903359774004466785",
+      "id": "art-top-1855286112451460037",
       "category": "Jobs & Recruitment Desk",
       "title": "Sakhi One Stop Centre, Sakti Recruitment 2026 – Walkin for 4 Case Worker, Para Medical Personnel and More Posts",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Sakhi One Stop Centre, Sakti Recruitment 2026 – Walkin for 4 Case Worker, Para Medical Personnel and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 minutes ago",
+        "Reported: 15 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7783310502130340990",
+      "id": "art-top-6456881405922397407",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Thoothukudi Village Panchayat Secretary Recruitment 2026 – Apply Online for 40 Posts",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TNRD Thoothukudi Village Panchayat Secretary Recruitment 2026 – Apply Online for 40 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 22 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4840189348937299932",
+      "id": "art-top-5884784587487766260",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Tenkasi Village Panchayat Secretary Recruitment 2026 – Apply Online for 42 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TNRD Tenkasi Village Panchayat Secretary Recruitment 2026 – Apply Online for 42 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 minutes ago",
+        "Reported: 23 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4969950060533680179",
+      "id": "art-top-3413431736078042347",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Madurai Village Panchayat Secretary Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5772489846196155356",
+      "id": "art-top-6338077311514687228",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Nagapattinam Village Panchayat Secretary Recruitment 2026 – Apply Online for 29 Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2972409438073688934",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TNRD Sivaganga Village Panchayat Secretary Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNRD Sivaganga Village Panchayat Secretary Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2289361183198282790",
+      "id": "art-edt-2063164013416496981",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 18 minutes ago"
+        "Published: 29 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8292311463208958319",
+      "id": "art-edt-6324177520168582751",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8525648053714989923",
+      "id": "art-edt-2091627308073912113",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5996562850295182565",
+      "id": "art-edt-1511515299661917802",
       "category": "Admit Cards & Exam Desk",
       "title": "HSSC Exam Date 2027 Out: Download Details Schedule For Mechanic, Draftsman & Others, Check Admit Card And Other Updates",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7840770011111130406",
+      "id": "art-edt-7294044559573480712",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA releases SWAYAM July 2026 admit card at exams.nta.nic.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7697784104288746570",
+      "id": "art-edt-2391031062730362759",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1951399485051560986",
+      "id": "art-eco-7086623582164054944",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Livemint",
-        "Timeline: 12 hours ago"
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-7932578829958339417",
+      "id": "art-eco-1927181996512725597",
       "category": "Economy & Industry Hiring",
       "title": "Amazon layoffs continue, fresh job cuts hit multiple company units: ‘We've made the difficult …’",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3612565339906023109",
-      "category": "Economy & Industry Hiring",
-      "title": "IBM ends US visa sponsorship for consultants, offers India roles",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "IBM ends US visa sponsorship for consultants, offers India roles. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1931123729065188148",
+      "id": "art-eco-8649042976238032556",
       "category": "Economy & Industry Hiring",
       "title": "AI to cybersecurity: Skills that commanded the highest salary premiums in India in 2026 - People Matters",
       "tag": "REPORTED",
@@ -457,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2234772212332501375",
+      "id": "art-eco-6372131648362045759",
       "category": "Economy & Industry Hiring",
-      "title": "Mahakumbh 2025 in Prayagraj boosts jobs and business growth for locals - India Today",
+      "title": "8th Pay Commission: Government Employees May Get Rs 6 Lakh Extra In 17 Months, Here's The Calculation",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Mahakumbh 2025 in Prayagraj boosts jobs and business growth for locals - India Today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "8th Pay Commission: Government Employees May Get Rs 6 Lakh Extra In 17 Months, Here's The Calculation. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 15 hours ago"
+        "Source: NDTV",
+        "Timeline: 33 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8916194595445411775",
+      "id": "art-eco-4148620362225178917",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8880761729132787288",
+      "id": "art-eco-4564368831507698035",
+      "category": "Economy & Industry Hiring",
+      "title": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4743210022433081190",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2707235218984181774",
+      "id": "art-gov-2392243703036034036",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5537745941051716289",
+      "id": "art-gov-4658305560962808128",
       "category": "Governance & Schemes Desk",
       "title": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5638811742125374710",
+      "id": "art-gov-3170079698160033704",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4970080718877811091",
       "category": "Governance & Schemes Desk",
       "title": "US job openings increase to highest level in nearly 2.5 years",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7404515312402555539",
+      "id": "art-gov-3432613718691569310",
       "category": "Governance & Schemes Desk",
       "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
       "tag": "CONFIRMED",
@@ -537,19 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8704619550635772689",
-      "category": "Governance & Schemes Desk",
-      "title": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
+        "Update: 15 hours ago"
       ]
     }
   ]
