@@ -52,6 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-driver-trade-test-dv-admit-card-2025"
   ],
   "results": [
+    "upsssc-health-worker-2026",
     "sav-bihar-class-6-2026",
     "upcisb-cooperative-bank-2026",
     "up-special-tet-2026",
@@ -75,8 +76,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-group-d-level-1-recruitment-2026-online",
     "up-police-constable",
     "drdo-ceptam-11",
-    "utet-2026",
-    "rrb-alp-2026"
+    "utet-2026"
   ],
   "answer_keys": [
     "upsssc-cane-supervisor",
