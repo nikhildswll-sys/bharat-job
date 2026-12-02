@@ -80,6 +80,8 @@ window.SARKARI_SLUG_ORDER = {
     "drdo-ceptam-11"
   ],
   "answer_keys": [
+    "cisf-constable-driver-trade-test-dv-admit-card",
+    "cisf-constable-fire-dv-pet-pst-exam-date",
     "ukpsc-upper-pcs",
     "upsssc-cane-supervisor",
     "upsssc-moharir",
@@ -92,9 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-ap-sep",
     "ssc-je",
     "allahabad-hc-private-secretary-gr-i",
-    "upsssc-lower-pcs",
-    "rrb-alp",
-    "isro-icrb-scientist-engineer"
+    "upsssc-lower-pcs"
   ],
   "syllabus": [
     "rrb-isolated-categories",
