@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2275023483736558640",
+      "id": "art-top-1169189098888210065",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GeM Chief Technology Officer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GeM Chief Technology Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2160440776794057335",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Network Technician Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7078284929272446208",
+      "id": "art-top-1322116201875312664",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Hall Supervisor Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Kharagpur Hall Supervisor Recruitment 2026: 2 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4533449518622062312",
+      "id": "art-top-2117400529801666153",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ATMA Latehar Recruitment 2026: 23 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ATMA Latehar Recruitment 2026: 23 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 57 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6761735026370686604",
       "category": "Jobs & Recruitment Desk",
       "title": "NEIGRIHMS Recruitment 2026 – Walkin for 2 Project Research Scientist, Project Technical Posts",
       "tag": "CONFIRMED",
@@ -285,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4423180509733853443",
+      "id": "art-top-4292149034348135477",
       "category": "Jobs & Recruitment Desk",
       "title": "Gurugram University Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,20 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3252423524650946970",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ATMA Latehar Recruitment 2026: 23 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ATMA Latehar Recruitment 2026: 23 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 46 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2289026073908796929",
+      "id": "art-top-8155495413541080987",
       "category": "Jobs & Recruitment Desk",
       "title": "NAM DPMSU Recruitment 2026 – Apply Online for 7 DEO, Pharmacist Homoeo and More Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4263526049254955789",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIFM Recruitment 2026: 7 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIFM Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8452365330860546524",
+      "id": "art-edt-7619147312010435526",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3322645243376175996",
+      "id": "art-edt-3244120527153335409",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3006662196457736952",
+      "id": "art-edt-6310427392818436593",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7315991545596264004",
+      "id": "art-edt-3270705528520986909",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 26 minutes ago"
+        "Published: 37 minutes ago"
       ]
     },
     {
-      "id": "art-edt-313647209423001333",
+      "id": "art-edt-601498624287556955",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1292301456820578092",
+      "id": "art-edt-786348044762084283",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA SWAYAM July 2026 Semester Admit Card Released, Download PDF at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -409,91 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1890661760289242198",
+      "id": "art-eco-5276699618388569192",
       "category": "Economy & Industry Hiring",
-      "title": "India to add 1 million jobs, 800 global capability centres by 2030: Report",
+      "title": "AI to cybersecurity: Skills that commanded the highest salary premiums in India in 2026 - People Matters",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "India to add 1 million jobs, 800 global capability centres by 2030: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "People Matters - HR News",
+      "body": "AI to cybersecurity: Skills that commanded the highest salary premiums in India in 2026 - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 4 hours ago"
+        "Source: People Matters - HR News",
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-8242005969172926582",
+      "id": "art-eco-1181114443248232407",
       "category": "Economy & Industry Hiring",
-      "title": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett",
+      "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-4089112650925728802",
+      "category": "Economy & Industry Hiring",
+      "title": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 5 hours ago"
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-422086593907658281",
+      "id": "art-eco-8436921664320715925",
       "category": "Economy & Industry Hiring",
-      "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
+      "title": "7 High-Income Skills Worth Learning in 2027",
       "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Coursera",
+      "body": "7 High-Income Skills Worth Learning in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Livemint",
-        "Timeline: 20 hours ago"
+        "Source: Coursera",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-2730059890235593829",
+      "id": "art-eco-2272517805460632682",
       "category": "Economy & Industry Hiring",
-      "title": "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push",
+      "title": "Last Chance To Get Rich: Jobs, Salaries & Economic Growth | Sandeep Das | FO595 Raj Shamani",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "finance.biggo.com",
+      "body": "Last Chance To Get Rich: Jobs, Salaries & Economic Growth | Sandeep Das | FO595 Raj Shamani. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
-        "Timeline: 6 hours ago"
+        "Source: finance.biggo.com",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-4260665006906087013",
+      "id": "art-eco-5411947286977138008",
       "category": "Economy & Industry Hiring",
-      "title": "The BMW Name Sets Expectations; Employee Experience Must Deliver: BMW TechWorks India CHRO",
+      "title": "How to Become a Space Scientist in India: Eligibility, Courses and Salary",
       "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "The BMW Name Sets Expectations; Employee Experience Must Deliver: BMW TechWorks India CHRO. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Shiksha.com",
+      "body": "How to Become a Space Scientist in India: Eligibility, Courses and Salary. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BW People",
-        "Timeline: 7 hours ago"
+        "Source: Shiksha.com",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-8160052869787979853",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report",
-      "tag": "REPORTED",
-      "sources": "BW Businessworld",
-      "body": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW Businessworld",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8688178787511341159",
-      "category": "Governance & Schemes Desk",
-      "title": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-9139185134582734553",
+      "id": "art-gov-6667033723610936824",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -501,23 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 20 hours ago"
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-875797352052779006",
-      "category": "Governance & Schemes Desk",
-      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-35912301033956997",
+      "id": "art-gov-73938577978497831",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -529,7 +505,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1887131671308851491",
+      "id": "art-gov-7646682150183644288",
+      "category": "Governance & Schemes Desk",
+      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6515012894467698796",
+      "category": "Governance & Schemes Desk",
+      "title": "VMMC & Safdarjung Hospital Recruitment 2026: Walk-in for 9 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "VMMC & Safdarjung Hospital Recruitment 2026: Walk-in for 9 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4490980779300551362",
       "category": "Governance & Schemes Desk",
       "title": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7878629606634304902",
+      "id": "art-gov-5640757566056820646",
       "category": "Governance & Schemes Desk",
-      "title": "VMMC & Safdarjung Hospital Recruitment 2026: Walk-in for 9 Vacancies",
+      "title": "SAIL Director in-charge Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "VMMC & Safdarjung Hospital Recruitment 2026: Walk-in for 9 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "SAIL Director in-charge Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 8 hours ago"
+        "Update: 22 hours ago"
       ]
     }
   ]
