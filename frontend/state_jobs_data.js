@@ -878,6 +878,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-iocl-02-12-2602-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/12/2602/12/2026",
+        "title": "IOCL",
+        "post_name": "IOCL Vacancy 2026 - 500 Technician Apprentice, Trade Apprentice and More PostsIOCL Vacancy 2026",
+        "vacancies": "Technician Apprentice, Trade Apprentice and More – 500 Posts",
+        "qualification": "500 Posts",
+        "last_date": "12TH, Diploma, Graduate, ITI",
+        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c1ee9de273284203b8546936356b9787.pdf",
+        "apply_url": "https://www.apprenticeshipindia.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-rayat-shikshan-sanstha-satara-02-12-2602-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1113,23 +1130,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, BCA, B.Com, B.Sc",
         "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013754.pdf",
         "apply_url": "https://nats.education.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mumbai-port-authority-19-11-2619-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "19/11/2619/11/2026",
-        "title": "Mumbai Port Authority",
-        "post_name": "Mumbai Port Authority Vacancy 2026 - 96 Computer Operator and Programming Assistant PostsMumbai Port Authority Vacancy 2026",
-        "vacancies": "Computer Operator and Programming Assistant – 96 Posts",
-        "qualification": "96 Posts",
-        "last_date": "10TH, ITI, 12TH",
-        "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013740.pdf",
-        "apply_url": "https://mumbaiport.gov.in",
         "status": "Application Open"
     },
     {

@@ -53,8 +53,9 @@ window.SARKARI_SLUG_ORDER = {
     "ibps-rrb-15th-august26"
   ],
   "results": [
-    "cci-various-post-2026",
     "ibps-clerk-16th-2026",
+    "upsc-engineering-services-final-result-2025",
+    "cci-various-post-2026",
     "upsssc-health-worker-2026",
     "sav-bihar-class-6-2026",
     "upcisb-cooperative-bank-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-lt-grade-assistant-teacher-2026",
     "upsc-nda-first-2024",
     "ssc-chsl-2026",
-    "railway-rrb-group-d-level-1-recruitment-2026-online",
-    "up-police-constable"
+    "railway-rrb-group-d-level-1-recruitment-2026-online"
   ],
   "answer_keys": [
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
