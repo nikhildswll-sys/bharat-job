@@ -873,8 +873,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Dean, Associate Professor and More – 92 Posts",
         "qualification": "92 Posts",
         "last_date": "Post Graduate, M.Phil/Ph.D",
-        "notification_url": "https://hau.ac.in/public/notification-documents/5832/1794121240.pdf",
-        "apply_url": "https://hau.ac.in%20and%20https://recruitmentccshau.in",
+        "notification_url": "https://hssc.gov.in",
+        "apply_url": "https://hssc.gov.in",
         "status": "Application Open"
     },
     {
