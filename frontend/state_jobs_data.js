@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 2
+        "count": 3
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1130,6 +1130,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Diploma, Graduate, ITI",
         "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c1ee9de273284203b8546936356b9787.pdf",
         "apply_url": "https://www.apprenticeshipindia.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-pilbs-02-12-2602-12-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "02/12/2602/12/2026",
+        "title": "PILBS",
+        "post_name": "PILBS Vacancy 2026 - 60 Operation Theatre Technician, Professor and More PostsPILBS Vacancy 2026",
+        "vacancies": "Operation Theatre Technician, Professor and More – 60 Posts",
+        "qualification": "60 Posts",
+        "last_date": "B.Sc, DM, DNB, M.Ch, MS/MD",
+        "notification_url": "https://pilbs.punjab.gov.in/media/documents/advertisement.pdf",
+        "apply_url": "https://pilbs.punjab.gov.in",
         "status": "Application Open"
     },
     {
