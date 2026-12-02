@@ -878,6 +878,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-rayat-shikshan-sanstha-satara-02-12-2602-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/12/2602/12/2026",
+        "title": "Rayat Shikshan Sanstha Satara",
+        "post_name": "Rayat Shikshan Sanstha Satara Vacancy 2026 - 111 Teacher PostsRayat Shikshan Sanstha Satara Teacher Vacancy 2026",
+        "vacancies": "Teacher – 111 Posts",
+        "qualification": "111 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Dec/02-Dec/satar.pdf",
+        "apply_url": "https://www.unishivaji.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mti-powai-02-12-2602-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1113,23 +1130,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, ITI, 12TH",
         "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013740.pdf",
         "apply_url": "https://mumbaiport.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-rrc-central-railway-17-11-2617-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "17/11/2617/11/2026",
-        "title": "RRC Central Railway",
-        "post_name": "RRC Central Railway Vacancy 2026 - 2861 Act Apprentice PostsRRC Central Railway Act Apprentice Vacancy 2026",
-        "vacancies": "Act Apprentice – 2861 Posts",
-        "qualification": "2861 Posts",
-        "last_date": "ITI",
-        "notification_url": "https://rrccr.com/rrwc/Files/f3eac96f-d89e-422b-8e7f-fd17de727582.pdf",
-        "apply_url": "https://rrccr.com/rrwc/Files/f3eac96f-d89e-422b-8e7f-fd17de727582.pdf",
         "status": "Application Open"
     },
     {
