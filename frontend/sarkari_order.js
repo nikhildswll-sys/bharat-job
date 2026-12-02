@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "https-digishakti-up-gov-in",
     "rrc-cr-apprentice-2026",
     "pspcl-lineman-apprentice-2026",
     "upsssc-inter-12th-level-2026",
@@ -22,23 +23,23 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-draughtsman-other-post-2026",
     "uksssc-police-constable-2026",
     "bpsc-agriculture-various-post-2026",
-    "ecil-graduates-diploma-apprentices-2026",
-    "coconut-development-various-post-2026"
+    "ecil-graduates-diploma-apprentices-2026"
   ],
   "admit_cards": [
-    "hssc-group-d-05-2026",
+    "uksssc-group-c-scaler-2026",
+    "uppsc-atp-november25",
+    "ssc-chsl-sep-2026",
+    "upessc-prt-assistant-teacher-2026",
     "supreme-court-spa-2026",
     "supreme-court-sci-court-master-2026",
-    "uksssc-group-c-scaler-2026",
+    "upsssc-stenographer-2025",
+    "hssc-group-d-05-2026",
     "nta-swayam-2026-2",
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "bihar-bssc-field-assistant-pre-result-2026",
     "hppsc-hpas-aug26",
     "upsssc-calendar-apr22",
     "ssb-hc-ministerial-jul21",
-    "ssc-chsl-sep-2026",
-    "uppsc-atp-november25",
-    "upessc-prt-assistant-teacher-2026",
     "rrb-ntpc-graduate-level-06-2026",
     "rrb-concerns-form",
     "upsssc-14-exam-2026",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "rcfl-management-trainee-august26",
     "school-lecturer-special-june26",
     "allahabad-high-court-ro-aro-ca-2026",
-    "ibps-rrb-15th-august26",
-    "rssb-cet-12th-level-2026"
+    "ibps-rrb-15th-august26"
   ],
   "results": [
     "cci-various-post-2026",
@@ -110,6 +110,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo"
   ],
   "admission": [
+    "https-digishakti-up-gov-in",
     "nta-aissee",
     "up-polytechnic-jeecup",
     "bseb-deled",
@@ -123,7 +124,6 @@ window.SARKARI_SLUG_ORDER = {
     "muit-diploma-admissions-online-form",
     "muit-noida-majmc-bajmc-bachelor-of-animation-online-form",
     "central-sanskrit-university-csu-prak-shastri-online-form",
-    "muit-admissions-online-form",
-    "rajasthan-b-ed-2025-online-form"
+    "muit-admissions-online-form"
   ]
 };
