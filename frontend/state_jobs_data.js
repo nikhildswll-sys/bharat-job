@@ -878,6 +878,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-krcl-02-12-2602-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/12/2602/12/2026",
+        "title": "KRCL",
+        "post_name": "KRCL Vacancy 2026 - 113 Apprentice Trainee PostsKRCL Apprentice Trainee Vacancy 2026",
+        "vacancies": "Apprentice Trainee – 113 Posts",
+        "qualification": "113 Posts",
+        "last_date": "Diploma, B.Tech/B.E, B.Sc, B.Com, B.A, B.B.A",
+        "notification_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20for%20engagement%20of%20Apprentice%20Trainee_2.pdf",
+        "apply_url": "https://nats.education.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-rbi-02-12-2602-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1113,23 +1130,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI",
         "notification_url": "https://rrccr.com/rrwc/Files/f3eac96f-d89e-422b-8e7f-fd17de727582.pdf",
         "apply_url": "https://rrccr.com/rrwc/Files/f3eac96f-d89e-422b-8e7f-fd17de727582.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-iocl-06-11-2606-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "06/11/2606/11/2026",
-        "title": "IOCL",
-        "post_name": "IOCL Vacancy 2026 - 500 Technician Apprentice, Trade Apprentice and More PostsIOCL Vacancy 2026",
-        "vacancies": "Technician Apprentice, Trade Apprentice and More – 500 Posts",
-        "qualification": "500 Posts",
-        "last_date": "12TH, Diploma, Graduate, ITI",
-        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c1ee9de273284203b8546936356b9787.pdf",
-        "apply_url": "https://www.apprenticeshipindia.gov.in",
         "status": "Application Open"
     },
     {
