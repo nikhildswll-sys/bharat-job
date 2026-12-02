@@ -312,8 +312,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "General Manager, Deputy General Manager and More – 42 Posts",
         "qualification": "42 Posts",
         "last_date": "B.Tech/B.E, MBA/PGDM, Diploma, CA, ICWA",
-        "notification_url": "https://dsssb.delhi.gov.in",
-        "apply_url": "https://dsssb.delhi.gov.in",
+        "notification_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120164031.pdf",
+        "apply_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120164031.pdf",
         "status": "Application Open"
     },
     {
