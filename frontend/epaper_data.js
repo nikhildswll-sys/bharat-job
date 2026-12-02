@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4521058885293364153",
+      "id": "art-top-1131042318698668683",
       "category": "Jobs & Recruitment Desk",
       "title": "MAMC Recruitment 2026 – Apply Online for 10 DEO, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-711090761647837067",
+      "id": "art-top-2600358292691474234",
       "category": "Jobs & Recruitment Desk",
       "title": "National Library Principal Library and Information Officer Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1577619517715372145",
+      "id": "art-top-1207120935682537064",
       "category": "Jobs & Recruitment Desk",
       "title": "VIT Faculty Positions Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-425418711004163910",
+      "id": "art-top-8528197801392860687",
       "category": "Jobs & Recruitment Desk",
       "title": "DIC Database Admin Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4953764904217139468",
+      "id": "art-top-1410842269406675213",
       "category": "Jobs & Recruitment Desk",
       "title": "Jadavpur University Project Associate I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Jadavpur University Project Associate I Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5802202630679233835",
+      "id": "art-top-3300414137647313200",
       "category": "Jobs & Recruitment Desk",
       "title": "Collectorate Munger PDS Dealer (Public Distribution System Shop Licence) Recruitment 2026: 41 Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Collectorate Munger PDS Dealer (Public Distribution System Shop Licence) Recruitment 2026: 41 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5255064149977964888",
+      "id": "art-top-5955600471654526131",
       "category": "Jobs & Recruitment Desk",
       "title": "BCKV Young Professional I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3427615040427789503",
+      "id": "art-edt-4406587158136913384",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8543222921611367880",
+      "id": "art-edt-7004724931048425343",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 Admit Card Link, Steps to Download",
       "tag": "REPORTED",
@@ -361,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2420235074383149516",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-376151722633628675",
+      "id": "art-edt-2935845269973471654",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in",
       "tag": "REPORTED",
@@ -381,11 +369,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-6816162013070873890",
+      "id": "art-edt-6741510653975631809",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2317704497989077902",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 12 hours ago"
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-edt-5059421528897257690",
+      "id": "art-edt-2792600562504328107",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2340885512467527478",
+      "id": "art-eco-452363606644949727",
       "category": "Economy & Industry Hiring",
       "title": "India to add 1 million jobs, 800 global capability centres by 2030: Report",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4760529760986926205",
+      "id": "art-eco-6920636446078948648",
       "category": "Economy & Industry Hiring",
       "title": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1953483970314210970",
+      "id": "art-eco-9043614993249539835",
       "category": "Economy & Industry Hiring",
       "title": "Labour-intensive FDI is key to turning India's growth into jobs, resilience",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8975337027802611998",
+      "id": "art-eco-6654389320873062822",
       "category": "Economy & Industry Hiring",
       "title": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3213513173746648755",
+      "id": "art-eco-1811392684592063440",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-410489750708340295",
+      "id": "art-eco-5798404734674064302",
       "category": "Economy & Industry Hiring",
       "title": "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4227513941402241888",
+      "id": "art-gov-6691491552761330945",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in",
       "tag": "CONFIRMED",
@@ -493,7 +493,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2053563265073565768",
+      "id": "art-gov-7759143695209914087",
+      "category": "Governance & Schemes Desk",
+      "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8038101501692892356",
+      "category": "Governance & Schemes Desk",
+      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2781960254909634918",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-244987157234606771",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -505,51 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1550070694705961042",
+      "id": "art-gov-3077998408660037268",
       "category": "Governance & Schemes Desk",
-      "title": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6629702431800926291",
-      "category": "Governance & Schemes Desk",
-      "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5025492812484594604",
-      "category": "Governance & Schemes Desk",
-      "title": "GIPMER Project Research Scientist I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GIPMER Project Research Scientist I Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2764983089148307755",
-      "category": "Governance & Schemes Desk",
-      "title": "RCFL Recruitment 2026: 81 Technician, Equipment Attendant and Junior Fireman Vacancies – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RCFL Recruitment 2026: 81 Technician, Equipment Attendant and Junior Fireman Vacancies – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 5 hours ago"
+        "Update: 1 hour ago"
       ]
     }
   ]
