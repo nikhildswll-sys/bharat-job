@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5117324939147852387",
+      "id": "art-top-3873381075262114957",
       "category": "Jobs & Recruitment Desk",
       "title": "NSC Recruitment 2026 – Apply Offline for 2 Deputy Director General, Assistant Director Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6229768356611009630",
+      "id": "art-top-7261805198868112387",
       "category": "Jobs & Recruitment Desk",
       "title": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6654418927715695915",
+      "id": "art-top-1425631424554533871",
       "category": "Jobs & Recruitment Desk",
       "title": "EdCIL Senior Consultant (IT) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4417343882317936913",
+      "id": "art-top-1737643515704692551",
       "category": "Jobs & Recruitment Desk",
       "title": "EdCIL Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6240823404258285131",
+      "id": "art-top-5345772159494854925",
       "category": "Jobs & Recruitment Desk",
       "title": "DSHM Recruitment 2026: 800 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSHM Recruitment 2026: 800 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4764274025822584681",
+      "id": "art-top-8871363750846436222",
       "category": "Jobs & Recruitment Desk",
       "title": "Balmer Lawrie Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-64710216989103176",
+      "id": "art-top-1594869773430954867",
       "category": "Jobs & Recruitment Desk",
       "title": "SAIL Director in-charge Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,24 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SAIL Director in-charge Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2836250140707038201",
+      "id": "art-edt-3927549741023582195",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NTA releases SWAYAM July 2026 admit card at exams.nta.nic.in: Direct link to download hall ticket here",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "NTA releases SWAYAM July 2026 admit card at exams.nta.nic.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 15 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-4351947084321473682",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -345,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 29 minutes ago"
+        "Published: 39 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4968835917675898830",
+      "id": "art-edt-1520171626964790844",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -357,23 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-4203914868159663125",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8546087505010617735",
+      "id": "art-edt-1090380672706620468",
       "category": "Admit Cards & Exam Desk",
       "title": "ICMAI Admit Card 2026 OUT: Download CMA Foundation, Inter & Final Hall Ticket at icmai.in; Direct link here",
       "tag": "REPORTED",
@@ -385,19 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-597658564998556207",
+      "id": "art-edt-6599726661784515473",
       "category": "Admit Cards & Exam Desk",
-      "title": "RIMC Entrance exam 2026 admit card released at exams.nta.nic.in: Direct link to download hall ticket here",
+      "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "RIMC Entrance exam 2026 admit card released at exams.nta.nic.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: 21 hours ago"
+        "Source: NDTV",
+        "Published: 22 hours ago"
       ]
     },
     {
-      "id": "art-edt-33849871798006598",
+      "id": "art-edt-7440263355005136399",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4861743650091074914",
+      "id": "art-eco-1896242232703359157",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8417179112790183879",
+      "id": "art-eco-1632092675459050215",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7070271977737295320",
+      "id": "art-eco-1813308462862667708",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2346301228000062530",
+      "id": "art-eco-4726386104363778972",
       "category": "Economy & Industry Hiring",
       "title": "Mahakumbh 2025 in Prayagraj boosts jobs and business growth for locals - India Today",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4777893990819065579",
+      "id": "art-eco-4256479048352415831",
       "category": "Economy & Industry Hiring",
       "title": "Tired of 'Voluntary Retirement' Spin, India's IT Union Wants Hard Rules on AI Layoffs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-738762059678984445",
+      "id": "art-eco-3182464594237286293",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7449509489331800599",
-      "category": "Governance & Schemes Desk",
-      "title": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1727793893836632787",
+      "id": "art-gov-6837843730531069088",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -505,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5281088284627793823",
-      "category": "Governance & Schemes Desk",
-      "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1561007677173826282",
+      "id": "art-gov-4324394257430712868",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -525,31 +501,55 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8890098198077530165",
-      "category": "Governance & Schemes Desk",
-      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
         "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-8242651093015477943",
+      "id": "art-gov-4388985181901879731",
       "category": "Governance & Schemes Desk",
-      "title": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4",
+      "title": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
-      "sources": "theopenpress.in",
-      "body": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: theopenpress.in",
-        "Update: 1 hour ago"
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7072211835425329022",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5522154463664944826",
+      "category": "Governance & Schemes Desk",
+      "title": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5326751321009373426",
+      "category": "Governance & Schemes Desk",
+      "title": "RBI Grade A Notification 2026 OUT for General Officer Posts; Check Eligibility & Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RBI Grade A Notification 2026 OUT for General Officer Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 17 hours ago"
       ]
     }
   ]
