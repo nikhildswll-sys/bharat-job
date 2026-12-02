@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5391523236221204342",
+      "id": "art-top-3833764463901288290",
       "category": "Jobs & Recruitment Desk",
       "title": "NeGD Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6711375887358039044",
+      "id": "art-top-3923826986858224914",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Sri City Project Lead Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIIT Sri City Project Lead Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6472807849654407284",
+      "id": "art-top-947367462643176678",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Senior Assistant Director - States & Union Territories Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1991399873507229393",
+      "id": "art-top-4815322304100769838",
       "category": "Jobs & Recruitment Desk",
       "title": "KLSGACI House Physician Recruitment 2026 – Apply Offline for 9 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8148945315711304847",
+      "id": "art-top-1977752065889238604",
       "category": "Jobs & Recruitment Desk",
       "title": "BRIC NABI Recruitment 2026 – Apply Online for 2 System Analyst, Management Assistant Posts",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BRIC NABI Recruitment 2026 – Apply Online for 2 System Analyst, Management Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 28 minutes ago",
+        "Reported: 38 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3068168114512825464",
+      "id": "art-top-8134376872942868741",
       "category": "Jobs & Recruitment Desk",
       "title": "CFQCTI Junior Translator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -319,25 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CFQCTI Junior Translator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 35 minutes ago",
+        "Reported: 45 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8921369137441174300",
+      "id": "art-top-6958348272555689258",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIEPVD Recruitment 2026: 8 Posts, Offline Form",
+      "title": "NRLM Karnataka Cluster Supervisor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NIEPVD Recruitment 2026: 8 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NRLM Karnataka Cluster Supervisor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 45 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6724398959645772384",
+      "id": "art-edt-6136604871730204125",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-300439451782623390",
+      "id": "art-edt-887811147801090612",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-7586943197390046366",
+      "id": "art-edt-4040649603506578185",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3746013240694938599",
+      "id": "art-edt-7137335694138943959",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5757197741439887185",
+      "id": "art-edt-1228027079113523119",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 45 minutes ago"
+        "Published: 55 minutes ago"
       ]
     },
     {
-      "id": "art-edt-28921083932876265",
+      "id": "art-edt-1156694404716087913",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA SWAYAM July 2026 Semester Admit Card Released, Download PDF at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5097544540996216145",
+      "id": "art-eco-8240835167340891968",
       "category": "Economy & Industry Hiring",
       "title": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3905380127810796426",
+      "id": "art-eco-693791214017285349",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7519942533411679408",
+      "id": "art-eco-8150367774051923298",
       "category": "Economy & Industry Hiring",
       "title": "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push",
       "tag": "REPORTED",
@@ -445,31 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3564262687957358023",
+      "id": "art-eco-8401591223090301347",
       "category": "Economy & Industry Hiring",
-      "title": "Amazon cuts jobs across Kindle, books and HR teams amid fresh layoffs",
+      "title": "US job openings climb to 7.7 million: Is this good news for H-1B workers?",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Amazon cuts jobs across Kindle, books and HR teams amid fresh layoffs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "US job openings climb to 7.7 million: Is this good news for H-1B workers?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 7 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-2556823082591178417",
-      "category": "Economy & Industry Hiring",
-      "title": "The BMW Name Sets Expectations; Employee Experience Must Deliver: BMW TechWorks India CHRO",
-      "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "The BMW Name Sets Expectations; Employee Experience Must Deliver: BMW TechWorks India CHRO. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW People",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6194174551489853260",
+      "id": "art-eco-3648649621976890536",
       "category": "Economy & Industry Hiring",
       "title": "How McDonald’s India is building future leaders from frontline employees: Sandhydeep Purri - People Matters",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7833120547696275302",
+      "id": "art-eco-7187965776683545295",
+      "category": "Economy & Industry Hiring",
+      "title": "Bank strike on Dec 3: Services across India may be hit as employees protest IDBI Bank sale",
+      "tag": "REPORTED",
+      "sources": "Upstox",
+      "body": "Bank strike on Dec 3: Services across India may be hit as employees protest IDBI Bank sale. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Upstox",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8996738520974345733",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2059022429112522497",
+      "id": "art-gov-2401577220567020418",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -501,55 +501,55 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 17 hours ago"
+        "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-5909452813671877922",
+      "id": "art-gov-4791616320136585123",
       "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Education Times",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8340025175283141573",
-      "category": "Governance & Schemes Desk",
-      "title": "US job openings increase to highest level in nearly 2.5 years",
-      "tag": "CONFIRMED",
-      "sources": "Virginia Business",
-      "body": "US job openings increase to highest level in nearly 2.5 years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Virginia Business",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1416420173530158099",
-      "category": "Governance & Schemes Desk",
-      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4152359307565001141",
-      "category": "Governance & Schemes Desk",
-      "title": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
+        "Source: Adda247",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1323123458273905729",
+      "category": "Governance & Schemes Desk",
+      "title": "RPSC 1st Grade Exam City Slip 2026: राजस्थान स्कूल लेक्चरर की सिटी स्लिप recruitment.rajasthan.gov.in जारी, डायरेक्ट लिंक से डाउनलोड करें",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RPSC 1st Grade Exam City Slip 2026: राजस्थान स्कूल लेक्चरर की सिटी स्लिप recruitment.rajasthan.gov.in जारी, डायरेक्ट लिंक से डाउनलोड करें. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2386408161544152727",
+      "category": "Governance & Schemes Desk",
+      "title": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3224126041370090294",
+      "category": "Governance & Schemes Desk",
+      "title": "AIISH Recruitment 2026 – Apply Offline for 2 Stores and Purchase Officer, Assistant Registrar Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIISH Recruitment 2026 – Apply Offline for 2 Stores and Purchase Officer, Assistant Registrar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 23 hours ago"
       ]
     }
   ]
