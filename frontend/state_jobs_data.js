@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 3
+        "count": 4
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -589,6 +589,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "bihar-collectorate-munger-02-12-2602-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "02/12/2602/12/2026",
+        "title": "Collectorate Munger",
+        "post_name": "Collectorate Munger Vacancy 2026 - 41 PDS Dealer (Public Distribution System Shop Licence) PostsCollectorate Munger PDS Dealer (Public Distribution System Shop Licence) Vacancy 2026",
+        "vacancies": "PDS Dealer (Public Distribution System Shop Licence) – 41 Posts",
+        "qualification": "41 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdn.s3waas.gov.in/s3e0c641195b27425bb056ac56f8953d24/uploads/2026/12/17962049322282.pdf",
+        "apply_url": "https://www.munger.bih.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "bihar-bpsc-01-12-2601-12-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -907,8 +924,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Teacher – 111 Posts",
         "qualification": "111 Posts",
         "last_date": "Post Graduate",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Dec/02-Dec/satar.pdf",
+        "apply_url": "https://www.unishivaji.ac.in",
         "status": "Application Open"
     },
     {
