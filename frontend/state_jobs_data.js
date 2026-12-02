@@ -703,8 +703,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Staff Nurse – 301 Posts",
         "qualification": "301 Posts",
         "last_date": "B.Sc, 12TH, GNM",
-        "notification_url": "https://esb.mp.gov.in",
-        "apply_url": "https://esb.mp.gov.in",
+        "notification_url": "https://iforms.mponline.gov.in/",
+        "apply_url": "https://iforms.mponline.gov.in/",
         "status": "Application Open"
     },
     {

@@ -52,6 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-ssc-cpo-si-sep26"
   ],
   "results": [
+    "ibps-clerk-16th-2026",
     "upsssc-health-worker-2026",
     "sav-bihar-class-6-2026",
     "upcisb-cooperative-bank-2026",
@@ -75,8 +76,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-chsl-2026",
     "railway-rrb-group-d-level-1-recruitment-2026-online",
     "up-police-constable",
-    "drdo-ceptam-11",
-    "utet-2026"
+    "drdo-ceptam-11"
   ],
   "answer_keys": [
     "upsssc-cane-supervisor",
