@@ -79,18 +79,18 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
-        "id": "delhi-dshm-01-12-2601-12-2026",
+        "id": "delhi-dshm-02-12-2602-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
         "state_color": "sky",
         "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "01/12/2601/12/2026",
+        "post_date": "02/12/2602/12/2026",
         "title": "DSHM",
-        "post_name": "DSHM Vacancy 2026 - 800 Pharmacist, Medical Officer and More PostsDSHM Vacancy 2026",
-        "vacancies": "Pharmacist, Medical Officer and More – 800 Posts",
+        "post_name": "DSHM Vacancy 2026 - 800 Medical Officer, MPHW and More PostsDSHM Vacancy 2026",
+        "vacancies": "Medical Officer, MPHW and More – 800 Posts",
         "qualification": "800 Posts",
-        "last_date": "MBBS, 12TH, Diploma, B.Pharma, D.Pharm, ANM",
+        "last_date": "12TH, ANM, B.Pharma, Diploma, D.Pharm, MBBS",
         "notification_url": "https://dshm.delhi.gov.in/mis/PDF/052026_PMABHIM.pdf",
         "apply_url": "https://www.dshm.delhi.gov.in",
         "status": "Application Open"
