@@ -2,14 +2,14 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "02 दिसंबर 2026",
   "date_en": "02 December 2026",
   "day_hi": "बुधवार",
-  "updated_at": "2026-12-02 17:51:55 IST",
+  "updated_at": "2026-12-02 18:02:01 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (02 दिसंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (02 December 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
     {
       "badge": "LATEST RECRUITMENT",
       "badge_color": "blue",
-      "title_hi": "UP TABLET / Laptop E KYC Portal 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय",
+      "title_hi": "UP Free TABLET / Laptop E KYC Portal 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय",
       "desc_hi": "विभाग द्वारा आधिकारिक विज्ञापन जारी। इच्छुक उम्मीदवार पात्रता व अंतिम तिथि की जांच कर RozgarOne पर सीधे ऑनलाइन आवेदन कर सकते हैं।",
       "url": "https://rozgarone.online/latest-jobs"
     },
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/ssc-chsl-sep-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 02 दिसंबर 2026 (बुधवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP TABLET / Laptop E KYC Portal 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRC CR Apprentice Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *PSPCL Lineman Apprentice Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *UPSC CDS-I Final Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/upsc-cds-i-2027\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 02 दिसंबर 2026 (बुधवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP Free TABLET / Laptop E KYC Portal 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRC CR Apprentice Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *PSPCL Lineman Apprentice Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *UPSC CDS-I Final Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/upsc-cds-i-2027\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };

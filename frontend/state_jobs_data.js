@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-du-02-12-2602-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/12/2602/12/2026",
+        "title": "DU",
+        "post_name": "DU Vacancy 2026 - 112 Senior Technical Assistant, Technical Assistant and More PostsDU Vacancy 2026",
+        "vacancies": "Senior Technical Assistant, Technical Assistant and More – 112 Posts",
+        "qualification": "112 Posts",
+        "last_date": "Graduate, Post Graduate",
+        "notification_url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19311&cntnt01returnid=219https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19383&cntnt01returnid=219",
+        "apply_url": "https://www.du.ac.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dshm-02-12-2602-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, MBA/PGDM, Diploma, CA, ICWA",
         "notification_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120164031.pdf",
         "apply_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120164031.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-sfio-21-11-2621-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "21/11/2621/11/2026",
-        "title": "SFIO",
-        "post_name": "SFIO Vacancy 2026 - 42 Joint Director, Deputy Director and More PostsSFIO Vacancy 2026",
-        "vacancies": "Joint Director, Deputy Director and More – 42 Posts",
-        "qualification": "42 Posts",
-        "last_date": "Graduate",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202611181705251613.pdf",
-        "apply_url": "https://www.sfio.nic.in",
         "status": "Application Open"
     },
     {
