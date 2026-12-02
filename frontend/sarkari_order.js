@@ -26,6 +26,7 @@ window.SARKARI_SLUG_ORDER = {
     "coconut-development-various-post-2026"
   ],
   "admit_cards": [
+    "supreme-court-sci-court-master-2026",
     "uksssc-group-c-scaler-2026",
     "nta-swayam-2026-2",
     "bihar-bssc-stenographer-recruitment-2025-chk",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "ibps-rrb-15th-august26",
     "rssb-cet-12th-level-2026",
     "upsssc-teacher-03-exam-2026",
-    "ssc-mts-2024-new",
-    "rpsc-physical-edu-teacher-08-2022"
+    "ssc-mts-2024-new"
   ],
   "results": [
     "cci-various-post-2026",
