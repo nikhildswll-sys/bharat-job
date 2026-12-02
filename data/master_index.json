@@ -12356,141 +12356,6 @@
     "qualification": "Bachelor Degree / Relevant Educational Qualification in Related Stream."
   },
   {
-    "id": "uksssc-group-c-scaler-2026",
-    "slug": "uksssc-group-c-scaler-2026",
-    "source_url": "https://sarkariresult.com.cm/uksssc-group-c-scaler-2026/",
-    "category_id": "10th_iti_jobs",
-    "title": "UKSSSC Group C Scaler Recruitment 2026",
-    "short_title": "UKSSSC Group C Scaler Recruitment 2026",
-    "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Uttarakhand Subordinate Service Selection Commission UKSSSC,has releaseda notificationon itsofficial websitefor the recruitment ofGroup C Scaler posts.This recruitment is for200 positions.TheUKSSSCapplication form has started on22 September 2026,and candidates can apply until22 October 2026.The minimum age required is18 years & the maximum age is 28 years as of 01 July 2026.Candidates must check the complete details for theUKSSSC Group C Scaler Recruitment 2026provided below.(Advt. No: 82/UKSSSC/2026)",
-    "total_vacancies": "200 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "22 September 2026",
-      "Online Apply Last Date": "22 October 2026",
-      "Last Date For Fee Payment": "22 October 2026",
-      "Correction Date": "26 – 27 October 2026",
-      "Exam Date": "19 November 2026",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General/ OBC": "₹ 300/",
-      "SC/ ST/ EWS": "₹ 150/"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "28 Years",
-      "Age Rule": "UKSSSC provides age relaxation for the Group C Scaler positions as per their regulations."
-    },
-    "vacancies": [
-      [
-        "Post Name",
-        "No. Of Post"
-      ],
-      [
-        "UKSSSC Group C Scaler",
-        "200 Posts"
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Passed Intermediate (10+2) with Science or Agriculture from recognized Board."
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "official_website": [
-        {
-          "label": "official website of UKSSSC",
-          "url": "https://sssc.uk.gov.in/"
-        },
-        {
-          "label": "UKSSSC Official Website",
-          "url": "https://sssc.uk.gov.in/"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Download Official Notification",
-          "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/09/202609151072597881.pdf",
-          "is_pdf": true
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Uttarakhand Subordinate Service Selection Commission UKSSSC",
-        "text": "Click Here",
-        "url": "https://sssc.uk.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "22 October 2026.",
-        "text": "Click Here",
-        "url": "https://sssc.uk.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/09/202609151072597881.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://sssc.uk.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "@YouTube",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/@SarkariExam07",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Closed",
-    "vacancy_details": [
-      {
-        "post_name": "UKSSSC Group C Scaler Recruitment 2026",
-        "total": "200 Posts",
-        "eligibility": "Passed Intermediate (10+2) with Science or Agriculture from recognized Board."
-      }
-    ],
-    "is_expired": true,
-    "deadline": "2026-10-22",
-    "deadline_display": "22 October 2026",
-    "org": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
-    "vac": "200 Posts",
-    "qualification": "Passed Intermediate (10+2) with Science or Agriculture from recognized Board."
-  },
-  {
     "id": "upsssc-junior-engineer-je-agriculture-2026",
     "slug": "upsssc-junior-engineer-je-agriculture-2026",
     "source_url": "https://sarkariresult.com.cm/upsssc-junior-engineer-je-agriculture-2026/",
@@ -13666,6 +13531,206 @@
         "label": "RCF Official Website",
         "text": "Click Here",
         "url": "http://www.rcf.indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
+    "id": "odisha-anganwadi-bharti-2026",
+    "slug": "odisha-anganwadi-bharti-2026",
+    "source_url": "https://sarkariresult.com.cm/odisha-anganwadi-bharti-2026/",
+    "category_id": "10th_iti_jobs",
+    "title": "Odisha Anganwadi Bharti Recruitment 2026",
+    "short_title": "Odisha Anganwadi Bharti Online Form 2026",
+    "organization": "Odisha Anganwadi Bharti",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Women and Child Development Department (WCD Odisha)has releaseda notificationfor the recruitment ofAnganwadi Worker and Helper Bhartion the official website. ThisOdisha Anganwadirecruitment is for100+ positions. Odisha AnganwadiApplication Form has started onJanuary 2025& the candidates can apply till the2026 (District Wise). TheMinimum age required is 18 Years & The Maximum Age Is 35 Years as on 01 July 2026.Candidates Can Also Check All Details forOdisha Anganwadi Bharti Recruitment 2026which has given below.",
+    "total_vacancies": "100+ Posts",
+    "important_dates": {
+      "Notification Date": "January 2025",
+      "Application Start": "January 2025",
+      "Last Date for Apply": "District Wise",
+      "Form Complete Last Date": "District Wise"
+    },
+    "application_fee": {},
+    "age_limit": {
+      "For Minimum Age": "18 years",
+      "For Maximum Age": "35 years",
+      "Age Rule": "Age relaxation will be provided as per the rules of Odisha Anganwadi."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Odisha Anganwadi Bharti Recruitment 2026",
+        "total": "100+ Posts",
+        "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://engagement-awc.odisha.gov.in/wcdUserlogin",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Advt No. 1010 (Worker)",
+          "text": "Click Here",
+          "url": "https://engagement-awc.odisha.gov.in/download-aww-event-document?awwEventHistoryId=170865",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "Official Website",
+          "text": "Click Here",
+          "url": "https://engagement-awc.odisha.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Women and Child Development Department (WCD Odisha)",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Advt No. 1010 (Worker)",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/download-aww-event-document?awwEventHistoryId=170865",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Bhadrak (Worker)",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/download-aww-event-document?awwEventHistoryId=170501",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Mahuldiha (Worker)",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/159987-6a928019bcd7d81352424.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Pokharatola ((Helper)",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/159987-6a928019bcd7d81352424.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Badhaipada (Helper)",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/09/159987-6a928019bcd7d81352424.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Kandhamal (Worker)",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/download-aww-event-document?awwEventHistoryId=170545",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Jagatsinghpur (Worker)",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/download-aww-event-document?awwEventHistoryId=170546",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Jagatsinghpur (Helper)",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/download-aww-event-document?awwEventHistoryId=170563",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Cuttack (Helper)",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/download-aww-event-document?awwEventHistoryId=170408",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Gajapati (Worker)",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/download-aww-event-document?awwEventHistoryId=170118",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Dhenkanal (Helper)",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/download-aww-event-document?awwEventHistoryId=170122",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Puri (Helper)",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/download-aww-event-document?awwEventHistoryId=170122",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Khalipathar (Worker)",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/download-aww-event-document?awwEventHistoryId=169959",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Doromunda (Worker)",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/download-aww-event-document?awwEventHistoryId=169959",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/wcdUserlogin",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Official Website",
+        "text": "Click Here",
+        "url": "https://engagement-awc.odisha.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -18542,6 +18607,141 @@
       }
     ],
     "status": "Syllabus Available"
+  },
+  {
+    "id": "uksssc-group-c-scaler-2026",
+    "slug": "uksssc-group-c-scaler-2026",
+    "source_url": "https://sarkariresult.com.cm/uksssc-group-c-scaler-2026/",
+    "category_id": "10th_iti_jobs",
+    "title": "UKSSSC Group C Scaler Recruitment 2026",
+    "short_title": "UKSSSC Group C Scaler Recruitment 2026",
+    "organization": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "Uttarakhand Subordinate Service Selection Commission UKSSSC,has releaseda notificationon itsofficial websitefor the recruitment ofGroup C Scaler posts.This recruitment is for200 positions.TheUKSSSCapplication form has started on22 September 2026,and candidates can apply until22 October 2026.The minimum age required is18 years & the maximum age is 28 years as of 01 July 2026.Candidates must check the complete details for theUKSSSC Group C Scaler Recruitment 2026provided below.(Advt. No: 82/UKSSSC/2026)",
+    "total_vacancies": "200 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "22 September 2026",
+      "Online Apply Last Date": "22 October 2026",
+      "Last Date For Fee Payment": "22 October 2026",
+      "Correction Date": "26 – 27 October 2026",
+      "Exam Date": "19 November 2026",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General/ OBC": "₹ 300/",
+      "SC/ ST/ EWS": "₹ 150/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "28 Years",
+      "Age Rule": "UKSSSC provides age relaxation for the Group C Scaler positions as per their regulations."
+    },
+    "vacancies": [
+      [
+        "Post Name",
+        "No. Of Post"
+      ],
+      [
+        "UKSSSC Group C Scaler",
+        "200 Posts"
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Passed Intermediate (10+2) with Science or Agriculture from recognized Board."
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "official_website": [
+        {
+          "label": "official website of UKSSSC",
+          "url": "https://sssc.uk.gov.in/"
+        },
+        {
+          "label": "UKSSSC Official Website",
+          "url": "https://sssc.uk.gov.in/"
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Download Official Notification",
+          "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/09/202609151072597881.pdf",
+          "is_pdf": true
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Uttarakhand Subordinate Service Selection Commission UKSSSC",
+        "text": "Click Here",
+        "url": "https://sssc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "22 October 2026.",
+        "text": "Click Here",
+        "url": "https://sssc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/09/202609151072597881.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://sssc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "@YouTube",
+        "text": "Click Here",
+        "url": "https://www.youtube.com/@SarkariExam07",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Closed",
+    "vacancy_details": [
+      {
+        "post_name": "UKSSSC Group C Scaler Recruitment 2026",
+        "total": "200 Posts",
+        "eligibility": "Passed Intermediate (10+2) with Science or Agriculture from recognized Board."
+      }
+    ],
+    "is_expired": true,
+    "deadline": "2026-10-22",
+    "deadline_display": "22 October 2026",
+    "org": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+    "vac": "200 Posts",
+    "qualification": "Passed Intermediate (10+2) with Science or Agriculture from recognized Board."
   },
   {
     "id": "drdo-ceptam-11-2026",
