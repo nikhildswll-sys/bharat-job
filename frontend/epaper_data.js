@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8792382235696202997",
+      "id": "art-top-9095639767464346919",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Nagaland Centre In-Charge Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIT Nagaland Centre In-Charge Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3141805605545005372",
+      "id": "art-top-5986555817646773628",
       "category": "Jobs & Recruitment Desk",
       "title": "WCCB Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-570022891580381689",
+      "id": "art-top-1802331507655527229",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Hall Supervisor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7203083746702023880",
+      "id": "art-top-1147165073947904562",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Chief Technology Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-862410121439763988",
+      "id": "art-top-7786233417819881980",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Karur Village Panchayat Secretary Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-319394858676669076",
+      "id": "art-top-3662801785187436209",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Network Technician Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1873108376273364834",
+      "id": "art-top-4421513722469719425",
       "category": "Jobs & Recruitment Desk",
       "title": "ECHS Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5922817887132658339",
+      "id": "art-edt-1067555159831710821",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-4970455694527431975",
+      "id": "art-edt-7396171275848169904",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 Admit Card Link, Steps to Download",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET December 2026 Admit Card Link, Steps to Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: ummid.com",
-        "Published: 42 minutes ago"
+        "Published: 51 minutes ago"
       ]
     },
     {
-      "id": "art-edt-13937052290103584",
+      "id": "art-edt-7402041942066806888",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2851734278270223777",
+      "id": "art-edt-4524626008337126196",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2725853959924462367",
+      "id": "art-edt-8314671805534610495",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 56 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-4375153717410000939",
+      "id": "art-edt-8020141247200196223",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-529689683961967438",
+      "id": "art-eco-5132959802585714676",
       "category": "Economy & Industry Hiring",
       "title": "India to add 1 million jobs, 800 global capability centres by 2030: Report",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4258437612331713733",
+      "id": "art-eco-8869150721403317752",
       "category": "Economy & Industry Hiring",
       "title": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5049022838431249496",
+      "id": "art-eco-4904782021465933788",
       "category": "Economy & Industry Hiring",
       "title": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3372155081411166507",
+      "id": "art-eco-9187011186729091832",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-358279929693847322",
+      "id": "art-eco-1332755289235260609",
       "category": "Economy & Industry Hiring",
       "title": "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5944951518358151384",
+      "id": "art-eco-1062897367791093857",
       "category": "Economy & Industry Hiring",
       "title": "Bank strike on Dec 3: Services across India may be hit as employees protest IDBI Bank sale",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6707000018777696310",
-      "category": "Governance & Schemes Desk",
-      "title": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4050856765560087043",
+      "id": "art-gov-1663976459507178880",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -505,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3858006085884362509",
-      "category": "Governance & Schemes Desk",
-      "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6681045366792661641",
+      "id": "art-gov-1727253750819581884",
       "category": "Governance & Schemes Desk",
       "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
       "tag": "CONFIRMED",
@@ -529,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7035409608009411405",
+      "id": "art-gov-3463774042777394996",
+      "category": "Governance & Schemes Desk",
+      "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5893655378884405493",
       "category": "Governance & Schemes Desk",
       "title": "VMMC & Safdarjung Hospital Recruitment 2026: Walk-in for 9 Vacancies",
       "tag": "CONFIRMED",
@@ -537,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "VMMC & Safdarjung Hospital Recruitment 2026: Walk-in for 9 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 9 hours ago"
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-3916680531253537325",
+      "id": "art-gov-1430583295979333612",
       "category": "Governance & Schemes Desk",
       "title": "SAIL Director in-charge Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9024945292731265030",
+      "category": "Governance & Schemes Desk",
+      "title": "AIISH Recruitment 2026 – Apply Offline for 2 Stores and Purchase Officer, Assistant Registrar Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIISH Recruitment 2026 – Apply Offline for 2 Stores and Purchase Officer, Assistant Registrar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
       ]
     }
   ]
