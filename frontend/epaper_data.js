@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7218547803893532239",
+      "id": "art-top-6463214924957376217",
       "category": "Jobs & Recruitment Desk",
       "title": "DIC Database Admin Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DIC Database Admin Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-451156197557544188",
+      "id": "art-top-1370811642805276668",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Collectorate Munger PDS Dealer (Public Distribution System Shop Licence) Recruitment 2026: 41 Posts, Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Collectorate Munger PDS Dealer (Public Distribution System Shop Licence) Recruitment 2026: 41 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7476195272120070593",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Jadavpur University Project Associate-I Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Jadavpur University Project Associate-I Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3183329785472671546",
       "category": "Jobs & Recruitment Desk",
       "title": "MPDNLU Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPDNLU Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3480672145813839774",
+      "id": "art-top-196711274259301522",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IMU Design Engineer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IMU Design Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3675951899332353270",
       "category": "Jobs & Recruitment Desk",
       "title": "DCBH Recruitment 2026: Walk-in for 10 Vacancies",
       "tag": "CONFIRMED",
@@ -285,20 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4716785182308473034",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IMU Design Engineer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IMU Design Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 22 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6926211027609873056",
+      "id": "art-top-3012134277293671728",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Nagaland Centre In-Charge Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3130954515906006332",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NEHU JRF Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NEHU JRF Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7318270875537009148",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Tirunelveli District Child Protection Unit Support Person Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Tirunelveli District Child Protection Unit Support Person Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-4355198340743926214",
+      "id": "art-edt-5911651029604643738",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7553099081344894729",
+      "id": "art-edt-1834754007431318131",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 Admit Card Link, Steps to Download",
       "tag": "REPORTED",
@@ -361,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6335794812343034534",
+      "id": "art-edt-4858516942510399262",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 12 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-9113541285554960346",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in",
       "tag": "REPORTED",
@@ -373,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1205234870634554086",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 2 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-7980998624841470269",
+      "id": "art-edt-6612951612886466018",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6283684678975999423",
+      "id": "art-edt-7366964468701933045",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2996780842563517307",
+      "id": "art-eco-558074844451887055",
       "category": "Economy & Industry Hiring",
       "title": "India to add 1 million jobs, 800 global capability centres by 2030: Report",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6875397350141553996",
+      "id": "art-eco-5526429210395291177",
       "category": "Economy & Industry Hiring",
       "title": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5372276384835676721",
+      "id": "art-eco-6034291214803295596",
       "category": "Economy & Industry Hiring",
       "title": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-7409306386097937467",
+      "id": "art-eco-7741254940760852378",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6785914444113464815",
+      "id": "art-eco-4905165946306180671",
       "category": "Economy & Industry Hiring",
       "title": "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push",
       "tag": "REPORTED",
@@ -469,43 +469,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7246401796587354541",
+      "id": "art-eco-4374762188057088200",
       "category": "Economy & Industry Hiring",
-      "title": "Tech hiring increase 29% in India; IT services jobs up by 88%",
+      "title": "IBM ends US visa sponsorship for consultants, offers India roles",
       "tag": "REPORTED",
-      "sources": "Inshorts",
-      "body": "Tech hiring increase 29% in India; IT services jobs up by 88%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "TechGig",
+      "body": "IBM ends US visa sponsorship for consultants, offers India roles. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Inshorts",
+        "Source: TechGig",
         "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-7436927002578263073",
+      "id": "art-gov-4372863158043413468",
       "category": "Governance & Schemes Desk",
-      "title": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts",
+      "title": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
+        "Source: PW",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5561665855860823572",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7664158630724697571",
+      "id": "art-gov-7200929850472763304",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7906692730261515065",
+      "id": "art-gov-8146588631814474513",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -529,19 +517,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3479234068132897159",
+      "id": "art-gov-1809504576080710649",
       "category": "Governance & Schemes Desk",
-      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
+      "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Education Times",
+      "body": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 5 hours ago"
+        "Source: Education Times",
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-9201715013916468416",
+      "id": "art-gov-7508061089268292296",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6814417609803458809",
       "category": "Governance & Schemes Desk",
       "title": "RCFL Recruitment 2026: 81 Technician, Equipment Attendant and Junior Fireman Vacancies – Apply Online",
       "tag": "CONFIRMED",
