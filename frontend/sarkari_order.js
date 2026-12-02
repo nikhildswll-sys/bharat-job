@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-constable-tradesman-2025"
   ],
   "results": [
+    "cci-various-post-2026",
     "ibps-clerk-16th-2026",
     "upsssc-health-worker-2026",
     "sav-bihar-class-6-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-first-2024",
     "ssc-chsl-2026",
     "railway-rrb-group-d-level-1-recruitment-2026-online",
-    "up-police-constable",
-    "drdo-ceptam-11"
+    "up-police-constable"
   ],
   "answer_keys": [
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
