@@ -1,5 +1,5 @@
 {
-  "timestamp": "02 Dec 2026 | 07:11 AM IST",
+  "timestamp": "02 Dec 2026 | 07:21 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -56,18 +56,18 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 100.42,
-      "change": "-0.03",
-      "percent": "-0.03%",
+      "rate": 100.41,
+      "change": "-0.04",
+      "percent": "-0.04%",
       "is_up": false
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 120.34,
-      "change": "-0.04",
-      "percent": "-0.04%",
+      "rate": 120.32,
+      "change": "-0.06",
+      "percent": "-0.05%",
       "is_up": false
     },
     {
@@ -83,18 +83,18 @@
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 64.81,
-      "change": "+0.01",
-      "percent": "+0.01%",
-      "is_up": true
+      "rate": 64.8,
+      "change": "-0.01",
+      "percent": "-0.01%",
+      "is_up": false
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 61.21,
-      "change": "-0.05",
-      "percent": "-0.08%",
+      "rate": 61.23,
+      "change": "-0.03",
+      "percent": "-0.05%",
       "is_up": false
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹122,620",
-      "raw_price": 122620.0,
-      "percent": "-0.32%",
+      "price": "₹122,660",
+      "raw_price": 122660.0,
+      "percent": "-0.51%",
       "is_up": false
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹112,320",
-      "raw_price": 112320.0,
-      "percent": "-0.32%",
+      "price": "₹112,360",
+      "raw_price": 112360.0,
+      "percent": "-0.51%",
       "is_up": false
     },
     {
@@ -147,7 +147,7 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-0.82%",
+      "percent": "-1.23%",
       "is_up": false
     },
     {
