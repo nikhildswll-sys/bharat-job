@@ -26,6 +26,7 @@ window.SARKARI_SLUG_ORDER = {
     "coconut-development-various-post-2026"
   ],
   "admit_cards": [
+    "hssc-group-d-05-2026",
     "supreme-court-spa-2026",
     "supreme-court-sci-court-master-2026",
     "uksssc-group-c-scaler-2026",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "school-lecturer-special-june26",
     "allahabad-high-court-ro-aro-ca-2026",
     "ibps-rrb-15th-august26",
-    "rssb-cet-12th-level-2026",
-    "upsssc-teacher-03-exam-2026"
+    "rssb-cet-12th-level-2026"
   ],
   "results": [
     "cci-various-post-2026",

@@ -1332,8 +1332,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Sub Inspector, Platoon Commander & Fire Officer – 200 Posts",
         "qualification": "200 Posts",
         "last_date": "12TH, Graduate",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
-        "apply_url": "https://sssc.uk.gov.in/",
+        "notification_url": "https://sssc.uk.gov.in",
+        "apply_url": "https://sssc.uk.gov.in",
         "status": "Application Open"
     },
     {
