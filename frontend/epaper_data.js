@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8365406422123564502",
+      "id": "art-top-3409464996741135217",
       "category": "Jobs & Recruitment Desk",
       "title": "Mayiladuthurai District Administration Case Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5271732070851119738",
+      "id": "art-top-4209141565014163487",
       "category": "Jobs & Recruitment Desk",
       "title": "CSL Recruitment 2026: 15 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4867409030193809988",
+      "id": "art-top-9003384391978275266",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NHSRCL Recruitment 2026: 4 Senior Manager & Assistant Manager Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHSRCL Recruitment 2026: 4 Senior Manager & Assistant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-482242163687443126",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DSHM Recruitment 2026 Notification Out – Apply Online for 800 Medical Officer, MPHW and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DSHM Recruitment 2026 Notification Out – Apply Online for 800 Medical Officer, MPHW and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 52 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2761217865303386069",
       "category": "Jobs & Recruitment Desk",
       "title": "TISS Social Workers Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5852807052697199540",
+      "id": "art-top-1827333344139799825",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Thoothukudi Village Panchayat Secretary Recruitment 2026 – Apply Online for 40 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8388787929910297085",
+      "id": "art-top-7208053742003338387",
       "category": "Jobs & Recruitment Desk",
       "title": "Saraswati Law College Recruitment 2026: 18 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8420688812740564256",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DSHM Recruitment 2026 Notification Out – Apply Online for 800 Medical Officer, MPHW and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DSHM Recruitment 2026 Notification Out – Apply Online for 800 Medical Officer, MPHW and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 42 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7096427374701042454",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Sakhi One Stop Centre, Sakti Recruitment 2026 – Walkin for 4 Case Worker, Para Medical Personnel and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Sakhi One Stop Centre, Sakti Recruitment 2026 – Walkin for 4 Case Worker, Para Medical Personnel and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7296404595108619264",
+      "id": "art-edt-7808867854289695005",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2431416467604015333",
+      "id": "art-edt-57317214642021374",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 13 minutes ago"
+        "Published: 23 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4695194696502706785",
+      "id": "art-edt-519330768000940237",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-4786467353609468740",
+      "id": "art-edt-5899245988256736994",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 21 minutes ago"
+        "Published: 31 minutes ago"
       ]
     },
     {
-      "id": "art-edt-9168356427492749255",
+      "id": "art-edt-6146039084190160317",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA SWAYAM July 2026 Semester Admit Card Released, Download PDF at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-553010135055769337",
+      "id": "art-edt-4050923023296067718",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable admit card 2026 expected soon, check exam date, pattern and download steps",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1677593489417467064",
+      "id": "art-eco-8883486655267354174",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4538691705898385563",
+      "id": "art-eco-2619651544358370297",
       "category": "Economy & Industry Hiring",
       "title": "Amazon cuts jobs across Kindle, books and HR teams amid fresh layoffs",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6966045715061101593",
+      "id": "art-eco-5091404264852888590",
       "category": "Economy & Industry Hiring",
       "title": "Amazon layoffs continue, fresh job cuts hit multiple company units: ‘We've made the difficult …’",
       "tag": "REPORTED",
@@ -445,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-70157752555018641",
+      "id": "art-eco-3592218677022457046",
+      "category": "Economy & Industry Hiring",
+      "title": "The BMW Name Sets Expectations; Employee Experience Must Deliver: BMW TechWorks India CHRO",
+      "tag": "REPORTED",
+      "sources": "BW People",
+      "body": "The BMW Name Sets Expectations; Employee Experience Must Deliver: BMW TechWorks India CHRO. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW People",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-8229217115878346821",
       "category": "Economy & Industry Hiring",
       "title": "8th Pay Commission: Government Employees May Get Rs 6 Lakh Extra In 17 Months, Here's The Calculation",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3039723762892299168",
+      "id": "art-eco-8353529995549802028",
       "category": "Economy & Industry Hiring",
       "title": "How McDonald’s India is building future leaders from frontline employees: Sandhydeep Purri - People Matters",
       "tag": "REPORTED",
@@ -469,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2911433560463470606",
-      "category": "Economy & Industry Hiring",
-      "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5430475511397097209",
-      "category": "Governance & Schemes Desk",
-      "title": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4382523644282380489",
+      "id": "art-gov-2107828753401601955",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -505,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3779172735003922007",
+      "id": "art-gov-1199681255310280101",
+      "category": "Governance & Schemes Desk",
+      "title": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5685120615655719399",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1276030316060440489",
+      "id": "art-gov-5360513659161147880",
       "category": "Governance & Schemes Desk",
       "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3505896307369958450",
+      "id": "art-gov-8332235168546669709",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1192008704044191579",
+      "id": "art-gov-1648769969211729302",
       "category": "Governance & Schemes Desk",
       "title": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4",
       "tag": "CONFIRMED",

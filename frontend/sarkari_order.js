@@ -79,6 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "drdo-ceptam-11"
   ],
   "answer_keys": [
+    "ukpsc-upper-pcs",
     "upsssc-cane-supervisor",
     "upsssc-moharir",
     "skau-non-teaching",
@@ -92,8 +93,7 @@ window.SARKARI_SLUG_ORDER = {
     "allahabad-hc-private-secretary-gr-i",
     "upsssc-lower-pcs",
     "rrb-alp",
-    "isro-icrb-scientist-engineer",
-    "mp-police-si-subedar"
+    "isro-icrb-scientist-engineer"
   ],
   "syllabus": [
     "rrb-isolated-categories",
