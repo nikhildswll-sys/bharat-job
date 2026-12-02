@@ -159,8 +159,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Assistant Professor – 54 Posts",
         "qualification": "54 Posts",
         "last_date": "MBBS, M.Phil/Ph.D, MS/MD, DNB, DM, M.Sc, M.Ed",
-        "notification_url": "https://ucms-bucket-mumbai.s3.ap-south-1.amazonaws.com/recruitment/2/194/ygxSqt4XPZGibHIsmMW2lms0q6fNmdXdJ0J9gjqd.pdf",
-        "apply_url": "https://www.ucms.ac.in/",
+        "notification_url": "https://dsssb.delhi.gov.in",
+        "apply_url": "https://dsssb.delhi.gov.in",
         "status": "Application Open"
     },
     {
