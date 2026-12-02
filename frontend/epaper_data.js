@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2718258593206693393",
+      "id": "art-top-8815325944901090059",
       "category": "Jobs & Recruitment Desk",
       "title": "Saraswati Law College Recruitment 2026: 18 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2136385803794193616",
+      "id": "art-top-203363701691551958",
       "category": "Jobs & Recruitment Desk",
       "title": "NSC Recruitment 2026 – Apply Offline for 2 Deputy Director General, Assistant Director Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4852155175513955104",
+      "id": "art-top-7788535176202097360",
       "category": "Jobs & Recruitment Desk",
       "title": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
+        "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3853907011122672328",
+      "id": "art-top-741904205080621551",
       "category": "Jobs & Recruitment Desk",
       "title": "EdCIL Senior Consultant (IT) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7743491119356105366",
+      "id": "art-top-6024586031711015706",
       "category": "Jobs & Recruitment Desk",
       "title": "EdCIL Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8888283254664383324",
+      "id": "art-top-3391444907483381350",
       "category": "Jobs & Recruitment Desk",
       "title": "DSHM Recruitment 2026: 800 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2609960360660145765",
+      "id": "art-top-3491952179825400971",
       "category": "Jobs & Recruitment Desk",
       "title": "SAIL Director in-charge Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8940380365677728703",
+      "id": "art-edt-6945120625284036793",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA releases SWAYAM July 2026 admit card at exams.nta.nic.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NTA releases SWAYAM July 2026 admit card at exams.nta.nic.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 35 minutes ago"
+        "Published: 45 minutes ago"
       ]
     },
     {
-      "id": "art-edt-9088364339008851139",
+      "id": "art-edt-986943845120742788",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 59 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3484688603361302176",
+      "id": "art-edt-5375360331789423782",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2214181447770520687",
+      "id": "art-edt-5462343546870593706",
       "category": "Admit Cards & Exam Desk",
       "title": "ICMAI Admit Card 2026 OUT: Download CMA Foundation, Inter & Final Hall Ticket at icmai.in; Direct link here",
       "tag": "REPORTED",
@@ -385,19 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4495778248550411035",
+      "id": "art-edt-5586809022601271099",
       "category": "Admit Cards & Exam Desk",
-      "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
+      "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
       "tag": "REPORTED",
       "sources": "NDTV",
-      "body": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 23 hours ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-2456015367844796363",
+      "id": "art-edt-4019126484309739501",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -405,11 +405,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 18 hours ago"
+        "Published: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-4433891458015170398",
+      "id": "art-eco-689845350171363077",
+      "category": "Economy & Industry Hiring",
+      "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8922013551200287488",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8337342842249764204",
+      "id": "art-eco-8678503207054798093",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -433,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5773368697890344320",
+      "id": "art-eco-5973603489319121631",
       "category": "Economy & Industry Hiring",
-      "title": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs",
+      "title": "Mahakumbh 2025 in Prayagraj boosts jobs and business growth for locals - India Today",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Mahakumbh 2025 in Prayagraj boosts jobs and business growth for locals - India Today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 16 hours ago"
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-6864802627756552566",
+      "id": "art-eco-275664563023822410",
       "category": "Economy & Industry Hiring",
       "title": "Tired of 'Voluntary Retirement' Spin, India's IT Union Wants Hard Rules on AI Layoffs",
       "tag": "REPORTED",
@@ -453,23 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Tired of 'Voluntary Retirement' Spin, India's IT Union Wants Hard Rules on AI Layoffs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Analytics India Magazine",
-        "Timeline: 15 hours ago"
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-476610270573650006",
-      "category": "Economy & Industry Hiring",
-      "title": "24 Million Jobs At Risk: JP Morgan Warns Of Major AI Shift. Why Freshers Could Feel The Heat",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "24 Million Jobs At Risk: JP Morgan Warns Of Major AI Shift. Why Freshers Could Feel The Heat. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-9055128279632052784",
+      "id": "art-eco-6000481098831111906",
       "category": "Economy & Industry Hiring",
       "title": "It Took Her Years to Land a Government Job in India. Then It Got Canceled.",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-382110057701501695",
+      "id": "art-gov-7101520197763821380",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1376784123428386198",
+      "id": "art-gov-1194593298843471848",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2952210858803571959",
+      "id": "art-gov-8721103523408224219",
       "category": "Governance & Schemes Desk",
       "title": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1987968665923316563",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7937229161499782199",
+      "id": "art-gov-5640380259824559747",
       "category": "Governance & Schemes Desk",
       "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
       "tag": "CONFIRMED",
@@ -541,15 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2179104778599365658",
+      "id": "art-gov-2310286699130788282",
       "category": "Governance & Schemes Desk",
-      "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
+      "title": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7286522838608879342",
+      "category": "Governance & Schemes Desk",
+      "title": "RBI Grade A Notification 2026 OUT for General Officer Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "RBI Grade A Notification 2026 OUT for General Officer Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Update: 17 hours ago"
       ]
     }
   ]
