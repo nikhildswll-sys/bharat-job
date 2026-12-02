@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Petronet LNG Executive and Non-Executive Recruitment 2026 - Apply Online for MTS, Manager and More Posts",
+    "title": "Department of Biotechnology Director Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 02 December 2026",
-    "content": "Petronet LNG Executive and Non-Executive Recruitment 2026 - Apply Online for MTS, Manager and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "Department of Biotechnology Director Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,33 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3643545820021830750",
-      "category": "Jobs & Recruitment Desk",
-      "title": "College of Engineering Chengannur Data Entry Operator Trainee Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "College of Engineering Chengannur Data Entry Operator Trainee Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4276367428568319123",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Oil India Recruitment 2026 – Walkin for 13 Paramedical Hospital Technician, Nurse and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Oil India Recruitment 2026 – Walkin for 13 Paramedical Hospital Technician, Nurse and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 13 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8013855524229766566",
+      "id": "art-top-6898384831180688821",
       "category": "Jobs & Recruitment Desk",
       "title": "Saraswati Law College Recruitment 2026: 18 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -280,64 +254,90 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Saraswati Law College Recruitment 2026: 18 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1612673707584738512",
+      "id": "art-top-6978410530773074170",
       "category": "Jobs & Recruitment Desk",
-      "title": "NSC Recruitment 2026 – Apply Offline for 2 Deputy Director General, Assistant Director Posts",
+      "title": "TNRD Madurai Village Panchayat Secretary Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NSC Recruitment 2026 – Apply Offline for 2 Deputy Director General, Assistant Director Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "TNRD Madurai Village Panchayat Secretary Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
+        "Reported: 8 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2468351309976571269",
+      "id": "art-top-2413417749342571633",
       "category": "Jobs & Recruitment Desk",
-      "title": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline",
+      "title": "TNRD Sivaganga Village Panchayat Secretary Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "TNRD Sivaganga Village Panchayat Secretary Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Reported: 6 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8713992363229268109",
+      "id": "art-top-7531454447023547533",
       "category": "Jobs & Recruitment Desk",
-      "title": "DSHM Recruitment 2026: 800 Vacancies, Apply Online",
+      "title": "TNRD Nagapattinam Village Panchayat Secretary Recruitment 2026 – Apply Online for 29 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "DSHM Recruitment 2026: 800 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "TNRD Nagapattinam Village Panchayat Secretary Recruitment 2026 – Apply Online for 29 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
+        "Reported: 3 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4394137714049243663",
+      "id": "art-top-135912043666119976",
       "category": "Jobs & Recruitment Desk",
-      "title": "EdCIL Consultant Recruitment 2026 – Apply Online",
+      "title": "Petronet LNG Executive and Non-Executive Recruitment 2026 - Apply Online for MTS, Manager and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "EdCIL Consultant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Petronet LNG Executive and Non-Executive Recruitment 2026 - Apply Online for MTS, Manager and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
+        "Reported: 37 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7016203091710755539",
+      "id": "art-top-648762834782910790",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Tata Memorial Hospital Scientific Officer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Tata Memorial Hospital Scientific Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6750055190536807040",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PMMMH Senior Resident Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PMMMH Senior Resident Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-177528260072237647",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA releases SWAYAM July 2026 admit card at exams.nta.nic.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5564330064704255148",
+      "id": "art-edt-118126621100181415",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4213275735389018743",
+      "id": "art-edt-8625886108684132069",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 54 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-7714341158649364980",
+      "id": "art-edt-7926768790329643603",
       "category": "Admit Cards & Exam Desk",
       "title": "HSSC Exam Date 2027 Out: Download Details Schedule For Mechanic, Draftsman & Others, Check Admit Card And Other Updates",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HSSC Exam Date 2027 Out: Download Details Schedule For Mechanic, Draftsman & Others, Check Admit Card And Other Updates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 13 minutes ago"
+        "Published: 23 minutes ago"
       ]
     },
     {
-      "id": "art-edt-504247626661512206",
+      "id": "art-edt-3909052426790579262",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh Super TET Admit Card 2026 Out: Check Exam Shift, Timings",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5760046334649382841",
+      "id": "art-edt-7788370965293460204",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-578956860546095393",
+      "id": "art-eco-4335803129166774128",
       "category": "Economy & Industry Hiring",
       "title": "Amazon layoffs continue, fresh job cuts hit multiple company units: ‘We've made the difficult …’",
       "tag": "REPORTED",
@@ -421,19 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3700225679497706728",
+      "id": "art-eco-2945918553358217361",
       "category": "Economy & Industry Hiring",
-      "title": "How McDonald’s India is building future leaders from frontline employees: Sandhydeep Purri - People Matters",
+      "title": "AI to cybersecurity: Skills that commanded the highest salary premiums in India in 2026 - People Matters",
       "tag": "REPORTED",
       "sources": "People Matters - HR News",
-      "body": "How McDonald’s India is building future leaders from frontline employees: Sandhydeep Purri - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "AI to cybersecurity: Skills that commanded the highest salary premiums in India in 2026 - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
         "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-3968281763564403400",
+      "id": "art-eco-4605405367821772503",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7436174159912050380",
+      "id": "art-eco-2826386318292316356",
       "category": "Economy & Industry Hiring",
       "title": "He has a degree but delivers food at 11 pm: Why graduates are turning to gig jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8354175423948070486",
+      "id": "art-eco-5571636804698162517",
       "category": "Economy & Industry Hiring",
       "title": "24 Million Jobs At Risk: JP Morgan Warns Of Major AI Shift. Why Freshers Could Feel The Heat",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2920037546861828825",
+      "id": "art-eco-7573605523683360862",
       "category": "Economy & Industry Hiring",
       "title": "Tired of 'Voluntary Retirement' Spin, India's IT Union Wants Hard Rules on AI Layoffs",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7067547960470376191",
+      "id": "art-gov-5031466449340871748",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1015720065532012516",
+      "id": "art-gov-6509350529257326271",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 11 hours ago"
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-410835472365381538",
+      "id": "art-gov-7131994533900152848",
       "category": "Governance & Schemes Desk",
       "title": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-997225104152105774",
+      "id": "art-gov-5781256255327887458",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1591161466883505326",
+      "id": "art-gov-1072458546722698608",
       "category": "Governance & Schemes Desk",
       "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3449383788517033881",
+      "id": "art-gov-984025479947957301",
       "category": "Governance & Schemes Desk",
       "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
       "tag": "CONFIRMED",
