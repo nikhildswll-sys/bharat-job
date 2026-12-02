@@ -1,7 +1,33 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "02 December 2026, 04:31 IST",
+  "updated_at": "02 December 2026, 04:41 IST",
   "total": 11,
   "syllabus": [
+    {
+      "title": "Railway RRB Isolated Categories Online Form 2026",
+      "category": "Official Exam Syllabus",
+      "url": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/",
+      "slug": "rrb-isolated-categories",
+      "pattern": "Tier 1 & Tier 2 / Scheme",
+      "subjects": [
+        "General Awareness",
+        "Reasoning",
+        "Quantitative Aptitude",
+        "Technical Subject"
+      ]
+    },
+    {
+      "title": "UPPSC Various Posts Online Form 2026",
+      "category": "Official Exam Syllabus",
+      "url": "https://sarkariresult.com.cm/uppsc-various-posts-2026/",
+      "slug": "uppsc-various-posts",
+      "pattern": "Tier 1 & Tier 2 / Scheme",
+      "subjects": [
+        "General Awareness",
+        "Reasoning",
+        "Quantitative Aptitude",
+        "Technical Subject"
+      ]
+    },
     {
       "title": "CTET Exam City Details 2026",
       "category": "Official Exam Syllabus",
@@ -33,32 +59,6 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/rrb-je-2026/",
       "slug": "rrb-je",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "Railway RRB Isolated Categories Online Form 2026",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/",
-      "slug": "rrb-isolated-categories",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "UPPSC Various Posts Online Form 2026",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/uppsc-various-posts-2026/",
-      "slug": "uppsc-various-posts",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",

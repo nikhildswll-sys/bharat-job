@@ -1,6 +1,10 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rrc-cr-apprentice-2026",
+    "rrb-isolated-categories-2026",
+    "uppsc-various-posts-2026",
+    "upsc-13-2026-various-posts-2026",
     "upsssc-inter-12th-level-2026",
     "rbi-officer-grade-a-2026",
     "up-polytechnic-jeecup",
@@ -11,7 +15,6 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-ageqd-2026",
     "sbi-sco-rajbhasha-adhikari-2026",
     "uksssc-draughtsman-other-post-2026",
-    "rrc-cr-apprentice-2026",
     "pspcl-lineman-apprentice-2026",
     "uksssc-police-constable-2026",
     "assam-rifles-technical-tradesman-2026",
@@ -20,9 +23,7 @@ window.SARKARI_SLUG_ORDER = {
     "ecil-graduates-diploma-apprentices-2026",
     "upsc-cds-i-2027",
     "coconut-development-various-post-2026",
-    "upsc-nda-na-i-2027",
-    "sidbi-bank-grade-a-b-2026",
-    "uppsc-civil-judge-pcs-j-2026"
+    "upsc-nda-na-i-2027"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-level-06-2026",
@@ -95,11 +96,11 @@ window.SARKARI_SLUG_ORDER = {
     "mp-police-si-subedar"
   ],
   "syllabus": [
+    "rrb-isolated-categories",
+    "uppsc-various-posts",
     "ctet-september",
     "asrb-icar-technical-assistant",
     "rrb-je",
-    "rrb-isolated-categories",
-    "uppsc-various-posts",
     "bpsc-school-teacher-tre-4-0",
     "bihar-stet",
     "aai-junior-executive-manager",
