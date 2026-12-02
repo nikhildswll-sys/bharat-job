@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Spices Board Recruitment 2026: 11 Vacancies, Apply Online",
+    "title": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 02 December 2026",
-    "content": "Spices Board Recruitment 2026: 11 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 02 December 2026",
+    "content": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5830047667720295105",
+      "id": "art-top-4886023343557864002",
       "category": "Jobs & Recruitment Desk",
-      "title": "DIC Database Admin Recruitment 2026 – Apply Online",
+      "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DIC Database Admin Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-497761686622546977",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DCBH Recruitment 2026: Walk-in for 10 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DCBH Recruitment 2026: Walk-in for 10 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7751466589695090775",
-      "category": "Jobs & Recruitment Desk",
-      "title": "WCCB Recruitment 2026: 2 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "WCCB Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8147099612133818926",
+      "id": "art-top-1033363831870315665",
       "category": "Jobs & Recruitment Desk",
-      "title": "NEHU JRF Recruitment 2026 – Apply Online",
+      "title": "Will RRB NTPC & SSC CHSL Exams Be Cancelled in 2026? Check The Reasons Behind This",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NEHU JRF Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Will RRB NTPC & SSC CHSL Exams Be Cancelled in 2026? Check The Reasons Behind This. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Source: Adda247",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-604433859639196904",
+      "id": "art-top-131772477991862398",
       "category": "Jobs & Recruitment Desk",
-      "title": "Tirunelveli District Child Protection Unit Support Person Recruitment 2026 – Apply Offline",
+      "title": "KSFES Recruitment 2026 Notification Out For 476 Firefighter & Fire Station Officer Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Tirunelveli District Child Protection Unit Support Person Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "KSFES Recruitment 2026 Notification Out For 476 Firefighter & Fire Station Officer Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3659208306458430395",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Kharagpur Hall Supervisor Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Kharagpur Hall Supervisor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-873447365915471726",
+      "id": "art-top-3069234523630098683",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Kharagpur Software Developer (IT & Web development) Recruitment 2026: 4 Posts, Apply Online",
+      "title": "DSHM Pharmacist Recruitment 2026 Notification Out, Apply Online for 800 Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Kharagpur Software Developer (IT & Web development) Recruitment 2026: 4 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "DSHM Pharmacist Recruitment 2026 Notification Out, Apply Online for 800 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Source: Adda247",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6023530659827919783",
+      "id": "art-top-3153029336194654593",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NDA 1 Notification 2027 Out, Check Apply Online Process and Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "NDA 1 Notification 2027 Out, Check Apply Online Process and Eligibility. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5955682607135832429",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RBI Calendar 2027 Out @rbi.org.in, For Grade a, Grade B and Other Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RBI Calendar 2027 Out @rbi.org.in, For Grade a, Grade B and Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 12 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3746527283225729683",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UKSSSC Graduate Level Recruitment 2026 Notification OUT For 293 Patwari, Lekhpal & More Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UKSSSC Graduate Level Recruitment 2026 Notification OUT For 293 Patwari, Lekhpal & More Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-5686537624541339609",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-653940084348712285",
+      "id": "art-edt-3947476721346594670",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 Admit Card Link, Steps to Download",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET December 2026 Admit Card Link, Steps to Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: ummid.com",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-8642360393438381285",
+      "id": "art-edt-3583356364792012060",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3548641643988545908",
+      "id": "art-edt-4037223984480229076",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8662223442459248483",
+      "id": "art-edt-3489479163684674819",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4117944123988468555",
+      "id": "art-edt-8774792900734141482",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6488235602809499923",
+      "id": "art-eco-6912422937978285885",
       "category": "Economy & Industry Hiring",
       "title": "India to add 1 million jobs, 800 global capability centres by 2030: Report",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6971580349847752758",
+      "id": "art-eco-6730848433984916225",
       "category": "Economy & Industry Hiring",
       "title": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1889635366266163459",
+      "id": "art-eco-3845009068743393833",
       "category": "Economy & Industry Hiring",
       "title": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3274802422961997955",
+      "id": "art-eco-2806736854188383249",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7404933259909569935",
+      "id": "art-eco-5258154958267367254",
       "category": "Economy & Industry Hiring",
       "title": "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push",
       "tag": "REPORTED",
@@ -469,31 +469,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7520289969063286265",
+      "id": "art-eco-5863028763978087685",
       "category": "Economy & Industry Hiring",
-      "title": "Tech hiring increase 29% in India; IT services jobs up by 88%",
+      "title": "IBM ends US visa sponsorship for consultants, offers India roles",
       "tag": "REPORTED",
-      "sources": "Inshorts",
-      "body": "Tech hiring increase 29% in India; IT services jobs up by 88%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "TechGig",
+      "body": "IBM ends US visa sponsorship for consultants, offers India roles. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Inshorts",
-        "Timeline: 11 hours ago"
+        "Source: TechGig",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-7806355689961970057",
+      "id": "art-gov-5770833718442873448",
       "category": "Governance & Schemes Desk",
-      "title": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates",
+      "title": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Railway RRB Calendar 2027 Kab Aayega? Expected Date, Vacancies & Latest Updates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
+        "Source: Jagran Josh",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-2024864782043091193",
+      "id": "art-gov-7923521001149698075",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6026534272601151835",
+      "id": "art-gov-3246083084795301896",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -513,35 +513,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 22 hours ago"
+        "Update: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-9007024625430230826",
+      "id": "art-gov-383129292070340895",
       "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
+      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
       "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Education Times",
-        "Update: 9 hours ago"
+        "Source: Adda247",
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-7989628353067118176",
+      "id": "art-gov-4942161495081243257",
       "category": "Governance & Schemes Desk",
-      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "title": "Spices Board Recruitment 2026: 11 Vacancies, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Spices Board Recruitment 2026: 11 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
+        "Source: FreeJobAlert.Com",
+        "Update: 21 minutes ago"
       ]
     },
     {
-      "id": "art-gov-2112747463388537690",
+      "id": "art-gov-7482548970537284384",
       "category": "Governance & Schemes Desk",
       "title": "RCFL Recruitment 2026: 81 Technician, Equipment Attendant and Junior Fireman Vacancies – Apply Online",
       "tag": "CONFIRMED",
