@@ -878,13 +878,13 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-rbi-01-12-2601-12-2026",
+        "id": "maharashtra-rbi-02-12-2602-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
         "state_badge": "Maharashtra",
         "state_color": "blue",
         "official_portal": "https://mpsc.gov.in",
-        "post_date": "01/12/2601/12/2026",
+        "post_date": "02/12/2602/12/2026",
         "title": "RBI",
         "post_name": "RBI Vacancy 2026 - 40 Grade A Officer PostsRBI Grade A Officer Vacancy 2026",
         "vacancies": "Grade A Officer – 40 Posts",
