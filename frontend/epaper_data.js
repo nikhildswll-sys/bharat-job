@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6675481433632533836",
+      "id": "art-top-2937057878110732108",
+      "category": "Jobs & Recruitment Desk",
+      "title": "A-1 Facility and Property Managers Field Investigator Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "A-1 Facility and Property Managers Field Investigator Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1978107039440566052",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Senior Assistant Director - States & Union Territories Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3341694857693666176",
+      "id": "art-top-3114558294170543367",
       "category": "Jobs & Recruitment Desk",
       "title": "KLSGACI House Physician Recruitment 2026 – Apply Offline for 9 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2471982698901950587",
+      "id": "art-top-7493639296234794817",
       "category": "Jobs & Recruitment Desk",
       "title": "SXCJ Recruitment 2026: 11 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8726812394512998064",
+      "id": "art-top-2032663312347382195",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BRIC NABI Recruitment 2026 – Apply Online for 2 System Analyst, Management Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BRIC NABI Recruitment 2026 – Apply Online for 2 System Analyst, Management Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-681848264389123671",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIEPVD Recruitment 2026: 8 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIEPVD Recruitment 2026: 8 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-256480911298995394",
       "category": "Jobs & Recruitment Desk",
       "title": "NHSRCL Recruitment 2026 – Apply Online for 4 Senior Manager, Assistant Manager Posts",
       "tag": "CONFIRMED",
@@ -298,46 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3109547103105992096",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIEPVD Recruitment 2026: 8 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIEPVD Recruitment 2026: 8 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-9170681138561016037",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CFQCTI Junior Translator Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CFQCTI Junior Translator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1932914686669026865",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JIPMER Project Research Scientist I (Microbiology) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JIPMER Project Research Scientist I (Microbiology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6168198459599990212",
+      "id": "art-edt-3244591751779723096",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3267500577534464085",
+      "id": "art-edt-6610973329726000875",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4838143248071254365",
+      "id": "art-edt-962106524222325057",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1524394069882710028",
+      "id": "art-edt-3959451969291110740",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-533768911316069294",
+      "id": "art-edt-2115243730615732399",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 15 minutes ago"
+        "Published: 25 minutes ago"
       ]
     },
     {
-      "id": "art-edt-216392041353279832",
+      "id": "art-edt-4173294130109012907",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA SWAYAM July 2026 Semester Admit Card Released, Download PDF at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6163717120001422071",
+      "id": "art-eco-3390257045632677915",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4948756632954307844",
+      "id": "art-eco-3856156237297730214",
       "category": "Economy & Industry Hiring",
       "title": "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5433934956895939286",
+      "id": "art-eco-2455316797148230391",
       "category": "Economy & Industry Hiring",
       "title": "Amazon cuts jobs across Kindle, books and HR teams amid fresh layoffs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4171648808814295069",
+      "id": "art-eco-712598132828006151",
       "category": "Economy & Industry Hiring",
       "title": "Amazon layoffs continue, fresh job cuts hit multiple company units: ‘We've made the difficult …’",
       "tag": "REPORTED",
@@ -457,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1363084463676308261",
+      "id": "art-eco-7216511731289949549",
+      "category": "Economy & Industry Hiring",
+      "title": "How McDonald’s India is building future leaders from frontline employees: Sandhydeep Purri - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "How McDonald’s India is building future leaders from frontline employees: Sandhydeep Purri - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-5797761497409857295",
       "category": "Economy & Industry Hiring",
       "title": "The BMW Name Sets Expectations; Employee Experience Must Deliver: BMW TechWorks India CHRO",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-288870200894248253",
-      "category": "Economy & Industry Hiring",
-      "title": "How McDonald’s India is building future leaders from frontline employees: Sandhydeep Purri - People Matters",
-      "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "How McDonald’s India is building future leaders from frontline employees: Sandhydeep Purri - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 57 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-3819785143269065832",
+      "id": "art-gov-8228691951569834156",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8317275318416421167",
+      "id": "art-gov-5078943695726932898",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2996500287703674890",
+      "id": "art-gov-984578332948364930",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -517,39 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2846822072285131152",
+      "id": "art-gov-8704416615672152818",
       "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
+      "title": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4",
       "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "theopenpress.in",
+      "body": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Education Times",
-        "Update: 3 hours ago"
+        "Source: theopenpress.in",
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-2083935960529820050",
+      "id": "art-gov-5500385120748938953",
       "category": "Governance & Schemes Desk",
-      "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
+      "title": "RPSC 1st Grade Exam City Slip 2026: राजस्थान स्कूल लेक्चरर की सिटी स्लिप recruitment.rajasthan.gov.in जारी, डायरेक्ट लिंक से डाउनलोड करें",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "RPSC 1st Grade Exam City Slip 2026: राजस्थान स्कूल लेक्चरर की सिटी स्लिप recruitment.rajasthan.gov.in जारी, डायरेक्ट लिंक से डाउनलोड करें. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2392025580827815395",
+      "id": "art-gov-2086380185429839608",
       "category": "Governance & Schemes Desk",
-      "title": "US job openings increase to highest level in nearly 2.5 years",
+      "title": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List",
       "tag": "CONFIRMED",
-      "sources": "Virginia Business",
-      "body": "US job openings increase to highest level in nearly 2.5 years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Virginia Business",
-        "Update: 16 hours ago"
+        "Source: Sakshi Education",
+        "Update: 22 hours ago"
       ]
     }
   ]
