@@ -1,14 +1,14 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upsc-cds-i-2027",
+    "upsc-nda-na-i-2027",
     "up-tablet-laptop-e-kyc-portal-2026",
     "rrc-cr-apprentice-2026",
     "pspcl-lineman-apprentice-2026",
     "upsssc-inter-12th-level-2026",
     "rbi-officer-grade-a-2026",
     "uptet-2027-feb-exam",
-    "upsc-cds-i-2027",
-    "upsc-nda-na-i-2027",
     "rrb-isolated-categories-2026",
     "up-polytechnic-jeecup",
     "bpsc-aedo-nov26",

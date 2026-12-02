@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-upsc-02-12-2602-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/12/2602/12/2026",
+        "title": "UPSC",
+        "post_name": "UPSC Vacancy 2026 - 451 Combined Defence Services Examination (I), 2027 PostsUPSC Vacancy 2026",
+        "vacancies": "Combined Defence Services Examination (I), 2027 – 451 Posts",
+        "qualification": "451 Posts",
+        "last_date": "Graduate, B.Sc, B.Tech/B.E",
+        "notification_url": "https://www.upsc.gov.in/exam-notification/",
+        "apply_url": "https://www.upsc.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-du-02-12-2602-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBA/PGDM, B.Tech/B.E, Diploma, CA, ICWA",
         "notification_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120163919.pdf",
         "apply_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120163919.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-nsic-21-11-2621-11-2026-2",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "21/11/2621/11/2026",
-        "title": "NSIC",
-        "post_name": "NSIC Vacancy 2026 - 42 General Manager, Deputy General Manager and More PostsNSIC Vacancy 2026",
-        "vacancies": "General Manager, Deputy General Manager and More – 42 Posts",
-        "qualification": "42 Posts",
-        "last_date": "B.Tech/B.E, MBA/PGDM, Diploma, CA, ICWA",
-        "notification_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120164031.pdf",
-        "apply_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120164031.pdf",
         "status": "Application Open"
     },
     {
@@ -873,8 +873,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Dean, Associate Professor and More – 92 Posts",
         "qualification": "92 Posts",
         "last_date": "Post Graduate, M.Phil/Ph.D",
-        "notification_url": "https://hssc.gov.in",
-        "apply_url": "https://hssc.gov.in",
+        "notification_url": "https://hau.ac.in/public/notification-documents/5832/1794121240.pdf",
+        "apply_url": "https://hau.ac.in%20and%20https://recruitmentccshau.in",
         "status": "Application Open"
     },
     {
