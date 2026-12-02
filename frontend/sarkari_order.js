@@ -26,6 +26,7 @@ window.SARKARI_SLUG_ORDER = {
     "ecil-graduates-diploma-apprentices-2026"
   ],
   "admit_cards": [
+    "upsssc-excise-constable-2026",
     "uksssc-group-c-scaler-2026",
     "uppsc-atp-november25",
     "ssc-chsl-sep-2026",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-computer-operator-2026",
     "rcfl-management-trainee-august26",
     "school-lecturer-special-june26",
-    "allahabad-high-court-ro-aro-ca-2026",
-    "ibps-rrb-15th-august26"
+    "allahabad-high-court-ro-aro-ca-2026"
   ],
   "results": [
     "ibps-clerk-16th-2026",
@@ -68,7 +68,6 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-clerk-backlog-2026",
     "rajasthan-set-2026",
     "up-co-operative-bank-various-post-2026",
-    "upsssc-excise-constable-2026",
     "bpsc-dso-ad-mains-admit-card-2026",
     "nicl-assistant-2026",
     "upessc-principal-2026",
@@ -77,7 +76,8 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-lt-grade-assistant-teacher-2026",
     "upsc-nda-first-2024",
     "ssc-chsl-2026",
-    "railway-rrb-group-d-level-1-recruitment-2026-online"
+    "railway-rrb-group-d-level-1-recruitment-2026-online",
+    "up-police-constable"
   ],
   "answer_keys": [
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
