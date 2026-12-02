@@ -312,8 +312,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "General Manager, Deputy General Manager and More – 42 Posts",
         "qualification": "42 Posts",
         "last_date": "B.Tech/B.E, MBA/PGDM, Diploma, CA, ICWA",
-        "notification_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120164031.pdf",
-        "apply_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120164031.pdf",
+        "notification_url": "https://dsssb.delhi.gov.in",
+        "apply_url": "https://dsssb.delhi.gov.in",
         "status": "Application Open"
     },
     {
@@ -878,6 +878,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-mti-powai-02-12-2602-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "02/12/2602/12/2026",
+        "title": "MTI Powai",
+        "post_name": "MTI Powai Vacancy 2026 - 37 Nautical Faculty, Engineering Faculty and More PostsMTI Powai Vacancy 2026",
+        "vacancies": "Nautical Faculty, Engineering Faculty and More – 37 Posts",
+        "qualification": "37 Posts",
+        "last_date": "B.Sc, ITI",
+        "notification_url": "https://www.shipindia.com/upload/Adv/Revised_Faculty_Empanelment_Advertisement.pdf",
+        "apply_url": "https://www.shipindia.com/upload/Adv/Revised_Faculty_Empanelment_Advertisement.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-krcl-02-12-2602-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1028,23 +1045,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate, MBA/PGDM",
         "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
         "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mti-powai-24-11-2624-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "24/11/2624/11/2026",
-        "title": "MTI Powai",
-        "post_name": "MTI Powai Vacancy 2026 - 37 Nautical Faculty, Engineering Faculty and More PostsMTI Powai Vacancy 2026",
-        "vacancies": "Nautical Faculty, Engineering Faculty and More – 37 Posts",
-        "qualification": "37 Posts",
-        "last_date": "Post Graduate, B.Sc, ITI",
-        "notification_url": "https://www.shipindia.com/upload/Adv/MTI_Faculty_Nov_2026_Advertisement.pdf",
-        "apply_url": "https://www.shipindia.com/upload/Adv/MTI_Faculty_Nov_2026_Advertisement.pdf",
         "status": "Application Open"
     },
     {

@@ -26,6 +26,7 @@ window.SARKARI_SLUG_ORDER = {
     "coconut-development-various-post-2026"
   ],
   "admit_cards": [
+    "hppsc-hpas-aug26",
     "upsssc-calendar-apr22",
     "ssb-hc-ministerial-jul21",
     "ssc-chsl-sep-2026",
