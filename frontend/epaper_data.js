@@ -246,72 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-358666485439929706",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NRLM Karnataka Block Manager - Farm Livelihoods Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NRLM Karnataka Block Manager - Farm Livelihoods Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7576061839188820942",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NHSRCL Recruitment 2026 – Apply Online for 4 Senior Manager, Assistant Manager Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NHSRCL Recruitment 2026 – Apply Online for 4 Senior Manager, Assistant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8607098955262837900",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PU Student Work Assignment (Earn While One Learns Scheme) Recruitment 2026: Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PU Student Work Assignment (Earn While One Learns Scheme) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6536209702361332971",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DDA Consultant Level IV (General) Recruitment 2026: Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DDA Consultant Level IV (General) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-306466285832452387",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Mayiladuthurai District Administration Case Worker Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Mayiladuthurai District Administration Case Worker Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3769248699932171670",
+      "id": "art-top-3327185154549903908",
       "category": "Jobs & Recruitment Desk",
       "title": "DSHM Recruitment 2026 Notification Out – Apply Online for 800 Medical Officer, MPHW and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +259,72 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7780800500831368169",
+      "id": "art-top-3222166906401028422",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NRLM Karnataka Block Manager - Farm Livelihoods Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NRLM Karnataka Block Manager - Farm Livelihoods Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 30 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3163353636007319011",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NHSRCL Recruitment 2026 – Apply Online for 4 Senior Manager, Assistant Manager Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHSRCL Recruitment 2026 – Apply Online for 4 Senior Manager, Assistant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8007802327011134804",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PU Student Work Assignment (Earn While One Learns Scheme) Recruitment 2026: Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PU Student Work Assignment (Earn While One Learns Scheme) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7972127745492280402",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DDA Consultant Level IV (General) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DDA Consultant Level IV (General) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6444656890565421337",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Mayiladuthurai District Administration Case Worker Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Mayiladuthurai District Administration Case Worker Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5364475553862689793",
       "category": "Jobs & Recruitment Desk",
       "title": "CSL Recruitment 2026: 15 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4585559672762033552",
+      "id": "art-edt-8626633460680351942",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7425024841211593357",
+      "id": "art-edt-7507617710609661476",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-152919212449281413",
+      "id": "art-edt-5313218312776073490",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3029688696843980786",
+      "id": "art-edt-6722657310281549038",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-5426614020055464994",
+      "id": "art-edt-2677700560612626131",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-393951401176826280",
+      "id": "art-edt-6318561079529768022",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA SWAYAM July 2026 Semester Admit Card Released, Download PDF at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -409,43 +409,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6948851400258303219",
+      "id": "art-eco-671662711204785411",
       "category": "Economy & Industry Hiring",
-      "title": "AI to cybersecurity: Skills that commanded the highest salary premiums in India in 2026 - People Matters",
+      "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "AI to cybersecurity: Skills that commanded the highest salary premiums in India in 2026 - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: People Matters - HR News",
+        "Source: Livemint",
+        "Timeline: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8363051265699607132",
+      "category": "Economy & Industry Hiring",
+      "title": "Amazon layoffs continue, fresh job cuts hit multiple company units: ‘We've made the difficult …’",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Amazon layoffs continue, fresh job cuts hit multiple company units: ‘We've made the difficult …’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5083334361115687930",
+      "category": "Economy & Industry Hiring",
+      "title": "Amazon cuts jobs across Kindle, books and HR teams amid fresh layoffs",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Amazon cuts jobs across Kindle, books and HR teams amid fresh layoffs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
         "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-6409708164358324742",
+      "id": "art-eco-6005171472073109178",
       "category": "Economy & Industry Hiring",
-      "title": "RPLS Global: Labor Statistics for 169 Countries",
+      "title": "8th Pay Commission: Government Employees May Get Rs 6 Lakh Extra In 17 Months, Here's The Calculation",
       "tag": "REPORTED",
-      "sources": "Revelio Labs",
-      "body": "RPLS Global: Labor Statistics for 169 Countries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "8th Pay Commission: Government Employees May Get Rs 6 Lakh Extra In 17 Months, Here's The Calculation. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Revelio Labs",
-        "Timeline: 13 hours ago"
+        "Source: NDTV",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-8057008628923899252",
+      "id": "art-eco-7237085118767156542",
       "category": "Economy & Industry Hiring",
-      "title": "Jane Street offers 4 IIT students Rs 6 crore Hong Kong jobs, while IMC Trading offers Rs 2.8 crore Amster",
+      "title": "How McDonald’s India is building future leaders from frontline employees: Sandhydeep Purri - People Matters",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Jane Street offers 4 IIT students Rs 6 crore Hong Kong jobs, while IMC Trading offers Rs 2.8 crore Amster. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "People Matters - HR News",
+      "body": "How McDonald’s India is building future leaders from frontline employees: Sandhydeep Purri - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 6 hours ago"
+        "Source: People Matters - HR News",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-1022928957793468569",
+      "id": "art-eco-2344079631162228507",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -457,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8794696026037054870",
-      "category": "Economy & Industry Hiring",
-      "title": "New Open Dashboard Launched to Map India’s Jobs, Skills and Pay",
-      "tag": "REPORTED",
-      "sources": "EIN News",
-      "body": "New Open Dashboard Launched to Map India’s Jobs, Skills and Pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: EIN News",
-        "Timeline: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5092593169038430614",
-      "category": "Economy & Industry Hiring",
-      "title": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3849650447273689818",
+      "id": "art-gov-4828871003618966719",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5903257947354739158",
+      "id": "art-gov-7735117393599205532",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2949103838390732420",
+      "id": "art-gov-502669790509219749",
       "category": "Governance & Schemes Desk",
       "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
       "tag": "CONFIRMED",
@@ -517,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3145891801626934464",
+      "id": "art-gov-1365667990057403515",
+      "category": "Governance & Schemes Desk",
+      "title": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4",
+      "tag": "CONFIRMED",
+      "sources": "theopenpress.in",
+      "body": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: theopenpress.in",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3156105343259484062",
       "category": "Governance & Schemes Desk",
       "title": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List",
       "tag": "CONFIRMED",
@@ -529,19 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3676008461984802657",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5599002652971099756",
+      "id": "art-gov-7458155150662496466",
       "category": "Governance & Schemes Desk",
       "title": "AIISH Recruitment 2026 – Apply Offline for 2 Stores and Purchase Officer, Assistant Registrar Posts",
       "tag": "CONFIRMED",
