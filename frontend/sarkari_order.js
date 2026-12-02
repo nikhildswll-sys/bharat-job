@@ -80,6 +80,7 @@ window.SARKARI_SLUG_ORDER = {
     "drdo-ceptam-11"
   ],
   "answer_keys": [
+    "cisf-constable-tradesmen-trade-test-dv-admit-card",
     "cisf-constable-driver-trade-test-dv-admit-card",
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "ukpsc-upper-pcs",
@@ -93,8 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "mpesb-subedar-steno-asi",
     "upessc-ap-sep",
     "ssc-je",
-    "allahabad-hc-private-secretary-gr-i",
-    "upsssc-lower-pcs"
+    "allahabad-hc-private-secretary-gr-i"
   ],
   "syllabus": [
     "rrb-isolated-categories",
