@@ -1,7 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "https-digishakti-up-gov-in",
+    "up-tablet-laptop-e-kyc-portal-2026",
     "rrc-cr-apprentice-2026",
     "pspcl-lineman-apprentice-2026",
     "upsssc-inter-12th-level-2026",
@@ -110,7 +110,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo"
   ],
   "admission": [
-    "https-digishakti-up-gov-in",
+    "up-tablet-laptop-e-kyc-portal",
     "nta-aissee",
     "up-polytechnic-jeecup",
     "bseb-deled",
