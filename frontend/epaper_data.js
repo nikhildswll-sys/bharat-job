@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7338597167106972664",
+      "id": "art-top-1737012983410884024",
       "category": "Jobs & Recruitment Desk",
       "title": "NSC Recruitment 2026 – Apply Offline for 2 Deputy Director General, Assistant Director Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6807126261873224690",
+      "id": "art-top-7955950841610320777",
       "category": "Jobs & Recruitment Desk",
       "title": "NITI Aayog Assistant Welfare Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7829638597257971755",
+      "id": "art-top-5197319296623167356",
       "category": "Jobs & Recruitment Desk",
       "title": "EdCIL Senior Consultant (IT) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2333986874697690513",
+      "id": "art-top-2095531972872206713",
       "category": "Jobs & Recruitment Desk",
       "title": "EdCIL Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3184796348277481377",
+      "id": "art-top-6931239490904629718",
       "category": "Jobs & Recruitment Desk",
       "title": "DSHM Recruitment 2026: 800 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2337782485334867632",
+      "id": "art-top-3350978656611617579",
       "category": "Jobs & Recruitment Desk",
       "title": "Balmer Lawrie Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-951476353714192848",
+      "id": "art-top-4999895677914841845",
       "category": "Jobs & Recruitment Desk",
       "title": "SAIL Director in-charge Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5893223881845640172",
+      "id": "art-edt-8853213504685161145",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 admit card released at exams.nta.nic.in; entrance exam on December 6: Check hall ticke",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5317409200188608069",
+      "id": "art-edt-1628769732940032341",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5595352351495242801",
+      "id": "art-edt-2886885092554803238",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 21 hours ago"
+        "Published: 22 hours ago"
       ]
     },
     {
-      "id": "art-edt-3776316110959765585",
+      "id": "art-edt-6939722635073624030",
       "category": "Admit Cards & Exam Desk",
       "title": "ICMAI Admit Card 2026 OUT: Download CMA Foundation, Inter & Final Hall Ticket at icmai.in; Direct link here",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICMAI Admit Card 2026 OUT: Download CMA Foundation, Inter & Final Hall Ticket at icmai.in; Direct link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-2357074051923543823",
+      "id": "art-edt-7589774947424014029",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026: Hall tickets to be released soon; check steps to download",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8258163644193443807",
+      "id": "art-edt-3502255303172515002",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NMMSS 2026 admit card released: Check exam date, reporting time and instructions for students. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 20 hours ago"
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-8515397738677703516",
+      "id": "art-eco-8095117043194943749",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Livemint",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-2020048750466652115",
+      "id": "art-eco-5276803037935310965",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3011740166222854732",
+      "id": "art-eco-2751459512924883255",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8060247767798590391",
+      "id": "art-eco-7608653472164950423",
       "category": "Economy & Industry Hiring",
       "title": "Mahakumbh 2025 in Prayagraj boosts jobs and business growth for locals - India Today",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3471492076332742838",
+      "id": "art-eco-8248797201569757275",
       "category": "Economy & Industry Hiring",
       "title": "Tired of 'Voluntary Retirement' Spin, India's IT Union Wants Hard Rules on AI Layoffs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1189538851121059360",
+      "id": "art-eco-8926357423753632058",
       "category": "Economy & Industry Hiring",
       "title": "24 Million Jobs At Risk: JP Morgan Warns Of Major AI Shift. Why Freshers Could Feel The Heat",
       "tag": "REPORTED",
@@ -481,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4052232192273584688",
-      "category": "Governance & Schemes Desk",
-      "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-174721576518817686",
-      "category": "Governance & Schemes Desk",
-      "title": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3890165625632552332",
+      "id": "art-gov-7649523117544560528",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -517,39 +493,63 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6769632590103836748",
+      "id": "art-gov-865903103686865658",
       "category": "Governance & Schemes Desk",
-      "title": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts",
+      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "UP TGT Notification 2026 Last Date, Correction Till 30 Nov for 17,735 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 5 hours ago"
+        "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-7399366708772395770",
+      "id": "art-gov-799967720925115912",
       "category": "Governance & Schemes Desk",
-      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
+      "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 10 hours ago"
+        "Source: Jagran Josh",
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-3154566188787347358",
+      "id": "art-gov-1713079001531310410",
       "category": "Governance & Schemes Desk",
-      "title": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4",
+      "title": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here",
       "tag": "CONFIRMED",
-      "sources": "theopenpress.in",
-      "body": "RBI Grade A Recruitment 2026: 40 Officer Vacancies Announced, Apply Online from December 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "KEA FDA SDA Recruitment 2026: Last Date to Apply for 5,431 Group C Posts, Check Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: theopenpress.in",
-        "Update: 2 hours ago"
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3797854296953401305",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8006647053448586010",
+      "category": "Governance & Schemes Desk",
+      "title": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CTET City Intimation Slip 2026 (OUT): Download December Exam City Details at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     }
   ]
