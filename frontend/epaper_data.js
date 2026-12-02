@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4692619257761984715",
+      "id": "art-top-358666485439929706",
       "category": "Jobs & Recruitment Desk",
       "title": "NRLM Karnataka Block Manager - Farm Livelihoods Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NRLM Karnataka Block Manager - Farm Livelihoods Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2322921356603198018",
+      "id": "art-top-7576061839188820942",
       "category": "Jobs & Recruitment Desk",
       "title": "NHSRCL Recruitment 2026 – Apply Online for 4 Senior Manager, Assistant Manager Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NHSRCL Recruitment 2026 – Apply Online for 4 Senior Manager, Assistant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6250904435704826161",
+      "id": "art-top-8607098955262837900",
       "category": "Jobs & Recruitment Desk",
       "title": "PU Student Work Assignment (Earn While One Learns Scheme) Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PU Student Work Assignment (Earn While One Learns Scheme) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3517824630305787497",
+      "id": "art-top-6536209702361332971",
       "category": "Jobs & Recruitment Desk",
       "title": "DDA Consultant Level IV (General) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DDA Consultant Level IV (General) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2083865474901358952",
+      "id": "art-top-306466285832452387",
       "category": "Jobs & Recruitment Desk",
       "title": "Mayiladuthurai District Administration Case Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Mayiladuthurai District Administration Case Worker Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-566166550211427444",
+      "id": "art-top-3769248699932171670",
       "category": "Jobs & Recruitment Desk",
       "title": "DSHM Recruitment 2026 Notification Out – Apply Online for 800 Medical Officer, MPHW and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8589080895777888928",
+      "id": "art-top-7780800500831368169",
       "category": "Jobs & Recruitment Desk",
       "title": "CSL Recruitment 2026: 15 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSL Recruitment 2026: 15 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1723753255440971387",
+      "id": "art-edt-4585559672762033552",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5054684848049721736",
+      "id": "art-edt-7425024841211593357",
+      "category": "Admit Cards & Exam Desk",
+      "title": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: India Today",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-152919212449281413",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6133565108879293755",
+      "id": "art-edt-3029688696843980786",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA issues SWAYAM July 2026 admit card at exams.nta.nic.in/swayam; exams from December 8",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7637556079753641823",
+      "id": "art-edt-5426614020055464994",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7959791549883586368",
+      "id": "art-edt-393951401176826280",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA SWAYAM July 2026 Semester Admit Card Released, Download PDF at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8103712389751444437",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP Police Constable admit card 2026 expected soon, check exam date, pattern and download steps",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "MP Police Constable admit card 2026 expected soon, check exam date, pattern and download steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1717882056561183566",
+      "id": "art-eco-6948851400258303219",
       "category": "Economy & Industry Hiring",
       "title": "AI to cybersecurity: Skills that commanded the highest salary premiums in India in 2026 - People Matters",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2624607850179764816",
+      "id": "art-eco-6409708164358324742",
       "category": "Economy & Industry Hiring",
       "title": "RPLS Global: Labor Statistics for 169 Countries",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5884146950721592863",
+      "id": "art-eco-8057008628923899252",
       "category": "Economy & Industry Hiring",
       "title": "Jane Street offers 4 IIT students Rs 6 crore Hong Kong jobs, while IMC Trading offers Rs 2.8 crore Amster",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9144243246813016062",
+      "id": "art-eco-1022928957793468569",
       "category": "Economy & Industry Hiring",
       "title": "IBM visa freeze raises H-1B fears: Can India offer jobs at US-level pay?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2333559801670671407",
+      "id": "art-eco-8794696026037054870",
       "category": "Economy & Industry Hiring",
       "title": "New Open Dashboard Launched to Map India’s Jobs, Skills and Pay",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3858329194167053961",
+      "id": "art-eco-5092593169038430614",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutin",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1985516543999612141",
+      "id": "art-gov-3849650447273689818",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
-      "sources": "pib.gov.in",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: pib.gov.in",
+        "Source: Jagran Josh",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5903257947354739158",
+      "category": "Governance & Schemes Desk",
+      "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2949103838390732420",
+      "category": "Governance & Schemes Desk",
+      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3145891801626934464",
+      "category": "Governance & Schemes Desk",
+      "title": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "SSC MTS Recruitment: Total Posts Increased to 8,859, Check Final List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3676008461984802657",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6297552079459529325",
+      "id": "art-gov-5599002652971099756",
       "category": "Governance & Schemes Desk",
-      "title": "Education is key to tackling England’s skills and youth employment challenges, new report argues",
+      "title": "AIISH Recruitment 2026 – Apply Offline for 2 Stores and Purchase Officer, Assistant Registrar Posts",
       "tag": "CONFIRMED",
-      "sources": "University of Oxford",
-      "body": "Education is key to tackling England’s skills and youth employment challenges, new report argues. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIISH Recruitment 2026 – Apply Offline for 2 Stores and Purchase Officer, Assistant Registrar Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: University of Oxford",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-642443181518513737",
-      "category": "Governance & Schemes Desk",
-      "title": "Stakeholders discuss a full development plan for Belagavi",
-      "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "Stakeholders discuss a full development plan for Belagavi. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Hindu",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-318540456636287614",
-      "category": "Governance & Schemes Desk",
-      "title": "BILLIONS FOR BUNGALOWS, PENNIES FOR GRADUATES: INDIA’S YOUTH FACE JOB COLLAPSE AS PARLIAMENT EYES MASSIVE EXPANSION",
-      "tag": "CONFIRMED",
-      "sources": "HimbuMail",
-      "body": "BILLIONS FOR BUNGALOWS, PENNIES FOR GRADUATES: INDIA’S YOUTH FACE JOB COLLAPSE AS PARLIAMENT EYES MASSIVE EXPANSION. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: HimbuMail",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6340241104384619173",
-      "category": "Governance & Schemes Desk",
-      "title": "NEWS RECEIVED FROM HARYANA STATE UNDER THE LEADERSHIP OF C.M.SH.NAYAB SINGH SAINI AND OTHER NEWS",
-      "tag": "CONFIRMED",
-      "sources": ":: India News Calling ::",
-      "body": "NEWS RECEIVED FROM HARYANA STATE UNDER THE LEADERSHIP OF C.M.SH.NAYAB SINGH SAINI AND OTHER NEWS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: :: India News Calling ::",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6705538041968904633",
-      "category": "Governance & Schemes Desk",
-      "title": "Gujarat government aims to train 5 lakh youth in AI skills within a year",
-      "tag": "CONFIRMED",
-      "sources": "ANI News",
-      "body": "Gujarat government aims to train 5 lakh youth in AI skills within a year. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ANI News",
-        "Update: Yesterday"
+        "Source: FreeJobAlert.Com",
+        "Update: 20 hours ago"
       ]
     }
   ]
