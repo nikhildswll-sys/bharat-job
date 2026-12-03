@@ -1,6 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "uptet-2027-feb-exam",
+    "up-polytechnic-jeecup",
     "ccl-apprentice-2026",
     "ukpsc-lower-pcs-2026",
     "up-tablet-laptop-e-kyc-portal-2026",
@@ -8,8 +10,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-na-i-2027",
     "upsssc-inter-12th-level-2026",
     "rbi-officer-grade-a-2026",
-    "uptet-2027-feb-exam",
-    "up-polytechnic-jeecup",
     "railway-rrb-station-master-2026",
     "bseb-deled-2027",
     "railway-rrc-nr-apprentice-2026",
@@ -29,8 +29,8 @@ window.SARKARI_SLUG_ORDER = {
   "admit_cards": [
     "upessc-prt-assistant-teacher-2026",
     "rpsc-ras-2026",
-    "ssc-chsl-sep-2026",
     "uppsc-atp-november25",
+    "ssc-chsl-sep-2026",
     "ibps-po-x-2020",
     "2026-mp-police-constable-sep26",
     "bhel-artisan-various-trade-post-2026",
@@ -110,10 +110,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo"
   ],
   "admission": [
-    "up-tablet-laptop-e-kyc-portal",
     "up-polytechnic-jeecup",
-    "bseb-deled",
     "nta-aissee",
+    "up-tablet-laptop-e-kyc-portal",
+    "bseb-deled",
     "nta-jee-mains-session-i",
     "nta-cmat",
     "nta-niftee",

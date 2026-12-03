@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-up-anganwadi-meerut-03-12-2603-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "03/12/2603/12/2026",
+        "title": "UP Anganwadi Meerut",
+        "post_name": "UP Anganwadi Meerut Vacancy 2026 - 59 Anganwadi Worker PostsUP Anganwadi Meerut Anganwadi Worker Vacancy 2026",
+        "vacancies": "Anganwadi Worker – 59 Posts",
+        "qualification": "59 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796207818_6b6708f7.pdf",
+        "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796207818_6b6708f7.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-gsvm-medical-college-01-12-2601-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Retired Staff",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05b5b0db7f3a77ca4fcf9eca57aa71/uploads/2026/11/2026112491.pdf",
         "apply_url": "https://bhadohi.dcourts.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-asmc-bahraich-24-11-2624-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "24/11/2624/11/2026",
-        "title": "ASMC Bahraich",
-        "post_name": "ASMC Bahraich Vacancy 2026 - 56 Professor, Associate Professor, and Assistant Professor PostsASMC Bahraich Vacancy 2026",
-        "vacancies": "Professor, Associate Professor, and Assistant Professor – 56 Posts",
-        "qualification": "56 Posts",
-        "last_date": "Any Post Graduate",
-        "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/10/17926502502762.pdf",
-        "apply_url": "https://www.asmcbrh.edu.in/",
         "status": "Application Open"
     },
     {
