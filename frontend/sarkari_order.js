@@ -26,12 +26,11 @@ window.SARKARI_SLUG_ORDER = {
     "ecil-graduates-diploma-apprentices-2026"
   ],
   "admit_cards": [
-    "upessc-up-pgt-teacher-sept26",
+    "upessc-prt-assistant-teacher-2026",
     "upsssc-excise-constable-2026",
     "uksssc-group-c-scaler-2026",
     "uppsc-atp-november25",
     "ssc-chsl-sep-2026",
-    "upessc-prt-assistant-teacher-2026",
     "supreme-court-spa-2026",
     "supreme-court-sci-court-master-2026",
     "upsssc-stenographer-2025",
