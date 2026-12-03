@@ -941,8 +941,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Teacher – 111 Posts",
         "qualification": "111 Posts",
         "last_date": "Post Graduate",
-        "notification_url": "https://www.unishivaji.ac.in/uploads/recruitment/2026/Dec/02-Dec/satar.pdf",
-        "apply_url": "https://www.unishivaji.ac.in",
+        "notification_url": "https://mpsc.gov.in",
+        "apply_url": "https://mpsc.gov.in",
         "status": "Application Open"
     },
     {
