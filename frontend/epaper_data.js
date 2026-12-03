@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4863748256404349820",
+      "id": "art-top-2376425362937917327",
       "category": "Jobs & Recruitment Desk",
       "title": "VIT Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "VIT Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2650630480361997627",
+      "id": "art-top-7016654068705226194",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026 – Apply Online for 3 Senior Research Officer, Research Officer Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6280204483474127326",
+      "id": "art-top-7180650955501892401",
       "category": "Jobs & Recruitment Desk",
       "title": "RCUB Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2336850289728900743",
+      "id": "art-top-6181345473080994574",
       "category": "Jobs & Recruitment Desk",
       "title": "NIELIT Chennai Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-148388657970778227",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AUD Recruitment 2026: 4 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AUD Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6281360154670086881",
+      "id": "art-top-3811114053818879253",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala Police Swimming & Water Polo Coach Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,92 +311,105 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8620628739471374202",
+      "id": "art-top-3347312769949703730",
       "category": "Jobs & Recruitment Desk",
-      "title": "Visakhapatnam District Court Head Clerk Recruitment 2026 – Apply Offline",
+      "title": "AUD Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Visakhapatnam District Court Head Clerk Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AUD Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1773173479233115504",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-2429745149841496255",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Satara DCCB Data Protection Officer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Satara DCCB Data Protection Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 7 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2837309159295012952",
+      "id": "art-edt-3074259651935600867",
       "category": "Admit Cards & Exam Desk",
-      "title": "RAS Admit Card 2026 Out: Check how to download hall ticket; exam on December 6",
+      "title": "UPSC 2027, Exam Date, Vacancy, Eligibility, Exam Pattern",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "RAS Admit Card 2026 Out: Check how to download hall ticket; exam on December 6. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Vajiram & Ravi",
+      "body": "UPSC 2027, Exam Date, Vacancy, Eligibility, Exam Pattern. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Indian Express",
+        "Source: Vajiram & Ravi",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-8362289712093144700",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC e-Summon Letter 2026 Out, Interview Dates & Download",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "UPSC e-Summon Letter 2026 Out, Interview Dates & Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
         "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-6261487003139319059",
+      "id": "art-edt-521378829053734905",
       "category": "Admit Cards & Exam Desk",
-      "title": "BBOSE Class 10 admit card 2026 out: Check exam dates, steps to download and scribe facility details",
+      "title": "Farmer’s Son from Chhattisgarh’s Bastar Secures IPS with UPSC Rank 816",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "BBOSE Class 10 admit card 2026 out: Check exam dates, steps to download and scribe facility details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NorthBlockSouthBlock",
+      "body": "Farmer’s Son from Chhattisgarh’s Bastar Secures IPS with UPSC Rank 816. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: 9 hours ago"
+        "Source: NorthBlockSouthBlock",
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-4349486605649024385",
+      "id": "art-edt-5078554343023716297",
       "category": "Admit Cards & Exam Desk",
-      "title": "BBOSE Class 10 admit card 2026 released: Check exam dates, hall ticket download steps, scribe facility and guidelines",
+      "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "BBOSE Class 10 admit card 2026 released: Check exam dates, hall ticket download steps, scribe facility and guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Indian Express",
+      "body": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 4 hours ago"
+        "Source: The Indian Express",
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-8698166111395375004",
+      "id": "art-edt-7452158411246565069",
       "category": "Admit Cards & Exam Desk",
-      "title": "RSSB Teaching Associate Admit Card 2026 OUT (Today) at rssb.rajasthan.gov.in: Download Raj-CES Hall Ticket PDF Link",
+      "title": "Why are UPPSC exam results being cancelled and aspirants demanding fresh recruitment tests? | Explained",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RSSB Teaching Associate Admit Card 2026 OUT (Today) at rssb.rajasthan.gov.in: Download Raj-CES Hall Ticket PDF Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Hindu",
+      "body": "Why are UPPSC exam results being cancelled and aspirants demanding fresh recruitment tests? | Explained. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 13 hours ago"
+        "Source: The Hindu",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-4964858428050959476",
+      "id": "art-edt-4614693692124799545",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
+      "title": "Lok Sabha Passes Delimitation Bill 2026: Will India’s Parliament Have 850 Members?",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "Lok Sabha Passes Delimitation Bill 2026: Will India’s Parliament Have 850 Members?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 4 hours ago"
+        "Source: StudyIQ",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-2737338356480470759",
+      "id": "art-eco-8633185235288983517",
       "category": "Economy & Industry Hiring",
       "title": "US job openings rise by 214,000 to 7.739 million in October, their highest level since May 2024, even as",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4220721398544744679",
+      "id": "art-eco-2591909573763133002",
+      "category": "Economy & Industry Hiring",
+      "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2220533750658504210",
       "category": "Economy & Industry Hiring",
       "title": "Data entry, admin jobs face highest risk of AI-driven job losses: WEF report",
       "tag": "REPORTED",
@@ -433,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3746138871460293559",
+      "id": "art-eco-5092261263110250596",
       "category": "Economy & Industry Hiring",
-      "title": "Corporate India’s Disability Inclusion Challenge Goes Beyond Recruitment",
+      "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
-      "sources": "TradingView",
-      "body": "Corporate India’s Disability Inclusion Challenge Goes Beyond Recruitment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: TradingView",
-        "Timeline: 6 hours ago"
+        "Source: Livemint",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-2163807957898198941",
+      "id": "art-eco-1838152941198241790",
       "category": "Economy & Industry Hiring",
       "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
       "tag": "REPORTED",
@@ -453,103 +465,91 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-8698340985975676867",
+      "id": "art-eco-7950228734144821354",
       "category": "Economy & Industry Hiring",
-      "title": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group",
+      "title": "Corporate India’s Disability Inclusion Challenge Goes Beyond Recruitment",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "TradingView",
+      "body": "Corporate India’s Disability Inclusion Challenge Goes Beyond Recruitment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 16 hours ago"
+        "Source: TradingView",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-7822866896305851322",
-      "category": "Economy & Industry Hiring",
-      "title": "Zerodha CEO Nithin Kamath: AI does not seem to be leading to widespread job cuts in India right now, but",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Zerodha CEO Nithin Kamath: AI does not seem to be leading to widespread job cuts in India right now, but. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8962475146872193987",
+      "id": "art-gov-2388744297761310283",
       "category": "Governance & Schemes Desk",
-      "title": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in",
+      "title": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1733653367223051490",
+      "category": "Governance & Schemes Desk",
+      "title": "RSSB Teaching Associate Exam Date 2026 Out, Check Shifts & Schedule",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RSSB Teaching Associate Exam Date 2026 Out, Check Shifts & Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-942614264578825609",
+      "category": "Governance & Schemes Desk",
+      "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2472874992930239804",
+      "id": "art-gov-8683086416588362392",
       "category": "Governance & Schemes Desk",
-      "title": "This is how long it takes to be hired into the federal public service",
+      "title": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here",
       "tag": "CONFIRMED",
-      "sources": "CTV News",
-      "body": "This is how long it takes to be hired into the federal public service. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: CTV News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2537480826405530892",
-      "category": "Governance & Schemes Desk",
-      "title": "IIIT Pune Teaching Recruitment 2026 – Apply Online for 17 Assistant Professor Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIIT Pune Teaching Recruitment 2026 – Apply Online for 17 Assistant Professor Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Jagran Josh",
         "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-5656932246171946282",
+      "id": "art-gov-6599070891817417652",
       "category": "Governance & Schemes Desk",
-      "title": "IIFM Recruitment 2026: 7 Vacancies, Apply Online",
+      "title": "RRB Group D Notification 2027: Date, Vacancy & Application",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIFM Recruitment 2026: 7 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "RRB Group D Notification 2027: Date, Vacancy & Application. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
+        "Source: PW",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-399254245338269587",
+      "id": "art-gov-8034839736737186072",
       "category": "Governance & Schemes Desk",
-      "title": "NFDC General Manager Recruitment 2026 – Apply Online",
+      "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NFDC General Manager Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8150230759380746138",
-      "category": "Governance & Schemes Desk",
-      "title": "JKSSB Recruitment 2027 – Apply Online for 178 Driver, ANM and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JKSSB Recruitment 2027 – Apply Online for 178 Driver, ANM and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: 8 hours ago"
       ]
     }
   ]
