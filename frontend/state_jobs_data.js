@@ -397,8 +397,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Anganwadi Sahayika – 106 Posts",
         "qualification": "106 Posts",
         "last_date": "12TH, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795865565.pdf",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795865565.pdf",
+        "notification_url": "https://uppsc.up.nic.in",
+        "apply_url": "https://uppsc.up.nic.in",
         "status": "Application Open"
     },
     {
