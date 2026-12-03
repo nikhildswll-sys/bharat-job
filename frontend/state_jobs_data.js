@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-aiesl-04-12-2604-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "AIESL",
+        "post_name": "AIESL Vacancy 2026 - 60 Junior Aviation Technician (B1 stream), Junior Aviation Technician (B2 stream) and More PostsAIESL Vacancy 2026",
+        "vacancies": "Junior Aviation Technician (B1 stream), Junior Aviation Technician (B2 stream) and More – 60 Posts",
+        "qualification": "60 Posts",
+        "last_date": "12TH, ITI, Diploma",
+        "notification_url": "https://aiesl.in/public/storage/careers/documents/1796303332_6b1169e465dd5.pdf",
+        "apply_url": "https://aiesl.in/public/storage/careers/documents/1796303332_6b1169e465dd5.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-upsc-02-12-2602-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, Graduate, Post Graduate, B.Sc, B.Tech/B.E, Diploma, ITI, MBA/PGDM, M.Sc, PG Diploma",
         "notification_url": "https://jmi.ac.in/upload/advertisement/Advt_nt-No-012026-27_2026nov10.pdf",
         "apply_url": "https://www.jmi.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-nsic-21-11-2621-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "21/11/2621/11/2026",
-        "title": "NSIC",
-        "post_name": "NSIC Vacancy 2026 - 41 Chief General Manager, Manager and More PostsNSIC Vacancy 2026",
-        "vacancies": "Chief General Manager, Manager and More – 41 Posts",
-        "qualification": "41 Posts",
-        "last_date": "MBA/PGDM, B.Tech/B.E, Diploma, CA, ICWA",
-        "notification_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120163919.pdf",
-        "apply_url": "https://www.nsic.co.in/documents/PDFs/Careers/career_20261120163919.pdf",
         "status": "Application Open"
     },
     {
