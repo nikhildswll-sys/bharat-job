@@ -52,7 +52,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Maharashtra",
         "color": "blue",
         "portal": "https://mpsc.gov.in",
-        "count": 14
+        "count": 15
     },
     "punjab": {
         "name": "Punjab",
@@ -909,6 +909,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, M.Phil/Ph.D",
         "notification_url": "https://hau.ac.in/public/notification-documents/5832/1794121240.pdf",
         "apply_url": "https://hau.ac.in%20and%20https://recruitmentccshau.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-sbi-03-12-2603-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "03/12/2603/12/2026",
+        "title": "SBI",
+        "post_name": "SBI Vacancy 2026 - 60 Manager (Security), Deputy Manager (Security) PostsSBI Vacancy 2026",
+        "vacancies": "Manager (Security), Deputy Manager (Security) – 60 Posts",
+        "qualification": "60 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
+        "apply_url": "https://sbi.bank.in/documents/77530/57941334/03112026_1_ADV_Security+Officer.pdf/69e017fe-5e1c-6312-c285-8855f9882102?t=1793713497818",
         "status": "Application Open"
     },
     {
