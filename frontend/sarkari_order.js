@@ -1,39 +1,41 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "railway-rrb-station-master-2026",
+    "bseb-deled-2027",
+    "railway-rrc-nr-apprentice-2026",
+    "rrb-isolated-categories-2026",
+    "uppsc-various-posts-2026",
+    "upsc-13-2026-various-posts-2026",
     "upsc-cds-i-2027",
     "upsc-nda-na-i-2027",
     "up-tablet-laptop-e-kyc-portal-2026",
-    "rrc-cr-apprentice-2026",
     "pspcl-lineman-apprentice-2026",
     "upsssc-inter-12th-level-2026",
     "rbi-officer-grade-a-2026",
     "uptet-2027-feb-exam",
-    "rrb-isolated-categories-2026",
     "up-polytechnic-jeecup",
     "bpsc-aedo-nov26",
-    "railway-rrb-station-master-2026",
     "bpsc-ageqd-2026",
     "assam-rifles-technical-tradesman-2026",
     "exim-bank-mt-manager-2026",
-    "uppsc-various-posts-2026",
-    "upsc-13-2026-various-posts-2026",
-    "bseb-deled-2027",
     "sbi-sco-rajbhasha-adhikari-2026",
     "uksssc-draughtsman-other-post-2026",
     "uksssc-police-constable-2026",
     "bpsc-agriculture-various-post-2026",
-    "ecil-graduates-diploma-apprentices-2026"
+    "ecil-graduates-diploma-apprentices-2026",
+    "coconut-development-various-post-2026"
   ],
   "admit_cards": [
+    "upessc-prt-assistant-teacher-2026",
+    "rpsc-ras-2026",
+    "ssc-chsl-sep-2026",
+    "uppsc-atp-november25",
+    "ibps-po-x-2020",
     "2026-mp-police-constable-sep26",
     "bhel-artisan-various-trade-post-2026",
-    "rpsc-ras-2026",
-    "upessc-prt-assistant-teacher-2026",
     "upsssc-excise-constable-2026",
     "uksssc-group-c-scaler-2026",
-    "uppsc-atp-november25",
-    "ssc-chsl-sep-2026",
     "supreme-court-spa-2026",
     "supreme-court-sci-court-master-2026",
     "upsssc-stenographer-2025",
@@ -48,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-concerns-form",
     "upsssc-14-exam-2026",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
-    "upsssc-veterinary-18-exam-2026",
-    "upsssc-livestock-17-exam-2026"
+    "upsssc-veterinary-18-exam-2026"
   ],
   "results": [
     "ibps-clerk-16th-2026",
@@ -60,7 +61,6 @@ window.SARKARI_SLUG_ORDER = {
     "upcisb-cooperative-bank-2026",
     "up-special-tet-2026",
     "indian-army-agniveer-cee-2026",
-    "ibps-po-mt-xvi-2026",
     "upsssc-junior-analyst-food-result-2025",
     "rpsc-1st-grade-teacher-2025",
     "sbi-bank-clerk-mains-2025",
@@ -76,7 +76,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-first-2024",
     "ssc-chsl-2026",
     "railway-rrb-group-d-level-1-recruitment-2026-online",
-    "up-police-constable"
+    "up-police-constable",
+    "drdo-ceptam-11"
   ],
   "answer_keys": [
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
@@ -109,10 +110,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo"
   ],
   "admission": [
+    "bseb-deled",
     "up-tablet-laptop-e-kyc-portal",
     "nta-aissee",
     "up-polytechnic-jeecup",
-    "bseb-deled",
     "nta-jee-mains-session-i",
     "nta-cmat",
     "nta-niftee",

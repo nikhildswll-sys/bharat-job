@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 1
+        "count": 0
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -654,23 +654,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, Diploma, MSW",
         "notification_url": "https://cdn.s3waas.gov.in/s3cbcb58ac2e496207586df2854b17995f/uploads/2026/11/17956062704826.pdf",
         "apply_url": "https://rohtas.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "rajasthan-rssb-18-11-2618-11-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "18/11/2618/11/2026",
-        "title": "RSSB",
-        "post_name": "RSSB Vacancy 2026 - 1909 Junior Engineer PostsRSSB Junior Engineer Vacancy 2026",
-        "vacancies": "Junior Engineer – 1909 Posts",
-        "qualification": "1909 Posts",
-        "last_date": "B.Tech/B.E, Diploma",
-        "notification_url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1794922282.pdf",
-        "apply_url": "https://sso.rajasthan.gov.in/",
         "status": "Application Open"
     },
     {
