@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "DIC Recruitment 2026 – Apply Online for 2 Lead Developer, Database Admin Posts",
+    "title": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 03 December 2026",
-    "content": "DIC Recruitment 2026 – Apply Online for 2 Lead Developer, Database Admin Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 03 December 2026",
+    "content": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,170 +246,110 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6621667393827885789",
+      "id": "art-top-3923147415158149083",
       "category": "Jobs & Recruitment Desk",
-      "title": "LHMC Recruitment 2026: Walk-in for 3 Vacancies",
+      "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "LHMC Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 37 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6947305352967867777",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Mumbai Port Authority Specialist Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Mumbai Port Authority Specialist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 27 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4559276660019518385",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ECHS Recruitment 2026: 4 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ECHS Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1167380660857027788",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Delhi Recruitment 2026 – Apply Online for 10 Project Scientist, Project Manager and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Delhi Recruitment 2026 – Apply Online for 10 Project Scientist, Project Manager and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2295051901884234494",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TNRD Ramanathapuram Village Panchayat Secretary Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNRD Ramanathapuram Village Panchayat Secretary Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-320032244465479386",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Delhi Language Intern Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Delhi Language Intern Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 28 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7067132240483933523",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIT Rourkela Junior Research Fellow Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIT Rourkela Junior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6930347158301135145",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RPSC RAS admit card 2026 OUT: Download Prelims hall ticket through RPSC and Rajasthan SSO portals; downlo",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "RPSC RAS admit card 2026 OUT: Download Prelims hall ticket through RPSC and Rajasthan SSO portals; downlo. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5258169362036378234",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RSSB Teaching Associate Admit Card 2026 OUT (Today) at rssb.rajasthan.gov.in: Download Raj-CES Hall Ticket PDF Link",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RSSB Teaching Associate Admit Card 2026 OUT (Today) at rssb.rajasthan.gov.in: Download Raj-CES Hall Ticket PDF Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 40 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-6215694129587603141",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
-      "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Published: 58 minutes ago"
+        "Reported: 17 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7856884052663371539",
-      "category": "Admit Cards & Exam Desk",
-      "title": "KLEEE 2027 Admit Card Released; Direct Link to Download Phase 1 Hall Ticket Here",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "KLEEE 2027 Admit Card Released; Direct Link to Download Phase 1 Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-482494355829512089",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Will RRB NTPC & SSC CHSL Exams Be Cancelled in 2026? Check The Reasons Behind This",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Will RRB NTPC & SSC CHSL Exams Be Cancelled in 2026? Check The Reasons Behind This. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 1 hour ago"
+        "Source: Adda247",
+        "Reported: 18 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8542815239118477448",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET December 2026 Admit Card Link, Steps to Download",
-      "tag": "REPORTED",
-      "sources": "ummid.com",
-      "body": "CTET December 2026 Admit Card Link, Steps to Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-7189761171650202170",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KSFES Recruitment 2026 Notification Out For 476 Firefighter & Fire Station Officer Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KSFES Recruitment 2026 Notification Out For 476 Firefighter & Fire Station Officer Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: ummid.com",
-        "Published: 16 hours ago"
+        "Source: Adda247",
+        "Reported: 14 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3081858159534918927",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RPSC RAS Admit Card 2026 released today @rpsc.rajasthan.gov.in; Check the direct link here",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "RPSC RAS Admit Card 2026 released today @rpsc.rajasthan.gov.in; Check the direct link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-322209591717747282",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JKSSB Class 4 Recruitment 2026 Notification Out For 2863 MTS Posts, Apply Online Starts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JKSSB Class 4 Recruitment 2026 Notification Out For 2863 MTS Posts, Apply Online Starts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 39 minutes ago"
+        "Source: Adda247",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-eco-8109184018424167006",
+      "id": "art-top-8841610870058916439",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MP Police Constable Admit Card 2026 Out at esb.mp.gov.in, MPESB हॉल टिकट PDF डाउनलोड करें",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "MP Police Constable Admit Card 2026 Out at esb.mp.gov.in, MPESB हॉल टिकट PDF डाउनलोड करें. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5121397244796941955",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Supreme Court of India Admit Card 2026 Out For Senior Personal Assistant and Court Master Posts, Check Download Link",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Supreme Court of India Admit Card 2026 Out For Senior Personal Assistant and Court Master Posts, Check Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 23 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7046671360162855290",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UKSSSC Graduate Level Recruitment 2026 Notification OUT For 293 Patwari, Lekhpal & More Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UKSSSC Graduate Level Recruitment 2026 Notification OUT For 293 Patwari, Lekhpal & More Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-eco-8965268120318314603",
+      "category": "Economy & Industry Hiring",
+      "title": "Zerodha CEO Nithin Kamath: AI does not seem to be leading to widespread job cuts in India right now, but",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Zerodha CEO Nithin Kamath: AI does not seem to be leading to widespread job cuts in India right now, but. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 15 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-1042207597066230102",
       "category": "Economy & Industry Hiring",
       "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
       "tag": "REPORTED",
@@ -421,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8736066774937800440",
+      "id": "art-eco-2321089004177962437",
+      "category": "Economy & Industry Hiring",
+      "title": "Data entry, admin jobs face highest risk of AI-driven job losses: WEF report",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Data entry, admin jobs face highest risk of AI-driven job losses: WEF report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 16 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-4718615716572519121",
       "category": "Economy & Industry Hiring",
       "title": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group",
       "tag": "REPORTED",
@@ -433,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7212390365887713624",
+      "id": "art-eco-5038872567569876784",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -445,31 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4038996558174470454",
-      "category": "Economy & Industry Hiring",
-      "title": "India faces greater AI-driven job disruption than global average, WEF report finds",
-      "tag": "REPORTED",
-      "sources": "Connected to India",
-      "body": "India faces greater AI-driven job disruption than global average, WEF report finds. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Connected to India",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-2487836019997548747",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s tech job openings surge 29% in 2026, led by IT cos: Report",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "India’s tech job openings surge 29% in 2026, led by IT cos: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-2388372297279339623",
+      "id": "art-eco-3178556096433341419",
       "category": "Economy & Industry Hiring",
       "title": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report",
       "tag": "REPORTED",
@@ -481,75 +409,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2083087702636282382",
+      "id": "art-gov-5928739033655775636",
       "category": "Governance & Schemes Desk",
-      "title": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in",
+      "title": "UP Cabinet approves purchase of 25 lakh tablets for youth",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DD News",
+      "body": "UP Cabinet approves purchase of 25 lakh tablets for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: DD News",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5861047114649727497",
+      "category": "Governance & Schemes Desk",
+      "title": "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Adhikari",
+      "tag": "CONFIRMED",
+      "sources": "The Hindu",
+      "body": "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Adhikari. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Hindu",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7364019189341345835",
+      "category": "Governance & Schemes Desk",
+      "title": "West Bengal Targets Five Lakh Government Jobs in Five Years",
+      "tag": "CONFIRMED",
+      "sources": "GK Today",
+      "body": "West Bengal Targets Five Lakh Government Jobs in Five Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: GK Today",
+        "Update: 31 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-6004090715055492245",
+      "category": "Governance & Schemes Desk",
+      "title": "Government mustn’t sacrifice construction higher skills to tackle youth employment",
+      "tag": "CONFIRMED",
+      "sources": "Planning, Building & Construction Today",
+      "body": "Government mustn’t sacrifice construction higher skills to tackle youth employment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Planning, Building & Construction Today",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1692289373113343290",
+      "category": "Governance & Schemes Desk",
+      "title": "When barriers fall, new horizons open",
+      "tag": "CONFIRMED",
+      "sources": "United Nations Development Programme",
+      "body": "When barriers fall, new horizons open. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: United Nations Development Programme",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1723022240829134389",
+      "category": "Governance & Schemes Desk",
+      "title": "Government College of Education Srinagar organises Canvas Poster- Making Competition to observe World Aids Day 2026",
+      "tag": "CONFIRMED",
+      "sources": "JK MONITOR",
+      "body": "Government College of Education Srinagar organises Canvas Poster- Making Competition to observe World Aids Day 2026. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: JK MONITOR",
         "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-324692748650495161",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7416777778647160648",
-      "category": "Governance & Schemes Desk",
-      "title": "This is how long it takes to be hired into the federal public service",
-      "tag": "CONFIRMED",
-      "sources": "CTV News",
-      "body": "This is how long it takes to be hired into the federal public service. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: CTV News",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-416681920998964660",
-      "category": "Governance & Schemes Desk",
-      "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7973434644740987840",
-      "category": "Governance & Schemes Desk",
-      "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8850557936893937312",
-      "category": "Governance & Schemes Desk",
-      "title": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Assam Rifles Recruitment 2026 Out, Apply Online for 354 Technical & Tradesman Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
       ]
     }
   ]
