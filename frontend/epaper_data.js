@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3618791090065314834",
+      "id": "art-top-4867661672414557618",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Madurai Recruitment 2026 – Apply Online for 45 Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8791283499623705363",
+      "id": "art-top-5202541544289319347",
       "category": "Jobs & Recruitment Desk",
       "title": "AIESL Recruitment 2026 – Apply Online for 60 Junior Aviation Technician Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6242176890436787278",
+      "id": "art-top-891358602226757832",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Project Research Scientist I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4992881378608404767",
+      "id": "art-top-6808763796796366371",
       "category": "Jobs & Recruitment Desk",
       "title": "DIS Uttar Dinajpur Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-995660157987960619",
+      "id": "art-top-5108548341825213824",
       "category": "Jobs & Recruitment Desk",
       "title": "VIT Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "VIT Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2190964665789922728",
+      "id": "art-top-75764090635478525",
       "category": "Jobs & Recruitment Desk",
       "title": "I&PR State Information Commissioner Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5314457563464475727",
+      "id": "art-top-5150487178809926969",
       "category": "Jobs & Recruitment Desk",
       "title": "NIELIT Chennai Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIELIT Chennai Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2223887249524375754",
+      "id": "art-edt-7904080269753942729",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5684241395675255000",
+      "id": "art-edt-8523017401616708698",
       "category": "Admit Cards & Exam Desk",
       "title": "RAS Admit Card 2026 Out: Check how to download hall ticket; exam on December 6",
       "tag": "REPORTED",
@@ -361,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3791626965832712264",
-      "category": "Admit Cards & Exam Desk",
-      "title": "BBOSE Class 10 admit card 2026 released: Check exam dates, hall ticket download steps, scribe facility and guidelines",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "BBOSE Class 10 admit card 2026 released: Check exam dates, hall ticket download steps, scribe facility and guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1815289225369236909",
+      "id": "art-edt-5041127914503834264",
       "category": "Admit Cards & Exam Desk",
       "title": "BBOSE Class 10 admit card 2026 out: Check exam dates, steps to download and scribe facility details",
       "tag": "REPORTED",
@@ -385,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6533221260800300680",
+      "id": "art-edt-7274858444247974476",
+      "category": "Admit Cards & Exam Desk",
+      "title": "BBOSE Class 10 admit card 2026 released: Check exam dates, hall ticket download steps, scribe facility and guidelines",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "BBOSE Class 10 admit card 2026 released: Check exam dates, hall ticket download steps, scribe facility and guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5636564836362439955",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT (Today) at rssb.rajasthan.gov.in: Download Raj-CES Hall Ticket PDF Link",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1521456855693030767",
+      "id": "art-edt-377512691504897456",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP PGT Exam City 2026 Out, Download Your Exam District Intimation Slip",
+      "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "UP PGT Exam City 2026 Out, Download Your Exam District Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Career Power",
-        "Published: 3 hours ago"
+        "Source: Adda247",
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-3205750649102506110",
+      "id": "art-eco-5435371615365596806",
       "category": "Economy & Industry Hiring",
       "title": "US job openings rise by 214,000 to 7.739 million in October, their highest level since May 2024, even as",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8605891212073569839",
-      "category": "Economy & Industry Hiring",
-      "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4371120677722271425",
+      "id": "art-eco-7827345183355544506",
       "category": "Economy & Industry Hiring",
       "title": "Data entry, admin jobs face highest risk of AI-driven job losses: WEF report",
       "tag": "REPORTED",
@@ -445,31 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1931740368417388225",
-      "category": "Economy & Industry Hiring",
-      "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-7737334443403020913",
-      "category": "Economy & Industry Hiring",
-      "title": "28% of jobs in India to face disruption by 2032 as AI adoption rises, says WEF",
-      "tag": "REPORTED",
-      "sources": "Firstpost",
-      "body": "28% of jobs in India to face disruption by 2032 as AI adoption rises, says WEF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Firstpost",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3292071902116514192",
+      "id": "art-eco-1745724134855955476",
       "category": "Economy & Industry Hiring",
       "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
       "tag": "REPORTED",
@@ -481,7 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6209813883898765957",
+      "id": "art-eco-2839299967978183809",
+      "category": "Economy & Industry Hiring",
+      "title": "Corporate India’s Disability Inclusion Challenge Goes Beyond Recruitment",
+      "tag": "REPORTED",
+      "sources": "TradingView",
+      "body": "Corporate India’s Disability Inclusion Challenge Goes Beyond Recruitment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: TradingView",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-490102619448653222",
+      "category": "Economy & Industry Hiring",
+      "title": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7780151893526084149",
+      "category": "Economy & Industry Hiring",
+      "title": "Zerodha CEO Nithin Kamath: AI does not seem to be leading to widespread job cuts in India right now, but",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Zerodha CEO Nithin Kamath: AI does not seem to be leading to widespread job cuts in India right now, but. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4550874885804829818",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1369784255592136944",
+      "id": "art-gov-3485990892853427151",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3473002063897920863",
+      "id": "art-gov-1677619319104079301",
       "category": "Governance & Schemes Desk",
       "title": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 15 hours ago"
+        "Update: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-7249452465635938702",
+      "id": "art-gov-487169050300402747",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Notification 2027: Date, Vacancy & Application",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5879076882608445937",
+      "id": "art-gov-2735041994191515746",
       "category": "Governance & Schemes Desk",
       "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8205451882959009376",
+      "id": "art-gov-1919675565063316657",
       "category": "Governance & Schemes Desk",
       "title": "This is how long it takes to be hired into the federal public service",
       "tag": "CONFIRMED",
