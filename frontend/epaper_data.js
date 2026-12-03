@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2623516795913072610",
+      "id": "art-top-6529172876866353635",
       "category": "Jobs & Recruitment Desk",
-      "title": "MILIT Recruitment 2026 – Apply Online for 9 Adjunct Faculty Posts",
+      "title": "TESIS Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "MILIT Recruitment 2026 – Apply Online for 9 Adjunct Faculty Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "TESIS Recruitment 2026: Walk-in for 6 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5508260307206107090",
+      "id": "art-top-4928785460308549785",
       "category": "Jobs & Recruitment Desk",
       "title": "BECIL Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8484023980436870835",
+      "id": "art-top-2635003790314316883",
       "category": "Jobs & Recruitment Desk",
       "title": "ESIC Recruitment 2026: Walk-in for 27 Full Time/Part Time Specialist & Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-690579764145939169",
+      "id": "art-top-7184556326567523773",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Assam University Recruitment 2026: Walk-in for 4 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Assam University Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4409822375954036192",
       "category": "Jobs & Recruitment Desk",
       "title": "District Child Protection Unit Support Persons Recruitment 2026 – Apply Offline for 20 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6624220970468394640",
+      "id": "art-top-418565682450827779",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Mahabubabad Recruitment 2026: 126 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -306,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GMC Mahabubabad Recruitment 2026: 126 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7481293619012163362",
+      "id": "art-top-5258387352250374856",
       "category": "Jobs & Recruitment Desk",
       "title": "MDU Rohtak Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MDU Rohtak Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 22 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7152901066996442808",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Peddapalli District Court Recruitment 2026: 2 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Peddapalli District Court Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2374882348718142625",
+      "id": "art-edt-7606170137611497247",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan Public Services 2026 Admit Card Out: Check Recruitment Exam Details",
       "tag": "REPORTED",
@@ -345,23 +345,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Rajasthan Public Services 2026 Admit Card Out: Check Recruitment Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 55 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-1009654838452939176",
+      "id": "art-edt-7679899642113791236",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
+      "title": "RAS Admit Card 2026 Out: Check how to download hall ticket; exam on December 6",
       "tag": "REPORTED",
       "sources": "The Indian Express",
-      "body": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "RAS Admit Card 2026 Out: Check how to download hall ticket; exam on December 6. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 5 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-3049270396641574669",
+      "id": "art-edt-3956369096612519984",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC RAS admit card 2026 OUT: Download Prelims hall ticket through RPSC and Rajasthan SSO portals; downlo",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-252276764882657540",
+      "id": "art-edt-1741609895046299668",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5722166553656406606",
+      "id": "art-edt-1442895140512904301",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT (Today) at rssb.rajasthan.gov.in: Download Raj-CES Hall Ticket PDF Link",
       "tag": "REPORTED",
@@ -393,23 +393,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB Teaching Associate Admit Card 2026 OUT (Today) at rssb.rajasthan.gov.in: Download Raj-CES Hall Ticket PDF Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2117767368303620885",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RPSC RAS Admit Card 2026 released today @rpsc.rajasthan.gov.in; Check the direct link here",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "RPSC RAS Admit Card 2026 released today @rpsc.rajasthan.gov.in; Check the direct link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
         "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-951212790229261570",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET December 2026 Admit Card Link, Steps to Download",
-      "tag": "REPORTED",
-      "sources": "ummid.com",
-      "body": "CTET December 2026 Admit Card Link, Steps to Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: ummid.com",
-        "Published: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7717268727742101678",
+      "id": "art-eco-7392873223820304638",
       "category": "Economy & Industry Hiring",
       "title": "Zerodha CEO Nithin Kamath: AI does not seem to be leading to widespread job cuts in India right now, but",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3341247130416007745",
+      "id": "art-eco-6067269987762920538",
       "category": "Economy & Industry Hiring",
       "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7037624722484991264",
+      "id": "art-eco-7987222001834110747",
       "category": "Economy & Industry Hiring",
       "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
       "tag": "REPORTED",
@@ -445,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6061324834154509338",
+      "id": "art-eco-6093061474856900340",
       "category": "Economy & Industry Hiring",
-      "title": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group",
+      "title": "India to add 800 tech centres, 1 million jobs by 2030, Everest Group says",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Reuters",
+      "body": "India to add 800 tech centres, 1 million jobs by 2030, Everest Group says. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 6 hours ago"
+        "Source: Reuters",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-8020827273079486569",
+      "id": "art-eco-262574338848689348",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1006985053038603630",
+      "id": "art-eco-771123163237364015",
       "category": "Economy & Industry Hiring",
       "title": "US tech firm Flock Safety cuts nearly 28% of workforce, 3 in 10 employees affected",
       "tag": "REPORTED",
@@ -481,7 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8439068620268803923",
+      "id": "art-gov-7266630093289170902",
+      "category": "Governance & Schemes Desk",
+      "title": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 9 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-2533460746686662241",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
       "tag": "CONFIRMED",
@@ -493,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3419723699663696475",
-      "category": "Governance & Schemes Desk",
-      "title": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-917017930546996196",
+      "id": "art-gov-8040694755646797495",
       "category": "Governance & Schemes Desk",
       "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
       "tag": "CONFIRMED",
@@ -517,7 +517,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1366337792365649645",
+      "id": "art-gov-2361871508150897739",
+      "category": "Governance & Schemes Desk",
+      "title": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5912993762845215955",
+      "category": "Governance & Schemes Desk",
+      "title": "This is how long it takes to be hired into the federal public service",
+      "tag": "CONFIRMED",
+      "sources": "CTV News",
+      "body": "This is how long it takes to be hired into the federal public service. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: CTV News",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2325065757125375653",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in",
       "tag": "CONFIRMED",
@@ -526,30 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4910865639474112183",
-      "category": "Governance & Schemes Desk",
-      "title": "This is how long it takes to be hired into the federal public service",
-      "tag": "CONFIRMED",
-      "sources": "CTV News",
-      "body": "This is how long it takes to be hired into the federal public service. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: CTV News",
-        "Update: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-223427813920129726",
-      "category": "Governance & Schemes Desk",
-      "title": "RSSB Computer Instructor DV Notice 2026: Download List of Selected Candidates PDF at rssb.rajasthan.gov.in",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RSSB Computer Instructor DV Notice 2026: Download List of Selected Candidates PDF at rssb.rajasthan.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 21 hours ago"
       ]
     }
   ]
