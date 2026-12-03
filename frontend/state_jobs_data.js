@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 3
+        "count": 4
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1147,6 +1147,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, ITI, 12TH",
         "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013740.pdf",
         "apply_url": "https://mumbaiport.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-gmc-03-12-2603-12-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "03/12/2603/12/2026",
+        "title": "GMC",
+        "post_name": "GMC Vacancy 2026 - 49 Senior Resident PostsGMC Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 49 Posts",
+        "qualification": "49 Posts",
+        "last_date": "M.Phil/Ph.D, MS/MD",
+        "notification_url": "https://www.gmc.edu.in/_files/ugd/9090ab_a5e5ab82dc884b13b5482d9399ae026a.pdf",
+        "apply_url": "http://gmc.edu.in",
         "status": "Application Open"
     },
     {
