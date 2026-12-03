@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-office-of-the-deputy-commissioner-s-03-12-2603-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "03/12/2603/12/2026",
+        "title": "Office of the Deputy Commissioner Self Employment Amethi",
+        "post_name": "Office of the Deputy Commissioner Self Employment Amethi Vacancy 2026 - 155 BC Sakhi (Banking Correspondent Sakhi) PostsOffice of the Deputy Commissioner Self Employment Amethi BC Sakhi (Banking Correspondent Sakhi) Vacancy 2026",
+        "vacancies": "BC Sakhi (Banking Correspondent Sakhi) – 155 Posts",
+        "qualification": "155 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://cdn.s3waas.gov.in/s3cfa0860e83a4c3a763a7e62d825349f7/uploads/2026/12/17962960606863.pdf",
+        "apply_url": "https://amethi.nic.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-up-anganwadi-meerut-03-12-2603-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, MS/MD, DM, M.Ch",
         "notification_url": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/11/Advertisement-13.pdf",
         "apply_url": "https://aiimsgorakhpur.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-bhadohi-district-court-24-11-2624-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "24/11/2624/11/2026",
-        "title": "Bhadohi District Court",
-        "post_name": "Bhadohi District Court Vacancy 2026 - 40 Principal Assistant, Senior Assistant PostsBhadohi District Court Vacancy 2026",
-        "vacancies": "Principal Assistant, Senior Assistant – 40 Posts",
-        "qualification": "40 Posts",
-        "last_date": "Retired Staff",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05b5b0db7f3a77ca4fcf9eca57aa71/uploads/2026/11/2026112491.pdf",
-        "apply_url": "https://bhadohi.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
