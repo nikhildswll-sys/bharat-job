@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 5
+        "count": 6
     },
     "haryana": {
         "name": "Haryana",
@@ -671,6 +671,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1794922282.pdf",
         "apply_url": "https://sso.rajasthan.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-mppgcl-03-12-2603-12-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "03/12/2603/12/2026",
+        "title": "MPPGCL",
+        "post_name": "MPPGCL Vacancy 2026 - 36 Electrician, Fitter and More PostsMPPGCL Vacancy 2026",
+        "vacancies": "Electrician, Fitter and More – 36 Posts",
+        "qualification": "36 Posts",
+        "last_date": "ITI",
+        "notification_url": "https://mppgcl.mp.gov.in/CAREER/APPRENTICE_ADVT_THC_MPPGCL_SIRMOUR_2095_11112026.pdf",
+        "apply_url": "https://www.apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
