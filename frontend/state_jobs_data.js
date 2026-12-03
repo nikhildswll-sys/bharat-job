@@ -618,8 +618,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Assistant Education Development Officer – 935 Posts",
         "qualification": "935 Posts",
         "last_date": "Any Bachelors Degree",
-        "notification_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
-        "apply_url": "https://bpsconline.bihar.gov.in/",
+        "notification_url": "https://bpsc.bih.nic.in",
+        "apply_url": "https://bpsc.bih.nic.in",
         "status": "Application Open"
     },
     {
@@ -1196,8 +1196,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Clerk, Office Superintendent and More – 123 Posts",
         "qualification": "123 Posts",
         "last_date": "B.Com, B.Tech/B.E, 12TH, Any Masters Degree, CA, M.Phil/Ph.D, M.Lib",
-        "notification_url": "https://mbspsu.ac.in/api/assets/announcements/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7-1.pdf",
-        "apply_url": "https://www.mbspsu.ac.in/careers",
+        "notification_url": "https://sssb.punjab.gov.in",
+        "apply_url": "https://sssb.punjab.gov.in",
         "status": "Application Open"
     },
     {

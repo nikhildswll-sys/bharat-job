@@ -26,6 +26,7 @@ window.SARKARI_SLUG_ORDER = {
     "ecil-graduates-diploma-apprentices-2026"
   ],
   "admit_cards": [
+    "upessc-up-pgt-teacher-sept26",
     "upsssc-excise-constable-2026",
     "uksssc-group-c-scaler-2026",
     "uppsc-atp-november25",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-livestock-17-exam-2026",
     "upsssc-computer-operator-2026",
     "rcfl-management-trainee-august26",
-    "school-lecturer-special-june26",
-    "allahabad-high-court-ro-aro-ca-2026"
+    "school-lecturer-special-june26"
   ],
   "results": [
     "ibps-clerk-16th-2026",
