@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 5
+        "count": 6
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -1198,6 +1198,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Com, B.Tech/B.E, 12TH, Any Masters Degree, CA, M.Phil/Ph.D, M.Lib",
         "notification_url": "https://mbspsu.ac.in/api/assets/announcements/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7-1.pdf",
         "apply_url": "https://www.mbspsu.ac.in/careers",
+        "status": "Application Open"
+    },
+    {
+        "id": "jharkhand-ccl-03-12-2603-12-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "03/12/2603/12/2026",
+        "title": "CCL",
+        "post_name": "CCL Vacancy 2026 - 1181 Apprentice PostsCCL Apprentice Vacancy 2026",
+        "vacancies": "Apprentice – 1181 Posts",
+        "qualification": "1181 Posts",
+        "last_date": "10TH, 12TH, B.A, B.Com, B.Sc, Diploma, ITI, LLB",
+        "notification_url": "https://www.apprenticeshipindia.gov.in/",
+        "apply_url": "https://www.apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
