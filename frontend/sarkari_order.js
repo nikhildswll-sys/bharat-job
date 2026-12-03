@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "ukpsc-lower-pcs-2026",
     "up-tablet-laptop-e-kyc-portal-2026",
     "upsc-cds-i-2027",
     "upsc-nda-na-i-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-draughtsman-other-post-2026",
     "uksssc-police-constable-2026",
     "bpsc-agriculture-various-post-2026",
-    "ecil-graduates-diploma-apprentices-2026",
-    "coconut-development-various-post-2026"
+    "ecil-graduates-diploma-apprentices-2026"
   ],
   "admit_cards": [
     "upessc-prt-assistant-teacher-2026",
