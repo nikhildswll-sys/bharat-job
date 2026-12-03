@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1900122424733037039",
+      "id": "art-top-3352873557556988808",
       "category": "Jobs & Recruitment Desk",
       "title": "MILIT Recruitment 2026 – Apply Online for 9 Adjunct Faculty Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7024793154987082787",
+      "id": "art-top-754887145454069184",
       "category": "Jobs & Recruitment Desk",
       "title": "IIFM Assistant Professor Recruitment 2027 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-647829262507084095",
+      "id": "art-top-190402262795188240",
       "category": "Jobs & Recruitment Desk",
       "title": "MAMC Recruitment 2026 – Apply Online for 10 DEO, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-137452023381419030",
+      "id": "art-top-2889429212256849646",
       "category": "Jobs & Recruitment Desk",
       "title": "National Library Principal Library and Information Officer Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-893440803250781439",
+      "id": "art-top-3333423769054491562",
       "category": "Jobs & Recruitment Desk",
       "title": "DIC Database Admin Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7962667150681180953",
+      "id": "art-top-369152589509971740",
       "category": "Jobs & Recruitment Desk",
       "title": "VIT Faculty Positions Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "VIT Faculty Positions Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-959305725750737502",
+      "id": "art-top-2328549755294604889",
       "category": "Jobs & Recruitment Desk",
       "title": "MPDNLU Recruitment 2026 – Apply Online for 5 Research Assistant, Research Associate and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8627611709739720690",
+      "id": "art-edt-706675612895543713",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC entrance exam 2026 admit card released; candidates can download hall tickets here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3890257219389416996",
+      "id": "art-edt-5555199949006711475",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 Admit Card Link, Steps to Download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6049743201418342991",
+      "id": "art-edt-2252306181985321268",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1227313747783881235",
+      "id": "art-edt-3006995461210371849",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1929326041937023295",
+      "id": "art-edt-6386992717467329437",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT Admit Card 2027: Download Hall Ticket Before the December 6 Exam @consortiumofnlus.ac.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7834041118559204522",
+      "id": "art-edt-3606365668516694125",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test Admit Card Soon: Check Exam City Details From Official Website",
       "tag": "REPORTED",
@@ -409,31 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5716386165831028775",
-      "category": "Economy & Industry Hiring",
-      "title": "India to add 1 million jobs, 800 global capability centres by 2030: Report",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "India to add 1 million jobs, 800 global capability centres by 2030: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5380822246966094428",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s tech job openings surge 29% in 2026, led by IT cos: Report",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "India’s tech job openings surge 29% in 2026, led by IT cos: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-5735944742341542753",
+      "id": "art-eco-7285955577115010404",
       "category": "Economy & Industry Hiring",
       "title": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report",
       "tag": "REPORTED",
@@ -445,19 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2860625233800349214",
+      "id": "art-eco-7782470500379922040",
       "category": "Economy & Industry Hiring",
-      "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
+      "title": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett",
       "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Livemint",
-        "Timeline: Yesterday"
+        "Source: The Times of India",
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-4587105105586805027",
+      "id": "art-eco-5693999373587887247",
       "category": "Economy & Industry Hiring",
       "title": "India and UK sign agreement on social security for employees on short-term overseas assignments",
       "tag": "REPORTED",
@@ -469,19 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2239734604062351620",
+      "id": "art-eco-4043251281503974872",
       "category": "Economy & Industry Hiring",
-      "title": "Labour-intensive FDI is key to turning India's growth into jobs, resilience",
+      "title": "India to add 1 million jobs, 800 global capability centres by 2030: Report",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Labour-intensive FDI is key to turning India's growth into jobs, resilience. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "India to add 1 million jobs, 800 global capability centres by 2030: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 8 hours ago"
+        "Source: India Today",
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-1373398017979133861",
+      "id": "art-eco-7869785387206989797",
+      "category": "Economy & Industry Hiring",
+      "title": "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "'We've Made A Difficult Decision': Amazon Cuts More Jobs As Tech Giant Reshapes Teams For AI Push. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1597060980070079378",
+      "category": "Economy & Industry Hiring",
+      "title": "Tech hiring increase 29% in India; IT services jobs up by 88%",
+      "tag": "REPORTED",
+      "sources": "Inshorts",
+      "body": "Tech hiring increase 29% in India; IT services jobs up by 88%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Inshorts",
+        "Timeline: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1544162750952636828",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in",
       "tag": "CONFIRMED",
@@ -493,19 +493,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2534649928857623267",
+      "id": "art-gov-1027639709844933352",
       "category": "Governance & Schemes Desk",
-      "title": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates",
+      "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KGBV Recruitment 2026 OUT for 132 Vacancies, Check Eligibility and Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Education Times",
+      "body": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 18 hours ago"
+        "Source: Education Times",
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-1402787316094834702",
+      "id": "art-gov-3437740848225881706",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5801531554305248796",
+      "category": "Governance & Schemes Desk",
+      "title": "This is how long it takes to be hired into the federal public service",
+      "tag": "CONFIRMED",
+      "sources": "CTV News",
+      "body": "This is how long it takes to be hired into the federal public service. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: CTV News",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7015136322505019962",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -517,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-910420572881669254",
+      "id": "art-gov-7889896002834361731",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -526,30 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8045011158578303612",
-      "category": "Governance & Schemes Desk",
-      "title": "GIPMER Project Research Scientist I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GIPMER Project Research Scientist I Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6332681581460148964",
-      "category": "Governance & Schemes Desk",
-      "title": "RCFL Recruitment 2026: 81 Technician, Equipment Attendant and Junior Fireman Vacancies – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RCFL Recruitment 2026: 81 Technician, Equipment Attendant and Junior Fireman Vacancies – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 11 hours ago"
       ]
     }
   ]
