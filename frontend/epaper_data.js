@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3023736105266567135",
+      "id": "art-top-6107065862105201309",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Madurai Recruitment 2026 – Apply Online for 45 Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-83539730385866007",
+      "id": "art-top-356064322827542405",
       "category": "Jobs & Recruitment Desk",
       "title": "AIESL Recruitment 2026 – Apply Online for 60 Junior Aviation Technician Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6674676560801375745",
+      "id": "art-top-32099126510482373",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Project Research Scientist I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3999807054117384820",
+      "id": "art-top-6382009499155079513",
       "category": "Jobs & Recruitment Desk",
       "title": "DIS Uttar Dinajpur Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2434948184597412278",
+      "id": "art-top-1546893986672672159",
       "category": "Jobs & Recruitment Desk",
       "title": "VIT Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9136953848415346207",
+      "id": "art-top-2048776634330735207",
       "category": "Jobs & Recruitment Desk",
       "title": "I&PR State Information Commissioner Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6229888585168574484",
+      "id": "art-top-6146220123219102682",
       "category": "Jobs & Recruitment Desk",
       "title": "NIELIT Chennai Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8642596048824557878",
+      "id": "art-edt-4900889059431559228",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7897332313534879927",
+      "id": "art-edt-8117397735504593316",
       "category": "Admit Cards & Exam Desk",
       "title": "BBOSE Class 10 admit card 2026 out: Check exam dates, steps to download and scribe facility details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8635918314698842288",
+      "id": "art-edt-4276067719751160427",
       "category": "Admit Cards & Exam Desk",
       "title": "RAS Admit Card 2026 Out: Check how to download hall ticket; exam on December 6",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8670419125356118126",
+      "id": "art-edt-4197324926767516383",
       "category": "Admit Cards & Exam Desk",
       "title": "BBOSE Class 10 admit card 2026 released: Check exam dates, hall ticket download steps, scribe facility and guidelines",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7059104841218537821",
+      "id": "art-edt-1381279562949512203",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT (Today) at rssb.rajasthan.gov.in: Download Raj-CES Hall Ticket PDF Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3252857666207760845",
+      "id": "art-edt-1626864406135386483",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1200858332799701334",
+      "id": "art-eco-5007920887225458238",
       "category": "Economy & Industry Hiring",
       "title": "US job openings rise by 214,000 to 7.739 million in October, their highest level since May 2024, even as",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "US job openings rise by 214,000 to 7.739 million in October, their highest level since May 2024, even as. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-4307847048923876712",
+      "id": "art-eco-1540397748502686374",
       "category": "Economy & Industry Hiring",
       "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2480359891294807162",
-      "category": "Economy & Industry Hiring",
-      "title": "Data entry, admin jobs face highest risk of AI-driven job losses: WEF report",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Data entry, admin jobs face highest risk of AI-driven job losses: WEF report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5977487512322371491",
+      "id": "art-eco-3243581834924740980",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -457,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3681555010506482603",
+      "id": "art-eco-2625217593875579528",
       "category": "Economy & Industry Hiring",
-      "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
+      "title": "Data entry, admin jobs face highest risk of AI-driven job losses: WEF report",
       "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Data entry, admin jobs face highest risk of AI-driven job losses: WEF report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 19 hours ago"
+        "Source: India Today",
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-8605052226701011396",
+      "id": "art-eco-8986216683271309719",
       "category": "Economy & Industry Hiring",
       "title": "Corporate India’s Disability Inclusion Challenge Goes Beyond Recruitment",
       "tag": "REPORTED",
@@ -481,67 +469,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7997015256595038023",
-      "category": "Governance & Schemes Desk",
-      "title": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-2122472460290158206",
+      "category": "Economy & Industry Hiring",
+      "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 14 hours ago"
+        "Source: People Matters - HR News",
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-7481453760482464915",
+      "id": "art-gov-6884410831844051620",
       "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
+      "title": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in",
       "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Education Times",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5838870246338137144",
-      "category": "Governance & Schemes Desk",
-      "title": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1749322345310190295",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Notification 2027: Date, Vacancy & Application",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "RRB Group D Notification 2027: Date, Vacancy & Application. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4352023963215227894",
-      "category": "Governance & Schemes Desk",
-      "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News",
-      "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-9112373636607813932",
+      "id": "art-gov-5512772305363653422",
       "category": "Governance & Schemes Desk",
       "title": "This is how long it takes to be hired into the federal public service",
       "tag": "CONFIRMED",
@@ -550,6 +502,54 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: CTV News",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7548053158586589184",
+      "category": "Governance & Schemes Desk",
+      "title": "PESB Director (Refineries) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PESB Director (Refineries) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2470620769819240060",
+      "category": "Governance & Schemes Desk",
+      "title": "IIIT Pune Teaching Recruitment 2026 – Apply Online for 17 Assistant Professor Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIIT Pune Teaching Recruitment 2026 – Apply Online for 17 Assistant Professor Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7652096130849336435",
+      "category": "Governance & Schemes Desk",
+      "title": "Spices Board Recruitment 2026 – Apply Online for 11 Trainee Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Spices Board Recruitment 2026 – Apply Online for 11 Trainee Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1393479453358360649",
+      "category": "Governance & Schemes Desk",
+      "title": "SCTIMST Scientist C Recruitment 2026 – Apply Online for Medical and Non-Medical Post",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SCTIMST Scientist C Recruitment 2026 – Apply Online for Medical and Non-Medical Post. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 16 hours ago"
       ]
     }
   ]
