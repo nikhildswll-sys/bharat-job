@@ -80,6 +80,7 @@ window.SARKARI_SLUG_ORDER = {
     "drdo-ceptam-11"
   ],
   "answer_keys": [
+    "iim-cat",
     "2026-aibe-22th-aug26",
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
     "cisf-constable-driver-trade-test-dv-admit-card",
@@ -93,8 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-havildar-instructor",
     "upsssc-platoon-commander-block-organizer",
     "mpesb-subedar-steno-asi",
-    "upessc-ap-sep",
-    "ssc-je"
+    "upessc-ap-sep"
   ],
   "syllabus": [
     "rrb-isolated-categories",
