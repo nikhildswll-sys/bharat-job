@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5216313337093144130",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JAU Recruitment 2026: Walk-in for 4 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JAU Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2504684823949765000",
+      "id": "art-top-7864824830789461216",
       "category": "Jobs & Recruitment Desk",
       "title": "CEPI Assistant Custodian of Enemy Property Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +254,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CEPI Assistant Custodian of Enemy Property Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7450383775680890768",
+      "id": "art-top-3582597105588160144",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JAU Recruitment 2026: Walk-in for 4 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JAU Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3672859939876220257",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Haryana HHRC Assistant Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Haryana HHRC Assistant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 37 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8308623076805187005",
       "category": "Jobs & Recruitment Desk",
       "title": "Jadavpur University Project Fellow Recruitment 2026 – Apply Offline for 9 Posts",
       "tag": "CONFIRMED",
@@ -285,33 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1510374622674928447",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Haryana HHRC Assistant Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Haryana HHRC Assistant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 28 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3914654383082309016",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MyGov Video Editor Recruitment 2026 – Apply Online for 1 Post",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MyGov Video Editor Recruitment 2026 – Apply Online for 1 Post. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8528283874318467904",
+      "id": "art-top-3904466662170094429",
       "category": "Jobs & Recruitment Desk",
       "title": "TESIS Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
@@ -324,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6332289224803738870",
+      "id": "art-top-4495510361962319706",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MyGov Video Editor Recruitment 2026 – Apply Online for 1 Post",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MyGov Video Editor Recruitment 2026 – Apply Online for 1 Post. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3420377197768842443",
       "category": "Jobs & Recruitment Desk",
       "title": "BECIL IT Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-792457820050575452",
+      "id": "art-edt-3100439138091790652",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan Public Services 2026 Admit Card Out: Check Recruitment Exam Details",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Rajasthan Public Services 2026 Admit Card Out: Check Recruitment Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-7776377597412870049",
+      "id": "art-edt-6253142208891367897",
       "category": "Admit Cards & Exam Desk",
       "title": "RAS Admit Card 2026 Out: Check how to download hall ticket; exam on December 6",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5388058993796869354",
+      "id": "art-edt-1076210713362412397",
       "category": "Admit Cards & Exam Desk",
       "title": "BBOSE Class 10 admit card 2026 out: Check exam dates, steps to download and scribe facility details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5075652757872631466",
+      "id": "art-edt-860167063844700547",
       "category": "Admit Cards & Exam Desk",
       "title": "BBOSE Class 10 admit card 2026 out; practical exams from December 10",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6828835330112900126",
+      "id": "art-edt-1284301204140705936",
       "category": "Admit Cards & Exam Desk",
       "title": "KLEEE 2027 Admit Card Released; Direct Link to Download Phase 1 Hall Ticket Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5763680582401112727",
+      "id": "art-edt-8987435599450198471",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 7 minutes ago"
+        "Published: 17 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8830842933726522969",
+      "id": "art-eco-288682768696857042",
       "category": "Economy & Industry Hiring",
       "title": "Zerodha CEO Nithin Kamath: AI does not seem to be leading to widespread job cuts in India right now, but",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1892242130550294990",
+      "id": "art-eco-8737300688390664084",
+      "category": "Economy & Industry Hiring",
+      "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2695912106908875744",
       "category": "Economy & Industry Hiring",
       "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
       "tag": "REPORTED",
@@ -433,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6490240850371897181",
+      "id": "art-eco-3516938486265794362",
       "category": "Economy & Industry Hiring",
-      "title": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group",
+      "title": "India to add 800 tech centres, 1 million jobs by 2030, Everest Group says",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Reuters",
+      "body": "India to add 800 tech centres, 1 million jobs by 2030, Everest Group says. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 8 hours ago"
+        "Source: Reuters",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-7735508330381726618",
+      "id": "art-eco-9021547931762733838",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -457,99 +469,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4602228077049612372",
+      "id": "art-eco-2739558104472354426",
       "category": "Economy & Industry Hiring",
-      "title": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report",
-      "tag": "REPORTED",
-      "sources": "TradingView",
-      "body": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TradingView",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2009990835212891161",
-      "category": "Economy & Industry Hiring",
-      "title": "India to add 1 million jobs, 800 global capability centres by 2030: Report",
+      "title": "US tech firm Flock Safety cuts nearly 28% of workforce, 3 in 10 employees affected",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "India to add 1 million jobs, 800 global capability centres by 2030: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "US tech firm Flock Safety cuts nearly 28% of workforce, 3 in 10 employees affected. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: Yesterday"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-5851450552317661177",
+      "id": "art-gov-5839925517837744160",
       "category": "Governance & Schemes Desk",
-      "title": "Safeguarding interests of OBCs is important responsibility: Gov",
+      "title": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
-      "sources": "Garhwal Post",
-      "body": "Safeguarding interests of OBCs is important responsibility: Gov. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Garhwal Post",
-        "Update: 7 minutes ago"
+        "Source: Jagran Josh",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-1588326958398474015",
+      "id": "art-gov-2083217761313823785",
       "category": "Governance & Schemes Desk",
-      "title": "West Bengal Targets Five Lakh Government Jobs in Five Years",
+      "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
       "tag": "CONFIRMED",
-      "sources": "GK Today",
-      "body": "West Bengal Targets Five Lakh Government Jobs in Five Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Education Times",
+      "body": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: GK Today",
+        "Source: Education Times",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6014793233799460057",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1459684563987274104",
+      "category": "Governance & Schemes Desk",
+      "title": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-2022378032241376707",
+      "id": "art-gov-4813481055293312685",
       "category": "Governance & Schemes Desk",
-      "title": "PM Modi highlights PMVBRY as key driver of job creation and youth empowerment",
+      "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News",
       "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "PM Modi highlights PMVBRY as key driver of job creation and youth empowerment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DD News",
-        "Update: 15 hours ago"
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: 59 minutes ago"
       ]
     },
     {
-      "id": "art-gov-1433134794557716254",
+      "id": "art-gov-7973742677010352787",
       "category": "Governance & Schemes Desk",
-      "title": "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Adhikari",
+      "title": "This is how long it takes to be hired into the federal public service",
       "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Adhikari. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "CTV News",
+      "body": "This is how long it takes to be hired into the federal public service. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Hindu",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1361768930405162776",
-      "category": "Governance & Schemes Desk",
-      "title": "Young entrepreneurs to get living costs support in £35m Government scheme",
-      "tag": "CONFIRMED",
-      "sources": "AOL.co.uk",
-      "body": "Young entrepreneurs to get living costs support in £35m Government scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AOL.co.uk",
-        "Update: 17 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-531653210272697981",
-      "category": "Governance & Schemes Desk",
-      "title": "Government mustn’t sacrifice construction higher skills to tackle youth employment",
-      "tag": "CONFIRMED",
-      "sources": "Planning, Building & Construction Today",
-      "body": "Government mustn’t sacrifice construction higher skills to tackle youth employment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Planning, Building & Construction Today",
-        "Update: 20 hours ago"
+        "Source: CTV News",
+        "Update: 22 hours ago"
       ]
     }
   ]
