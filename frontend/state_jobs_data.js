@@ -108,8 +108,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Combined Defence Services Examination (I), 2027 – 451 Posts",
         "qualification": "451 Posts",
         "last_date": "Graduate, B.Sc, B.Tech/B.E",
-        "notification_url": "https://dsssb.delhi.gov.in",
-        "apply_url": "https://dsssb.delhi.gov.in",
+        "notification_url": "https://www.upsc.gov.in/exam-notification/",
+        "apply_url": "https://www.upsc.gov.in/",
         "status": "Application Open"
     },
     {
