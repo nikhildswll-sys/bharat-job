@@ -26,6 +26,7 @@ window.SARKARI_SLUG_ORDER = {
     "ecil-graduates-diploma-apprentices-2026"
   ],
   "admit_cards": [
+    "2026-mp-police-constable-sep26",
     "bhel-artisan-various-trade-post-2026",
     "rpsc-ras-2026",
     "upessc-prt-assistant-teacher-2026",
@@ -48,8 +49,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-14-exam-2026",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "upsssc-veterinary-18-exam-2026",
-    "upsssc-livestock-17-exam-2026",
-    "upsssc-computer-operator-2026"
+    "upsssc-livestock-17-exam-2026"
   ],
   "results": [
     "ibps-clerk-16th-2026",
