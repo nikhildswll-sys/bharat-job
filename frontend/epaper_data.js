@@ -246,33 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9127793633092369613",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Assam University Recruitment 2026: Walk-in for 4 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Assam University Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1353008586357980137",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPPGCL Recruitment 2026 – Apply Online for 36 Electrician, Fitter and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPPGCL Recruitment 2026 – Apply Online for 36 Electrician, Fitter and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8716994262510546040",
+      "id": "art-top-2100779487739071609",
       "category": "Jobs & Recruitment Desk",
       "title": "MILIT Recruitment 2026 – Apply Online for 9 Adjunct Faculty Posts",
       "tag": "CONFIRMED",
@@ -285,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4536198830470467771",
+      "id": "art-top-8979072632955260421",
       "category": "Jobs & Recruitment Desk",
       "title": "IIFM Assistant Professor Recruitment 2027 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIFM Assistant Professor Recruitment 2027 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2679393431367709044",
+      "id": "art-top-222205057602934613",
       "category": "Jobs & Recruitment Desk",
       "title": "MAMC Recruitment 2026 – Apply Online for 10 DEO, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2934307716250446500",
+      "id": "art-top-5816372770259106431",
       "category": "Jobs & Recruitment Desk",
       "title": "National Library Principal Library and Information Officer Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-837330961400662896",
+      "id": "art-top-8155387090510253019",
       "category": "Jobs & Recruitment Desk",
       "title": "DIC Database Admin Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5988271207650594246",
+      "id": "art-top-5413581745438027404",
+      "category": "Jobs & Recruitment Desk",
+      "title": "VIT Faculty Positions Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "VIT Faculty Positions Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6808504241261159083",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPDNLU Recruitment 2026 – Apply Online for 5 Research Assistant, Research Associate and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPDNLU Recruitment 2026 – Apply Online for 5 Research Assistant, Research Associate and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7621497796411719162",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC RAS admit card 2026 OUT: Download Prelims hall ticket through RPSC and Rajasthan SSO portals; downlo",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-523802110817777755",
+      "id": "art-edt-2307385084984770690",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 Admit Card Link, Steps to Download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4340695024679951693",
+      "id": "art-edt-4622759281337553927",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 correction window closes today on JOAPS portal; admit card expected in first week of January",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-442934841873588933",
+      "id": "art-edt-7504437693728153849",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Police Constable Admit Card 2026 (OUT): Direct Link to Download GD Hall Ticket PDF at esb.mp.gov.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5219527172952100525",
+      "id": "art-edt-3117775143082150462",
       "category": "Admit Cards & Exam Desk",
       "title": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DU SOL admit card 2026 out, download UG and PG hall ticket at sol.du.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 21 hours ago"
+        "Published: 22 hours ago"
       ]
     },
     {
-      "id": "art-edt-6653208309304546397",
+      "id": "art-edt-920129233317817774",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-3410171637206512597",
+      "id": "art-eco-1709158763988219061",
       "category": "Economy & Industry Hiring",
       "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
       "tag": "REPORTED",
@@ -417,23 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 16 minutes ago"
+        "Timeline: 26 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8161927092929345951",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
-      "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: DD News",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3713551502296980835",
+      "id": "art-eco-7258493345328149364",
       "category": "Economy & Industry Hiring",
       "title": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group",
       "tag": "REPORTED",
@@ -445,31 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3829762980134283309",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report",
-      "tag": "REPORTED",
-      "sources": "TradingView",
-      "body": "India’s GCC Industry To Add 1 Mn Jobs, 800 Centres By 2030: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TradingView",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5340774271016332814",
-      "category": "Economy & Industry Hiring",
-      "title": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Amazon lays off hundreds of employees across divisions; company says: We believe this structure will bett. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2108189166951721367",
+      "id": "art-eco-6191847596218213101",
       "category": "Economy & Industry Hiring",
       "title": "India to add 1 million jobs, 800 global capability centres by 2030: Report",
       "tag": "REPORTED",
@@ -481,7 +445,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-345058174098630405",
+      "id": "art-eco-7420995289738558369",
+      "category": "Economy & Industry Hiring",
+      "title": "US financial firms to hire 2,700 in India as global operations shift to cheaper hubs",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "US financial firms to hire 2,700 in India as global operations shift to cheaper hubs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-5502172684909280578",
+      "category": "Economy & Industry Hiring",
+      "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-667265386838293903",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s tech job openings surge 29% in 2026, led by IT cos: Report",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "India’s tech job openings surge 29% in 2026, led by IT cos: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-gov-5145402541613320616",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7029213580945747063",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in",
       "tag": "CONFIRMED",
@@ -493,43 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8132837503102814200",
-      "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process",
-      "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "Gujarat Police recruitment 2026: 13,152 posts including 12,752 Lokrakshak and 241 PSI vacancies, last date December 16, eligibility, fee and selection process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Education Times",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4003921371007462134",
-      "category": "Governance & Schemes Desk",
-      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-894758448352539091",
-      "category": "Governance & Schemes Desk",
-      "title": "This is how long it takes to be hired into the federal public service",
-      "tag": "CONFIRMED",
-      "sources": "CTV News",
-      "body": "This is how long it takes to be hired into the federal public service. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: CTV News",
-        "Update: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2313466782902915984",
+      "id": "art-gov-8401154033840913591",
       "category": "Governance & Schemes Desk",
       "title": "Central Government Holiday List 2027: Check Full List of Gazetted and Restricted Holidays",
       "tag": "CONFIRMED",
@@ -541,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7179069739239587641",
+      "id": "art-gov-3812275237714816852",
       "category": "Governance & Schemes Desk",
       "title": "UP ANM Cut Off 2026 OUT at upsssc.gov.in: Check Category-Wise Qualifying Marks-Download PDF",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-9101143300884929541",
+      "category": "Governance & Schemes Desk",
+      "title": "MP Police Constable Admit Card 2026 Out at esb.mp.gov.in, Download पुलिस कांस्टेबल Hall Ticket PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "MP Police Constable Admit Card 2026 Out at esb.mp.gov.in, Download पुलिस कांस्टेबल Hall Ticket PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-1090771550810706323",
+      "category": "Governance & Schemes Desk",
+      "title": "Government Jobs For Women In 2026: 10 Opportunities To Watch After Graduation",
+      "tag": "CONFIRMED",
+      "sources": "Herzindagi",
+      "body": "Government Jobs For Women In 2026: 10 Opportunities To Watch After Graduation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Herzindagi",
+        "Update: 18 hours ago"
       ]
     }
   ]
