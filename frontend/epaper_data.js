@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6603454007581267269",
+      "id": "art-top-5703822020674072497",
       "category": "Jobs & Recruitment Desk",
       "title": "BEE Part-Time Sector Expert Recruitment 2026 – Apply Offline for 10 Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BEE Part-Time Sector Expert Recruitment 2026 – Apply Offline for 10 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 49 minutes ago",
+        "Reported: 58 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8935996551300600320",
+      "id": "art-top-6033600404480092130",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Dindigul District Social Worker Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Dindigul District Social Worker Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-832727835050294536",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GSL Non-Executive Posts – Regular Recruitment 2026: 4 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GSL Non-Executive Posts – Regular Recruitment 2026: 4 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1901952850715387313",
       "category": "Jobs & Recruitment Desk",
       "title": "MH ESIS Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -272,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8820323571091504682",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GSL Non-Executive Posts – Regular Recruitment 2026: 4 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GSL Non-Executive Posts – Regular Recruitment 2026: 4 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4378983549049796353",
+      "id": "art-top-7798457541728963515",
       "category": "Jobs & Recruitment Desk",
       "title": "THSTI Highly Skilled (Executive Assistant) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -298,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8807212617813500686",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MSEZA Strategy Consultant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MSEZA Strategy Consultant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8022129313984776722",
+      "id": "art-top-5292547199131603002",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Karur Village Panchayat Secretary Recruitment 2026 – Apply Online for 36 Posts",
       "tag": "CONFIRMED",
@@ -319,25 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TNRD Karur Village Panchayat Secretary Recruitment 2026 – Apply Online for 36 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 42 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2187029501459485026",
+      "id": "art-top-2314274869354028588",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIPA Research Officer (Municipal Accounting) Recruitment 2026: Apply Online",
+      "title": "GU Recruitment 2026 – Apply Online for 3 Junior Research Fellow, Field Worker Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIPA Research Officer (Municipal Accounting) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "GU Recruitment 2026 – Apply Online for 3 Junior Research Fellow, Field Worker Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 42 minutes ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5629285851870827232",
+      "id": "art-edt-3094912299992189721",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT: Download Paper 2 Hall Ticket PDF at recruitment.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8800101586629730585",
+      "id": "art-edt-3927617775837185397",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6892302878029278438",
+      "id": "art-edt-2205460200478293604",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-193746453675005907",
+      "id": "art-edt-6264243246490467910",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-7590206456497089411",
+      "id": "art-edt-951269162590636522",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 43 minutes ago"
+        "Published: 52 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8696756747006606770",
+      "id": "art-edt-5603427997125443365",
       "category": "Admit Cards & Exam Desk",
       "title": "Christ University Entrance Test (CUET) 2027 admit card Available for Download from 11 PM Today",
       "tag": "REPORTED",
@@ -405,23 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Christ University Entrance Test (CUET) 2027 admit card Available for Download from 11 PM Today. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-8876843949205416810",
-      "category": "Economy & Industry Hiring",
-      "title": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment",
-      "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: DD News",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-5961103508825866508",
+      "id": "art-eco-4232094002566706355",
       "category": "Economy & Industry Hiring",
       "title": "Over 1.5 lakh tech employees laid off in 2026: Amazon, Oracle, Meta, Microsoft and other companies that a",
       "tag": "REPORTED",
@@ -433,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6330370989988541639",
+      "id": "art-eco-2040825801145554645",
       "category": "Economy & Industry Hiring",
       "title": "Global job market to add 89 million net jobs by 2032, but skills gap threatens transition: WEF",
       "tag": "REPORTED",
@@ -445,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5829482718709876219",
+      "id": "art-eco-4983547751615376579",
       "category": "Economy & Industry Hiring",
       "title": "Data entry, admin jobs face highest risk of AI-driven job losses: WEF report",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6697814937712944678",
+      "id": "art-eco-6019253945161175454",
       "category": "Economy & Industry Hiring",
       "title": "WEF Report Projects AI Will Disrupt 28% of Jobs in India by 2032 as AI Specialist Demand Surges",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8067339073158667662",
+      "id": "art-eco-2162392360867323584",
+      "category": "Economy & Industry Hiring",
+      "title": "India services PMI rises to 54.1 in August; employment growth hits 15-month high",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "India services PMI rises to 54.1 in August; employment growth hits 15-month high. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-4177796305329481340",
       "category": "Economy & Industry Hiring",
       "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
       "tag": "REPORTED",
@@ -481,31 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5217536271415638284",
+      "id": "art-gov-5556269409935014527",
       "category": "Governance & Schemes Desk",
-      "title": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in",
+      "title": "NBEMS Result 2026 Released at natboard.edu.in, Download Group A, B & C Various Post Result PDF Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "NBEMS Result 2026 Released at natboard.edu.in, Download Group A, B & C Various Post Result PDF Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-2581968341535555942",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Notification 2027: Date, Vacancy & Application",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "RRB Group D Notification 2027: Date, Vacancy & Application. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1482915992881862638",
+      "id": "art-gov-2708968567401540152",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -517,7 +505,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-839798485359596818",
+      "id": "art-gov-7346724849898140286",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1396831387402826789",
+      "category": "Governance & Schemes Desk",
+      "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5884510780501332226",
       "category": "Governance & Schemes Desk",
       "title": "This is how long it takes to be hired into the federal public service",
       "tag": "CONFIRMED",
@@ -529,27 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8333951688622823056",
+      "id": "art-gov-5943333221425163615",
       "category": "Governance & Schemes Desk",
-      "title": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2518645121979548126",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 1 hour ago"
       ]
     }
   ]
