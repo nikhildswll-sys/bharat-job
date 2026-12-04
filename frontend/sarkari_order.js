@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-draughtsman-other-post-2026"
   ],
   "admit_cards": [
+    "cisf-paramadical-june-2026",
     "ssb-constable-tradesman-mar26",
     "allahabad-high-court-ro-aro-ca-2026",
     "up-board-exam-2027",
@@ -48,8 +49,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bssc-field-assistant-pre-result-2026",
     "hppsc-hpas-aug26",
     "upsssc-calendar-apr22",
-    "ssb-hc-ministerial-jul21",
-    "rrb-ntpc-graduate-level-06-2026"
+    "ssb-hc-ministerial-jul21"
   ],
   "results": [
     "ssc-cpo-si-paper-i-2025",
