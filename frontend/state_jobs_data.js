@@ -1201,6 +1201,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "punjab-pilbs-04-12-2604-12-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "PILBS",
+        "post_name": "PILBS Vacancy 2026 - 60 Operation Theatre Technician, Professor and More PostsPILBS Vacancy 2026",
+        "vacancies": "Operation Theatre Technician, Professor and More – 60 Posts",
+        "qualification": "60 Posts",
+        "last_date": "B.Sc, DM, DNB, M.Ch, MS/MD",
+        "notification_url": "https://pilbs.punjab.gov.in/media/documents/advertisement.pdf",
+        "apply_url": "https://pilbs.punjab.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "punjab-gmc-03-12-2603-12-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -1215,23 +1232,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "M.Phil/Ph.D, MS/MD",
         "notification_url": "https://www.gmc.edu.in/_files/ugd/9090ab_a5e5ab82dc884b13b5482d9399ae026a.pdf",
         "apply_url": "http://gmc.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-pilbs-02-12-2602-12-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "02/12/2602/12/2026",
-        "title": "PILBS",
-        "post_name": "PILBS Vacancy 2026 - 60 Operation Theatre Technician, Professor and More PostsPILBS Vacancy 2026",
-        "vacancies": "Operation Theatre Technician, Professor and More – 60 Posts",
-        "qualification": "60 Posts",
-        "last_date": "B.Sc, DM, DNB, M.Ch, MS/MD",
-        "notification_url": "https://pilbs.punjab.gov.in/media/documents/advertisement.pdf",
-        "apply_url": "https://pilbs.punjab.gov.in",
         "status": "Application Open"
     },
     {
