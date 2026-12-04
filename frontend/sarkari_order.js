@@ -23,8 +23,7 @@ window.SARKARI_SLUG_ORDER = {
     "exim-bank-mt-manager-2026",
     "sbi-sco-rajbhasha-adhikari-2026",
     "uksssc-draughtsman-other-post-2026",
-    "uksssc-police-constable-2026",
-    "bpsc-agriculture-various-post-2026"
+    "uksssc-police-constable-2026"
   ],
   "admit_cards": [
     "allahabad-high-court-ro-aro-ca-2026",
