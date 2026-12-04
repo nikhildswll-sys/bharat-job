@@ -32,7 +32,7 @@ window.SARKARI_SLUG_ORDER = {
     "allahabad-high-court-ro-aro-ca-2026",
     "up-board-exam-2027",
     "ssc-chsl-sep-2026",
-    "upessc-prt-assistant-teacher-2026",
+    "rpsc-physical-edu-teacher-08-2022",
     "rpsc-ras-2026",
     "uppsc-atp-november25",
     "ibps-po-x-2020",
@@ -49,9 +49,11 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bssc-field-assistant-pre-result-2026",
     "hppsc-hpas-aug26",
     "upsssc-calendar-apr22",
-    "ssb-hc-ministerial-jul21"
+    "ssb-hc-ministerial-jul21",
+    "rrb-ntpc-graduate-level-06-2026"
   ],
   "results": [
+    "upessc-prt-assistant-teacher-2026",
     "ssc-cpo-si-paper-i-2025",
     "nbems-various-post-2026",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
@@ -75,10 +77,10 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-assistant-2026",
     "upessc-principal-2026",
     "bpsc-apo-2026",
-    "ssc-je-2026",
-    "uppsc-lt-grade-assistant-teacher-2026"
+    "ssc-je-2026"
   ],
   "answer_keys": [
+    "upessc-prt-assistant-teacher",
     "ssc-cpo-si-paper-i",
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
     "cisf-constable-driver-trade-test-dv-admit-card",
@@ -92,8 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "concor-mt-assistant-officer",
     "mp-high-court-assistant-grade-iii",
     "upsssc-havildar-instructor",
-    "upsssc-platoon-commander-block-organizer",
-    "mpesb-subedar-steno-asi"
+    "upsssc-platoon-commander-block-organizer"
   ],
   "syllabus": [
     "rrb-isolated-categories",
