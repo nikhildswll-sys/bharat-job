@@ -1,12 +1,12 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "up-polytechnic-jeecup",
     "rbi-officer-grade-a-2026",
     "rrb-isolated-categories-2026",
     "uppsc-various-posts-2026",
     "upsc-13-2026-various-posts-2026",
     "uptet-2027-feb-exam",
-    "up-polytechnic-jeecup",
     "ccl-apprentice-2026",
     "ukpsc-lower-pcs-2026",
     "up-tablet-laptop-e-kyc-portal-2026",
