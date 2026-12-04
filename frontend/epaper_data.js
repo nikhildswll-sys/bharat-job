@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "SBC Exports Scientific Officer Recruitment 2026 – Walkin",
+    "title": "RRB Station Master CBAT 2026: Step-by-Step Guide, Qualifying Score and How To Practise",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 04 December 2026",
-    "content": "SBC Exports Scientific Officer Recruitment 2026 – Walkin. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 04 December 2026",
+    "content": "RRB Station Master CBAT 2026: Step-by-Step Guide, Qualifying Score and How To Practise. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9062665805241531428",
+      "id": "art-top-5466527056396644471",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Madurai Recruitment 2026 – Apply Online for 45 Senior Resident Posts",
+      "title": "RBI Grade A Recruitment 2026 Out @rbi.org.in, Check Eligibility and Exam Date For 40 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Madurai Recruitment 2026 – Apply Online for 45 Senior Resident Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RBI Grade A Recruitment 2026 Out @rbi.org.in, Check Eligibility and Exam Date For 40 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Source: Adda247",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3857580547398706163",
+      "id": "art-top-2436416747581465139",
       "category": "Jobs & Recruitment Desk",
-      "title": "PESB Director (Refineries) Recruitment 2026 – Apply Online",
+      "title": "RRB Station Master Preparation Strategy 2026, Check Subject-Wise Study Plan for CBT and CBAT",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Director (Refineries) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB Station Master Preparation Strategy 2026, Check Subject-Wise Study Plan for CBT and CBAT. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Source: Adda247",
+        "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-92340956583697006",
+      "id": "art-top-6347606772832578769",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIESL Recruitment 2026 – Apply Online for 60 Junior Aviation Technician Posts",
+      "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIESL Recruitment 2026 – Apply Online for 60 Junior Aviation Technician Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Source: Adda247",
+        "Reported: 20 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3405584044647231858",
+      "id": "art-top-7457278676746779128",
       "category": "Jobs & Recruitment Desk",
-      "title": "HBCH&RC Project Research Scientist I Recruitment 2026 – Walkin",
+      "title": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HBCH&RC Project Research Scientist I Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6699681152500137577",
+      "id": "art-top-6606024035961287434",
       "category": "Jobs & Recruitment Desk",
-      "title": "DIS Uttar Dinajpur Recruitment 2026: Walk-in for 12 Vacancies",
+      "title": "KEA FDA SDA Recruitment 2026 Out For 5431 Posts, Apply last Day Tomorrow (4 December)",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DIS Uttar Dinajpur Recruitment 2026: Walk-in for 12 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "KEA FDA SDA Recruitment 2026 Out For 5431 Posts, Apply last Day Tomorrow (4 December). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Source: Adda247",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4477802401136305703",
+      "id": "art-top-6177936070950165192",
       "category": "Jobs & Recruitment Desk",
-      "title": "VIT Faculty Recruitment 2026 – Apply Online",
+      "title": "Will RRB NTPC & SSC CHSL Exams Be Cancelled in 2026? Check The Reasons Behind This",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "VIT Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Will RRB NTPC & SSC CHSL Exams Be Cancelled in 2026? Check The Reasons Behind This. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1152079443763996903",
+      "id": "art-top-780525147152162121",
       "category": "Jobs & Recruitment Desk",
-      "title": "I&PR State Information Commissioner Recruitment 2027 – Apply Offline",
+      "title": "JKSSB Class 4 Recruitment 2026 Notification Out For 2863 MTS Posts, Apply Online Starts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "I&PR State Information Commissioner Recruitment 2027 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "JKSSB Class 4 Recruitment 2026 Notification Out For 2863 MTS Posts, Apply Online Starts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4889919625631288191",
+      "id": "art-edt-1519120008285750686",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8044040863415271891",
+      "id": "art-edt-4465654484708553195",
       "category": "Admit Cards & Exam Desk",
       "title": "BBOSE Class 10 admit card 2026 out: Check exam dates, steps to download and scribe facility details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1811361784612721010",
+      "id": "art-edt-2043298497680380632",
       "category": "Admit Cards & Exam Desk",
       "title": "RAS Admit Card 2026 Out: Check how to download hall ticket; exam on December 6",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3165224854629225890",
+      "id": "art-edt-5443828897286586586",
       "category": "Admit Cards & Exam Desk",
       "title": "BBOSE Class 10 admit card 2026 released: Check exam dates, hall ticket download steps, scribe facility and guidelines",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2931711550410019359",
+      "id": "art-edt-4945705808238066138",
       "category": "Admit Cards & Exam Desk",
       "title": "Christ University Entrance Test (CUET) 2027 admit card Available for Download from 11 PM Today",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1744540920661860552",
+      "id": "art-edt-2887415024696953078",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT (Today) at rssb.rajasthan.gov.in: Download Raj-CES Hall Ticket PDF Link",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8174879389665485978",
+      "id": "art-eco-5303618770859371351",
       "category": "Economy & Industry Hiring",
       "title": "US job openings rise by 214,000 to 7.739 million in October, their highest level since May 2024, even as",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3414838995894911332",
+      "id": "art-eco-6625967676199359803",
+      "category": "Economy & Industry Hiring",
+      "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5204955133539666384",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8653535891363309950",
+      "id": "art-eco-7163338628140883635",
       "category": "Economy & Industry Hiring",
       "title": "Global job market to add 89 million net jobs by 2032, but skills gap threatens transition: WEF",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7701462152521603833",
+      "id": "art-eco-129208721262744489",
       "category": "Economy & Industry Hiring",
       "title": "Corporate India’s Disability Inclusion Challenge Goes Beyond Recruitment",
       "tag": "REPORTED",
@@ -457,99 +469,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3661332528038734386",
+      "id": "art-eco-7510815196332330321",
       "category": "Economy & Industry Hiring",
-      "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
+      "title": "India to add 800 tech centres, 1 million jobs by 2030, Everest Group says",
       "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Reuters",
+      "body": "India to add 800 tech centres, 1 million jobs by 2030, Everest Group says. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-9084099712119819341",
-      "category": "Economy & Industry Hiring",
-      "title": "India to add 1 million jobs, 800 global capability centres by 2030: Report",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "India to add 1 million jobs, 800 global capability centres by 2030: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
+        "Source: Reuters",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4060442159157208323",
+      "id": "art-gov-9087753870583587827",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay",
+      "title": "UP Cabinet approves purchase of 25 lakh tablets for youth",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DD News",
+      "body": "UP Cabinet approves purchase of 25 lakh tablets for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: DD News",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3885559021266778072",
+      "category": "Governance & Schemes Desk",
+      "title": "NABARD Launches Campaign to Promote Entrepreneurship Among Rural Youth in Anantnag",
+      "tag": "CONFIRMED",
+      "sources": "Kashmir Convener",
+      "body": "NABARD Launches Campaign to Promote Entrepreneurship Among Rural Youth in Anantnag. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Kashmir Convener",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7527712585892011992",
+      "category": "Governance & Schemes Desk",
+      "title": "Safeguarding interests of OBCs is important responsibility: Gov",
+      "tag": "CONFIRMED",
+      "sources": "Garhwal Post",
+      "body": "Safeguarding interests of OBCs is important responsibility: Gov. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Garhwal Post",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3125510953596040353",
+      "category": "Governance & Schemes Desk",
+      "title": "The cost of chasing govt jobs: Why India’s youth are stuck in an exam cycle",
+      "tag": "CONFIRMED",
+      "sources": "ThePrint",
+      "body": "The cost of chasing govt jobs: Why India’s youth are stuck in an exam cycle. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ThePrint",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5549302393563729479",
+      "category": "Governance & Schemes Desk",
+      "title": "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Adhikari",
+      "tag": "CONFIRMED",
+      "sources": "The Hindu",
+      "body": "Five lakh jobs in five years; Bengal govt. will run at bullet train’s speed: CM Adhikari. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Hindu",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-61345807740574107",
+      "id": "art-gov-6379146223395637435",
       "category": "Governance & Schemes Desk",
-      "title": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in",
+      "title": "‘School to University’ initiative to provide career guidance in govt schools: Haryana",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ET Education",
+      "body": "‘School to University’ initiative to provide career guidance in govt schools: Haryana. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7959837584232791531",
-      "category": "Governance & Schemes Desk",
-      "title": "This is how long it takes to be hired into the federal public service",
-      "tag": "CONFIRMED",
-      "sources": "CTV News",
-      "body": "This is how long it takes to be hired into the federal public service. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: CTV News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3487621686256059844",
-      "category": "Governance & Schemes Desk",
-      "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: ET Education",
         "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7793909394004487288",
-      "category": "Governance & Schemes Desk",
-      "title": "IIIT Pune Teaching Recruitment 2026 – Apply Online for 17 Assistant Professor Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIIT Pune Teaching Recruitment 2026 – Apply Online for 17 Assistant Professor Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8208973030460211130",
-      "category": "Governance & Schemes Desk",
-      "title": "Spices Board Recruitment 2026 – Apply Online for 11 Trainee Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Spices Board Recruitment 2026 – Apply Online for 11 Trainee Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
       ]
     }
   ]
