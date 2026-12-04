@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 8
+        "count": 9
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -78,6 +78,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 };
 
 window.ROZGAR_STATE_JOBS = [
+    {
+        "id": "delhi-iocl-04-12-2604-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "IOCL",
+        "post_name": "IOCL Vacancy 2026 - 324 Trade Apprentice, Technician Apprentice PostsIOCL Vacancy 2026",
+        "vacancies": "Trade Apprentice, Technician Apprentice – 324 Posts",
+        "qualification": "324 Posts",
+        "last_date": "12TH, B.A, B.Com, B.Sc, Diploma, ITI",
+        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
     {
         "id": "delhi-national-seeds-corporation-04-12-2604-12-2026",
         "state_id": "delhi",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma, ITI, 10TH",
         "notification_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts_1.pdf",
         "apply_url": "https://dsssbonline.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-bhel-24-11-2624-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "24/11/2624/11/2026",
-        "title": "BHEL",
-        "post_name": "BHEL Vacancy 2026 - 415 Engineer/Executive Trainee & Supervisor Trainee PostsBHEL Engineer/Executive Trainee & Supervisor Trainee Vacancy 2026",
-        "vacancies": "Engineer/Executive Trainee & Supervisor Trainee – 415 Posts",
-        "qualification": "415 Posts",
-        "last_date": "B.B.A, B.Com, B.Tech/B.E, Diploma, CA, ICWA",
-        "notification_url": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
-        "apply_url": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
         "status": "Application Open"
     },
     {
@@ -790,6 +790,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Bachelors Degree, ITI, BPEd, M.Sc, MCA",
         "notification_url": "https://www.manit.ac.in/sites/default/files/documents/Advertisment_for_the_post_of_various_Group_B_and_Group_C_nonteaching_positions.pdf",
         "apply_url": "https://www.manit.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-iocl-04-12-2604-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "IOCL",
+        "post_name": "IOCL Vacancy 2026 - 324 Trade Apprentice, Technician Apprentice PostsIOCL Vacancy 2026",
+        "vacancies": "Trade Apprentice, Technician Apprentice – 324 Posts",
+        "qualification": "324 Posts",
+        "last_date": "12TH, B.A, B.Com, B.Sc, Diploma, ITI",
+        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
