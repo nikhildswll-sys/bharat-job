@@ -52,6 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-concerns-form"
   ],
   "results": [
+    "ssc-cpo-si-paper-i-2025",
     "nbems-various-post-2026",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
@@ -75,10 +76,10 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-principal-2026",
     "bpsc-apo-2026",
     "ssc-je-2026",
-    "uppsc-lt-grade-assistant-teacher-2026",
-    "upsc-nda-first-2024"
+    "uppsc-lt-grade-assistant-teacher-2026"
   ],
   "answer_keys": [
+    "ssc-cpo-si-paper-i",
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
     "cisf-constable-driver-trade-test-dv-admit-card",
     "cisf-constable-fire-dv-pet-pst-exam-date",
@@ -92,8 +93,7 @@ window.SARKARI_SLUG_ORDER = {
     "mp-high-court-assistant-grade-iii",
     "upsssc-havildar-instructor",
     "upsssc-platoon-commander-block-organizer",
-    "mpesb-subedar-steno-asi",
-    "upessc-ap-sep"
+    "mpesb-subedar-steno-asi"
   ],
   "syllabus": [
     "rrb-isolated-categories",

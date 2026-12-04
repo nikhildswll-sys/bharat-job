@@ -3,12 +3,12 @@
   "slug": "ssc-cpo-si-paper-i-2025",
   "source_url": "https://sarkariresult.com.cm/ssc-cpo-si-paper-i-2025/",
   "category_id": "results",
-  "title": "SSC CPO SI PET / PST Result 2026",
-  "short_title": "SSC CPO SI PET / PST Result 2026 - Out",
+  "title": "SSC CPO SI Paper-II Answer Key 2026",
+  "short_title": "SSC CPO SI 2025 Paper-II Answer Key - Out",
   "organization": "Staff Selection Commission (SSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Staff Selection Commission (SSC),has released thePET / PST Resulton itsofficial websitefor the Recruitment ofCPO SIExamination 2025.Theexamwas conducted in09-12 December 2025, and the last date to submit the application form was16 October 2025. Candidates can check theirPET / PST Resultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal.Thedirect linkis provided below.",
+  "short_info": "Staff Selection Commission (SSC),has released thePaper-II Answer Keyon itsofficial websitefor the Recruitment ofCPO SIExamination 2025.ThePaper-II Examwas conducted on28 November 2026, and the last date to submit the application form was16 October 2025. Candidates can check theirPaper-II Answer keyusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal.Thedirect linkis provided below.",
   "total_vacancies": "2861 Post",
   "important_dates": {
     "Online Apply Start Date": "26 September 2025",
@@ -23,7 +23,11 @@
     "Final Answer Key": "21 April 2026",
     "Marks": "21 April 2026",
     "PET / PST Date": "21 – 28 July 2026",
-    "PET / PST Result": "29 October 2026 Available Now"
+    "PET / PST Result": "29 October 2026",
+    "Paper-II Exam Date": "28 November 2026",
+    "Paper-II Exam City Details": "18 November 2026",
+    "Paper-II Admit Card": "25 November 2026",
+    "Paper-II Answer Key": "04 December 2026 Available Now"
   },
   "application_fee": {
     "General/ OBC/ EWS": "₹ 100/",
@@ -58,6 +62,27 @@
       }
     ],
     "download_notification": [
+      {
+        "label": "Check Paper-II Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Paper-II Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_18112026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Paper-II Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Exams_notice_02112026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
       {
         "label": "Check PET / PST Date Notice",
         "text": "Download PDF",
@@ -109,6 +134,13 @@
       }
     ],
     "download_admit_card": [
+      {
+        "label": "Download Paper-II Admit Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
       {
         "label": "Download PET / PST Admit Card",
         "text": "Click Here",
@@ -188,6 +220,13 @@
     ],
     "other_links": [
       {
+        "label": "Download Paper-II Answer Key",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
         "label": "Download Final Answer Key",
         "text": "Click Here",
         "url": "https://ssc.gov.in/login",
@@ -223,6 +262,48 @@
       "text": "Click Here",
       "url": "https://ssc.gov.in/",
       "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download Paper-II Answer Key",
+      "text": "Click Here",
+      "url": "https://ssc.gov.in/login",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Check Paper-II Answer Key Notice",
+      "text": "Download PDF",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Writeup_tentative_04122026.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download Paper-II Admit Card",
+      "text": "Click Here",
+      "url": "https://ssc.gov.in/login",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download Paper-II Exam City Details",
+      "text": "Click Here",
+      "url": "https://ssc.gov.in/login",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Check Paper-II Exam City Notice",
+      "text": "Download PDF",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_18112026.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "Check Paper-II Exam Date Notice",
+      "text": "Download PDF",
+      "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Exams_notice_02112026.pdf",
+      "is_pdf": true,
       "is_official_portal": true
     },
     {
