@@ -402,23 +402,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-gsvm-medical-college-01-12-2601-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "01/12/2601/12/2026",
-        "title": "GSVM Medical College",
-        "post_name": "GSVM Medical College Vacancy 2026 - 133 Professor, Associate Professor and More PostsGSVM Medical College Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 133 Posts",
-        "qualification": "133 Posts",
-        "last_date": "Post Graduate",
-        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/Notice-no-286.pdf",
-        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/Notice-no-286.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "up-iiit-lucknow-01-12-2601-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -586,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, MS/MD, PG Diploma",
         "notification_url": "https://sewayojan.up.nic.in/NEWS/ESIMedical251126.pdf",
         "apply_url": "http://uplabour.gov.in/ESIS",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-edcil-26-11-2626-11-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "EdCIL",
+        "post_name": "EdCIL Vacancy 2026 - 40 PGT Teacher (Computer Science/ICT), PGT Teacher (Mathematics) PostsEdCIL Vacancy 2026",
+        "vacancies": "PGT Teacher (Computer Science/ICT), PGT Teacher (Mathematics) – 40 Posts",
+        "qualification": "40 Posts",
+        "last_date": "Post Graduate, B.Ed",
+        "notification_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
+        "apply_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
         "status": "Application Open"
     },
     {
