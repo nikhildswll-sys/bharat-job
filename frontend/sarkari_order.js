@@ -2,12 +2,12 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "uksssc-police-constable-2026",
-    "nscl-national-seeds-2026",
-    "up-polytechnic-jeecup",
-    "rbi-officer-grade-a-2026",
     "rrb-isolated-categories-2026",
+    "rbi-officer-grade-a-2026",
     "uppsc-various-posts-2026",
     "upsc-13-2026-various-posts-2026",
+    "nscl-national-seeds-2026",
+    "up-polytechnic-jeecup",
     "uptet-2027-feb-exam",
     "ccl-apprentice-2026",
     "ukpsc-lower-pcs-2026",
