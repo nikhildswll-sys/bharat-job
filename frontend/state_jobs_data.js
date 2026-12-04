@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-crpf-04-12-2604-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "CRPF",
+        "post_name": "CRPF Vacancy 2026 - 30 Assistant Sub Inspector and Head Constable (Ministerial) PostsCRPF Vacancy 2026",
+        "vacancies": "Assistant Sub Inspector and Head Constable (Ministerial) – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://rect.crpf.gov.in/Upload/Recruitment/ADVERTISEMENT_NOTICE_360122026_ASSISTANT_SUB_INSPECTOR_STENOGRAPHER_AND_HEAD_CONSTABLE_MINISTERIAL_ON_COMPASSIONATE_GROUND-715.pdf",
+        "apply_url": "https://crpf.mha.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-iocl-04-12-2604-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, B.Sc",
         "notification_url": "https://recruitment.eil.co.in/hrdnew/others/79.pdf",
         "apply_url": "https://recruitment.eil.co.in/hrdnew/others/79.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dsssb-24-11-2624-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "24/11/2624/11/2026",
-        "title": "DSSSB",
-        "post_name": "DSSSB Vacancy 2026 - 1260 Junior Engineer and Multi-Tasking Staff PostsDSSSB Vacancy 2026",
-        "vacancies": "Junior Engineer and Multi-Tasking Staff – 1260 Posts",
-        "qualification": "1260 Posts",
-        "last_date": "B.Tech/B.E, Diploma, ITI, 10TH",
-        "notification_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_06_2026_j_e_electrical_mts_1.pdf",
-        "apply_url": "https://dsssbonline.nic.in/",
         "status": "Application Open"
     },
     {
