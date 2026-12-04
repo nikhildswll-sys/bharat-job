@@ -53,6 +53,9 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-vidhan-bhawan-guard-fire-guard-2026"
   ],
   "results": [
+    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
+    "cisf-constable-driver-trade-test-dv-admit-card-2025",
+    "cisf-constable-fire-dv-pet-pst-exam-date",
     "ibps-clerk-16th-2026",
     "upsc-engineering-services-final-result-2025",
     "cci-various-post-2026",
@@ -74,17 +77,14 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-je-2026",
     "uppsc-lt-grade-assistant-teacher-2026",
     "upsc-nda-first-2024",
-    "ssc-chsl-2026",
-    "railway-rrb-group-d-level-1-recruitment-2026-online",
-    "up-police-constable",
-    "drdo-ceptam-11"
+    "ssc-chsl-2026"
   ],
   "answer_keys": [
-    "iim-cat",
-    "2026-aibe-22th-aug26",
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
     "cisf-constable-driver-trade-test-dv-admit-card",
     "cisf-constable-fire-dv-pet-pst-exam-date",
+    "iim-cat",
+    "2026-aibe-22th-aug26",
     "ukpsc-upper-pcs",
     "upsssc-cane-supervisor",
     "upsssc-moharir",
