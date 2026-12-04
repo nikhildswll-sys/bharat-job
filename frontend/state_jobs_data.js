@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 6
+        "count": 5
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -1334,23 +1334,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 7th",
         "notification_url": "https://cdn.s3waas.gov.in/s3a760880003e7ddedfef56acb3b09697f/uploads/2026/11/17944722975418.pdf",
         "apply_url": "http://recruitment.Jharkhand.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-jshps-02-11-2602-11-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "02/11/2602/11/2026",
-        "title": "JSHPS",
-        "post_name": "JSHPS Vacancy 2026 - 637 Assistant, Block Assistant and More PostsJSHPS Vacancy 2026",
-        "vacancies": "Assistant, Block Assistant and More – 637 Posts",
-        "qualification": "637 Posts",
-        "last_date": "MBA/PGDM, B.Tech/B.E, Post Graduate, B.Sc, M.Sc, M.Com, BCA, MCA, CA, Graduate",
-        "notification_url": "https://recruitment.jharkhand.gov.in/RecruitmentDoc/Public/02-11-2026/02112026013436351JSHPS.PDF",
-        "apply_url": "https://recruitment.jharkhand.gov.in/",
         "status": "Application Open"
     },
     {
