@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4013038026437528023",
+      "id": "art-top-9062665805241531428",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Madurai Recruitment 2026 – Apply Online for 45 Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1129560585858157713",
+      "id": "art-top-3857580547398706163",
       "category": "Jobs & Recruitment Desk",
       "title": "PESB Director (Refineries) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5723276493328732185",
+      "id": "art-top-92340956583697006",
       "category": "Jobs & Recruitment Desk",
       "title": "AIESL Recruitment 2026 – Apply Online for 60 Junior Aviation Technician Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7543222398050664992",
+      "id": "art-top-3405584044647231858",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Project Research Scientist I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5165777553876129637",
+      "id": "art-top-6699681152500137577",
       "category": "Jobs & Recruitment Desk",
       "title": "DIS Uttar Dinajpur Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2828338699270779038",
+      "id": "art-top-4477802401136305703",
       "category": "Jobs & Recruitment Desk",
       "title": "VIT Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2931729665515710654",
+      "id": "art-top-1152079443763996903",
       "category": "Jobs & Recruitment Desk",
       "title": "I&PR State Information Commissioner Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5073889310729648244",
+      "id": "art-edt-4889919625631288191",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6029917694504442357",
+      "id": "art-edt-8044040863415271891",
       "category": "Admit Cards & Exam Desk",
       "title": "BBOSE Class 10 admit card 2026 out: Check exam dates, steps to download and scribe facility details",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BBOSE Class 10 admit card 2026 out: Check exam dates, steps to download and scribe facility details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 16 hours ago"
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-edt-2467194911246462725",
+      "id": "art-edt-1811361784612721010",
       "category": "Admit Cards & Exam Desk",
       "title": "RAS Admit Card 2026 Out: Check how to download hall ticket; exam on December 6",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8962038510975865439",
+      "id": "art-edt-3165224854629225890",
       "category": "Admit Cards & Exam Desk",
       "title": "BBOSE Class 10 admit card 2026 released: Check exam dates, hall ticket download steps, scribe facility and guidelines",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5741741559506539349",
+      "id": "art-edt-2931711550410019359",
       "category": "Admit Cards & Exam Desk",
       "title": "Christ University Entrance Test (CUET) 2027 admit card Available for Download from 11 PM Today",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2639952348642548777",
+      "id": "art-edt-1744540920661860552",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT (Today) at rssb.rajasthan.gov.in: Download Raj-CES Hall Ticket PDF Link",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8080676261010360616",
-      "category": "Economy & Industry Hiring",
-      "title": "Tech layoffs in India in 2026: AI push and restructuring have put over 18,000 jobs at risk",
-      "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "Tech layoffs in India in 2026: AI push and restructuring have put over 18,000 jobs at risk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Today",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-1521503428250974759",
+      "id": "art-eco-8174879389665485978",
       "category": "Economy & Industry Hiring",
       "title": "US job openings rise by 214,000 to 7.739 million in October, their highest level since May 2024, even as",
       "tag": "REPORTED",
@@ -433,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8735111211242050004",
-      "category": "Economy & Industry Hiring",
-      "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-115877021940107770",
+      "id": "art-eco-3414838995894911332",
       "category": "Economy & Industry Hiring",
       "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
@@ -457,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7699129230137823495",
+      "id": "art-eco-8653535891363309950",
       "category": "Economy & Industry Hiring",
       "title": "Global job market to add 89 million net jobs by 2032, but skills gap threatens transition: WEF",
       "tag": "REPORTED",
@@ -469,19 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2763537055628932612",
+      "id": "art-eco-7701462152521603833",
       "category": "Economy & Industry Hiring",
-      "title": "28% of jobs in India to face disruption by 2032 as AI adoption rises, says WEF",
+      "title": "Corporate India’s Disability Inclusion Challenge Goes Beyond Recruitment",
       "tag": "REPORTED",
-      "sources": "Firstpost",
-      "body": "28% of jobs in India to face disruption by 2032 as AI adoption rises, says WEF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "TradingView",
+      "body": "Corporate India’s Disability Inclusion Challenge Goes Beyond Recruitment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Firstpost",
-        "Timeline: 20 hours ago"
+        "Source: TradingView",
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-2443971766541840802",
+      "id": "art-eco-3661332528038734386",
+      "category": "Economy & Industry Hiring",
+      "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9084099712119819341",
+      "category": "Economy & Industry Hiring",
+      "title": "India to add 1 million jobs, 800 global capability centres by 2030: Report",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "India to add 1 million jobs, 800 global capability centres by 2030: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4060442159157208323",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4745436087912668147",
+      "id": "art-gov-61345807740574107",
       "category": "Governance & Schemes Desk",
       "title": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5385719807600059700",
+      "id": "art-gov-7959837584232791531",
       "category": "Governance & Schemes Desk",
       "title": "This is how long it takes to be hired into the federal public service",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7315145568514887700",
+      "id": "art-gov-3487621686256059844",
       "category": "Governance & Schemes Desk",
       "title": "AP DSC Notification 2026 Out for 2,721 posts, Check Vacancies and Eligibility at tet2dsc.apcfss.in.",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-645628918561214461",
+      "id": "art-gov-7793909394004487288",
       "category": "Governance & Schemes Desk",
       "title": "IIIT Pune Teaching Recruitment 2026 – Apply Online for 17 Assistant Professor Posts",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3506301742852244948",
+      "id": "art-gov-8208973030460211130",
       "category": "Governance & Schemes Desk",
       "title": "Spices Board Recruitment 2026 – Apply Online for 11 Trainee Posts",
       "tag": "CONFIRMED",
