@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rbi-officer-grade-a-2026",
     "rrb-isolated-categories-2026",
     "uppsc-various-posts-2026",
     "upsc-13-2026-various-posts-2026",
@@ -12,7 +13,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-cds-i-2027",
     "upsc-nda-na-i-2027",
     "upsssc-inter-12th-level-2026",
-    "rbi-officer-grade-a-2026",
     "railway-rrb-station-master-2026",
     "bseb-deled-2027",
     "railway-rrc-nr-apprentice-2026",
@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-vidhan-bhawan-guard-fire-guard-2026"
   ],
   "results": [
+    "nbems-various-post-2026",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "cisf-constable-fire-dv-pet-pst-exam-date",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-apo-2026",
     "ssc-je-2026",
     "uppsc-lt-grade-assistant-teacher-2026",
-    "upsc-nda-first-2024",
-    "ssc-chsl-2026"
+    "upsc-nda-first-2024"
   ],
   "answer_keys": [
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
