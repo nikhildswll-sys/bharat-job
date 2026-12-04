@@ -912,6 +912,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-rbi-04-12-2604-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "RBI",
+        "post_name": "RBI Vacancy 2026 - 40 Grade A Officer PostsRBI Grade A Officer Vacancy 2026",
+        "vacancies": "Grade A Officer – 40 Posts",
+        "qualification": "40 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://www.rbi.org.in/",
+        "apply_url": "https://www.rbi.org.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sbi-03-12-2603-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -994,23 +1011,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Tech/B.E, B.Sc, B.Com, B.A, B.B.A",
         "notification_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20for%20engagement%20of%20Apprentice%20Trainee_2.pdf",
         "apply_url": "https://nats.education.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-rbi-02-12-2602-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/12/2602/12/2026",
-        "title": "RBI",
-        "post_name": "RBI Vacancy 2026 - 40 Grade A Officer PostsRBI Grade A Officer Vacancy 2026",
-        "vacancies": "Grade A Officer – 40 Posts",
-        "qualification": "40 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://www.rbi.org.in/",
-        "apply_url": "https://www.rbi.org.in/",
         "status": "Application Open"
     },
     {
