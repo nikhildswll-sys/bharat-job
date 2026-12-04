@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-national-seeds-corporation-04-12-2604-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "National Seeds Corporation",
+        "post_name": "National Seeds Corporation Vacancy 2026 - 177 Management Trainee, Junior Officer and More PostsNational Seeds Corporation Vacancy 2026",
+        "vacancies": "Management Trainee, Junior Officer and More – 177 Posts",
+        "qualification": "177 Posts",
+        "last_date": "Diploma, B.Sc, M.Sc, B.Com, MBA/PGDM",
+        "notification_url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
+        "apply_url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiesl-04-12-2604-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.B.A, B.Com, B.Tech/B.E, Diploma, CA, ICWA",
         "notification_url": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
         "apply_url": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-jmi-24-11-2624-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "24/11/2624/11/2026",
-        "title": "JMI",
-        "post_name": "JMI Vacancy 2026 - 85 UDC, Assistant and More PostsJMI Vacancy 2026",
-        "vacancies": "UDC, Assistant and More – 85 Posts",
-        "qualification": "85 Posts",
-        "last_date": "10TH, 12TH, Graduate, Post Graduate, B.Sc, B.Tech/B.E, Diploma, ITI, MBA/PGDM, M.Sc, PG Diploma",
-        "notification_url": "https://jmi.ac.in/upload/advertisement/Advt_nt-No-012026-27_2026nov10.pdf",
-        "apply_url": "https://www.jmi.ac.in",
         "status": "Application Open"
     },
     {
