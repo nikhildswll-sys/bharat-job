@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 5
+        "count": 7
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,40 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, B.Ed",
         "notification_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
         "apply_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-dm-khagaria-04-12-2604-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "DM Khagaria",
+        "post_name": "DM Khagaria Vacancy 2026 - 48 Public Distribution System Dealer PostsDM Khagaria Public Distribution System Dealer Vacancy 2026",
+        "vacancies": "Public Distribution System Dealer – 48 Posts",
+        "qualification": "48 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdn.s3waas.gov.in/s3d61e4bbd6393c9111e6526ea173a7c8b/uploads/2026/12/17963857777692.pdf",
+        "apply_url": "https://khagaria.nic.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-collectorate-khagaria-04-12-2604-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "Collectorate, Khagaria",
+        "post_name": "Collectorate, Khagaria Vacancy 2026 - 83 PDS Dealer (Fair Price Shop) PostsCollectorate, Khagaria PDS Dealer (Fair Price Shop) Vacancy 2026",
+        "vacancies": "PDS Dealer (Fair Price Shop) – 83 Posts",
+        "qualification": "83 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdn.s3waas.gov.in/s3d61e4bbd6393c9111e6526ea173a7c8b/uploads/2026/12/17963850238259.pdf",
+        "apply_url": "https://khagaria.nic.in",
         "status": "Application Open"
     },
     {
