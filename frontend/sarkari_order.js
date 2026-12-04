@@ -28,10 +28,10 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admit_cards": [
     "up-board-exam-2027",
+    "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
     "rpsc-ras-2026",
     "uppsc-atp-november25",
-    "ssc-chsl-sep-2026",
     "ibps-po-x-2020",
     "2026-mp-police-constable-sep26",
     "bhel-artisan-various-trade-post-2026",
