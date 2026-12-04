@@ -49,8 +49,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-calendar-apr22",
     "ssb-hc-ministerial-jul21",
     "rrb-ntpc-graduate-level-06-2026",
-    "rrb-concerns-form",
-    "upsssc-14-exam-2026"
+    "rrb-concerns-form"
   ],
   "results": [
     "nbems-various-post-2026",
