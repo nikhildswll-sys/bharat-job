@@ -924,7 +924,7 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Grade A Officer – 40 Posts",
         "qualification": "40 Posts",
         "last_date": "Any Graduate",
-        "notification_url": "https://www.rbi.org.in/",
+        "notification_url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
         "apply_url": "https://www.rbi.org.in/",
         "status": "Application Open"
     },
