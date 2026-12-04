@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1593161616376771783",
+      "id": "art-top-5260350580382690554",
       "category": "Jobs & Recruitment Desk",
       "title": "MIL Recruitment 2026 – Apply Offline for 6 Manager, Assistant Manager Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5848152604821724412",
+      "id": "art-top-2583766372457032016",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Agartala Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3190456843465692967",
+      "id": "art-top-105299759476952906",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CRRI Young Professional-I (YP-I) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3899948868551697355",
+      "id": "art-top-3669901324159595252",
       "category": "Jobs & Recruitment Desk",
       "title": "District Medical & Health Officer West Garo Hills Recruitment 2026 – Apply Offline for 4 Pharmacist and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7351539601731886942",
+      "id": "art-top-8531019343821335558",
       "category": "Jobs & Recruitment Desk",
       "title": "ACTREC Electrician Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7638713111249907775",
+      "id": "art-top-5983136658207553700",
       "category": "Jobs & Recruitment Desk",
       "title": "Utkal University Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Utkal University Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8135028714716752262",
+      "id": "art-top-177459500049158624",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CRRI Technical Assistant (TA) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR-CRRI Technical Assistant (TA) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 52 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8772262967943396308",
+      "id": "art-edt-6254225107916384519",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT: Download Paper 2 Hall Ticket PDF at recruitment.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-589275040362814362",
+      "id": "art-edt-2963339263465227646",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4810250340792681184",
+      "id": "art-edt-5196683015917584962",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7885638280522008594",
+      "id": "art-edt-6567610777768149092",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7595159811539691692",
+      "id": "art-edt-4727755785448265684",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 9 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-6421337644638554571",
+      "id": "art-edt-8738494538840049215",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 50 minutes ago"
+        "Published: 59 minutes ago"
       ]
     },
     {
-      "id": "art-eco-68201363332511053",
+      "id": "art-eco-4488926138069326926",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8353373098075964614",
+      "id": "art-eco-9058490384234504198",
       "category": "Economy & Industry Hiring",
       "title": "US loses 6,000 jobs in November: What it means for the global economy",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2453523071742395191",
+      "id": "art-eco-4909311866168643582",
       "category": "Economy & Industry Hiring",
       "title": "‘India is not for beginners; even a beggar is creating jobs’: Viral video shows man asking for alms, clai",
       "tag": "REPORTED",
@@ -445,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6502131554447655980",
+      "id": "art-eco-8250964775996052459",
+      "category": "Economy & Industry Hiring",
+      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+      "tag": "REPORTED",
+      "sources": "Reuters",
+      "body": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Reuters",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-3022460330476331432",
       "category": "Economy & Industry Hiring",
       "title": "AI Expected to Disrupt Jobs in India Over Next Five Years: WEF",
       "tag": "REPORTED",
@@ -457,43 +469,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5009390118051738173",
+      "id": "art-eco-8193956669658792089",
       "category": "Economy & Industry Hiring",
-      "title": "Tech layoffs in India in 2026: AI push and restructuring have put over 18,000 jobs at risk",
+      "title": "India's steel sector jobs jump over fivefold to 26 lakh under PLI push, says HD Kumaraswamy",
       "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "Tech layoffs in India in 2026: AI push and restructuring have put over 18,000 jobs at risk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "EdexLive",
+      "body": "India's steel sector jobs jump over fivefold to 26 lakh under PLI push, says HD Kumaraswamy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Today",
-        "Timeline: 16 hours ago"
+        "Source: EdexLive",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-8511702477464025577",
-      "category": "Economy & Industry Hiring",
-      "title": "Microsoft Offers Exit Packages To 60,000 Employees Amid AI Push, India Staff Included",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "Microsoft Offers Exit Packages To 60,000 Employees Amid AI Push, India Staff Included. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2518484047606745831",
+      "id": "art-gov-8757415201598463446",
       "category": "Governance & Schemes Desk",
-      "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
+      "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RBI Grade A Notification 2026 Released: Check Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: 7 hours ago"
+        "Source: Jagran Josh",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-4294704328260134110",
+      "id": "art-gov-556993787654104312",
       "category": "Governance & Schemes Desk",
       "title": "UP Police SI Recruitment 2026: Notification Out for 1668 Posts, Check Eligibility and Apply Online Dates",
       "tag": "CONFIRMED",
@@ -505,51 +505,51 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-858360564142145040",
+      "id": "art-gov-6168226497774336307",
       "category": "Governance & Schemes Desk",
-      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2465275387258675466",
-      "category": "Governance & Schemes Desk",
-      "title": "DSHM Pharmacist 2026: Applications Begin | Selections with NO Written Examination",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "DSHM Pharmacist 2026: Applications Begin | Selections with NO Written Examination. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-341339174090878198",
-      "category": "Governance & Schemes Desk",
-      "title": "MBOSE HSSLC Routine 2027: Exams From February 19",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "MBOSE HSSLC Routine 2027: Exams From February 19. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2372797438778278668",
-      "category": "Governance & Schemes Desk",
-      "title": "NBEMS Result 2026 Released at natboard.edu.in, Download Group A, B & C Various Post Result PDF Here",
+      "title": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "NBEMS Result 2026 Released at natboard.edu.in, Download Group A, B & C Various Post Result PDF Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8071675862268118847",
+      "category": "Governance & Schemes Desk",
+      "title": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1297284797169278198",
+      "category": "Governance & Schemes Desk",
+      "title": "HPRCA Final Answer Key 2026 Out: हिमाचल फिजिकल एजुकेशन, फिजिकल टीचर और संस्कृत आंसर की जारी",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "HPRCA Final Answer Key 2026 Out: हिमाचल फिजिकल एजुकेशन, फिजिकल टीचर और संस्कृत आंसर की जारी. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
         "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6306574133487965480",
+      "category": "Governance & Schemes Desk",
+      "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "RBI Grade A Notification 2026 Released: Check Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 7 hours ago"
       ]
     }
   ]

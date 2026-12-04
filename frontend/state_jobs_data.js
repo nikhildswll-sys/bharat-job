@@ -907,8 +907,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Assistant Professor, Associate Professor and More – 68 Posts",
         "qualification": "68 Posts",
         "last_date": "M.Phil/Ph.D",
-        "notification_url": "https://hssc.gov.in",
-        "apply_url": "https://hssc.gov.in",
+        "notification_url": "https://crsu.ac.in/teaching-recruitment/",
+        "apply_url": "https://crsu.ac.in/",
         "status": "Application Open"
     },
     {
