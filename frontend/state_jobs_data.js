@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-upprpb-04-12-2604-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "UPPRPB",
+        "post_name": "UPPRPB Vacancy 2026 - 1668 Sub Inspector PostsUPPRPB Sub Inspector Vacancy 2026",
+        "vacancies": "Sub Inspector – 1668 Posts",
+        "qualification": "1668 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+        "apply_url": "https://uppbpb.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-office-of-the-deputy-commissioner-s-03-12-2603-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, B.Ed",
         "notification_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
         "apply_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-aiims-gorakhpur-25-11-2625-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "25/11/2625/11/2026",
-        "title": "AIIMS Gorakhpur",
-        "post_name": "AIIMS Gorakhpur Vacancy 2026 - 56 Professor, Associate Professor and More PostsAIIMS Gorakhpur Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 56 Posts",
-        "qualification": "56 Posts",
-        "last_date": "MBBS, MS/MD, DM, M.Ch",
-        "notification_url": "https://aiimsgorakhpur.edu.in/wp-content/uploads/2026/11/Advertisement-13.pdf",
-        "apply_url": "https://aiimsgorakhpur.edu.in",
         "status": "Application Open"
     },
     {
