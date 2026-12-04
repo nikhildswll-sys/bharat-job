@@ -90,6 +90,20 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "UKSSSC Constable Various Post Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "National Seeds NSCL Various Post Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "UP Polytechnic JEECUP Admission Exam Result 2022",
       "posts": "Check Notice",
       "key_date": "Application Closed",
@@ -214,20 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Assam Rifles Technical / Tradesman Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Exim Bank Management Trainee, Manager Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1894153259013237378",
+      "id": "art-top-693866928091908513",
       "category": "Jobs & Recruitment Desk",
       "title": "Office of the Deputy Commissioner, Gumla House Father Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9136719514035046656",
+      "id": "art-top-7300717027864435183",
       "category": "Jobs & Recruitment Desk",
       "title": "Income Tax Department Gujarat Recruitment 2026: Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6067515568528502227",
+      "id": "art-top-4001381658093727632",
       "category": "Jobs & Recruitment Desk",
       "title": "SPU Field Investigator Recruitment 2026: 3 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -280,25 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SPU Field Investigator Recruitment 2026: 3 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8118510966907614978",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ISI Research Associate -I Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ISI Research Associate -I Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5321041265706026589",
+      "id": "art-top-2514238496925052182",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DBT Technician Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DBT Technician Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6425550088450894548",
       "category": "Jobs & Recruitment Desk",
       "title": "NPC Project Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,25 +306,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NPC Project Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3395798326717353443",
+      "id": "art-top-3367844988210326980",
       "category": "Jobs & Recruitment Desk",
-      "title": "NTTL Mumbai Recruitment 2026 – Apply Offline for 2 Technical Officer, Instrument Attendant Posts",
+      "title": "ISI Research Associate -I Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NTTL Mumbai Recruitment 2026 – Apply Offline for 2 Technical Officer, Instrument Attendant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "ISI Research Associate -I Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5637415227839707717",
+      "id": "art-top-522061711261457984",
       "category": "Jobs & Recruitment Desk",
       "title": "BEE Part-Time Sector Expert Recruitment 2026 – Apply Offline for 10 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5772480898934858382",
+      "id": "art-edt-5696684548823990710",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT: Download Paper 2 Hall Ticket PDF at recruitment.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6090153439485084660",
-      "category": "Admit Cards & Exam Desk",
-      "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3759051733134202693",
+      "id": "art-edt-6565104161819152820",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
       "tag": "REPORTED",
@@ -369,11 +357,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 20 minutes ago"
+        "Published: 30 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8810081022527076587",
+      "id": "art-edt-8878509643727248818",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP PGT Exam City 2026 Out, Download Your Exam District Intimation Slip",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "UP PGT Exam City 2026 Out, Download Your Exam District Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5678964515323664800",
+      "category": "Admit Cards & Exam Desk",
+      "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1642528350297642506",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4878152839052707220",
+      "id": "art-edt-3789944212023551728",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5887011944858532740",
-      "category": "Admit Cards & Exam Desk",
-      "title": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-360257445736635436",
+      "id": "art-eco-1165363989786619939",
       "category": "Economy & Industry Hiring",
       "title": "WEF's jobs warning: 128 million roles at risk as 217 million jobs emerge",
       "tag": "REPORTED",
@@ -421,31 +421,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3157635140319660572",
+      "id": "art-eco-399106692141037831",
       "category": "Economy & Industry Hiring",
-      "title": "Tech layoffs in India in 2026: AI push and restructuring have put over 18,000 jobs at risk",
+      "title": "28% Of India's Jobs Face Structural Changes As AI Adoption Rises: WEF",
       "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "Tech layoffs in India in 2026: AI push and restructuring have put over 18,000 jobs at risk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "BW Businessworld",
+      "body": "28% Of India's Jobs Face Structural Changes As AI Adoption Rises: WEF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Today",
-        "Timeline: 11 hours ago"
+        "Source: BW Businessworld",
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-326783765446918100",
+      "id": "art-eco-941662161537173356",
       "category": "Economy & Industry Hiring",
-      "title": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment",
+      "title": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?",
       "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "AI could reshape India’s job market in 2027: Which jobs face disruption and what skills should employees learn?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD News",
-        "Timeline: Yesterday"
+        "Source: Livemint",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-8115564270561877013",
+      "id": "art-eco-8344363162809833275",
       "category": "Economy & Industry Hiring",
       "title": "Zerodha CEO Nithin Kamath: AI does not seem to be leading to widespread job cuts in India right now, but",
       "tag": "REPORTED",
@@ -457,19 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4960918357317118391",
+      "id": "art-eco-7180868721531415586",
       "category": "Economy & Industry Hiring",
-      "title": "Global job market to add 89 million net jobs by 2032, but skills gap threatens transition: WEF",
+      "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
       "tag": "REPORTED",
-      "sources": "Fortune India",
-      "body": "Global job market to add 89 million net jobs by 2032, but skills gap threatens transition: WEF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Fortune India",
+        "Source: Moneycontrol.com",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-8234356865507041542",
+      "id": "art-eco-2481389477915888796",
       "category": "Economy & Industry Hiring",
       "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
       "tag": "REPORTED",
@@ -481,19 +481,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8616440756628897519",
+      "id": "art-gov-9101251230840733140",
       "category": "Governance & Schemes Desk",
-      "title": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in",
+      "title": "UP Police SI Recruitment 2026: Notification Out for 1668 Posts, Check Eligibility and Apply Online Dates",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "UPCISB Mains Result 2026 (OUT): Download Junior Assistant & Stenographer Merit List PDF at upcisb.upsdc.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UP Police SI Recruitment 2026: Notification Out for 1668 Posts, Check Eligibility and Apply Online Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7062102140510489111",
+      "category": "Governance & Schemes Desk",
+      "title": "NBEMS Result 2026 Released at natboard.edu.in, Download Group A, B & C Various Post Result PDF Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "NBEMS Result 2026 Released at natboard.edu.in, Download Group A, B & C Various Post Result PDF Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5763417373877308808",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6952728679827628400",
+      "id": "art-gov-9206169257131922554",
+      "category": "Governance & Schemes Desk",
+      "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6626729888808677294",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -505,48 +541,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5693546414427245880",
-      "category": "Governance & Schemes Desk",
-      "title": "This is how long it takes to be hired into the federal public service",
-      "tag": "CONFIRMED",
-      "sources": "CTV News",
-      "body": "This is how long it takes to be hired into the federal public service. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: CTV News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3000673182555901219",
+      "id": "art-gov-7772814495335184320",
       "category": "Governance & Schemes Desk",
       "title": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
       "body": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3246708884011617091",
-      "category": "Governance & Schemes Desk",
-      "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RBI Grade A Notification 2026 Released: Check Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-4797743804458277496",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Super TET 2026: Exam to Proceed on Dec 3 in Two Shifts as Allahabad High Court Refuses Stay. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
         "Update: Yesterday"

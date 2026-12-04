@@ -1,6 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "uksssc-police-constable-2026",
+    "nscl-national-seeds-2026",
     "up-polytechnic-jeecup",
     "rbi-officer-grade-a-2026",
     "rrb-isolated-categories-2026",
@@ -22,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "assam-rifles-technical-tradesman-2026",
     "exim-bank-mt-manager-2026",
     "sbi-sco-rajbhasha-adhikari-2026",
-    "uksssc-draughtsman-other-post-2026",
-    "uksssc-police-constable-2026"
+    "uksssc-draughtsman-other-post-2026"
   ],
   "admit_cards": [
     "allahabad-high-court-ro-aro-ca-2026",

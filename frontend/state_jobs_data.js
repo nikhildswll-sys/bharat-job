@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dusib-04-12-2604-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "DUSIB",
+        "post_name": "DUSIB Vacancy 2026 - 42 Chief Engineer, Superintending Engineer and More PostsDUSIB Vacancy 2026",
+        "vacancies": "Chief Engineer, Superintending Engineer and More – 42 Posts",
+        "qualification": "42 Posts",
+        "last_date": "Other",
+        "notification_url": "https://delhi.gov.in/sites/default/files/documents/document.pdf",
+        "apply_url": "https://delhi.gov.in/sites/default/files/documents/document.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-crpf-04-12-2604-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, MS/MD, DNB, Diploma",
         "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wdsci_31.pdf",
         "apply_url": "https://dsci.delhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-eil-25-11-2625-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "25/11/2625/11/2026",
-        "title": "EIL",
-        "post_name": "EIL Vacancy 2026 - 87 Associate Engineer PostsEIL Associate Engineer Vacancy 2026",
-        "vacancies": "Associate Engineer – 87 Posts",
-        "qualification": "87 Posts",
-        "last_date": "B.Tech/B.E, B.Sc",
-        "notification_url": "https://recruitment.eil.co.in/hrdnew/others/79.pdf",
-        "apply_url": "https://recruitment.eil.co.in/hrdnew/others/79.pdf",
         "status": "Application Open"
     },
     {
