@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 6
+        "count": 5
     },
     "haryana": {
         "name": "Haryana",
@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 4
+        "count": 3
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -742,23 +742,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-esic-26-11-2626-11-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "26/11/2626/11/2026",
-        "title": "ESIC",
-        "post_name": "ESIC Vacancy 2026 - 37 Senior Resident, Specialist PostsESIC Vacancy 2026",
-        "vacancies": "Senior Resident, Specialist – 37 Posts",
-        "qualification": "37 Posts",
-        "last_date": "MBBS, MS/MD, PG Diploma",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_ON_04TH_DECEMBER_2026_FOR_THE_POST_OF_CONTRACTUAL_SENIOR_RESIDENT_3_YEARS_TENURE_AND_FULL_TIME_PART_TIME_CONTRACTUAL_SPECIALISTSAT_ESIC_HOSPITAL_SONAGIRI_BHOPAL_462022_M_P_1795672407.pdf",
-        "apply_url": "https://www.esic.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "mp-mprdc-25-11-2625-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1283,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI",
         "notification_url": "https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27-FINAL(1)-30_11_2026_04_33_05.pdf",
         "apply_url": "https://www.apprenticeshipindia.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-mbspsu-09-11-2609-11-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "09/11/2609/11/2026",
-        "title": "MBSPSU",
-        "post_name": "MBSPSU Vacancy 2026 - 123 Clerk, Office Superintendent and More PostsMBSPSU Vacancy 2026",
-        "vacancies": "Clerk, Office Superintendent and More – 123 Posts",
-        "qualification": "123 Posts",
-        "last_date": "B.Com, B.Tech/B.E, 12TH, Any Masters Degree, CA, M.Phil/Ph.D, M.Lib",
-        "notification_url": "https://mbspsu.ac.in/api/assets/announcements/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7/ANN-c6aa3323-b003-49eb-8740-bc432afce8d7-1.pdf",
-        "apply_url": "https://www.mbspsu.ac.in/careers",
         "status": "Application Open"
     },
     {
