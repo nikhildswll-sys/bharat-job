@@ -1,5 +1,5 @@
 {
-  "timestamp": "04 Dec 2026 | 05:42 AM IST",
+  "timestamp": "04 Dec 2026 | 05:51 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -48,63 +48,63 @@
       "code": "USD",
       "symbol": "$",
       "rate": 92.87,
-      "change": "-0.10",
-      "percent": "-0.10%",
-      "is_up": false
+      "change": "+0.00",
+      "percent": "+0.00%",
+      "is_up": true
     },
     {
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
       "rate": 100.49,
-      "change": "-0.29",
-      "percent": "-0.29%",
-      "is_up": false
+      "change": "+0.00",
+      "percent": "+0.00%",
+      "is_up": true
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
       "rate": 120.43,
-      "change": "-0.53",
-      "percent": "-0.44%",
-      "is_up": false
+      "change": "+0.00",
+      "percent": "+0.00%",
+      "is_up": true
     },
     {
       "name": "UAE Dirham (AED)",
       "code": "AED",
       "symbol": "د.إ",
       "rate": 25.24,
-      "change": "-0.03",
-      "percent": "-0.11%",
-      "is_up": false
+      "change": "+0.00",
+      "percent": "+0.00%",
+      "is_up": true
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
       "rate": 65.09,
-      "change": "-0.21",
-      "percent": "-0.33%",
-      "is_up": false
+      "change": "+0.00",
+      "percent": "+0.00%",
+      "is_up": true
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
       "rate": 61.55,
-      "change": "-0.21",
-      "percent": "-0.35%",
-      "is_up": false
+      "change": "+0.00",
+      "percent": "+0.00%",
+      "is_up": true
     },
     {
       "name": "Singapore Dollar (SGD)",
       "code": "SGD",
       "symbol": "S$",
       "rate": 71.75,
-      "change": "-0.09",
-      "percent": "-0.12%",
-      "is_up": false
+      "change": "+0.00",
+      "percent": "+0.00%",
+      "is_up": true
     },
     {
       "name": "Saudi Riyal (SAR)",
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹128,210",
-      "raw_price": 128210.0,
-      "percent": "-0.39%",
+      "price": "₹128,410",
+      "raw_price": 128410.0,
+      "percent": "-0.24%",
       "is_up": false
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹117,440",
-      "raw_price": 117440.0,
-      "percent": "-0.39%",
+      "price": "₹117,620",
+      "raw_price": 117620.0,
+      "percent": "-0.24%",
       "is_up": false
     },
     {
@@ -147,7 +147,7 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-0.85%",
+      "percent": "-0.70%",
       "is_up": false
     },
     {
