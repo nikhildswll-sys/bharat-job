@@ -8,7 +8,7 @@
   "organization": "CISF Constable Fire Answer Key 2026",
   "post_date": "",
   "update_date": "",
-  "short_info": "Central Industrial Security Force (CISF)has released theAnswer Key Noticeon itsofficial websitefor the recruitment ofCISF Constable Fire Posts.Theexamwas conducted on01 December 2026,and thelast dateto submit the application form was30 September 2024.Candidates can also check theirAnswer Keyusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+  "short_info": "Central Industrial Security Force (CISF)has released theAnswer Keyon itsofficial websitefor the recruitment ofCISF Constable Fire Posts.Theexamwas conducted on01 December 2026,and thelast dateto submit the application form was30 September 2024.Candidates can also check theirAnswer Keyusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
   "total_vacancies": "1130 Posts",
   "important_dates": {
     "Online Apply Start Date": "31 August 2024",
@@ -19,7 +19,7 @@
     "Exam Date": "01 December 2026",
     "Exam City Details": "17 November 2026",
     "Admit Card": "27 November 2026",
-    "Answer Key": "04 December 2026 Available Soon",
+    "Answer Key": "04 December 2026 Available Now",
     "Result Declared Date": "Will Be Updated Here Soon."
   },
   "application_fee": {
@@ -131,6 +131,13 @@
     ],
     "other_links": [
       {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
         "label": "Check Answer Key Notice",
         "text": "Click Here",
         "url": "https://cisfrectt.cisf.gov.in/file_open.php?fnm=0-uy-dmRV4_Aa_4ln7AvEV2TaJ6HyoJaNS5vH4YX3AM3jNR2NMqRwfREtgOPlO9bnVRv1XeqCOlL5Htgt4QWiWKhciqtx1ObOPIt7lDSVgQ",
@@ -151,6 +158,13 @@
       "label": "Central Industrial Security Force (CISF)",
       "text": "Click Here",
       "url": "https://cisfrectt.in/",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download Answer Key",
+      "text": "Click Here",
+      "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/103242/y4tDwHLgKSH0m7qEmL/login.html",
       "is_pdf": false,
       "is_official_portal": false
     },

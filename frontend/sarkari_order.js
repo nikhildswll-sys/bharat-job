@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-agriculture-various-post-2026"
   ],
   "admit_cards": [
+    "allahabad-high-court-ro-aro-ca-2026",
     "up-board-exam-2027",
     "ssc-chsl-sep-2026",
     "upessc-prt-assistant-teacher-2026",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssb-hc-ministerial-jul21",
     "rrb-ntpc-graduate-level-06-2026",
     "rrb-concerns-form",
-    "upsssc-14-exam-2026",
-    "upsssc-vidhan-bhawan-guard-fire-guard-2026"
+    "upsssc-14-exam-2026"
   ],
   "results": [
     "nbems-various-post-2026",
