@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RBI Grade A Recruitment 2026 Notification Out, Download Official PDF, Apply Online Starts For 40 Posts",
+    "title": "DSHM Pharmacist Recruitment 2026 Notification Out, Apply Online for 800 Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "Adda247 • 04 December 2026",
-    "content": "RBI Grade A Recruitment 2026 Notification Out, Download Official PDF, Apply Online Starts For 40 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "DSHM Pharmacist Recruitment 2026 Notification Out, Apply Online for 800 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2409570204980159344",
+      "id": "art-top-627014766341007575",
       "category": "Jobs & Recruitment Desk",
-      "title": "UP Police SI Recruitment 2026 Notification Out, 1,668 Vacancies for Sub Inspector & Platoon Commander, Apply Online",
+      "title": "Income Tax Department Gujarat Recruitment 2026: Offline Form",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Police SI Recruitment 2026 Notification Out, 1,668 Vacancies for Sub Inspector & Platoon Commander, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Income Tax Department Gujarat Recruitment 2026: Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 10 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3290546712055550279",
+      "id": "art-top-1928704054554593700",
       "category": "Jobs & Recruitment Desk",
-      "title": "Tamil Nadu TNEB Recruitment 2026, 20449+ Vacancies Across TNPDCL, TANTRANSCO, TNGECL, TNPGCL",
+      "title": "BEE Part-Time Sector Expert Recruitment 2026 – Apply Offline for 10 Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Tamil Nadu TNEB Recruitment 2026, 20449+ Vacancies Across TNPDCL, TANTRANSCO, TNGECL, TNPGCL. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "BEE Part-Time Sector Expert Recruitment 2026 – Apply Offline for 10 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5592715233101988335",
+      "id": "art-top-8535641648404066671",
       "category": "Jobs & Recruitment Desk",
-      "title": "UKSSSC Assistant Accountant Exam Date 2026 Out, Check Exam Schedule & Important Dates",
+      "title": "TNPSC Recruitment 2027: 1166 Vacancies, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UKSSSC Assistant Accountant Exam Date 2026 Out, Check Exam Schedule & Important Dates. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "TNPSC Recruitment 2027: 1166 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5770966008390236270",
+      "id": "art-top-3961322499403857900",
       "category": "Jobs & Recruitment Desk",
-      "title": "KEA FDA SDA Recruitment 2026 Out For 5431 Posts, Apply last Day Today (4 December)",
+      "title": "TNRD Pudukottai Village Panchayat Secretary Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KEA FDA SDA Recruitment 2026 Out For 5431 Posts, Apply last Day Today (4 December). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "TNRD Pudukottai Village Panchayat Secretary Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 22 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2377451381343036767",
+      "id": "art-top-4439649015519524658",
       "category": "Jobs & Recruitment Desk",
-      "title": "PSSSB Group D Result 2026 at sssb.punjab.gov.in, Download Merit List PDF",
+      "title": "RBI Grade A Recruitment 2026 – Notification Out, Apply Online for 40 Officer Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "PSSSB Group D Result 2026 at sssb.punjab.gov.in, Download Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "RBI Grade A Recruitment 2026 – Notification Out, Apply Online for 40 Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-613796362496409333",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GSL Non-Executive Posts – Regular Recruitment 2026: 4 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GSL Non-Executive Posts – Regular Recruitment 2026: 4 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8615802251790235509",
+      "id": "art-top-1994184689484007355",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master CBAT 2026: Step-by-Step Guide, Qualifying Score and How To Practise",
+      "title": "ANGRAU Young Professional-I Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master CBAT 2026: Step-by-Step Guide, Qualifying Score and How To Practise. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "ANGRAU Young Professional-I Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 20 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6658857232120260832",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Preparation Strategy 2026, Check Subject-Wise Study Plan for CBT and CBAT",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Preparation Strategy 2026, Check Subject-Wise Study Plan for CBT and CBAT. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 21 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8591259357817570919",
+      "id": "art-edt-7893872843350334180",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT: Download Paper 2 Hall Ticket PDF at recruitment.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8466110006587082376",
+      "id": "art-edt-8611037336455652392",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP PGT Exam City 2026 Out, Download Your Exam District Intimation Slip",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "UP PGT Exam City 2026 Out, Download Your Exam District Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-8197070945748807657",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5004545562830039372",
+      "id": "art-edt-6442365042474648790",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -373,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2685309239534937823",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP PGT Exam City 2026 Out, Download Your Exam District Intimation Slip",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "UP PGT Exam City 2026 Out, Download Your Exam District Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Career Power",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2865378642798877402",
+      "id": "art-edt-5882273312125549336",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6044437411429199079",
+      "id": "art-edt-1497512817213155487",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8596617713081778073",
+      "id": "art-eco-2285850221292963099",
       "category": "Economy & Industry Hiring",
       "title": "WEF's jobs warning: 128 million roles at risk as 217 million jobs emerge",
       "tag": "REPORTED",
@@ -421,67 +421,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7371283894959606630",
+      "id": "art-eco-1434608934872810007",
       "category": "Economy & Industry Hiring",
-      "title": "Tech layoffs in India in 2026: AI push and restructuring have put over 18,000 jobs at risk",
-      "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "Tech layoffs in India in 2026: AI push and restructuring have put over 18,000 jobs at risk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Today",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8812169850074503869",
-      "category": "Economy & Industry Hiring",
-      "title": "3,00,000+ Bank Employees Participate in All India Bank Strike Against IDBI Bank Privatisation",
-      "tag": "REPORTED",
-      "sources": "Thekanal",
-      "body": "3,00,000+ Bank Employees Participate in All India Bank Strike Against IDBI Bank Privatisation. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Thekanal",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-1055698494188498912",
-      "category": "Economy & Industry Hiring",
-      "title": "Judiciary's job tough under majority govts: Supreme Court judges",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Judiciary's job tough under majority govts: Supreme Court judges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6475410060650679921",
-      "category": "Economy & Industry Hiring",
-      "title": "India services PMI rises to 54.1 in August; employment growth hits 15-month high",
+      "title": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment",
       "tag": "REPORTED",
       "sources": "DD News",
-      "body": "India services PMI rises to 54.1 in August; employment growth hits 15-month high. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India Maps Skilled Job Roles with 20 Countries for Overseas Employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-7388828037555447400",
+      "id": "art-eco-199103182290362379",
       "category": "Economy & Industry Hiring",
-      "title": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group",
+      "title": "Zerodha CEO Nithin Kamath: AI does not seem to be leading to widespread job cuts in India right now, but",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India to add 800 GCCs, 1 million jobs by 2030, says Everest Group. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Zerodha CEO Nithin Kamath: AI does not seem to be leading to widespread job cuts in India right now, but. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
+        "Source: The Times of India",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6006086635989195472",
+      "id": "art-eco-2450802302767719002",
+      "category": "Economy & Industry Hiring",
+      "title": "Global job market to add 89 million net jobs by 2032, but skills gap threatens transition: WEF",
+      "tag": "REPORTED",
+      "sources": "Fortune India",
+      "body": "Global job market to add 89 million net jobs by 2032, but skills gap threatens transition: WEF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fortune India",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-5279190490380579582",
+      "category": "Economy & Industry Hiring",
+      "title": "WEF Report Projects AI Will Disrupt 28% of Jobs in India by 2032 as AI Specialist Demand Surges",
+      "tag": "REPORTED",
+      "sources": "CASRAI",
+      "body": "WEF Report Projects AI Will Disrupt 28% of Jobs in India by 2032 as AI Specialist Demand Surges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: CASRAI",
+        "Timeline: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6298771125538314075",
+      "category": "Economy & Industry Hiring",
+      "title": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "AI, job redesign and talent gaps: How India, SEA and Australia see the future of work in 2027? - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8713413153475063971",
       "category": "Governance & Schemes Desk",
       "title": "UP Police SI Recruitment 2026: Notification Out for 1668 Posts, Check Eligibility and Apply Online Dates",
       "tag": "CONFIRMED",
@@ -489,47 +489,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Police SI Recruitment 2026: Notification Out for 1668 Posts, Check Eligibility and Apply Online Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 36 minutes ago"
+        "Update: 46 minutes ago"
       ]
     },
     {
-      "id": "art-gov-8492948635405329353",
+      "id": "art-gov-5717123027749701035",
       "category": "Governance & Schemes Desk",
-      "title": "NBEMS Result 2026 Released at natboard.edu.in, Download Group A, B & C Various Post Result PDF Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "NBEMS Result 2026 Released at natboard.edu.in, Download Group A, B & C Various Post Result PDF Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6323120185154371866",
-      "category": "Governance & Schemes Desk",
-      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "title": "RRB Group D Notification 2027: Date, Vacancy & Application",
       "tag": "CONFIRMED",
       "sources": "PW",
-      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "RRB Group D Notification 2027: Date, Vacancy & Application. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6922282751893651950",
-      "category": "Governance & Schemes Desk",
-      "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News",
-      "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
         "Update: 22 hours ago"
       ]
     },
     {
-      "id": "art-gov-1933951791648790678",
+      "id": "art-gov-918928020261548256",
+      "category": "Governance & Schemes Desk",
+      "title": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-749844681615852741",
       "category": "Governance & Schemes Desk",
       "title": "This is how long it takes to be hired into the federal public service",
       "tag": "CONFIRMED",
@@ -541,15 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-538652438109034138",
+      "id": "art-gov-304745168455901201",
       "category": "Governance & Schemes Desk",
-      "title": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here",
+      "title": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "CCL Apprentice Recruitment 2026 Notification OUT: Apply Online for 1181 Trade, Fresher, Technician & Graduate Posts; Get Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 23 hours ago"
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1574585804070278826",
+      "category": "Governance & Schemes Desk",
+      "title": "NBEMS Result 2026 Released at natboard.edu.in, Download Group A, B & C Various Post Result PDF Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "NBEMS Result 2026 Released at natboard.edu.in, Download Group A, B & C Various Post Result PDF Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 2 hours ago"
       ]
     }
   ]
