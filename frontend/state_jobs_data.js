@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 4
+        "count": 5
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, B.Ed",
         "notification_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
         "apply_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-minority-welfare-department-04-12-2604-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "Minority Welfare Department",
+        "post_name": "Minority Welfare Department Vacancy 2026 - 30 Secondary Teacher (Trained), Higher Secondary Teacher (Trained) PostsMinority Welfare Department Vacancy 2026",
+        "vacancies": "Secondary Teacher (Trained), Higher Secondary Teacher (Trained) – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://cdn.s3waas.gov.in/s3b5b41fac0361d157d9673ecb926af5ae/uploads/2026/12/17963712337444.pdf",
+        "apply_url": "https://katihar.nic.in/",
         "status": "Application Open"
     },
     {
