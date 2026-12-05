@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "05 Dec 2026 | 08:32 AM IST",
+    "timestamp": "05 Dec 2026 | 08:41 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -136,7 +136,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹130,440",
             "raw_price": 130440.0,
-            "percent": "+0.33%",
+            "percent": "+1.30%",
             "is_up": true
         },
         {
@@ -144,7 +144,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹119,480",
             "raw_price": 119480.0,
-            "percent": "+0.33%",
+            "percent": "+1.30%",
             "is_up": true
         },
         {
@@ -152,8 +152,8 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-0.56%",
-            "is_up": false
+            "percent": "+0.25%",
+            "is_up": true
         },
         {
             "name": "Brent Crude Oil",
@@ -200,9 +200,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹445.15",
-            "change": "+2.45",
-            "percent": "+0.55%",
+            "price": "₹444.50",
+            "change": "+1.80",
+            "percent": "+0.41%",
             "is_up": true
         }
     ],
