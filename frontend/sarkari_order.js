@@ -26,13 +26,13 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-draughtsman-other-post-2026"
   ],
   "admit_cards": [
-    "rpsc-ras-2026",
-    "uppsc-atp-november25",
     "cisf-paramadical-june-2026",
     "ssb-constable-tradesman-mar26",
     "allahabad-high-court-ro-aro-ca-2026",
-    "up-board-exam-2027",
     "ssc-chsl-sep-2026",
+    "rpsc-ras-2026",
+    "uppsc-atp-november25",
+    "up-board-exam-2027",
     "rpsc-physical-edu-teacher-08-2022",
     "ibps-po-x-2020",
     "2026-mp-police-constable-sep26",
