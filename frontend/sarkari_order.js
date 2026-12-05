@@ -5,6 +5,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "rbi-officer-grade-a-2026",
     "up-tablet-laptop-e-kyc-portal-2026",
+    "iocl-panipath-refinary-apprentice-2026",
     "uksssc-police-constable-2026",
     "uptet-2027-feb-exam",
     "railway-rrb-station-master-2026",
