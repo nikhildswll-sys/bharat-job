@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-eil-05-12-2605-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "05/12/2605/12/2026",
+        "title": "EIL",
+        "post_name": "EIL Vacancy 2026 - 87 Associate Engineer PostsEIL Associate Engineer Vacancy 2026",
+        "vacancies": "Associate Engineer – 87 Posts",
+        "qualification": "87 Posts",
+        "last_date": "B.Sc, B.Tech/B.E",
+        "notification_url": "https://recruitment.eil.co.in/hrdnew/others/79.pdf",
+        "apply_url": "https://recruitment.eil.co.in/hrdnew/others/79.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ssc-05-12-2605-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, LLB, Diploma, CA, CS, ICWA, LLM, M.Sc, M.E/M.Tech, MBA/PGDM, MCA, PGDBM, PGDBA, PGDM, ICSI",
         "notification_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
         "apply_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-itpo-30-11-2630-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "30/11/2630/11/2026",
-        "title": "ITPO",
-        "post_name": "ITPO Vacancy 2026 - 46 Junior Steno, Assistant and More PostsITPO Vacancy 2026",
-        "vacancies": "Junior Steno, Assistant and More – 46 Posts",
-        "qualification": "46 Posts",
-        "last_date": "Diploma, B.Tech/B.E, Any Graduate",
-        "notification_url": "https://jobapply.in/itpo2026/Adv_Eng.pdf",
-        "apply_url": "https://www.itpo.gov.in/",
         "status": "Application Open"
     },
     {
