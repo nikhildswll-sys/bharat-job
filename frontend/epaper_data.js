@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3755527165738919447",
+      "id": "art-top-27495689394195549",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Latur Peon Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8732084454039907",
+      "id": "art-top-4500401377241596378",
       "category": "Jobs & Recruitment Desk",
       "title": "OAV Lakadipala Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,20 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3822260037244758205",
+      "id": "art-top-2333561306237342462",
       "category": "Jobs & Recruitment Desk",
-      "title": "Arts, Commerce and Science College Palus Recruitment 2026: Walk-in for 4 Vacancies",
+      "title": "ICAR-CIFT Research Assistant Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Arts, Commerce and Science College Palus Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "ICAR-CIFT Research Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8738696936998247686",
+      "id": "art-top-3140197142662698870",
       "category": "Jobs & Recruitment Desk",
       "title": "Bangalore University Guest Faculty Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,20 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7373075481767920963",
+      "id": "art-top-1323177654562208072",
       "category": "Jobs & Recruitment Desk",
-      "title": "ICAR-CIFT Research Assistant Recruitment 2026: Walk-in",
+      "title": "UoH Project Associate 1B (Task 80) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "ICAR-CIFT Research Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "UoH Project Associate 1B (Task 80) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4971292501067198371",
+      "id": "art-top-1001040845233176475",
       "category": "Jobs & Recruitment Desk",
       "title": "GPSC Superintending Engineer, Class 1 Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2329653133922018201",
+      "id": "art-top-3504293722012656171",
       "category": "Jobs & Recruitment Desk",
       "title": "RailTel Advisor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1488910765330845984",
+      "id": "art-edt-3422202393831239475",
       "category": "Admit Cards & Exam Desk",
       "title": "RSOS Admit Card 2026-27 OUT: Download Class 10th and 12th Hall Ticket at rsosadmission.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4661949623632097219",
+      "id": "art-edt-3757479298717435486",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6488244946635751722",
+      "id": "art-edt-5545524680131475128",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET City Intimation Slip 2026 Out @ctet.nic.in, Check Exam City Details and Centre List",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5964447729695356616",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4198881272444597330",
+      "id": "art-edt-7187884776894968550",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1506154757221527844",
+      "id": "art-edt-7251860559417312056",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-9091191396526692936",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7783740522126247849",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8332635400474234735",
+      "id": "art-eco-5042882322316030935",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -433,19 +421,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6020099662987213425",
+      "id": "art-eco-7039092195967728958",
       "category": "Economy & Industry Hiring",
-      "title": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty",
+      "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
-      "sources": "DD India",
-      "body": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD India",
-        "Timeline: 5 hours ago"
+        "Source: NDTV",
+        "Timeline: 20 hours ago"
       ]
     },
     {
-      "id": "art-eco-8981654730657685030",
+      "id": "art-eco-2838666229051523922",
+      "category": "Economy & Industry Hiring",
+      "title": "Cooperative sector can boost India's economy, development and employment: Shah",
+      "tag": "REPORTED",
+      "sources": "bfsi.economictimes.indiatimes.com",
+      "body": "Cooperative sector can boost India's economy, development and employment: Shah. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: bfsi.economictimes.indiatimes.com",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-675167964254000164",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -457,19 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-74477075796230553",
+      "id": "art-eco-4719169095700132491",
       "category": "Economy & Industry Hiring",
-      "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
+      "title": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "DD India",
+      "body": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 11 hours ago"
+        "Source: DD India",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-1110288294639083164",
+      "id": "art-eco-8050054422396876472",
       "category": "Economy & Industry Hiring",
       "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3602376636914373337",
+      "id": "art-gov-8785360680282859820",
       "category": "Governance & Schemes Desk",
       "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2339814433773593017",
+      "id": "art-gov-1373923628405410035",
       "category": "Governance & Schemes Desk",
       "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2975210236598314176",
+      "id": "art-gov-3024102229649510625",
       "category": "Governance & Schemes Desk",
       "title": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3853236326269046726",
+      "id": "art-gov-2146689407314850890",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4344456978521135671",
+      "id": "art-gov-5239409892637761293",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2323268291090545587",
+      "id": "art-gov-5502977111458960",
       "category": "Governance & Schemes Desk",
       "title": "DSHM Pharmacist 2026: Applications Begin | Selections with NO Written Examination",
       "tag": "CONFIRMED",
