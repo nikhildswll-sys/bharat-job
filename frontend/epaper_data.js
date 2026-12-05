@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5660919708816042492",
+      "id": "art-top-8812846624875985235",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Latur Peon Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5237531145536640177",
+      "id": "art-top-7209897509970896958",
       "category": "Jobs & Recruitment Desk",
       "title": "OAV Lakadipala Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6666825428550494349",
+      "id": "art-top-3884018657424511486",
       "category": "Jobs & Recruitment Desk",
       "title": "Arts, Commerce and Science College Palus Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4443670867766832497",
+      "id": "art-top-884432708472676046",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Research Assistant Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR-CIFT Research Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7143299276675910902",
+      "id": "art-top-765711100753901766",
       "category": "Jobs & Recruitment Desk",
       "title": "Bangalore University Guest Faculty Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bangalore University Guest Faculty Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3910732578332174497",
+      "id": "art-top-6848227164133403587",
       "category": "Jobs & Recruitment Desk",
       "title": "UoH Project Associate 1B (Task 80) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5477399837191792287",
+      "id": "art-top-1226510345914578452",
       "category": "Jobs & Recruitment Desk",
       "title": "GPSC Superintending Engineer, Class 1 Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7817202403692709868",
+      "id": "art-edt-7597655820222190872",
       "category": "Admit Cards & Exam Desk",
       "title": "RSOS Admit Card 2026-27 OUT: Download Class 10th and 12th Hall Ticket at rsosadmission.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-679127650918840293",
+      "id": "art-edt-9040197950155418323",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-780119914253425122",
+      "id": "art-edt-5422922119221798671",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET City Intimation Slip 2026 Out @ctet.nic.in, Check Exam City Details and Centre List",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3626597017930670971",
+      "id": "art-edt-276910320439862725",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4576938714390555128",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2526238993599860524",
+      "id": "art-edt-7798858848519950881",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
       "tag": "REPORTED",
@@ -409,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8581212253811268864",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
+      "id": "art-edt-3568427537637598637",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Jagran Josh",
+      "body": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Timeline: 21 hours ago"
+        "Source: Jagran Josh",
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-270726580815199647",
+      "id": "art-eco-4311924336220923618",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -433,19 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-350704817179540629",
+      "id": "art-eco-5339220166105809191",
       "category": "Economy & Industry Hiring",
-      "title": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty",
+      "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
-      "sources": "DD India",
-      "body": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD India",
-        "Timeline: 5 hours ago"
+        "Source: NDTV",
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-4874262677094674490",
+      "id": "art-eco-2494369631222269078",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -457,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-603759121432784308",
+      "id": "art-eco-5252637329272373805",
       "category": "Economy & Industry Hiring",
-      "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
+      "title": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "DD India",
+      "body": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 11 hours ago"
+        "Source: DD India",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-1655553403223757686",
+      "id": "art-eco-939989766277164505",
       "category": "Economy & Industry Hiring",
       "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8030152800645574476",
+      "id": "art-eco-5865371537645244785",
+      "category": "Economy & Industry Hiring",
+      "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7722744436988109156",
       "category": "Governance & Schemes Desk",
       "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 7 hours ago"
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-1193696545071193921",
+      "id": "art-gov-8626710203291165444",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The Shillong Times",
-        "Update: 5 hours ago"
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-4356165662626627841",
+      "id": "art-gov-4370604680809101340",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8168981130134405732",
+      "id": "art-gov-6426064468019197094",
       "category": "Governance & Schemes Desk",
       "title": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6951055366545226234",
+      "id": "art-gov-355289684946274291",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal CM Pema Khandu distributes appointment orders to 321 candidates, highlights recruitment reforms",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1685313918491082314",
+      "id": "art-gov-5300412610842038539",
       "category": "Governance & Schemes Desk",
       "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
       "tag": "CONFIRMED",
