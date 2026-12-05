@@ -1,9 +1,9 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "05 December 2026, 04:31 IST",
+  "updated_at": "05 December 2026, 04:41 IST",
   "total": 11,
   "syllabus": [
     {
-      "title": "Railway RRB Isolated Categories Online Form 2026 – Last Date Today",
+      "title": "Railway RRB Isolated Categories Online Form 2026",
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/",
       "slug": "rrb-isolated-categories",
@@ -16,7 +16,7 @@ window.ROZGAR_SYLLABUS = {
       ]
     },
     {
-      "title": "UPPSC Various Posts Online Form 2026 – Last Date Today",
+      "title": "UPPSC Various Posts Online Form 2026",
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/uppsc-various-posts-2026/",
       "slug": "uppsc-various-posts",

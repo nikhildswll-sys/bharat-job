@@ -1,11 +1,10 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bihar-vidhan-sabha-office-attendant-2026",
+    "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "uksssc-police-constable-2026",
-    "rrb-isolated-categories-2026",
     "rbi-officer-grade-a-2026",
-    "uppsc-various-posts-2026",
-    "upsc-13-2026-various-posts-2026",
     "nscl-national-seeds-2026",
     "up-polytechnic-jeecup",
     "uptet-2027-feb-exam",

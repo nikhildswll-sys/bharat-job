@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "05 Dec 2026 | 10:02 AM IST",
+    "timestamp": "05 Dec 2026 | 10:11 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -158,9 +158,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$91.63 (₹8,520)",
-            "raw_price": 91.63,
-            "percent": "-1.41%",
+            "price": "$91.44 (₹8,502)",
+            "raw_price": 91.44,
+            "percent": "-1.61%",
             "is_up": false
         }
     ],
@@ -200,9 +200,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹445.15",
-            "change": "+2.45",
-            "percent": "+0.55%",
+            "price": "₹444.50",
+            "change": "+1.80",
+            "percent": "+0.41%",
             "is_up": true
         }
     ],
