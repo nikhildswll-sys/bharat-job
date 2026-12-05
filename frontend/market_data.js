@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "05 Dec 2026 | 09:51 AM IST",
+    "timestamp": "05 Dec 2026 | 10:02 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,8 +13,8 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "83,796.90",
-            "change": "+429.50",
+            "price": "83,796.94",
+            "change": "+429.54",
             "percent": "+0.52%",
             "is_up": true
         },
@@ -27,8 +27,8 @@ window.ROZGAR_MARKET = {
         },
         {
             "name": "BANK NIFTY",
-            "price": "64,118.80",
-            "change": "+843.10",
+            "price": "64,118.75",
+            "change": "+843.05",
             "percent": "+1.33%",
             "is_up": true
         },
@@ -136,7 +136,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹130,470",
             "raw_price": 130470.0,
-            "percent": "+1.30%",
+            "percent": "+0.33%",
             "is_up": true
         },
         {
@@ -144,7 +144,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹119,510",
             "raw_price": 119510.0,
-            "percent": "+1.30%",
+            "percent": "+0.33%",
             "is_up": true
         },
         {
@@ -152,8 +152,8 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+0.25%",
-            "is_up": true
+            "percent": "-0.56%",
+            "is_up": false
         },
         {
             "name": "Brent Crude Oil",
@@ -200,9 +200,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹444.50",
-            "change": "+1.80",
-            "percent": "+0.41%",
+            "price": "₹445.15",
+            "change": "+2.45",
+            "percent": "+0.55%",
             "is_up": true
         }
     ],
