@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5766627287056418191",
+      "id": "art-top-6782335253985687995",
       "category": "Jobs & Recruitment Desk",
       "title": "Gandhigram Rural Institute Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -254,12 +254,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Gandhigram Rural Institute Recruitment 2026: Walk-in for 12 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2014215161030584453",
+      "id": "art-top-5432712094905919592",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS New Delhi Recruitment 2026: 3 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS New Delhi Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6480009042025089279",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Theni Village Panchayat Secretary Recruitment 2026 – Apply Offline for 24 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5116431928213227257",
+      "id": "art-top-7669887101500868936",
       "category": "Jobs & Recruitment Desk",
       "title": "IISc Recruitment 2026 – Apply Online for 2 Officer Level, Executive Level Posts",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2760006143832432175",
+      "id": "art-top-7156662580122789114",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Tiruvannamalai Village Panchayat Secretary Recruitment 2026 – Apply Online for 99 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-630485333577486492",
+      "id": "art-top-219468759458944257",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TNRD Thanjavur Panchayat Secretary Recruitment 2026 – Apply Online for 111 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TNRD Thanjavur Panchayat Secretary Recruitment 2026 – Apply Online for 111 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1555680635049429217",
       "category": "Jobs & Recruitment Desk",
       "title": "BIADA Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -306,110 +332,84 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BIADA Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3431500678592093736",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TNRD Vellore Village Panchayat Secretary Recruitment 2026 – Apply Online for 48 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNRD Vellore Village Panchayat Secretary Recruitment 2026 – Apply Online for 48 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2489841011035030643",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TNRD Villupuram Village Panchayat Secretary Recruitment 2026 – Apply Online for 80 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNRD Villupuram Village Panchayat Secretary Recruitment 2026 – Apply Online for 80 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1915135560258494977",
+      "id": "art-edt-3586953566418448906",
       "category": "Admit Cards & Exam Desk",
-      "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
+      "title": "Why UPSC Doesn't Show Mains Answer Copies? UPSC vs RTI",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "Why UPSC Doesn't Show Mains Answer Copies? UPSC vs RTI. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 10 hours ago"
+        "Source: PW",
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-edt-6907103189573955790",
+      "id": "art-edt-1686601372833702150",
       "category": "Admit Cards & Exam Desk",
-      "title": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions",
+      "title": "TNPSC CTS Notification 2026 Out for 1166 Vacancies, Check Official PDF and Apply Online Dates",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "TNPSC CTS Notification 2026 Out for 1166 Vacancies, Check Official PDF and Apply Online Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
+        "Source: Adda247",
+        "Published: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4235597498256068209",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP PCS-2026 Exam on December 6: Allahabad High Court Refuses Stay, Withholds Results; 8.79 Lakh Candidates to Appear",
+      "tag": "REPORTED",
+      "sources": "Indian Masterminds",
+      "body": "UP PCS-2026 Exam on December 6: Allahabad High Court Refuses Stay, Withholds Results; 8.79 Lakh Candidates to Appear. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Indian Masterminds",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-967769730461647748",
+      "id": "art-edt-3848307771089079459",
       "category": "Admit Cards & Exam Desk",
-      "title": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry",
+      "title": "NIT Kurukshetra Result 2026 Out - Check B.Tech and M.Tech Result PDFs @ nitkkr.ac.in",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIT Kurukshetra Result 2026 Out - Check B.Tech and M.Tech Result PDFs @ nitkkr.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Indian Express",
-        "Published: 2 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-edt-6134692880710008378",
+      "id": "art-edt-1303811962730954335",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details",
+      "title": "Who Is Ankit Sakni? Farmer’s Son from Bastar Becomes Region’s First IPS Officer with UPSC Rank 816",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Indian Masterminds",
+      "body": "Who Is Ankit Sakni? Farmer’s Son from Bastar Becomes Region’s First IPS Officer with UPSC Rank 816. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
+        "Source: Indian Masterminds",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-6376145467972359955",
+      "id": "art-edt-4694822991928274477",
       "category": "Admit Cards & Exam Desk",
-      "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
+      "title": "HSACS Lab Technician Recruitment 2026 – Apply Offline",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "FreeJobAlert.Com",
+      "body": "HSACS Lab Technician Recruitment 2026 – Apply Offline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 22 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Published: 20 hours ago"
       ]
     },
     {
-      "id": "art-edt-1561436409964852376",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8576032864441464747",
+      "id": "art-eco-3783288436248747896",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4276445546748524424",
+      "id": "art-eco-4435862132696246126",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7495052817251713126",
+      "id": "art-eco-9045098400595332307",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4350180617314288522",
+      "id": "art-eco-999538240319868848",
       "category": "Economy & Industry Hiring",
       "title": "A woman received a conditional job offer from Delta Air Lines in 2022 but allegedly lost the opportunity",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5494621634317600513",
+      "id": "art-eco-6331717492422385706",
       "category": "Economy & Industry Hiring",
       "title": "US loses 6,000 jobs in November: What it means for the global economy",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2402780636878257107",
+      "id": "art-eco-7143909571297420715",
       "category": "Economy & Industry Hiring",
       "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
       "tag": "REPORTED",
@@ -481,7 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6490728105638191620",
+      "id": "art-gov-3542453047861160905",
+      "category": "Governance & Schemes Desk",
+      "title": "Tamil Nadu TNEB Recruitment 2026, 20449+ Vacancies Across TNPDCL, TANTRANSCO, TNGECL, TNPGCL",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Tamil Nadu TNEB Recruitment 2026, 20449+ Vacancies Across TNPDCL, TANTRANSCO, TNGECL, TNPGCL. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-867505465167172025",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -493,43 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5296733988295315085",
-      "category": "Governance & Schemes Desk",
-      "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RBI Grade A Notification 2026 Released: Check Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1054485807747328202",
-      "category": "Governance & Schemes Desk",
-      "title": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 57 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-4315562610270841051",
-      "category": "Governance & Schemes Desk",
-      "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-3655576714694354692",
+      "id": "art-gov-7363681580332178371",
       "category": "Governance & Schemes Desk",
       "title": "DSHM Pharmacist 2026: Applications Begin | Selections with NO Written Examination",
       "tag": "CONFIRMED",
@@ -541,7 +517,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2950796819851140053",
+      "id": "art-gov-481708311485516018",
+      "category": "Governance & Schemes Desk",
+      "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3999581732879988444",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police SI Recruitment 2026 Notification Out For 1,668 SI & Platoon Commander Posts, Apply Online Starts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UP Police SI Recruitment 2026 Notification Out For 1,668 SI & Platoon Commander Posts, Apply Online Starts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-3960095478860558369",
       "category": "Governance & Schemes Desk",
       "title": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies",
       "tag": "CONFIRMED",
