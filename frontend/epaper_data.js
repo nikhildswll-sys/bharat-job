@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4510366331978030114",
+      "id": "art-top-1235001324414271671",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Latur Peon Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1606838338167405563",
+      "id": "art-top-845093378732738845",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Research Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1032523379914116600",
+      "id": "art-top-7509055689200115313",
       "category": "Jobs & Recruitment Desk",
       "title": "OAV Lakadipala Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3033359531749765997",
+      "id": "art-top-3986762541548367231",
       "category": "Jobs & Recruitment Desk",
       "title": "Bangalore University Guest Faculty Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7361903276234332296",
+      "id": "art-top-1532793247699999006",
       "category": "Jobs & Recruitment Desk",
       "title": "Regional Ayurvedic and Unani Officer, Ballia Recruitment 2026 – Apply Offline for 26 Yoga Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5547064782045729019",
+      "id": "art-top-8648775780839539154",
       "category": "Jobs & Recruitment Desk",
       "title": "RailTel Advisor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8865353952602025938",
+      "id": "art-top-857484625626764547",
       "category": "Jobs & Recruitment Desk",
       "title": "GPSC Superintending Engineer, Class 1 Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6301441491881695469",
+      "id": "art-edt-7484833405403369585",
       "category": "Admit Cards & Exam Desk",
       "title": "RSOS Admit Card 2026-27 OUT: Download Class 10th and 12th Hall Ticket at rsosadmission.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSOS Admit Card 2026-27 OUT: Download Class 10th and 12th Hall Ticket at rsosadmission.rajasthan.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-1111300444219591195",
+      "id": "art-edt-7099477701602516993",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7006192480361837676",
+      "id": "art-edt-6798397041373798059",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET City Intimation Slip 2026 Out @ctet.nic.in, Check Exam City Details and Centre List",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET City Intimation Slip 2026 Out @ctet.nic.in, Check Exam City Details and Centre List. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 4 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-4451930134566343057",
+      "id": "art-edt-632397724107783569",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5996771338666400647",
+      "id": "art-edt-3609687583734081459",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3065099970510323985",
+      "id": "art-edt-4272682662524633023",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-24959367813695454",
+      "id": "art-eco-4912091005628820175",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4515675992526053522",
+      "id": "art-eco-3315196152152514123",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -433,31 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4369331532174312787",
-      "category": "Economy & Industry Hiring",
-      "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4883273122753499512",
-      "category": "Economy & Industry Hiring",
-      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
-      "tag": "REPORTED",
-      "sources": "Reuters",
-      "body": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Reuters",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5303975586158136610",
+      "id": "art-eco-2809842520985300835",
       "category": "Economy & Industry Hiring",
       "title": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty",
       "tag": "REPORTED",
@@ -469,7 +445,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5496892787222033644",
+      "id": "art-eco-5718872135200793972",
+      "category": "Economy & Industry Hiring",
+      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+      "tag": "REPORTED",
+      "sources": "Reuters",
+      "body": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Reuters",
+        "Timeline: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-384063983257248981",
+      "category": "Economy & Industry Hiring",
+      "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8646383182562588051",
       "category": "Economy & Industry Hiring",
       "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4561080605087055872",
+      "id": "art-gov-8499358779618458341",
       "category": "Governance & Schemes Desk",
       "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1910965431030581711",
-      "category": "Governance & Schemes Desk",
-      "title": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1906733613153699897",
+      "id": "art-gov-2177033493464163530",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-44641695131593144",
+      "id": "art-gov-6441440227493009137",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -529,24 +517,36 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6729771848428719825",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Police Recruitment 2026: Apply for 1,668 SI Vacancies From December 5",
-      "tag": "CONFIRMED",
-      "sources": "News Arena India",
-      "body": "UP Police Recruitment 2026: Apply for 1,668 SI Vacancies From December 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: News Arena India",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-9183967438340755765",
+      "id": "art-gov-1286465777477717974",
       "category": "Governance & Schemes Desk",
       "title": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies",
       "tag": "CONFIRMED",
       "sources": "PW",
       "body": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5803325548838675724",
+      "category": "Governance & Schemes Desk",
+      "title": "Arunachal CM Pema Khandu distributes appointment orders to 321 candidates, highlights recruitment reforms",
+      "tag": "CONFIRMED",
+      "sources": "EdexLive",
+      "body": "Arunachal CM Pema Khandu distributes appointment orders to 321 candidates, highlights recruitment reforms. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: EdexLive",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3038612893093520729",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
         "Update: Yesterday"
