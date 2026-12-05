@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "ANGRAU (IT Cell) Recruitment 2026: Walk-in for 3 Research Associate & Young Professional Posts",
+    "title": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 05 December 2026",
-    "content": "ANGRAU (IT Cell) Recruitment 2026: Walk-in for 3 Research Associate & Young Professional Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "RozgarOne Daily Bureau • 05 December 2026",
+    "content": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-454583024555231524",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NCERT Data Analyst Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NCERT Data Analyst Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6727335481135565905",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ANGRAU Research Associate (RA) Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ANGRAU Research Associate (RA) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5838935594344863541",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Gandhigram Rural Institute Recruitment 2026: Walk-in for 12 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Gandhigram Rural Institute Recruitment 2026: Walk-in for 12 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8150943112536591795",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JJM Recruitment 2026: 2 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JJM Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1973260653085745499",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TNRD Theni Village Panchayat Secretary Recruitment 2026 – Apply Offline for 24 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNRD Theni Village Panchayat Secretary Recruitment 2026 – Apply Offline for 24 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6249692553706728525",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IISc Recruitment 2026 – Apply Online for 2 Officer Level, Executive Level Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IISc Recruitment 2026 – Apply Online for 2 Officer Level, Executive Level Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1859816586833955882",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SKNAU Outsource Faculty Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SKNAU Outsource Faculty Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-4549875665313113539",
+      "id": "art-edt-3780951998347994794",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
       "tag": "REPORTED",
@@ -349,7 +258,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3330150156164286639",
+      "id": "art-edt-3114712140971101979",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 30 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-6712427315448196862",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry",
       "tag": "REPORTED",
@@ -361,19 +282,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8306809876909241239",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 20 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-4399406842669323395",
+      "id": "art-edt-2423415206708807232",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -385,19 +294,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-312574041266331015",
-      "category": "Admit Cards & Exam Desk",
-      "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-7688878429478457608",
+      "id": "art-edt-729378654806085078",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
       "tag": "REPORTED",
@@ -409,7 +306,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5966994643878514501",
+      "id": "art-edt-6770561663783915653",
+      "category": "Admit Cards & Exam Desk",
+      "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2348040021904410007",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -421,7 +330,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6989266043840644571",
+      "id": "art-eco-5191607391893752529",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -433,7 +342,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3263483161699507766",
+      "id": "art-eco-1859842960125606128",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -445,7 +354,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3733232871834543448",
+      "id": "art-eco-5603714851523629747",
       "category": "Economy & Industry Hiring",
       "title": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty",
       "tag": "REPORTED",
@@ -453,11 +362,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD India",
-        "Timeline: 20 minutes ago"
+        "Timeline: 31 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8190900413444429667",
+      "id": "art-eco-5935955337429934363",
       "category": "Economy & Industry Hiring",
       "title": "A woman received a conditional job offer from Delta Air Lines in 2022 but allegedly lost the opportunity",
       "tag": "REPORTED",
@@ -469,7 +378,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8459428589988985154",
+      "id": "art-eco-2884324986648608628",
       "category": "Economy & Industry Hiring",
       "title": "US loses 6,000 jobs in November: What it means for the global economy",
       "tag": "REPORTED",
@@ -481,7 +390,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8203501709162048657",
+      "id": "art-gov-162645734031481880",
+      "category": "Governance & Schemes Desk",
+      "title": "Tamil Nadu TNEB Recruitment 2026, 20449+ Vacancies Across TNPDCL, TANTRANSCO, TNGECL, TNPGCL",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Tamil Nadu TNEB Recruitment 2026, 20449+ Vacancies Across TNPDCL, TANTRANSCO, TNGECL, TNPGCL. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5100116464786819102",
+      "category": "Governance & Schemes Desk",
+      "title": "MP to recruit for 27,943 posts next year: Teacher recruitment exam in April, 7K constable posts to be fille...",
+      "tag": "CONFIRMED",
+      "sources": "Bhaskar English",
+      "body": "MP to recruit for 27,943 posts next year: Teacher recruitment exam in April, 7K constable posts to be fille.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bhaskar English",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6869949437355239869",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -493,7 +426,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7528872471652178369",
+      "id": "art-gov-2242131179554375252",
+      "category": "Governance & Schemes Desk",
+      "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "RBI Grade A Notification 2026 Released: Check Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-9190530675538275237",
+      "category": "Governance & Schemes Desk",
+      "title": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-113998635945379131",
       "category": "Governance & Schemes Desk",
       "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
       "tag": "CONFIRMED",
@@ -501,55 +458,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7904385799710178113",
-      "category": "Governance & Schemes Desk",
-      "title": "UKSSSC Recruitment 2026: Apply Online for 293 Graduate Level Group C Posts",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "UKSSSC Recruitment 2026: Apply Online for 293 Graduate Level Group C Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4269796579008369546",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-986838610098872753",
-      "category": "Governance & Schemes Desk",
-      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2469395647633831668",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Syllabus 2026-27: Subject-Wise Topics and Exam Pattern for 1668 Posts",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "UP Police SI Syllabus 2026-27: Subject-Wise Topics and Exam Pattern for 1668 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     }
   ]
