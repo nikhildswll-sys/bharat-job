@@ -52,6 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-ntpc-graduate-level-06-2026"
   ],
   "results": [
+    "union-bank-so-2026",
     "upessc-prt-assistant-teacher-2026",
     "ssc-cpo-si-paper-i-2025",
     "nbems-various-post-2026",
@@ -75,8 +76,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-dso-ad-mains-admit-card-2026",
     "nicl-assistant-2026",
     "upessc-principal-2026",
-    "bpsc-apo-2026",
-    "ssc-je-2026"
+    "bpsc-apo-2026"
   ],
   "answer_keys": [
     "upessc-prt-assistant-teacher",
