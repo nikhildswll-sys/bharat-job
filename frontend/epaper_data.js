@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments",
+    "title": "RailTel Advisor Recruitment 2026 – Apply Offline",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "RozgarOne Daily Bureau • 05 December 2026",
-    "content": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 05 December 2026",
+    "content": "RailTel Advisor Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-edt-3780951998347994794",
+      "id": "art-top-7944166437704307106",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ANGRAU (IT Cell) Recruitment 2026: Walk-in for 3 Research Associate & Young Professional Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ANGRAU (IT Cell) Recruitment 2026: Walk-in for 3 Research Associate & Young Professional Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1818508864241754857",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ANGRAU Research Associate (RA) Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ANGRAU Research Associate (RA) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2123076177757413296",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HLL Recruitment 2026: Walk-in for 6 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "HLL Recruitment 2026: Walk-in for 6 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6870528122984318063",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NCERT Data Analyst Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NCERT Data Analyst Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2002440085950858290",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JJM Recruitment 2026: 2 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JJM Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5937806140995127398",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Gandhigram Rural Institute Recruitment 2026: Walk-in for 12 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Gandhigram Rural Institute Recruitment 2026: Walk-in for 12 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5782675168817921044",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HLL Recruitment 2026: Walk-in for 5 Assistant Pharmacist & Pharmacist Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "HLL Recruitment 2026: Walk-in for 5 Assistant Pharmacist & Pharmacist Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-741393503879597750",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
       "tag": "REPORTED",
@@ -258,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3114712140971101979",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 30 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-6712427315448196862",
+      "id": "art-edt-4978853012684636700",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry",
       "tag": "REPORTED",
@@ -282,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2423415206708807232",
+      "id": "art-edt-8278946355045337175",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 40 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-4335457964369117499",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -294,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-729378654806085078",
-      "category": "Admit Cards & Exam Desk",
-      "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6770561663783915653",
+      "id": "art-edt-7268806165233060190",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
@@ -318,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2348040021904410007",
+      "id": "art-edt-4523619749242254115",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-4671339550958628270",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -330,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5191607391893752529",
+      "id": "art-eco-3642831806714589964",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -342,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1859842960125606128",
+      "id": "art-eco-3676755236371599531",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -354,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5603714851523629747",
+      "id": "art-eco-3421169581766579436",
       "category": "Economy & Industry Hiring",
       "title": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty",
       "tag": "REPORTED",
@@ -362,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD India",
-        "Timeline: 31 minutes ago"
+        "Timeline: 40 minutes ago"
       ]
     },
     {
-      "id": "art-eco-5935955337429934363",
+      "id": "art-eco-5922700205320629175",
       "category": "Economy & Industry Hiring",
       "title": "A woman received a conditional job offer from Delta Air Lines in 2022 but allegedly lost the opportunity",
       "tag": "REPORTED",
@@ -378,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2884324986648608628",
+      "id": "art-eco-1541903969181961250",
       "category": "Economy & Industry Hiring",
       "title": "US loses 6,000 jobs in November: What it means for the global economy",
       "tag": "REPORTED",
@@ -390,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-162645734031481880",
-      "category": "Governance & Schemes Desk",
-      "title": "Tamil Nadu TNEB Recruitment 2026, 20449+ Vacancies Across TNPDCL, TANTRANSCO, TNGECL, TNPGCL",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Tamil Nadu TNEB Recruitment 2026, 20449+ Vacancies Across TNPDCL, TANTRANSCO, TNGECL, TNPGCL. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5100116464786819102",
-      "category": "Governance & Schemes Desk",
-      "title": "MP to recruit for 27,943 posts next year: Teacher recruitment exam in April, 7K constable posts to be fille...",
-      "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "MP to recruit for 27,943 posts next year: Teacher recruitment exam in April, 7K constable posts to be fille.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Bhaskar English",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6869949437355239869",
+      "id": "art-gov-6771752811012565739",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -426,31 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2242131179554375252",
-      "category": "Governance & Schemes Desk",
-      "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RBI Grade A Notification 2026 Released: Check Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-9190530675538275237",
-      "category": "Governance & Schemes Desk",
-      "title": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-113998635945379131",
+      "id": "art-gov-2910836490079011591",
       "category": "Governance & Schemes Desk",
       "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
       "tag": "CONFIRMED",
@@ -459,6 +502,54 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-484243041271473377",
+      "category": "Governance & Schemes Desk",
+      "title": "UKSSSC Recruitment 2026: Apply Online for 293 Graduate Level Group C Posts",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "UKSSSC Recruitment 2026: Apply Online for 293 Graduate Level Group C Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1489960025222746428",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-633259297368790497",
+      "category": "Governance & Schemes Desk",
+      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4455429101710092363",
+      "category": "Governance & Schemes Desk",
+      "title": "NBEMS Result 2026 Released at natboard.edu.in, Download Group A, B & C Various Post Result PDF Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "NBEMS Result 2026 Released at natboard.edu.in, Download Group A, B & C Various Post Result PDF Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     }
   ]
