@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6508509272867684327",
+      "id": "art-top-8528695113979352219",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Latur Peon Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3635182897879840931",
+      "id": "art-top-3330259028943510188",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Research Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR-CIFT Research Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2504002851909877478",
+      "id": "art-top-8496073778545546963",
       "category": "Jobs & Recruitment Desk",
       "title": "OAV Lakadipala Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2691986970540283900",
+      "id": "art-top-3735248990429099640",
       "category": "Jobs & Recruitment Desk",
       "title": "Bangalore University Guest Faculty Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bangalore University Guest Faculty Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4683258896301953260",
+      "id": "art-top-5204166076754813841",
       "category": "Jobs & Recruitment Desk",
       "title": "Regional Ayurvedic and Unani Officer, Ballia Recruitment 2026 – Apply Offline for 26 Yoga Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-53930913879697160",
+      "id": "art-top-8996767921530951261",
       "category": "Jobs & Recruitment Desk",
       "title": "RailTel Advisor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4554108440094892951",
+      "id": "art-top-7698935824797943793",
       "category": "Jobs & Recruitment Desk",
       "title": "GPSC Superintending Engineer, Class 1 Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5139616912746398882",
+      "id": "art-edt-6759928175831913376",
       "category": "Admit Cards & Exam Desk",
       "title": "RSOS Admit Card 2026-27 OUT: Download Class 10th and 12th Hall Ticket at rsosadmission.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5226548608184143014",
+      "id": "art-edt-4404517200407032132",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3479457423505206934",
+      "id": "art-edt-7142028327287718154",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET City Intimation Slip 2026 Out @ctet.nic.in, Check Exam City Details and Centre List",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4476388162557200265",
+      "id": "art-edt-369867829245149440",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9050344765939098225",
+      "id": "art-edt-5210174019253626902",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8664569162772444620",
+      "id": "art-edt-8428575984098495379",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2816225487496807038",
+      "id": "art-eco-2133206266096489611",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-725995287239423340",
+      "id": "art-eco-7258357523660071654",
       "category": "Economy & Industry Hiring",
       "title": "Cooperative sector can boost India's economy, development and employment: Shah",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-808340469649895611",
+      "id": "art-eco-6848639155069590218",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4673034664143049715",
+      "id": "art-eco-7936805767740978502",
       "category": "Economy & Industry Hiring",
       "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7817457993989672786",
+      "id": "art-eco-3574777574023941507",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6027967735322684823",
+      "id": "art-eco-8838909581569463051",
       "category": "Economy & Industry Hiring",
       "title": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty",
       "tag": "REPORTED",
@@ -481,7 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8272185672003201184",
+      "id": "art-gov-9170865590259921538",
+      "category": "Governance & Schemes Desk",
+      "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3224973143665311222",
       "category": "Governance & Schemes Desk",
       "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
       "tag": "CONFIRMED",
@@ -493,31 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2162289316630671463",
-      "category": "Governance & Schemes Desk",
-      "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4610516560065983131",
-      "category": "Governance & Schemes Desk",
-      "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
-      "tag": "CONFIRMED",
-      "sources": "The Shillong Times",
-      "body": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Shillong Times",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7932375175814728861",
+      "id": "art-gov-3842525128127321567",
       "category": "Governance & Schemes Desk",
       "title": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal",
       "tag": "CONFIRMED",
@@ -525,11 +513,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-551596235822629863",
+      "category": "Governance & Schemes Desk",
+      "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
+      "tag": "CONFIRMED",
+      "sources": "The Shillong Times",
+      "body": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Shillong Times",
         "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-8343310145288630279",
+      "id": "art-gov-3537727086254854123",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2781548601611529041",
+      "id": "art-gov-5946114518669555218",
       "category": "Governance & Schemes Desk",
       "title": "DSHM Pharmacist 2026: Applications Begin | Selections with NO Written Examination",
       "tag": "CONFIRMED",
