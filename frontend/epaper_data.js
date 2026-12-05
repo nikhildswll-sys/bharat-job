@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RailTel Advisor Recruitment 2026 – Apply Offline",
+    "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 05 December 2026",
-    "content": "RailTel Advisor Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 05 December 2026",
+    "content": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7582418293960900502",
+      "id": "art-top-8695686604188217587",
       "category": "Jobs & Recruitment Desk",
-      "title": "HLL Recruitment 2026: Walk-in for 6 Vacancies",
+      "title": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HLL Recruitment 2026: Walk-in for 6 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4994215531290058459",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Tamil Nadu TNEB Recruitment 2026, 20449+ Vacancies Across TNPDCL, TANTRANSCO, TNGECL, TNPGCL",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Tamil Nadu TNEB Recruitment 2026, 20449+ Vacancies Across TNPDCL, TANTRANSCO, TNGECL, TNPGCL. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 29 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-576728279004499186",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KEA FDA SDA Recruitment 2026 Out For 5431 Posts, Apply last Day Today (4 December)",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KEA FDA SDA Recruitment 2026 Out For 5431 Posts, Apply last Day Today (4 December). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 46 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5743845952040521960",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4906383721923057601",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RSSB CET Question Paper 2026 Out at rssb.rajasthan.gov.in, Download All Shifts CET Paper PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RSSB CET Question Paper 2026 Out at rssb.rajasthan.gov.in, Download All Shifts CET Paper PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2579325954818267518",
+      "id": "art-top-7675880046071120299",
       "category": "Jobs & Recruitment Desk",
-      "title": "ANGRAU (IT Cell) Recruitment 2026 – Walkin for 3 Research Associate, Young Professional Posts",
+      "title": "SSC CPO Paper 2 Answer Key 2026 Out, Download Response Sheet",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ANGRAU (IT Cell) Recruitment 2026 – Walkin for 3 Research Associate, Young Professional Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SSC CPO Paper 2 Answer Key 2026 Out, Download Response Sheet. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Source: Adda247",
+        "Reported: 23 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5680819573528882395",
+      "id": "art-top-4750253348841930365",
       "category": "Jobs & Recruitment Desk",
-      "title": "UoH Project Associate 1B (Task 80) Recruitment 2026: Apply Online",
+      "title": "UPPSC Recruitment 2026 Notification Out For 25 Sports Officer & Programmer Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UoH Project Associate 1B (Task 80) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "UPPSC Recruitment 2026 Notification Out For 25 Sports Officer & Programmer Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Source: Adda247",
+        "Reported: 18 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1886886711706557686",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ANGRAU Research Associate (RA) Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ANGRAU Research Associate (RA) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5183124733386105796",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CSKHPKV Young Professional II Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSKHPKV Young Professional II Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3585940758291036531",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NRIDA Recruitment 2027 – Apply Online for 8 Product Manager, Young Civil Engineer Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NRIDA Recruitment 2027 – Apply Online for 8 Product Manager, Young Civil Engineer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-997185759025719295",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AUS Multi-Tasking Staff Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AUS Multi-Tasking Staff Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8900493253354865084",
+      "id": "art-edt-5583135776251044744",
       "category": "Admit Cards & Exam Desk",
       "title": "RSOS Admit Card 2026-27 OUT: Download Class 10th and 12th Hall Ticket at rsosadmission.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4999675408562305563",
+      "id": "art-edt-2410125951627905328",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1731044900005172049",
+      "id": "art-edt-8009677285758177015",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT City Intimation Slip 2026 OUT, Check Exam City Details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7726465066709345131",
+      "id": "art-edt-1122022998405397416",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-562399991784754453",
+      "id": "art-edt-4087051636081006851",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8615967067556580477",
+      "id": "art-edt-1183001925700282900",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2987259005303050375",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6763293352680471242",
+      "id": "art-eco-5163548696441787850",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7272196271339654995",
+      "id": "art-eco-823745304164287296",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8396820378830461195",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3087659144102235106",
-      "category": "Economy & Industry Hiring",
-      "title": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty",
-      "tag": "REPORTED",
-      "sources": "DD India",
-      "body": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: DD India",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-8048169212458228931",
+      "id": "art-eco-204665563068209704",
       "category": "Economy & Industry Hiring",
       "title": "A woman received a conditional job offer from Delta Air Lines in 2022 but allegedly lost the opportunity",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6694726039017558613",
+      "id": "art-eco-3175318470397049717",
+      "category": "Economy & Industry Hiring",
+      "title": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty",
+      "tag": "REPORTED",
+      "sources": "DD India",
+      "body": "Labour Ministry to Mark India’s Achievement of Lifting Nearly 50 Crore People Out of Poverty. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD India",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-9158256521110904192",
       "category": "Economy & Industry Hiring",
       "title": "US loses 6,000 jobs in November: What it means for the global economy",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6944703531805624635",
+      "id": "art-gov-3247239898105857566",
       "category": "Governance & Schemes Desk",
-      "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
+      "title": "Dry Wood: Youth Estrangement, Social Media and the New Fault Lines of National Security",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "NatStrat",
+      "body": "Dry Wood: Youth Estrangement, Social Media and the New Fault Lines of National Security. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 20 hours ago"
+        "Source: NatStrat",
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-2950198893813363799",
+      "id": "art-gov-6197494437644833251",
       "category": "Governance & Schemes Desk",
-      "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
+      "title": "Mukhyamantri Yuva Nestham: Unemployment Assistance and Youth Employability in Andhra Pradesh - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "IMPRI Impact and Policy Research Institute",
+      "body": "Mukhyamantri Yuva Nestham: Unemployment Assistance and Youth Employability in Andhra Pradesh - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 3 hours ago"
+        "Source: IMPRI Impact and Policy Research Institute",
+        "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-3444793909386183921",
+      "id": "art-gov-6842587604305574349",
       "category": "Governance & Schemes Desk",
-      "title": "UKSSSC Recruitment 2026: Apply Online for 293 Graduate Level Group C Posts",
+      "title": "Revanth Reddy govt. steps up welfare push at three-year mark",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "UKSSSC Recruitment 2026: Apply Online for 293 Graduate Level Group C Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Hindu",
+      "body": "Revanth Reddy govt. steps up welfare push at three-year mark. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: 23 hours ago"
+        "Source: The Hindu",
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-3738148013521548876",
+      "id": "art-gov-3653477514759258583",
       "category": "Governance & Schemes Desk",
-      "title": "Arunachal CM Pema Khandu distributes appointment orders to 321 candidates, highlights recruitment reforms",
+      "title": "Telangana govt highlights welfare schemes, 75,000 jobs and farmer support in three years of 'Prajaa Palana'",
       "tag": "CONFIRMED",
-      "sources": "EdexLive",
-      "body": "Arunachal CM Pema Khandu distributes appointment orders to 321 candidates, highlights recruitment reforms. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ANI News",
+      "body": "Telangana govt highlights welfare schemes, 75,000 jobs and farmer support in three years of 'Prajaa Palana'. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: EdexLive",
-        "Update: 36 minutes ago"
+        "Source: ANI News",
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-5907281947123554855",
+      "id": "art-gov-5808171437611262432",
       "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies",
+      "title": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DD News",
+      "body": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
+        "Source: DD News",
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-6770231863617167146",
+      "id": "art-gov-6487051422823501882",
       "category": "Governance & Schemes Desk",
-      "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
+      "title": "Kushal Yuva Programme: Bridging The Skills Gap In Bihar’s Youth Employment - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "IMPRI Impact and Policy Research Institute",
+      "body": "Kushal Yuva Programme: Bridging The Skills Gap In Bihar’s Youth Employment - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
+        "Source: IMPRI Impact and Policy Research Institute",
+        "Update: 14 hours ago"
       ]
     }
   ]
