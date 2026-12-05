@@ -2283,9 +2283,44 @@
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "Various Post",
-        "total": "18 Posts",
-        "eligibility": "Bachelor Degree / B.Tech / MBA in Relevant Discipline."
+        "post_name": "Management Trainee (Marketing)",
+        "total": "177 Posts",
+        "eligibility": "Candidates must have a PG Degree/Diploma in B.Sc. (Agri.) plus MBA (Mktg./Agri. Business Management) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+      },
+      {
+        "post_name": "Management Trainee (HR)",
+        "total": "177 Posts",
+        "eligibility": "Candidates must have a PG Degree/Diploma in Personnel Management / Industrial Relations / Labour Welfare / HR Management with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+      },
+      {
+        "post_name": "Junior Officer I (Official Language)",
+        "total": "177 Posts",
+        "eligibility": "Candidates must have a Master’s degree in Hindi or English with English or Hindi as a compulsory or elective subject with 02 Years experience of translation from Hindi to English and vice-versa in Central Government or State Government offices."
+      },
+      {
+        "post_name": "Diploma Trainee (Agri. Engg.)",
+        "total": "177 Posts",
+        "eligibility": "Candidates must have a Diploma in Agriculture Engineering/ Mechanical Engineering with minimum 55% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+      },
+      {
+        "post_name": "Trainee (Agri.)",
+        "total": "177 Posts",
+        "eligibility": "Candidates must have a B.Sc. (Agri.) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+      },
+      {
+        "post_name": "Trainee (QC)",
+        "total": "177 Posts",
+        "eligibility": "Candidates must have a B.Sc. (Agri.) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+      },
+      {
+        "post_name": "Trainee (Mktg.)",
+        "total": "177 Posts",
+        "eligibility": "Candidates must have a B.Sc. (Agri.) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
+      },
+      {
+        "post_name": "Trainee (Accounts)",
+        "total": "177 Posts",
+        "eligibility": "Candidates must have a B.Com (Agri.) with minimum 60% marks. Knowledge of Computer (MS Office) from a recognized University/Institutions."
       }
     ],
     "category_wise_vacancies": [
