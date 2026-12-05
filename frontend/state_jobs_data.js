@@ -1077,8 +1077,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Technician Trainee, Junior Fireman & More – 81 Posts",
         "qualification": "81 Posts",
         "last_date": "B.Sc, Diploma, ITI, 12TH, 10TH",
-        "notification_url": "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20technician%2027_11_2026.pdf",
-        "apply_url": "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20technician%2027_11_2026.pdf",
+        "notification_url": "https://www.rcfltd.com/files/Corrigendum%20-%20Advt%20No_%2015072026(1).pdf",
+        "apply_url": "https://www.rcfltd.com/files/Corrigendum%20-%20Advt%20No_%2015072026(1).pdf",
         "status": "Application Open"
     },
     {
