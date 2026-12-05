@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "05 Dec 2026 | 10:32 PM IST",
+    "timestamp": "05 Dec 2026 | 10:41 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -106,9 +106,9 @@ window.ROZGAR_MARKET = {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 71.78,
-            "change": "+0.02",
-            "percent": "+0.03%",
+            "rate": 71.76,
+            "change": "+0.01",
+            "percent": "+0.01%",
             "is_up": true
         },
         {
