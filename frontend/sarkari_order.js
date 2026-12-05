@@ -32,6 +32,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-chsl-sep-2026",
     "rpsc-ras-2026",
     "uppsc-atp-november25",
+    "uptet-2027-feb-exam",
     "up-board-exam-2027",
     "rpsc-physical-edu-teacher-08-2022",
     "ibps-po-x-2020",
@@ -48,8 +49,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bssc-field-assistant-pre-result-2026",
     "hppsc-hpas-aug26",
     "upsssc-calendar-apr22",
-    "ssb-hc-ministerial-jul21",
-    "rrb-ntpc-graduate-level-06-2026"
+    "ssb-hc-ministerial-jul21"
   ],
   "results": [
     "kvs-nvs-teaching-non-teaching-2026",

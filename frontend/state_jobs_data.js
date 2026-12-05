@@ -1337,6 +1337,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-drdo-irde-05-12-2605-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "05/12/2605/12/2026",
+        "title": "DRDO IRDE",
+        "post_name": "DRDO IRDE Vacancy 2026 - 45 Paid Intern PostsDRDO IRDE Paid Intern Vacancy 2026",
+        "vacancies": "Paid Intern – 45 Posts",
+        "qualification": "45 Posts",
+        "last_date": "B.Tech/B.E, M.E/M.Tech",
+        "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtIRDE30112026.pdf",
+        "apply_url": "https://www.drdo.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-uksssc-04-12-2604-12-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -1402,23 +1419,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611301784057487.pdf",
         "apply_url": "https://sssc.uk.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-drdo-irde-30-11-2630-11-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "30/11/2630/11/2026",
-        "title": "DRDO IRDE",
-        "post_name": "DRDO IRDE Vacancy 2026 - 45 Paid Intern PostsDRDO IRDE Paid Intern Vacancy 2026",
-        "vacancies": "Paid Intern – 45 Posts",
-        "qualification": "45 Posts",
-        "last_date": "B.Tech/B.E, M.E/M.Tech",
-        "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtIRDE30112026.pdf",
-        "apply_url": "https://www.drdo.gov.in",
         "status": "Application Open"
     },
     {
