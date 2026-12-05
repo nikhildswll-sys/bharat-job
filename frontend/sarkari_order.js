@@ -109,10 +109,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo"
   ],
   "admission": [
+    "nta-aissee",
     "up-tablet-laptop-e-kyc-portal",
     "up-polytechnic-jeecup",
     "bseb-deled",
-    "nta-aissee",
     "nta-jee-mains-session-i",
     "nta-cmat",
     "nta-niftee",
