@@ -963,6 +963,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-rcf-05-12-2605-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "05/12/2605/12/2026",
+        "title": "RCF",
+        "post_name": "RCF Vacancy 2026 - 56 Technician Trainee, Equipment Attendant & More PostsRCF Vacancy 2026",
+        "vacancies": "Technician Trainee, Equipment Attendant & More – 56 Posts",
+        "qualification": "56 Posts",
+        "last_date": "B.Sc, Diploma, ITI, 12TH, 10TH",
+        "notification_url": "https://www.rcfltd.com/files/Corrigendum%20-%20Advt%20No_%2015072026(1).pdf",
+        "apply_url": "https://www.rcfltd.com/files/Corrigendum%20-%20Advt%20No_%2015072026(1).pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-rbi-04-12-2604-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1062,23 +1079,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Tech/B.E, B.Sc, B.Com, B.A, B.B.A",
         "notification_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20for%20engagement%20of%20Apprentice%20Trainee_2.pdf",
         "apply_url": "https://nats.education.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-rcf-28-11-2628-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "28/11/2628/11/2026",
-        "title": "RCF",
-        "post_name": "RCF Vacancy 2026 - 81 Technician Trainee, Junior Fireman & More PostsRCF Vacancy 2026",
-        "vacancies": "Technician Trainee, Junior Fireman & More – 81 Posts",
-        "qualification": "81 Posts",
-        "last_date": "B.Sc, Diploma, ITI, 12TH, 10TH",
-        "notification_url": "https://www.rcfltd.com/files/Corrigendum%20-%20Advt%20No_%2015072026(1).pdf",
-        "apply_url": "https://www.rcfltd.com/files/Corrigendum%20-%20Advt%20No_%2015072026(1).pdf",
         "status": "Application Open"
     },
     {
