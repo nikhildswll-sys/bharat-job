@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ssc-05-12-2605-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "05/12/2605/12/2026",
+        "title": "SSC",
+        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
+        "vacancies": "Stenographers Grade C – 320 Posts",
+        "qualification": "320 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+        "apply_url": "https://ssc.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dusib-04-12-2604-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Tech/B.E, Any Graduate",
         "notification_url": "https://jobapply.in/itpo2026/Adv_Eng.pdf",
         "apply_url": "https://www.itpo.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-delhi-state-cancer-institutes-27-11-2627-11-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "27/11/2627/11/2026",
-        "title": "Delhi State Cancer Institutes",
-        "post_name": "Delhi State Cancer Institutes Vacancy 2026 - 40 Senior Resident PostsDelhi State Cancer Institutes Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 40 Posts",
-        "qualification": "40 Posts",
-        "last_date": "MBBS, MS/MD, DNB, Diploma",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wdsci_31.pdf",
-        "apply_url": "https://dsci.delhi.gov.in/",
         "status": "Application Open"
     },
     {
