@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-hrh-05-12-2605-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "05/12/2605/12/2026",
+        "title": "HRH",
+        "post_name": "HRH Vacancy 2026 - 67 Senior Resident PostsHRH Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 67 Posts",
+        "qualification": "67 Posts",
+        "last_date": "MBBS, BDS, DNB, Diploma",
+        "notification_url": "https://mcdonline.nic.in/portal/downloadFile/cci03122026_0001_2612051034561256.pdf",
+        "apply_url": "https://www.mcdonline.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-eil-05-12-2605-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "BDS, MBBS",
         "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2030.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Junior%20Resident%20(Non-PG)%20MBBS%20&%20BDS%20on%20Regular%20basis.pdf",
         "apply_url": "https://www.vmmc-sjh.mohfw.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-psb-01-12-2601-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "01/12/2601/12/2026",
-        "title": "PSB",
-        "post_name": "PSB Vacancy 2026 - 171 Manager, Senior Manager and More PostsPSB Vacancy 2026",
-        "vacancies": "Manager, Senior Manager and More – 171 Posts",
-        "qualification": "171 Posts",
-        "last_date": "B.Tech/B.E, LLB, Diploma, CA, CS, ICWA, LLM, M.Sc, M.E/M.Tech, MBA/PGDM, MCA, PGDBM, PGDBA, PGDM, ICSI",
-        "notification_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
-        "apply_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
         "status": "Application Open"
     },
     {
