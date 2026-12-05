@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 5
+        "count": 4
     },
     "haryana": {
         "name": "Haryana",
@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 5
+        "count": 4
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -759,23 +759,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "mp-nhm-mp-21-11-2621-11-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "21/11/2621/11/2026",
-        "title": "NHM MP",
-        "post_name": "NHM MP Vacancy 2026 - 301 Staff Nurse PostsNHM MP Staff Nurse Vacancy 2026",
-        "vacancies": "Staff Nurse – 301 Posts",
-        "qualification": "301 Posts",
-        "last_date": "B.Sc, 12TH, GNM",
-        "notification_url": "https://iforms.mponline.gov.in/",
-        "apply_url": "https://iforms.mponline.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "mp-ncl-20-11-2620-11-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1266,23 +1249,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, B.A, B.Com, B.Sc, Diploma, ITI, LLB",
         "notification_url": "https://www.apprenticeshipindia.gov.in/",
         "apply_url": "https://www.apprenticeshipindia.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-aiims-deoghar-23-11-2623-11-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "23/11/2623/11/2026",
-        "title": "AIIMS Deoghar",
-        "post_name": "AIIMS Deoghar Vacancy 2026 - 159 Senior Resident (Non-Academic) PostsAIIMS Deoghar Senior Resident (Non-Academic) Vacancy 2026",
-        "vacancies": "Senior Resident (Non-Academic) – 159 Posts",
-        "qualification": "159 Posts",
-        "last_date": "DNB, Master of Dental Surgery, MS/MD",
-        "notification_url": "https://www.aiimsdeoghar.edu.in/Content/resources/document/Recruitment/rolling_adv_appl_form_sr_na_23112026123807185.pdf",
-        "apply_url": "https://www.aiimsdeoghar.edu.in",
         "status": "Application Open"
     },
     {
