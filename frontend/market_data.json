@@ -1,5 +1,5 @@
 {
-  "timestamp": "05 Dec 2026 | 09:32 AM IST",
+  "timestamp": "05 Dec 2026 | 09:42 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -8,30 +8,30 @@
   "indices": [
     {
       "name": "BSE SENSEX",
-      "price": "83,796.94",
-      "change": "+166.24",
-      "percent": "+0.20%",
+      "price": "83,796.90",
+      "change": "+429.50",
+      "percent": "+0.52%",
       "is_up": true
     },
     {
       "name": "NIFTY 50",
       "price": "25,698.90",
-      "change": "+28.90",
-      "percent": "+0.11%",
+      "change": "+50.40",
+      "percent": "+0.20%",
       "is_up": true
     },
     {
       "name": "BANK NIFTY",
-      "price": "64,118.75",
-      "change": "+333.15",
-      "percent": "+0.52%",
+      "price": "64,118.80",
+      "change": "+843.10",
+      "percent": "+1.33%",
       "is_up": true
     },
     {
       "name": "NIFTY IT",
       "price": "32,923.90",
-      "change": "+376.70",
-      "percent": "+1.16%",
+      "change": "+627.00",
+      "percent": "+1.94%",
       "is_up": true
     },
     {
