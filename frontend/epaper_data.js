@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4536472177912369863",
+      "id": "art-top-4776788367861334970",
       "category": "Jobs & Recruitment Desk",
       "title": "GU Field Investigator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GU Field Investigator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 54 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6815710985308832780",
+      "id": "art-top-6033550260879013462",
       "category": "Jobs & Recruitment Desk",
       "title": "DU Research Assistant (Political Science) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6811895267999599135",
+      "id": "art-top-2826051917306900101",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JNMC AMU Recruitment 2026: 3 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JNMC AMU Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-494141387510180109",
       "category": "Jobs & Recruitment Desk",
       "title": "HIMTU Vice-Chancellor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HIMTU Vice-Chancellor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6912765959500295600",
+      "id": "art-top-8618281397859912326",
       "category": "Jobs & Recruitment Desk",
       "title": "MPMMCC Clinical Research Coordinator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPMMCC Clinical Research Coordinator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 23 minutes ago",
+        "Reported: 33 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4337365026313405853",
+      "id": "art-top-2132223821751456188",
       "category": "Jobs & Recruitment Desk",
       "title": "NLU Delhi Legal & Research Expert Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4391702105791390642",
+      "id": "art-top-2477665008715331632",
       "category": "Jobs & Recruitment Desk",
       "title": "TTCC Biobank Research Assistant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8813263010588111426",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HPSEBL Apprentice Recruitment 2026 - Apply Online for 110 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HPSEBL Apprentice Recruitment 2026 - Apply Online for 110 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7952858900991109554",
+      "id": "art-edt-7498243418118686478",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7924918457241736559",
+      "id": "art-edt-5257460183851089720",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6729361672658841571",
+      "id": "art-edt-4771433608315135674",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Admit Card 2026 Out, Download Hall Ticket at upessc.up.gov.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3657675991239340649",
+      "id": "art-edt-1051232940968396179",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 19 hours ago"
+        "Published: 20 hours ago"
       ]
     },
     {
-      "id": "art-edt-4059348557024122240",
+      "id": "art-edt-1266275274149108796",
       "category": "Admit Cards & Exam Desk",
       "title": "RIMC December 2026 Admit Card: Check Expected Release Date, Download Steps And Exam Details",
       "tag": "REPORTED",
@@ -397,31 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6897818015129196317",
+      "id": "art-edt-9152651440529944809",
       "category": "Admit Cards & Exam Desk",
-      "title": "BBOSE Class 10 admit card 2026 released: Check exam dates, hall ticket download steps, scribe facility and guidelines",
+      "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "BBOSE Class 10 admit card 2026 released: Check exam dates, hall ticket download steps, scribe facility and guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
+        "Source: Careers360",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-4718778877187804531",
-      "category": "Economy & Industry Hiring",
-      "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1380442742743711110",
+      "id": "art-eco-1179131900346364552",
       "category": "Economy & Industry Hiring",
       "title": "India To Have 35% Fewer Data Entry, Admin Jobs By 2032: Report",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6308219558615325925",
+      "id": "art-eco-2568294519942892803",
+      "category": "Economy & Industry Hiring",
+      "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2184229237096119522",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4739297576161102357",
+      "id": "art-eco-2645015849806855870",
       "category": "Economy & Industry Hiring",
       "title": "US loses 6,000 jobs in November: What it means for the global economy",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3100762432424874702",
+      "id": "art-eco-646283378558366608",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
       "tag": "REPORTED",
@@ -465,23 +465,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-4288924168955229059",
+      "id": "art-eco-5874718535483593573",
       "category": "Economy & Industry Hiring",
-      "title": "India's GCC sector projected to add 800 centres and 1 million jobs by 2030",
+      "title": "India's 44 Lakh Green Jobs Push Universities to Rethink Climate Education",
       "tag": "REPORTED",
-      "sources": "EdexLive",
-      "body": "India's GCC sector projected to add 800 centres and 1 million jobs by 2030. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Industry Odisha",
+      "body": "India's 44 Lakh Green Jobs Push Universities to Rethink Climate Education. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: EdexLive",
-        "Timeline: 18 hours ago"
+        "Source: Industry Odisha",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-6724938159906833385",
+      "id": "art-gov-466815634340272006",
+      "category": "Governance & Schemes Desk",
+      "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "RBI Grade A Notification 2026 Released: Check Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4140037131276954344",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -493,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1281790465215420284",
+      "id": "art-gov-1900027936269540156",
+      "category": "Governance & Schemes Desk",
+      "title": "DSHM Pharmacist 2026: Applications Begin | Selections with NO Written Examination",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "DSHM Pharmacist 2026: Applications Begin | Selections with NO Written Examination. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5842907190133117990",
       "category": "Governance & Schemes Desk",
       "title": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies",
       "tag": "CONFIRMED",
@@ -505,19 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1715680684686086118",
+      "id": "art-gov-7268898691709380230",
       "category": "Governance & Schemes Desk",
-      "title": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News",
+      "title": "MBOSE HSSLC Routine 2027: Exams From February 19",
       "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "MBOSE HSSLC Routine 2027: Exams From February 19. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: Yesterday"
+        "Source: AglaSem News",
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-6069743485324098332",
+      "id": "art-gov-5047725304654621792",
       "category": "Governance & Schemes Desk",
       "title": "OSSC FSO Exam Date 2026 Out, Check Exam Schedule",
       "tag": "CONFIRMED",
@@ -526,30 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: PW",
         "Update: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8254733408323612649",
-      "category": "Governance & Schemes Desk",
-      "title": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JKSSB Recruitment 2026 Notification OUT for 178 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5351573743144649920",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Syllabus 2026-27: Subject-Wise Topics and Exam Pattern for 1668 Posts",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "UP Police SI Syllabus 2026-27: Subject-Wise Topics and Exam Pattern for 1668 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 5 hours ago"
       ]
     }
   ]
