@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-526431361801453530",
+      "id": "art-top-7694734297125757159",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIM Lucknow Research Assistant Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIM Lucknow Research Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4291613349714394149",
       "category": "Jobs & Recruitment Desk",
       "title": "GMDW&SB IEC Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4809057822661930528",
+      "id": "art-top-3408537561495530856",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Mahoba Anganwadi Worker Recruitment 2026 – Apply Online for 150 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4633544544016534063",
+      "id": "art-top-5629120501915431468",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT (ISM) Dhanbad Project Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6805953532232715808",
+      "id": "art-top-7529173767128022636",
       "category": "Jobs & Recruitment Desk",
       "title": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-531438753902460974",
+      "id": "art-top-4933853504451619153",
       "category": "Jobs & Recruitment Desk",
       "title": "HRH Recruitment 2026: Walk-in for 67 Vacancies",
       "tag": "CONFIRMED",
@@ -306,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HRH Recruitment 2026: Walk-in for 67 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 19 hours ago",
+        "Reported: 20 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5967174827317457078",
+      "id": "art-top-203349587655203670",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD Senior Resident Recruitment 2026 – Walkin for 12 Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4300339519251370856",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IGRUA Instructor: Airframe and Power Plant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IGRUA Instructor: Airframe and Power Plant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 19 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6728847902682301557",
+      "id": "art-edt-3869806896807301682",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5846465500728679150",
+      "id": "art-edt-5560525372835441039",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-1861653375552024596",
+      "id": "art-edt-1534243565598128988",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items",
       "tag": "REPORTED",
@@ -369,11 +369,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-8919986185162383952",
+      "id": "art-edt-8988132490868025",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Rajasthan RAS Admit Card 2026 Released: Download Hall Ticket, Check Exam Date, Timing and Important Guidelines",
+      "tag": "REPORTED",
+      "sources": "Sakshi Education",
+      "body": "Rajasthan RAS Admit Card 2026 Released: Download Hall Ticket, Check Exam Date, Timing and Important Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-6781134349434967625",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 Exam on December 6: Check reporting time, allowed items and important instructions",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8321653434970817619",
+      "id": "art-edt-981113391135613916",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Registration Ends Today: Check Application Process, Exam Date",
       "tag": "REPORTED",
@@ -393,23 +405,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT 2027 Registration Ends Today: Check Application Process, Exam Date. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-8687590351190092274",
-      "category": "Admit Cards & Exam Desk",
-      "title": "SHRESHTA NETS Application Form 2027 Reopen - Exam Date, City Intimation Slip, Admit Card",
+      "id": "art-eco-1246622101520147564",
+      "category": "Economy & Industry Hiring",
+      "title": "Narayana Murthy On AI And Jobs: 'Turn Artificial Intelligence From A Job Eliminator Into A Job Creator'",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "SHRESHTA NETS Application Form 2027 Reopen - Exam Date, City Intimation Slip, Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV Profit",
+      "body": "Narayana Murthy On AI And Jobs: 'Turn Artificial Intelligence From A Job Eliminator Into A Job Creator'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Careers360",
-        "Published: Yesterday"
+        "Source: NDTV Profit",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-1275005963967029801",
+      "id": "art-eco-6488665635993151254",
       "category": "Economy & Industry Hiring",
       "title": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms",
       "tag": "REPORTED",
@@ -421,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4071609544087540968",
+      "id": "art-eco-4739252105801905169",
+      "category": "Economy & Industry Hiring",
+      "title": "‘Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "‘Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4533850746438381543",
       "category": "Economy & Industry Hiring",
       "title": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market",
       "tag": "REPORTED",
@@ -433,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9092404990548348723",
+      "id": "art-eco-3927560258290497939",
+      "category": "Economy & Industry Hiring",
+      "title": "India's employers expect 28% of roles to change by 2032 as AI drives job shifts: WEF report",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India's employers expect 28% of roles to change by 2032 as AI drives job shifts: WEF report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-299308034875482595",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -445,43 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4911369673145893034",
-      "category": "Economy & Industry Hiring",
-      "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1238592264979763069",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-8564880386048315596",
-      "category": "Economy & Industry Hiring",
-      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
-      "tag": "REPORTED",
-      "sources": "Reuters",
-      "body": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Reuters",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1249846640703812697",
+      "id": "art-gov-999669400390382347",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-3970441683235910314",
+      "id": "art-gov-5677756097871319706",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3738780784750277820",
+      "id": "art-gov-8636832018402432217",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6918249114562559221",
+      "id": "art-gov-3277038272088762054",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8705021765315616576",
+      "id": "art-gov-6984102832932913872",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3875722857757502557",
+      "id": "art-gov-6158239877299402716",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
