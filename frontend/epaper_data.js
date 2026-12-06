@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1300157428751363636",
+      "id": "art-top-9062201289764971157",
       "category": "Jobs & Recruitment Desk",
       "title": "SU Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4768144339501773073",
+      "id": "art-top-1308403144046423069",
       "category": "Jobs & Recruitment Desk",
       "title": "IMU Junior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7737969425366826875",
+      "id": "art-top-2706048703846627686",
       "category": "Jobs & Recruitment Desk",
       "title": "COA, Lalsot Guest Faculty Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5817720845153413689",
+      "id": "art-top-2914622567103775648",
       "category": "Jobs & Recruitment Desk",
       "title": "IMU Recruitment 2026: 14 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6836152355153048488",
+      "id": "art-top-688250261063353868",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Nagrota Trained Graduate Teacher Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3531879658019560467",
+      "id": "art-top-4329676645896329313",
       "category": "Jobs & Recruitment Desk",
       "title": "GMDW&SB IEC Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1887516600619406799",
+      "id": "art-top-881888611646796259",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Mahoba Anganwadi Worker Recruitment 2026 – Apply Online for 150 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3078859212956708496",
+      "id": "art-edt-5220927467670822855",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6839065007751796828",
+      "id": "art-edt-292624585974230375",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6213655482597559725",
+      "id": "art-edt-3415950432032533418",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6518986837681554188",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Rajasthan RAS Admit Card 2026 Released: Download Hall Ticket, Check Exam Date, Timing and Important Guidelines",
-      "tag": "REPORTED",
-      "sources": "Sakshi Education",
-      "body": "Rajasthan RAS Admit Card 2026 Released: Download Hall Ticket, Check Exam Date, Timing and Important Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-2814620578416867473",
+      "id": "art-edt-3107903899852061549",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 Exam on December 6: Check reporting time, allowed items and important instructions",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8551551494442961724",
+      "id": "art-edt-2023301877651796268",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HBCSE Exam 2026-27: Date, Eligibility, Admit Card, Result",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "HBCSE Exam 2026-27: Date, Eligibility, Admit Card, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-6550631315016466081",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Registration Ends Today: Check Application Process, Exam Date",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2533575564789550097",
+      "id": "art-eco-7288666504199177918",
       "category": "Economy & Industry Hiring",
       "title": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8948995995197310955",
+      "id": "art-eco-652721257696091325",
       "category": "Economy & Industry Hiring",
       "title": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms",
       "tag": "REPORTED",
@@ -433,7 +433,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6773252891231393173",
+      "id": "art-eco-2127205306276743253",
+      "category": "Economy & Industry Hiring",
+      "title": "Narayana Murthy On AI And Jobs: 'Turn Artificial Intelligence From A Job Eliminator Into A Job Creator'",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "Narayana Murthy On AI And Jobs: 'Turn Artificial Intelligence From A Job Eliminator Into A Job Creator'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2737479355197854044",
+      "category": "Economy & Industry Hiring",
+      "title": "‘Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "‘Turn AI from a job eliminator into a job creator’: Narayana Murthy's message to India's IT industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1301148741794156322",
+      "category": "Economy & Industry Hiring",
+      "title": "AI replacing coding and testing jobs? Narayana Murthy explains what India's IT firms should do",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "AI replacing coding and testing jobs? Narayana Murthy explains what India's IT firms should do. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9219304367221574621",
       "category": "Economy & Industry Hiring",
       "title": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market",
       "tag": "REPORTED",
@@ -445,43 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7310784016068450026",
-      "category": "Economy & Industry Hiring",
-      "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-4724493497707573009",
-      "category": "Economy & Industry Hiring",
-      "title": "Corporate India Profit Growth Outpaces Employee Costs",
-      "tag": "REPORTED",
-      "sources": "Deccan Chronicle",
-      "body": "Corporate India Profit Growth Outpaces Employee Costs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Deccan Chronicle",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6081246113965354563",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3652499299149356514",
+      "id": "art-gov-4680396227722674575",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8263447619409285702",
+      "id": "art-gov-7425076343299173218",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6",
       "tag": "CONFIRMED",
@@ -505,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1740566402845798007",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Recruitment 2026: 1,668 Posts, Apply by Jan 4",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "UP Police SI Recruitment 2026: 1,668 Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-147005712201305103",
+      "id": "art-gov-5205376060629838288",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -529,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3013009628013416718",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-737329094434578256",
+      "id": "art-gov-8799389390778673420",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
       "tag": "CONFIRMED",
@@ -549,6 +525,30 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6837021412888630203",
+      "category": "Governance & Schemes Desk",
+      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
+      "tag": "CONFIRMED",
+      "sources": "The CSR Journal",
+      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The CSR Journal",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5110038705142182598",
+      "category": "Governance & Schemes Desk",
+      "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     }
