@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6005735844933366633",
+      "id": "art-top-7519512600375556537",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT (ISM) Dhanbad Project Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9208554697864206076",
+      "id": "art-top-217804917393334882",
       "category": "Jobs & Recruitment Desk",
       "title": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8646039136677321261",
+      "id": "art-top-3227171017051807644",
       "category": "Jobs & Recruitment Desk",
       "title": "HRH Recruitment 2026: Walk-in for 67 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7370107677745088855",
+      "id": "art-top-5861557896877975755",
       "category": "Jobs & Recruitment Desk",
       "title": "IGRUA Instructor: Airframe and Power Plant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6262137411293250790",
+      "id": "art-top-5765897085431476189",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Young Professional I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR-CIFT Young Professional I Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
+        "Reported: 18 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7804879014249061435",
+      "id": "art-top-6091518731061256436",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Latur Peon Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6726184522704515110",
+      "id": "art-top-462006415774870457",
       "category": "Jobs & Recruitment Desk",
       "title": "IGRUA Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,19 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3199437805795954680",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-5245618215281510074",
+      "id": "art-edt-5775086728091514753",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly",
       "tag": "REPORTED",
@@ -361,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3429334775846053713",
+      "id": "art-edt-7035879512782088764",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Download Paper 2 Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-581511287319613011",
+      "id": "art-edt-5695108640917533448",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Exam City Intimation Slip 2026 Out, Download Link",
       "tag": "REPORTED",
@@ -381,23 +369,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP PGT Exam City Intimation Slip 2026 Out, Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 40 minutes ago"
+        "Published: 51 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6350675331483876890",
+      "id": "art-edt-2516433624725111361",
       "category": "Admit Cards & Exam Desk",
-      "title": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in",
+      "title": "XAT 2027 Registration Ends Today: Check Application Process, Exam Date",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "XAT 2027 Registration Ends Today: Check Application Process, Exam Date. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: Yesterday"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-753390338728520326",
+      "id": "art-edt-3093477871419364864",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3233391769087008430",
+      "id": "art-edt-8650185207134266440",
+      "category": "Admit Cards & Exam Desk",
+      "title": "SHRESHTA NETS Application Form 2027 Reopen - Exam Date, City Intimation Slip, Admit Card",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "SHRESHTA NETS Application Form 2027 Reopen - Exam Date, City Intimation Slip, Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-1035630832533419986",
       "category": "Economy & Industry Hiring",
       "title": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms",
       "tag": "REPORTED",
@@ -417,23 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-2307420274355202085",
-      "category": "Economy & Industry Hiring",
-      "title": "India's employers expect 28% of roles to change by 2032 as AI drives job shifts: WEF report",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India's employers expect 28% of roles to change by 2032 as AI drives job shifts: WEF report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1193301820372714993",
+      "id": "art-eco-5288904990179436873",
       "category": "Economy & Industry Hiring",
       "title": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market",
       "tag": "REPORTED",
@@ -441,23 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Storyboard18",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-9179182976120990153",
-      "category": "Economy & Industry Hiring",
-      "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-7256638489860598814",
+      "id": "art-eco-8660272760250225376",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
       "tag": "REPORTED",
@@ -469,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2004783129386115590",
+      "id": "art-eco-8860420322973076892",
+      "category": "Economy & Industry Hiring",
+      "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2001399958066068062",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-486609351330281500",
+      "id": "art-eco-1668039112044487656",
+      "category": "Economy & Industry Hiring",
+      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+      "tag": "REPORTED",
+      "sources": "Reuters",
+      "body": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Reuters",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2075832730888964170",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-465938537104055012",
+      "id": "art-gov-388209332034023763",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4557622859248539466",
+      "id": "art-gov-8742131053141166139",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The Shillong Times",
-        "Update: 22 hours ago"
+        "Update: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-5915544117994580893",
+      "id": "art-gov-7854143582435001893",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -529,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-551546502140687709",
-      "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
-      "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7000499018292123498",
+      "id": "art-gov-2826366638848438931",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal CM Pema Khandu distributes appointment orders to 321 candidates, highlights recruitment reforms",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: EdexLive",
         "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6444398644909149663",
+      "category": "Governance & Schemes Desk",
+      "title": "UKSSSC Recruitment 2026: Apply Online for 293 Graduate Level Group C Posts",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "UKSSSC Recruitment 2026: Apply Online for 293 Graduate Level Group C Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
       ]
     }
   ]
