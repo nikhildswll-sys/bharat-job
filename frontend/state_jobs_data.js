@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-programme-officer-mahoba-06-12-2606-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "06/12/2606/12/2026",
+        "title": "District Programme Officer, Mahoba",
+        "post_name": "District Programme Officer, Mahoba Vacancy 2026 - 150 Anganwadi Worker PostsDistrict Programme Officer, Mahoba Anganwadi Worker Vacancy 2026",
+        "vacancies": "Anganwadi Worker – 150 Posts",
+        "qualification": "150 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
+        "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-cihts-04-12-2604-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, MS/MD, PG Diploma",
         "notification_url": "https://sewayojan.up.nic.in/NEWS/ESIMedical251126.pdf",
         "apply_url": "http://uplabour.gov.in/ESIS",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-edcil-26-11-2626-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "26/11/2626/11/2026",
-        "title": "EdCIL",
-        "post_name": "EdCIL Vacancy 2026 - 40 PGT Teacher (Computer Science/ICT), PGT Teacher (Mathematics) PostsEdCIL Vacancy 2026",
-        "vacancies": "PGT Teacher (Computer Science/ICT), PGT Teacher (Mathematics) – 40 Posts",
-        "qualification": "40 Posts",
-        "last_date": "Post Graduate, B.Ed",
-        "notification_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
-        "apply_url": "https://www.edcilindia.co.in/Default/ViewFile/?id=1795455694721_Final+Advertisement_Bhutan+STEM+Teachers+recruitment+(Phase+4).pdf&path=Ecareer",
         "status": "Application Open"
     },
     {
