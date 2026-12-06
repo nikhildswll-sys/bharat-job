@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8095583988593730910",
+      "id": "art-top-8489161155537945848",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Senior Project Assistant - Adm & Accts Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8919508545637351405",
+      "id": "art-top-8987400661542603001",
       "category": "Jobs & Recruitment Desk",
       "title": "SU Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2535127836678779764",
+      "id": "art-top-6583755462140384418",
       "category": "Jobs & Recruitment Desk",
       "title": "IMU Junior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2461114495824437654",
+      "id": "art-top-470628394233502264",
       "category": "Jobs & Recruitment Desk",
       "title": "IMU Recruitment 2026: 14 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2731333098640724793",
+      "id": "art-top-2964658131020622672",
       "category": "Jobs & Recruitment Desk",
       "title": "COA, Lalsot Guest Faculty Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9147747944637739134",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KV Nagrota Trained Graduate Teacher Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KV Nagrota Trained Graduate Teacher Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1497663230581695627",
+      "id": "art-top-3146222950618840435",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Lucknow Research Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4661616057650376904",
+      "id": "art-top-1803624669040004807",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KV Nagrota Trained Graduate Teacher Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KV Nagrota Trained Graduate Teacher Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-3421216914104450628",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-2764511374107933551",
+      "id": "art-edt-1415772413175759724",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-839809323125283335",
+      "id": "art-edt-5682160108588897501",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1531957811046009984",
+      "id": "art-edt-5732837888456507493",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 Exam on December 6: Check reporting time, allowed items and important instructions",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6480531370245270188",
+      "id": "art-edt-1939200698697453919",
       "category": "Admit Cards & Exam Desk",
       "title": "HBCSE Exam 2026-27: Date, Eligibility, Admit Card, Result",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-785339992509335471",
+      "id": "art-edt-1510847481769163999",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Admit Card 2026: Download Hall Ticket for December Session 2026 at ugcnet.nta.nic.in- Link Active Shortly",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6933827087381861185",
+      "id": "art-eco-9041977687698329956",
       "category": "Economy & Industry Hiring",
       "title": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8403475774223094425",
+      "id": "art-eco-4745961362537022428",
       "category": "Economy & Industry Hiring",
       "title": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8592486481031334728",
+      "id": "art-eco-7373914106329377294",
       "category": "Economy & Industry Hiring",
       "title": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6035156743880174652",
+      "id": "art-eco-8253171675156152140",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5683744750426969879",
+      "id": "art-eco-7455966954187461334",
       "category": "Economy & Industry Hiring",
       "title": "Corporate India Profit Growth Outpaces Employee Costs",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Corporate India Profit Growth Outpaces Employee Costs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Deccan Chronicle",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-3281272589345578486",
+      "id": "art-eco-8393223456438155198",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2491881906568898671",
+      "id": "art-gov-538472908039432091",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-463905429323225955",
+      "id": "art-gov-2277894994053454199",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6",
       "tag": "CONFIRMED",
@@ -505,31 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6621692020157700795",
+      "id": "art-gov-6233985809213657587",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
+      "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Shillong Times",
+      "body": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
+        "Source: The Shillong Times",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5766439429868360077",
-      "category": "Governance & Schemes Desk",
-      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
-      "tag": "CONFIRMED",
-      "sources": "The CSR Journal",
-      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The CSR Journal",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1533111480745311437",
+      "id": "art-gov-8222964561463327699",
       "category": "Governance & Schemes Desk",
       "title": "WBPSC Livestock Development Assistant Notification 2026 Out, 270 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -541,14 +529,26 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1058773158808795437",
+      "id": "art-gov-4200417132643351053",
       "category": "Governance & Schemes Desk",
-      "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
+      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The CSR Journal",
+      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: The CSR Journal",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3903307385853449003",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
         "Update: Yesterday"
       ]
     }
