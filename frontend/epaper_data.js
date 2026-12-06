@@ -246,12 +246,12 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-510064177454060867",
+      "id": "art-top-6228744549895653988",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIM Lucknow Research Assistant Recruitment 2026: Walk-in",
+      "title": "IIM Lucknow Research Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIM Lucknow Research Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIM Lucknow Research Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6093328105577676223",
+      "id": "art-top-3100596161164757734",
       "category": "Jobs & Recruitment Desk",
       "title": "GMDW&SB IEC Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GMDW&SB IEC Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1918183494693060936",
+      "id": "art-top-4111643415417431769",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Mahoba Anganwadi Worker Recruitment 2026 – Apply Online for 150 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5617615948658446177",
+      "id": "art-top-3237018029511559196",
       "category": "Jobs & Recruitment Desk",
       "title": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1356406421577172891",
+      "id": "art-top-7275088692394194584",
       "category": "Jobs & Recruitment Desk",
       "title": "HRH Recruitment 2026: Walk-in for 67 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7660495180302061100",
+      "id": "art-top-7529342959488524363",
       "category": "Jobs & Recruitment Desk",
       "title": "IGRUA Instructor: Airframe and Power Plant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7114421585533806159",
+      "id": "art-top-5155326202753500092",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Young Professional I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9129399398233148323",
+      "id": "art-edt-8322524538196800619",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-5020586768034214080",
+      "id": "art-edt-6775623373451258567",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-955251585507087621",
+      "id": "art-edt-300669665980725828",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Exam City Intimation Slip 2026 Out, Download Link",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5277780685683696501",
+      "id": "art-edt-2166343666288379239",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8760081810489883591",
+      "id": "art-edt-1697238649432281357",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Rajasthan RAS Admit Card 2026 Released: Download Hall Ticket, Check Exam Date, Timing and Important Guidelines",
+      "tag": "REPORTED",
+      "sources": "Sakshi Education",
+      "body": "Rajasthan RAS Admit Card 2026 Released: Download Hall Ticket, Check Exam Date, Timing and Important Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-7083501013763531640",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Registration Ends Today: Check Application Process, Exam Date",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5534771147557073026",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CLAT 2027 Exam on December 6: Check reporting time, allowed items and important instructions",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CLAT 2027 Exam on December 6: Check reporting time, allowed items and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-581963421050448515",
+      "id": "art-eco-7735468795622399631",
       "category": "Economy & Industry Hiring",
       "title": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6198235742084580125",
+      "id": "art-eco-8317746157697184329",
       "category": "Economy & Industry Hiring",
       "title": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8487417863060222975",
+      "id": "art-eco-4534307734496128249",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4808413369950972871",
+      "id": "art-eco-2917580600451728376",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4816162766138162954",
+      "id": "art-eco-1542296126271061508",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-622436721036385581",
+      "id": "art-eco-5304101774842736399",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7128453327927801796",
+      "id": "art-gov-7788867967683037955",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -493,19 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5316407518938376187",
+      "id": "art-gov-4914485107570726468",
       "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Recruitment 2026 Notification Out For 1,668 SI & Platoon Commander Posts, Apply Online Starts",
+      "title": "UP Police SI Recruitment 2026: 1,668 Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Police SI Recruitment 2026 Notification Out For 1,668 SI & Platoon Commander Posts, Apply Online Starts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "UP Police SI Recruitment 2026: 1,668 Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 51 minutes ago"
+        "Source: AglaSem News",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-1704413378585913897",
+      "id": "art-gov-1486675068042839887",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -517,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8380873765407380527",
+      "id": "art-gov-8855602749992923016",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police SI Recruitment 2026: Notification Out for 1,668 Vacancies; Apply Online Begins December 5th",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "UP Police SI Recruitment 2026: Notification Out for 1,668 Vacancies; Apply Online Begins December 5th. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3062965107934405517",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -525,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The CSR Journal",
-        "Update: 12 hours ago"
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-5113687864866589081",
+      "id": "art-gov-1594627745572018933",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: PW",
         "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8667947879585759103",
-      "category": "Governance & Schemes Desk",
-      "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
       ]
     }
   ]
