@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8339033693567428295",
+      "id": "art-top-6478565610502739648",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Young Professional I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6260979553260259387",
+      "id": "art-top-8840601859951969579",
       "category": "Jobs & Recruitment Desk",
       "title": "HRH Recruitment 2026: Walk-in for 67 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8052295472118547731",
+      "id": "art-top-6225605281121705175",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD Senior Resident Recruitment 2026 – Walkin for 12 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8756729877514816367",
+      "id": "art-top-8382389139042124188",
       "category": "Jobs & Recruitment Desk",
       "title": "IGRUA Instructor: Airframe and Power Plant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IGRUA Instructor: Airframe and Power Plant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5029776178090589901",
+      "id": "art-top-703856350130932818",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Research Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4242991227617452095",
+      "id": "art-top-2794296132282723771",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Latur Peon Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9204516874227462731",
+      "id": "art-top-4633218409547942775",
       "category": "Jobs & Recruitment Desk",
       "title": "Arts, Commerce and Science College Palus Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8785804377189657425",
+      "id": "art-edt-6926643031555515691",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Download Paper 2 Hall Ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8581064232859815488",
+      "id": "art-edt-3738581553675242405",
       "category": "Admit Cards & Exam Desk",
       "title": "RSOS Admit Card 2026-27 OUT: Download Class 10th and 12th Hall Ticket at rsosadmission.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1978034176346551696",
+      "id": "art-edt-7021060372448950720",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Exam City Intimation Slip 2026 Out, Download Link",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP PGT Exam City Intimation Slip 2026 Out, Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-6756472650202426935",
+      "id": "art-edt-6274455433815714661",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7157370493713564895",
+      "id": "art-edt-7411950029834576701",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4784020703574448150",
+      "id": "art-edt-9000622424878890447",
       "category": "Admit Cards & Exam Desk",
       "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7097348031769009833",
-      "category": "Economy & Industry Hiring",
-      "title": "Most Gen-Zs prefer office to WFH",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Most Gen-Zs prefer office to WFH. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3331029202664806898",
+      "id": "art-eco-8500497627743955965",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -433,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-632037398122902794",
+      "id": "art-eco-3405440778376650357",
       "category": "Economy & Industry Hiring",
       "title": "Ex-film producer arrested in Mumbai for duping 2 Punjab men with fake UK job offers",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2692015461515902720",
+      "id": "art-eco-108898700973774077",
+      "category": "Economy & Industry Hiring",
+      "title": "26-year-old leaves $75,000 corporate job in Chicago to work as a seamstress in Yellowstone National Park;",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "26-year-old leaves $75,000 corporate job in Chicago to work as a seamstress in Yellowstone National Park;. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5599564700687717074",
       "category": "Economy & Industry Hiring",
       "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5216806220022442009",
-      "category": "Economy & Industry Hiring",
-      "title": "26-year-old leaves $75,000 corporate job in Chicago to work as a seamstress in Yellowstone National Park;",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "26-year-old leaves $75,000 corporate job in Chicago to work as a seamstress in Yellowstone National Park;. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5428984049383840165",
+      "id": "art-eco-8756474178292301061",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -481,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4766568343772573517",
-      "category": "Governance & Schemes Desk",
-      "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RBI Grade A Notification 2026 Released: Check Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-1381906434287902648",
+      "category": "Economy & Industry Hiring",
+      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+      "tag": "REPORTED",
+      "sources": "Reuters",
+      "body": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
+        "Source: Reuters",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3429066809841073521",
+      "id": "art-gov-1242882704388767470",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2745653700171225846",
+      "id": "art-gov-1795489388483984126",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -517,31 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7695075787870880821",
-      "category": "Governance & Schemes Desk",
-      "title": "DSHM Pharmacist 2026: Applications Begin | Selections with NO Written Examination",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "DSHM Pharmacist 2026: Applications Begin | Selections with NO Written Examination. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4867422299628182546",
-      "category": "Governance & Schemes Desk",
-      "title": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5170730811212334931",
+      "id": "art-gov-7235764716015229274",
       "category": "Governance & Schemes Desk",
       "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
       "tag": "CONFIRMED",
@@ -550,6 +514,42 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6097474235873912642",
+      "category": "Governance & Schemes Desk",
+      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
+      "tag": "CONFIRMED",
+      "sources": "The CSR Journal",
+      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The CSR Journal",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4263363491984175549",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5608059983415190682",
+      "category": "Governance & Schemes Desk",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: Yesterday"
       ]
     }
   ]
