@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4237624946933284331",
+      "id": "art-top-3181355031555714102",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT (ISM) Dhanbad Project Assistant Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT (ISM) Dhanbad Project Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7593536458033508455",
       "category": "Jobs & Recruitment Desk",
       "title": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-36431101446846770",
+      "id": "art-top-7241386090880193979",
       "category": "Jobs & Recruitment Desk",
       "title": "HRH Recruitment 2026: Walk-in for 67 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7144003970894594033",
+      "id": "art-top-7059683360417512849",
       "category": "Jobs & Recruitment Desk",
       "title": "IGRUA Instructor: Airframe and Power Plant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8330162440129485080",
+      "id": "art-top-7590552544144087100",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Young Professional I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4844124909176357020",
+      "id": "art-top-33021210602035199",
       "category": "Jobs & Recruitment Desk",
       "title": "IGRUA Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8620656268172864667",
+      "id": "art-top-7792970965033020301",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Latur Peon Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,92 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7826607340195308253",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Arts, Commerce and Science College Palus Recruitment 2026: Walk-in for 4 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Arts, Commerce and Science College Palus Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "id": "art-edt-4204394463760831110",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RSSB Teaching Associate Admit Card 2026 OUT, Download Paper 2 Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "RSSB Teaching Associate Admit Card 2026 OUT, Download Paper 2 Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Source: Adda247",
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-2022784963121586359",
+      "id": "art-edt-7046975555255826387",
       "category": "Admit Cards & Exam Desk",
-      "title": "UKPSC PCS Prelims Result 2026: Download Merit List PDF at psc.uk.gov.in- Link Here Shortly",
+      "title": "XAT 2027 Registration Ends Today: Check Application Process, Exam Date",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "UKPSC PCS Prelims Result 2026: Download Merit List PDF at psc.uk.gov.in- Link Here Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "XAT 2027 Registration Ends Today: Check Application Process, Exam Date. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
+        "Published: 20 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-5370668889345516149",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP PGT Exam City Intimation Slip 2026 Out, Download Link",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "UP PGT Exam City Intimation Slip 2026 Out, Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
         "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-4770180701624223135",
+      "id": "art-edt-3827747953479338214",
       "category": "Admit Cards & Exam Desk",
-      "title": "International Civil Aviation Day 2026, Theme and History of ICAO",
+      "title": "SHRESHTA NETS Application Form 2027 Reopen - Exam Date, City Intimation Slip, Admit Card",
       "tag": "REPORTED",
-      "sources": "Vajiram & Ravi",
-      "body": "International Civil Aviation Day 2026, Theme and History of ICAO. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "SHRESHTA NETS Application Form 2027 Reopen - Exam Date, City Intimation Slip, Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Vajiram & Ravi",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-470340174499173078",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Online Degree Se Government Job Mil Sakti Hai Kya?",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "Online Degree Se Government Job Mil Sakti Hai Kya?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4323473115950575972",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP PCS-2026 Exam on December 6: Allahabad High Court Refuses Stay, Withholds Results; 8.79 Lakh Candidates to Appear",
-      "tag": "REPORTED",
-      "sources": "Indian Masterminds",
-      "body": "UP PCS-2026 Exam on December 6: Allahabad High Court Refuses Stay, Withholds Results; 8.79 Lakh Candidates to Appear. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Indian Masterminds",
+        "Source: Careers360",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-8213015700372509363",
+      "id": "art-edt-1249957964555681704",
       "category": "Admit Cards & Exam Desk",
-      "title": "International Volunteer Day 2026: Theme, History, Significance and Key Facts",
+      "title": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "International Volunteer Day 2026: Theme, History, Significance and Key Facts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Indian Express",
+      "body": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
+        "Source: The Indian Express",
         "Published: 23 hours ago"
       ]
     },
     {
-      "id": "art-edt-8155197450571269546",
+      "id": "art-edt-3357393516199049777",
       "category": "Admit Cards & Exam Desk",
-      "title": "Why UPSC Doesn't Show Mains Answer Copies? UPSC vs RTI",
+      "title": "RSOS Admit Card 2026-27 OUT: Download Class 10th and 12th Hall Ticket at rsosadmission.rajasthan.gov.in",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "Why UPSC Doesn't Show Mains Answer Copies? UPSC vs RTI. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "RSOS Admit Card 2026-27 OUT: Download Class 10th and 12th Hall Ticket at rsosadmission.rajasthan.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
+        "Source: Jagran Josh",
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-6862175767432044026",
+      "id": "art-eco-1927901243174317255",
       "category": "Economy & Industry Hiring",
       "title": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4944700923397820332",
+      "id": "art-eco-4854757086274322388",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9200236685284734317",
+      "id": "art-eco-8831017433202569205",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2882578438391212523",
+      "id": "art-eco-6359441036890982098",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2334903052371213017",
+      "id": "art-eco-1114798243908014005",
       "category": "Economy & Industry Hiring",
       "title": "28% Of India's Jobs Face Structural Changes As AI Adoption Rises: WEF",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1718048817709485377",
+      "id": "art-eco-8404882958475713608",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4274224480562781820",
+      "id": "art-gov-9106629403341389872",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3252566977856140031",
+      "id": "art-gov-7543336990763177011",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3975405962060938381",
+      "id": "art-gov-3937734161908589136",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7529051415581411307",
+      "id": "art-gov-4654502506403067643",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The CSR Journal",
-        "Update: 7 hours ago"
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-5883958548828069308",
+      "id": "art-gov-8283404509576171259",
       "category": "Governance & Schemes Desk",
       "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6055423825161755470",
+      "id": "art-gov-9002023927803002327",
       "category": "Governance & Schemes Desk",
       "title": "UKSSSC Recruitment 2026: Apply Online for 293 Graduate Level Group C Posts",
       "tag": "CONFIRMED",
