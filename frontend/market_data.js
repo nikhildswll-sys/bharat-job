@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "07 Dec 2026 | 03:01 AM IST",
+    "timestamp": "07 Dec 2026 | 03:11 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -97,9 +97,9 @@ window.ROZGAR_MARKET = {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 61.23,
-            "change": "-0.33",
-            "percent": "-0.53%",
+            "rate": 61.24,
+            "change": "-0.31",
+            "percent": "-0.51%",
             "is_up": false
         },
         {
