@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5420016740227509118",
+      "id": "art-top-6498103008128734413",
       "category": "Jobs & Recruitment Desk",
       "title": "GMDW&SB IEC Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2594907254369721334",
+      "id": "art-top-2370626915949259007",
       "category": "Jobs & Recruitment Desk",
       "title": "District Programme Officer, Mahoba Anganwadi Worker Recruitment 2026 – Apply Online for 150 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1979585073563144746",
+      "id": "art-top-8043376320388973489",
       "category": "Jobs & Recruitment Desk",
       "title": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4372783507936118222",
+      "id": "art-top-4176557169008740992",
       "category": "Jobs & Recruitment Desk",
       "title": "HRH Recruitment 2026: Walk-in for 67 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7414399416760330001",
+      "id": "art-top-3594306408990282701",
       "category": "Jobs & Recruitment Desk",
       "title": "IGRUA Instructor: Airframe and Power Plant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IGRUA Instructor: Airframe and Power Plant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Reported: 17 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2861588720968717033",
+      "id": "art-top-3505459368050398141",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Young Professional I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4472719454038818177",
+      "id": "art-top-1972683226099292782",
       "category": "Jobs & Recruitment Desk",
       "title": "IGRUA Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IGRUA Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Reported: 17 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5118957890734243917",
+      "id": "art-edt-2426210736497980192",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1174628634947930600",
+      "id": "art-edt-4872440937289368449",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6808825668683146577",
+      "id": "art-edt-7064215543467493374",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Exam City Intimation Slip 2026 Out, Download Link",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1025092898643674980",
+      "id": "art-edt-7856096428125997566",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2467331431977314268",
+      "id": "art-edt-7180267493700179754",
       "category": "Admit Cards & Exam Desk",
       "title": "Rajasthan RAS Admit Card 2026 Released: Download Hall Ticket, Check Exam Date, Timing and Important Guidelines",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3966586066678438345",
+      "id": "art-edt-3129151350411875168",
       "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET Admit Card 2026: Download Hall Ticket for December Session 2026 at ugcnet.nta.nic.in- Link Active Shortly",
+      "title": "XAT 2027 Registration Ends Today: Check Application Process, Exam Date",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "UGC NET Admit Card 2026: Download Hall Ticket for December Session 2026 at ugcnet.nta.nic.in- Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "XAT 2027 Registration Ends Today: Check Application Process, Exam Date. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
         "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-1927562198284048945",
+      "id": "art-eco-2067709063644487207",
       "category": "Economy & Industry Hiring",
       "title": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-79144767966518493",
+      "id": "art-eco-1456038362287006607",
       "category": "Economy & Industry Hiring",
       "title": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1016175233771844558",
+      "id": "art-eco-6678510149966573807",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9011954822065622134",
+      "id": "art-eco-3223197140630234109",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-925042434995415341",
+      "id": "art-eco-7082046976589390516",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5607268878558962997",
+      "id": "art-eco-3361937343943884714",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -481,74 +481,74 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3758850129673886212",
+      "id": "art-gov-7493491327463583688",
       "category": "Governance & Schemes Desk",
-      "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "pib.gov.in",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 2 hours ago"
+        "Source: pib.gov.in",
+        "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-9099377021426855897",
+      "id": "art-gov-3954416770778020075",
       "category": "Governance & Schemes Desk",
-      "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
+      "title": "Welfare, Jobs and 'Telangana Rising' Mark 3 Years of Revanth Govt",
       "tag": "CONFIRMED",
-      "sources": "The Shillong Times",
-      "body": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Welfare, Jobs and 'Telangana Rising' Mark 3 Years of Revanth Govt. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Shillong Times",
+        "Source: Deccan Chronicle",
+        "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8831349833499171068",
+      "category": "Governance & Schemes Desk",
+      "title": "From Training To Employment: Assessing Maharashtra’s Yuva Karya Prashikshan Yojana - IMPRI Impact and Policy Research Institute",
+      "tag": "CONFIRMED",
+      "sources": "IMPRI Impact and Policy Research Institute",
+      "body": "From Training To Employment: Assessing Maharashtra’s Yuva Karya Prashikshan Yojana - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: IMPRI Impact and Policy Research Institute",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-664771211774344212",
+      "id": "art-gov-2873284308629650604",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
+      "title": "Dry Wood: Youth Estrangement, Social Media and the New Fault Lines of National Security",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "NatStrat",
+      "body": "Dry Wood: Youth Estrangement, Social Media and the New Fault Lines of National Security. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8543615683847515242",
-      "category": "Governance & Schemes Desk",
-      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
-      "tag": "CONFIRMED",
-      "sources": "The CSR Journal",
-      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The CSR Journal",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1764205704638580990",
-      "category": "Governance & Schemes Desk",
-      "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
+        "Source: NatStrat",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6566643223360985653",
+      "id": "art-gov-7143738865928779292",
       "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "title": "‘Voting a right and responsibility’: Yogi urges youth to register as voters",
       "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "‘Voting a right and responsibility’: Yogi urges youth to register as voters. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Source: The Times of India",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6502224017959201252",
+      "category": "Governance & Schemes Desk",
+      "title": "Revanth Reddy govt. steps up welfare push at three-year mark",
+      "tag": "CONFIRMED",
+      "sources": "The Hindu",
+      "body": "Revanth Reddy govt. steps up welfare push at three-year mark. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Hindu",
         "Update: Yesterday"
       ]
     }
