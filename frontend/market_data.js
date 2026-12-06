@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "06 Dec 2026 | 11:32 PM IST",
+    "timestamp": "06 Dec 2026 | 11:41 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -70,9 +70,9 @@ window.ROZGAR_MARKET = {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 120.71,
-            "change": "+0.28",
-            "percent": "+0.23%",
+            "rate": 120.78,
+            "change": "+0.35",
+            "percent": "+0.29%",
             "is_up": true
         },
         {
