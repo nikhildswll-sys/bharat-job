@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "9 करोड़ का पैकेज देकर IIT Kharagpur ने बनाया रिकॉर्ड, भारत के इतिहास का सबसे बड़ा प्लेसमेंट",
+    "title": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 06 December 2026",
-    "content": "9 करोड़ का पैकेज देकर IIT Kharagpur ने बनाया रिकॉर्ड, भारत के इतिहास का सबसे बड़ा प्लेसमेंट. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 06 December 2026",
+    "content": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4127327711777299650",
+      "id": "art-top-2951072842649701196",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIM Lucknow Research Assistant Recruitment 2026 – Walkin",
+      "title": "UP Police SI Recruitment 2026 Notification Out For 1,668 SI & Platoon Commander Posts, Apply Online Starts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIM Lucknow Research Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "UP Police SI Recruitment 2026 Notification Out For 1,668 SI & Platoon Commander Posts, Apply Online Starts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4049505563022373893",
+      "id": "art-top-3121409491354354719",
       "category": "Jobs & Recruitment Desk",
-      "title": "GMDW&SB IEC Assistant Recruitment 2026 – Apply Online",
+      "title": "Odisha SSB Lab Assistant Recruitment 2026 Notification Out For 435 Posts, Correction Window Active",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GMDW&SB IEC Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Odisha SSB Lab Assistant Recruitment 2026 Notification Out For 435 Posts, Correction Window Active. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Adda247",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2172928523641185392",
+      "id": "art-top-8157923682695745514",
       "category": "Jobs & Recruitment Desk",
-      "title": "District Programme Officer, Mahoba Anganwadi Worker Recruitment 2026 – Apply Online for 150 Posts",
+      "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Programme Officer, Mahoba Anganwadi Worker Recruitment 2026 – Apply Online for 150 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4733259322758434726",
+      "id": "art-top-5608239975544018004",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT (ISM) Dhanbad Project Assistant Recruitment 2026 – Walkin",
+      "title": "Online Degree Se Government Job Mil Sakti Hai Kya?",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT (ISM) Dhanbad Project Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "PW",
+      "body": "Online Degree Se Government Job Mil Sakti Hai Kya?. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Source: PW",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7610884738500617359",
+      "id": "art-top-7345845783112548261",
       "category": "Jobs & Recruitment Desk",
-      "title": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline",
+      "title": "National Seeds Corporation Recruitment 2026, Apply Online for 177 Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "National Seeds Corporation Recruitment 2026, Apply Online for 177 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1868123914132698811",
+      "id": "art-top-8244989546218259803",
       "category": "Jobs & Recruitment Desk",
-      "title": "HRH Recruitment 2026: Walk-in for 67 Vacancies",
+      "title": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HRH Recruitment 2026: Walk-in for 67 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 19 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7488781720663599032",
+      "id": "art-top-7205765927973094404",
       "category": "Jobs & Recruitment Desk",
-      "title": "MCD Senior Resident Recruitment 2026 – Walkin for 12 Posts",
+      "title": "RSSB CET Question Paper 2026 Out at rssb.rajasthan.gov.in, Download All Shifts CET Paper PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MCD Senior Resident Recruitment 2026 – Walkin for 12 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RSSB CET Question Paper 2026 Out at rssb.rajasthan.gov.in, Download All Shifts CET Paper PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 19 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3323387259878393083",
+      "id": "art-edt-1987048689750285616",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6531985849705559067",
+      "id": "art-edt-5656251084257427308",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-766665230128138692",
+      "id": "art-edt-6872151282442663571",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7399972212120532636",
+      "id": "art-edt-5730963910515744831",
       "category": "Admit Cards & Exam Desk",
       "title": "HBCSE Exam 2026-27: Date, Eligibility, Admit Card, Result",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8916463190617975438",
+      "id": "art-edt-5071277104525297570",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 Exam on December 6: Check reporting time, allowed items and important instructions",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7577500480128982227",
+      "id": "art-edt-1178795896723180223",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Registration Ends Today: Check Application Process, Exam Date",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4943388276637893624",
+      "id": "art-eco-4578904764676871012",
       "category": "Economy & Industry Hiring",
       "title": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-8959768138854937804",
+      "id": "art-eco-6959807263954227397",
       "category": "Economy & Industry Hiring",
       "title": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Storyboard18",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-5360204363205507433",
+      "id": "art-eco-7511642256585847771",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1373905209162579397",
+      "id": "art-eco-4388244557012821030",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft buyout offer to 60,000 employees: CEO Satya Nadella makes it clear that not every team has ‘got",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2027834055448344093",
+      "id": "art-eco-2407419069822068810",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5505072175254319270",
+      "id": "art-eco-6043751628040737853",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3916868380867901128",
+      "id": "art-gov-9051851002912429296",
       "category": "Governance & Schemes Desk",
-      "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
+      "title": "From Training To Employment: Assessing Maharashtra’s Yuva Karya Prashikshan Yojana - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "IMPRI Impact and Policy Research Institute",
+      "body": "From Training To Employment: Assessing Maharashtra’s Yuva Karya Prashikshan Yojana - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-39395623331696855",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Recruitment 2026: 1,668 Posts, Apply by Jan 4",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "UP Police SI Recruitment 2026: 1,668 Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5852176102077641880",
-      "category": "Governance & Schemes Desk",
-      "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
-      "tag": "CONFIRMED",
-      "sources": "The Shillong Times",
-      "body": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Shillong Times",
+        "Source: IMPRI Impact and Policy Research Institute",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-263081668054366968",
+      "id": "art-gov-6870635342348383984",
       "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Recruitment 2026: Notification Out for 1,668 Vacancies; Apply Online Begins December 5th",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "UP Police SI Recruitment 2026: Notification Out for 1,668 Vacancies; Apply Online Begins December 5th. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "pib.gov.in",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
+        "Source: pib.gov.in",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2263964854060036356",
+      "category": "Governance & Schemes Desk",
+      "title": "Dry Wood: Youth Estrangement, Social Media and the New Fault Lines of National Security",
+      "tag": "CONFIRMED",
+      "sources": "NatStrat",
+      "body": "Dry Wood: Youth Estrangement, Social Media and the New Fault Lines of National Security. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: NatStrat",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1039161750305548064",
+      "id": "art-gov-1835610425519235719",
       "category": "Governance & Schemes Desk",
-      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
+      "title": "Welfare, Jobs and 'Telangana Rising' Mark 3 Years of Revanth Govt",
       "tag": "CONFIRMED",
-      "sources": "The CSR Journal",
-      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Welfare, Jobs and 'Telangana Rising' Mark 3 Years of Revanth Govt. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The CSR Journal",
-        "Update: 14 hours ago"
+        "Source: Deccan Chronicle",
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-3105189280209405449",
+      "id": "art-gov-5013484815020288518",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
+      "title": "‘Voting a right and responsibility’: Yogi urges youth to register as voters",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "‘Voting a right and responsibility’: Yogi urges youth to register as voters. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: 23 hours ago"
+        "Source: The Times of India",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-850145611937255474",
+      "category": "Governance & Schemes Desk",
+      "title": "Revanth Reddy govt. steps up welfare push at three-year mark",
+      "tag": "CONFIRMED",
+      "sources": "The Hindu",
+      "body": "Revanth Reddy govt. steps up welfare push at three-year mark. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Hindu",
+        "Update: Yesterday"
       ]
     }
   ]

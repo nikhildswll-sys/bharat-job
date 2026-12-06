@@ -31,7 +31,6 @@ window.SARKARI_SLUG_ORDER = {
     "ssb-constable-tradesman-mar26",
     "allahabad-high-court-ro-aro-ca-2026",
     "ssc-chsl-sep-2026",
-    "rpsc-ras-2026",
     "uppsc-atp-november25",
     "uptet-2027-feb-exam",
     "up-board-exam-2027",
@@ -50,9 +49,11 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bssc-field-assistant-pre-result-2026",
     "hppsc-hpas-aug26",
     "upsssc-calendar-apr22",
-    "ssb-hc-ministerial-jul21"
+    "ssb-hc-ministerial-jul21",
+    "rrb-ntpc-graduate-level-06-2026"
   ],
   "results": [
+    "rpsc-ras-2026",
     "kvs-nvs-teaching-non-teaching-2026",
     "union-bank-so-2026",
     "upessc-prt-assistant-teacher-2026",
@@ -76,10 +77,10 @@ window.SARKARI_SLUG_ORDER = {
     "rajasthan-set-2026",
     "up-co-operative-bank-various-post-2026",
     "bpsc-dso-ad-mains-admit-card-2026",
-    "nicl-assistant-2026",
-    "upessc-principal-2026"
+    "nicl-assistant-2026"
   ],
   "answer_keys": [
+    "rpsc-ras",
     "upessc-prt-assistant-teacher",
     "ssc-cpo-si-paper-i",
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
@@ -93,8 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "skau-non-teaching",
     "concor-mt-assistant-officer",
     "mp-high-court-assistant-grade-iii",
-    "upsssc-havildar-instructor",
-    "upsssc-platoon-commander-block-organizer"
+    "upsssc-havildar-instructor"
   ],
   "syllabus": [
     "rrb-isolated-categories",
