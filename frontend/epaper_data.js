@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline",
+    "title": "9 करोड़ का पैकेज देकर IIT Kharagpur ने बनाया रिकॉर्ड, भारत के इतिहास का सबसे बड़ा प्लेसमेंट",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 06 December 2026",
-    "content": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Jagran Josh • 06 December 2026",
+    "content": "9 करोड़ का पैकेज देकर IIT Kharagpur ने बनाया रिकॉर्ड, भारत के इतिहास का सबसे बड़ा प्लेसमेंट. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4785578391309304278",
+      "id": "art-top-1226367976446931894",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2427269527886577111",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Young Professional I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-259356748246456006",
+      "id": "art-top-6112856180416975205",
       "category": "Jobs & Recruitment Desk",
       "title": "HRH Recruitment 2026: Walk-in for 67 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4044384145934900310",
+      "id": "art-top-443634617656702905",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD Senior Resident Recruitment 2026 – Walkin for 12 Posts",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MCD Senior Resident Recruitment 2026 – Walkin for 12 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
+        "Reported: 10 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4841586909833073225",
+      "id": "art-top-6697527315669945241",
       "category": "Jobs & Recruitment Desk",
       "title": "IGRUA Instructor: Airframe and Power Plant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1584964238333644563",
+      "id": "art-top-2371406646762920627",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Research Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8930356226851483504",
+      "id": "art-top-5544437265692538377",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Latur Peon Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -319,25 +332,24 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DLSA Latur Peon Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
+        "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1086674415033260332",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Arts, Commerce and Science College Palus Recruitment 2026: Walk-in for 4 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Arts, Commerce and Science College Palus Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "id": "art-edt-5681203398002828332",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "RPSC School Lecturer Admit Card 2026 (OUT): Download Special Education Hall Ticket PDF at rpsc.rajasthan.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 15 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Source: Jagran Josh",
+        "Published: 22 hours ago"
       ]
     },
     {
-      "id": "art-edt-8752066690030014928",
+      "id": "art-edt-2549046565875689454",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Download Paper 2 Hall Ticket",
       "tag": "REPORTED",
@@ -345,35 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RSSB Teaching Associate Admit Card 2026 OUT, Download Paper 2 Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 10 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-1027111399514993063",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RSOS Admit Card 2026-27 OUT: Download Class 10th and 12th Hall Ticket at rsosadmission.rajasthan.gov.in",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RSOS Admit Card 2026-27 OUT: Download Class 10th and 12th Hall Ticket at rsosadmission.rajasthan.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8931120991474134527",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Rajasthan RAS Admit Card 2026 Released: Download Hall Ticket, Check Exam Date, Timing and Important Guidelines",
-      "tag": "REPORTED",
-      "sources": "Sakshi Education",
-      "body": "Rajasthan RAS Admit Card 2026 Released: Download Hall Ticket, Check Exam Date, Timing and Important Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4513850363654624143",
+      "id": "art-edt-7799035492107813875",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Exam City Intimation Slip 2026 Out, Download Link",
       "tag": "REPORTED",
@@ -385,19 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5121905732354308546",
+      "id": "art-edt-4836360544181073456",
       "category": "Admit Cards & Exam Desk",
-      "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
+      "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
+        "Source: Careers360",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-8922452674230504718",
+      "id": "art-edt-8543534965620508914",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2091538082942181591",
+      "id": "art-edt-5951670188858160098",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-8533858706361624903",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3747514977364487044",
+      "id": "art-eco-7549528520637654482",
       "category": "Economy & Industry Hiring",
       "title": "Ex-film producer arrested in Mumbai for duping 2 Punjab men with fake UK job offers",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6631527367353261245",
+      "id": "art-eco-6800800429403858325",
       "category": "Economy & Industry Hiring",
       "title": "26-year-old leaves $75,000 corporate job in Chicago to work as a seamstress in Yellowstone National Park;",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2145895689369613993",
+      "id": "art-eco-1317598295124923800",
       "category": "Economy & Industry Hiring",
       "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3568338212584243081",
+      "id": "art-eco-2474628062071964201",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3676455471341902186",
+      "id": "art-eco-22168310833707541",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -481,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6060981930318492876",
-      "category": "Governance & Schemes Desk",
-      "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RBI Grade A Notification 2026 Released: Check Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-242867935385180670",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Recruitment 2026 Notification Out For 1,668 SI & Platoon Commander Posts, Apply Online Starts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Police SI Recruitment 2026 Notification Out For 1,668 SI & Platoon Commander Posts, Apply Online Starts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-7148257164215386272",
+      "id": "art-gov-3469237550112712216",
       "category": "Governance & Schemes Desk",
       "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
       "tag": "CONFIRMED",
@@ -517,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-371049301950014258",
-      "category": "Governance & Schemes Desk",
-      "title": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 32 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-2810118659191767814",
+      "id": "art-gov-6856798229746037273",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -541,14 +505,50 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-873570921447147002",
+      "id": "art-gov-4241139767191648024",
       "category": "Governance & Schemes Desk",
-      "title": "DSHM Pharmacist 2026: Applications Begin | Selections with NO Written Examination",
+      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "DSHM Pharmacist 2026: Applications Begin | Selections with NO Written Examination. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The CSR Journal",
+      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
+        "Source: The CSR Journal",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-622754975776578145",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "UP Police SI Vacancy 2026 Announced Post-wise & Category-wise Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3301616861925554530",
+      "category": "Governance & Schemes Desk",
+      "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6789203638128766980",
+      "category": "Governance & Schemes Desk",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
         "Update: Yesterday"
       ]
     }
