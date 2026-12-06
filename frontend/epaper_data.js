@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9160390033968421037",
+      "id": "art-top-4064599645957871813",
       "category": "Jobs & Recruitment Desk",
       "title": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IOCL Visiting Consultant Doctor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3670646020081976978",
+      "id": "art-top-7365960697235518723",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Young Professional I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8270813098408726206",
+      "id": "art-top-3100883188063608997",
       "category": "Jobs & Recruitment Desk",
       "title": "HRH Recruitment 2026: Walk-in for 67 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4439176671437068684",
+      "id": "art-top-4056149871557948262",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD Senior Resident Recruitment 2026 – Walkin for 12 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4932872186414476482",
+      "id": "art-top-3290863963312444611",
       "category": "Jobs & Recruitment Desk",
       "title": "IGRUA Instructor: Airframe and Power Plant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-150191074176825747",
+      "id": "art-top-8614957952323208302",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Research Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6163401968179808488",
+      "id": "art-top-881017412231601469",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Latur Peon Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5103362852379113804",
+      "id": "art-edt-2622700912643433765",
       "category": "Admit Cards & Exam Desk",
       "title": "RSSB Teaching Associate Admit Card 2026 OUT, Download Paper 2 Hall Ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-778454340595148127",
+      "id": "art-edt-4157700145074212898",
       "category": "Admit Cards & Exam Desk",
       "title": "RSOS Admit Card 2026-27 OUT: Download Class 10th and 12th Hall Ticket at rsosadmission.rajasthan.gov.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-320531828807140058",
+      "id": "art-edt-1890975573962484505",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Exam City Intimation Slip 2026 Out, Download Link",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-706111619996164642",
+      "id": "art-edt-7024776503337425752",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC CHSL admit card 2026 out; check download link, exam city and reporting time",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2959114723129490965",
+      "id": "art-edt-6988119412021360543",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry",
       "tag": "REPORTED",
@@ -393,23 +393,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CLAT 2027 exam tomorrow: Check last-day guidelines, reporting time, documents to carry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 20 hours ago"
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-edt-3082879979917987113",
+      "id": "art-edt-4702572456333546704",
       "category": "Admit Cards & Exam Desk",
-      "title": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13",
+      "title": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "AILET Admit Card 2027 Download Date Extended; Candidates Can Download Hall Ticket Till December 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "SSC CHSL Tier 1 admit card 2026 released at ssc.gov.in: Check steps to download and exam day instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
+        "Source: The Times of India",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-4840184230300158032",
+      "id": "art-eco-7008746664031554780",
+      "category": "Economy & Industry Hiring",
+      "title": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 58 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-3699573336721599244",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -421,31 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1686654387324964579",
+      "id": "art-eco-7921674373009317850",
       "category": "Economy & Industry Hiring",
-      "title": "Ex-film producer arrested in Mumbai for duping 2 Punjab men with fake UK job offers",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Ex-film producer arrested in Mumbai for duping 2 Punjab men with fake UK job offers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8269440331118943122",
-      "category": "Economy & Industry Hiring",
-      "title": "26-year-old leaves $75,000 corporate job in Chicago to work as a seamstress in Yellowstone National Park;",
+      "title": "Telangana bets on manufacturing, defence to create jobs in Invest Telangana Global Summit",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "26-year-old leaves $75,000 corporate job in Chicago to work as a seamstress in Yellowstone National Park;. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Telangana bets on manufacturing, defence to create jobs in Invest Telangana Global Summit. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 11 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-7735244496434993526",
+      "id": "art-eco-7663854121968497119",
       "category": "Economy & Industry Hiring",
       "title": "AI to disrupt 28% of jobs in India by 2032, warns WEF: Which careers could thrive and which may lose out?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6158763913333898334",
+      "id": "art-eco-8290228266550831062",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2501046184779677045",
+      "id": "art-eco-2768950259922232326",
       "category": "Economy & Industry Hiring",
       "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
       "tag": "REPORTED",
@@ -481,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5175872413479468767",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Recruitment 2026: Notification Out for 1,668 Vacancies; Apply Online Begins December 5th",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "UP Police SI Recruitment 2026: Notification Out for 1,668 Vacancies; Apply Online Begins December 5th. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-900754309982898287",
-      "category": "Governance & Schemes Desk",
-      "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2430074478862545351",
+      "id": "art-gov-1888424417621843481",
       "category": "Governance & Schemes Desk",
       "title": "RBI Grade A Notification 2026 Released: Check Exam Date",
       "tag": "CONFIRMED",
@@ -517,7 +493,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8578926137451275955",
+      "id": "art-gov-6777537644676030708",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7791029822158262099",
+      "category": "Governance & Schemes Desk",
+      "title": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "MPESB Exam Calendar 2027 OUT: Check Madhya Pradesh Recruitment Notice Important Dates and Other Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2301837668063869812",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police SI Recruitment 2026: Notification Out for 1,668 Vacancies; Apply Online Begins December 5th",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "UP Police SI Recruitment 2026: Notification Out for 1,668 Vacancies; Apply Online Begins December 5th. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3723878726969048027",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3902275395249314220",
+      "id": "art-gov-6765177423477756450",
       "category": "Governance & Schemes Desk",
       "title": "Exam Prep Karo: Free JEE, NEET, UGC-NET Prep Portal",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: AglaSem News",
         "Update: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2190285594910042533",
-      "category": "Governance & Schemes Desk",
-      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
-      "tag": "CONFIRMED",
-      "sources": "The CSR Journal",
-      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The CSR Journal",
-        "Update: 5 hours ago"
       ]
     }
   ]
