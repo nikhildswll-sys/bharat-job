@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "9 करोड़ का पैकेज देकर IIT Kharagpur ने बनाया रिकॉर्ड, भारत के इतिहास का सबसे बड़ा प्लेसमेंट",
+    "title": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 07 December 2026",
-    "content": "9 करोड़ का पैकेज देकर IIT Kharagpur ने बनाया रिकॉर्ड, भारत के इतिहास का सबसे बड़ा प्लेसमेंट. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 07 December 2026",
+    "content": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6933057349428605999",
+      "id": "art-top-6318610369837835501",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Kharagpur Senior Project Assistant - Adm & Accts Recruitment 2026 – Apply Online",
+      "title": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Kharagpur Senior Project Assistant - Adm & Accts Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC Graduate Application Status 2026 Out, Check Accepted or Rejected Status of CEN 06/2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1078046560711272935",
+      "id": "art-top-2688246578229524144",
       "category": "Jobs & Recruitment Desk",
-      "title": "SU Recruitment 2026: 6 Vacancies, Apply Online",
+      "title": "Odisha SSB Lab Assistant Recruitment 2026 Notification Out For 435 Posts, Correction Window Active",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SU Recruitment 2026: 6 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Odisha SSB Lab Assistant Recruitment 2026 Notification Out For 435 Posts, Correction Window Active. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Source: Adda247",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5074783517638584216",
+      "id": "art-top-1475923813918846737",
       "category": "Jobs & Recruitment Desk",
-      "title": "IMU Junior Research Fellow Recruitment 2026 – Apply Online",
+      "title": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IMU Junior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8119748320605446118",
+      "id": "art-top-7147002911889794140",
       "category": "Jobs & Recruitment Desk",
-      "title": "IMU Recruitment 2026: 14 Vacancies, Apply Online",
+      "title": "UP Police SI Recruitment 2026 Notification Out For 1,668 SI & Platoon Commander Posts, Apply Online Starts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IMU Recruitment 2026: 14 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "UP Police SI Recruitment 2026 Notification Out For 1,668 SI & Platoon Commander Posts, Apply Online Starts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6288935570743195464",
+      "id": "art-top-36527379469282569",
       "category": "Jobs & Recruitment Desk",
-      "title": "COA, Lalsot Guest Faculty Recruitment 2026 – Walkin",
+      "title": "RSSB CET Question Paper 2026 Out at rssb.rajasthan.gov.in, Download All Shifts CET Paper PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "COA, Lalsot Guest Faculty Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RSSB CET Question Paper 2026 Out at rssb.rajasthan.gov.in, Download All Shifts CET Paper PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2603706004285844185",
+      "id": "art-top-4899987462979430238",
       "category": "Jobs & Recruitment Desk",
-      "title": "KV Nagrota Trained Graduate Teacher Recruitment 2026 – Walkin",
+      "title": "IBPS RRB Clerk Shift 4 Exam Analysis 2026, 6 December: Check Difficulty Level and Good Attempts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KV Nagrota Trained Graduate Teacher Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "IBPS RRB Clerk Shift 4 Exam Analysis 2026, 6 December: Check Difficulty Level and Good Attempts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Adda247",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7837496622506169927",
+      "id": "art-top-5645080131804184222",
       "category": "Jobs & Recruitment Desk",
-      "title": "GMDW&SB IEC Assistant Recruitment 2026 – Apply Online",
+      "title": "RBI Grade A Recruitment 2026 Notification Out, Download Official PDF, Apply Online Starts For 40 Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GMDW&SB IEC Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RBI Grade A Recruitment 2026 Notification Out, Download Official PDF, Apply Online Starts For 40 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-9190846427875591466",
+      "id": "art-edt-4656197145337547516",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -349,67 +349,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-716802152468839487",
+      "id": "art-edt-7437789597876172980",
       "category": "Admit Cards & Exam Desk",
-      "title": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly",
+      "title": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 13 hours ago"
+        "Source: PW",
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-8326157200313166221",
+      "id": "art-edt-6070045242722034644",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items",
+      "title": "International Volunteer Day 2026: Theme, History, Significance and Key Facts",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "International Volunteer Day 2026: Theme, History, Significance and Key Facts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7038078695498258089",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CLAT 2027 Exam on December 6: Check reporting time, allowed items and important instructions",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CLAT 2027 Exam on December 6: Check reporting time, allowed items and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
+        "Source: StudyIQ",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-7602772114431991111",
+      "id": "art-edt-4133498924501465463",
       "category": "Admit Cards & Exam Desk",
-      "title": "HBCSE Exam 2026-27: Date, Eligibility, Admit Card, Result",
+      "title": "RPSC RAS Prelims Exam Analysis 2026: Paper Review, Difficulty Level & Weightage",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "HBCSE Exam 2026-27: Date, Eligibility, Admit Card, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "RPSC RAS Prelims Exam Analysis 2026: Paper Review, Difficulty Level & Weightage. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
+        "Source: PW",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6236846674419120364",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Online Degree Se Government Job Mil Sakti Hai Kya?",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "Online Degree Se Government Job Mil Sakti Hai Kya?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-6919955422206089028",
+      "id": "art-edt-7102830171864542471",
       "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET Admit Card 2026: Download Hall Ticket for December Session 2026 at ugcnet.nta.nic.in- Link Active Shortly",
+      "title": "International Civil Aviation Day 2026, Theme and History of ICAO",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UGC NET Admit Card 2026: Download Hall Ticket for December Session 2026 at ugcnet.nta.nic.in- Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Vajiram & Ravi",
+      "body": "International Civil Aviation Day 2026, Theme and History of ICAO. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 13 hours ago"
+        "Source: Vajiram & Ravi",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-302772535581919867",
+      "id": "art-eco-8008243075913682364",
       "category": "Economy & Industry Hiring",
       "title": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1625982462433319830",
+      "id": "art-eco-4970421296139049935",
       "category": "Economy & Industry Hiring",
       "title": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4809849769583122553",
+      "id": "art-eco-5945046705293292647",
       "category": "Economy & Industry Hiring",
       "title": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3480291477684171384",
+      "id": "art-eco-110817965101813761",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2118730953515805276",
+      "id": "art-eco-3433005864303768385",
       "category": "Economy & Industry Hiring",
       "title": "Corporate India Profit Growth Outpaces Employee Costs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7815315189507841939",
+      "id": "art-eco-9102266663513465318",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -481,74 +481,74 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5067721540039199080",
+      "id": "art-gov-6010856307333903147",
       "category": "Governance & Schemes Desk",
-      "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
+      "title": "VERY VERY IMPORTANT NEWS RECEIVED FROM DIRECTOR PUBLIC RELATIONS SHIMLA FOCUSING CM THAKUR SUKHVINDER SINGH AND HIS ASSOCIATES",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": ":: India News Calling ::",
+      "body": "VERY VERY IMPORTANT NEWS RECEIVED FROM DIRECTOR PUBLIC RELATIONS SHIMLA FOCUSING CM THAKUR SUKHVINDER SINGH AND HIS ASSOCIATES. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 11 hours ago"
+        "Source: :: India News Calling ::",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-8963790054962270093",
+      "id": "art-gov-1393209582550425680",
       "category": "Governance & Schemes Desk",
-      "title": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6",
+      "title": "From Training To Employment: Assessing Maharashtra’s Yuva Karya Prashikshan Yojana - IMPRI Impact and Policy Research Institute",
       "tag": "CONFIRMED",
-      "sources": "www.rojgarpulse.in",
-      "body": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "IMPRI Impact and Policy Research Institute",
+      "body": "From Training To Employment: Assessing Maharashtra’s Yuva Karya Prashikshan Yojana - IMPRI Impact and Policy Research Institute. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: www.rojgarpulse.in",
+        "Source: IMPRI Impact and Policy Research Institute",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4332837554176920126",
+      "id": "art-gov-6603008448211913874",
       "category": "Governance & Schemes Desk",
-      "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "The Shillong Times",
-      "body": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "pib.gov.in",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Shillong Times",
+        "Source: pib.gov.in",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7361544560795229411",
+      "id": "art-gov-7877856782121132338",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
+      "title": "Dry Wood: Youth Estrangement, Social Media and the New Fault Lines of National Security",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "NatStrat",
+      "body": "Dry Wood: Youth Estrangement, Social Media and the New Fault Lines of National Security. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
+        "Source: NatStrat",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7405590744887595546",
+      "id": "art-gov-7508025402604321126",
       "category": "Governance & Schemes Desk",
-      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
+      "title": "‘Voting a right and responsibility’: Yogi urges youth to register as voters",
       "tag": "CONFIRMED",
-      "sources": "The CSR Journal",
-      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "‘Voting a right and responsibility’: Yogi urges youth to register as voters. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The CSR Journal",
-        "Update: 20 hours ago"
+        "Source: The Times of India",
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-3954240022580152072",
+      "id": "art-gov-289900792091740842",
       "category": "Governance & Schemes Desk",
-      "title": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in",
+      "title": "Welfare, Jobs and 'Telangana Rising' Mark 3 Years of Revanth Govt",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "KVS NVS Final Merit List 2026 OUT: Check PGT, TGT, PRT and Non-Teaching Results at kvsangathan.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Welfare, Jobs and 'Telangana Rising' Mark 3 Years of Revanth Govt. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: Deccan Chronicle",
         "Update: Yesterday"
       ]
     }
