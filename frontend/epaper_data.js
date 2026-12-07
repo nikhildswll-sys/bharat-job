@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7748571347968401788",
+      "id": "art-top-6810895544377460782",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Syllabus 2026, Check Subject-Wise Topics, Exam Pattern and CBAT",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Syllabus 2026, Check Subject-Wise Topics, Exam Pattern and CBAT. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 47 minutes ago",
+        "Reported: 57 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4724094304410489276",
+      "id": "art-top-4145949065523889183",
       "category": "Jobs & Recruitment Desk",
       "title": "DSSSB MTS Recruitment 2026 Out for For 1075 Posts, Apply Online at delhi.dsssb.gov.in For 1075 Posts Till 11 Dec",
       "tag": "CONFIRMED",
@@ -267,25 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB MTS Recruitment 2026 Out for For 1075 Posts, Apply Online at delhi.dsssb.gov.in For 1075 Posts Till 11 Dec. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 20 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1018181603430604475",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Salary 2026, In-Hand Salary After 63% DA, Pay Scale, Allowances and Promotion",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Salary 2026, In-Hand Salary After 63% DA, Pay Scale, Allowances and Promotion. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-539928512143376541",
+      "id": "art-top-3096957110890416156",
       "category": "Jobs & Recruitment Desk",
       "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule",
       "tag": "CONFIRMED",
@@ -293,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Reported: 10 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3145390893373928028",
+      "id": "art-top-5891394912768098228",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 14 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8723718700464596345",
       "category": "Jobs & Recruitment Desk",
       "title": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4467226149082423915",
+      "id": "art-top-7111268194683137512",
       "category": "Jobs & Recruitment Desk",
       "title": "AP Police SI Notification 2026 Out For 378 Civil, AR & SPF Posts, Apply Online Starts On 27 Nov",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1362444209556609309",
+      "id": "art-top-8575769798860294587",
       "category": "Jobs & Recruitment Desk",
-      "title": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date",
+      "title": "RRB Station Master Salary 2026, In-Hand Salary After 63% DA, Pay Scale, Allowances and Promotion",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "RRB Station Master Salary 2026, In-Hand Salary After 63% DA, Pay Scale, Allowances and Promotion. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-509409787222950180",
+      "id": "art-edt-8676741572958189248",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4901755075983996168",
+      "id": "art-edt-3241611715615987579",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
@@ -361,19 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8763787881438397889",
+      "id": "art-edt-6954507565467599292",
       "category": "Admit Cards & Exam Desk",
-      "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
+      "title": "NEET SS Admit Card 2026 To Release Today: Here's How To Download",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV Profit",
+      "body": "NEET SS Admit Card 2026 To Release Today: Here's How To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: 9 hours ago"
+        "Source: NDTV Profit",
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-962576178632427785",
+      "id": "art-edt-1163483291210789712",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4744768360991122229",
+      "id": "art-edt-83585092124153780",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis National Aptitude Test 1 Admit Card 2026 Released: Check Steps To Download, Exam Scheme",
       "tag": "REPORTED",
@@ -393,23 +393,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Symbiosis National Aptitude Test 1 Admit Card 2026 Released: Check Steps To Download, Exam Scheme. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-2219442157920554149",
+      "id": "art-edt-5050393929619712000",
       "category": "Admit Cards & Exam Desk",
-      "title": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines",
+      "title": "NEET SS 2026 admit card releasing today; exam on December 11-12",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Indian Express",
+      "body": "NEET SS 2026 admit card releasing today; exam on December 11-12. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 8 hours ago"
+        "Source: The Indian Express",
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-599020351538807084",
+      "id": "art-eco-7666057314175564273",
+      "category": "Economy & Industry Hiring",
+      "title": "New hiring twist? Factories in India may've been adding more robots than people",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "New hiring twist? Factories in India may've been adding more robots than people. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3658748549768919511",
       "category": "Economy & Industry Hiring",
       "title": "Which Jobs Could Disappear Thanks To AI?",
       "tag": "REPORTED",
@@ -421,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3010627195901525904",
+      "id": "art-eco-465312007880865206",
+      "category": "Economy & Industry Hiring",
+      "title": "Can AI create more jobs in India than it takes away? Narayana Murthy has an answer",
+      "tag": "REPORTED",
+      "sources": "Firstpost",
+      "body": "Can AI create more jobs in India than it takes away? Narayana Murthy has an answer. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Firstpost",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5166577547431299399",
       "category": "Economy & Industry Hiring",
       "title": "Startup jobs pay more, but are they worth the risk?",
       "tag": "REPORTED",
@@ -433,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8275777078354932554",
+      "id": "art-eco-3693087018204024972",
       "category": "Economy & Industry Hiring",
       "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
@@ -445,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7503038363465618102",
+      "id": "art-eco-5338417284146693087",
       "category": "Economy & Industry Hiring",
       "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
       "tag": "REPORTED",
@@ -457,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6163782752243247420",
-      "category": "Economy & Industry Hiring",
-      "title": "Microsoft India Exit Scheme: Employee Deadline Ends On December 1",
-      "tag": "REPORTED",
-      "sources": "APAC Media",
-      "body": "Microsoft India Exit Scheme: Employee Deadline Ends On December 1. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: APAC Media",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-377583876606726531",
-      "category": "Economy & Industry Hiring",
-      "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
-      "tag": "REPORTED",
-      "sources": "Analytics India Magazine",
-      "body": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Analytics India Magazine",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2832456308236020047",
+      "id": "art-gov-2850269284713014524",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-230153365222760230",
+      "id": "art-gov-8332875629426543229",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8615497593859541312",
+      "id": "art-gov-6915026250086315075",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1675378869564066827",
+      "id": "art-gov-4182120045791887766",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-367177993095125468",
+      "id": "art-gov-7383677592838455173",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4827604076736615633",
+      "id": "art-gov-1331335267081588945",
       "category": "Governance & Schemes Desk",
-      "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
+      "title": "LNH Recruitment 2026: Walk-in for 52 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Hindustan Times",
-      "body": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "LNH Recruitment 2026: Walk-in for 52 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hindustan Times",
-        "Update: 7 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: 2 hours ago"
       ]
     }
   ]
