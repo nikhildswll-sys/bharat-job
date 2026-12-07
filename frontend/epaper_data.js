@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6166098698462492962",
+      "id": "art-top-1123468866846166349",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Senior Project Assistant - Adm & Accts Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8348786314328880064",
+      "id": "art-top-5272442116636880107",
       "category": "Jobs & Recruitment Desk",
       "title": "SU Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4692982049689499731",
+      "id": "art-top-2662866260396479331",
       "category": "Jobs & Recruitment Desk",
       "title": "IMU Junior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4187459381162622252",
+      "id": "art-top-8883093655421913163",
       "category": "Jobs & Recruitment Desk",
       "title": "COA, Lalsot Guest Faculty Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6815171405257328294",
+      "id": "art-top-6818786561058832362",
       "category": "Jobs & Recruitment Desk",
       "title": "IMU Recruitment 2026: 14 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8726738447468370739",
+      "id": "art-top-4664447134173054605",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Lucknow Research Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIM Lucknow Research Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
+        "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4475605383250790349",
+      "id": "art-top-6044965323508434901",
       "category": "Jobs & Recruitment Desk",
       "title": "KV Nagrota Trained Graduate Teacher Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-170651047021970773",
+      "id": "art-edt-6662731329089509010",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -349,67 +349,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2195303885051532579",
+      "id": "art-edt-8671978838025730020",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level",
+      "title": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 15 hours ago"
+        "Source: Jagran Josh",
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-3571650974332039185",
+      "id": "art-edt-1200470132804878370",
       "category": "Admit Cards & Exam Desk",
-      "title": "International Volunteer Day 2026: Theme, History, Significance and Key Facts",
-      "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "International Volunteer Day 2026: Theme, History, Significance and Key Facts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-7780753981013968163",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RPSC RAS Prelims Exam Analysis 2026: Paper Review, Difficulty Level & Weightage",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "RPSC RAS Prelims Exam Analysis 2026: Paper Review, Difficulty Level & Weightage. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8716325429518720169",
-      "category": "Admit Cards & Exam Desk",
-      "title": "International Civil Aviation Day 2026, Theme and History of ICAO",
-      "tag": "REPORTED",
-      "sources": "Vajiram & Ravi",
-      "body": "International Civil Aviation Day 2026, Theme and History of ICAO. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Vajiram & Ravi",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-6343506585130377576",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC CTS Notification 2026 Out for 1166 Vacancies, Check Official PDF and Apply Online Dates",
+      "title": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items",
       "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "TNPSC CTS Notification 2026 Out for 1166 Vacancies, Check Official PDF and Apply Online Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
+        "Published: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5638975651167288081",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CLAT 2027 Exam on December 6: Check reporting time, allowed items and important instructions",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "CLAT 2027 Exam on December 6: Check reporting time, allowed items and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-266046513611695433",
+      "id": "art-edt-1853319187501506464",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HBCSE Exam 2026-27: Date, Eligibility, Admit Card, Result",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "HBCSE Exam 2026-27: Date, Eligibility, Admit Card, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-590603566947699640",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NIOS Admission 2027 (10th & 12th Class): Last Date, Fees, How to Apply",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "NIOS Admission 2027 (10th & 12th Class): Last Date, Fees, How to Apply. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-5615513416151983204",
       "category": "Economy & Industry Hiring",
       "title": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-855516595137988689",
+      "id": "art-eco-4455189918435356339",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft voluntary exit offer deadline nears for US and international staff",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Microsoft voluntary exit offer deadline nears for US and international staff. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: TechGig",
-        "Timeline: 31 minutes ago"
+        "Timeline: 41 minutes ago"
       ]
     },
     {
-      "id": "art-eco-534229884265363856",
+      "id": "art-eco-5231824864749930481",
       "category": "Economy & Industry Hiring",
       "title": "Turn AI from a job eliminator into a job creator: Narayana Murthy's advice to IT firms",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7240394081397233279",
+      "id": "art-eco-8649459160520013106",
       "category": "Economy & Industry Hiring",
       "title": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4586109289063213323",
+      "id": "art-eco-6927547254523997022",
       "category": "Economy & Industry Hiring",
       "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6188605306205270914",
+      "id": "art-eco-6806578263971662845",
       "category": "Economy & Industry Hiring",
       "title": "India's Clerks Are Losing Jobs, Exits Are Closing Too: Report",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1082813835534060047",
+      "id": "art-gov-545198997014389547",
       "category": "Governance & Schemes Desk",
       "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7492863101032977891",
+      "id": "art-gov-2874106435800427275",
       "category": "Governance & Schemes Desk",
       "title": "VERY VERY IMPORTANT NEWS RECEIVED FROM DIRECTOR PUBLIC RELATIONS SHIMLA FOCUSING CM THAKUR SUKHVINDER SINGH AND HIS ASSOCIATES",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-600452855311814326",
+      "id": "art-gov-895816022035238862",
       "category": "Governance & Schemes Desk",
       "title": "Dry Wood: Youth Estrangement, Social Media and the New Fault Lines of National Security",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8011033493779939300",
-      "category": "Governance & Schemes Desk",
-      "title": "Bukhari accuses govt of neglecting Srinagar’s socio-economic concerns",
-      "tag": "CONFIRMED",
-      "sources": "Kashmir Reader",
-      "body": "Bukhari accuses govt of neglecting Srinagar’s socio-economic concerns. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Kashmir Reader",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7366432294818969265",
+      "id": "art-gov-6436221025363518257",
       "category": "Governance & Schemes Desk",
       "title": "Welfare, Jobs and 'Telangana Rising' Mark 3 Years of Revanth Govt",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6703868807844048657",
+      "id": "art-gov-8683633554252351607",
       "category": "Governance & Schemes Desk",
       "title": "‘Voting a right and responsibility’: Yogi urges youth to register as voters",
       "tag": "CONFIRMED",
@@ -549,7 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "‘Voting a right and responsibility’: Yogi urges youth to register as voters. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The Times of India",
-        "Update: 21 hours ago"
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8572422113123155164",
+      "category": "Governance & Schemes Desk",
+      "title": "Welsh Gov cutting support for Wales’ poorest",
+      "tag": "CONFIRMED",
+      "sources": "The Will Hayward Newsletter",
+      "body": "Welsh Gov cutting support for Wales’ poorest. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Will Hayward Newsletter",
+        "Update: 19 hours ago"
       ]
     }
   ]
