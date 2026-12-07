@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-hurl-07-12-2607-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "07/12/2607/12/2026",
+        "title": "HURL",
+        "post_name": "HURL Vacancy 2026 - 80 Executive, Non-Executive & FTC PostsHURL Vacancy 2026",
+        "vacancies": "Executive, Non-Executive & FTC – 80 Posts",
+        "qualification": "80 Posts",
+        "last_date": "Graduate, B.Tech/B.E, Diploma, LLB, MBA/PGDM, MBBS, MCA, MSW",
+        "notification_url": "https://hrms.hurl.net.in/files/Advt%20E-06-26%20-%20final7d6ec1.pdf",
+        "apply_url": "https://hrms.hurl.net.in/files/Advt%20E-06-26%20-%20final7d6ec1.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-indian-coast-guard-07-12-2607-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, M.Phil/Ph.D, MS/MD, DNB, DM, M.Sc, M.Ed",
         "notification_url": "https://ucms-bucket-mumbai.s3.ap-south-1.amazonaws.com/recruitment/2/194/ygxSqt4XPZGibHIsmMW2lms0q6fNmdXdJ0J9gjqd.pdf",
         "apply_url": "https://www.ucms.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dibd-01-12-2601-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "01/12/2601/12/2026",
-        "title": "DIBD",
-        "post_name": "DIBD Vacancy 2026 - 30 Intern PostsDIBD Intern Vacancy 2026",
-        "vacancies": "Intern – 30 Posts",
-        "qualification": "30 Posts",
-        "last_date": "B.Tech/B.E, M.E/M.Tech, M.Sc, MBA/PGDM, MCA, CS, LLB",
-        "notification_url": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/12/Announcement-of-Internship-DIBDDecember-2026.pdf",
-        "apply_url": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/12/Announcement-of-Internship-DIBDDecember-2026.pdf",
         "status": "Application Open"
     },
     {
