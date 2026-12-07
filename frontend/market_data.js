@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "07 Dec 2026 | 08:11 AM IST",
+    "timestamp": "07 Dec 2026 | 08:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,9 +61,9 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 100.58,
-            "change": "-0.09",
-            "percent": "-0.09%",
+            "rate": 100.59,
+            "change": "-0.08",
+            "percent": "-0.08%",
             "is_up": false
         },
         {
@@ -99,7 +99,7 @@ window.ROZGAR_MARKET = {
             "symbol": "A$",
             "rate": 61.13,
             "change": "-0.07",
-            "percent": "-0.12%",
+            "percent": "-0.11%",
             "is_up": false
         },
         {
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹129,490",
-            "raw_price": 129490.0,
-            "percent": "+0.33%",
+            "price": "₹129,620",
+            "raw_price": 129620.0,
+            "percent": "+0.34%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹118,610",
-            "raw_price": 118610.0,
-            "percent": "+0.33%",
+            "price": "₹118,730",
+            "raw_price": 118730.0,
+            "percent": "+0.34%",
             "is_up": true
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+0.08%",
+            "percent": "+0.17%",
             "is_up": true
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$92.88 (₹8,634)",
-            "raw_price": 92.88,
-            "percent": "+1.36%",
+            "price": "$92.91 (₹8,637)",
+            "raw_price": 92.91,
+            "percent": "+1.40%",
             "is_up": true
         }
     ],
