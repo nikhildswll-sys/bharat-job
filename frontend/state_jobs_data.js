@@ -52,7 +52,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Maharashtra",
         "color": "blue",
         "portal": "https://mpsc.gov.in",
-        "count": 15
+        "count": 14
     },
     "punjab": {
         "name": "Punjab",
@@ -1113,23 +1113,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, Post Graduate, B.Lib, B.Sc, Diploma, ITI",
         "notification_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
         "apply_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bob-25-11-2625-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "25/11/2625/11/2026",
-        "title": "BOB",
-        "post_name": "BOB Vacancy 2026 - 837 Group Head, Head Investment, Territory Head, Investment Product Manager, Senior Relationship Manager PostsBOB Vacancy 2026",
-        "vacancies": "Group Head, Head Investment, Territory Head, Investment Product Manager, Senior Relationship Manager – 837 Posts",
-        "qualification": "837 Posts",
-        "last_date": "Any Graduate, MBA/PGDM",
-        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
-        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-10/Advertisement-Contractual-04-11-2026-03-18.pdf",
         "status": "Application Open"
     },
     {
