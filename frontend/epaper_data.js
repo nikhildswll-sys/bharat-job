@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "ZSI Recruitment 2026: 4 Project Scientist & Other Posts",
+    "title": "KSCSTE Recruitment 2026: Walk-in for 4 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 07 December 2026",
-    "content": "ZSI Recruitment 2026: 4 Project Scientist & Other Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "KSCSTE Recruitment 2026: Walk-in for 4 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5838379967567481228",
+      "id": "art-top-4334937521383079425",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AMU Assistant Professor (Public Health Dentistry) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AMU Assistant Professor (Public Health Dentistry) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8498348082630790722",
       "category": "Jobs & Recruitment Desk",
       "title": "NSG Recruitment 2026 – Apply Offline for 2 Stenographer, LDC Posts",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7357230048820631986",
+      "id": "art-top-3384552611862024058",
       "category": "Jobs & Recruitment Desk",
       "title": "APEDA Associate (Quality) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6788810154598094674",
+      "id": "art-top-2417595500805273752",
+      "category": "Jobs & Recruitment Desk",
+      "title": "APCRDA Recruitment 2026: 10 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "APCRDA Recruitment 2026: 10 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-632869878703191100",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SVNIT Data Analyst Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SVNIT Data Analyst Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6446549647115920362",
       "category": "Jobs & Recruitment Desk",
       "title": "JDSG College Recruitment 2026: 7 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,131 +324,92 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6585350739617696641",
+      "id": "art-top-7029102574673583763",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Nagpur Project Technical Support III (Physiology) Recruitment 2026 – Apply Online",
+      "title": "DoT Recruitment 2026: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Nagpur Project Technical Support III (Physiology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "DoT Recruitment 2026: 8 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3751136191514028912",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KAU Recruitment 2026: 8 Research Associate & Research Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KAU Recruitment 2026: 8 Research Associate & Research Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8078617227882202735",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DIBD Recruitment 2026: 2 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DIBD Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3209400407503385793",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Nagpur Project Research Scientist I (Physiology) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Nagpur Project Research Scientist I (Physiology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1989459017235042560",
+      "id": "art-edt-3376429803320507592",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
+      "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "UGC NET December 2026 Admit Card Soon, Exam From Next Week. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Indian Express",
-        "Published: 33 minutes ago"
+        "Source: NDTV",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-6527034322749300027",
+      "id": "art-edt-1943058404780737",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level",
+      "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Business Standard",
+      "body": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 1 hour ago"
+        "Source: Business Standard",
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-6224465353725682308",
+      "id": "art-edt-5115298613170384921",
       "category": "Admit Cards & Exam Desk",
-      "title": "Online Degree Se Government Job Mil Sakti Hai Kya?",
+      "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "Online Degree Se Government Job Mil Sakti Hai Kya?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-3465070992079838688",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS Prelims CSAT Paper 2 Analysis 2026, Shift 2 Difficulty Level & Question Solutions",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPPSC PCS Prelims CSAT Paper 2 Analysis 2026, Shift 2 Difficulty Level & Question Solutions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3623369000482116760",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RPSC RAS Cutoff 2026: Category-Wise Expected Marks, Paper Analysis and Previous Year Trends",
-      "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "RPSC RAS Cutoff 2026: Category-Wise Expected Marks, Paper Analysis and Previous Year Trends. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: StudyIQ",
+        "Source: The Times of India",
         "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-4322069468776914213",
+      "id": "art-edt-7897099637222376503",
       "category": "Admit Cards & Exam Desk",
-      "title": "RPSC RAS Prelims Exam Analysis 2026: Paper Review, Difficulty Level & Weightage",
+      "title": "NEET SS 2026 Admit Card (OUT): Download Exam Hall Ticket at natboard.edu.in; Direct Link here",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "RPSC RAS Prelims Exam Analysis 2026: Paper Review, Difficulty Level & Weightage. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "NEET SS 2026 Admit Card (OUT): Download Exam Hall Ticket at natboard.edu.in; Direct Link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
+        "Source: Jagran Josh",
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-7771627461352561730",
+      "id": "art-edt-1489177391185705722",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Symbiosis National Aptitude Test 1 Admit Card 2026 Released: Check Steps To Download, Exam Scheme",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Symbiosis National Aptitude Test 1 Admit Card 2026 Released: Check Steps To Download, Exam Scheme. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2956059164425319437",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NEET SS 2026 admit card releasing today; exam on December 11-12",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "NEET SS 2026 admit card releasing today; exam on December 11-12. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5739256050208245708",
       "category": "Economy & Industry Hiring",
       "title": "Startup jobs pay more, but are they worth the risk?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8481578846815824692",
+      "id": "art-eco-701750337375803651",
       "category": "Economy & Industry Hiring",
       "title": "Which Jobs Could Disappear Thanks To AI?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7039479154207979061",
+      "id": "art-eco-7874472738054464837",
       "category": "Economy & Industry Hiring",
       "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8718499941446287476",
+      "id": "art-eco-9087887924391227372",
       "category": "Economy & Industry Hiring",
       "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6003426674422103481",
+      "id": "art-eco-7385114734712794063",
       "category": "Economy & Industry Hiring",
       "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4208313529378003071",
+      "id": "art-eco-5582729097739119458",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft India Exit Scheme: Employee Deadline Ends On December 1",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1272943574632637886",
+      "id": "art-gov-8992313233977627540",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-30387559036831945",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026 Out for For 1075 Posts, Apply Online at delhi.dsssb.gov.in For 1075 Posts Till 11 Dec",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "DSSSB MTS Recruitment 2026 Out for For 1075 Posts, Apply Online at delhi.dsssb.gov.in For 1075 Posts Till 11 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-4792946594613049433",
+      "id": "art-gov-2644379220323863196",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6077049815111641105",
+      "id": "art-gov-463264678569151597",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-132451670758550478",
+      "id": "art-gov-1080009317172739718",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3186344886699406758",
+      "id": "art-gov-664176840489157427",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -549,6 +537,18 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1603595288611703076",
+      "category": "Governance & Schemes Desk",
+      "title": "Did Rs 7 crore from fake Andhra Pradesh government jobs fund Hyderabad hotels? YSRCP seeks ED inquiry",
+      "tag": "CONFIRMED",
+      "sources": "EdexLive",
+      "body": "Did Rs 7 crore from fake Andhra Pradesh government jobs fund Hyderabad hotels? YSRCP seeks ED inquiry. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: EdexLive",
         "Update: Yesterday"
       ]
     }
