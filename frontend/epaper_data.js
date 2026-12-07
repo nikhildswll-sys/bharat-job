@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5506437933593376278",
+      "id": "art-top-729753240878103196",
       "category": "Jobs & Recruitment Desk",
       "title": "ECHS Clement Town Recruitment 2026 - Apply Offline for 4 Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ECHS Clement Town Recruitment 2026 - Apply Offline for 4 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 24 minutes ago",
+        "Reported: 35 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-575704198974796510",
+      "id": "art-top-8904562080436256264",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Mumbai Non Teaching Recruitment 2026 - Apply Online for 13 Junior Assistant, Manager and More Posts (Engineering Assistant Posts Cancelled)",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7323372287037229982",
+      "id": "art-top-6847200240851273646",
       "category": "Jobs & Recruitment Desk",
       "title": "NIFTEM Young Professional Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5373393328865579321",
+      "id": "art-top-5960994775130222074",
       "category": "Jobs & Recruitment Desk",
       "title": "IOCL Apprentice Recruitment 2026 Notification Cancelled – 272 Posts Withdrawn",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4589393296956971768",
+      "id": "art-top-867231348283043307",
       "category": "Jobs & Recruitment Desk",
       "title": "COEP Tech Research Associate I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7020612034855277976",
+      "id": "art-top-6880255630205378595",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GBU Research Associate–II Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GBU Research Associate–II Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 52 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1900324895092481130",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala University Technical Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-445079279216666180",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GBU Research Associate–II Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GBU Research Associate–II Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7337861155217594754",
+      "id": "art-edt-8457754631443173545",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card releasing today; exam on December 11-12",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET SS 2026 admit card releasing today; exam on December 11-12. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 58 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-2199922300180972186",
+      "id": "art-edt-7419937029231761807",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 Admit Card (OUT): Download Exam Hall Ticket at natboard.edu.in; Direct Link here",
       "tag": "REPORTED",
@@ -361,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8770529003332244132",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NEET SS Admit Card 2026 To Release Today: Here's How To Download",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "NEET SS Admit Card 2026 To Release Today: Here's How To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-1533053260657613701",
+      "id": "art-edt-4959583041861422719",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -385,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-858734426908592642",
+      "id": "art-edt-7771867455739991501",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 206 admit card out at natboard.edu.in; exam on December 11, 12",
       "tag": "REPORTED",
@@ -393,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET SS 206 admit card out at natboard.edu.in; exam on December 11, 12. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-1613342914007301293",
+      "id": "art-edt-6501484668957256683",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 to be released today @natboard.edu.in; Check the details here",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3995424823982536267",
+      "id": "art-edt-4250616692533678227",
+      "category": "Admit Cards & Exam Desk",
+      "title": "SNAP 2026 Admit Card OUT for Test 1 at snaptest.org; Check Download Steps, Exam Date and Important Instructions",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "SNAP 2026 Admit Card OUT for Test 1 at snaptest.org; Check Download Steps, Exam Date and Important Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 20 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-96240915764162731",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8068796537370512525",
+      "id": "art-eco-1392454284833507070",
       "category": "Economy & Industry Hiring",
       "title": "Which Jobs Could Disappear Thanks To AI?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2375899666036135674",
+      "id": "art-eco-4485728752207427872",
       "category": "Economy & Industry Hiring",
       "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5536077978670821697",
+      "id": "art-eco-8643072428429616410",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft India Exit Scheme: Employee Deadline Ends On December 1",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5454585341739218500",
+      "id": "art-eco-5364715479720052498",
       "category": "Economy & Industry Hiring",
       "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-878737364720515632",
+      "id": "art-eco-3678552015788778040",
       "category": "Economy & Industry Hiring",
       "title": "Silicon Valley comes calling, but India's IT jobs are changing",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Silicon Valley comes calling, but India's IT jobs are changing. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-1255260767665678164",
+      "id": "art-gov-7787846072640878589",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 17 minutes ago"
+        "Update: 28 minutes ago"
       ]
     },
     {
-      "id": "art-gov-4470935051154031804",
+      "id": "art-gov-5937623123646670863",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7289570925058848224",
+      "id": "art-gov-7188112257305185061",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8073685536022472079",
+      "id": "art-gov-5856545804854360577",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1833414383901135333",
+      "id": "art-gov-5146500907356862407",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6587971405311091072",
+      "id": "art-gov-1749447896648825179",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
