@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-indian-coast-guard-07-12-2607-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "07/12/2607/12/2026",
+        "title": "Indian Coast Guard",
+        "post_name": "Indian Coast Guard Vacancy 2026 - 170 Assistant Commandant PostsIndian Coast Guard Assistant Commandant Vacancy 2026",
+        "vacancies": "Assistant Commandant – 170 Posts",
+        "qualification": "170 Posts",
+        "last_date": "B.Tech/B.E",
+        "notification_url": "https://indiancoastguard.gov.in/",
+        "apply_url": "https://indiancoastguard.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-hrh-05-12-2605-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, M.E/M.Tech, M.Sc, MBA/PGDM, MCA, CS, LLB",
         "notification_url": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/12/Announcement-of-Internship-DIBDDecember-2026.pdf",
         "apply_url": "https://diccdnmedia.digitalindiacorporation.in/wp-content/uploads/2026/12/Announcement-of-Internship-DIBDDecember-2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-vmmc-safdarjung-hospital-01-12-2601-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "01/12/2601/12/2026",
-        "title": "VMMC & Safdarjung Hospital",
-        "post_name": "VMMC & Safdarjung Hospital Vacancy 2026 - 428 Junior Resident (Non-PG) MBBS, Junior Resident (Non-PG) BDS PostsVMMC & Safdarjung Hospital Vacancy 2026",
-        "vacancies": "Junior Resident (Non-PG) MBBS, Junior Resident (Non-PG) BDS – 428 Posts",
-        "qualification": "428 Posts",
-        "last_date": "BDS, MBBS",
-        "notification_url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2030.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Junior%20Resident%20(Non-PG)%20MBBS%20&%20BDS%20on%20Regular%20basis.pdf",
-        "apply_url": "https://www.vmmc-sjh.mohfw.gov.in",
         "status": "Application Open"
     },
     {
