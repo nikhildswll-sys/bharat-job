@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7072081391139219408",
+      "id": "art-top-7474767897224486356",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD Kasturba Hospital Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3901997973799966006",
+      "id": "art-top-6776418541132258481",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Lucknow Research Associate ‘B’ Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIM Lucknow Research Associate ‘B’ Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1486377532225456962",
+      "id": "art-top-5391146310509584451",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MCD Recruitment 2026: Walk-in for 12 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-232332775248210651",
+      "id": "art-top-1911535757681471277",
       "category": "Jobs & Recruitment Desk",
       "title": "Jamia Hamdard Project Research Scientist II Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1318949983075907981",
+      "id": "art-top-4433584732013152539",
       "category": "Jobs & Recruitment Desk",
       "title": "IICA Chief Program Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-583331350345375927",
+      "id": "art-top-8196303607597289476",
       "category": "Jobs & Recruitment Desk",
       "title": "RCB Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5042135228905120652",
+      "id": "art-top-2563521986929167508",
       "category": "Jobs & Recruitment Desk",
       "title": "CLUJ Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,43 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7004164097559353136",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UGC NET December 2026 Admit Card Soon, Exam From Next Week. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1314377874038678241",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7523380030657704399",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4404989554321049744",
+      "id": "art-edt-6327384916048619410",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -385,31 +349,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4394511779895623405",
+      "id": "art-edt-4135009975682863821",
       "category": "Admit Cards & Exam Desk",
-      "title": "Symbiosis National Aptitude Test 1 Admit Card 2026 Released: Check Steps To Download, Exam Scheme",
+      "title": "UPPCS Cut Off 2026 – Expected Category-Wise Cutoff Marks, Previous Year Trends",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Symbiosis National Aptitude Test 1 Admit Card 2026 Released: Check Steps To Download, Exam Scheme. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "UPPCS Cut Off 2026 – Expected Category-Wise Cutoff Marks, Previous Year Trends. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 14 hours ago"
+        "Source: StudyIQ",
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-1937900122534781091",
+      "id": "art-edt-5900971886027439801",
       "category": "Admit Cards & Exam Desk",
-      "title": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines",
+      "title": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 15 hours ago"
+        "Source: PW",
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-82067105800429827",
+      "id": "art-edt-5522769705103886988",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RPSC RAS Cutoff 2026: Category-Wise Expected Marks, Paper Analysis and Previous Year Trends",
+      "tag": "REPORTED",
+      "sources": "StudyIQ",
+      "body": "RPSC RAS Cutoff 2026: Category-Wise Expected Marks, Paper Analysis and Previous Year Trends. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: StudyIQ",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3312588653007817377",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPPSC PCS Prelims CSAT Paper 2 Analysis 2026, Shift 2 Difficulty Level & Question Solutions",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "UPPSC PCS Prelims CSAT Paper 2 Analysis 2026, Shift 2 Difficulty Level & Question Solutions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-4971538542395056158",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UKPSC PCS Prelims Result 2026: Download Merit List PDF at psc.uk.gov.in- Link Here Shortly",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "UKPSC PCS Prelims Result 2026: Download Merit List PDF at psc.uk.gov.in- Link Here Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-76828852780823445",
       "category": "Economy & Industry Hiring",
       "title": "India must turn school enrolment into learning and productive employment",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3038850730884180437",
+      "id": "art-eco-7458803325836537747",
       "category": "Economy & Industry Hiring",
       "title": "Startup jobs pay more, but are they worth the risk?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3509219453813773884",
+      "id": "art-eco-2203914939590977596",
       "category": "Economy & Industry Hiring",
       "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4153915093676732124",
+      "id": "art-eco-8919790897194205291",
       "category": "Economy & Industry Hiring",
       "title": "Which Jobs Could Disappear Thanks To AI?",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Which Jobs Could Disappear Thanks To AI?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Rediff.com",
-        "Timeline: 18 hours ago"
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-8052866719067695839",
+      "id": "art-eco-4725206117671123599",
       "category": "Economy & Industry Hiring",
       "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD India",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-7676639168763472954",
+      "id": "art-eco-7957893139364464559",
       "category": "Economy & Industry Hiring",
       "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7434460819148829782",
+      "id": "art-gov-9163474494248114586",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-569012115908172164",
+      "id": "art-gov-2218546488660601050",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB MTS Recruitment 2026 Out for For 1075 Posts, Apply Online at delhi.dsssb.gov.in For 1075 Posts Till 11 Dec",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "DSSSB MTS Recruitment 2026 Out for For 1075 Posts, Apply Online at delhi.dsssb.gov.in For 1075 Posts Till 11 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5088077023972481903",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4341131722456506019",
+      "id": "art-gov-3614274999559226482",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3135828566530597775",
+      "id": "art-gov-2401303303596382084",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -529,27 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3492355155408769670",
+      "id": "art-gov-7357892791533292219",
       "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "title": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3229494317110188411",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 10 hours ago"
+        "Update: 17 hours ago"
       ]
     }
   ]
