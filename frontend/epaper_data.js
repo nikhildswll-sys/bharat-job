@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1354820197885853638",
+      "id": "art-top-5867531394119912740",
       "category": "Jobs & Recruitment Desk",
       "title": "C-MET Recruitment 2026: Walk-in for 11 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-224217300047735959",
+      "id": "art-top-2137901743109347194",
       "category": "Jobs & Recruitment Desk",
       "title": "LNH Recruitment 2026: Walk-in for 52 Vacancies",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "LNH Recruitment 2026: Walk-in for 52 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2261701352827295860",
+      "id": "art-top-8187576638538123297",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Pune Project Associate-I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1401214644330686659",
+      "id": "art-top-1214948073628440498",
       "category": "Jobs & Recruitment Desk",
       "title": "AMCH Recruitment 2026: Walk-in for 13 Vacancies",
       "tag": "CONFIRMED",
@@ -293,25 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AMCH Recruitment 2026: Walk-in for 13 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2804427098906021131",
+      "id": "art-top-2673468155752825120",
       "category": "Jobs & Recruitment Desk",
-      "title": "KSCSTE Recruitment 2026: 4 Program Assistant & Other Posts",
+      "title": "IIM Kozhikode Admin. Associate (on contract) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "KSCSTE Recruitment 2026: 4 Program Assistant & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIM Kozhikode Admin. Associate (on contract) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1721712239084186762",
+      "id": "art-top-9148230024223151284",
       "category": "Jobs & Recruitment Desk",
       "title": "UoA Field Investigator Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4586341303727414948",
+      "id": "art-top-5616575033343186011",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIM Kozhikode Admin. Associate (on contract) Recruitment 2026 – Apply Online",
+      "title": "CAST Recruitment 2026: 7 Posts, Offline Form",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIM Kozhikode Admin. Associate (on contract) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "CAST Recruitment 2026: 7 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2971505874533027995",
+      "id": "art-edt-5891465224762378837",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-549911790900926687",
+      "id": "art-edt-5079211758451975080",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6149579024833468838",
+      "id": "art-edt-9025143322863118974",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3780889873593212389",
+      "id": "art-edt-4302594590944641123",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2059675151347871919",
+      "id": "art-edt-6723217497805497936",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis National Aptitude Test 1 Admit Card 2026 Released: Check Steps To Download, Exam Scheme",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1816639628701986093",
+      "id": "art-edt-16529659033524354",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-474133815427709662",
+      "id": "art-eco-8813816951475587692",
       "category": "Economy & Industry Hiring",
       "title": "New hiring twist? Factories in India may've been adding more robots than people",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8671997805761616383",
+      "id": "art-eco-8645228427340635078",
       "category": "Economy & Industry Hiring",
       "title": "Startup jobs pay more, but are they worth the risk?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-188001832742595956",
+      "id": "art-eco-8368689174244994965",
       "category": "Economy & Industry Hiring",
       "title": "Which Jobs Could Disappear Thanks To AI?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2126549329320269420",
+      "id": "art-eco-387211642751027889",
       "category": "Economy & Industry Hiring",
       "title": "Can AI create more jobs in India than it takes away? Narayana Murthy has an answer",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2649758290427278325",
+      "id": "art-eco-2737416034665140234",
       "category": "Economy & Industry Hiring",
       "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-620901000104259582",
+      "id": "art-eco-8230982839820375363",
       "category": "Economy & Industry Hiring",
       "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6497053302234217646",
+      "id": "art-gov-6447148268311471383",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3084932475688969381",
+      "id": "art-gov-7723070080286271796",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5345732267486031764",
+      "id": "art-gov-6621027555644091880",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6809991729369861149",
+      "id": "art-gov-4458389840393386575",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7932539803550139513",
+      "id": "art-gov-3694947796463072683",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3830981452227039600",
+      "id": "art-gov-5119283351618051662",
       "category": "Governance & Schemes Desk",
       "title": "Did Rs 7 crore from fake Andhra Pradesh government jobs fund Hyderabad hotels? YSRCP seeks ED inquiry",
       "tag": "CONFIRMED",
