@@ -26,9 +26,9 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-draughtsman-other-post-2026"
   ],
   "admit_cards": [
+    "allahabad-high-court-ro-aro-ca-2026",
     "cisf-paramadical-june-2026",
     "ssb-constable-tradesman-mar26",
-    "allahabad-high-court-ro-aro-ca-2026",
     "ssc-chsl-sep-2026",
     "uppsc-atp-november25",
     "uptet-2027-feb-exam",
@@ -48,8 +48,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bssc-field-assistant-pre-result-2026",
     "hppsc-hpas-aug26",
     "upsssc-calendar-apr22",
-    "ssb-hc-ministerial-jul21",
-    "rrb-ntpc-graduate-level-06-2026"
+    "ssb-hc-ministerial-jul21"
   ],
   "results": [
     "rpsc-ras-2026",
@@ -96,9 +95,9 @@ window.SARKARI_SLUG_ORDER = {
     "mp-high-court-assistant-grade-iii"
   ],
   "syllabus": [
+    "ctet-september",
     "rrb-isolated-categories",
     "uppsc-various-posts",
-    "ctet-september",
     "asrb-icar-technical-assistant",
     "rrb-je",
     "bpsc-school-teacher-tre-4-0",
