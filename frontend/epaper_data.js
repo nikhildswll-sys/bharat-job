@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6216206885941167715",
+      "id": "art-top-1045317759467876916",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Mumbai Non Teaching Recruitment 2026 - Apply Online for 13 Junior Assistant, Manager and More Posts (Engineering Assistant Posts Cancelled)",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7723051020351562145",
+      "id": "art-top-5758628255082967738",
       "category": "Jobs & Recruitment Desk",
       "title": "IOCL Apprentice Recruitment 2026 Notification Cancelled – 272 Posts Withdrawn",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5617045458430121648",
+      "id": "art-top-4982977536375972308",
       "category": "Jobs & Recruitment Desk",
       "title": "COEP Tech Research Associate I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "COEP Tech Research Associate I Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5337191090337332266",
+      "id": "art-top-4036557297148620794",
       "category": "Jobs & Recruitment Desk",
       "title": "Nalanda University Recruitment 2026 – Apply Online for 4 Administrative Assistant, Partnership Officer and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2517211714221269874",
+      "id": "art-top-2598987209690676612",
       "category": "Jobs & Recruitment Desk",
       "title": "IGRUA Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3855088326831390073",
+      "id": "art-top-7934300659086961244",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa University Assistant Professor Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2299308500263134804",
+      "id": "art-top-4868733796097609485",
       "category": "Jobs & Recruitment Desk",
       "title": "UOK Technical Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,24 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UOK Technical Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5138369382203034546",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NEET SS 2026 Admit Card (OUT): Download Exam Hall Ticket at natboard.edu.in; Direct Link here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "NEET SS 2026 Admit Card (OUT): Download Exam Hall Ticket at natboard.edu.in; Direct Link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 43 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-3613211540434642863",
+      "id": "art-edt-5221380869715714699",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card releasing today; exam on December 11-12",
       "tag": "REPORTED",
@@ -357,11 +345,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET SS 2026 admit card releasing today; exam on December 11-12. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 18 minutes ago"
+        "Published: 28 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3290863781273989431",
+      "id": "art-edt-3326570797944725562",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NEET SS 2026 Admit Card (OUT): Download Exam Hall Ticket at natboard.edu.in; Direct Link here",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "NEET SS 2026 Admit Card (OUT): Download Exam Hall Ticket at natboard.edu.in; Direct Link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 53 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-9161716593657998560",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 57 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-2524953781467493198",
+      "id": "art-edt-8717011193173843223",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 206 admit card out at natboard.edu.in; exam on December 11, 12",
       "tag": "REPORTED",
@@ -385,19 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2500801900954389512",
+      "id": "art-edt-8344998758574769812",
       "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET Admit Card 2026 to be released today @ugcnet.nta.nic.in; Check the details here",
+      "title": "NEET SS Admit Card 2026 to be released today @natboard.edu.in; Check the details here",
       "tag": "REPORTED",
       "sources": "Moneycontrol.com",
-      "body": "UGC NET Admit Card 2026 to be released today @ugcnet.nta.nic.in; Check the details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "NEET SS Admit Card 2026 to be released today @natboard.edu.in; Check the details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 2 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-5396682204723514330",
+      "id": "art-edt-2292686612489729517",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-972073643379796987",
+      "id": "art-eco-6323361095681306458",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -421,31 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6223197779259148011",
-      "category": "Economy & Industry Hiring",
-      "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1210110169973734907",
-      "category": "Economy & Industry Hiring",
-      "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
-      "tag": "REPORTED",
-      "sources": "Analytics India Magazine",
-      "body": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Analytics India Magazine",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1993420671927179957",
+      "id": "art-eco-4362551861724275055",
       "category": "Economy & Industry Hiring",
       "title": "Which Jobs Could Disappear Thanks To AI?",
       "tag": "REPORTED",
@@ -457,55 +433,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1873192730480988787",
+      "id": "art-eco-5845102668353922708",
       "category": "Economy & Industry Hiring",
-      "title": "Gold price prediction today: What's the gold outlook for December 7, 2026 week?",
+      "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Gold price prediction today: What's the gold outlook for December 7, 2026 week?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 1 hour ago"
+        "Source: NDTV",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-7706458958635667621",
+      "id": "art-eco-1539233674118189329",
       "category": "Economy & Industry Hiring",
-      "title": "A job in India, 184 trapped foreigners and a Malaysian man’s two different stories",
+      "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "A job in India, 184 trapped foreigners and a Malaysian man’s two different stories. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Analytics India Magazine",
+      "body": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Indian Express",
+        "Source: Analytics India Magazine",
         "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-802817198285649424",
-      "category": "Governance & Schemes Desk",
-      "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-1596342258471404838",
+      "category": "Economy & Industry Hiring",
+      "title": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 21 hours ago"
+        "Source: The Times of India",
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-5643461895853524656",
-      "category": "Governance & Schemes Desk",
-      "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
-      "tag": "CONFIRMED",
-      "sources": "The Shillong Times",
-      "body": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-8195565565583483983",
+      "category": "Economy & Industry Hiring",
+      "title": "Silicon Valley comes calling, but India's IT jobs are changing",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Silicon Valley comes calling, but India's IT jobs are changing. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Shillong Times",
-        "Update: Yesterday"
+        "Source: India Today",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-2237824695784107673",
+      "id": "art-gov-1522616826332375633",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6",
       "tag": "CONFIRMED",
@@ -517,19 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5969341632782055102",
+      "id": "art-gov-9124785164247392266",
       "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Recruitment 2026: Notification Out for 1,668 Vacancies; Apply Online Begins December 5th",
+      "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "UP Police SI Recruitment 2026: Notification Out for 1,668 Vacancies; Apply Online Begins December 5th. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Shillong Times",
+      "body": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
+        "Source: The Shillong Times",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5421191809305476369",
+      "id": "art-gov-1551744758356993352",
+      "category": "Governance & Schemes Desk",
+      "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7705488117938424159",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
       "tag": "CONFIRMED",
@@ -541,15 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2655391103835550999",
+      "id": "art-gov-6662974639487990890",
       "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Recruitment 2026: 1,668 Posts, Apply by Jan 4",
+      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "UP Police SI Recruitment 2026: 1,668 Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The CSR Journal",
+      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 23 hours ago"
+        "Source: The CSR Journal",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3012666248717178876",
+      "category": "Governance & Schemes Desk",
+      "title": "Did Rs 7 crore from fake Andhra Pradesh government jobs fund Hyderabad hotels? YSRCP seeks ED inquiry",
+      "tag": "CONFIRMED",
+      "sources": "EdexLive",
+      "body": "Did Rs 7 crore from fake Andhra Pradesh government jobs fund Hyderabad hotels? YSRCP seeks ED inquiry. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: EdexLive",
+        "Update: Yesterday"
       ]
     }
   ]
