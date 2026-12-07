@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3393977969577995513",
+      "id": "art-top-8646556977257517694",
       "category": "Jobs & Recruitment Desk",
       "title": "COEP Tech Research Associate I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-453551174337836716",
+      "id": "art-top-8479402659302670803",
       "category": "Jobs & Recruitment Desk",
       "title": "Nalanda University Recruitment 2026 – Apply Online for 4 Administrative Assistant, Partnership Officer and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8892269057778646347",
+      "id": "art-top-7151950616968755092",
       "category": "Jobs & Recruitment Desk",
       "title": "Government Polytechnic Ratnagiri Lecturer Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8909637112525472161",
+      "id": "art-top-2300658544842156193",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ICAR-IARI Young Professional 1 Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ICAR-IARI Young Professional 1 Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8361749413732810542",
       "category": "Jobs & Recruitment Desk",
       "title": "Allahabad University Junior Research Assistant Recruitment 2027 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,38 +311,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7405934399340532515",
+      "id": "art-top-7132089794392678300",
       "category": "Jobs & Recruitment Desk",
-      "title": "ESIC Hospital Kolhapur Recruitment 2026 – Walkin for 22 Specialist, Senior Resident and More Posts",
+      "title": "NIT Rourkela Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "ESIC Hospital Kolhapur Recruitment 2026 – Walkin for 22 Specialist, Senior Resident and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6333986695120373388",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ICAR-IARI Young Professional 1 Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICAR-IARI Young Professional 1 Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8113071997402930089",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ICAR CIFT Senior Research Fellow Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICAR CIFT Senior Research Fellow Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NIT Rourkela Research Fellow Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -337,7 +324,32 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2559478377351863602",
+      "id": "art-top-828598901890429917",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS Jodhpur Project Research Scientist II Recruitment 2026",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Jodhpur Project Research Scientist II Recruitment 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-8019049608635866260",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NEET SS Admit Card 2026 To Release Today: Here's How To Download",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "NEET SS Admit Card 2026 To Release Today: Here's How To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Published: 7 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-1914382333813934424",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 Release Date Announced, Download Exam Hall Ticket PDF at ctet.nic.in From December 10",
       "tag": "REPORTED",
@@ -345,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 Release Date Announced, Download Exam Hall Ticket PDF at ctet.nic.in From December 10. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 14 minutes ago"
+        "Published: 24 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5624176979662105860",
+      "id": "art-edt-7864442074962720323",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1568691435048354095",
+      "id": "art-edt-797625353419559493",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 206 admit card out at natboard.edu.in; exam on December 11, 12",
       "tag": "REPORTED",
@@ -369,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET SS 206 admit card out at natboard.edu.in; exam on December 11, 12. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 7 minutes ago"
+        "Published: 17 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1955771386004103633",
+      "id": "art-edt-6452748241981146836",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Admit Card 2026 to be released today @ugcnet.nta.nic.in; Check the details here",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5506210499676837385",
+      "id": "art-edt-8121441296152743483",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 releasing today at natboard.edu.in, here’s how to download hall tickets | Competitive Exams",
       "tag": "REPORTED",
@@ -393,163 +405,151 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET SS Admit Card 2026 releasing today at natboard.edu.in, here’s how to download hall tickets | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Hindustan Times",
-        "Published: 20 minutes ago"
+        "Published: 29 minutes ago"
       ]
     },
     {
-      "id": "art-edt-9051008077552315636",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1674452776406438331",
+      "id": "art-eco-8311667407783010156",
       "category": "Economy & Industry Hiring",
-      "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
+      "title": "A Florida cement truck driver lost her job just one week after starting in 2023, allegedly over a request",
       "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "A Florida cement truck driver lost her job just one week after starting in 2023, allegedly over a request. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD News",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-9082353909766833405",
-      "category": "Economy & Industry Hiring",
-      "title": "Silicon Valley comes calling, but India's IT jobs are changing",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Silicon Valley comes calling, but India's IT jobs are changing. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
+        "Source: The Times of India",
         "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-1774643583378878043",
+      "id": "art-eco-8563259787592109946",
       "category": "Economy & Industry Hiring",
-      "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
+      "title": "Top quant firms offer IIT graduates Rs 2.4 crore, outbidding banks in hiring",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "FlipItMoney",
+      "body": "Top quant firms offer IIT graduates Rs 2.4 crore, outbidding banks in hiring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
+        "Source: FlipItMoney",
         "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-9166856565834318262",
+      "id": "art-eco-4978932617848775102",
       "category": "Economy & Industry Hiring",
-      "title": "Which Jobs Could Disappear Thanks To AI?",
+      "title": "Minimum Salary Changes Announced",
       "tag": "REPORTED",
-      "sources": "Rediff.com",
-      "body": "Which Jobs Could Disappear Thanks To AI?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Rediff.com",
-        "Timeline: 1 hour ago"
+        "Source: Fragomen",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-5382768925297591218",
+      "id": "art-eco-6029531909070061897",
       "category": "Economy & Industry Hiring",
-      "title": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un",
+      "title": "From Rs 4 lakh to Rs 6 crore: How AI, coding and problem-solving skills are reshaping engineering salaries...",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "From Rs 4 lakh to Rs 6 crore: How AI, coding and problem-solving skills are reshaping engineering salaries.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 20 hours ago"
+        "Source: Moneycontrol.com",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-297472464143354047",
+      "id": "art-eco-5401695173783382630",
       "category": "Economy & Industry Hiring",
-      "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
+      "title": "BITS Pilani sees over 900 job offers, Rs 1 crore-plus packages in early placement phase",
       "tag": "REPORTED",
-      "sources": "Analytics India Magazine",
-      "body": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "BITS Pilani sees over 900 job offers, Rs 1 crore-plus packages in early placement phase. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Analytics India Magazine",
-        "Timeline: 1 hour ago"
+        "Source: India Today",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-4862626507360664955",
-      "category": "Governance & Schemes Desk",
-      "title": "The Growing Crisis of Unemployment",
-      "tag": "CONFIRMED",
-      "sources": "Greater Kashmir",
-      "body": "The Growing Crisis of Unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-1664358981091836836",
+      "category": "Economy & Industry Hiring",
+      "title": "IIT Kharagpur Placement 2026: Student get ₹9 crore annual package from US Quant trading firm",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "IIT Kharagpur Placement 2026: Student get ₹9 crore annual package from US Quant trading firm. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Greater Kashmir",
-        "Update: 3 hours ago"
+        "Source: Education Times",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4258642372851980315",
+      "id": "art-gov-7838567240161690170",
       "category": "Governance & Schemes Desk",
-      "title": "Telangana approves 13 new policies targeting 11 lakh jobs; aerospace, defence and education among key sec",
+      "title": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6",
       "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Telangana approves 13 new policies targeting 11 lakh jobs; aerospace, defence and education among key sec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "www.rojgarpulse.in",
+      "body": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Times of India",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-7401973071965341260",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana cabinet clears 13 policies to attract investments, generate 11 lakh jobs",
-      "tag": "CONFIRMED",
-      "sources": "The New Indian Express",
-      "body": "Telangana cabinet clears 13 policies to attract investments, generate 11 lakh jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1984070722923715003",
-      "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
-      "tag": "CONFIRMED",
-      "sources": "pib.gov.in",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: pib.gov.in",
+        "Source: www.rojgarpulse.in",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7273168477649764997",
+      "id": "art-gov-3289959958387946792",
       "category": "Governance & Schemes Desk",
-      "title": "VERY VERY IMPORTANT NEWS RECEIVED FROM DIRECTOR PUBLIC RELATIONS SHIMLA FOCUSING CM THAKUR SUKHVINDER SINGH AND HIS ASSOCIATES",
+      "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
-      "sources": ":: India News Calling ::",
-      "body": "VERY VERY IMPORTANT NEWS RECEIVED FROM DIRECTOR PUBLIC RELATIONS SHIMLA FOCUSING CM THAKUR SUKHVINDER SINGH AND HIS ASSOCIATES. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: :: India News Calling ::",
-        "Update: 19 hours ago"
+        "Source: Jagran Josh",
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-7360999434361467438",
+      "id": "art-gov-1864580493967929948",
       "category": "Governance & Schemes Desk",
-      "title": "PM Modi distributes over 51,000 appointment letters under Rozgar Mela",
+      "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "PM Modi distributes over 51,000 appointment letters under Rozgar Mela. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Shillong Times",
+      "body": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DD News",
-        "Update: 2 hours ago"
+        "Source: The Shillong Times",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6369532834132867366",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7172601277818797087",
+      "category": "Governance & Schemes Desk",
+      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
+      "tag": "CONFIRMED",
+      "sources": "The CSR Journal",
+      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The CSR Journal",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5192146158572814648",
+      "category": "Governance & Schemes Desk",
+      "title": "Did Rs 7 crore from fake Andhra Pradesh government jobs fund Hyderabad hotels? YSRCP seeks ED inquiry",
+      "tag": "CONFIRMED",
+      "sources": "EdexLive",
+      "body": "Did Rs 7 crore from fake Andhra Pradesh government jobs fund Hyderabad hotels? YSRCP seeks ED inquiry. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: EdexLive",
+        "Update: Yesterday"
       ]
     }
   ]
