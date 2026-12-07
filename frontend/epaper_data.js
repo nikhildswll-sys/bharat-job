@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RGCB Recruitment 2026: 4 Vacancies, Apply Online",
+    "title": "NIHFW Recruitment 2026: 9 Posts, Offline Form",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 07 December 2026",
-    "content": "RGCB Recruitment 2026: 4 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "NIHFW Recruitment 2026: 9 Posts, Offline Form. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,12 +246,25 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1759169741070647782",
+      "id": "art-top-5709324929662373042",
       "category": "Jobs & Recruitment Desk",
-      "title": "CAST Recruitment 2026: 7 Posts, Offline Form",
+      "title": "KSCSTE Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CAST Recruitment 2026: 7 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "KSCSTE Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5006785316601086384",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RGCB Recruitment 2026: 4 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RGCB Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 21 minutes ago",
@@ -259,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8626834184432575254",
+      "id": "art-top-2085966543116486617",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CAST Recruitment 2026: 7 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CAST Recruitment 2026: 7 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3846032316759341791",
       "category": "Jobs & Recruitment Desk",
       "title": "UoA Field Investigator Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
@@ -267,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UoA Field Investigator Recruitment 2026: 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7116110962216233770",
+      "id": "art-top-302755724198755835",
       "category": "Jobs & Recruitment Desk",
       "title": "AMU Assistant Professor (Public Health Dentistry) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AMU Assistant Professor (Public Health Dentistry) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7912929512592170555",
+      "id": "art-top-1509304744846151996",
       "category": "Jobs & Recruitment Desk",
       "title": "RGCB Project Associate –II Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RGCB Project Associate –II Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6168959172414016139",
+      "id": "art-top-8268155532362981100",
       "category": "Jobs & Recruitment Desk",
       "title": "NSG Recruitment 2026 – Apply Offline for 2 Stenographer, LDC Posts",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1740372495663763724",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APEDA Associate (Quality) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APEDA Associate (Quality) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6658626516856891108",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KAU Recruitment 2026 – Apply Online for 8 Research Associate, Research Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KAU Recruitment 2026 – Apply Online for 8 Research Associate, Research Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-229539519293422914",
+      "id": "art-edt-1389871822227176427",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4441423249813891887",
+      "id": "art-edt-4402945049890159977",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8148405222402743696",
+      "id": "art-edt-2148951772077629046",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2540072868068923858",
+      "id": "art-edt-1467348087772828780",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 Admit Card (OUT): Download Exam Hall Ticket at natboard.edu.in; Direct Link here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4353391997922160969",
+      "id": "art-edt-5346247888359251975",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis National Aptitude Test 1 Admit Card 2026 Released: Check Steps To Download, Exam Scheme",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8649224992218134076",
+      "id": "art-edt-7989557806315246093",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card releasing today; exam on December 11-12",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6947902569268845978",
+      "id": "art-eco-55331410187323925",
       "category": "Economy & Industry Hiring",
       "title": "Startup jobs pay more, but are they worth the risk?",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Startup jobs pay more, but are they worth the risk?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-6422176991858000875",
+      "id": "art-eco-7413841216746491123",
       "category": "Economy & Industry Hiring",
       "title": "Which Jobs Could Disappear Thanks To AI?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1627924756243923304",
+      "id": "art-eco-335177759365915855",
       "category": "Economy & Industry Hiring",
       "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5096730688356865013",
+      "id": "art-eco-5194787524840747381",
       "category": "Economy & Industry Hiring",
       "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6378587983348866883",
+      "id": "art-eco-4646390443323765985",
       "category": "Economy & Industry Hiring",
       "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4054801024331658190",
+      "id": "art-eco-6368571765810006849",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft India Exit Scheme: Employee Deadline Ends On December 1",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7335320114616039811",
+      "id": "art-gov-6130320697575130074",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1232066457018042133",
+      "id": "art-gov-3311571297802190875",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-1634193522706796774",
+      "id": "art-gov-9134220999165389549",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-903821901682525890",
+      "id": "art-gov-8885523814881063720",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-852295491132649749",
+      "id": "art-gov-7882841813757427439",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4904713374519741868",
+      "id": "art-gov-4372445140082445429",
       "category": "Governance & Schemes Desk",
       "title": "Did Rs 7 crore from fake Andhra Pradesh government jobs fund Hyderabad hotels? YSRCP seeks ED inquiry",
       "tag": "CONFIRMED",
