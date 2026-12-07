@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "SU Recruitment 2026: 6 Vacancies, Apply Online",
+    "title": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 07 December 2026",
-    "content": "SU Recruitment 2026: 6 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "RozgarOne Daily Bureau • 07 December 2026",
+    "content": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5076100484580483573",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IMU Junior Research Fellow Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IMU Junior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7545717624731022769",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IMU Recruitment 2026: 14 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IMU Recruitment 2026: 14 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8126527640112456799",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KV Nagrota Trained Graduate Teacher Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KV Nagrota Trained Graduate Teacher Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2690778653961790956",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIM Lucknow Research Assistant Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIM Lucknow Research Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3442284547717321822",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GMDW&SB IEC Assistant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GMDW&SB IEC Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8914337843794619586",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District Programme Officer, Mahoba Anganwadi Worker Recruitment 2026 – Apply Online for 150 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Programme Officer, Mahoba Anganwadi Worker Recruitment 2026 – Apply Online for 150 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3123218928268068242",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT (ISM) Dhanbad Project Assistant Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT (ISM) Dhanbad Project Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5774842877349579533",
+      "id": "art-edt-835926886619263320",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -349,7 +258,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2554487283266251005",
+      "id": "art-edt-1767606081311851610",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly",
       "tag": "REPORTED",
@@ -361,7 +270,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8177430210005538527",
+      "id": "art-edt-3781363028799058988",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items",
       "tag": "REPORTED",
@@ -373,7 +282,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5921750249835403607",
+      "id": "art-edt-8846881808525945765",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Rajasthan RAS Admit Card 2026 Released: Download Hall Ticket, Check Exam Date, Timing and Important Guidelines",
+      "tag": "REPORTED",
+      "sources": "Sakshi Education",
+      "body": "Rajasthan RAS Admit Card 2026 Released: Download Hall Ticket, Check Exam Date, Timing and Important Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-6294114762501488005",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 Exam on December 6: Check reporting time, allowed items and important instructions",
       "tag": "REPORTED",
@@ -385,19 +306,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6219098706581542482",
-      "category": "Admit Cards & Exam Desk",
-      "title": "HBCSE Exam 2026-27: Date, Eligibility, Admit Card, Result",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "HBCSE Exam 2026-27: Date, Eligibility, Admit Card, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-3397457894834236227",
+      "id": "art-edt-7734281964728936477",
       "category": "Admit Cards & Exam Desk",
       "title": "NIOS Admission 2027 (10th & 12th Class): Last Date, Fees, How to Apply",
       "tag": "REPORTED",
@@ -409,7 +318,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2507602986415982429",
+      "id": "art-eco-5505397445728317883",
       "category": "Economy & Industry Hiring",
       "title": "Silicon Valley comes calling, but India's IT jobs are changing",
       "tag": "REPORTED",
@@ -421,7 +330,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-96936913629667538",
+      "id": "art-eco-2331693202855577356",
       "category": "Economy & Industry Hiring",
       "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
@@ -433,7 +342,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7833186450735825390",
+      "id": "art-eco-8525919838631221592",
       "category": "Economy & Industry Hiring",
       "title": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un",
       "tag": "REPORTED",
@@ -445,7 +354,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7850623323296501334",
+      "id": "art-eco-4618468064252393055",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft voluntary exit offer deadline nears for US and international staff",
       "tag": "REPORTED",
@@ -457,31 +366,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7372246871185454149",
+      "id": "art-eco-8296542137075570499",
       "category": "Economy & Industry Hiring",
-      "title": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF",
+      "title": "Hidden careers that will drive India's aviation boom | Hindustan Times",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Administrative, clerical jobs in India face up to 35% decline by 2032: WEF. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Hindustan Times",
+      "body": "Hidden careers that will drive India's aviation boom | Hindustan Times. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 2 days ago"
+        "Source: Hindustan Times",
+        "Timeline: 22 minutes ago"
       ]
     },
     {
-      "id": "art-eco-3366909792159164080",
+      "id": "art-eco-669600841166738489",
       "category": "Economy & Industry Hiring",
-      "title": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market",
+      "title": "Narayana Murthy On AI And Jobs: 'Turn Artificial Intelligence From A Job Eliminator Into A Job Creator'",
       "tag": "REPORTED",
-      "sources": "Storyboard18",
-      "body": "Masters’ Union founder Pratham Mittal on layoffs, AI disruption and India's changing job market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV Profit",
+      "body": "Narayana Murthy On AI And Jobs: 'Turn Artificial Intelligence From A Job Eliminator Into A Job Creator'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Storyboard18",
-        "Timeline: 21 hours ago"
+        "Source: NDTV Profit",
+        "Timeline: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-2097706688157816103",
+      "id": "art-gov-4815746620848816556",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6",
       "tag": "CONFIRMED",
@@ -493,7 +402,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8263224042248226734",
+      "id": "art-gov-5760121040596243382",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -505,7 +414,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-17315638690196481",
+      "id": "art-gov-4188570607354333234",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -517,7 +426,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1113563170508673714",
+      "id": "art-gov-946762571339000810",
       "category": "Governance & Schemes Desk",
       "title": "WBPSC Livestock Development Assistant Notification 2026 Out, 270 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -529,7 +438,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-531473795280119948",
+      "id": "art-gov-4560266047106548565",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -541,7 +450,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4615403585866207828",
+      "id": "art-gov-5415548329710276006",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
       "tag": "CONFIRMED",
