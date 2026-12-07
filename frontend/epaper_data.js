@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "NIT Raipur Non Teaching Recruitment 2026 - Apply Online for 8 Superintendent, Office Attendant and More Posts",
+    "title": "ECHS Clement Town Recruitment 2026 - Apply Offline for 4 Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 07 December 2026",
-    "content": "NIT Raipur Non Teaching Recruitment 2026 - Apply Online for 8 Superintendent, Office Attendant and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "ECHS Clement Town Recruitment 2026 - Apply Offline for 4 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5612990911699334882",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ECHS Clement Town Recruitment 2026 - Apply Offline for 4 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ECHS Clement Town Recruitment 2026 - Apply Offline for 4 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8368564596546760133",
+      "id": "art-top-5315864607893409602",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Mumbai Non Teaching Recruitment 2026 - Apply Online for 13 Junior Assistant, Manager and More Posts (Engineering Assistant Posts Cancelled)",
       "tag": "CONFIRMED",
@@ -272,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7669940312623902018",
+      "id": "art-top-5426554661983840116",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Dharwad Project Research Scientist III Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +267,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Dharwad Project Research Scientist III Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4820037513086260707",
+      "id": "art-top-5709245267180107221",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Kanpur Senior Project Associate Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Kanpur Senior Project Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7123502573488625367",
       "category": "Jobs & Recruitment Desk",
       "title": "NIFTEM Young Professional Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3086489656679041738",
+      "id": "art-top-9177098515915681517",
       "category": "Jobs & Recruitment Desk",
       "title": "IOCL Apprentice Recruitment 2026 Notification Cancelled – 272 Posts Withdrawn",
       "tag": "CONFIRMED",
@@ -311,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8735339258942621061",
+      "id": "art-top-896229342715037160",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Kanpur Project Executive Officer (Chemical Engineering) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Kanpur Project Executive Officer (Chemical Engineering) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5121466477113350815",
       "category": "Jobs & Recruitment Desk",
       "title": "RIMS Junior Residents (Non-Academic) Recruitment 2026: 48 Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9155346570856636370",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Burari Hospital Delhi Senior Resident Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Burari Hospital Delhi Senior Resident Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 56 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1960881072119035758",
+      "id": "art-edt-1651910341141554186",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 46 minutes ago"
+        "Published: 57 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4514392881727134828",
+      "id": "art-edt-8576798492525445355",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
@@ -357,11 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 22 minutes ago"
+        "Published: 33 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6570592704325019160",
+      "id": "art-edt-3408434516602037427",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NEET SS Admit Card 2026 To Release Today: Here's How To Download",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "NEET SS Admit Card 2026 To Release Today: Here's How To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1683238091953234725",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 Admit Card (OUT): Download Exam Hall Ticket at natboard.edu.in; Direct Link here",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7384212359167118122",
+      "id": "art-edt-46628025410397037",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -385,19 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5007087307226388501",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NEET SS 206 admit card out at natboard.edu.in; exam on December 11, 12",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NEET SS 206 admit card out at natboard.edu.in; exam on December 11, 12. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3553677986037687722",
+      "id": "art-edt-7019501204395213493",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 to be released today @natboard.edu.in; Check the details here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7297773003418855214",
+      "id": "art-eco-6892644820805988256",
       "category": "Economy & Industry Hiring",
       "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-982456794157053001",
+      "id": "art-eco-1082774074661705193",
       "category": "Economy & Industry Hiring",
       "title": "Which Jobs Could Disappear Thanks To AI?",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8730343783201126262",
+      "id": "art-eco-3619016790549588310",
+      "category": "Economy & Industry Hiring",
+      "title": "Can AI create more jobs in India than it takes away? Narayana Murthy has an answer",
+      "tag": "REPORTED",
+      "sources": "Firstpost",
+      "body": "Can AI create more jobs in India than it takes away? Narayana Murthy has an answer. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Firstpost",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3907962276489260111",
       "category": "Economy & Industry Hiring",
       "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
@@ -445,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5472751060561447860",
+      "id": "art-eco-128080973832235938",
+      "category": "Economy & Industry Hiring",
+      "title": "Silicon Valley comes calling, but India's IT jobs are changing",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Silicon Valley comes calling, but India's IT jobs are changing. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4185566628237706607",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft India Exit Scheme: Employee Deadline Ends On December 1",
       "tag": "REPORTED",
@@ -457,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2706016190984703412",
-      "category": "Economy & Industry Hiring",
-      "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
-      "tag": "REPORTED",
-      "sources": "Analytics India Magazine",
-      "body": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Analytics India Magazine",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-967488921312339086",
-      "category": "Economy & Industry Hiring",
-      "title": "Silicon Valley comes calling, but India's IT jobs are changing",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Silicon Valley comes calling, but India's IT jobs are changing. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5932888077345347027",
+      "id": "art-gov-6168808967658084301",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3155846923962667157",
+      "id": "art-gov-7626375944301139392",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6315484864330576590",
+      "id": "art-gov-5521601027877080551",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8414213238962014271",
+      "id": "art-gov-3288619921059232925",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1462808623014601664",
+      "id": "art-gov-2037122548014432936",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3923873959977908944",
+      "id": "art-gov-8867338799095698087",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
