@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1436055233380699925",
+      "id": "art-top-6788007119488281075",
       "category": "Jobs & Recruitment Desk",
       "title": "LNH Recruitment 2026: Walk-in for 52 Vacancies",
       "tag": "CONFIRMED",
@@ -254,12 +254,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "LNH Recruitment 2026: Walk-in for 52 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8825771270809428791",
+      "id": "art-top-2657009560253506479",
+      "category": "Jobs & Recruitment Desk",
+      "title": "C-MET Recruitment 2026: Walk-in for 11 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "C-MET Recruitment 2026: Walk-in for 11 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-768255463230496868",
       "category": "Jobs & Recruitment Desk",
       "title": "AMCH Recruitment 2026: Walk-in for 13 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8184722362558774029",
+      "id": "art-top-8188268646734684407",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Pune Project Associate-I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7271198359518851738",
+      "id": "art-top-4418851824320442115",
       "category": "Jobs & Recruitment Desk",
       "title": "IIEST Shibpur Counselor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIEST Shibpur Counselor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 22 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1450805768246731750",
+      "id": "art-top-622549550472255735",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Kozhikode Admin. Associate (on contract) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1784105746723545597",
+      "id": "art-top-8548519418446984625",
       "category": "Jobs & Recruitment Desk",
       "title": "KSCSTE Recruitment 2026: 4 Program Assistant & Other Posts",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KSCSTE Recruitment 2026: 4 Program Assistant & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3597617576536572681",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NDTL Internship Recruitment 2026 – Apply Online for 10 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NDTL Internship Recruitment 2026 – Apply Online for 10 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-158722296166600455",
+      "id": "art-edt-1818411928011069933",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3805423974740943072",
+      "id": "art-edt-7898787717470825180",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
@@ -357,23 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-524316052051115130",
+      "id": "art-edt-1500745208871384458",
       "category": "Admit Cards & Exam Desk",
-      "title": "NEET SS Admit Card 2026 To Release Today: Here's How To Download",
+      "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "NEET SS Admit Card 2026 To Release Today: Here's How To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV Profit",
+        "Source: The Times of India",
         "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-4265411714145765282",
+      "id": "art-edt-213005514150325145",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8599010112815434079",
+      "id": "art-edt-330690407526512245",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis National Aptitude Test 1 Admit Card 2026 Released: Check Steps To Download, Exam Scheme",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8355854031203722272",
+      "id": "art-edt-3337313354152228446",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5540621426607963472",
-      "category": "Economy & Industry Hiring",
-      "title": "Which Jobs Could Disappear Thanks To AI?",
-      "tag": "REPORTED",
-      "sources": "Rediff.com",
-      "body": "Which Jobs Could Disappear Thanks To AI?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff.com",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3441777591341548172",
+      "id": "art-eco-426499411013719198",
       "category": "Economy & Industry Hiring",
       "title": "Startup jobs pay more, but are they worth the risk?",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-611311702440825003",
+      "id": "art-eco-2878904826257822929",
+      "category": "Economy & Industry Hiring",
+      "title": "Which Jobs Could Disappear Thanks To AI?",
+      "tag": "REPORTED",
+      "sources": "Rediff.com",
+      "body": "Which Jobs Could Disappear Thanks To AI?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Rediff.com",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7411362068472329237",
       "category": "Economy & Industry Hiring",
       "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-367856669339214584",
+      "id": "art-eco-2224982327561989088",
       "category": "Economy & Industry Hiring",
       "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7967358501965815703",
+      "id": "art-eco-7597514514218101765",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft India Exit Scheme: Employee Deadline Ends On December 1",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3474531202254939172",
+      "id": "art-eco-5310556916746047898",
       "category": "Economy & Industry Hiring",
       "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
       "tag": "REPORTED",
@@ -477,23 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Analytics India Magazine",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-8186704969345169622",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7322441688621785654",
+      "id": "art-gov-5602504998846623638",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -505,19 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3552400522187746379",
+      "id": "art-gov-4596643137873155803",
       "category": "Governance & Schemes Desk",
-      "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
+      "title": "DSSSB MTS Recruitment 2026 Out for For 1075 Posts, Apply Online at delhi.dsssb.gov.in For 1075 Posts Till 11 Dec",
       "tag": "CONFIRMED",
-      "sources": "Hindustan Times",
-      "body": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "DSSSB MTS Recruitment 2026 Out for For 1075 Posts, Apply Online at delhi.dsssb.gov.in For 1075 Posts Till 11 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hindustan Times",
-        "Update: 6 hours ago"
+        "Source: Adda247",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-4455896372774543154",
+      "id": "art-gov-9205965212900840452",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -529,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-399197668755541284",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Recruitment 2026: 1,668 Posts, Apply by Jan 4",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "UP Police SI Recruitment 2026: 1,668 Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-951814289868151654",
+      "id": "art-gov-4798958281436921864",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: The CSR Journal",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6232135308372191084",
+      "category": "Governance & Schemes Desk",
+      "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7563302841130830825",
+      "category": "Governance & Schemes Desk",
+      "title": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
       ]
     }
   ]
