@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1748290364936817695",
+      "id": "art-top-6011225924965529567",
       "category": "Jobs & Recruitment Desk",
       "title": "COEP Tech Research Associate I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8269474787597303452",
+      "id": "art-top-1463740594948224790",
       "category": "Jobs & Recruitment Desk",
       "title": "Government Polytechnic Ratnagiri Lecturer Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -267,12 +267,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government Polytechnic Ratnagiri Lecturer Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
+        "Reported: 42 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1188007528762647454",
+      "id": "art-top-2407286631555957860",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HPSEBL Apprentice Recruitment 2026 - 110 Vacancies, Rs. 12,300 Stipend",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "HPSEBL Apprentice Recruitment 2026 - 110 Vacancies, Rs. 12,300 Stipend. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 59 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6422191277476210754",
       "category": "Jobs & Recruitment Desk",
       "title": "Allahabad University Junior Research Assistant Recruitment 2027 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Allahabad University Junior Research Assistant Recruitment 2027 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 38 minutes ago",
+        "Reported: 48 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5729775660880519815",
+      "id": "art-top-6663625664183266652",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR CIFT Senior Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1131820708441012740",
+      "id": "art-top-3400103300492621341",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-IARI Young Professional 1 Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -306,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR-IARI Young Professional 1 Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6161982841599455099",
+      "id": "art-top-1541438362334176929",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Research Fellow Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIT Rourkela Research Fellow Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 47 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5037749501099181019",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BAU Junior Research Fellow Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BAU Junior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
         "Reported: 57 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5158216955036603044",
+      "id": "art-edt-4826920838434749506",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8780955906294372525",
+      "id": "art-edt-4517791999601413012",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Admit Card 2026 to be released today @ugcnet.nta.nic.in; Check the details here",
       "tag": "REPORTED",
@@ -357,23 +357,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET Admit Card 2026 to be released today @ugcnet.nta.nic.in; Check the details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 28 minutes ago"
+        "Published: 39 minutes ago"
       ]
     },
     {
-      "id": "art-edt-398604431529944055",
+      "id": "art-edt-8522370541510294804",
       "category": "Admit Cards & Exam Desk",
-      "title": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly",
+      "title": "NEET SS 2026 Exam Day Guidelines: Documents Required, Reporting Time and Important Instructions",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "CSIR NET Admit Card 2026 at csirnet.nta.nic.in: Download December Exam Hall Ticket PDF- Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "NEET SS 2026 Exam Day Guidelines: Documents Required, Reporting Time and Important Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 22 hours ago"
+        "Published: 14 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4133217973383522513",
+      "id": "art-edt-5709730674176050180",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET Dec Admit Card 2026 TODAY @ugcnet.nta.nic.in; Link to be Activated Shortly",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "UGC NET Dec Admit Card 2026 TODAY @ugcnet.nta.nic.in; Link to be Activated Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 8 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-4464479750123619010",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items",
       "tag": "REPORTED",
@@ -381,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Exam Centre Guidelines 2026, Documents to Carry and Prohibited Items. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 14 hours ago"
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-1261675224040731262",
+      "id": "art-edt-3736810225387015311",
       "category": "Admit Cards & Exam Desk",
       "title": "CLAT 2027 Exam on December 6: Check reporting time, allowed items and important instructions",
       "tag": "REPORTED",
@@ -397,19 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4787774569386352014",
-      "category": "Admit Cards & Exam Desk",
-      "title": "HBCSE Exam 2026-27: Date, Eligibility, Admit Card, Result",
+      "id": "art-eco-8648879095776154529",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "HBCSE Exam 2026-27: Date, Eligibility, Admit Card, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "DD News",
+      "body": "India’s Jobs Boost, Anthropic’s Trillion-Dollar IPO, and Nvidia After Jensen Huang. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Careers360",
-        "Published: Yesterday"
+        "Source: DD News",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-7780681297204207697",
+      "id": "art-eco-3006262492681200766",
       "category": "Economy & Industry Hiring",
       "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
@@ -421,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2232175074001279745",
-      "category": "Economy & Industry Hiring",
-      "title": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-545096350358556879",
+      "id": "art-eco-5479625604057610520",
       "category": "Economy & Industry Hiring",
       "title": "Silicon Valley comes calling, but India's IT jobs are changing",
       "tag": "REPORTED",
@@ -445,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-370099563683572463",
+      "id": "art-eco-5876029226734475189",
       "category": "Economy & Industry Hiring",
-      "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
+      "title": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un",
       "tag": "REPORTED",
-      "sources": "Analytics India Magazine",
-      "body": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "US employers cut 6,000 jobs in November despite forecasts for 92,000 new positions, while unemployment un. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Analytics India Magazine",
-        "Timeline: 51 minutes ago"
+        "Source: The Times of India",
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-2976486756320439538",
+      "id": "art-eco-6048140918861042370",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft voluntary exit offer deadline nears for US and international staff",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-680204174989050170",
+      "id": "art-eco-4165416202077697491",
       "category": "Economy & Industry Hiring",
-      "title": "A job in India, 184 trapped foreigners and a Malaysian man’s two different stories",
+      "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "A job in India, 184 trapped foreigners and a Malaysian man’s two different stories. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Analytics India Magazine",
+      "body": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 2 hours ago"
+        "Source: Analytics India Magazine",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-2267914747298413548",
+      "id": "art-gov-5664191794073045767",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3519720578982806663",
-      "category": "Governance & Schemes Desk",
-      "title": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6",
-      "tag": "CONFIRMED",
-      "sources": "www.rojgarpulse.in",
-      "body": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: www.rojgarpulse.in",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2958359064769902380",
+      "id": "art-gov-6451231862653732473",
       "category": "Governance & Schemes Desk",
       "title": "Arunachal govt provided jobs to over 10,000 youths in 10 years: CM Khandu",
       "tag": "CONFIRMED",
@@ -517,36 +505,48 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1121296124069013204",
+      "id": "art-gov-7084713939644181469",
+      "category": "Governance & Schemes Desk",
+      "title": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6",
+      "tag": "CONFIRMED",
+      "sources": "www.rojgarpulse.in",
+      "body": "TNPSC CTSE Notification 2026 Out for 1166 Non-Interview Posts - Apply Online till Jan 6. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: www.rojgarpulse.in",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4028031813817673352",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police SI Recruitment 2026: Notification Out for 1,668 Vacancies; Apply Online Begins December 5th",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "UP Police SI Recruitment 2026: Notification Out for 1,668 Vacancies; Apply Online Begins December 5th. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3461517544453178359",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police SI Recruitment 2026: 1,668 Posts, Apply by Jan 4",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "UP Police SI Recruitment 2026: 1,668 Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7808520722191020791",
       "category": "Governance & Schemes Desk",
       "title": "WBPSC Livestock Development Assistant Notification 2026 Out, 270 Posts, Apply Online",
       "tag": "CONFIRMED",
       "sources": "PW",
       "body": "WBPSC Livestock Development Assistant Notification 2026 Out, 270 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1973385102956242335",
-      "category": "Governance & Schemes Desk",
-      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
-      "tag": "CONFIRMED",
-      "sources": "The CSR Journal",
-      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The CSR Journal",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7598003013975703106",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Bihar Vidhan Sabha Office Attendant Recruitment 2026: Apply Online for Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
         "Update: Yesterday"
