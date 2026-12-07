@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "indian-coast-guard-01-2028-batch",
     "railway-rrb-station-master-2026",
     "bseb-deled-2027",
     "rbi-officer-grade-a-2026",
@@ -22,8 +23,7 @@ window.SARKARI_SLUG_ORDER = {
     "assam-rifles-technical-tradesman-2026",
     "exim-bank-mt-manager-2026",
     "sbi-sco-rajbhasha-adhikari-2026",
-    "uksssc-draughtsman-other-post-2026",
-    "bpsc-agriculture-various-post-2026"
+    "uksssc-draughtsman-other-post-2026"
   ],
   "admit_cards": [
     "cisf-paramadical-june-2026",
