@@ -79,6 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-assistant-2026"
   ],
   "answer_keys": [
+    "bsf-constable-tradesman",
     "rpsc-ras",
     "upessc-prt-assistant-teacher",
     "ssc-cpo-si-paper-i",
@@ -92,8 +93,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-moharir",
     "skau-non-teaching",
     "concor-mt-assistant-officer",
-    "mp-high-court-assistant-grade-iii",
-    "upsssc-havildar-instructor"
+    "mp-high-court-assistant-grade-iii"
   ],
   "syllabus": [
     "rrb-isolated-categories",
