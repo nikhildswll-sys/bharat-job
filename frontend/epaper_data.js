@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1798478470834309842",
+      "id": "art-top-1096057993018801499",
       "category": "Jobs & Recruitment Desk",
       "title": "LNH Recruitment 2026: Walk-in for 52 Vacancies",
       "tag": "CONFIRMED",
@@ -254,25 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "LNH Recruitment 2026: Walk-in for 52 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-601019669826921232",
-      "category": "Jobs & Recruitment Desk",
-      "title": "C-MET Recruitment 2026: Walk-in for 11 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "C-MET Recruitment 2026: Walk-in for 11 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4872457807702025581",
+      "id": "art-top-6692425425392658714",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Pune Project Associate-I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5732883726454367409",
+      "id": "art-top-220206705065956711",
       "category": "Jobs & Recruitment Desk",
       "title": "AMCH Recruitment 2026: Walk-in for 13 Vacancies",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AMCH Recruitment 2026: Walk-in for 13 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4086000456213789449",
+      "id": "art-top-6095803034964788795",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Kozhikode Admin. Associate (on contract) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9171784875177235531",
+      "id": "art-top-9094461798720565731",
       "category": "Jobs & Recruitment Desk",
       "title": "KSCSTE Recruitment 2026: 4 Program Assistant & Other Posts",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-323965765094041742",
+      "id": "art-top-9203011378227630962",
       "category": "Jobs & Recruitment Desk",
       "title": "UoA Field Investigator Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4201640045417544879",
+      "id": "art-top-5198909466901961800",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Jammu Recruitment 2026: 2 Junior Research Fellow & Project Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Jammu Recruitment 2026: 2 Junior Research Fellow & Project Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 52 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7055081573978266160",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4833590628317952168",
+      "id": "art-edt-3825158808717839567",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
@@ -357,35 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-7658573360434071734",
+      "id": "art-edt-2262038107604071915",
       "category": "Admit Cards & Exam Desk",
-      "title": "NEET SS Admit Card 2026 Released: Download Hall Ticket",
+      "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
-      "sources": "Sakshi Education",
-      "body": "NEET SS Admit Card 2026 Released: Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-767717955749988740",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NEET SS Admit Card 2026 To Release Today: Here's How To Download",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "NEET SS Admit Card 2026 To Release Today: Here's How To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV Profit",
+        "Source: The Times of India",
         "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-606749113461113591",
+      "id": "art-edt-8557369001204624271",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6673019817052847053",
+      "id": "art-edt-7546685357899855690",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis National Aptitude Test 1 Admit Card 2026 Released: Check Steps To Download, Exam Scheme",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4375810442473645741",
+      "id": "art-edt-7680069045298047592",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2049602419872485679",
       "category": "Economy & Industry Hiring",
       "title": "Startup jobs pay more, but are they worth the risk?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1162737465854365400",
+      "id": "art-eco-7517540478589301130",
       "category": "Economy & Industry Hiring",
       "title": "Which Jobs Could Disappear Thanks To AI?",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Which Jobs Could Disappear Thanks To AI?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Rediff.com",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-5559213603749900964",
+      "id": "art-eco-8813931226813442785",
       "category": "Economy & Industry Hiring",
       "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8409636784909234700",
+      "id": "art-eco-7004269995006545551",
       "category": "Economy & Industry Hiring",
       "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9159994460963365428",
+      "id": "art-eco-4340514884757713691",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft India Exit Scheme: Employee Deadline Ends On December 1",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4280925237144101784",
+      "id": "art-eco-7076146580006118743",
       "category": "Economy & Industry Hiring",
       "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Analytics India Magazine",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-8819224849129485553",
+      "id": "art-gov-6487466907008123079",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-358728547489963032",
+      "id": "art-gov-4642742283893249534",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8912753339064892373",
+      "id": "art-gov-2994374653686153841",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4578346760413211506",
+      "id": "art-gov-3063498410179099592",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4268952797388377167",
+      "id": "art-gov-5419998716258394425",
       "category": "Governance & Schemes Desk",
       "title": "Did Rs 7 crore from fake Andhra Pradesh government jobs fund Hyderabad hotels? YSRCP seeks ED inquiry",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4166975337668142924",
+      "id": "art-gov-5138270613259101444",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
       "tag": "CONFIRMED",
