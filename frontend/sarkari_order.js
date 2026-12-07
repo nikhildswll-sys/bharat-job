@@ -1,8 +1,6 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "bihar-vidhan-sabha-office-attendant-2026",
-    "bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026",
     "railway-rrb-station-master-2026",
     "bseb-deled-2027",
     "upsssc-inter-12th-level-2026",
@@ -24,7 +22,8 @@ window.SARKARI_SLUG_ORDER = {
     "assam-rifles-technical-tradesman-2026",
     "exim-bank-mt-manager-2026",
     "sbi-sco-rajbhasha-adhikari-2026",
-    "uksssc-draughtsman-other-post-2026"
+    "uksssc-draughtsman-other-post-2026",
+    "bpsc-agriculture-various-post-2026"
   ],
   "admit_cards": [
     "cisf-paramadical-june-2026",
@@ -110,11 +109,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo"
   ],
   "admission": [
-    "bseb-deled",
     "nta-aissee",
+    "bseb-deled",
     "up-tablet-laptop-e-kyc-portal",
     "up-polytechnic-jeecup",
-    "nta-jee-mains-session-i",
     "nta-cmat",
     "nta-niftee",
     "bihar-bseb-deled-spot-admission-2025",
@@ -124,6 +122,7 @@ window.SARKARI_SLUG_ORDER = {
     "muit-diploma-admissions-online-form",
     "muit-noida-majmc-bajmc-bachelor-of-animation-online-form",
     "central-sanskrit-university-csu-prak-shastri-online-form",
-    "muit-admissions-online-form"
+    "muit-admissions-online-form",
+    "rajasthan-b-ed-2025-online-form"
   ]
 };
