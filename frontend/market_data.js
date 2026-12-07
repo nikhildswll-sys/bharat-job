@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "08 Dec 2026 | 04:12 AM IST",
+    "timestamp": "08 Dec 2026 | 04:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -160,7 +160,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Barrel",
             "price": "$89.44 (₹8,292)",
             "raw_price": 89.44,
-            "percent": "-2.39%",
+            "percent": "-0.50%",
             "is_up": false
         }
     ],
