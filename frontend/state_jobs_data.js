@@ -52,7 +52,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Maharashtra",
         "color": "blue",
         "portal": "https://mpsc.gov.in",
-        "count": 14
+        "count": 15
     },
     "punjab": {
         "name": "Punjab",
@@ -909,6 +909,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, B.Sc",
         "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795520940_9576.pdf",
         "apply_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795520940_9576.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-bob-08-12-2608-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "BOB",
+        "post_name": "BOB Vacancy 2026 - 105 AI Engineer, Company Secretariat Officer and More PostsBOB Vacancy 2026",
+        "vacancies": "AI Engineer, Company Secretariat Officer and More – 105 Posts",
+        "qualification": "105 Posts",
+        "last_date": "B.Tech/B.E, M.E/M.Tech, MCA, LLB, Diploma, CS, ICWA, PG Diploma, ICSI",
+        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
+        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
         "status": "Application Open"
     },
     {
