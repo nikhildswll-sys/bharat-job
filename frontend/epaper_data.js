@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies",
+    "title": "VMSBUTU Recruitment 2026: 5 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 08 December 2026",
-    "content": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 08 December 2026",
+    "content": "VMSBUTU Recruitment 2026: 5 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1664866396624984868",
+      "id": "art-top-6373097282012158082",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Syllabus 2026, Check Subject-Wise Topics, Exam Pattern and CBAT",
+      "title": "MCD Kasturba Hospital Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Syllabus 2026, Check Subject-Wise Topics, Exam Pattern and CBAT. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "MCD Kasturba Hospital Recruitment 2026: Walk-in for 6 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 12 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-718627039865344562",
+      "id": "art-top-1713628738673478560",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Salary 2026, In-Hand Salary After 63% DA, Pay Scale, Allowances and Promotion",
+      "title": "IIM Lucknow Research Associate ‘B’ Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Salary 2026, In-Hand Salary After 63% DA, Pay Scale, Allowances and Promotion. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIM Lucknow Research Associate ‘B’ Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 5 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3680669523099179961",
+      "id": "art-top-6890987953716697204",
       "category": "Jobs & Recruitment Desk",
-      "title": "DSSSB MTS Recruitment 2026 Out for For 1075 Posts, Apply Online at delhi.dsssb.gov.in For 1075 Posts Till 11 Dec",
+      "title": "MCD Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "DSSSB MTS Recruitment 2026 Out for For 1075 Posts, Apply Online at delhi.dsssb.gov.in For 1075 Posts Till 11 Dec. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "MCD Recruitment 2026: Walk-in for 12 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 44 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-199923846523321597",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4255112579663930177",
+      "id": "art-top-636741538946412214",
       "category": "Jobs & Recruitment Desk",
-      "title": "AP Police SI Notification 2026 Out For 378 Civil, AR & SPF Posts, Apply Online Starts On 27 Nov",
+      "title": "IICA Chief Program Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AP Police SI Notification 2026 Out For 378 Civil, AR & SPF Posts, Apply Online Starts On 27 Nov. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IICA Chief Program Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 1 hour ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6193885885493216965",
+      "id": "art-top-8259300381611894943",
       "category": "Jobs & Recruitment Desk",
-      "title": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date",
+      "title": "CLUJ Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "CLUJ Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6956218809995647429",
+      "id": "art-top-7367389224643524446",
       "category": "Jobs & Recruitment Desk",
-      "title": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in",
+      "title": "Collectorate East Champaran Recruitment 2026: Walk-in for 8 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "MP Police Constable Admit Card 2026 Out, Download Link Active For MPESB Hall Ticket at esb.mp.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Collectorate East Champaran Recruitment 2026: Walk-in for 8 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2764751792074474205",
+      "id": "art-top-8407232697738625279",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IICA Senior Web & Application Developer (IT Division) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IICA Senior Web & Application Developer (IT Division) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7627305362267444071",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9180720346209348788",
+      "id": "art-edt-3897594300353480443",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-17713269894428327",
+      "id": "art-edt-851653253410400800",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-468053752797527651",
+      "id": "art-edt-3937727792057366209",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 9 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-7044652482989666215",
+      "id": "art-edt-4939867202692236562",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis National Aptitude Test 1 Admit Card 2026 Released: Check Steps To Download, Exam Scheme",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3821963615537469842",
+      "id": "art-edt-6762959090605189050",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4292988494173530855",
+      "id": "art-eco-4618158656129300458",
       "category": "Economy & Industry Hiring",
       "title": "India must turn school enrolment into learning and productive employment",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7531249256748905454",
+      "id": "art-eco-6926896637211021683",
       "category": "Economy & Industry Hiring",
       "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5013862706526754947",
+      "id": "art-eco-5119354291958315891",
       "category": "Economy & Industry Hiring",
       "title": "Which Jobs Could Disappear Thanks To AI?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3337675659919145408",
+      "id": "art-eco-1461026439564571304",
       "category": "Economy & Industry Hiring",
       "title": "Startup jobs pay more, but are they worth the risk?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3298394611240463293",
+      "id": "art-eco-7462956728511842681",
       "category": "Economy & Industry Hiring",
       "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6672390902197471380",
+      "id": "art-eco-3042449603223722944",
       "category": "Economy & Industry Hiring",
       "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 18 hours ago"
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-4931381920591553020",
+      "id": "art-gov-5489693946828749823",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 13 hours ago"
+        "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-7228184651198003390",
+      "id": "art-gov-2503478239591720533",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7779500257746206414",
+      "id": "art-gov-7600414218053858070",
       "category": "Governance & Schemes Desk",
       "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8648366894588749737",
+      "id": "art-gov-3771679337245888833",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5268050185715666305",
+      "id": "art-gov-5477380096064635407",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-79530715643231299",
+      "id": "art-gov-8921294297087474014",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
