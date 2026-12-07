@@ -52,7 +52,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Maharashtra",
         "color": "blue",
         "portal": "https://mpsc.gov.in",
-        "count": 14
+        "count": 15
     },
     "punjab": {
         "name": "Punjab",
@@ -926,6 +926,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, M.Phil/Ph.D",
         "notification_url": "https://hau.ac.in/public/notification-documents/5832/1794121240.pdf",
         "apply_url": "https://hau.ac.in%20and%20https://recruitmentccshau.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-bel-07-12-2607-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "07/12/2607/12/2026",
+        "title": "BEL",
+        "post_name": "BEL Vacancy 2026 - 38 ITI, Graduate and More PostsBEL Vacancy 2026",
+        "vacancies": "ITI, Graduate and More – 38 Posts",
+        "qualification": "38 Posts",
+        "last_date": "B.Tech/B.E, Diploma, ITI, B.Sc, B.Com, B.A, B.B.A",
+        "notification_url": "https://bel-india.in/wp-content/uploads/2026/12/ADV_FINAL_07122026.pdf",
+        "apply_url": "https://nats.education.gov.in",
         "status": "Application Open"
     },
     {
