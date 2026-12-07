@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3206651624350383104",
+      "id": "art-top-6304890966920000502",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD Kasturba Hospital Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7303877594203836416",
+      "id": "art-top-6687254685619032296",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Lucknow Research Associate ‘B’ Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4273671537601735421",
+      "id": "art-top-1579716795629293488",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -285,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8479674657321639522",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Jamia Hamdard Project Research Scientist II Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Jamia Hamdard Project Research Scientist II Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7145340982758101361",
+      "id": "art-top-4210021035086166799",
       "category": "Jobs & Recruitment Desk",
       "title": "IICA Chief Program Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8191841799317520460",
+      "id": "art-top-596934033522833887",
       "category": "Jobs & Recruitment Desk",
       "title": "CLUJ Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -319,25 +306,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CLUJ Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6790036093143646741",
+      "id": "art-top-2226771416719201842",
       "category": "Jobs & Recruitment Desk",
-      "title": "IGNTU Project Assistant (Chemistry) Recruitment 2026 – Apply Online",
+      "title": "Collectorate East Champaran Recruitment 2026: Walk-in for 8 Vacancies",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IGNTU Project Assistant (Chemistry) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Collectorate East Champaran Recruitment 2026: Walk-in for 8 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7472023777989521568",
+      "id": "art-top-1096297315405140784",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IICA Senior Web & Application Developer (IT Division) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IICA Senior Web & Application Developer (IT Division) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4467026630929800756",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET December 2026 Admit Card Soon, Exam From Next Week. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-1834608421680992226",
+      "id": "art-edt-659945941464354878",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7376335817492689417",
+      "id": "art-edt-2646180139239168248",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5559615266356296658",
+      "id": "art-edt-8344984130534237275",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9006599900185160916",
+      "id": "art-edt-1542306988711922672",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis National Aptitude Test 1 Admit Card 2026 Released: Check Steps To Download, Exam Scheme",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7396868058529086935",
+      "id": "art-edt-3754814025642649723",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines",
       "tag": "REPORTED",
@@ -405,23 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-234746765046950664",
-      "category": "Economy & Industry Hiring",
-      "title": "New hiring twist? Factories in India may've been adding more robots than people",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "New hiring twist? Factories in India may've been adding more robots than people. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2792211627199914381",
+      "id": "art-eco-1183874434956057635",
       "category": "Economy & Industry Hiring",
       "title": "India must turn school enrolment into learning and productive employment",
       "tag": "REPORTED",
@@ -429,11 +417,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India must turn school enrolment into learning and productive employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-1340827295017049567",
+      "id": "art-eco-5102967377840248516",
+      "category": "Economy & Industry Hiring",
+      "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
+      "tag": "REPORTED",
+      "sources": "ET Entrepreneur",
+      "body": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ET Entrepreneur",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5253331411751560647",
       "category": "Economy & Industry Hiring",
       "title": "Which Jobs Could Disappear Thanks To AI?",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5042816886504681392",
-      "category": "Economy & Industry Hiring",
-      "title": "Can AI create more jobs in India than it takes away? Narayana Murthy has an answer",
-      "tag": "REPORTED",
-      "sources": "Firstpost",
-      "body": "Can AI create more jobs in India than it takes away? Narayana Murthy has an answer. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Firstpost",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4833515408307304491",
+      "id": "art-eco-1469788765564921083",
       "category": "Economy & Industry Hiring",
       "title": "Startup jobs pay more, but are they worth the risk?",
       "tag": "REPORTED",
@@ -469,87 +457,99 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7705567181893672687",
+      "id": "art-eco-4334311262099452153",
       "category": "Economy & Industry Hiring",
-      "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
+      "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
       "tag": "REPORTED",
-      "sources": "ET Entrepreneur",
-      "body": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "DD India",
+      "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ET Entrepreneur",
-        "Timeline: 7 hours ago"
+        "Source: DD India",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-5521055461909657586",
-      "category": "Governance & Schemes Desk",
-      "title": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra",
-      "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-6104333712299709370",
+      "category": "Economy & Industry Hiring",
+      "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD News",
-        "Update: 13 hours ago"
+        "Source: NDTV",
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-7997667642994641583",
+      "id": "art-gov-248878713418187911",
       "category": "Governance & Schemes Desk",
-      "title": "AAP Gives Punjab’s Youth 71,777 Government Jobs, Mann Government Opens 1,512 Aam Aadmi Clinics",
+      "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
-      "sources": "aamaadmiparty.org",
-      "body": "AAP Gives Punjab’s Youth 71,777 Government Jobs, Mann Government Opens 1,512 Aam Aadmi Clinics. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: aamaadmiparty.org",
+        "Source: Jagran Josh",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7718898510022276083",
+      "category": "Governance & Schemes Desk",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4301303079167070973",
+      "category": "Governance & Schemes Desk",
+      "title": "Assam Government Allocates Rs 1,500 Crore for Flood Relief",
+      "tag": "CONFIRMED",
+      "sources": "The CSR Journal",
+      "body": "Assam Government Allocates Rs 1,500 Crore for Flood Relief. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The CSR Journal",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6315960904066390754",
+      "category": "Governance & Schemes Desk",
+      "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6761232528793160093",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5716904433058480477",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
         "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1511174933225144816",
-      "category": "Governance & Schemes Desk",
-      "title": "The Growing Crisis of Unemployment",
-      "tag": "CONFIRMED",
-      "sources": "Greater Kashmir",
-      "body": "The Growing Crisis of Unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Greater Kashmir",
-        "Update: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7594520644061007847",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana approves 13 new policies targeting 11 lakh jobs; aerospace, defence and education among key sec",
-      "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Telangana approves 13 new policies targeting 11 lakh jobs; aerospace, defence and education among key sec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Times of India",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8137262746097145715",
-      "category": "Governance & Schemes Desk",
-      "title": "Government publishes Creative Industries Jobs Plan",
-      "tag": "CONFIRMED",
-      "sources": "Advanced Television",
-      "body": "Government publishes Creative Industries Jobs Plan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Advanced Television",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3984394842468752619",
-      "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
-      "tag": "CONFIRMED",
-      "sources": "pib.gov.in",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: pib.gov.in",
-        "Update: 13 hours ago"
       ]
     }
   ]
