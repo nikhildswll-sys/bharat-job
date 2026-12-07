@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-lnh-07-12-2607-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "07/12/2607/12/2026",
+        "title": "LNH",
+        "post_name": "LNH Vacancy 2026 - 52 Senior Resident PostsLNH Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 52 Posts",
+        "qualification": "52 Posts",
+        "last_date": "MBBS, MS/MD, DNB, Diploma",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wlnh_9.pdf",
+        "apply_url": "https://health.delhi.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-hurl-07-12-2607-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, ANM, B.Pharma, Diploma, D.Pharm, MBBS",
         "notification_url": "https://dshm.delhi.gov.in/mis/PDF/052026_PMABHIM.pdf",
         "apply_url": "https://www.dshm.delhi.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ucms-01-12-2601-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "01/12/2601/12/2026",
-        "title": "UCMS",
-        "post_name": "UCMS Vacancy 2026 - 54 Assistant Professor PostsUCMS Assistant Professor Vacancy 2026",
-        "vacancies": "Assistant Professor – 54 Posts",
-        "qualification": "54 Posts",
-        "last_date": "MBBS, M.Phil/Ph.D, MS/MD, DNB, DM, M.Sc, M.Ed",
-        "notification_url": "https://ucms-bucket-mumbai.s3.ap-south-1.amazonaws.com/recruitment/2/194/ygxSqt4XPZGibHIsmMW2lms0q6fNmdXdJ0J9gjqd.pdf",
-        "apply_url": "https://www.ucms.ac.in/",
         "status": "Application Open"
     },
     {
