@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 7
+        "count": 8
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795602456.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795602456.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-dcpu-katihar-08-12-2608-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "DCPU Katihar",
+        "post_name": "DCPU Katihar Vacancy 2026 - 40 Support Person PostsDCPU Katihar Support Person Vacancy 2026",
+        "vacancies": "Support Person – 40 Posts",
+        "qualification": "40 Posts",
+        "last_date": "Graduate, Diploma, MSW",
+        "notification_url": "https://cdn.s3waas.gov.in/s3b5b41fac0361d157d9673ecb926af5ae/uploads/2026/12/17967226178043.pdf",
+        "apply_url": "https://katihar.nic.in",
         "status": "Application Open"
     },
     {
