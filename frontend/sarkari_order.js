@@ -1,11 +1,11 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upsssc-inter-12th-level-2026",
     "indian-coast-guard-01-2028-batch",
     "railway-rrb-station-master-2026",
     "bseb-deled-2027",
     "rbi-officer-grade-a-2026",
-    "upsssc-inter-12th-level-2026",
     "ukpsc-lower-pcs-2026",
     "up-tablet-laptop-e-kyc-portal-2026",
     "railway-rrc-nr-apprentice-2026",
