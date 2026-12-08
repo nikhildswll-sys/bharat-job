@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies",
+    "title": "CESTAT Member Recruitment 2026 – Apply Offline",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 09 December 2026",
-    "content": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 09 December 2026",
+    "content": "CESTAT Member Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-449294206875422847",
+      "id": "art-top-7024087083976998199",
       "category": "Jobs & Recruitment Desk",
-      "title": "Andaman And Nicobar Forest Mazdoor Recruitment 2026 Notification Out For 64 Posts, Apply Online",
+      "title": "IGM Hyderabad Medical Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Andaman And Nicobar Forest Mazdoor Recruitment 2026 Notification Out For 64 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IGM Hyderabad Medical Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 3 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1963543095490115351",
+      "id": "art-top-7922997295536315017",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Syllabus 2026, Check Subject-Wise Topics, Exam Pattern and CBAT",
+      "title": "CBLU Librarian Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Syllabus 2026, Check Subject-Wise Topics, Exam Pattern and CBAT. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "CBLU Librarian Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2260287126577106954",
+      "id": "art-top-2165057906102947407",
       "category": "Jobs & Recruitment Desk",
-      "title": "BPRD Recruitment 2026: Apply Offline for 98 Various Posts",
+      "title": "IISER Kolkata Project Associate-I Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "BPRD Recruitment 2026: Apply Offline for 98 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IISER Kolkata Project Associate-I Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 16 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5119853814992068899",
+      "id": "art-top-1165122210823124392",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Nursing Superintendent Answer Key 2026 Out at rrb.indianrailways.gov.in, Download (CEN 05/2026) PDF",
+      "title": "District Magistrate Office Gir Somnath Recruitment 2026",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Nursing Superintendent Answer Key 2026 Out at rrb.indianrailways.gov.in, Download (CEN 05/2026) PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Magistrate Office Gir Somnath Recruitment 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 17 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-356033106381906934",
+      "id": "art-top-6533858833760480258",
       "category": "Jobs & Recruitment Desk",
-      "title": "J&K Bank Apprentice Recruitment 2026: Apply Online, Check Vacancy, Eligibility, Stipend & Last Date",
+      "title": "KAV Recruitment 2026 – Apply Online for 2 Assistant Professor, Lecturer Posts",
       "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "J&K Bank Apprentice Recruitment 2026: Apply Online, Check Vacancy, Eligibility, Stipend & Last Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "KAV Recruitment 2026 – Apply Online for 2 Assistant Professor, Lecturer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Careers360",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2563018259957535937",
+      "id": "art-top-6424347601536030975",
       "category": "Jobs & Recruitment Desk",
-      "title": "RBI Grade A Cutoff 2026, Check Previous Year Cutoff, Expected Cut Off, and Qualifying Marks",
+      "title": "HBCHRC Punjab Assistant Dietician Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RBI Grade A Cutoff 2026, Check Previous Year Cutoff, Expected Cut Off, and Qualifying Marks. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "HBCHRC Punjab Assistant Dietician Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 12 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-713180126543016295",
+      "id": "art-top-2772219092745547568",
       "category": "Jobs & Recruitment Desk",
-      "title": "WBPSC Veterinary Officer Recruitment 2026 Notification OUT For 237 Posts, Apply Online at psc.wb.gov.in",
+      "title": "IISWBM Library Trainee Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "WBPSC Veterinary Officer Recruitment 2026 Notification OUT For 237 Posts, Apply Online at psc.wb.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IISWBM Library Trainee Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 14 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3750553026670105313",
+      "id": "art-edt-1913270156443293777",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 15 hours ago"
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-edt-8117962946952356463",
+      "id": "art-edt-459510276012545416",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7418559775104390513",
+      "id": "art-edt-2404841087135030497",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: BW Education",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-5977733225798140091",
+      "id": "art-edt-7939392617221935090",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3124631566672694069",
+      "id": "art-edt-6784569114717849326",
       "category": "Admit Cards & Exam Desk",
       "title": "RMS CET Admit Card 2026 (OUT): Direct Link to Download Class 6 & 9 Hall Ticket PDF Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7338999170549655856",
+      "id": "art-edt-535535294200096145",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Released at ugcnet.nta.nic.in, check download link and exam dates",
       "tag": "REPORTED",
@@ -405,11 +405,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET December 2026 Admit Card Released at ugcnet.nta.nic.in, check download link and exam dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 14 hours ago"
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-3259521562128794",
+      "id": "art-eco-2809600878078911836",
+      "category": "Economy & Industry Hiring",
+      "title": "Skills, not supply, are India Inc's hiring problem",
+      "tag": "REPORTED",
+      "sources": "The Hans India",
+      "body": "Skills, not supply, are India Inc's hiring problem. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Hans India",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-755932960784451854",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Hiring Intent To Rise 11.5% In FY28; Skill Gaps Remain Key Challenge: Report",
+      "tag": "REPORTED",
+      "sources": "ETV Bharat",
+      "body": "India's Hiring Intent To Rise 11.5% In FY28; Skill Gaps Remain Key Challenge: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETV Bharat",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6118408792616240321",
       "category": "Economy & Industry Hiring",
       "title": "Expand employment opportunities for ex-servicemen: Rajnath to corporates",
       "tag": "REPORTED",
@@ -421,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6299938317071816521",
+      "id": "art-eco-8978970558707870475",
+      "category": "Economy & Industry Hiring",
+      "title": "71% of Indian employers plan to expand workforce in Q1 2027: Survey",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "71% of Indian employers plan to expand workforce in Q1 2027: Survey. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5868682238318793772",
       "category": "Economy & Industry Hiring",
       "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
       "tag": "REPORTED",
@@ -433,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3704220100431446990",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge",
-      "tag": "REPORTED",
-      "sources": "Rediff MoneyWiz",
-      "body": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff MoneyWiz",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5220992781647065620",
+      "id": "art-eco-8678851563895522040",
       "category": "Economy & Industry Hiring",
       "title": "India GCC exports to jump 2.6x to USD 260 bn by FY31, jobs to grow slower: Report",
       "tag": "REPORTED",
@@ -457,99 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1288363451277615840",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc admitted it needed to do more after PM's wake-up call: Piyush Goyal",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "India Inc admitted it needed to do more after PM's wake-up call: Piyush Goyal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8517414864295064234",
-      "category": "Economy & Industry Hiring",
-      "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "Microsoft sets December 9 US deadline for voluntary exit programme. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-215116743950410112",
+      "id": "art-gov-617125750093077213",
       "category": "Governance & Schemes Desk",
-      "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
+      "title": "Indonesia expands skills training access to boost youth employability",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "hrsea.economictimes.indiatimes.com",
+      "body": "Indonesia expands skills training access to boost youth employability. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: 9 hours ago"
+        "Source: hrsea.economictimes.indiatimes.com",
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-2885244979400616618",
+      "id": "art-gov-8276645189213066782",
       "category": "Governance & Schemes Desk",
-      "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
+      "title": "Defence Jobs Plan to tackle youth unemployment",
       "tag": "CONFIRMED",
-      "sources": "Hindustan Times",
-      "body": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "GOV.UK",
+      "body": "Defence Jobs Plan to tackle youth unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hindustan Times",
+        "Source: GOV.UK",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4682891731757776711",
+      "category": "Governance & Schemes Desk",
+      "title": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra",
+      "tag": "CONFIRMED",
+      "sources": "DD News",
+      "body": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: DD News",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-790547260965703995",
+      "category": "Governance & Schemes Desk",
+      "title": "\"BRS has no other job except criticising\": Telangana Minister Vivek Venkatswamy hits back at opposition's global summit remark",
+      "tag": "CONFIRMED",
+      "sources": "ANI News",
+      "body": "\"BRS has no other job except criticising\": Telangana Minister Vivek Venkatswamy hits back at opposition's global summit remark. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ANI News",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-390625924202211613",
+      "category": "Governance & Schemes Desk",
+      "title": "IITTM Bhubaneswar Successfully Completes Green Skill Development Programme with an Outstanding 90% Placement Record",
+      "tag": "CONFIRMED",
+      "sources": "www.pib.gov.in",
+      "body": "IITTM Bhubaneswar Successfully Completes Green Skill Development Programme with an Outstanding 90% Placement Record. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: www.pib.gov.in",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7812658108631532887",
+      "id": "art-gov-2322240748615316156",
       "category": "Governance & Schemes Desk",
-      "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
+      "title": "Mukh Mantri Sehat Yojna: Cashless Healthcare Cover of ₹10 Lakh",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Moneycontrol.com",
+      "body": "Mukh Mantri Sehat Yojna: Cashless Healthcare Cover of ₹10 Lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4746842058972310635",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6191543259553510123",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5576539373520398003",
-      "category": "Governance & Schemes Desk",
-      "title": "Gujarat TET-I 2027: Apply Dec 15-25, Exam on Feb 14",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Gujarat TET-I 2027: Apply Dec 15-25, Exam on Feb 14. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 13 hours ago"
+        "Source: Moneycontrol.com",
+        "Update: 11 hours ago"
       ]
     }
   ]
