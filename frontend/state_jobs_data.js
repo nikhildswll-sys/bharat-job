@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-kgbv-amroha-08-12-2608-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "KGBV Amroha",
+        "post_name": "KGBV Amroha Vacancy 2026 - 31 Peon, Assistant Cook and More PostsKGBV Amroha Vacancy 2026",
+        "vacancies": "Peon, Assistant Cook and More – 31 Posts",
+        "qualification": "31 Posts",
+        "last_date": "8TH, B.A, B.Ed, B.Sc, BCA, BPEd, D.P.Ed, Diploma",
+        "notification_url": "https://cdn.s3waas.gov.in/s349182f81e6a13cf5eaa496d51fea6406/uploads/2026/12/17966416284278.pdf",
+        "apply_url": "https://amroha.nic.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-district-programme-officer-mahoba-06-12-2606-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795602456.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795602456.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-esis-up-26-11-2626-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "26/11/2626/11/2026",
-        "title": "ESIS UP",
-        "post_name": "ESIS UP Vacancy 2026 - 45 Specialist, Physician and More PostsESIS UP Vacancy 2026",
-        "vacancies": "Specialist, Physician and More – 45 Posts",
-        "qualification": "45 Posts",
-        "last_date": "MBBS, MS/MD, PG Diploma",
-        "notification_url": "https://sewayojan.up.nic.in/NEWS/ESIMedical251126.pdf",
-        "apply_url": "http://uplabour.gov.in/ESIS",
         "status": "Application Open"
     },
     {
