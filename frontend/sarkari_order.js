@@ -26,6 +26,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-draughtsman-other-post-2026"
   ],
   "admit_cards": [
+    "nta-ugc-net-december2026",
     "bhel-artisan-various-trade-post-2026",
     "allahabad-high-court-ro-aro-ca-2026",
     "cisf-paramadical-june-2026",
@@ -47,8 +48,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "bihar-bssc-field-assistant-pre-result-2026",
     "hppsc-hpas-aug26",
-    "upsssc-calendar-apr22",
-    "ssb-hc-ministerial-jul21"
+    "upsssc-calendar-apr22"
   ],
   "results": [
     "bihar-stet-2026",
