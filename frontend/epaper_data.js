@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7415829682234590304",
+      "id": "art-top-4519163109070094516",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Dharwad Recruitment 2026 - Apply Online for Technical Officer (Cancelled), Junior Technical Superintendent Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Dharwad Recruitment 2026 - Apply Online for Technical Officer (Cancelled), Junior Technical Superintendent Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3010074757032591168",
       "category": "Jobs & Recruitment Desk",
       "title": "Anna University Project Associate I Recruitment 2026",
       "tag": "CONFIRMED",
@@ -259,33 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1643209593583841855",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5040153538037967137",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Anna University Project Scientist Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Anna University Project Scientist Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8945325037771870647",
+      "id": "art-top-2143964074249429719",
       "category": "Jobs & Recruitment Desk",
       "title": "MMU Recruitment 2026: Walk-in for 31 Vacancies",
       "tag": "CONFIRMED",
@@ -298,12 +285,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6177734477513670526",
+      "id": "art-top-179374223168836338",
       "category": "Jobs & Recruitment Desk",
-      "title": "ANIIMS Recruitment 2026: 47 Vacancies, Apply Online",
+      "title": "Anna University Project Scientist Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "ANIIMS Recruitment 2026: 47 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Anna University Project Scientist Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2740331974554766892",
+      "id": "art-top-4661327632199707124",
       "category": "Jobs & Recruitment Desk",
       "title": "CSD Deputy General Manager Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1960924217685207844",
+      "id": "art-top-3036087969703863290",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Project Associate–II Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,60 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Kanpur Project Associate–II Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5828693092275680201",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 admit card out today on official website",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "UGC NET December 2026 admit card out today on official website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-8365624310426006120",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Kanpur Project Research Scientist I Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Kanpur Project Research Scientist I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Business Standard",
-        "Published: 2 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: 51 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-172566492960528473",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar SAV Class 6 Mains Admit Card 2026 Out, Download Exam Hall Ticket PDF at biharsimultala.com",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Bihar SAV Class 6 Mains Admit Card 2026 Out, Download Exam Hall Ticket PDF at biharsimultala.com. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4041663031274175329",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3100166228158369458",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NTA releases UGC NET December 2026 admit cards, exams from December 14",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "NTA releases UGC NET December 2026 admit cards, exams from December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: India Today",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-9213719795739821452",
+      "id": "art-edt-8545189034461822841",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -397,91 +349,139 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2809212334707065776",
+      "id": "art-edt-3570478894057133890",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET December 2026 Admit Card Expected on Dec 10 @ctet.nic.in; Exam on December 12, 13",
+      "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET December 2026 Admit Card Expected on Dec 10 @ctet.nic.in; Exam on December 12, 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Business Standard",
+      "body": "UGC NET December 2026 admit card out today on official website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
+        "Source: Business Standard",
         "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-7250062399949647687",
-      "category": "Economy & Industry Hiring",
-      "title": "Startup jobs pay more, but are they worth the risk?",
+      "id": "art-edt-7510527025887419932",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5417037074991469925",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar SAV Class 6 Mains Admit Card 2026 Out, Download Exam Hall Ticket PDF at biharsimultala.com",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "Bihar SAV Class 6 Mains Admit Card 2026 Out, Download Exam Hall Ticket PDF at biharsimultala.com. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2729584927191231538",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NTA releases UGC NET December 2026 admit cards, exams from December 14",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Startup jobs pay more, but are they worth the risk?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "NTA releases UGC NET December 2026 admit cards, exams from December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Timeline: Yesterday"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-343853986799283341",
-      "category": "Economy & Industry Hiring",
-      "title": "Mercedes workers to work 2.5 extra hours without pay to protect German factories - People Matters",
+      "id": "art-edt-2747275975377203684",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here",
       "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "Mercedes workers to work 2.5 extra hours without pay to protect German factories - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 6 hours ago"
+        "Source: NDTV",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-6964292707294946170",
+      "id": "art-eco-3027539937569367514",
       "category": "Economy & Industry Hiring",
-      "title": "Turning AI into livelihoods",
-      "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "Turning AI into livelihoods. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2562570726863125568",
-      "category": "Economy & Industry Hiring",
-      "title": "Microsoft voluntary exit offer deadline nears for US and international staff",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "Microsoft voluntary exit offer deadline nears for US and international staff. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-4862215630309740792",
-      "category": "Economy & Industry Hiring",
-      "title": "One year of India’s Labour Codes: What has really changed?",
+      "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
       "tag": "REPORTED",
       "sources": "HR Katha",
-      "body": "One year of India’s Labour Codes: What has really changed?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "US financial firms to add 2,700 jobs in India as GCC expansion picks up. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: HR Katha",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8486225976768600695",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge",
+      "tag": "REPORTED",
+      "sources": "Rediff MoneyWiz",
+      "body": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Rediff MoneyWiz",
         "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-2807105581183557431",
+      "id": "art-eco-8557268546758258148",
       "category": "Economy & Industry Hiring",
-      "title": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026",
+      "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
       "tag": "REPORTED",
-      "sources": "Analytics India Magazine",
-      "body": "Agents Became the Most-Wanted AI Skill in India's GCC Job Ads in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "TechGig",
+      "body": "Microsoft sets December 9 US deadline for voluntary exit programme. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Analytics India Magazine",
-        "Timeline: Yesterday"
+        "Source: TechGig",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-2404634714723894652",
+      "id": "art-eco-6006412218659709090",
+      "category": "Economy & Industry Hiring",
+      "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6675891027079565078",
+      "category": "Economy & Industry Hiring",
+      "title": "AI could wipe out 20 per cent of India's software jobs by 2030, warns former Wipro CEO TK Kurien",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "AI could wipe out 20 per cent of India's software jobs by 2030, warns former Wipro CEO TK Kurien. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-6805132256164130628",
+      "category": "Economy & Industry Hiring",
+      "title": "Rethinking The Meaning Of ‘Industry’: The Supreme Court’s Nine-Judge Bench And The Future Of Employment Relations In India",
+      "tag": "REPORTED",
+      "sources": "Legal 500",
+      "body": "Rethinking The Meaning Of ‘Industry’: The Supreme Court’s Nine-Judge Bench And The Future Of Employment Relations In India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Legal 500",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6579239829043641649",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3935833760914026036",
+      "id": "art-gov-7973131172591671291",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7403036314547116481",
+      "id": "art-gov-445027181124492407",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8681167051312642818",
+      "id": "art-gov-4019043622376587082",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 4 hours ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-1425571652916355081",
+      "id": "art-gov-1969133473082819787",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-6846021258630944354",
+      "id": "art-gov-3424977465310131288",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat TET-I 2027: Apply Dec 15-25, Exam on Feb 14",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Gujarat TET-I 2027: Apply Dec 15-25, Exam on Feb 14. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 2 minutes ago"
+        "Update: 11 minutes ago"
       ]
     }
   ]
