@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1394350677807603198",
+      "id": "art-top-8093648072977454530",
       "category": "Jobs & Recruitment Desk",
       "title": "Kannur University Telephone Technician Recruitment 2026 - Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-471138134073743206",
+      "id": "art-top-6428555111159305355",
       "category": "Jobs & Recruitment Desk",
       "title": "District Magistrate Office Gir Somnath Recruitment 2026",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4009958557818947596",
+      "id": "art-top-4093475779418485401",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Project Research Scientist I (Stem Cell Facility) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9124196578364180396",
+      "id": "art-top-8123189889447002851",
       "category": "Jobs & Recruitment Desk",
       "title": "KAV Recruitment 2026 – Apply Online for 2 Assistant Professor, Lecturer Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1191582960604871112",
+      "id": "art-top-7094711879245102258",
       "category": "Jobs & Recruitment Desk",
       "title": "IISWBM Library Trainee Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2584122205083088218",
+      "id": "art-top-1656847187497113064",
       "category": "Jobs & Recruitment Desk",
       "title": "ITAT Recruitment 2026: 21 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-419658530846144380",
+      "id": "art-top-4145359301806660445",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Erode Recruitment 2026: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1136111990509904339",
+      "id": "art-edt-51423375111730820",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 10 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-954642205011835274",
+      "id": "art-edt-1113287644872036512",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8398536198880908121",
+      "id": "art-edt-4739562333141363046",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: BW Education",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-7683646128920738251",
+      "id": "art-edt-2880309536683695906",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Released: Download Hall Ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1399208568693125695",
+      "id": "art-edt-5041616812788444935",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3933025190260822136",
+      "id": "art-edt-447195130644288821",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 Release Date Announced, Download Exam Hall Ticket PDF at ctet.nic.in From December 10",
       "tag": "REPORTED",
@@ -409,43 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-178810077729830271",
-      "category": "Economy & Industry Hiring",
-      "title": "Expand employment opportunities for ex-servicemen: Rajnath to corporates",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Expand employment opportunities for ex-servicemen: Rajnath to corporates. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-6789626972239949117",
-      "category": "Economy & Industry Hiring",
-      "title": "71% of Indian employers plan to expand workforce in Q1 2027: Survey",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "71% of Indian employers plan to expand workforce in Q1 2027: Survey. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-237595036218281686",
-      "category": "Economy & Industry Hiring",
-      "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "US financial firms to add 2,700 jobs in India as GCC expansion picks up. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1953871660528792249",
+      "id": "art-eco-1247628766053257777",
       "category": "Economy & Industry Hiring",
       "title": "India's Hiring Intent To Rise 11.5% In FY28; Skill Gaps Remain Key Challenge: Report",
       "tag": "REPORTED",
@@ -457,7 +421,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6488481399979126646",
+      "id": "art-eco-8607694890587679455",
+      "category": "Economy & Industry Hiring",
+      "title": "Expand employment opportunities for ex-servicemen: Rajnath to corporates",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Expand employment opportunities for ex-servicemen: Rajnath to corporates. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-5093096245198163309",
+      "category": "Economy & Industry Hiring",
+      "title": "71% of Indian employers plan to expand workforce in Q1 2027: Survey",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "71% of Indian employers plan to expand workforce in Q1 2027: Survey. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4873303066890323725",
+      "category": "Economy & Industry Hiring",
+      "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "US financial firms to add 2,700 jobs in India as GCC expansion picks up. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: HR Katha",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5139504066341913703",
       "category": "Economy & Industry Hiring",
       "title": "India Inc admitted it needed to do more after PM's wake-up call: Piyush Goyal",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-940545988501573107",
+      "id": "art-eco-667600399807265873",
       "category": "Economy & Industry Hiring",
       "title": "From waste to wealth: How ITC is creating green jobs and building India's recycling ecosystem",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7406580520876678247",
+      "id": "art-gov-2599741582722072469",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7393498675683543041",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Lecturer Cadre Exam Date 2026 Out, Check Official Exam Notice",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Punjab Lecturer Cadre Exam Date 2026 Out, Check Official Exam Notice. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1521377638675746368",
+      "id": "art-gov-4672723181064773451",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -517,39 +505,51 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2209840673816583544",
+      "id": "art-gov-6962807664496818797",
       "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
+      "title": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 11 hours ago"
+        "Source: Jagran Josh",
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-750426605613976174",
+      "id": "art-gov-6084804370437797084",
       "category": "Governance & Schemes Desk",
-      "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
-      "sources": "Hindustan Times",
-      "body": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hindustan Times",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-2958195483050886958",
+      "id": "art-gov-2448170836434553686",
       "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-427560791301028517",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 7 hours ago"
       ]
     }
   ]
