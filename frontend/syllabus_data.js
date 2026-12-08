@@ -1,6 +1,6 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "08 December 2026, 05:11 IST",
-  "total": 11,
+  "updated_at": "08 December 2026, 05:21 IST",
+  "total": 10,
   "syllabus": [
     {
       "title": "CTET Exam City Details 2026",
@@ -72,19 +72,6 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/bpsc-school-teacher-tre-4-0-2026/",
       "slug": "bpsc-school-teacher-tre-4-0",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "Bihar STET Admit Card 2026",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/bihar-stet-2026/",
-      "slug": "bihar-stet",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",

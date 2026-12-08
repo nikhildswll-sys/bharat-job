@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 8
+        "count": 10
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -773,6 +773,40 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Bachelors Degree, ITI, BPEd, M.Sc, MCA",
         "notification_url": "https://www.manit.ac.in/sites/default/files/documents/Advertisment_for_the_post_of_various_Group_B_and_Group_C_nonteaching_positions.pdf",
         "apply_url": "https://www.manit.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-mcgmc-08-12-2608-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "MCGMC",
+        "post_name": "MCGMC Vacancy 2026 - 45 Senior Resident PostsMCGMC Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 45 Posts",
+        "qualification": "45 Posts",
+        "last_date": "Post Graduate, M.Phil/Ph.D, PG Diploma",
+        "notification_url": "https://www.gmcmewat.ac.in/",
+        "apply_url": "https://www.gmcmewat.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-shkm-medical-college-08-12-2608-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "SHKM Medical College",
+        "post_name": "SHKM Medical College Vacancy 2026 - 44 Junior Resident PostsSHKM Medical College Junior Resident Vacancy 2026",
+        "vacancies": "Junior Resident – 44 Posts",
+        "qualification": "44 Posts",
+        "last_date": "MBBS",
+        "notification_url": "https://www.gmcmewat.ac.in/",
+        "apply_url": "https://www.gmcmewat.ac.in/",
         "status": "Application Open"
     },
     {

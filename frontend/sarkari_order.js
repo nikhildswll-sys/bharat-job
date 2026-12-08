@@ -51,6 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssb-hc-ministerial-jul21"
   ],
   "results": [
+    "bihar-stet-2026",
     "rpsc-ras-2026",
     "kvs-nvs-teaching-non-teaching-2026",
     "union-bank-so-2026",
@@ -74,10 +75,10 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-clerk-backlog-2026",
     "rajasthan-set-2026",
     "up-co-operative-bank-various-post-2026",
-    "bpsc-dso-ad-mains-admit-card-2026",
-    "nicl-assistant-2026"
+    "bpsc-dso-ad-mains-admit-card-2026"
   ],
   "answer_keys": [
+    "bihar-stet",
     "bsf-constable-tradesman",
     "rpsc-ras",
     "upessc-prt-assistant-teacher",
@@ -91,8 +92,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-cane-supervisor",
     "upsssc-moharir",
     "skau-non-teaching",
-    "concor-mt-assistant-officer",
-    "mp-high-court-assistant-grade-iii"
+    "concor-mt-assistant-officer"
   ],
   "syllabus": [
     "ctet-september",
@@ -101,7 +101,6 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant",
     "rrb-je",
     "bpsc-school-teacher-tre-4-0",
-    "bihar-stet",
     "aai-junior-executive-manager",
     "nielit-ccc-exam",
     "2026-bank-of-baroda-lbo-aug26",
