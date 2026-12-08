@@ -79,23 +79,6 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
-        "id": "delhi-ssc-08-12-2608-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "SSC",
-        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
-        "vacancies": "Stenographers Grade C – 320 Posts",
-        "qualification": "320 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
-        "apply_url": "https://ssc.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-esic-08-12-2608-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -110,6 +93,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS",
         "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf",
         "apply_url": "https://www.esic.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-ssc-08-12-2608-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "SSC",
+        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
+        "vacancies": "Stenographers Grade C – 320 Posts",
+        "qualification": "320 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+        "apply_url": "https://ssc.gov.in/",
         "status": "Application Open"
     },
     {
