@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3289708341223917118",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SHA Kerala Recruitment 2026: 3 Manager & Other Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SHA Kerala Recruitment 2026: 3 Manager & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-126782726022784064",
+      "id": "art-top-456283039363917037",
       "category": "Jobs & Recruitment Desk",
       "title": "ASI Legal Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4087424539195450022",
+      "id": "art-top-288199117586192336",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Swiss Embassy Driver and Messenger Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Swiss Embassy Driver and Messenger Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2773297511719146090",
       "category": "Jobs & Recruitment Desk",
       "title": "District Magistrate Office Gir Somnath Recruitment 2026",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "District Magistrate Office Gir Somnath Recruitment 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2006032176996766215",
+      "id": "art-top-5992437956954010809",
       "category": "Jobs & Recruitment Desk",
       "title": "KAV Recruitment 2026 – Apply Online for 2 Assistant Professor, Lecturer Posts",
       "tag": "CONFIRMED",
@@ -298,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4310979637661600859",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Swiss Embassy Driver and Messenger Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Swiss Embassy Driver and Messenger Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4826178876068991054",
+      "id": "art-top-6184940146356609376",
       "category": "Jobs & Recruitment Desk",
       "title": "ITAT Recruitment 2026: 21 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,12 +311,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6692471171266353365",
+      "id": "art-top-428218135621530172",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIMS Project Technical Support III Recruitment 2026 – Apply Offline",
+      "title": "District Child Protection Unit Madurai Case Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NIMS Project Technical Support III Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "District Child Protection Unit Madurai Case Worker Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7273659427454177934",
+      "id": "art-top-825611931355418701",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIMS Project Technical Support III Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIMS Project Technical Support III Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2380566125429189961",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8678961632931750045",
+      "id": "art-edt-2260322738382276537",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2681876909836650468",
+      "id": "art-edt-1406897526383019782",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5572736051767299197",
+      "id": "art-edt-4978307706234940634",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET December 2026 admit card out today on official website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-6221515907054959522",
+      "id": "art-edt-2884533774169176076",
       "category": "Admit Cards & Exam Desk",
       "title": "RMS CET Admit Card 2026 (OUT): Direct Link to Download Class 6 & 9 Hall Ticket PDF Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8947448923771275722",
+      "id": "art-edt-6294275726373973712",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Released at ugcnet.nta.nic.in, check download link and exam dates",
       "tag": "REPORTED",
@@ -409,7 +409,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-699436510294943774",
+      "id": "art-eco-127827431058670761",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Hiring Intent To Rise 11.5% In FY28; Skill Gaps Remain Key Challenge: Report",
+      "tag": "REPORTED",
+      "sources": "ETV Bharat",
+      "body": "India's Hiring Intent To Rise 11.5% In FY28; Skill Gaps Remain Key Challenge: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETV Bharat",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1911176738821169016",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s hiring intent to grow 11.5% in FY28, logistics and infrastructure to lead job creation: Report",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India’s hiring intent to grow 11.5% in FY28, logistics and infrastructure to lead job creation: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2185488896512089748",
       "category": "Economy & Industry Hiring",
       "title": "77% of Indian employers expanded workforce in 2026; 71% plan further hiring in Q1 2027: Report",
       "tag": "REPORTED",
@@ -421,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8617576517327160705",
+      "id": "art-eco-5514791588841601275",
       "category": "Economy & Industry Hiring",
       "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
       "tag": "REPORTED",
@@ -433,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8356202490559835135",
+      "id": "art-eco-7281390156288289160",
       "category": "Economy & Industry Hiring",
       "title": "India Inc admitted it needed to do more after PM's wake-up call: Piyush Goyal",
       "tag": "REPORTED",
@@ -445,43 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9034021729309121906",
+      "id": "art-eco-2282818687308266401",
       "category": "Economy & Industry Hiring",
-      "title": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge",
+      "title": "From waste to wealth: How ITC is creating green jobs and building India's recycling ecosystem",
       "tag": "REPORTED",
-      "sources": "Rediff MoneyWiz",
-      "body": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Today",
+      "body": "From waste to wealth: How ITC is creating green jobs and building India's recycling ecosystem. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Rediff MoneyWiz",
-        "Timeline: 7 hours ago"
+        "Source: Business Today",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-5206169340163354016",
-      "category": "Economy & Industry Hiring",
-      "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "Microsoft sets December 9 US deadline for voluntary exit programme. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4077504087073137736",
-      "category": "Economy & Industry Hiring",
-      "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
-      "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: DD News",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2614153529344622152",
+      "id": "art-gov-8774308174298222378",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-892570267476638932",
+      "id": "art-gov-6906083265090310277",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2278291433765560032",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -505,43 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3673253287691191161",
+      "id": "art-gov-3262079092551599780",
       "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी",
+      "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Hindustan Times",
+      "body": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 3 hours ago"
+        "Source: Hindustan Times",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8360917015304167732",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4478813971720193397",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5959824424329462434",
+      "id": "art-gov-4947187283118233780",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -549,7 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 7 hours ago"
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-892408192593162469",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE Class 9, 11 Registration 2026-27 to Start Shortly: Check These Details Before Your School Uploads Them",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "CBSE Class 9, 11 Registration 2026-27 to Start Shortly: Check These Details Before Your School Uploads Them. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 4 hours ago"
       ]
     }
   ]
