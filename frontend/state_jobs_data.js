@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-bprd-08-12-2608-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "BPRD",
+        "post_name": "BPRD Vacancy 2026 - 98 Stenographer, Staff Nurse and More PostsBPRD Vacancy 2026",
+        "vacancies": "Stenographer, Staff Nurse and More – 98 Posts",
+        "qualification": "98 Posts",
+        "last_date": "Other",
+        "notification_url": "https://home.wb.gov.in/public/uploads/notices/2026/notice_88_20261001.pdf",
+        "apply_url": "https://bprd.mha.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-lnh-07-12-2607-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, Post Graduate",
         "notification_url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19311&cntnt01returnid=219https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19383&cntnt01returnid=219",
         "apply_url": "https://www.du.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dshm-02-12-2602-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/12/2602/12/2026",
-        "title": "DSHM",
-        "post_name": "DSHM Vacancy 2026 - 800 Medical Officer, MPHW and More PostsDSHM Vacancy 2026",
-        "vacancies": "Medical Officer, MPHW and More – 800 Posts",
-        "qualification": "800 Posts",
-        "last_date": "12TH, ANM, B.Pharma, Diploma, D.Pharm, MBBS",
-        "notification_url": "https://dshm.delhi.gov.in/mis/PDF/052026_PMABHIM.pdf",
-        "apply_url": "https://www.dshm.delhi.gov.in",
         "status": "Application Open"
     },
     {
