@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "09 Dec 2026 | 02:41 AM IST",
+    "timestamp": "09 Dec 2026 | 02:51 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,17 +61,17 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 100.55,
-            "change": "-0.25",
-            "percent": "-0.25%",
+            "rate": 100.54,
+            "change": "-0.26",
+            "percent": "-0.26%",
             "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 120.4,
-            "change": "-0.08",
+            "rate": 120.39,
+            "change": "-0.09",
             "percent": "-0.07%",
             "is_up": false
         },
@@ -89,8 +89,8 @@ window.ROZGAR_MARKET = {
             "code": "CAD",
             "symbol": "C$",
             "rate": 64.91,
-            "change": "-0.15",
-            "percent": "-0.23%",
+            "change": "-0.16",
+            "percent": "-0.24%",
             "is_up": false
         },
         {
@@ -108,7 +108,7 @@ window.ROZGAR_MARKET = {
             "symbol": "S$",
             "rate": 71.55,
             "change": "-0.19",
-            "percent": "-0.26%",
+            "percent": "-0.27%",
             "is_up": false
         },
         {
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹128,580",
-            "raw_price": 128580.0,
-            "percent": "-0.04%",
+            "price": "₹128,600",
+            "raw_price": 128600.0,
+            "percent": "-0.03%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹117,780",
-            "raw_price": 117780.0,
-            "percent": "-0.04%",
+            "price": "₹117,800",
+            "raw_price": 117800.0,
+            "percent": "-0.03%",
             "is_up": false
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+0.36%",
+            "percent": "+0.30%",
             "is_up": true
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$90.68 (₹8,390)",
-            "raw_price": 90.68,
-            "percent": "+0.88%",
+            "price": "$90.72 (₹8,394)",
+            "raw_price": 90.72,
+            "percent": "+0.92%",
             "is_up": true
         }
     ],
