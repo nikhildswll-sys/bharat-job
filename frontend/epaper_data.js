@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
+    "title": "Anna University Project Associate I Recruitment 2026",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 08 December 2026",
-    "content": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "Anna University Project Associate I Recruitment 2026. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3430791159089517322",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Anna University Project Associate I Recruitment 2026",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Anna University Project Associate I Recruitment 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8327603726007849926",
+      "id": "art-top-5361093443540141564",
       "category": "Jobs & Recruitment Desk",
       "title": "ANIIMS Recruitment 2026: 47 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ANIIMS Recruitment 2026: 47 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2792471114244551469",
+      "id": "art-top-6044962219707790791",
       "category": "Jobs & Recruitment Desk",
       "title": "Anna University Project Scientist Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Anna University Project Scientist Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9027736545754748665",
+      "id": "art-top-5148251907218206337",
       "category": "Jobs & Recruitment Desk",
       "title": "CSD Deputy General Manager Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7536397631268748916",
+      "id": "art-top-461913279545915020",
       "category": "Jobs & Recruitment Desk",
       "title": "INST Project Research Scientist I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5198925404908103361",
+      "id": "art-top-2201960851730737084",
       "category": "Jobs & Recruitment Desk",
       "title": "MGCUB Recruitment 2026 – Walkin for 5 Assistant Professor, Part-Time Faculty Posts",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6930965569464782535",
+      "id": "art-top-3886857435189077297",
       "category": "Jobs & Recruitment Desk",
       "title": "ZSI Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4044614116577122976",
+      "id": "art-top-2745705518172874618",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Gandhigram Rural Institute Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Gandhigram Rural Institute Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-9094144002543999629",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7469667457084576812",
+      "id": "art-edt-5701004704542446222",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -361,19 +361,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5562240713646238883",
+      "id": "art-edt-6731399491449573394",
       "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2",
+      "title": "Bihar SAV Class 6 Mains Admit Card 2026 Out, Download Exam Hall Ticket PDF at biharsimultala.com",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "Bihar SAV Class 6 Mains Admit Card 2026 Out, Download Exam Hall Ticket PDF at biharsimultala.com. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: 2 hours ago"
+        "Source: Jagran Josh",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-154468129248614961",
+      "id": "art-edt-1745702510071582580",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 Admit Card Released at ugcnet.nta.nic.in, check download link and exam dates",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "UGC NET December 2026 Admit Card Released at ugcnet.nta.nic.in, check download link and exam dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 38 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-3801248435080525178",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA releases UGC NET December 2026 admit cards, exams from December 14",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-998764325540331018",
+      "id": "art-edt-3369701670151281595",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here",
       "tag": "REPORTED",
@@ -393,23 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-7308488005981285909",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET December 2026 Admit Card Expected on Dec 10 @ctet.nic.in; Exam on December 12, 13",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET December 2026 Admit Card Expected on Dec 10 @ctet.nic.in; Exam on December 12, 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-5174374137669663074",
+      "id": "art-eco-3637076971799441065",
       "category": "Economy & Industry Hiring",
       "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "US financial firms to add 2,700 jobs in India as GCC expansion picks up. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: HR Katha",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-392887879608313312",
+      "id": "art-eco-2865442812027927472",
       "category": "Economy & Industry Hiring",
       "title": "India leads global hiring outlook for Jan-March 2027; 71% of employers planning to increase their workforc",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3589847406524092972",
+      "id": "art-eco-5278733766510421350",
       "category": "Economy & Industry Hiring",
       "title": "AI could wipe out 20 per cent of India's software jobs by 2030, warns former Wipro CEO TK Kurien",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI could wipe out 20 per cent of India's software jobs by 2030, warns former Wipro CEO TK Kurien. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 16 minutes ago"
+        "Timeline: 26 minutes ago"
       ]
     },
     {
-      "id": "art-eco-22423879049803471",
+      "id": "art-eco-3648533503219062925",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4609210535394085681",
+      "id": "art-eco-5480074212042484828",
       "category": "Economy & Industry Hiring",
       "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2047530365526862177",
+      "id": "art-eco-3839801385013776934",
       "category": "Economy & Industry Hiring",
       "title": "India must turn school enrolment into learning and productive employment",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6481247071149790248",
+      "id": "art-gov-4249503457529023585",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8530574673980009354",
+      "id": "art-gov-1087427742310883386",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8920083391089990013",
+      "id": "art-gov-7036333685654055523",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5900906384963613371",
+      "id": "art-gov-3430228277461266338",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3288607107346525365",
+      "id": "art-gov-227716991398388422",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: 21 hours ago"
+        "Update: 22 hours ago"
       ]
     },
     {
-      "id": "art-gov-4174429525950057743",
+      "id": "art-gov-3071468716996662963",
       "category": "Governance & Schemes Desk",
       "title": "UP Police SI Recruitment 2026: Apply Online Begins for 1668 Vacancies, Check Eligibility & Direct Link Here",
       "tag": "CONFIRMED",

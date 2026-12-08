@@ -822,8 +822,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Trade Apprentice, Technician Apprentice – 324 Posts",
         "qualification": "324 Posts",
         "last_date": "12TH, B.A, B.Com, B.Sc, Diploma, ITI",
-        "notification_url": "https://hssc.gov.in",
-        "apply_url": "https://hssc.gov.in",
+        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
