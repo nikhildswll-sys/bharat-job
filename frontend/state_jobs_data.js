@@ -923,7 +923,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "BOB Vacancy 2026 - 138 Deputy Manager, Assistant Vice President and More PostsBOB Vacancy 2026",
         "vacancies": "Deputy Manager, Assistant Vice President and More – 138 Posts",
         "qualification": "138 Posts",
-        "last_date": "B.Tech/B.E, M.E/M.Tech, M.Sc, M.Com, MCA, PGDCA",
+        "last_date": "B.Tech/B.E, MCA, M.Com, M.E/M.Tech, M.Sc, PGDCA",
         "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
         "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
         "status": "Application Open"
