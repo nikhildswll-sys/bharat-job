@@ -1320,6 +1320,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-uksssc-08-12-2608-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "UKSSSC",
+        "post_name": "UKSSSC Vacancy 2026 - 1694 Constable, Fireman and More PostsUKSSSC Vacancy 2026",
+        "vacancies": "Constable, Fireman and More – 1694 Posts",
+        "qualification": "1694 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
+        "apply_url": "https://www.sssc.uk.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-drdo-irde-05-12-2605-12-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, M.E/M.Tech",
         "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtIRDE30112026.pdf",
         "apply_url": "https://www.drdo.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-uksssc-04-12-2604-12-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "04/12/2604/12/2026",
-        "title": "UKSSSC",
-        "post_name": "UKSSSC Vacancy 2026 - 1694 Constable, Fireman and More PostsUKSSSC Vacancy 2026",
-        "vacancies": "Constable, Fireman and More – 1694 Posts",
-        "qualification": "1694 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
-        "apply_url": "https://www.sssc.uk.gov.in",
         "status": "Application Open"
     },
     {
