@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-sco-rajbhasha-adhikari-2026"
   ],
   "admit_cards": [
+    "rrb-concerns-form",
     "nta-ugc-net-december2026",
     "bhel-artisan-various-trade-post-2026",
     "allahabad-high-court-ro-aro-ca-2026",
@@ -48,8 +49,7 @@ window.SARKARI_SLUG_ORDER = {
     "hssc-group-d-05-2026",
     "nta-swayam-2026-2",
     "bihar-bssc-stenographer-recruitment-2025-chk",
-    "bihar-bssc-field-assistant-pre-result-2026",
-    "hppsc-hpas-aug26"
+    "bihar-bssc-field-assistant-pre-result-2026"
   ],
   "results": [
     "bihar-stet-2026",
