@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6848646709155569306",
+      "id": "art-top-1777966571817227742",
       "category": "Jobs & Recruitment Desk",
       "title": "MEA Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-796384575301301865",
+      "id": "art-top-2956053664731085677",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MCGMC Senior Resident Recruitment 2026 – Apply Offline for 45 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MCGMC Senior Resident Recruitment 2026 – Apply Offline for 45 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 53 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5165113583975396271",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ICMR Scientist Recruitment 2027 – Apply Online for 3 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ICMR Scientist Recruitment 2027 – Apply Online for 3 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 39 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5887211190613105496",
       "category": "Jobs & Recruitment Desk",
       "title": "PAU Young Professional II Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,72 +298,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2374401555550281047",
+      "id": "art-top-6555282712812934508",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Ropar Project Research Scientist I (Non Medical) Recruitment 2026: Apply Online",
+      "title": "GSL Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIT Ropar Project Research Scientist I (Non Medical) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "GSL Director Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 35 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1344734802646016786",
+      "id": "art-top-2622663857820124395",
       "category": "Jobs & Recruitment Desk",
-      "title": "ICMR Scientist Recruitment 2027 – Apply Online for 3 Posts",
+      "title": "ICMR-NIRWoH Recruitment 2026: 4 Posts, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "ICMR Scientist Recruitment 2027 – Apply Online for 3 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "ICMR-NIRWoH Recruitment 2026: 4 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5266850974678033021",
+      "id": "art-top-3179891757948887043",
       "category": "Jobs & Recruitment Desk",
-      "title": "ESIC Recruitment 2026: Walk-in for 11 Specialist & Senior Resident Posts",
+      "title": "KGBV Amroha Recruitment 2026: 31 Peon & Other Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "ESIC Recruitment 2026: Walk-in for 11 Specialist & Senior Resident Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "KGBV Amroha Recruitment 2026: 31 Peon & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 35 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7881025073878296037",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ICMR-NIRWoH Recruitment 2026: 4 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICMR-NIRWoH Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7324958803188406889",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ZSI Recruitment 2026: 4 Programme Assistant & Other Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ZSI Recruitment 2026: 4 Programme Assistant & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-4384512085869394775",
+      "id": "art-edt-4583891367003480617",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Admit Card 2026 expected shortly; check exam dates, shift timings and marking scheme",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4898420893429460792",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UGC NET December 2026 Admit Card Soon, Exam From Next Week. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8607592255674340764",
+      "id": "art-edt-4665378703025536505",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
@@ -373,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-705156225526400060",
+      "id": "art-edt-5822461654402873543",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card released, check details here",
       "tag": "REPORTED",
@@ -381,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET SS 2026 admit card released, check details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 20 hours ago"
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-edt-1840454954227423348",
+      "id": "art-edt-8447279502785708498",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Admit Card 2026 Release Date: Delayed? Check Latest NTA Update, Exam Begins on Dec 14",
       "tag": "REPORTED",
@@ -393,35 +381,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET Admit Card 2026 Release Date: Delayed? Check Latest NTA Update, Exam Begins on Dec 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 56 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-6344650181238897528",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NTA likely to issue UGC NET December 2026 admit cards delayed? check past year patterns",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "NTA likely to issue UGC NET December 2026 admit cards delayed? check past year patterns. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Indian Express",
         "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-2235553488473870742",
-      "category": "Economy & Industry Hiring",
-      "title": "India leads global hiring outlook for Jan-March 2027; 71% of employers planning to increase their workforc",
+      "id": "art-edt-4599086475265337963",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Exam City 2026 Out @ctet.nic.in, Check Exam City Details and Admit Card Soon",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India leads global hiring outlook for Jan-March 2027; 71% of employers planning to increase their workforc. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Adda247",
+      "body": "CTET Exam City 2026 Out @ctet.nic.in, Check Exam City Details and Admit Card Soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 3 hours ago"
+        "Source: Adda247",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-2010180805415063574",
+      "id": "art-edt-5668546424988060855",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "UGC NET December 2026 Admit Card Soon, Exam From Next Week. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5407538455552783592",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
       "tag": "REPORTED",
@@ -433,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4238398879843389980",
+      "id": "art-eco-1523184882528937095",
       "category": "Economy & Industry Hiring",
       "title": "India must turn school enrolment into learning and productive employment",
       "tag": "REPORTED",
@@ -441,23 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India must turn school enrolment into learning and productive employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-4065034987630183914",
-      "category": "Economy & Industry Hiring",
-      "title": "IIT Madras Launches SWAYAM Plus Internship Portal; Targets 1 Lakh Opportunities Across India",
-      "tag": "REPORTED",
-      "sources": "News18",
-      "body": "IIT Madras Launches SWAYAM Plus Internship Portal; Targets 1 Lakh Opportunities Across India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: News18",
-        "Timeline: 27 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-4689694204379640208",
+      "id": "art-eco-4520309781845349696",
       "category": "Economy & Industry Hiring",
       "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
       "tag": "REPORTED",
@@ -465,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ET Entrepreneur",
-        "Timeline: 12 hours ago"
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-3430932156004756943",
+      "id": "art-eco-3731423063323347444",
       "category": "Economy & Industry Hiring",
       "title": "Silicon Valley wants a different India workforce, and IT jobs are changing",
       "tag": "REPORTED",
@@ -481,7 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2800154101814600169",
+      "id": "art-eco-6971406788982322838",
+      "category": "Economy & Industry Hiring",
+      "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
+      "tag": "REPORTED",
+      "sources": "DD India",
+      "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD India",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5468958634856722624",
+      "category": "Economy & Industry Hiring",
+      "title": "Which Jobs Could Disappear Thanks To AI?",
+      "tag": "REPORTED",
+      "sources": "Rediff.com",
+      "body": "Which Jobs Could Disappear Thanks To AI?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Rediff.com",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1595026797722268244",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8925027711507258170",
+      "id": "art-gov-6653125034942296102",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-230039833898408777",
+      "id": "art-gov-1434590770984233142",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6570767323043918899",
+      "id": "art-gov-4542353646712272028",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3942843062902028070",
+      "id": "art-gov-969232963740553451",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3287609698983324783",
+      "id": "art-gov-1489667533264178833",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",

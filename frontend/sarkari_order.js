@@ -78,6 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-dso-ad-mains-admit-card-2026"
   ],
   "answer_keys": [
+    "rrb-paramedical-staff-05",
     "bihar-stet",
     "bsf-constable-tradesman",
     "rpsc-ras",
@@ -91,8 +92,7 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-upper-pcs",
     "upsssc-cane-supervisor",
     "upsssc-moharir",
-    "skau-non-teaching",
-    "concor-mt-assistant-officer"
+    "skau-non-teaching"
   ],
   "syllabus": [
     "ctet-september",
