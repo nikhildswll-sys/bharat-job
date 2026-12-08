@@ -26,6 +26,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-draughtsman-other-post-2026"
   ],
   "admit_cards": [
+    "bhel-artisan-various-trade-post-2026",
     "allahabad-high-court-ro-aro-ca-2026",
     "cisf-paramadical-june-2026",
     "ssb-constable-tradesman-mar26",
@@ -36,7 +37,6 @@ window.SARKARI_SLUG_ORDER = {
     "rpsc-physical-edu-teacher-08-2022",
     "ibps-po-x-2020",
     "2026-mp-police-constable-sep26",
-    "bhel-artisan-various-trade-post-2026",
     "upsssc-excise-constable-2026",
     "uksssc-group-c-scaler-2026",
     "supreme-court-spa-2026",
