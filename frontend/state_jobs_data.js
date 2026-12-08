@@ -1332,7 +1332,7 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Constable, Fireman and More – 1694 Posts",
         "qualification": "1694 Posts",
         "last_date": "12TH",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
         "apply_url": "https://www.sssc.uk.gov.in",
         "status": "Application Open"
     },
