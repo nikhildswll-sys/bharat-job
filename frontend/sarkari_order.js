@@ -52,6 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bssc-field-assistant-pre-result-2026"
   ],
   "results": [
+    "ibps-so-xvi-2026",
     "bihar-stet-2026",
     "skau-non-teaching-2026",
     "rpsc-ras-2026",
@@ -75,8 +76,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-bank-clerk-mains-2025",
     "sbi-clerk-backlog-2026",
     "rajasthan-set-2026",
-    "up-co-operative-bank-various-post-2026",
-    "bpsc-dso-ad-mains-admit-card-2026"
+    "up-co-operative-bank-various-post-2026"
   ],
   "answer_keys": [
     "bihar-stet",

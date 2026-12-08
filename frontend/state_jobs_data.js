@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-magistrate-office-ballia-08-12-2608-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "District Magistrate Office, Ballia",
+        "post_name": "District Magistrate Office, Ballia Vacancy 2026 - 44 Panchayat Sahayak / Accountant cum Data Entry Operator PostsDistrict Magistrate Office, Ballia Panchayat Sahayak / Accountant cum Data Entry Operator Vacancy 2026",
+        "vacancies": "Panchayat Sahayak / Accountant cum Data Entry Operator – 44 Posts",
+        "qualification": "44 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/12/17967290644016.pdf",
+        "apply_url": "https://ballia.nic.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-kgbv-amroha-08-12-2608-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, M.E/M.Tech, B.Sc, M.Sc, B.A, MCA, B.Ed, 12TH, Diploma, PG Diploma, Intermediate",
         "notification_url": "https://cdn.s3waas.gov.in/s3eecca5b6365d9607ee5a9d336962c534/uploads/2026/11/17956794087609.pdf",
         "apply_url": "https://maharajganj.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-dpo-mirzapur-26-11-2626-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "26/11/2626/11/2026",
-        "title": "DPO Mirzapur",
-        "post_name": "DPO Mirzapur Vacancy 2026 - 167 Anganwadi Sahayika PostsDPO Mirzapur Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 167 Posts",
-        "qualification": "167 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795602456.pdf",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795602456.pdf",
         "status": "Application Open"
     },
     {
