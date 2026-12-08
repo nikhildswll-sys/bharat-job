@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Central Bank of India Recruitment 2026 – Apply Offline for 5 Office Assistant, Attendant and More Posts",
+    "title": "LNH Recruitment 2026: Walk-in for 47 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 08 December 2026",
-    "content": "Central Bank of India Recruitment 2026 – Apply Offline for 5 Office Assistant, Attendant and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "LNH Recruitment 2026: Walk-in for 47 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,25 +246,12 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3881587978545594486",
+      "id": "art-top-7026493832793840227",
       "category": "Jobs & Recruitment Desk",
-      "title": "ESIC Recruitment 2026: 2 Posts, Walk-in",
+      "title": "Central Bank of India Recruitment 2026 – Apply Offline for 5 Office Assistant, Attendant and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "ESIC Recruitment 2026: 2 Posts, Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5565012876340445707",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Dharwad Recruitment 2026 - Apply Online for Technical Officer (Cancelled), Junior Technical Superintendent Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Dharwad Recruitment 2026 - Apply Online for Technical Officer (Cancelled), Junior Technical Superintendent Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Central Bank of India Recruitment 2026 – Apply Offline for 5 Office Assistant, Attendant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 3 hours ago",
@@ -272,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7310723296367712413",
+      "id": "art-top-6405162408061463514",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ESIC Recruitment 2026: 2 Posts, Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ESIC Recruitment 2026: 2 Posts, Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1381119075092160420",
       "category": "Jobs & Recruitment Desk",
       "title": "Kannur University Telephone Technician Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kannur University Telephone Technician Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2078845577186169692",
+      "id": "art-top-100586215572013204",
       "category": "Jobs & Recruitment Desk",
       "title": "Anna University Project Associate I Recruitment 2026",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4433652799658666832",
+      "id": "art-top-4685995746424679480",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala High Court Office Attendant Recruitment 2026 - Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1924271111150686491",
+      "id": "art-top-4375213001705873241",
       "category": "Jobs & Recruitment Desk",
       "title": "MMU Recruitment 2026: Walk-in for 31 Vacancies",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6246967283243471974",
+      "id": "art-top-4087022266769753882",
       "category": "Jobs & Recruitment Desk",
       "title": "Anna University Project Scientist Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-523967139042467037",
+      "id": "art-edt-14637745672628374",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6049005089337272920",
+      "id": "art-edt-7266213248346196614",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3692723727276991888",
+      "id": "art-edt-6667054912879329248",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SAV Class 6 Mains Admit Card 2026 Out, Download Exam Hall Ticket PDF at biharsimultala.com",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2779409566058326953",
+      "id": "art-edt-8835215831677616216",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Released at ugcnet.nta.nic.in, check download link and exam dates",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7112250455708227048",
+      "id": "art-edt-8572580153898214378",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA releases UGC NET December 2026 admit cards, exams from December 14",
       "tag": "REPORTED",
@@ -397,19 +397,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4024549491221631929",
+      "id": "art-edt-1852188735981990412",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET December 2026 Admit Card Expected on Dec 10 @ctet.nic.in; Exam on December 12, 13",
+      "title": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET December 2026 Admit Card Expected on Dec 10 @ctet.nic.in; Exam on December 12, 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 3 hours ago"
+        "Source: NDTV",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-2796225478420425010",
+      "id": "art-eco-1531272483851686551",
+      "category": "Economy & Industry Hiring",
+      "title": "India leads global hiring outlook for Jan-March 2027; 71% of employers planning to increase their workforc",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India leads global hiring outlook for Jan-March 2027; 71% of employers planning to increase their workforc. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4604193763946472141",
       "category": "Economy & Industry Hiring",
       "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
       "tag": "REPORTED",
@@ -417,11 +429,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "US financial firms to add 2,700 jobs in India as GCC expansion picks up. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: HR Katha",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-6252539555326660329",
+      "id": "art-eco-1004404688828993337",
+      "category": "Economy & Industry Hiring",
+      "title": "Why India Inc will suffer too if it doesn't pass on the tax concessions to employees",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "Why India Inc will suffer too if it doesn't pass on the tax concessions to employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7020632346026859006",
       "category": "Economy & Industry Hiring",
       "title": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge",
       "tag": "REPORTED",
@@ -433,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1768708157172714771",
-      "category": "Economy & Industry Hiring",
-      "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
-      "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "Microsoft sets December 9 US deadline for voluntary exit programme. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TechGig",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4931089931092441409",
+      "id": "art-eco-1483588111954822693",
       "category": "Economy & Industry Hiring",
       "title": "AI could wipe out 20 per cent of India's software jobs by 2030, warns former Wipro CEO TK Kurien",
       "tag": "REPORTED",
@@ -457,79 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6313113814200612693",
+      "id": "art-eco-5892345100224717853",
       "category": "Economy & Industry Hiring",
-      "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
+      "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
       "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "TechGig",
+      "body": "Microsoft sets December 9 US deadline for voluntary exit programme. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD News",
-        "Timeline: 16 hours ago"
+        "Source: TechGig",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-3244073603205388234",
-      "category": "Economy & Industry Hiring",
-      "title": "Rethinking The Meaning Of ‘Industry’: The Supreme Court’s Nine-Judge Bench And The Future Of Employment Relations In India",
-      "tag": "REPORTED",
-      "sources": "Legal 500",
-      "body": "Rethinking The Meaning Of ‘Industry’: The Supreme Court’s Nine-Judge Bench And The Future Of Employment Relations In India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Legal 500",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-257300546327046462",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2727195077825736763",
-      "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
-      "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2524750677389005716",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-166017446052545833",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2250399582323892692",
+      "id": "art-gov-1525388208601087860",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
       "tag": "CONFIRMED",
@@ -541,7 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8693222105281735609",
+      "id": "art-gov-9165463551254459203",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-14152588634119974",
+      "category": "Governance & Schemes Desk",
+      "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
+      "tag": "CONFIRMED",
+      "sources": "Hindustan Times",
+      "body": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1894430227919318327",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat TET-I 2027: Apply Dec 15-25, Exam on Feb 14",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: AglaSem News",
         "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-3337109254489776074",
+      "category": "Governance & Schemes Desk",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-856267660106213595",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police SI Recruitment 2026: Apply Online Begins for 1668 Vacancies, Check Eligibility & Direct Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP Police SI Recruitment 2026: Apply Online Begins for 1668 Vacancies, Check Eligibility & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     }
   ]

@@ -30,6 +30,7 @@ window.SARKARI_SLUG_ORDER = {
     "nta-ugc-net-december2026",
     "bhel-artisan-various-trade-post-2026",
     "allahabad-high-court-ro-aro-ca-2026",
+    "sav-bihar-class-6-2026",
     "cisf-paramadical-june-2026",
     "ssb-constable-tradesman-mar26",
     "ssc-chsl-sep-2026",
@@ -48,8 +49,7 @@ window.SARKARI_SLUG_ORDER = {
     "nta-swayam-2026-2",
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "bihar-bssc-field-assistant-pre-result-2026",
-    "hppsc-hpas-aug26",
-    "upsssc-calendar-apr22"
+    "hppsc-hpas-aug26"
   ],
   "results": [
     "bihar-stet-2026",
@@ -67,7 +67,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-engineering-services-final-result-2025",
     "cci-various-post-2026",
     "upsssc-health-worker-2026",
-    "sav-bihar-class-6-2026",
     "upcisb-cooperative-bank-2026",
     "up-special-tet-2026",
     "indian-army-agniveer-cee-2026",
@@ -76,7 +75,8 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-bank-clerk-mains-2025",
     "sbi-clerk-backlog-2026",
     "rajasthan-set-2026",
-    "up-co-operative-bank-various-post-2026"
+    "up-co-operative-bank-various-post-2026",
+    "bpsc-dso-ad-mains-admit-card-2026"
   ],
   "answer_keys": [
     "bihar-stet",
