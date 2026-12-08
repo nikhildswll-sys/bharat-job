@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1770604979896724599",
+      "id": "art-top-6810549823876714588",
       "category": "Jobs & Recruitment Desk",
       "title": "Kannur University Telephone Technician Recruitment 2026 - Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2251786455694390101",
+      "id": "art-top-8097313366963035431",
       "category": "Jobs & Recruitment Desk",
       "title": "CBLU Librarian Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBLU Librarian Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4429717233361190956",
+      "id": "art-top-1255004927492591953",
       "category": "Jobs & Recruitment Desk",
       "title": "District Magistrate Office Gir Somnath Recruitment 2026",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "District Magistrate Office Gir Somnath Recruitment 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3014965468876385682",
+      "id": "art-top-4891994475500466666",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Project Research Scientist I (Stem Cell Facility) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6844492149085027174",
+      "id": "art-top-9044688638057555273",
       "category": "Jobs & Recruitment Desk",
       "title": "KAV Recruitment 2026 – Apply Online for 2 Assistant Professor, Lecturer Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7329837906015566447",
+      "id": "art-top-4922463107600729445",
       "category": "Jobs & Recruitment Desk",
       "title": "IISWBM Library Trainee Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IISWBM Library Trainee Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3742080932568229370",
+      "id": "art-top-6510354210602030559",
       "category": "Jobs & Recruitment Desk",
       "title": "ITAT Recruitment 2026: 21 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ITAT Recruitment 2026: 21 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1440368805941161606",
+      "id": "art-edt-6640637062199512816",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8636635897094357166",
+      "id": "art-edt-6301728016898316750",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2856306659143026489",
+      "id": "art-edt-1052260399325101689",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7135962546769937452",
+      "id": "art-edt-9063397465340399252",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6411018823991327847",
+      "id": "art-edt-6730416959311635821",
       "category": "Admit Cards & Exam Desk",
       "title": "RMS CET Admit Card 2026 (OUT): Direct Link to Download Class 6 & 9 Hall Ticket PDF Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2415965021840422658",
+      "id": "art-edt-4982225090222200515",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Released at ugcnet.nta.nic.in, check download link and exam dates",
       "tag": "REPORTED",
@@ -409,79 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5354739567032670090",
+      "id": "art-eco-7775002839590665169",
       "category": "Economy & Industry Hiring",
-      "title": "Expand employment opportunities for ex-servicemen: Rajnath to corporates",
+      "title": "India’s hiring intent to grow 11.5% in FY28, logistics and infrastructure to lead job creation: Report",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Expand employment opportunities for ex-servicemen: Rajnath to corporates. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "India’s hiring intent to grow 11.5% in FY28, logistics and infrastructure to lead job creation: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1244232831469704510",
-      "category": "Economy & Industry Hiring",
-      "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "US financial firms to add 2,700 jobs in India as GCC expansion picks up. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3434406425970690629",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc admitted it needed to do more after PM's wake-up call: Piyush Goyal",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "India Inc admitted it needed to do more after PM's wake-up call: Piyush Goyal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-9134909749058414080",
-      "category": "Economy & Industry Hiring",
-      "title": "India GCC exports to jump 2.6x to USD 260 bn by FY31, jobs to grow slower: Report",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "India GCC exports to jump 2.6x to USD 260 bn by FY31, jobs to grow slower: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-1085592720761518200",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge",
-      "tag": "REPORTED",
-      "sources": "Rediff MoneyWiz",
-      "body": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff MoneyWiz",
+        "Source: The Economic Times",
         "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-8238605390819515833",
+      "id": "art-eco-6886156897588036130",
       "category": "Economy & Industry Hiring",
-      "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
+      "title": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply",
       "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "Microsoft sets December 9 US deadline for voluntary exit programme. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: TechGig",
-        "Timeline: 15 hours ago"
+        "Source: NDTV",
+        "Timeline: 27 minutes ago"
       ]
     },
     {
-      "id": "art-gov-3282723680468968570",
+      "id": "art-eco-3561917290448049998",
+      "category": "Economy & Industry Hiring",
+      "title": "Not Just Coding Jobs: 64% Of Fresher Vacancies Don't Disclose Salaries; Communication Skills Dominate Hiring",
+      "tag": "REPORTED",
+      "sources": "ETV Bharat",
+      "body": "Not Just Coding Jobs: 64% Of Fresher Vacancies Don't Disclose Salaries; Communication Skills Dominate Hiring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETV Bharat",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-3487007598823933259",
+      "category": "Economy & Industry Hiring",
+      "title": "Havas and Back2Business Champion Career Returners as AI Reshapes the Jobs Market — LBB - LBB",
+      "tag": "REPORTED",
+      "sources": "LBB - Little Black Book",
+      "body": "Havas and Back2Business Champion Career Returners as AI Reshapes the Jobs Market — LBB - LBB. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: LBB - Little Black Book",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7912379031189449567",
+      "category": "Economy & Industry Hiring",
+      "title": "Startup jobs pay more, but are they worth the risk?",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Startup jobs pay more, but are they worth the risk?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-4543180479216826152",
+      "category": "Economy & Industry Hiring",
+      "title": "IIT Delhi gets over 1,270 offers in first placement week",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "IIT Delhi gets over 1,270 offers in first placement week. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2284408965248753619",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5817242822969990023",
+      "id": "art-gov-7353714293706243591",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1533894799046479556",
+      "id": "art-gov-6219164167500812944",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-175107205544722289",
+      "id": "art-gov-4689091173995384821",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1855131147512941684",
+      "id": "art-gov-3994213504800461925",
       "category": "Governance & Schemes Desk",
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2588195526350524471",
+      "id": "art-gov-7191991893523618880",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Lecturer Cadre Exam Date 2026 Out, Check Official Exam Notice",
       "tag": "CONFIRMED",
