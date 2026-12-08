@@ -1,9 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upsssc-inter-12th-level-2026",
     "bpsc-district-arts-culture-officer-2026",
     "uksssc-si-other-post-2026",
-    "upsssc-inter-12th-level-2026",
     "indian-coast-guard-01-2028-batch",
     "rbi-officer-grade-a-2026",
     "up-polytechnic-jeecup",
@@ -43,13 +43,13 @@ window.SARKARI_SLUG_ORDER = {
     "2026-mp-police-constable-sep26",
     "upsssc-excise-constable-2026",
     "uksssc-group-c-scaler-2026",
-    "supreme-court-spa-2026",
     "supreme-court-sci-court-master-2026",
     "upsssc-stenographer-2025",
     "hssc-group-d-05-2026",
     "nta-swayam-2026-2",
     "bihar-bssc-stenographer-recruitment-2025-chk",
-    "bihar-bssc-field-assistant-pre-result-2026"
+    "bihar-bssc-field-assistant-pre-result-2026",
+    "hppsc-hpas-aug26"
   ],
   "results": [
     "ibps-so-xvi-2026",
@@ -79,6 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-co-operative-bank-various-post-2026"
   ],
   "answer_keys": [
+    "supreme-court-spa",
     "bihar-stet",
     "rrb-paramedical-staff-05",
     "bsf-constable-tradesman",
@@ -92,8 +93,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-aibe-22th-aug26",
     "ukpsc-upper-pcs",
     "upsssc-cane-supervisor",
-    "upsssc-moharir",
-    "concor-mt-assistant-officer"
+    "upsssc-moharir"
   ],
   "syllabus": [
     "ctet-september",
