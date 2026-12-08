@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ssc-08-12-2608-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "SSC",
+        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
+        "vacancies": "Stenographers Grade C – 320 Posts",
+        "qualification": "320 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+        "apply_url": "https://ssc.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-esic-08-12-2608-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -195,23 +212,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, B.Tech/B.E",
         "notification_url": "https://recruitment.eil.co.in/hrdnew/others/79.pdf",
         "apply_url": "https://recruitment.eil.co.in/hrdnew/others/79.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ssc-05-12-2605-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "05/12/2605/12/2026",
-        "title": "SSC",
-        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
-        "vacancies": "Stenographers Grade C – 320 Posts",
-        "qualification": "320 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
-        "apply_url": "https://ssc.gov.in/",
         "status": "Application Open"
     },
     {
