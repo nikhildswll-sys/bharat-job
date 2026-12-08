@@ -1,10 +1,10 @@
 window.ROZGAR_DAILY_DIGEST = {
-  "date_hi": "08 दिसंबर 2026",
-  "date_en": "08 December 2026",
-  "day_hi": "मंगलवार",
-  "updated_at": "2026-12-08 23:51:55 IST",
-  "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (08 दिसंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
-  "headline_en": "Daily Sarkari Employment Digest (08 December 2026): Top 5 Vacancy & Result Alerts",
+  "date_hi": "09 दिसंबर 2026",
+  "date_en": "09 December 2026",
+  "day_hi": "बुधवार",
+  "updated_at": "2026-12-09 00:02:07 IST",
+  "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (09 दिसंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
+  "headline_en": "Daily Sarkari Employment Digest (09 December 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
     {
       "badge": "LATEST RECRUITMENT",
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/ssc-chsl-sep-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 08 दिसंबर 2026 (मंगलवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UPSSSC Inter (12th) Level Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *BPSC District Arts & Culture Officer Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *UKSSSC SI & Other Post Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Indian Coast Guard AC 01/2027 Batch Result 2025 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/indian-coast-guard-01-2028-batch\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 09 दिसंबर 2026 (बुधवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UPSSSC Inter (12th) Level Recruitment 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *BPSC District Arts & Culture Officer Recruitment 2026 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *UKSSSC SI & Other Post Recruitment 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Indian Coast Guard AC 01/2027 Batch Result 2025 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/indian-coast-guard-01-2028-batch\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };

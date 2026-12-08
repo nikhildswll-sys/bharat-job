@@ -79,23 +79,6 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
-        "id": "delhi-lnh-08-12-2608-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "LNH",
-        "post_name": "LNH Vacancy 2026 - 52 Senior Resident PostsLNH Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 52 Posts",
-        "qualification": "52 Posts",
-        "last_date": "MBBS, MS/MD, DNB, Diploma",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wlnh_9.pdf",
-        "apply_url": "https://health.delhi.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-ssc-08-12-2608-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Sc, B.Tech/B.E",
         "notification_url": "https://www.upsc.gov.in/exam-notification/",
         "apply_url": "https://www.upsc.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-du-02-12-2602-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/12/2602/12/2026",
+        "title": "DU",
+        "post_name": "DU Vacancy 2026 - 112 Senior Technical Assistant, Technical Assistant and More PostsDU Vacancy 2026",
+        "vacancies": "Senior Technical Assistant, Technical Assistant and More – 112 Posts",
+        "qualification": "112 Posts",
+        "last_date": "Graduate, Post Graduate",
+        "notification_url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19311&cntnt01returnid=219https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19383&cntnt01returnid=219",
+        "apply_url": "https://www.du.ac.in/",
         "status": "Application Open"
     },
     {
