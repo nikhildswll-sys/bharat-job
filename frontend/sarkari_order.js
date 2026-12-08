@@ -51,8 +51,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-calendar-apr22"
   ],
   "results": [
-    "skau-non-teaching-2026",
     "bihar-stet-2026",
+    "skau-non-teaching-2026",
     "rpsc-ras-2026",
     "kvs-nvs-teaching-non-teaching-2026",
     "union-bank-so-2026",
@@ -78,8 +78,8 @@ window.SARKARI_SLUG_ORDER = {
     "up-co-operative-bank-various-post-2026"
   ],
   "answer_keys": [
-    "rrb-paramedical-staff-05",
     "bihar-stet",
+    "rrb-paramedical-staff-05",
     "bsf-constable-tradesman",
     "rpsc-ras",
     "upessc-prt-assistant-teacher",
