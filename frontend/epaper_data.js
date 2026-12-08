@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2115794530286189646",
+      "id": "art-top-6766825384455924874",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD Kasturba Hospital Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-544571672638684912",
+      "id": "art-top-783415340774009399",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Lucknow Research Associate ‘B’ Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-982367773850693671",
+      "id": "art-top-9152792287784041479",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3005823606270356656",
+      "id": "art-top-5203476748871888683",
       "category": "Jobs & Recruitment Desk",
       "title": "Jamia Hamdard Project Research Scientist II Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3263500164614073395",
+      "id": "art-top-173670690237478223",
       "category": "Jobs & Recruitment Desk",
       "title": "IICA Chief Program Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2537056272777554647",
+      "id": "art-top-6129203269521760825",
       "category": "Jobs & Recruitment Desk",
       "title": "RCB Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RCB Research Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7641835819846433556",
+      "id": "art-top-3177234151646128661",
       "category": "Jobs & Recruitment Desk",
       "title": "CLUJ Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2453045028614125751",
+      "id": "art-edt-3601172458307079807",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5857230955020783395",
+      "id": "art-edt-3723589149863874072",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5929801012234067656",
+      "id": "art-edt-3295645622806239660",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5081736905481437209",
+      "id": "art-edt-3851415361281979591",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 12 hours ago"
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-edt-6230332916868695590",
+      "id": "art-edt-564516871181874335",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7296421223346233562",
+      "id": "art-edt-1826674461486540703",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card releasing today; exam on December 11-12",
       "tag": "REPORTED",
@@ -409,7 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7900966137181045328",
+      "id": "art-eco-1441771766199909110",
+      "category": "Economy & Industry Hiring",
+      "title": "New hiring twist? Factories in India may've been adding more robots than people",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "New hiring twist? Factories in India may've been adding more robots than people. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8413012815051622928",
       "category": "Economy & Industry Hiring",
       "title": "India must turn school enrolment into learning and productive employment",
       "tag": "REPORTED",
@@ -421,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2906728590964775282",
+      "id": "art-eco-9092713563769557022",
+      "category": "Economy & Industry Hiring",
+      "title": "Can AI create more jobs in India than it takes away? Narayana Murthy has an answer",
+      "tag": "REPORTED",
+      "sources": "Firstpost",
+      "body": "Can AI create more jobs in India than it takes away? Narayana Murthy has an answer. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Firstpost",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5083613082055301565",
       "category": "Economy & Industry Hiring",
       "title": "Startup jobs pay more, but are they worth the risk?",
       "tag": "REPORTED",
@@ -433,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8041144652741682455",
-      "category": "Economy & Industry Hiring",
-      "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
-      "tag": "REPORTED",
-      "sources": "ET Entrepreneur",
-      "body": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ET Entrepreneur",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2634037669700691641",
+      "id": "art-eco-5665531150520684937",
       "category": "Economy & Industry Hiring",
       "title": "Which Jobs Could Disappear Thanks To AI?",
       "tag": "REPORTED",
@@ -457,31 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-577359210706844123",
+      "id": "art-eco-4649677450530981398",
       "category": "Economy & Industry Hiring",
-      "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
+      "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
       "tag": "REPORTED",
-      "sources": "DD India",
-      "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "ET Entrepreneur",
+      "body": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD India",
-        "Timeline: 6 hours ago"
+        "Source: ET Entrepreneur",
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-3246295195391487077",
-      "category": "Economy & Industry Hiring",
-      "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7967507244393409231",
+      "id": "art-gov-8903928741448049535",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 16 hours ago"
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-6318894468040522924",
+      "id": "art-gov-5449042354383844066",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2973712702753673789",
+      "id": "art-gov-2278099832273279194",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3163235321693854604",
+      "id": "art-gov-900059987386114691",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8297551823505583898",
+      "id": "art-gov-155497932870671268",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3538096986723994014",
+      "id": "art-gov-2301234496014655815",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
