@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "UPSMFAC Result 2026: ANM, GNM और पैरामेडिकल डिप्लोमा रिजल्ट यहां करें चेक, ये रहा Direct Link",
+    "title": "INST Project Research Scientist I Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 08 December 2026",
-    "content": "UPSMFAC Result 2026: ANM, GNM और पैरामेडिकल डिप्लोमा रिजल्ट यहां करें चेक, ये रहा Direct Link. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 08 December 2026",
+    "content": "INST Project Research Scientist I Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3570128552928402241",
+      "id": "art-top-3885368546369845747",
       "category": "Jobs & Recruitment Desk",
-      "title": "INST Project Research Scientist I Recruitment 2026 – Apply Online",
+      "title": "CSD Deputy General Manager Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "INST Project Research Scientist I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "CSD Deputy General Manager Recruitment 2027 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-574424552342395531",
+      "id": "art-top-8532742727998568003",
       "category": "Jobs & Recruitment Desk",
       "title": "MGCUB Recruitment 2026 – Walkin for 5 Assistant Professor, Part-Time Faculty Posts",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-673682189460417349",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CSD Deputy General Manager Recruitment 2027 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSD Deputy General Manager Recruitment 2027 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4580510217342639735",
+      "id": "art-top-3909716061903450578",
       "category": "Jobs & Recruitment Desk",
       "title": "ZSI Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ZSI Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5135553152597164879",
+      "id": "art-top-5152554599469675242",
       "category": "Jobs & Recruitment Desk",
       "title": "BHEL Rajbhasha Anuvadak Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4779264489153059490",
+      "id": "art-top-7842397733236942620",
       "category": "Jobs & Recruitment Desk",
       "title": "MEA Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4413302644515210162",
+      "id": "art-top-8540897118553214186",
       "category": "Jobs & Recruitment Desk",
       "title": "CEA Member (Power System) Recruitment 2027: Apply Offline",
       "tag": "CONFIRMED",
@@ -332,12 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CEA Member (Power System) Recruitment 2027: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5669211826633193610",
+      "id": "art-top-631649685074232730",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MCD Senior Resident Recruitment 2026 – Walkin for 18 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MCD Senior Resident Recruitment 2026 – Walkin for 18 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2261876969599395390",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 47 minutes ago"
+        "Published: 57 minutes ago"
       ]
     },
     {
-      "id": "art-edt-7208835557848418022",
+      "id": "art-edt-110772503042828046",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -357,23 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET December 2026 admit card out today on official website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 54 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3873274393063913443",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar SAV Class 6 Mains Admit Card 2026 Out, Download Exam Hall Ticket PDF at biharsimultala.com",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Bihar SAV Class 6 Mains Admit Card 2026 Out, Download Exam Hall Ticket PDF at biharsimultala.com. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 44 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-2075272372798928981",
+      "id": "art-edt-2018346570556918706",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2",
       "tag": "REPORTED",
@@ -385,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8082126662979197129",
+      "id": "art-edt-1011108281859382981",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA releases UGC NET December 2026 admit cards, exams from December 14",
       "tag": "REPORTED",
@@ -393,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NTA releases UGC NET December 2026 admit cards, exams from December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 35 minutes ago"
+        "Published: 44 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3327910918302270799",
+      "id": "art-edt-7257504020353154807",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3195605970921985896",
+      "id": "art-edt-4999191375929546416",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET December 2026 Admit Card Expected on Dec 10 @ctet.nic.in; Exam on December 12, 13",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CTET December 2026 Admit Card Expected on Dec 10 @ctet.nic.in; Exam on December 12, 13. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 45 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-6316735740582539202",
       "category": "Economy & Industry Hiring",
       "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4494873505833901679",
-      "category": "Economy & Industry Hiring",
-      "title": "India leads global hiring outlook for Jan-March 2027; 71% of employers planning to increase their workforc",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India leads global hiring outlook for Jan-March 2027; 71% of employers planning to increase their workforc. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3076359478251424229",
+      "id": "art-eco-449568335837530674",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
       "tag": "REPORTED",
@@ -445,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9168550568149253458",
-      "category": "Economy & Industry Hiring",
-      "title": "India must turn school enrolment into learning and productive employment",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India must turn school enrolment into learning and productive employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-257455705980958768",
+      "id": "art-eco-6029127668693737540",
       "category": "Economy & Industry Hiring",
       "title": "Rethinking The Meaning Of ‘Industry’: The Supreme Court’s Nine-Judge Bench And The Future Of Employment Relations In India",
       "tag": "REPORTED",
@@ -469,67 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-896921620962139366",
+      "id": "art-eco-6297859053767139192",
       "category": "Economy & Industry Hiring",
-      "title": "IIT Madras Launches SWAYAM Plus Internship Portal; Targets 1 Lakh Opportunities Across India",
+      "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
       "tag": "REPORTED",
-      "sources": "News18",
-      "body": "IIT Madras Launches SWAYAM Plus Internship Portal; Targets 1 Lakh Opportunities Across India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "ET Entrepreneur",
+      "body": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: News18",
-        "Timeline: 2 hours ago"
+        "Source: ET Entrepreneur",
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-6632566812491403788",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-1605836306068087736",
+      "category": "Economy & Industry Hiring",
+      "title": "India must turn school enrolment into learning and productive employment",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India must turn school enrolment into learning and productive employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
+        "Source: Business Standard",
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-1405231953865990974",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-4276257374940728301",
+      "category": "Economy & Industry Hiring",
+      "title": "Silicon Valley wants a different India workforce, and IT jobs are changing",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Silicon Valley wants a different India workforce, and IT jobs are changing. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
+        "Source: India Today",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5210424460588141833",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-3272375999288034115",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026 Out for For 1075 Posts, Apply Online at delhi.dsssb.gov.in For 1075 Posts Till 11 Dec",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "DSSSB MTS Recruitment 2026 Out for For 1075 Posts, Apply Online at delhi.dsssb.gov.in For 1075 Posts Till 11 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6955697342305993242",
+      "id": "art-gov-2120506385340358460",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -541,7 +493,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1049884274215317258",
+      "id": "art-gov-9013470453809200668",
+      "category": "Governance & Schemes Desk",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3859125784494788726",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6827676313816686848",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7588967557951753125",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-2016933066679950867",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Hindustan Times",
-        "Update: 22 hours ago"
+        "Update: 23 hours ago"
       ]
     }
   ]
