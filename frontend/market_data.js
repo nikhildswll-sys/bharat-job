@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "09 Dec 2026 | 03:32 AM IST",
+    "timestamp": "09 Dec 2026 | 03:41 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -70,9 +70,9 @@ window.ROZGAR_MARKET = {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 120.42,
-            "change": "-0.06",
-            "percent": "-0.05%",
+            "rate": 120.41,
+            "change": "-0.07",
+            "percent": "-0.06%",
             "is_up": false
         },
         {
@@ -90,16 +90,16 @@ window.ROZGAR_MARKET = {
             "symbol": "C$",
             "rate": 64.92,
             "change": "-0.15",
-            "percent": "-0.22%",
+            "percent": "-0.23%",
             "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.88,
-            "change": "-0.18",
-            "percent": "-0.29%",
+            "rate": 60.86,
+            "change": "-0.20",
+            "percent": "-0.33%",
             "is_up": false
         },
         {
@@ -107,8 +107,8 @@ window.ROZGAR_MARKET = {
             "code": "SGD",
             "symbol": "S$",
             "rate": 71.56,
-            "change": "-0.19",
-            "percent": "-0.26%",
+            "change": "-0.18",
+            "percent": "-0.25%",
             "is_up": false
         },
         {
@@ -136,7 +136,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹128,600",
             "raw_price": 128600.0,
-            "percent": "-0.05%",
+            "percent": "-0.03%",
             "is_up": false
         },
         {
@@ -144,7 +144,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹117,800",
             "raw_price": 117800.0,
-            "percent": "-0.05%",
+            "percent": "-0.03%",
             "is_up": false
         },
         {
@@ -152,7 +152,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+0.37%",
+            "percent": "+0.34%",
             "is_up": true
         },
         {
