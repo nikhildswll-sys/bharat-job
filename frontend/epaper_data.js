@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "BHEL Rajbhasha Anuvadak Recruitment 2026 – Apply Online",
+    "title": "Central Bank of India Recruitment 2026 – Apply Offline for 5 Office Assistant, Attendant and More Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 08 December 2026",
-    "content": "BHEL Rajbhasha Anuvadak Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "Central Bank of India Recruitment 2026 – Apply Offline for 5 Office Assistant, Attendant and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6183917930059928007",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MGCUB Recruitment 2026 – Walkin for 5 Assistant Professor, Part-Time Faculty Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MGCUB Recruitment 2026 – Walkin for 5 Assistant Professor, Part-Time Faculty Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-417890068980723012",
+      "id": "art-top-1396812932836045274",
       "category": "Jobs & Recruitment Desk",
       "title": "Anna University Project Associate I Recruitment 2026",
       "tag": "CONFIRMED",
@@ -267,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Anna University Project Associate I Recruitment 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8864347548463077862",
+      "id": "art-top-8067591362630845275",
       "category": "Jobs & Recruitment Desk",
       "title": "ANIIMS Recruitment 2026: 47 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +267,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ANIIMS Recruitment 2026: 47 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7004490929323325754",
+      "id": "art-top-8535833682016496031",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Anna University Project Scientist Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Anna University Project Scientist Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3459394613273767943",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CSD Deputy General Manager Recruitment 2027 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CSD Deputy General Manager Recruitment 2027 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4798793316969364148",
       "category": "Jobs & Recruitment Desk",
       "title": "INST Project Research Scientist I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,46 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6486242666939494576",
+      "id": "art-top-3767898580390349605",
       "category": "Jobs & Recruitment Desk",
-      "title": "Anna University Project Scientist Recruitment 2026 – Apply Offline",
+      "title": "MGCUB Recruitment 2026 – Walkin for 5 Assistant Professor, Part-Time Faculty Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Anna University Project Scientist Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "MGCUB Recruitment 2026 – Walkin for 5 Assistant Professor, Part-Time Faculty Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8110684567513550551",
+      "id": "art-top-885913400508813472",
       "category": "Jobs & Recruitment Desk",
-      "title": "MCD Senior Resident Recruitment 2026 – Walkin for 18 Posts",
+      "title": "ZSI Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "MCD Senior Resident Recruitment 2026 – Walkin for 18 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "ZSI Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4433050429469159774",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UKSSSC Constable Recruitment 2026 – Apply Online for 1694 Fireman, Forest Guard and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UKSSSC Constable Recruitment 2026 – Apply Online for 1694 Fireman, Forest Guard and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5276585218113933262",
+      "id": "art-edt-3729031057202175233",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2212182879901434581",
+      "id": "art-edt-2807255743118822591",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4145592670143839365",
+      "id": "art-edt-5243980831543304452",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SAV Class 6 Mains Admit Card 2026 Out, Download Exam Hall Ticket PDF at biharsimultala.com",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7820733270094947452",
+      "id": "art-edt-738838697104775345",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released at ugcnet.nta.nic.in; download hall ticket for December 14 to 2",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6103199896393860681",
+      "id": "art-edt-8099169855594492249",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA releases UGC NET December 2026 admit cards, exams from December 14",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NTA releases UGC NET December 2026 admit cards, exams from December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 54 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-2416203136314462632",
+      "id": "art-edt-1349050124686804787",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7701926722400420365",
+      "id": "art-eco-6059397207976933617",
       "category": "Economy & Industry Hiring",
       "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7026770213299899154",
+      "id": "art-eco-3332773028979384202",
+      "category": "Economy & Industry Hiring",
+      "title": "AI could wipe out 20 per cent of India's software jobs by 2030, warns former Wipro CEO TK Kurien",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "AI could wipe out 20 per cent of India's software jobs by 2030, warns former Wipro CEO TK Kurien. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 7 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-4409771822655001975",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7819886091420701964",
+      "id": "art-eco-4719307906432839516",
       "category": "Economy & Industry Hiring",
       "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
       "tag": "REPORTED",
@@ -441,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
-        "Timeline: 13 hours ago"
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-8666482798040391316",
+      "id": "art-eco-5099034333081071687",
       "category": "Economy & Industry Hiring",
       "title": "Rethinking The Meaning Of ‘Industry’: The Supreme Court’s Nine-Judge Bench And The Future Of Employment Relations In India",
       "tag": "REPORTED",
@@ -457,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-88832077643533516",
-      "category": "Economy & Industry Hiring",
-      "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
-      "tag": "REPORTED",
-      "sources": "ET Entrepreneur",
-      "body": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ET Entrepreneur",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4285625257810359507",
+      "id": "art-eco-7048846447934712656",
       "category": "Economy & Industry Hiring",
       "title": "India must turn school enrolment into learning and productive employment",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-48551331710357857",
+      "id": "art-gov-4067852585746477019",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7958398246799930888",
+      "id": "art-gov-4676788231391308108",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3709207690738500098",
+      "id": "art-gov-6363344674257643069",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6759190938557942511",
+      "id": "art-gov-4968388890667463582",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-953359241125118983",
+      "id": "art-gov-5254591664138220015",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-232077337022490113",
+      "id": "art-gov-213513308835948180",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
       "tag": "CONFIRMED",
