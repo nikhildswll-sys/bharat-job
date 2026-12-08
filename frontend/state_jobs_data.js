@@ -79,20 +79,20 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
-        "id": "delhi-esic-08-12-2608-12-2026",
+        "id": "delhi-lnh-08-12-2608-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
         "state_color": "sky",
         "official_portal": "https://dsssb.delhi.gov.in",
         "post_date": "08/12/2608/12/2026",
-        "title": "ESIC",
-        "post_name": "ESIC Vacancy 2026 - 871 Insurance Medical Officer Grade-II PostsESIC Insurance Medical Officer Grade-II Vacancy 2026",
-        "vacancies": "Insurance Medical Officer Grade-II – 871 Posts",
-        "qualification": "871 Posts",
-        "last_date": "MBBS",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf",
-        "apply_url": "https://www.esic.gov.in",
+        "title": "LNH",
+        "post_name": "LNH Vacancy 2026 - 52 Senior Resident PostsLNH Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 52 Posts",
+        "qualification": "52 Posts",
+        "last_date": "MBBS, MS/MD, DNB, Diploma",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wlnh_9.pdf",
+        "apply_url": "https://health.delhi.gov.in",
         "status": "Application Open"
     },
     {
@@ -113,6 +113,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "delhi-esic-08-12-2608-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "ESIC",
+        "post_name": "ESIC Vacancy 2026 - 871 Insurance Medical Officer Grade-II PostsESIC Insurance Medical Officer Grade-II Vacancy 2026",
+        "vacancies": "Insurance Medical Officer Grade-II – 871 Posts",
+        "qualification": "871 Posts",
+        "last_date": "MBBS",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf",
+        "apply_url": "https://www.esic.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-bprd-08-12-2608-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -127,23 +144,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Other",
         "notification_url": "https://home.wb.gov.in/public/uploads/notices/2026/notice_88_20261001.pdf",
         "apply_url": "https://bprd.mha.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-lnh-07-12-2607-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "07/12/2607/12/2026",
-        "title": "LNH",
-        "post_name": "LNH Vacancy 2026 - 52 Senior Resident PostsLNH Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 52 Posts",
-        "qualification": "52 Posts",
-        "last_date": "MBBS, MS/MD, DNB, Diploma",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wlnh_9.pdf",
-        "apply_url": "https://health.delhi.gov.in",
         "status": "Application Open"
     },
     {
