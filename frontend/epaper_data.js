@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2874221365487676867",
+      "id": "art-top-2115794530286189646",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD Kasturba Hospital Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4416795459876413480",
+      "id": "art-top-544571672638684912",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Lucknow Research Associate ‘B’ Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIM Lucknow Research Associate ‘B’ Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-433172424219389947",
+      "id": "art-top-982367773850693671",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MCD Recruitment 2026: Walk-in for 12 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7257158777175177482",
+      "id": "art-top-3005823606270356656",
       "category": "Jobs & Recruitment Desk",
       "title": "Jamia Hamdard Project Research Scientist II Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-336823294382413532",
+      "id": "art-top-3263500164614073395",
       "category": "Jobs & Recruitment Desk",
       "title": "IICA Chief Program Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1415075363330056640",
+      "id": "art-top-2537056272777554647",
       "category": "Jobs & Recruitment Desk",
       "title": "RCB Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-220248424809425932",
+      "id": "art-top-7641835819846433556",
       "category": "Jobs & Recruitment Desk",
       "title": "CLUJ Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5881567679697025346",
+      "id": "art-edt-2453045028614125751",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8338995987775890106",
+      "id": "art-edt-5857230955020783395",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
@@ -357,23 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 15 hours ago"
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-edt-5109185022635891327",
+      "id": "art-edt-5929801012234067656",
       "category": "Admit Cards & Exam Desk",
-      "title": "NEET SS Admit Card 2026 To Release Today: Here's How To Download",
+      "title": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "NEET SS Admit Card 2026 To Release Today: Here's How To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "NEET SS 2026 admit card released at natboard.edu.in: Direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV Profit",
+        "Source: The Times of India",
         "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-1171774735262387220",
+      "id": "art-edt-5081736905481437209",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1950596591335297106",
+      "id": "art-edt-6230332916868695590",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET Super Specialty Admit Card 2026 Out: Check Important Details, Exam Guidelines",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8056263905737717467",
+      "id": "art-edt-7296421223346233562",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS 2026 admit card releasing today; exam on December 11-12",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9203242585249438781",
-      "category": "Economy & Industry Hiring",
-      "title": "New hiring twist? Factories in India may've been adding more robots than people",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "New hiring twist? Factories in India may've been adding more robots than people. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3754155919810110922",
+      "id": "art-eco-7900966137181045328",
       "category": "Economy & Industry Hiring",
       "title": "India must turn school enrolment into learning and productive employment",
       "tag": "REPORTED",
@@ -433,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2501840803909615218",
+      "id": "art-eco-2906728590964775282",
       "category": "Economy & Industry Hiring",
       "title": "Startup jobs pay more, but are they worth the risk?",
       "tag": "REPORTED",
@@ -445,31 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9071013604169664181",
-      "category": "Economy & Industry Hiring",
-      "title": "Which Jobs Could Disappear Thanks To AI?",
-      "tag": "REPORTED",
-      "sources": "Rediff.com",
-      "body": "Which Jobs Could Disappear Thanks To AI?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff.com",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4151468751406869617",
-      "category": "Economy & Industry Hiring",
-      "title": "Can AI create more jobs in India than it takes away? Narayana Murthy has an answer",
-      "tag": "REPORTED",
-      "sources": "Firstpost",
-      "body": "Can AI create more jobs in India than it takes away? Narayana Murthy has an answer. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Firstpost",
-        "Timeline: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7880102097690714705",
+      "id": "art-eco-8041144652741682455",
       "category": "Economy & Industry Hiring",
       "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
       "tag": "REPORTED",
@@ -481,7 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9172354120849083860",
+      "id": "art-eco-2634037669700691641",
+      "category": "Economy & Industry Hiring",
+      "title": "Which Jobs Could Disappear Thanks To AI?",
+      "tag": "REPORTED",
+      "sources": "Rediff.com",
+      "body": "Which Jobs Could Disappear Thanks To AI?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Rediff.com",
+        "Timeline: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-577359210706844123",
+      "category": "Economy & Industry Hiring",
+      "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
+      "tag": "REPORTED",
+      "sources": "DD India",
+      "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD India",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3246295195391487077",
+      "category": "Economy & Industry Hiring",
+      "title": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "India Must \"Turn AI From Job Eliminator Into Job Creator\": Narayana Murthy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7967507244393409231",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1846139357146586972",
+      "id": "art-gov-6318894468040522924",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3399307535284684799",
+      "id": "art-gov-2973712702753673789",
       "category": "Governance & Schemes Desk",
       "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2157942196105347099",
+      "id": "art-gov-3163235321693854604",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6432199889153964789",
+      "id": "art-gov-8297551823505583898",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9052663520091641515",
+      "id": "art-gov-3538096986723994014",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
