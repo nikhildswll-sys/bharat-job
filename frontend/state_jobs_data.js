@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-iih-08-12-2608-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "IIH",
+        "post_name": "IIH Vacancy 2026 - 37 Project Interns, Research Assistants and More PostsIIH Vacancy 2026",
+        "vacancies": "Project Interns, Research Assistants and More – 37 Posts",
+        "qualification": "37 Posts",
+        "last_date": "B.Tech/B.E, M.Phil/Ph.D, Post Graduate, B.Arch",
+        "notification_url": "https://nmi.gov.in/downloads/Vacancy_Notice_Project_Interns_NM.pdf",
+        "apply_url": "https://nmi.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-district-magistrate-office-ballia-08-12-2608-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795850080.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795850080.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-kgbv-maharajganj-26-11-2626-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "26/11/2626/11/2026",
-        "title": "KGBV Maharajganj",
-        "post_name": "KGBV Maharajganj Vacancy 2026 - 96 Principal, PGT and More PostsKGBV Maharajganj Vacancy 2026",
-        "vacancies": "Principal, PGT and More – 96 Posts",
-        "qualification": "96 Posts",
-        "last_date": "B.Tech/B.E, M.E/M.Tech, B.Sc, M.Sc, B.A, MCA, B.Ed, 12TH, Diploma, PG Diploma, Intermediate",
-        "notification_url": "https://cdn.s3waas.gov.in/s3eecca5b6365d9607ee5a9d336962c534/uploads/2026/11/17956794087609.pdf",
-        "apply_url": "https://maharajganj.nic.in/",
         "status": "Application Open"
     },
     {
