@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Kannur University Telephone Technician Recruitment 2026 - Apply Online",
+    "title": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 08 December 2026",
-    "content": "Kannur University Telephone Technician Recruitment 2026 - Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 08 December 2026",
+    "content": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6886246199905935932",
+      "id": "art-top-3775918308918979742",
       "category": "Jobs & Recruitment Desk",
-      "title": "ASI Legal Consultant Recruitment 2026 – Apply Online",
+      "title": "RRB Station Master Salary 2026, In-Hand Salary After 63% DA, Pay Scale, Allowances and Promotion",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ASI Legal Consultant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB Station Master Salary 2026, In-Hand Salary After 63% DA, Pay Scale, Allowances and Promotion. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Source: Adda247",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9193191060080128913",
+      "id": "art-top-5616065519957051917",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIH Recruitment 2026: 37 Posts, Offline Form",
+      "title": "Andaman And Nicobar Forest Mazdoor Recruitment 2026 Notification Out For 64 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIH Recruitment 2026: 37 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Andaman And Nicobar Forest Mazdoor Recruitment 2026 Notification Out For 64 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Source: Adda247",
+        "Reported: 43 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5638324576962396269",
+      "id": "art-top-3805598524395122027",
       "category": "Jobs & Recruitment Desk",
-      "title": "U-SAC Recruitment 2026 – Walkin for 5 Research Associate, Project Associate Posts",
+      "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "U-SAC Recruitment 2026 – Walkin for 5 Research Associate, Project Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5704492954591984698",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIMS Project Technical Support III Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIMS Project Technical Support III Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2964246343496865481",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APS Panagarh Vice Principal Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APS Panagarh Vice Principal Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5537941107009595384",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GIPE Research Associate Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GIPE Research Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5513756345731540383",
+      "id": "art-top-448767803419966145",
       "category": "Jobs & Recruitment Desk",
-      "title": "ITAT Recruitment 2026: 21 Vacancies, Apply Online",
+      "title": "BPRD Recruitment 2026: Apply Offline for 98 Various Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ITAT Recruitment 2026: 21 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "BPRD Recruitment 2026: Apply Offline for 98 Various Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Source: Adda247",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6863833095740290801",
+      "id": "art-top-1398694090062510484",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB Nursing Superintendent Answer Key 2026 Out at rrb.indianrailways.gov.in, Download (CEN 05/2026) PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RRB Nursing Superintendent Answer Key 2026 Out at rrb.indianrailways.gov.in, Download (CEN 05/2026) PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 8 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3758190325247281989",
+      "category": "Jobs & Recruitment Desk",
+      "title": "WBPSC Veterinary Officer Recruitment 2026 Notification OUT For 237 Posts, Apply Online at psc.wb.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "WBPSC Veterinary Officer Recruitment 2026 Notification OUT For 237 Posts, Apply Online at psc.wb.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3156530382329331454",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Bank of Baroda Recruitment 2026 Out, Today is Last Date To Apply for 837 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bank of Baroda Recruitment 2026 Out, Today is Last Date To Apply for 837 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-431402229329311524",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2787121711588136838",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
-      "tag": "REPORTED",
-      "sources": "Deccan Herald",
-      "body": "UGC NET December 2026 admit card released; check exam dates and schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Deccan Herald",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3949883922763983401",
+      "id": "art-edt-1617407339967055534",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -369,11 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: BW Education",
-        "Published: 8 minutes ago"
+        "Published: 19 minutes ago"
       ]
     },
     {
-      "id": "art-edt-961605813090424825",
+      "id": "art-edt-2919307741808831956",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
+      "tag": "REPORTED",
+      "sources": "Deccan Herald",
+      "body": "UGC NET December 2026 admit card released; check exam dates and schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Deccan Herald",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4401097094265755064",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8478774057191858875",
+      "id": "art-edt-6259141167602403639",
       "category": "Admit Cards & Exam Desk",
       "title": "RMS CET Admit Card 2026 (OUT): Direct Link to Download Class 6 & 9 Hall Ticket PDF Here",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RMS CET Admit Card 2026 (OUT): Direct Link to Download Class 6 & 9 Hall Ticket PDF Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-4793069561108968682",
+      "id": "art-edt-7944558875126108174",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Released at ugcnet.nta.nic.in, check download link and exam dates",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4008866125105891503",
+      "id": "art-eco-8850746010073164945",
       "category": "Economy & Industry Hiring",
       "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-112956493769590487",
+      "id": "art-eco-1644627298338905142",
       "category": "Economy & Industry Hiring",
       "title": "India Inc admitted it needed to do more after PM's wake-up call: Piyush Goyal",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1683227316937107244",
+      "id": "art-eco-962493136115080009",
       "category": "Economy & Industry Hiring",
       "title": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-85752284591436331",
+      "id": "art-eco-9126720484488122380",
       "category": "Economy & Industry Hiring",
       "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7623944328962832606",
+      "id": "art-eco-6642387241870362353",
       "category": "Economy & Industry Hiring",
       "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7434973201438731403",
+      "id": "art-eco-3376164274113005881",
       "category": "Economy & Industry Hiring",
       "title": "6500 former Jet Airways employees begin receiving pending dues",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6470688141709079909",
+      "id": "art-gov-7229862095828997308",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5969609683175441857",
+      "id": "art-gov-8485785719035197316",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी",
       "tag": "CONFIRMED",
@@ -501,23 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-2453266188847883338",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4207986050163530260",
+      "id": "art-gov-8865819623245009912",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -529,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3505996078280813524",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5302370201553886322",
+      "id": "art-gov-1511723751917090683",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Career Power",
         "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8013241158394445078",
+      "category": "Governance & Schemes Desk",
+      "title": "CWC Stenographer Grade I Recruitment 2027 – Apply Offline for 9 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CWC Stenographer Grade I Recruitment 2027 – Apply Offline for 9 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-4691334188969070537",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 3 hours ago"
       ]
     }
   ]
