@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5379537533230901719",
+      "id": "art-top-1802578040635458047",
       "category": "Jobs & Recruitment Desk",
       "title": "MEA Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MEA Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 54 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7552937586444078721",
+      "id": "art-top-2633417223211236612",
       "category": "Jobs & Recruitment Desk",
       "title": "PAU Young Professional II Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PAU Young Professional II Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3243282062868997044",
+      "id": "art-top-3167759171227440638",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Ropar Project Research Scientist I (Non Medical) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Ropar Project Research Scientist I (Non Medical) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2417145498563163805",
+      "id": "art-top-8217653747762209011",
       "category": "Jobs & Recruitment Desk",
       "title": "ICMR Scientist Recruitment 2027 – Apply Online for 3 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICMR Scientist Recruitment 2027 – Apply Online for 3 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 9 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8019737405754285816",
+      "id": "art-top-1927931798420489468",
       "category": "Jobs & Recruitment Desk",
       "title": "ICMR-NIRWoH Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -306,25 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICMR-NIRWoH Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4275597258684419687",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ZSI Recruitment 2026: 4 Programme Assistant & Other Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ZSI Recruitment 2026: 4 Programme Assistant & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 54 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-436320776389053975",
+      "id": "art-top-6965874581015133680",
       "category": "Jobs & Recruitment Desk",
       "title": "ESIC Recruitment 2026: Walk-in for 11 Specialist & Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -332,12 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ESIC Recruitment 2026: Walk-in for 11 Specialist & Senior Resident Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5500581953103264502",
+      "id": "art-top-3609444732593727648",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ZSI Recruitment 2026: 4 Programme Assistant & Other Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ZSI Recruitment 2026: 4 Programme Assistant & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-6682170947164615137",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Admit Card 2026 expected shortly; check exam dates, shift timings and marking scheme",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3072569918498331034",
+      "id": "art-edt-8119366337361713987",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Admit Card Soon, Exam From Next Week",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8417447069034168591",
+      "id": "art-edt-8872198000427830828",
       "category": "Admit Cards & Exam Desk",
       "title": "NEET SS Admit Card 2026 released today at natboard.edu.in; how to check",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5089696194492638148",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NEET SS Admit Card 2026 To Release Today: Here's How To Download",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "NEET SS Admit Card 2026 To Release Today: Here's How To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Published: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-820123895552438604",
+      "id": "art-edt-9216948415916272528",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Admit Card 2026 Release Date: Delayed? Check Latest NTA Update, Exam Begins on Dec 14",
       "tag": "REPORTED",
@@ -393,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET Admit Card 2026 Release Date: Delayed? Check Latest NTA Update, Exam Begins on Dec 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 35 minutes ago"
+        "Published: 45 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6048438081820206038",
+      "id": "art-edt-4802465728320725416",
       "category": "Admit Cards & Exam Desk",
       "title": "NTA likely to issue UGC NET December 2026 admit cards delayed? check past year patterns",
       "tag": "REPORTED",
@@ -409,75 +397,159 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4972115858027313192",
-      "category": "Governance & Schemes Desk",
-      "title": "Defence Jobs Plan to tackle youth unemployment",
-      "tag": "CONFIRMED",
-      "sources": "GOV.UK",
-      "body": "Defence Jobs Plan to tackle youth unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-edt-7637301427072922029",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "UPPSC PCS Admit Card 2026 Out: Exam on December 6; check steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: GOV.UK",
-        "Update: 5 hours ago"
+        "Source: The Indian Express",
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-3931203612620178960",
-      "category": "Governance & Schemes Desk",
-      "title": "IITTM Bhubaneswar Successfully Completes Green Skill Development Programme with an Outstanding 90% Placement Record",
-      "tag": "CONFIRMED",
-      "sources": "www.pib.gov.in",
-      "body": "IITTM Bhubaneswar Successfully Completes Green Skill Development Programme with an Outstanding 90% Placement Record. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-5652336460833541598",
+      "category": "Economy & Industry Hiring",
+      "title": "Microsoft sets December 9 US deadline for voluntary exit programme",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "Microsoft sets December 9 US deadline for voluntary exit programme. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: www.pib.gov.in",
-        "Update: 13 hours ago"
+        "Source: TechGig",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-8829301112720699832",
-      "category": "Governance & Schemes Desk",
-      "title": "Govt highlights scholarship schemes for SC students, including SHREYAS, Top Class, NFSC",
-      "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "Govt highlights scholarship schemes for SC students, including SHREYAS, Top Class, NFSC. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-4365159720532130220",
+      "category": "Economy & Industry Hiring",
+      "title": "India must turn school enrolment into learning and productive employment",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India must turn school enrolment into learning and productive employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Careers360",
-        "Update: 19 minutes ago"
+        "Source: Business Standard",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-4683125667390583215",
-      "category": "Governance & Schemes Desk",
-      "title": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra",
-      "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-7947235524128956699",
+      "category": "Economy & Industry Hiring",
+      "title": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards",
+      "tag": "REPORTED",
+      "sources": "ET Entrepreneur",
+      "body": "Beyond Profit: How Entrepreneurs Are Driving India's Economic Growth | Entrepreneur Awards. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD News",
-        "Update: 21 hours ago"
+        "Source: ET Entrepreneur",
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-4458973862183728535",
-      "category": "Governance & Schemes Desk",
-      "title": "AAP Gives Punjab’s Youth 71,777 Government Jobs, Mann Government Opens 1,512 Aam Aadmi Clinics",
-      "tag": "CONFIRMED",
-      "sources": "aamaadmiparty.org",
-      "body": "AAP Gives Punjab’s Youth 71,777 Government Jobs, Mann Government Opens 1,512 Aam Aadmi Clinics. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-3011559513192800308",
+      "category": "Economy & Industry Hiring",
+      "title": "Silicon Valley wants a different India workforce, and IT jobs are changing",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Silicon Valley wants a different India workforce, and IT jobs are changing. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: aamaadmiparty.org",
-        "Update: 17 hours ago"
+        "Source: India Today",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1317745952221904880",
-      "category": "Governance & Schemes Desk",
-      "title": "The Growing Crisis of Unemployment",
-      "tag": "CONFIRMED",
-      "sources": "Greater Kashmir",
-      "body": "The Growing Crisis of Unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-8549895471554389834",
+      "category": "Economy & Industry Hiring",
+      "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
+      "tag": "REPORTED",
+      "sources": "DD India",
+      "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Greater Kashmir",
+        "Source: DD India",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6187460884561284742",
+      "category": "Economy & Industry Hiring",
+      "title": "Which Jobs Could Disappear Thanks To AI?",
+      "tag": "REPORTED",
+      "sources": "Rediff.com",
+      "body": "Which Jobs Could Disappear Thanks To AI?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Rediff.com",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5025076533316698598",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6087602507863205754",
+      "category": "Governance & Schemes Desk",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
+        "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8146225047226747244",
+      "category": "Governance & Schemes Desk",
+      "title": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CTET Exam 2026: CBSE Issues Important Guidelines for Candidates, Check Key Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4770797194521333421",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7909019668431623333",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7574668398710637657",
+      "category": "Governance & Schemes Desk",
+      "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
+      "tag": "CONFIRMED",
+      "sources": "Hindustan Times",
+      "body": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Update: 20 hours ago"
       ]
     }
   ]
