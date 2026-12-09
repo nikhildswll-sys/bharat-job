@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-gsvm-09-12-2609-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "09/12/2609/12/2026",
+        "title": "GSVM",
+        "post_name": "GSVM Vacancy 2026 - 133 Professor, Associate Professor and More PostsGSVM Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 133 Posts",
+        "qualification": "133 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/Notice-no-294.pdf",
+        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/Notice-no-294.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-aiims-raebareli-09-12-2609-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795782732.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795782732.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-programme-officer-raebarel-29-11-2629-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "29/11/2629/11/2026",
-        "title": "District Programme Officer Raebareli",
-        "post_name": "District Programme Officer Raebareli Vacancy 2026 - 172 Anganwadi Sahayika PostsDistrict Programme Officer Raebareli Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 172 Posts",
-        "qualification": "172 Posts",
-        "last_date": "12TH, Graduate, Post Graduate, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795875382",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795875382",
         "status": "Application Open"
     },
     {
