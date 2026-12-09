@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5193093472479676610",
+      "id": "art-top-5104217213644002180",
       "category": "Jobs & Recruitment Desk",
       "title": "Kannur University Telephone Technician Recruitment 2026 - Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7942774852282813940",
+      "id": "art-top-2314017554508963641",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Kolkata Project Associate-I Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2031228094368676988",
+      "id": "art-top-8220102895095649993",
       "category": "Jobs & Recruitment Desk",
       "title": "IGM Hyderabad Medical Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5767611852911655627",
+      "id": "art-top-8385712356210397978",
       "category": "Jobs & Recruitment Desk",
       "title": "CBLU Librarian Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8794500699542711216",
+      "id": "art-top-9102118173153216608",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SJMU Recruitment 2026: 8 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SJMU Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3440140738871163760",
       "category": "Jobs & Recruitment Desk",
       "title": "District Magistrate Office Gir Somnath Recruitment 2026",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-187537149356742070",
+      "id": "art-top-2957384284147330373",
       "category": "Jobs & Recruitment Desk",
       "title": "ITAT Recruitment 2026: 21 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-868249590822661063",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IISWBM Library Trainee Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IISWBM Library Trainee Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-3972726608047593202",
+      "id": "art-edt-7572859561757354762",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8497530642846185191",
+      "id": "art-edt-5226542726678569036",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -361,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8423775040561493750",
+      "id": "art-edt-8158327988339336669",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 Admit Card Released: Download Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Sakshi Education",
+      "body": "UGC NET December 2026 Admit Card Released: Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5641767293429536843",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-688979159103996295",
+      "id": "art-edt-3953864185505516087",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -381,35 +393,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET December 2026 admit card out today on official website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 18 hours ago"
+        "Published: 19 hours ago"
       ]
     },
     {
-      "id": "art-edt-229399140774105508",
+      "id": "art-edt-4180142740434196713",
       "category": "Admit Cards & Exam Desk",
-      "title": "RMS CET Admit Card 2026 (OUT): Direct Link to Download Class 6 & 9 Hall Ticket PDF Here",
+      "title": "CTET Admit Card 2026 Release Date Announced, Download Exam Hall Ticket PDF at ctet.nic.in From December 10",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "RMS CET Admit Card 2026 (OUT): Direct Link to Download Class 6 & 9 Hall Ticket PDF Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "CTET Admit Card 2026 Release Date Announced, Download Exam Hall Ticket PDF at ctet.nic.in From December 10. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
         "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-7264031349390779072",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8300823325604850373",
+      "id": "art-eco-2781421738728793699",
       "category": "Economy & Industry Hiring",
       "title": "Expand employment opportunities for ex-servicemen: Rajnath to corporates",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3008961134543612191",
+      "id": "art-eco-5575721161647672282",
       "category": "Economy & Industry Hiring",
       "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6294130574626976592",
+      "id": "art-eco-774269557303492119",
       "category": "Economy & Industry Hiring",
       "title": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6610683823727218930",
+      "id": "art-eco-7410611397356493320",
       "category": "Economy & Industry Hiring",
       "title": "India GCC exports to jump 2.6x to USD 260 bn by FY31, jobs to grow slower: Report",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4258363786718331289",
+      "id": "art-eco-788635178462232265",
       "category": "Economy & Industry Hiring",
       "title": "India Inc admitted it needed to do more after PM's wake-up call: Piyush Goyal",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4270016984452099810",
+      "id": "art-eco-1758559320293296428",
       "category": "Economy & Industry Hiring",
       "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6988983103927254279",
+      "id": "art-gov-4409457094907207664",
       "category": "Governance & Schemes Desk",
-      "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
+      "title": "Indonesia expands skills training access to boost youth employability",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "hrsea.economictimes.indiatimes.com",
+      "body": "Indonesia expands skills training access to boost youth employability. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7335194024807255381",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-57269645668858253",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-722622538291680526",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8905970759999463790",
-      "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: hrsea.economictimes.indiatimes.com",
         "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-3439814762974352473",
+      "id": "art-gov-373413927648998167",
       "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "title": "Defence Jobs Plan to tackle youth unemployment",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "GOV.UK",
+      "body": "Defence Jobs Plan to tackle youth unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
+        "Source: GOV.UK",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1406974891144269983",
+      "category": "Governance & Schemes Desk",
+      "title": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra",
+      "tag": "CONFIRMED",
+      "sources": "DD News",
+      "body": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: DD News",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4910407175593464813",
+      "category": "Governance & Schemes Desk",
+      "title": "\"BRS has no other job except criticising\": Telangana Minister Vivek Venkatswamy hits back at opposition's global summit remark",
+      "tag": "CONFIRMED",
+      "sources": "ANI News",
+      "body": "\"BRS has no other job except criticising\": Telangana Minister Vivek Venkatswamy hits back at opposition's global summit remark. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ANI News",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5314696077907564121",
+      "category": "Governance & Schemes Desk",
+      "title": "IITTM Bhubaneswar Successfully Completes Green Skill Development Programme with an Outstanding 90% Placement Record",
+      "tag": "CONFIRMED",
+      "sources": "www.pib.gov.in",
+      "body": "IITTM Bhubaneswar Successfully Completes Green Skill Development Programme with an Outstanding 90% Placement Record. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: www.pib.gov.in",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3720304606756274415",
+      "category": "Governance & Schemes Desk",
+      "title": "Rohit Thakur meets Union Education Minister",
+      "tag": "CONFIRMED",
+      "sources": ":: India News Calling ::",
+      "body": "Rohit Thakur meets Union Education Minister. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: :: India News Calling ::",
+        "Update: 14 hours ago"
       ]
     }
   ]
