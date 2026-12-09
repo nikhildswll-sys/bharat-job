@@ -113,43 +113,12 @@
                 <input type="text" id="categorySearchInput" placeholder="Search notices by keyword or org..." class="w-full bg-neutral-100 dark:bg-slate-800/80 border border-neutral-200 dark:border-slate-700 rounded-xl px-3.5 py-2 text-xs text-neutral-900 dark:text-white placeholder-neutral-400 focus:outline-none focus:border-blue-500">
             </div>
             <div class="text-xs font-bold text-neutral-500 dark:text-neutral-400 px-2" id="categoryCountBadge">
-                Showing 16 Notices
+                Showing 15 Notices
             </div>
         </div>
 
         <!-- 100% Pre-rendered Static Cards Grid (Zero Blank Screen Risk on Mobile) -->
         <div id="categoryGridContainer" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
-        <div class="category-card bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 hover:border-blue-500 rounded-2xl p-5 hover:shadow-md transition-all flex flex-col justify-between group" data-search="upsssc inter (12th) level recruitment 2026 uttar pradesh subordinate services selection commission (upsssc)">
-            <div>
-                <div class="flex items-center justify-between gap-2 mb-3">
-                    <span class="text-[10px] font-bold text-neutral-400 dark:text-neutral-500 uppercase tracking-wider truncate max-w-[190px]">Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)</span>
-                    <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-400 border border-emerald-200 dark:border-emerald-800">
-                        Application Open
-                    </span>
-                </div>
-                <h3 class="text-xs sm:text-sm font-bold text-neutral-900 dark:text-white group-hover:text-blue-600 transition-colors line-clamp-2 leading-snug mb-3">
-                    <a href="posts/upsssc-inter-12th-level-2026.html">UPSSSC Inter (12th) Level Recruitment 2026</a>
-                </h3>
-                <div class="flex flex-wrap items-center gap-1.5 mb-4 text-[10px] font-semibold">
-                    <span class="bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 px-2.5 py-0.5 rounded-md font-bold">1784 Posts</span>
-                    <span class="bg-neutral-100 dark:bg-slate-800 text-neutral-700 dark:text-neutral-300 px-2 py-0.5 rounded-md truncate max-w-[190px]">Online Verified</span>
-                </div>
-            </div>
-            <div class="pt-3 border-t border-neutral-100 dark:border-slate-800 flex items-center justify-between gap-2">
-                <div class="flex items-center gap-1.5 text-xs text-neutral-500 dark:text-neutral-400 font-medium font-mono">
-                    <svg class="w-3.5 h-3.5 text-blue-500 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-                    <span class="truncate max-w-[140px]">Active</span>
-                </div>
-                <div class="flex items-center gap-2">
-                    <a href="posts/upsssc-inter-12th-level-2026.html" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs transition-colors shadow-2xs">
-                        Apply &rarr;
-                    </a>
-                    <a href="posts/upsssc-inter-12th-level-2026.html" class="px-2.5 py-1.5 rounded-xl bg-neutral-100 hover:bg-neutral-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-neutral-700 dark:text-neutral-300 font-semibold text-xs transition-colors">
-                        Details
-                    </a>
-                </div>
-            </div>
-        </div>
         <div class="category-card bg-white dark:bg-slate-900 border border-neutral-200/90 dark:border-slate-800 hover:border-blue-500 rounded-2xl p-5 hover:shadow-md transition-all flex flex-col justify-between group" data-search="upsssc junior engineer je (electrical) recruitment 2026 uttar pradesh subordinate services selection commission (upsssc)">
             <div>
                 <div class="flex items-center justify-between gap-2 mb-3">
@@ -625,7 +594,7 @@
             const searchInput = document.getElementById('categorySearchInput');
             const cards = document.querySelectorAll('.category-card');
             const countBadge = document.getElementById('categoryCountBadge');
-            const total = 16;
+            const total = 15;
 
             if (searchInput) {
                 searchInput.addEventListener('input', function() {

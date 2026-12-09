@@ -1,7 +1,6 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "upsssc-inter-12th-level-2026",
     "bpsc-district-arts-culture-officer-2026",
     "uksssc-si-other-post-2026",
     "indian-coast-guard-01-2028-batch",
@@ -24,7 +23,8 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-ageqd-2026",
     "assam-rifles-technical-tradesman-2026",
     "exim-bank-mt-manager-2026",
-    "sbi-sco-rajbhasha-adhikari-2026"
+    "sbi-sco-rajbhasha-adhikari-2026",
+    "uksssc-draughtsman-other-post-2026"
   ],
   "admit_cards": [
     "rrb-concerns-form",
