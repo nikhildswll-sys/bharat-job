@@ -27,8 +27,8 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-draughtsman-other-post-2026"
   ],
   "admit_cards": [
+    "ctet-september",
     "rrb-concerns-form",
-    "allahabad-high-court-ro-aro-ca-2026",
     "uppsc-scientific-officer-2023-admit-card",
     "upsc-epfo-2026",
     "nta-ugc-net-december2026",
@@ -38,6 +38,7 @@ window.SARKARI_SLUG_ORDER = {
     "sav-bihar-class-6-2026",
     "cisf-paramadical-june-2026",
     "ssb-constable-tradesman-mar26",
+    "allahabad-high-court-ro-aro-ca-2026",
     "ssc-chsl-sep-2026",
     "uppsc-atp-november25",
     "uptet-2027-feb-exam",
