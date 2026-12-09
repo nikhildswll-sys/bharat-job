@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-aiesl-09-12-2609-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "09/12/2609/12/2026",
+        "title": "AIESL",
+        "post_name": "AIESL Vacancy 2026 - 60 Junior Aviation Technician (B1 stream), Junior Aviation Technician (B2 stream) and More PostsAIESL Vacancy 2026",
+        "vacancies": "Junior Aviation Technician (B1 stream), Junior Aviation Technician (B2 stream) and More – 60 Posts",
+        "qualification": "60 Posts",
+        "last_date": "Diploma, ITI, 12TH",
+        "notification_url": "https://aiesl.in/public/storage/careers/documents/1796303332_6b1169e465dd5.pdf",
+        "apply_url": "https://aiesl.in/public/storage/careers/documents/1796303332_6b1169e465dd5.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ssc-08-12-2608-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -263,23 +280,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Sc, M.Sc, B.Com, MBA/PGDM",
         "notification_url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
         "apply_url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiesl-04-12-2604-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "04/12/2604/12/2026",
-        "title": "AIESL",
-        "post_name": "AIESL Vacancy 2026 - 60 Junior Aviation Technician (B1 stream), Junior Aviation Technician (B2 stream) and More PostsAIESL Vacancy 2026",
-        "vacancies": "Junior Aviation Technician (B1 stream), Junior Aviation Technician (B2 stream) and More – 60 Posts",
-        "qualification": "60 Posts",
-        "last_date": "12TH, ITI, Diploma",
-        "notification_url": "https://aiesl.in/public/storage/careers/documents/1796303332_6b1169e465dd5.pdf",
-        "apply_url": "https://aiesl.in/public/storage/careers/documents/1796303332_6b1169e465dd5.pdf",
         "status": "Application Open"
     },
     {
