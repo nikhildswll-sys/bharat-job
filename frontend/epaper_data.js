@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3482196025667601261",
+      "id": "art-top-7888895705752785180",
       "category": "Jobs & Recruitment Desk",
       "title": "SMPK Chief Medical Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-990235739903911244",
+      "id": "art-top-1494105751393983177",
       "category": "Jobs & Recruitment Desk",
       "title": "DW&CW Recruitment 2026 – Apply Offline for 12 Assistant cum DEO, ANM and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-520459207521246234",
+      "id": "art-top-8125595459508447851",
       "category": "Jobs & Recruitment Desk",
       "title": "Coimbatore District Rural Development Jeep Driver Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7191298187455250149",
+      "id": "art-top-7067822058996190901",
       "category": "Jobs & Recruitment Desk",
       "title": "NITRD Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5515831330930271929",
+      "id": "art-top-3094912473227652859",
       "category": "Jobs & Recruitment Desk",
       "title": "District Supply Office Jaisalmer Fair Price Shop Dealer Recruitment 2026 – Apply Offline for 26 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6522717088967187725",
+      "id": "art-top-2492266371140884981",
       "category": "Jobs & Recruitment Desk",
       "title": "Theni Medical College Lab Technician Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1660327592269992490",
+      "id": "art-top-1888640660866165060",
       "category": "Jobs & Recruitment Desk",
       "title": "Tripura University Recruitment 2026: 4 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8907947506170258157",
+      "id": "art-edt-2138921138907334586",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 (OUT): Download December 12 and 13 Exam Hall Ticket PDF at ctet.nic.in",
       "tag": "REPORTED",
@@ -349,7 +349,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5496493926077528185",
+      "id": "art-edt-838179075120342087",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET December Admit Card 2026 Out at ctet.nic.in, Direct Download Link Here",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "CTET December Admit Card 2026 Out at ctet.nic.in, Direct Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4312091145199787904",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TNPSC CTS Hall Ticket 2026 Released: Download Interview Posts Admit Card for December 18–21 Exam",
+      "tag": "REPORTED",
+      "sources": "Sakshi Education",
+      "body": "TNPSC CTS Hall Ticket 2026 Released: Download Interview Posts Admit Card for December 18–21 Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8907672607077747684",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow",
       "tag": "REPORTED",
@@ -357,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-5005158245320497079",
+      "id": "art-edt-6149759423796291433",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -373,19 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7995174059608652860",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
-      "tag": "REPORTED",
-      "sources": "BW Education",
-      "body": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: BW Education",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-8868045389573072236",
+      "id": "art-edt-2116084711578411514",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card Download Link 2026 Out: State-Wise Hall Ticket PDF, Official Websites",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1353656887327224174",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-4930963083230509464",
+      "id": "art-eco-7853990530360967759",
       "category": "Economy & Industry Hiring",
       "title": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-564674285814440334",
+      "id": "art-eco-8514802033269418863",
       "category": "Economy & Industry Hiring",
       "title": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2679986504532960851",
+      "id": "art-eco-8354750190448338269",
+      "category": "Economy & Industry Hiring",
+      "title": "India needs faster privatisation of PSUs to boost growth, employment",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India needs faster privatisation of PSUs to boost growth, employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8463151923176033402",
       "category": "Economy & Industry Hiring",
       "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8227089116661199288",
+      "id": "art-eco-7972999322065425711",
       "category": "Economy & Industry Hiring",
       "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-548759262762039587",
+      "id": "art-eco-4497702133851030400",
       "category": "Economy & Industry Hiring",
       "title": "Indian employers plan workforce expansion for January-March 2027",
       "tag": "REPORTED",
@@ -465,71 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Indian employers plan workforce expansion for January-March 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: TechGig",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-3914333337725558899",
-      "category": "Economy & Industry Hiring",
-      "title": "Spotify is laying off 400 employees globally, India teams may be impacted",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Spotify is laying off 400 employees globally, India teams may be impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1693351356531061554",
-      "category": "Governance & Schemes Desk",
-      "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2714305680004817443",
-      "category": "Governance & Schemes Desk",
-      "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
-      "tag": "CONFIRMED",
-      "sources": "https://quettavoice.com/",
-      "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: https://quettavoice.com/",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-612540599175268706",
-      "category": "Governance & Schemes Desk",
-      "title": "WBPSC Livestock Development Assistant Notification 2026 Out, 270 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "WBPSC Livestock Development Assistant Notification 2026 Out, 270 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1787667364484484702",
-      "category": "Governance & Schemes Desk",
-      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
-      "tag": "CONFIRMED",
-      "sources": "Bankersadda",
-      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Bankersadda",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1161225968638386876",
+      "id": "art-gov-1463964909389625202",
       "category": "Governance & Schemes Desk",
       "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
       "tag": "CONFIRMED",
@@ -541,14 +493,62 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4632512664271262518",
+      "id": "art-gov-1942284442161150769",
       "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-9170253088271017039",
+      "category": "Governance & Schemes Desk",
+      "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
+      "tag": "CONFIRMED",
+      "sources": "https://quettavoice.com/",
+      "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: https://quettavoice.com/",
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9162327709443837255",
+      "category": "Governance & Schemes Desk",
+      "title": "WBPSC Livestock Development Assistant Notification 2026 Out, 270 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "WBPSC Livestock Development Assistant Notification 2026 Out, 270 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2852121406079412095",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4052741068936172964",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
         "Update: Yesterday"
       ]
     }
