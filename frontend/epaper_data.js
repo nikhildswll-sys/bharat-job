@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "OIL Recruitment 2026: Walk-in for 5 Vacancies",
+    "title": "PFI Specialist Recruitment 2026: 3 Posts, Apply Offline",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 09 December 2026",
-    "content": "OIL Recruitment 2026: Walk-in for 5 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "PFI Specialist Recruitment 2026: 3 Posts, Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6454873960939313217",
+      "id": "art-top-4036369149222353330",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OIL Recruitment 2026: Walk-in for 5 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "OIL Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 13 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3799277171240312127",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CCI Temporary Driver Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CCI Temporary Driver Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5171900983949512477",
       "category": "Jobs & Recruitment Desk",
       "title": "CESTAT Member Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8811746831548902797",
+      "id": "art-top-560557069626891606",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IOCL Mathura Refinery Apprentice Recruitment 2026 – Apply Online for 59 Trade Apprentice, Technician Apprentice Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IOCL Mathura Refinery Apprentice Recruitment 2026 – Apply Online for 59 Trade Apprentice, Technician Apprentice Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6553709254914756796",
       "category": "Jobs & Recruitment Desk",
       "title": "Kannur University Telephone Technician Recruitment 2026 - Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kannur University Telephone Technician Recruitment 2026 - Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
+        "Reported: 18 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5026776050859003798",
+      "id": "art-top-19607159980413075",
       "category": "Jobs & Recruitment Desk",
       "title": "IGM Hyderabad Medical Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1411989876605939219",
+      "id": "art-top-1858310776735937706",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Bilaspur Recruitment 2026 – Apply Offline for 73 Professor, Associate Professor and More Posts",
       "tag": "CONFIRMED",
@@ -293,51 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Bilaspur Recruitment 2026 – Apply Offline for 73 Professor, Associate Professor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6873102621575608769",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CBLU Librarian Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CBLU Librarian Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4990424945486062760",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IISER Kolkata Project Associate I (Centre for Climate and Environmental Studies) Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IISER Kolkata Project Associate I (Centre for Climate and Environmental Studies) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1259625336303588584",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SJMU Recruitment 2026: 8 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SJMU Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-9066477500355184377",
+      "id": "art-edt-2107696100193216447",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6913971217848049757",
+      "id": "art-edt-7511437729798772334",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-712737559750429109",
+      "id": "art-edt-3868984153379648671",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2527973844832055523",
+      "id": "art-edt-625858259190020932",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link shortly",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5269991218748286943",
+      "id": "art-edt-3975187166328821839",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8092546871580068363",
+      "id": "art-edt-257252972915046612",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8015230231985630870",
+      "id": "art-eco-453952752432399102",
       "category": "Economy & Industry Hiring",
       "title": "4 in 5 companies plan to hire more in FY28, but skills gap remains: Report",
       "tag": "REPORTED",
@@ -421,43 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4618316552180200412",
-      "category": "Economy & Industry Hiring",
-      "title": "Skills, not supply, are India Inc's hiring problem",
-      "tag": "REPORTED",
-      "sources": "The Hans India",
-      "body": "Skills, not supply, are India Inc's hiring problem. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Hans India",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3566955744385318809",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Hiring Intent To Rise 11.5% In FY28; Skill Gaps Remain Key Challenge: Report",
-      "tag": "REPORTED",
-      "sources": "ETV Bharat",
-      "body": "India's Hiring Intent To Rise 11.5% In FY28; Skill Gaps Remain Key Challenge: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETV Bharat",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-9181252572410440921",
-      "category": "Economy & Industry Hiring",
-      "title": "71% of Indian employers plan to expand workforce in Q1 2027: Survey",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "71% of Indian employers plan to expand workforce in Q1 2027: Survey. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8495406008878567133",
+      "id": "art-eco-3574548043049912525",
       "category": "Economy & Industry Hiring",
       "title": "Expand employment opportunities for ex-servicemen: Rajnath to corporates",
       "tag": "REPORTED",
@@ -469,19 +433,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5327357839987347419",
+      "id": "art-eco-5087789965832045252",
       "category": "Economy & Industry Hiring",
-      "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
+      "title": "GCCs cut planned hiring by 30-50% amid AI, geopolitical uncertainty: Report",
       "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "GCCs cut planned hiring by 30-50% amid AI, geopolitical uncertainty: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD News",
-        "Timeline: 9 hours ago"
+        "Source: Business Standard",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-1329534429527973790",
+      "id": "art-eco-4179632385031514214",
+      "category": "Economy & Industry Hiring",
+      "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "US financial firms to add 2,700 jobs in India as GCC expansion picks up. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: HR Katha",
+        "Timeline: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3282456599782405016",
+      "category": "Economy & Industry Hiring",
+      "title": "India GCC exports to jump 2.6x to USD 260 bn by FY31, jobs to grow slower: Report",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "India GCC exports to jump 2.6x to USD 260 bn by FY31, jobs to grow slower: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7292821934132870402",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge",
+      "tag": "REPORTED",
+      "sources": "Rediff MoneyWiz",
+      "body": "India's Hiring Intent to Rise 11.5% by FY28; Skill Gaps a Challenge. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Rediff MoneyWiz",
+        "Timeline: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7968306902299737137",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 14 hours ago"
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-3464558843730659891",
+      "id": "art-gov-7085295406516916302",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7364321056501611608",
+      "id": "art-gov-2192683001297026002",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2955011763932430918",
+      "id": "art-gov-8456289396960134146",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details",
       "tag": "CONFIRMED",
@@ -529,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5003000558715278121",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4838609143564103430",
+      "id": "art-gov-3824931039457815414",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Career Power",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-986134490354073566",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 18 hours ago"
       ]
     }
   ]

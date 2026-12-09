@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-iocl-09-12-2609-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "09/12/2609/12/2026",
+        "title": "IOCL",
+        "post_name": "IOCL Vacancy 2026 - 59 Trade Apprentice, Technician Apprentice PostsIOCL Vacancy 2026",
+        "vacancies": "Trade Apprentice, Technician Apprentice – 59 Posts",
+        "qualification": "59 Posts",
+        "last_date": "B.A, B.Com, B.Sc, Diploma, ITI",
+        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
+        "apply_url": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-iih-08-12-2608-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Graduate, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795687834.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795687834.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-programme-officer-pratapga-29-11-2629-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "29/11/2629/11/2026",
-        "title": "District Programme Officer, Pratapgarh",
-        "post_name": "District Programme Officer, Pratapgarh Vacancy 2026 - 328 Anganwadi Sahayika PostsDistrict Programme Officer, Pratapgarh Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 328 Posts",
-        "qualification": "328 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795850080.pdf",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795850080.pdf",
         "status": "Application Open"
     },
     {
