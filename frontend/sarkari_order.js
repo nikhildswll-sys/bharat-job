@@ -79,6 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-analyst-food-result-2025"
   ],
   "answer_keys": [
+    "ssc-je",
     "nfl-management-trainee",
     "supreme-court-sci-court-master",
     "supreme-court-junior-court-assistant",
@@ -92,8 +93,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
     "cisf-constable-driver-trade-test-dv-admit-card",
     "cisf-constable-fire-dv-pet-pst-exam-date",
-    "iim-cat",
-    "2026-aibe-22th-aug26"
+    "iim-cat"
   ],
   "syllabus": [
     "ctet-september",
