@@ -27,11 +27,11 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-draughtsman-other-post-2026"
   ],
   "admit_cards": [
+    "rrb-concerns-form",
+    "allahabad-high-court-ro-aro-ca-2026",
     "uppsc-scientific-officer-2023-admit-card",
     "upsc-epfo-2026",
-    "rrb-concerns-form",
     "nta-ugc-net-december2026",
-    "allahabad-high-court-ro-aro-ca-2026",
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "bihar-bssc-field-assistant-pre-result-2026",
     "bhel-artisan-various-trade-post-2026",
