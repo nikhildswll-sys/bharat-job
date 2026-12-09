@@ -52,6 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "hssc-group-d-05-2026"
   ],
   "results": [
+    "rssb-reet-mains-upper-teacher-2026",
     "rssb-forester-2026",
     "rssb-jamadar-grade-ii-2026",
     "upsc-ies-iss-2026",
@@ -75,8 +76,7 @@ window.SARKARI_SLUG_ORDER = {
     "upcisb-cooperative-bank-2026",
     "up-special-tet-2026",
     "indian-army-agniveer-cee-2026",
-    "upsssc-junior-analyst-food-result-2025",
-    "rpsc-1st-grade-teacher-2025"
+    "upsssc-junior-analyst-food-result-2025"
   ],
   "answer_keys": [
     "supreme-court-spa",

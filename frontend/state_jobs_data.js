@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 3
+        "count": 4
     },
     "haryana": {
         "name": "Haryana",
@@ -756,6 +756,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1794922282.pdf",
         "apply_url": "https://sso.rajasthan.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-mprdc-09-12-2609-12-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "09/12/2609/12/2026",
+        "title": "MPRDC",
+        "post_name": "MPRDC Vacancy 2026 - 36 Assistant General Manager, Computer Technician and More PostsMPRDC Vacancy 2026",
+        "vacancies": "Assistant General Manager, Computer Technician and More – 36 Posts",
+        "qualification": "36 Posts",
+        "last_date": "B.Sc, B.Tech/B.E",
+        "notification_url": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
+        "apply_url": "https://www.mponline.gov.in/portal/",
         "status": "Application Open"
     },
     {
