@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8841558964551219858",
+      "id": "art-top-4829569648706865514",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1196691859776561043",
+      "id": "art-top-6732064909791555331",
       "category": "Jobs & Recruitment Desk",
       "title": "KPESRB Officer Recruitment 2027: 3 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KPESRB Officer Recruitment 2027: 3 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 42 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4339231322805010768",
+      "id": "art-top-5854573158538443195",
       "category": "Jobs & Recruitment Desk",
       "title": "NIPER Hajipur Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIPER Hajipur Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1408996012639739973",
+      "id": "art-top-6059301439215465178",
       "category": "Jobs & Recruitment Desk",
       "title": "CSB-ISTR Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSB-ISTR Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3327982057794104502",
+      "id": "art-top-6424642975615436406",
       "category": "Jobs & Recruitment Desk",
       "title": "WAMUL Assistant-I Dairy (Operator) Recruitment 2026: 4 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -306,25 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WAMUL Assistant-I Dairy (Operator) Recruitment 2026: 4 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 39 minutes ago",
+        "Reported: 48 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6455602846192843175",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NITTTR Kolkata Recruitment 2026: 2 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NITTTR Kolkata Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-848796790925932900",
+      "id": "art-top-5542307846844071270",
       "category": "Jobs & Recruitment Desk",
       "title": "WCD&SC Nizamabad Recruitment 2026: 19 Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6954991639322742715",
+      "id": "art-top-7715233484316510517",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NITTTR Kolkata Recruitment 2026: 2 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NITTTR Kolkata Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-1785137449368067301",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow",
       "tag": "REPORTED",
@@ -345,11 +345,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 7 minutes ago"
+        "Published: 16 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2064118907211856137",
+      "id": "art-edt-6133497631659620701",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link shortly",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5070887810586660905",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -361,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4410391793844302498",
-      "category": "Admit Cards & Exam Desk",
-      "title": "J&K Police Constable Executive Admit Card 2026 OUT (Today) at jkssb.nic.in: Download JKSSB Constable Hall Ticket Link",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "J&K Police Constable Executive Admit Card 2026 OUT (Today) at jkssb.nic.in: Download JKSSB Constable Hall Ticket Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-1882139237712553910",
+      "id": "art-edt-5786890664866301097",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6594136577320638811",
+      "id": "art-edt-5798047057738266127",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3471457266341458264",
+      "id": "art-edt-1201733036724482857",
       "category": "Admit Cards & Exam Desk",
-      "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
+      "title": "J&K Police Constable Executive Admit Card 2026 OUT (Today) at jkssb.nic.in: Download JKSSB Constable Hall Ticket Link",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "J&K Police Constable Executive Admit Card 2026 OUT (Today) at jkssb.nic.in: Download JKSSB Constable Hall Ticket Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
+        "Source: Jagran Josh",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-1940806039101845256",
+      "id": "art-eco-5130507434685055942",
       "category": "Economy & Industry Hiring",
       "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4100554533254309985",
+      "id": "art-eco-6964704980847632376",
       "category": "Economy & Industry Hiring",
       "title": "AI give and take: 20 lakh jobs may go, 40 lakh new roles could emerge in IT sector",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5269397732640589205",
+      "id": "art-eco-8596081291400635276",
       "category": "Economy & Industry Hiring",
       "title": "Your degree may not be enough to get jobs anymore; here's how AI skills are rewriting India's...",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7682845853281152216",
+      "id": "art-eco-5092605548376812036",
       "category": "Economy & Industry Hiring",
       "title": "India's hiring intent to rise 11.5% in FY28; skill gaps remain key challenge: Report",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4384222886555042994",
+      "id": "art-eco-1202242260719085541",
       "category": "Economy & Industry Hiring",
       "title": "Audi plans 12,500 job cuts amid pressure to compete with rivals: Report",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Audi plans 12,500 job cuts amid pressure to compete with rivals: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-5478462087351111597",
+      "id": "art-eco-585641204754260",
       "category": "Economy & Industry Hiring",
       "title": "Year-Ender 2026: Big Financial Changes In India That Impacted Taxpayers, Investors And Salaried Employees; Check Month-Wise List",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2732262473619746324",
+      "id": "art-gov-980114906971976145",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2381776998744000944",
+      "id": "art-gov-9133536003516935253",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2286566067439515349",
+      "id": "art-gov-1192763200005838440",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2966938413949602383",
+      "id": "art-gov-432102590242678003",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1055567612682082811",
+      "id": "art-gov-1488783330001381343",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9023509741432511747",
+      "id": "art-gov-7550639763600554930",
       "category": "Governance & Schemes Desk",
-      "title": "GSL Director Recruitment 2026 – Apply Online",
+      "title": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GSL Director Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
+        "Source: Sakshi Education",
+        "Update: 3 hours ago"
       ]
     }
   ]
