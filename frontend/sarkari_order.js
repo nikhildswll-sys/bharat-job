@@ -52,6 +52,9 @@ window.SARKARI_SLUG_ORDER = {
     "hssc-group-d-05-2026"
   ],
   "results": [
+    "rssb-forester-2026",
+    "rssb-jamadar-grade-ii-2026",
+    "upsc-ies-iss-2026",
     "nicl-ao-2026",
     "ibps-so-xvi-2026",
     "bihar-stet-2026",
@@ -73,10 +76,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-special-tet-2026",
     "indian-army-agniveer-cee-2026",
     "upsssc-junior-analyst-food-result-2025",
-    "rpsc-1st-grade-teacher-2025",
-    "sbi-bank-clerk-mains-2025",
-    "sbi-clerk-backlog-2026",
-    "rajasthan-set-2026"
+    "rpsc-1st-grade-teacher-2025"
   ],
   "answer_keys": [
     "supreme-court-spa",
