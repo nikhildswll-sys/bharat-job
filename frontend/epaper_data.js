@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "DW&CW Recruitment 2026 – Apply Offline for 12 Assistant cum DEO, ANM and More Posts",
+    "title": "NICDC Expert – Legal & Regulatory Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 09 December 2026",
-    "content": "DW&CW Recruitment 2026 – Apply Offline for 12 Assistant cum DEO, ANM and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "NICDC Expert – Legal & Regulatory Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-173517612735922746",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NICDC Expert – Legal & Regulatory Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NICDC Expert – Legal & Regulatory Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3525453602676250406",
+      "id": "art-top-2209328808443420506",
       "category": "Jobs & Recruitment Desk",
       "title": "Coimbatore District Rural Development Jeep Driver Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Coimbatore District Rural Development Jeep Driver Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8004584914858037359",
+      "id": "art-top-1775156794334640152",
       "category": "Jobs & Recruitment Desk",
       "title": "NITRD Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -280,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NITRD Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1647318594494343352",
+      "id": "art-top-5006142773888443100",
       "category": "Jobs & Recruitment Desk",
       "title": "Tripura University Recruitment 2026: 4 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6924373211361994079",
+      "id": "art-top-6194768912387525922",
       "category": "Jobs & Recruitment Desk",
       "title": "Theni Medical College Lab Technician Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8674471426470080063",
+      "id": "art-top-2173628745513156654",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PSLSA Chairperson Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PSLSA Chairperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1464003251885403086",
       "category": "Jobs & Recruitment Desk",
       "title": "NICDC Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NICDC Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7506715880465221609",
+      "id": "art-top-1580364907411599662",
       "category": "Jobs & Recruitment Desk",
       "title": "District Supply Office Jaisalmer Fair Price Shop Dealer Recruitment 2026 – Apply Offline for 26 Posts",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "District Supply Office Jaisalmer Fair Price Shop Dealer Recruitment 2026 – Apply Offline for 26 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4938240359844394682",
+      "id": "art-edt-3537701013470146291",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 (OUT): Download December 12 and 13 Exam Hall Ticket PDF at ctet.nic.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4481653723297211571",
+      "id": "art-edt-4345655641029472292",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4307274234176088348",
+      "id": "art-edt-7169471532609927618",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT, Download Hall Ticket PDF, Direct Link",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6934728249835797230",
+      "id": "art-edt-7917294645893000732",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2316807240361465653",
+      "id": "art-edt-5179509925493228776",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2421526855125701251",
+      "id": "art-edt-9177859779034941869",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card Download Link 2026 Out: State-Wise Hall Ticket PDF, Official Websites",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2262968653104035707",
+      "id": "art-eco-4219814634172638253",
       "category": "Economy & Industry Hiring",
       "title": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8099511954974369025",
+      "id": "art-eco-6294291160368939687",
       "category": "Economy & Industry Hiring",
       "title": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1837037787204916009",
+      "id": "art-eco-2103958553506116716",
       "category": "Economy & Industry Hiring",
       "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4386561870709699774",
+      "id": "art-eco-5178951236769342143",
       "category": "Economy & Industry Hiring",
       "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
       "tag": "REPORTED",
@@ -453,23 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
-        "Timeline: 34 minutes ago"
+        "Timeline: 45 minutes ago"
       ]
     },
     {
-      "id": "art-eco-6411052500421506591",
-      "category": "Economy & Industry Hiring",
-      "title": "Karnataka targets 5 lakh textile jobs in 5 yrs, signs Rs 6,300 cr MoUs",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Karnataka targets 5 lakh textile jobs in 5 yrs, signs Rs 6,300 cr MoUs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-24308331077550117",
+      "id": "art-eco-1183761033182621735",
       "category": "Economy & Industry Hiring",
       "title": "Indian employers plan workforce expansion for January-March 2027",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-55947068149317077",
+      "id": "art-eco-8617378636496061831",
+      "category": "Economy & Industry Hiring",
+      "title": "Spotify is laying off 400 employees globally, India teams may be impacted",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Spotify is laying off 400 employees globally, India teams may be impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7582872622557243878",
       "category": "Governance & Schemes Desk",
       "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-6749529570719879803",
+      "id": "art-gov-6173410887567270011",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2758840134026545008",
+      "id": "art-gov-7449564710906983165",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4863828894320871457",
+      "id": "art-gov-8003221964332062577",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7884909770584034596",
+      "id": "art-gov-303481953992305295",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4707885076667438631",
+      "id": "art-gov-3502395321365914027",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
