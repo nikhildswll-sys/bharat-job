@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "nscl-national-seeds-2026",
     "up-anganwadi-bharti-2026",
     "bpsc-district-arts-culture-officer-2026",
     "uksssc-si-other-post-2026",
@@ -14,7 +15,6 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrc-nr-apprentice-2026",
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
-    "nscl-national-seeds-2026",
     "iocl-panipath-refinary-apprentice-2026",
     "uksssc-police-constable-2026",
     "ccl-apprentice-2026",
