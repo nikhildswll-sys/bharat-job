@@ -52,6 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "hppsc-hpas-aug26"
   ],
   "results": [
+    "nicl-ao-2026",
     "ibps-so-xvi-2026",
     "bihar-stet-2026",
     "skau-non-teaching-2026",
@@ -75,8 +76,7 @@ window.SARKARI_SLUG_ORDER = {
     "rpsc-1st-grade-teacher-2025",
     "sbi-bank-clerk-mains-2025",
     "sbi-clerk-backlog-2026",
-    "rajasthan-set-2026",
-    "up-co-operative-bank-various-post-2026"
+    "rajasthan-set-2026"
   ],
   "answer_keys": [
     "supreme-court-spa",
