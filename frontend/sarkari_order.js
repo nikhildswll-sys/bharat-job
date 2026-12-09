@@ -47,9 +47,9 @@ window.SARKARI_SLUG_ORDER = {
     "2026-mp-police-constable-sep26",
     "upsssc-excise-constable-2026",
     "uksssc-group-c-scaler-2026",
-    "supreme-court-sci-court-master-2026",
     "upsssc-stenographer-2025",
-    "hssc-group-d-05-2026"
+    "hssc-group-d-05-2026",
+    "nta-swayam-2026-2"
   ],
   "results": [
     "rssb-reet-mains-upper-teacher-2026",
@@ -79,6 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-analyst-food-result-2025"
   ],
   "answer_keys": [
+    "supreme-court-sci-court-master",
     "supreme-court-junior-court-assistant",
     "supreme-court-spa",
     "bihar-stet",
@@ -92,8 +93,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "iim-cat",
     "2026-aibe-22th-aug26",
-    "ukpsc-upper-pcs",
-    "upsssc-cane-supervisor"
+    "ukpsc-upper-pcs"
   ],
   "syllabus": [
     "ctet-september",
