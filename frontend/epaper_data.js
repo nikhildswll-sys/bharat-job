@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4944284317802636097",
+      "id": "art-top-599784889634248065",
       "category": "Jobs & Recruitment Desk",
       "title": "PFI Specialist Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9063869334902532227",
+      "id": "art-top-2096798254207750655",
       "category": "Jobs & Recruitment Desk",
       "title": "NPC Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4970712579147624510",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CGSSB Forest Guard Recruitment 2026 – Apply Online for 260 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CGSSB Forest Guard Recruitment 2026 – Apply Online for 260 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6109655059962395031",
+      "id": "art-top-2544637271548898351",
       "category": "Jobs & Recruitment Desk",
       "title": "IAV Recruitment 2026 – Apply Online for 2 Office Assistant, Office Attendant Posts",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IAV Recruitment 2026 – Apply Online for 2 Office Assistant, Office Attendant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2768088299447661789",
+      "id": "art-top-4957422286579192958",
       "category": "Jobs & Recruitment Desk",
       "title": "NPC Project Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7854131303407787915",
+      "id": "art-top-4187884850582144909",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS New Delhi Project Scientist III Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6510456933524925258",
+      "id": "art-top-8320715823132174332",
       "category": "Jobs & Recruitment Desk",
       "title": "OIL Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -337,31 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1386216813702757477",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link shortly",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-1102258025981960231",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CSIR-IIIM Project Associate II Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CSIR-IIIM Project Associate II Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 3 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1286310912528735764",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
-      "tag": "REPORTED",
-      "sources": "Deccan Herald",
-      "body": "UGC NET December 2026 admit card released; check exam dates and schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Deccan Herald",
-        "Published: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1648480948368815602",
+      "id": "art-edt-1433536436786743152",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -373,19 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5943130518258850925",
+      "id": "art-edt-6381152261143011181",
       "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 Admit Card Released: Download Hall Ticket",
+      "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
-      "sources": "Sakshi Education",
-      "body": "UGC NET December 2026 Admit Card Released: Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Deccan Herald",
+      "body": "UGC NET December 2026 admit card released; check exam dates and schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Published: 20 hours ago"
+        "Source: Deccan Herald",
+        "Published: 19 hours ago"
       ]
     },
     {
-      "id": "art-edt-3193766410742133354",
+      "id": "art-edt-4324047535390234281",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -393,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET December 2026 admit card out today on official website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 23 hours ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-6145608027121573907",
+      "id": "art-edt-641908544721609385",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -409,7 +385,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8446025019488441666",
+      "id": "art-edt-8153733334237464476",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RMS CET admit card 2026 released for Class 6 and 9 at : Check direct link to download hall tickets here",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "RMS CET admit card 2026 released for Class 6 and 9 at : Check direct link to download hall tickets here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3669571592551032452",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-954472366780375806",
       "category": "Economy & Industry Hiring",
       "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6641479027305744766",
+      "id": "art-eco-1233333156084893735",
       "category": "Economy & Industry Hiring",
       "title": "AI give and take: 20 lakh jobs may go, 40 lakh new roles could emerge in IT sector",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6024732998591594856",
+      "id": "art-eco-6670253072729327557",
       "category": "Economy & Industry Hiring",
       "title": "Your degree may not be enough to get jobs anymore; here's how AI skills are rewriting India's...",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8783777220033506792",
+      "id": "art-eco-3415481214421715700",
       "category": "Economy & Industry Hiring",
       "title": "Expand employment opportunities for ex-servicemen: Rajnath to corporates",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6665176108833081080",
+      "id": "art-eco-3022724677105795017",
       "category": "Economy & Industry Hiring",
       "title": "Year-Ender 2026: Big Financial Changes In India That Impacted Taxpayers, Investors And Salaried Employees; Check Month-Wise List",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7774891270885510897",
+      "id": "art-eco-5041682756105646688",
       "category": "Economy & Industry Hiring",
       "title": "Indian Employers Plan Major Workforce Expansion in Early 2027",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5935542262026010531",
+      "id": "art-gov-699891459483964322",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-704499026288059764",
+      "id": "art-gov-7920870462062488119",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-6667910937535771370",
+      "category": "Governance & Schemes Desk",
+      "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
+      "tag": "CONFIRMED",
+      "sources": "Hindustan Times",
+      "body": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3975875358910412557",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -505,51 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6392245551311810522",
+      "id": "art-gov-992978718144654357",
       "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी",
+      "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-9009021903547286521",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5569029049860823929",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: AglaSem News",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4040805245368785081",
+      "id": "art-gov-3628097722784405392",
       "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts",
+      "title": "CBSE Class 9, 11 Registration 2026-27 to Start Shortly: Check These Details Before Your School Uploads Them",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "CBSE Class 9, 11 Registration 2026-27 to Start Shortly: Check These Details Before Your School Uploads Them. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: 1 hour ago"
+        "Source: AglaSem News",
+        "Update: 19 hours ago"
       ]
     }
   ]
