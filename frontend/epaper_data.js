@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-585532250770642411",
+      "id": "art-top-6282414116313094826",
       "category": "Jobs & Recruitment Desk",
       "title": "Prerna Innovative Solutions Reatil Course Trainer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Prerna Innovative Solutions Reatil Course Trainer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5164752495145366318",
+      "id": "art-top-8057715709998753632",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Gandhinagar Project Associate- I Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Gandhinagar Project Associate- I Recruitment 2026: 2 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4572307800239056498",
+      "id": "art-top-6634234317856400786",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Program Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Kanpur Program Director Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 22 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-438248164347677424",
+      "id": "art-top-5210276045664549122",
       "category": "Jobs & Recruitment Desk",
       "title": "DAVV Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5286252408353616578",
+      "id": "art-top-1222456030411465978",
       "category": "Jobs & Recruitment Desk",
       "title": "DMI Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-353640103930357226",
+      "id": "art-top-2959301402559398375",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS NDDTC Project Technical Support II Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3364957305272518951",
+      "id": "art-top-399483117899513394",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Gandhinagar Research Associate I (BSE) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Gandhinagar Research Associate I (BSE) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1064463049525563292",
+      "id": "art-edt-7287082468770867236",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card Download Link 2026 Out: State-Wise Hall Ticket PDF, Official Websites",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NMMS Admit Card Download Link 2026 Out: State-Wise Hall Ticket PDF, Official Websites. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 42 minutes ago"
+        "Published: 51 minutes ago"
       ]
     },
     {
-      "id": "art-edt-7874652451840078705",
+      "id": "art-edt-8121410325961425356",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6711385673899327524",
+      "id": "art-edt-1601632409408805834",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8777160296069069354",
+      "id": "art-edt-4722529021458730249",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9001194001135533554",
+      "id": "art-edt-4278241883087688104",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2294978788026578144",
+      "id": "art-edt-1765848879039261407",
       "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link shortly",
+      "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 10 hours ago"
+        "Source: NDTV",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-2266583422665515115",
+      "id": "art-eco-4373375836177205060",
       "category": "Economy & Industry Hiring",
       "title": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom",
       "tag": "REPORTED",
@@ -417,11 +417,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 18 minutes ago"
+        "Timeline: 27 minutes ago"
       ]
     },
     {
-      "id": "art-eco-3962100462821223456",
+      "id": "art-eco-8195998678901467264",
+      "category": "Economy & Industry Hiring",
+      "title": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 55 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-4149217971395182864",
       "category": "Economy & Industry Hiring",
       "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
       "tag": "REPORTED",
@@ -433,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4202580387592987078",
-      "category": "Economy & Industry Hiring",
-      "title": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 46 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-338577849912836714",
+      "id": "art-eco-1775021095310822649",
       "category": "Economy & Industry Hiring",
       "title": "Indian employers plan workforce expansion for January-March 2027",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-245753237098227843",
+      "id": "art-eco-2940168556089280100",
       "category": "Economy & Industry Hiring",
       "title": "Spotify is laying off 400 employees globally, India teams may be impacted",
       "tag": "REPORTED",
@@ -469,31 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5220136130955673398",
+      "id": "art-eco-327361124932208786",
       "category": "Economy & Industry Hiring",
-      "title": "India GCC exports to jump 2.6x to $260B by FY31, jobs to grow slower: Report",
+      "title": "Karnataka targets 5 lakh textile jobs in 5 yrs, signs Rs 6,300 cr MoUs",
       "tag": "REPORTED",
-      "sources": "YourStory.com",
-      "body": "India GCC exports to jump 2.6x to $260B by FY31, jobs to grow slower: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "Karnataka targets 5 lakh textile jobs in 5 yrs, signs Rs 6,300 cr MoUs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: YourStory.com",
-        "Timeline: 5 hours ago"
+        "Source: The Economic Times",
+        "Timeline: 17 minutes ago"
       ]
     },
     {
-      "id": "art-gov-6881150931427146952",
-      "category": "Governance & Schemes Desk",
-      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-464166767852324090",
+      "id": "art-gov-667912292409078391",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -505,48 +493,60 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1351408917299483544",
+      "id": "art-gov-6645804231987318080",
       "category": "Governance & Schemes Desk",
-      "title": "West Bengal CM Announces 28,000 Police Personnel Appointments by 2027, 1,000 Get Appointment Letters",
+      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "West Bengal CM Announces 28,000 Police Personnel Appointments by 2027, 1,000 Get Appointment Letters. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Bankersadda",
+      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
+        "Source: Bankersadda",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-4713065143347853543",
+      "id": "art-gov-7823763464935142938",
       "category": "Governance & Schemes Desk",
-      "title": "UPPSC Results on Hold: HC Stays PCS 2024 Quash Order",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "UPPSC Results on Hold: HC Stays PCS 2024 Quash Order. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1670567342477476190",
-      "category": "Governance & Schemes Desk",
-      "title": "RBI Grade A Preparation Strategy 2026, How to Crack in First Attempt?",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "RBI Grade A Preparation Strategy 2026, How to Crack in First Attempt?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-537333058578074352",
+      "id": "art-gov-8696839245601344104",
+      "category": "Governance & Schemes Desk",
+      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-2848515004517724814",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
       "sources": "Adda247",
       "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2273575989143163171",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
         "Update: Yesterday"
