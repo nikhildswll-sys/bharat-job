@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-aiims-raebareli-09-12-2609-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "09/12/2609/12/2026",
+        "title": "AIIMS Raebareli",
+        "post_name": "AIIMS Raebareli Vacancy 2026 - 82 Professor, Associate Professor and More PostsAIIMS Raebareli Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 82 Posts",
+        "qualification": "82 Posts",
+        "last_date": "MBBS, DNB, MS/MD, M.Ch, DM",
+        "notification_url": "https://www.aiimsrbl.edu.in",
+        "apply_url": "https://www.aiimsrbl.edu.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-iocl-09-12-2609-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Graduate, Post Graduate, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795875382",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795875382",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-programme-officer-amroha-29-11-2629-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "29/11/2629/11/2026",
-        "title": "District Programme Officer Amroha",
-        "post_name": "District Programme Officer Amroha Vacancy 2026 - 155 Anganwadi Sahayika PostsDistrict Programme Officer Amroha Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 155 Posts",
-        "qualification": "155 Posts",
-        "last_date": "12TH, Graduate, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795687834.pdf",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795687834.pdf",
         "status": "Application Open"
     },
     {
