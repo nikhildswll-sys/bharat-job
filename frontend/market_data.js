@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "09 Dec 2026 | 08:01 AM IST",
+    "timestamp": "09 Dec 2026 | 08:11 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -97,17 +97,17 @@ window.ROZGAR_MARKET = {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 61.02,
-            "change": "+0.16",
-            "percent": "+0.27%",
+            "rate": 61.01,
+            "change": "+0.15",
+            "percent": "+0.25%",
             "is_up": true
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 71.56,
-            "change": "-0.00",
+            "rate": 71.55,
+            "change": "-0.01",
             "percent": "-0.01%",
             "is_up": false
         },
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹128,290",
-            "raw_price": 128290.0,
+            "price": "₹128,030",
+            "raw_price": 128030.0,
             "percent": "-0.68%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹117,510",
-            "raw_price": 117510.0,
+            "price": "₹117,280",
+            "raw_price": 117280.0,
             "percent": "-0.68%",
             "is_up": false
         },
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-0.78%",
+            "percent": "-0.97%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$90.97 (₹8,417)",
-            "raw_price": 90.97,
-            "percent": "+0.24%",
+            "price": "$90.86 (₹8,407)",
+            "raw_price": 90.86,
+            "percent": "+0.12%",
             "is_up": true
         }
     ],
