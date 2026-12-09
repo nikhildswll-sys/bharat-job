@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3879658092828293906",
+      "id": "art-top-3702274146303278337",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Goa Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIT Goa Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 42 minutes ago",
+        "Reported: 52 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7066014142093644902",
+      "id": "art-top-2285341801328863297",
       "category": "Jobs & Recruitment Desk",
       "title": "IPFT Young Professional-I Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -267,25 +267,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IPFT Young Professional-I Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7657478511914699287",
+      "id": "art-top-310124638709283785",
       "category": "Jobs & Recruitment Desk",
-      "title": "Panjab University Recruitment 2026: Walk-in for 7 Vacancies",
+      "title": "NDMA Duty Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Panjab University Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NDMA Duty Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8847752796026078745",
+      "id": "art-top-837264585601617373",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8409964835927479221",
+      "id": "art-top-5661905921094855834",
       "category": "Jobs & Recruitment Desk",
       "title": "GP Mumbai Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GP Mumbai Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4816630262891733199",
+      "id": "art-top-2826148253279819575",
       "category": "Jobs & Recruitment Desk",
       "title": "KPESRB Officer Recruitment 2027: 3 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6501266284818804302",
+      "id": "art-top-6938274143986200070",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Pune Project Associate II (Biology) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IISER Pune Project Associate II (Biology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8196253440478638491",
+      "id": "art-edt-2636401030913841776",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow",
       "tag": "REPORTED",
@@ -345,59 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-852320252148060107",
-      "category": "Admit Cards & Exam Desk",
-      "title": "J&K Police Constable Executive Admit Card 2026 OUT (Today) at jkssb.nic.in: Download JKSSB Constable Hall Ticket Link",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "J&K Police Constable Executive Admit Card 2026 OUT (Today) at jkssb.nic.in: Download JKSSB Constable Hall Ticket Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
         "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-2505057821155561108",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
-      "tag": "REPORTED",
-      "sources": "BW Education",
-      "body": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: BW Education",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-356621397373875151",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
-      "tag": "REPORTED",
-      "sources": "Deccan Herald",
-      "body": "UGC NET December 2026 admit card released; check exam dates and schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Deccan Herald",
-        "Published: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1230545830970156953",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 admit card out today on official website",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "UGC NET December 2026 admit card out today on official website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-5408837846775743215",
+      "id": "art-edt-6270095327152524900",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link shortly",
       "tag": "REPORTED",
@@ -409,79 +361,127 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1761162985016513136",
-      "category": "Economy & Industry Hiring",
-      "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
+      "id": "art-edt-4004750670386329131",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Deccan Herald",
+      "body": "UGC NET December 2026 admit card released; check exam dates and schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: HR Katha",
-        "Timeline: 5 hours ago"
+        "Source: Deccan Herald",
+        "Published: 23 hours ago"
       ]
     },
     {
-      "id": "art-eco-7707011414618163154",
+      "id": "art-edt-2168994722990994706",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
+      "tag": "REPORTED",
+      "sources": "BW Education",
+      "body": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: BW Education",
+        "Published: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2258922257068262095",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 admit card out today on official website",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "UGC NET December 2026 admit card out today on official website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-8913983766960332741",
+      "category": "Admit Cards & Exam Desk",
+      "title": "J&K Police Constable Executive Admit Card 2026 at jkssb.nic.in: Steps To Download JKSSB Constable Hall Ticket Link",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "J&K Police Constable Executive Admit Card 2026 at jkssb.nic.in: Steps To Download JKSSB Constable Hall Ticket Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5003044444915817650",
       "category": "Economy & Industry Hiring",
-      "title": "Spotify is laying off 400 employees globally, India teams may be impacted",
+      "title": "Explained: PM Modi’s ‘job’ question to industry",
+      "tag": "REPORTED",
+      "sources": "The New Indian Express",
+      "body": "Explained: PM Modi’s ‘job’ question to industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The New Indian Express",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-2507693983457724194",
+      "category": "Economy & Industry Hiring",
+      "title": "Sandeep Das: India's Entry-Level IT Salaries Haven't Moved in 20 Years While CEO Pay Rose Up to 80x",
+      "tag": "REPORTED",
+      "sources": "BigGo Finance",
+      "body": "Sandeep Das: India's Entry-Level IT Salaries Haven't Moved in 20 Years While CEO Pay Rose Up to 80x. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BigGo Finance",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-7663256195805001254",
+      "category": "Economy & Industry Hiring",
+      "title": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6843579380417525417",
+      "category": "Economy & Industry Hiring",
+      "title": "IIT Madras vs IIT Delhi vs IIT Bombay vs IIT Kanpur: Which campus leads in placements, median salary and job offers?",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "IIT Madras vs IIT Delhi vs IIT Bombay vs IIT Kanpur: Which campus leads in placements, median salary and job offers?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-3913336238929393133",
+      "category": "Economy & Industry Hiring",
+      "title": "Startup jobs pay more, but are they worth the risk?",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Spotify is laying off 400 employees globally, India teams may be impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Startup jobs pay more, but are they worth the risk?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 2 hours ago"
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-1720620081310837734",
+      "id": "art-eco-9000273569696957077",
       "category": "Economy & Industry Hiring",
-      "title": "India GCC exports to jump 2.6x to $260B by FY31, jobs to grow slower: Report",
+      "title": "As Goldman Sachs blamed AI for over 208,000 job cuts in the US since 2023, here's one 'tech role' that is",
       "tag": "REPORTED",
-      "sources": "YourStory.com",
-      "body": "India GCC exports to jump 2.6x to $260B by FY31, jobs to grow slower: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "As Goldman Sachs blamed AI for over 208,000 job cuts in the US since 2023, here's one 'tech role' that is. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: YourStory.com",
-        "Timeline: 2 hours ago"
+        "Source: The Times of India",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-7772212472600846440",
-      "category": "Economy & Industry Hiring",
-      "title": "Your degree may not be enough to get jobs anymore; here's how AI skills are rewriting India's...",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Your degree may not be enough to get jobs anymore; here's how AI skills are rewriting India's.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2486196924817313678",
-      "category": "Economy & Industry Hiring",
-      "title": "India's hiring intent to rise 11.5% in FY28; skill gaps remain key challenge: Report",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld.com",
-      "body": "India's hiring intent to rise 11.5% in FY28; skill gaps remain key challenge: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld.com",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-201408795046551018",
-      "category": "Economy & Industry Hiring",
-      "title": "6500 former Jet Airways employees begin receiving pending dues",
-      "tag": "REPORTED",
-      "sources": "TravelBiz Monitor",
-      "body": "6500 former Jet Airways employees begin receiving pending dues. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: TravelBiz Monitor",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6472143436802558107",
+      "id": "art-gov-365449702351958257",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-210564468288574590",
+      "id": "art-gov-4386700154652617219",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7997198402447120260",
+      "id": "art-gov-7688602486339626528",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 21 hours ago"
+        "Update: 22 hours ago"
       ]
     },
     {
-      "id": "art-gov-4807080038433099526",
+      "id": "art-gov-685039035957026409",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -529,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-527514600925453086",
-      "category": "Governance & Schemes Desk",
-      "title": "GSL Director Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GSL Director Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4474019662886098520",
+      "id": "art-gov-2243411203858657018",
       "category": "Governance & Schemes Desk",
       "title": "DNHDD Samagra Shiksha Teacher Recruitment 2026: 221 Posts",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-175031348997521365",
+      "category": "Governance & Schemes Desk",
+      "title": "GSL Director Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GSL Director Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
       ]
     }
   ]

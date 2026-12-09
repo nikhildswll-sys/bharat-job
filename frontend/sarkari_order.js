@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-draughtsman-other-post-2026"
   ],
   "admit_cards": [
+    "upsc-epfo-2026",
     "rrb-concerns-form",
     "nta-ugc-net-december2026",
     "allahabad-high-court-ro-aro-ca-2026",
@@ -48,8 +49,7 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-sci-court-master-2026",
     "upsssc-stenographer-2025",
     "hssc-group-d-05-2026",
-    "nta-swayam-2026-2",
-    "hppsc-hpas-aug26"
+    "nta-swayam-2026-2"
   ],
   "results": [
     "nicl-ao-2026",
@@ -104,8 +104,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-school-teacher-tre-4-0",
     "aai-junior-executive-manager",
     "nielit-ccc-exam",
-    "2026-bank-of-baroda-lbo-aug26",
-    "upsc-epfo"
+    "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
     "up-polytechnic-jeecup",
