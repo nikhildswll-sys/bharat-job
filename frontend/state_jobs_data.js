@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-programme-officer-saharanp-09-12-2609-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "09/12/2609/12/2026",
+        "title": "District Programme Officer Saharanpur",
+        "post_name": "District Programme Officer Saharanpur Vacancy 2026 - 472 Anganwadi Sahayika PostsDistrict Programme Officer Saharanpur Anganwadi Sahayika Vacancy 2026",
+        "vacancies": "Anganwadi Sahayika – 472 Posts",
+        "qualification": "472 Posts",
+        "last_date": "12TH, Graduate, Post Graduate, Intermediate",
+        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
+        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-district-programme-officer-muzaffar-09-12-2609-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1795849969_54e07495.pdf",
         "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1795849969_54e07495.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-programme-officer-sultanpu-29-11-2629-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "29/11/2629/11/2026",
-        "title": "District Programme Officer, Sultanpur",
-        "post_name": "District Programme Officer, Sultanpur Vacancy 2026 - 106 Anganwadi Sahayika PostsDistrict Programme Officer, Sultanpur Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 106 Posts",
-        "qualification": "106 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795865565.pdf",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795865565.pdf",
         "status": "Application Open"
     },
     {
