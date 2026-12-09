@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4573956680169902025",
+      "id": "art-top-1240128164952423540",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7437037757778098853",
+      "id": "art-top-2715411061607643139",
       "category": "Jobs & Recruitment Desk",
       "title": "KPESRB Officer Recruitment 2027: 3 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1890206294223260928",
+      "id": "art-top-8746546393135184458",
       "category": "Jobs & Recruitment Desk",
       "title": "NIPER Hajipur Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5155792455344721287",
+      "id": "art-top-6384578466422339801",
       "category": "Jobs & Recruitment Desk",
       "title": "CSB-ISTR Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2296048034050681154",
+      "id": "art-top-1134210334081378765",
       "category": "Jobs & Recruitment Desk",
       "title": "WAMUL Assistant-I Dairy (Operator) Recruitment 2026: 4 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2279730845887960797",
+      "id": "art-top-26284937515409451",
       "category": "Jobs & Recruitment Desk",
       "title": "WCD&SC Nizamabad Recruitment 2026: 19 Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-74194724823039013",
+      "id": "art-top-6690377358515619481",
       "category": "Jobs & Recruitment Desk",
-      "title": "NITTTR Kolkata Recruitment 2026: 2 Vacancies, Apply Online",
+      "title": "Jadavpur University Operator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NITTTR Kolkata Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Jadavpur University Operator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6418599950859966218",
+      "id": "art-edt-3641817305769415247",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 46 minutes ago"
+        "Published: 56 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1235077649552723952",
+      "id": "art-edt-1467013082185224377",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link shortly",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3294472786218220040",
+      "id": "art-edt-6267371257343810466",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-656967095253960289",
+      "id": "art-edt-7270747063706306423",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1877910055885019454",
+      "id": "art-edt-5219146460218454337",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4372669338217162881",
+      "id": "art-edt-5164943428495094016",
       "category": "Admit Cards & Exam Desk",
-      "title": "J&K Police Constable Executive Admit Card 2026 OUT (Today) at jkssb.nic.in: Download JKSSB Constable Hall Ticket Link",
+      "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "J&K Police Constable Executive Admit Card 2026 OUT (Today) at jkssb.nic.in: Download JKSSB Constable Hall Ticket Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
+        "Source: NDTV",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-825325523834699850",
+      "id": "art-eco-506565737488236012",
       "category": "Economy & Industry Hiring",
       "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
       "tag": "REPORTED",
@@ -421,43 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1717704677269430762",
-      "category": "Economy & Industry Hiring",
-      "title": "Spotify is laying off 400 employees globally, India teams may be impacted",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Spotify is laying off 400 employees globally, India teams may be impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-3006952868632784280",
-      "category": "Economy & Industry Hiring",
-      "title": "Your degree may not be enough to get jobs anymore; here's how AI skills are rewriting India's...",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Your degree may not be enough to get jobs anymore; here's how AI skills are rewriting India's.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1418317771123908625",
-      "category": "Economy & Industry Hiring",
-      "title": "India's hiring intent to rise 11.5% in FY28; skill gaps remain key challenge: Report",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld.com",
-      "body": "India's hiring intent to rise 11.5% in FY28; skill gaps remain key challenge: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld.com",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8401254006345922821",
+      "id": "art-eco-2249855682338458034",
       "category": "Economy & Industry Hiring",
       "title": "AI give and take: 20 lakh jobs may go, 40 lakh new roles could emerge in IT sector",
       "tag": "REPORTED",
@@ -469,19 +433,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2922473507926967601",
+      "id": "art-eco-3373981776429660666",
       "category": "Economy & Industry Hiring",
-      "title": "Year-Ender 2026: Big Financial Changes In India That Impacted Taxpayers, Investors And Salaried Employees; Check Month-Wise List",
+      "title": "Your degree may not be enough to get jobs anymore; here's how AI skills are rewriting India's...",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Year-Ender 2026: Big Financial Changes In India That Impacted Taxpayers, Investors And Salaried Employees; Check Month-Wise List. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "Your degree may not be enough to get jobs anymore; here's how AI skills are rewriting India's.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Timeline: 6 hours ago"
+        "Source: Moneycontrol.com",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-705260128011071112",
+      "id": "art-eco-4964099013988759733",
+      "category": "Economy & Industry Hiring",
+      "title": "India's hiring intent to rise 11.5% in FY28; skill gaps remain key challenge: Report",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld.com",
+      "body": "India's hiring intent to rise 11.5% in FY28; skill gaps remain key challenge: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld.com",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3084513133575592024",
+      "category": "Economy & Industry Hiring",
+      "title": "Skills, not supply, are India Inc's hiring problem",
+      "tag": "REPORTED",
+      "sources": "The Hans India",
+      "body": "Skills, not supply, are India Inc's hiring problem. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Hans India",
+        "Timeline: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1842505311245470913",
+      "category": "Economy & Industry Hiring",
+      "title": "India leads global hiring outlook for Jan-March 2027; 71% of employers planning to increase their workforc",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India leads global hiring outlook for Jan-March 2027; 71% of employers planning to increase their workforc. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6373900553211610765",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,31 +493,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1590325783757989195",
+      "id": "art-gov-8420240625269248117",
       "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
+        "Source: AglaSem News",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8674223824715289281",
+      "id": "art-gov-8282181531005797090",
       "category": "Governance & Schemes Desk",
-      "title": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details",
+      "title": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 20 hours ago"
+        "Source: Sakshi Education",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-4976479576379537858",
+      "id": "art-gov-4348077961379909444",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE Class 9, 11 Registration 2026-27 to Start Shortly: Check These Details Before Your School Uploads Them",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "CBSE Class 9, 11 Registration 2026-27 to Start Shortly: Check These Details Before Your School Uploads Them. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8911505176026171442",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी",
       "tag": "CONFIRMED",
@@ -529,27 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4114235372111953059",
+      "id": "art-gov-1821864929876711014",
       "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "title": "Gujarat TET-I 2027: Apply Dec 15-25, Exam on Feb 14",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "Gujarat TET-I 2027: Apply Dec 15-25, Exam on Feb 14. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-35331733998242083",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 4 hours ago"
+        "Source: AglaSem News",
+        "Update: Yesterday"
       ]
     }
   ]
