@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-programme-officer-muzaffar-09-12-2609-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "09/12/2609/12/2026",
+        "title": "District Programme Officer Muzaffarnagar",
+        "post_name": "District Programme Officer Muzaffarnagar Vacancy 2026 - 250 Anganwadi Sahayika PostsDistrict Programme Officer Muzaffarnagar Anganwadi Sahayika Vacancy 2026",
+        "vacancies": "Anganwadi Sahayika – 250 Posts",
+        "qualification": "250 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
+        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-gsvm-09-12-2609-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795865565.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795865565.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-programme-officer-jhansi-29-11-2629-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "29/11/2629/11/2026",
-        "title": "District Programme Officer, Jhansi",
-        "post_name": "District Programme Officer, Jhansi Vacancy 2026 - 57 Anganwadi Sahayika PostsDistrict Programme Officer, Jhansi Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 57 Posts",
-        "qualification": "57 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795782732.pdf",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795782732.pdf",
         "status": "Application Open"
     },
     {
