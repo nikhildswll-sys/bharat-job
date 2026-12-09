@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7172577929818878844",
+      "id": "art-top-1616359362104034006",
       "category": "Jobs & Recruitment Desk",
       "title": "OIL Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OIL Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 43 minutes ago",
+        "Reported: 54 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3179441565556621267",
+      "id": "art-top-1571065322892175359",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-IIIM Project Associate II Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSIR-IIIM Project Associate II Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1676750286017882027",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NCERT Senior Research Associate (Social Science Education) Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NCERT Senior Research Associate (Social Science Education) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2875810335830110150",
+      "id": "art-top-6038751544376911615",
       "category": "Jobs & Recruitment Desk",
       "title": "BEL Senior Assistant Engineer Recruitment 2026 Notification Out – Apply Online for 33 Posts",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BEL Senior Assistant Engineer Recruitment 2026 Notification Out – Apply Online for 33 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 minutes ago",
+        "Reported: 26 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-262201166058466002",
+      "id": "art-top-5190678615110903460",
       "category": "Jobs & Recruitment Desk",
       "title": "CCI Temporary Driver Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CCI Temporary Driver Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3825059373145887149",
+      "id": "art-top-1931924483052861718",
       "category": "Jobs & Recruitment Desk",
       "title": "CESTAT Member Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,69 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-116808648850186118",
+      "id": "art-top-6034121789370236728",
       "category": "Jobs & Recruitment Desk",
-      "title": "IOCL Mathura Refinery Apprentice Recruitment 2026 – Apply Online for 59 Trade Apprentice, Technician Apprentice Posts",
+      "title": "A&N Police ITI Trade Apprentices Recruitment 2026: 285 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IOCL Mathura Refinery Apprentice Recruitment 2026 – Apply Online for 59 Trade Apprentice, Technician Apprentice Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "A&N Police ITI Trade Apprentices Recruitment 2026: 285 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 34 minutes ago",
+        "Reported: 9 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4462143245041548616",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Kannur University Telephone Technician Recruitment 2026 - Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Kannur University Telephone Technician Recruitment 2026 - Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-409267384923454160",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6389532394107253311",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
-      "tag": "REPORTED",
-      "sources": "Deccan Herald",
-      "body": "UGC NET December 2026 admit card released; check exam dates and schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Deccan Herald",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6862481193116315902",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
-      "tag": "REPORTED",
-      "sources": "BW Education",
-      "body": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: BW Education",
-        "Published: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8178308877726305600",
+      "id": "art-edt-7684484398514725420",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link shortly",
       "tag": "REPORTED",
@@ -385,7 +349,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4873397662029538045",
+      "id": "art-edt-7123001982288428288",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1600518987261634580",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
+      "tag": "REPORTED",
+      "sources": "BW Education",
+      "body": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: BW Education",
+        "Published: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4070571138692787822",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
+      "tag": "REPORTED",
+      "sources": "Deccan Herald",
+      "body": "UGC NET December 2026 admit card released; check exam dates and schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Deccan Herald",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4747269295304913107",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8536792182837772134",
+      "id": "art-edt-8006965338405447577",
       "category": "Admit Cards & Exam Desk",
       "title": "Central Teacher Eligibility Test 2026 Admit Card Soon: Check Expected Release Date, Details Here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6587882930819179561",
+      "id": "art-eco-8665488589026982565",
       "category": "Economy & Industry Hiring",
       "title": "4 in 5 companies plan to hire more in FY28, but skills gap remains: Report",
       "tag": "REPORTED",
@@ -421,43 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-833985164170633019",
-      "category": "Economy & Industry Hiring",
-      "title": "Skills, not supply, are India Inc's hiring problem",
-      "tag": "REPORTED",
-      "sources": "The Hans India",
-      "body": "Skills, not supply, are India Inc's hiring problem. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Hans India",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1940418847295188038",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Hiring Intent To Rise 11.5% In FY28; Skill Gaps Remain Key Challenge: Report",
-      "tag": "REPORTED",
-      "sources": "ETV Bharat",
-      "body": "India's Hiring Intent To Rise 11.5% In FY28; Skill Gaps Remain Key Challenge: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETV Bharat",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3836222322878847986",
-      "category": "Economy & Industry Hiring",
-      "title": "71% of Indian employers plan to expand workforce in Q1 2027: Survey",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "71% of Indian employers plan to expand workforce in Q1 2027: Survey. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6248567191889740746",
+      "id": "art-eco-853713538339118904",
       "category": "Economy & Industry Hiring",
       "title": "Expand employment opportunities for ex-servicemen: Rajnath to corporates",
       "tag": "REPORTED",
@@ -469,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4444567833226308653",
+      "id": "art-eco-6735778394121622655",
       "category": "Economy & Industry Hiring",
       "title": "GCCs cut planned hiring by 30-50% amid AI, geopolitical uncertainty: Report",
       "tag": "REPORTED",
@@ -481,7 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5083796439232707245",
+      "id": "art-eco-3411912272130662573",
+      "category": "Economy & Industry Hiring",
+      "title": "US financial firms to add 2,700 jobs in India as GCC expansion picks up",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "US financial firms to add 2,700 jobs in India as GCC expansion picks up. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: HR Katha",
+        "Timeline: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4480807244885854892",
+      "category": "Economy & Industry Hiring",
+      "title": "India GCC exports to jump 2.6x to USD 260 bn by FY31, jobs to grow slower: Report",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "India GCC exports to jump 2.6x to USD 260 bn by FY31, jobs to grow slower: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1288749250981563167",
+      "category": "Economy & Industry Hiring",
+      "title": "Indian Employers Plan Major Workforce Expansion in Early 2027",
+      "tag": "REPORTED",
+      "sources": "Rediff MoneyWiz",
+      "body": "Indian Employers Plan Major Workforce Expansion in Early 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Rediff MoneyWiz",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9139836258981945361",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5853646556013066278",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-527099367897821609",
+      "id": "art-gov-3913289054933707438",
       "category": "Governance & Schemes Desk",
       "title": "UP Home Guard Recruitment 2026: Irregularities Found in Medical and Height Measurement, Check Details Here",
       "tag": "CONFIRMED",
@@ -517,39 +505,51 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3701521339813473367",
+      "id": "art-gov-1844733898173401273",
       "category": "Governance & Schemes Desk",
-      "title": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times",
+      "title": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी",
       "tag": "CONFIRMED",
-      "sources": "Hindustan Times",
-      "body": "CRPF Recruitment 2026: Apply for ASI and Head Constable posts at crpf.mha.gov.in, details here | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB NTPC UG Exam Date 2027 Out: रेलवे एनटीपीसी यूजी एग्जाम डेट नोटिस जारी. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hindustan Times",
+        "Source: Jagran Josh",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3555189177165298824",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5810659481902403019",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1093850750529140306",
+      "id": "art-gov-103654590731757858",
       "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December",
+      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "DSSSB MTS Recruitment 2026: 1,075 Posts for Class 10 Pass, Apply by 11 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2916370109967219398",
-      "category": "Governance & Schemes Desk",
-      "title": "CBSE Class 9, 11 Registration 2026-27 to Start Shortly: Check These Details Before Your School Uploads Them",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CBSE Class 9, 11 Registration 2026-27 to Start Shortly: Check These Details Before Your School Uploads Them. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 17 hours ago"
+        "Source: Career Power",
+        "Update: Yesterday"
       ]
     }
   ]
