@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-draughtsman-other-post-2026"
   ],
   "admit_cards": [
+    "uppsc-scientific-officer-2023-admit-card",
     "upsc-epfo-2026",
     "rrb-concerns-form",
     "nta-ugc-net-december2026",
@@ -48,8 +49,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-group-c-scaler-2026",
     "supreme-court-sci-court-master-2026",
     "upsssc-stenographer-2025",
-    "hssc-group-d-05-2026",
-    "nta-swayam-2026-2"
+    "hssc-group-d-05-2026"
   ],
   "results": [
     "nicl-ao-2026",
