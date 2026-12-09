@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3329186117713810980",
+      "id": "art-top-4774301605075545952",
       "category": "Jobs & Recruitment Desk",
       "title": "Tripura University Recruitment 2026: 4 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1260365050417520053",
+      "id": "art-top-958331466254613979",
       "category": "Jobs & Recruitment Desk",
       "title": "Theni Medical College Lab Technician Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7421867699167990613",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PSLSA Chairperson Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PSLSA Chairperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8413116238830278896",
+      "id": "art-top-3371487172419085522",
       "category": "Jobs & Recruitment Desk",
       "title": "NITRD Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -293,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NITRD Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7951899375373593913",
+      "id": "art-top-7039926959099197038",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PSLSA Chairperson Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PSLSA Chairperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6849501502142708868",
       "category": "Jobs & Recruitment Desk",
       "title": "IFFCO Recruitment 2026 – Apply Online for 15 Diploma, ITI Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1783632504029723449",
+      "id": "art-top-1851233403910053429",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Goa Nurse Recruitment 2026: Walk-in for 2 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-335357501660493345",
+      "id": "art-top-6327011016023835278",
       "category": "Jobs & Recruitment Desk",
       "title": "DDU Hospital Recruitment 2026 – Walk-in for 2 Senior Resident (Adhoc) Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3726919021971634882",
+      "id": "art-edt-2568200339998918539",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 (OUT): Download December 12 and 13 Exam Hall Ticket PDF at ctet.nic.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1779095289543354497",
+      "id": "art-edt-541243445021573853",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-7545722858757363034",
+      "id": "art-edt-102181440800287912",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5055005650583019979",
+      "id": "art-edt-1803301225635201425",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT, Download Hall Ticket PDF, Direct Link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4575510358519359449",
+      "id": "art-edt-3632170439152029957",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Admit Card Download Link 2026 Out: State-Wise Hall Ticket PDF, Official Websites",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4759980540167546344",
+      "id": "art-edt-2254608066570789825",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7075697202434759965",
+      "id": "art-eco-3786133517284224457",
       "category": "Economy & Industry Hiring",
       "title": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-817073720026428469",
+      "id": "art-eco-344964916900073607",
       "category": "Economy & Industry Hiring",
       "title": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8472292711396926054",
+      "id": "art-eco-4951111448403665155",
       "category": "Economy & Industry Hiring",
       "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-895994751139948934",
+      "id": "art-eco-1125253336441446633",
       "category": "Economy & Industry Hiring",
       "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
-        "Timeline: 4 minutes ago"
+        "Timeline: 15 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8869897583630280168",
+      "id": "art-eco-3486876715987564608",
       "category": "Economy & Industry Hiring",
       "title": "Indian employers plan workforce expansion for January-March 2027",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Indian employers plan workforce expansion for January-March 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: TechGig",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-5748084701793879478",
+      "id": "art-eco-3519349926944146175",
       "category": "Economy & Industry Hiring",
       "title": "Spotify is laying off 400 employees globally, India teams may be impacted",
       "tag": "REPORTED",
@@ -477,79 +477,79 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Spotify is laying off 400 employees globally, India teams may be impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-7467429764953627242",
+      "id": "art-gov-8786902563218505164",
       "category": "Governance & Schemes Desk",
-      "title": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra",
+      "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DD News",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5003808434899646033",
-      "category": "Governance & Schemes Desk",
-      "title": "Yogi Adityanath distributes 51,000 tablets in Meerut, hails city’s global sports goods industry",
-      "tag": "CONFIRMED",
-      "sources": "Open Magazine",
-      "body": "Yogi Adityanath distributes 51,000 tablets in Meerut, hails city’s global sports goods industry. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Open Magazine",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6105215614941458302",
-      "category": "Governance & Schemes Desk",
-      "title": "Students Force a Funding Shift: France Pledges €2 Billion for Education After Months of Protests",
-      "tag": "CONFIRMED",
-      "sources": "Savage Minds | Substack",
-      "body": "Students Force a Funding Shift: France Pledges €2 Billion for Education After Months of Protests. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Savage Minds | Substack",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-1620132326489663593",
-      "category": "Governance & Schemes Desk",
-      "title": "Royal Mail to offer driving lessons in youth employment scheme",
-      "tag": "CONFIRMED",
-      "sources": "Personnel Today",
-      "body": "Royal Mail to offer driving lessons in youth employment scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Personnel Today",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-97070740016703283",
-      "category": "Governance & Schemes Desk",
-      "title": "Indonesia expands skills training access to boost youth employability",
-      "tag": "CONFIRMED",
-      "sources": "hrsea.economictimes.indiatimes.com",
-      "body": "Indonesia expands skills training access to boost youth employability. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: hrsea.economictimes.indiatimes.com",
+        "Source: PW",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8269919905528347861",
+      "id": "art-gov-8629831822930677597",
       "category": "Governance & Schemes Desk",
-      "title": "Royal Mail plans to hire 20,000 young people by 2030 and fund driving licences",
+      "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
-      "sources": "Direct Commerce Association",
-      "body": "Royal Mail plans to hire 20,000 young people by 2030 and fund driving licences. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "quettavoice.com",
+      "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Direct Commerce Association",
-        "Update: 8 minutes ago"
+        "Source: quettavoice.com",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-6179269581237755605",
+      "category": "Governance & Schemes Desk",
+      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
+      "tag": "CONFIRMED",
+      "sources": "Bankersadda",
+      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bankersadda",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-24569842152131259",
+      "category": "Governance & Schemes Desk",
+      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9216040341365833784",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8356221443381389901",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
       ]
     }
   ]
