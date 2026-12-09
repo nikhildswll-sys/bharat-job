@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 8
+        "count": 9
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Graduate, Post Graduate, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795875382",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1795875382",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-biada-09-12-2609-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "09/12/2609/12/2026",
+        "title": "BIADA",
+        "post_name": "BIADA Vacancy 2026 - 92 Draftsman, Manager and More PostsBIADA Vacancy 2026",
+        "vacancies": "Draftsman, Manager and More – 92 Posts",
+        "qualification": "92 Posts",
+        "last_date": "B.B.A, B.Tech/B.E, BCA, CA, Diploma, LLB, M.Plan, MBA/PGDM, MCA, PGDM",
+        "notification_url": "https://biada1.bihar.gov.in/UploadFile/LatestNews/2026/Dec/09-Dec-2026/IMG_c740dc4e-4cf1-4d54-831e-3c78c0174d4e.pdf",
+        "apply_url": "https://biada1.bihar.gov.in/Recruitment.aspx",
         "status": "Application Open"
     },
     {
@@ -1218,13 +1235,13 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "punjab-pilbs-04-12-2604-12-2026",
+        "id": "punjab-pilbs-09-12-2609-12-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
         "state_color": "yellow",
         "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "04/12/2604/12/2026",
+        "post_date": "09/12/2609/12/2026",
         "title": "PILBS",
         "post_name": "PILBS Vacancy 2026 - 60 Operation Theatre Technician, Professor and More PostsPILBS Vacancy 2026",
         "vacancies": "Operation Theatre Technician, Professor and More – 60 Posts",
