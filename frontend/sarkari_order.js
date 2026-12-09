@@ -1,13 +1,13 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "up-anganwadi-bharti-2026",
     "bpsc-district-arts-culture-officer-2026",
     "uksssc-si-other-post-2026",
     "indian-coast-guard-01-2028-batch",
     "rbi-officer-grade-a-2026",
     "up-polytechnic-jeecup",
     "uptet-2027-feb-exam",
-    "up-anganwadi-bharti-2026",
     "bseb-deled-2027",
     "ukpsc-lower-pcs-2026",
     "up-tablet-laptop-e-kyc-portal-2026",
