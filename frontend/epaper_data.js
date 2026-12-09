@@ -246,85 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4541384235089258239",
+      "id": "art-top-2019340281776409757",
       "category": "Jobs & Recruitment Desk",
-      "title": "MPRDC Recruitment 2026: 36 Manager & Other Posts",
+      "title": "GSSTFDCL Lower Division Clerk Recruitment 2026: 3 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "MPRDC Recruitment 2026: 36 Manager & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "GSSTFDCL Lower Division Clerk Recruitment 2026: 3 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 10 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6567474559977641811",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Doon University Recruitment 2026: 10 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Doon University Recruitment 2026: 10 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 57 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5718342088308961042",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIT Goa Recruitment 2026: 3 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIT Goa Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3552009170730438783",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Patna High Court Recruitment 2026 – Apply Offline for 2 Supervisor, Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Patna High Court Recruitment 2026 – Apply Offline for 2 Supervisor, Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4532596900361660630",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NDMA Duty Officer Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NDMA Duty Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7819715605241446005",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Deccan Education Society Sangli Recruitment 2026: Walk-in for 28 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Deccan Education Society Sangli Recruitment 2026: Walk-in for 28 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1955676606795022145",
+      "id": "art-top-6473287395803734528",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Recruitment 2026 – Apply Online for 30 Ward Boy, Ayah and More Posts",
       "tag": "CONFIRMED",
@@ -332,12 +267,77 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TMC Recruitment 2026 – Apply Online for 30 Ward Boy, Ayah and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 50 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7125861659175694618",
+      "id": "art-top-3586368710449455802",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Doon University Recruitment 2026: 10 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Doon University Recruitment 2026: 10 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6135532125918857530",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPRDC Recruitment 2026: 36 Manager & Other Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPRDC Recruitment 2026: 36 Manager & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-9161605317465302681",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ARDE Recruitment 2026: 38 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ARDE Recruitment 2026: 38 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6995299483629772254",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SGPGIMS Recruitment 2026: Walk-in for 10 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SGPGIMS Recruitment 2026: Walk-in for 10 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1515933281840737801",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AMU JNMC Recruitment 2026: 2 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AMU JNMC Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 37 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-488837945036088312",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-536935821332678360",
+      "id": "art-edt-3995505081457870398",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link shortly",
       "tag": "REPORTED",
@@ -361,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7868987158583084628",
+      "id": "art-edt-5779579883050035413",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
+      "tag": "REPORTED",
+      "sources": "BW Education",
+      "body": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: BW Education",
+        "Published: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5540710197332425632",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -373,31 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3404155521489835850",
+      "id": "art-edt-811631722627717068",
       "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
+      "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
-      "sources": "BW Education",
-      "body": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Business Standard",
+      "body": "UGC NET December 2026 admit card out today on official website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: BW Education",
-        "Published: 21 hours ago"
+        "Source: Business Standard",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-6622514064158954300",
-      "category": "Admit Cards & Exam Desk",
-      "title": "J&K Police Constable Executive Admit Card 2026 at jkssb.nic.in: Steps To Download JKSSB Constable Hall Ticket Link",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "J&K Police Constable Executive Admit Card 2026 at jkssb.nic.in: Steps To Download JKSSB Constable Hall Ticket Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1536166247971373338",
+      "id": "art-edt-2675468102426675246",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -409,79 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2470265316749325559",
+      "id": "art-eco-4956845007083882193",
       "category": "Economy & Industry Hiring",
-      "title": "Explained: PM Modi’s ‘job’ question to industry",
+      "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
       "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "Explained: PM Modi’s ‘job’ question to industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "HR Katha",
+      "body": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 3 hours ago"
+        "Source: HR Katha",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-81535227301104886",
+      "id": "art-eco-1087962512975114098",
       "category": "Economy & Industry Hiring",
-      "title": "Sandeep Das: India's Entry-Level IT Salaries Haven't Moved in 20 Years While CEO Pay Rose Up to 80x",
+      "title": "Spotify is laying off 400 employees globally, India teams may be impacted",
       "tag": "REPORTED",
-      "sources": "BigGo Finance",
-      "body": "Sandeep Das: India's Entry-Level IT Salaries Haven't Moved in 20 Years While CEO Pay Rose Up to 80x. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Spotify is laying off 400 employees globally, India teams may be impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BigGo Finance",
-        "Timeline: 3 hours ago"
+        "Source: India Today",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-5523435418028164271",
+      "id": "art-eco-9040851862942354448",
       "category": "Economy & Industry Hiring",
-      "title": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply",
+      "title": "India GCC exports to jump 2.6x to $260B by FY31, jobs to grow slower: Report",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "YourStory.com",
+      "body": "India GCC exports to jump 2.6x to $260B by FY31, jobs to grow slower: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
-        "Timeline: 17 hours ago"
+        "Source: YourStory.com",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-1548118658213946483",
+      "id": "art-eco-5880492266284214125",
       "category": "Economy & Industry Hiring",
-      "title": "Not Just Coding Jobs: 64% Of Fresher Vacancies Don't Disclose Salaries; Communication Skills Dominate Hiring",
+      "title": "Your degree may not be enough to get jobs anymore; here's how AI skills are rewriting India's...",
       "tag": "REPORTED",
-      "sources": "ETV Bharat",
-      "body": "Not Just Coding Jobs: 64% Of Fresher Vacancies Don't Disclose Salaries; Communication Skills Dominate Hiring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "Your degree may not be enough to get jobs anymore; here's how AI skills are rewriting India's.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ETV Bharat",
+        "Source: Moneycontrol.com",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3704787222588319871",
+      "category": "Economy & Industry Hiring",
+      "title": "Heritage PPP policy aims to unlock Rs 10,000 crore, create 80,000 jobs",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Heritage PPP policy aims to unlock Rs 10,000 crore, create 80,000 jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8335850983627846819",
+      "category": "Economy & Industry Hiring",
+      "title": "India leads global hiring outlook for Jan-March 2027; 71% of employers planning to increase their workforc",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India leads global hiring outlook for Jan-March 2027; 71% of employers planning to increase their workforc. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-7891715930994439885",
-      "category": "Economy & Industry Hiring",
-      "title": "IIT Madras vs IIT Delhi vs IIT Bombay vs IIT Kanpur: Which campus leads in placements, median salary and job offers?",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "IIT Madras vs IIT Delhi vs IIT Bombay vs IIT Kanpur: Which campus leads in placements, median salary and job offers?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Education Times",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3732894226062441313",
-      "category": "Economy & Industry Hiring",
-      "title": "Startup jobs pay more, but are they worth the risk?",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Startup jobs pay more, but are they worth the risk?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-5590542230161666158",
+      "id": "art-gov-8515627388672309090",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,31 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7899652486525521038",
+      "id": "art-gov-5916287152537721621",
       "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "title": "WBPSC Livestock Development Assistant Notification 2026 Out, 270 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "WBPSC Livestock Development Assistant Notification 2026 Out, 270 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
+        "Source: PW",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-4711750249693284512",
+      "id": "art-gov-9149805102817170192",
       "category": "Governance & Schemes Desk",
-      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
+      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Bankersadda",
+      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
+        "Source: Bankersadda",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-168210905484530484",
+      "id": "art-gov-4223969583949078165",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -529,27 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2932642793129327094",
+      "id": "art-gov-3976039414643954934",
       "category": "Governance & Schemes Desk",
-      "title": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details",
+      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 23 hours ago"
+        "Source: Career Power",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-6484569508366056120",
+      "id": "art-gov-5639985017203728826",
       "category": "Governance & Schemes Desk",
-      "title": "AIIMS Raebareli Recruitment 2027: 82 Vacancies, Apply Online",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Raebareli Recruitment 2027: 82 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 6 hours ago"
+        "Source: Adda247",
+        "Update: Yesterday"
       ]
     }
   ]

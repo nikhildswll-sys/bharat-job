@@ -79,6 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-analyst-food-result-2025"
   ],
   "answer_keys": [
+    "supreme-court-junior-court-assistant",
     "supreme-court-spa",
     "bihar-stet",
     "rrb-paramedical-staff-05",
@@ -92,8 +93,7 @@ window.SARKARI_SLUG_ORDER = {
     "iim-cat",
     "2026-aibe-22th-aug26",
     "ukpsc-upper-pcs",
-    "upsssc-cane-supervisor",
-    "upsssc-moharir"
+    "upsssc-cane-supervisor"
   ],
   "syllabus": [
     "ctet-september",
