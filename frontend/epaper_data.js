@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4457891069219571459",
+      "id": "art-top-1911044533173962460",
       "category": "Jobs & Recruitment Desk",
       "title": "JCBUST Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7817046597212805926",
+      "id": "art-top-264691601864695077",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Yadgir Women and Child Development Department District Bal Bhavan Office Helper Recruitment 2026: Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Yadgir Women and Child Development Department District Bal Bhavan Office Helper Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2834667966049290349",
+      "category": "Jobs & Recruitment Desk",
+      "title": "District Health Society Tiruchirappalli Lab Technician Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Health Society Tiruchirappalli Lab Technician Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2804370467616293245",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Assistant Manager Techno-Functional - Services Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4753949732801225082",
+      "id": "art-top-3871276266295965749",
       "category": "Jobs & Recruitment Desk",
       "title": "MGM Medical College Hospital Recruitment 2026: Walk-in for 8 Vacancies",
       "tag": "CONFIRMED",
@@ -280,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MGM Medical College Hospital Recruitment 2026: Walk-in for 8 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2263594841473112138",
+      "id": "art-top-4850613193468657613",
       "category": "Jobs & Recruitment Desk",
       "title": "PM SHRI KV Khanapara Recruitment 2026: 5 TGT & Other Posts",
       "tag": "CONFIRMED",
@@ -293,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PM SHRI KV Khanapara Recruitment 2026: 5 TGT & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-486113997655691274",
+      "id": "art-top-3228434013616283241",
       "category": "Jobs & Recruitment Desk",
       "title": "Tirunelveli District Support Person Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -306,38 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Tirunelveli District Support Person Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8256721283317650370",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JCI Deputy Manager Recruitment 2026 (Cancelled) – Notification Withdrawn",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JCI Deputy Manager Recruitment 2026 (Cancelled) – Notification Withdrawn. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-9014216465876352133",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GeM Chief Manager – Buyer Management – Central Ministries & CPSEs Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GeM Chief Manager – Buyer Management – Central Ministries & CPSEs Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2108984977817957775",
+      "id": "art-edt-7053027679728231075",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6261425617866759458",
+      "id": "art-edt-1557845094991354838",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8214856099673750421",
+      "id": "art-edt-5181372119543885351",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3449949830590835004",
+      "id": "art-edt-2350954753102652523",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 released at ctet.nic.in, download link here | Competitive Exams",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "CTET Admit Card 2026 released at ctet.nic.in, download link here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7540219377060873767",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card 2026 released for December 12, 13 exams at ctet.nic.in: Direct link to download hall tick",
       "tag": "REPORTED",
@@ -385,31 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4601870285939033263",
+      "id": "art-edt-4395634021045806131",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET December 2026 Admit Card Out Now! Board Releases Alternate Download Links",
+      "title": "CTET Admit Card 2026 OUT at ctet.nic.in, Download December Exam Hall Ticket",
       "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "CTET December 2026 Admit Card Out Now! Board Releases Alternate Download Links. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Career Power",
+      "body": "CTET Admit Card 2026 OUT at ctet.nic.in, Download December Exam Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Telegraph India",
-        "Published: 4 hours ago"
+        "Source: Career Power",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-2886722284990304290",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 released at ctet.nic.in: How to download hall ticket",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "CTET Admit Card 2026 released at ctet.nic.in: How to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5443183998376156232",
+      "id": "art-eco-121826259451763310",
       "category": "Economy & Industry Hiring",
       "title": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job...",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Timeline: 55 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-4604963005802098413",
+      "id": "art-eco-8301551890598901529",
       "category": "Economy & Industry Hiring",
       "title": "77% of Indian Employers Expanded Workforce in 2026; 71% Plan Further Hiring in Early 2027",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "77% of Indian Employers Expanded Workforce in 2026; 71% Plan Further Hiring in Early 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Education Diary",
-        "Timeline: 59 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-508073485374646467",
+      "id": "art-eco-8810491736213514203",
       "category": "Economy & Industry Hiring",
       "title": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom",
       "tag": "REPORTED",
@@ -445,7 +445,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8420464756304805933",
+      "id": "art-eco-6487484228729668547",
+      "category": "Economy & Industry Hiring",
+      "title": "News On AIR | December 10, 2026 1:01 PM",
+      "tag": "REPORTED",
+      "sources": "News On AIR",
+      "body": "News On AIR | December 10, 2026 1:01 PM. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: News On AIR",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-5845526399879925391",
+      "category": "Economy & Industry Hiring",
+      "title": "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3701612402071696954",
       "category": "Economy & Industry Hiring",
       "title": "AI may disrupt both manual and cognitive jobs, transition could be painful: CEA Nageswaran",
       "tag": "REPORTED",
@@ -457,55 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5330496431055918704",
-      "category": "Economy & Industry Hiring",
-      "title": "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People Matters",
-      "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2797032383262117109",
-      "category": "Economy & Industry Hiring",
-      "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1717697124567175219",
-      "category": "Governance & Schemes Desk",
-      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-933272827198402237",
-      "category": "Governance & Schemes Desk",
-      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-6141071352628341534",
+      "id": "art-gov-8111504849378174318",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -517,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5989371033654446261",
+      "id": "art-gov-12059844518519068",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -529,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-762788020596659805",
+      "id": "art-gov-1902979772089451366",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -541,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2920623169565107091",
+      "id": "art-gov-5744074404047623714",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Bankersadda",
         "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-383034930606809561",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "DSSSB TGT Answer Key 2026 Out, Check Response Sheet, Objection Link and Download Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6039859403732090261",
+      "category": "Governance & Schemes Desk",
+      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 2 hours ago"
       ]
     }
   ]

@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-upprpb-10-12-2610-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "10/12/2610/12/2026",
+        "title": "UPPRPB",
+        "post_name": "UPPRPB Vacancy 2026 - 2954 Constable PostsUPPRPB Constable Vacancy 2026",
+        "vacancies": "Constable – 2954 Posts",
+        "qualification": "2954 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+        "apply_url": "https://uppbpb.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-bel-10-12-2610-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH",
         "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796207818_6b6708f7.pdf",
         "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796207818_6b6708f7.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-iiit-lucknow-01-12-2601-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "01/12/2601/12/2026",
-        "title": "IIIT Lucknow",
-        "post_name": "IIIT Lucknow Vacancy 2026 - 36 Professor, Associate Professor and More PostsIIIT Lucknow Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 36 Posts",
-        "qualification": "36 Posts",
-        "last_date": "M.Phil/Ph.D",
-        "notification_url": "https://iiitl.ac.in/wp-content/uploads/2026/11/Faculty-dvertisement.pdf",
-        "apply_url": "https://iiitl.ac.in",
         "status": "Application Open"
     },
     {
