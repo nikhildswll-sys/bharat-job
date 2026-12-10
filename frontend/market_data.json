@@ -1,5 +1,5 @@
 {
-  "timestamp": "10 Dec 2026 | 06:33 PM IST",
+  "timestamp": "10 Dec 2026 | 06:41 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -8,9 +8,9 @@
   "indices": [
     {
       "name": "BSE SENSEX",
-      "price": "83,839.77",
-      "change": "-567.13",
-      "percent": "-0.67%",
+      "price": "83,968.29",
+      "change": "-438.61",
+      "percent": "-0.52%",
       "is_up": false
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-0.39%",
+      "percent": "-0.35%",
       "is_up": false
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$90.21 (₹8,361)",
-      "raw_price": 90.21,
-      "percent": "+0.57%",
+      "price": "$90.32 (₹8,371)",
+      "raw_price": 90.32,
+      "percent": "+0.69%",
       "is_up": true
     }
   ],
