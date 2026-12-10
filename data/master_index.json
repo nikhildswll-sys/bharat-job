@@ -12579,157 +12579,6 @@
     "status": "Application Open"
   },
   {
-    "id": "rrc-nwr-apprentice-2026",
-    "slug": "rrc-nwr-apprentice-2026",
-    "source_url": "https://sarkariresult.com.cm/rrc-nwr-apprentice-2026/",
-    "category_id": "latest_jobs",
-    "title": "Railway RRC NWR Apprentice Recruitment 2026",
-    "short_title": "Railway RRC NWR Apprentice Recruitment 2026",
-    "organization": "North Western Railway (RRC NWR Jaipur)",
-    "post_date": "25 October 2026",
-    "update_date": "25 October 2026",
-    "short_info": "Railway Recruitment Cell (RRC-NWR-Jaipur),has releasedanotificationonofficial websitefor the recruitment ofRRC NWR Jaipur Apprentice Posts.This recruitment is for2008positions.RRC Application Formhas started on23 October 2026& the candidates can apply until22 November 2026. Minimum age is15 Years& The Maximum Age required Is 24 Yearsas on22 November 2026.Candidates must check the complete details forRailwayRRC NWR Apprentice Recruitment 2026.which has given below.(Advt. No. 04/2026 (NWR/AA)",
-    "total_vacancies": "2008 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "23 October 2026",
-      "Online Apply Last Date": "22 November 2026",
-      "Last Date For Fee Payment": "22 November 2026",
-      "Merit List": "Notify Later"
-    },
-    "application_fee": {
-      "General/ OBC/ EWS": "₹ 100/",
-      "SC/ ST/ PH": "₹ 00/"
-    },
-    "age_limit": {
-      "Minimum Age": "15 Year",
-      "Maximum Age": "24 Year",
-      "Age Rule": "Railway provides age relaxation for the Railway RRC NWR Jaipur Apprentice position as per their regulations."
-    },
-    "vacancies": [
-      [
-        "RRC NCR Prayagraj Apprentice Recruitment 2026 : Category Wise Vacancy Details"
-      ],
-      [
-        "Category",
-        "No. Of Post"
-      ],
-      [
-        "General",
-        "845"
-      ],
-      [
-        "OBC",
-        "543"
-      ],
-      [
-        "EWS",
-        "182"
-      ],
-      [
-        "SC",
-        "295"
-      ],
-      [
-        "ST",
-        "143"
-      ]
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [
-      "Class 10th Matriculation (minimum 50% marks) with NCVT / SCVT ITI Certificate in Relevant Trade."
-    ],
-    "how_to_apply": [
-      "Visit the official website link provided below.",
-      "Read the official notification brochure carefully before filling the online form.",
-      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
-      "Pay the required application examination fee via online payment mode.",
-      "Review all submitted information and print the final confirmation page for future reference."
-    ],
-    "important_links": {
-      "official_website": [
-        {
-          "label": "official website of RRC NWR",
-          "url": "https://www.rrcjaipur.in/"
-        },
-        {
-          "label": "Railway RRC NWR Official Website",
-          "url": "https://www.rrcjaipur.in/"
-        }
-      ],
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "url": "https://rrcactapp.in/"
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
-          "is_pdf": true
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Railway Recruitment Cell (RRC-NWR-Jaipur)",
-        "text": "Click Here",
-        "url": "https://www.rrcjaipur.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "22 November 2026.",
-        "text": "Click Here",
-        "url": "https://www.rrcjaipur.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://rrcactapp.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Click Here",
-        "text": "Click Here",
-        "url": "https://www.rrcjaipur.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "@YouTube",
-        "text": "Click Here",
-        "url": "https://www.youtube.com/@SarkariExam07",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open",
-    "vacancy_details": [
-      {
-        "post_name": "Railway RRC NWR Apprentice Recruitment 2026",
-        "total": "2008 Posts",
-        "eligibility": "Class 10th Matriculation (minimum 50% marks) with NCVT / SCVT ITI Certificate in Relevant Trade."
-      }
-    ],
-    "is_expired": false,
-    "deadline": "2026-11-22",
-    "deadline_display": "22 November 2026",
-    "org": "North Western Railway (RRC NWR Jaipur)",
-    "vac": "2008 Posts",
-    "qualification": "Class 10th Matriculation (minimum 50% marks) with NCVT / SCVT ITI Certificate in Relevant Trade."
-  },
-  {
     "id": "mp-police-constable-driver-2026",
     "slug": "mp-police-constable-driver-2026",
     "source_url": "https://sarkariresult.com.cm/mp-police-constable-driver-2026/",
@@ -19464,6 +19313,157 @@
     "org": "Bank of Baroda",
     "vac": "Official Exam Scheme & Pattern PDF",
     "qualification": "Detailed Subject-Wise Syllabus, Exam Scheme, Marks Distribution & Negative Marking Rules Included."
+  },
+  {
+    "id": "rrc-nwr-apprentice-2026",
+    "slug": "rrc-nwr-apprentice-2026",
+    "source_url": "https://sarkariresult.com.cm/rrc-nwr-apprentice-2026/",
+    "category_id": "latest_jobs",
+    "title": "Railway RRC NWR Apprentice Recruitment 2026",
+    "short_title": "Railway RRC NWR Apprentice Recruitment 2026",
+    "organization": "North Western Railway (RRC NWR Jaipur)",
+    "post_date": "25 October 2026",
+    "update_date": "25 October 2026",
+    "short_info": "Railway Recruitment Cell (RRC-NWR-Jaipur),has releasedanotificationonofficial websitefor the recruitment ofRRC NWR Jaipur Apprentice Posts.This recruitment is for2008positions.RRC Application Formhas started on23 October 2026& the candidates can apply until22 November 2026. Minimum age is15 Years& The Maximum Age required Is 24 Yearsas on22 November 2026.Candidates must check the complete details forRailwayRRC NWR Apprentice Recruitment 2026.which has given below.(Advt. No. 04/2026 (NWR/AA)",
+    "total_vacancies": "2008 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "23 October 2026",
+      "Online Apply Last Date": "22 November 2026",
+      "Last Date For Fee Payment": "22 November 2026",
+      "Merit List": "Notify Later"
+    },
+    "application_fee": {
+      "General/ OBC/ EWS": "₹ 100/",
+      "SC/ ST/ PH": "₹ 00/"
+    },
+    "age_limit": {
+      "Minimum Age": "15 Year",
+      "Maximum Age": "24 Year",
+      "Age Rule": "Railway provides age relaxation for the Railway RRC NWR Jaipur Apprentice position as per their regulations."
+    },
+    "vacancies": [
+      [
+        "RRC NCR Prayagraj Apprentice Recruitment 2026 : Category Wise Vacancy Details"
+      ],
+      [
+        "Category",
+        "No. Of Post"
+      ],
+      [
+        "General",
+        "845"
+      ],
+      [
+        "OBC",
+        "543"
+      ],
+      [
+        "EWS",
+        "182"
+      ],
+      [
+        "SC",
+        "295"
+      ],
+      [
+        "ST",
+        "143"
+      ]
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [
+      "Class 10th Matriculation (minimum 50% marks) with NCVT / SCVT ITI Certificate in Relevant Trade."
+    ],
+    "how_to_apply": [
+      "Visit the official website link provided below.",
+      "Read the official notification brochure carefully before filling the online form.",
+      "Fill in all basic candidate details, educational qualifications, and upload required documents (photograph, signature).",
+      "Pay the required application examination fee via online payment mode.",
+      "Review all submitted information and print the final confirmation page for future reference."
+    ],
+    "important_links": {
+      "official_website": [
+        {
+          "label": "official website of RRC NWR",
+          "url": "https://www.rrcjaipur.in/"
+        },
+        {
+          "label": "Railway RRC NWR Official Website",
+          "url": "https://www.rrcjaipur.in/"
+        }
+      ],
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "url": "https://rrcactapp.in/"
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
+          "is_pdf": true
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Railway Recruitment Cell (RRC-NWR-Jaipur)",
+        "text": "Click Here",
+        "url": "https://www.rrcjaipur.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "22 November 2026.",
+        "text": "Click Here",
+        "url": "https://www.rrcjaipur.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://rrcactapp.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://rrcjaipur.in/storeWebFiles/1008_11718187.PDF",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Click Here",
+        "text": "Click Here",
+        "url": "https://www.rrcjaipur.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "@YouTube",
+        "text": "Click Here",
+        "url": "https://www.youtube.com/@SarkariExam07",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open",
+    "vacancy_details": [
+      {
+        "post_name": "Railway RRC NWR Apprentice Recruitment 2026",
+        "total": "2008 Posts",
+        "eligibility": "Class 10th Matriculation (minimum 50% marks) with NCVT / SCVT ITI Certificate in Relevant Trade."
+      }
+    ],
+    "is_expired": false,
+    "deadline": "2026-11-22",
+    "deadline_display": "22 November 2026",
+    "org": "North Western Railway (RRC NWR Jaipur)",
+    "vac": "2008 Posts",
+    "qualification": "Class 10th Matriculation (minimum 50% marks) with NCVT / SCVT ITI Certificate in Relevant Trade."
   },
   {
     "id": "uksssc-draughtsman-other-post-2026",

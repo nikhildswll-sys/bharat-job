@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "NAMS Lower Division Clerk Recruitment 2026 – Apply Online",
+    "title": "KV AFS Kolshet Recruitment 2026: Walk-in for 3 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 10 December 2026",
-    "content": "NAMS Lower Division Clerk Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "KV AFS Kolshet Recruitment 2026: Walk-in for 3 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,33 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5349301061740898197",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JCI Deputy Manager (Law) Recruitment 2026 (Cancelled): Notification Withdrawn",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JCI Deputy Manager (Law) Recruitment 2026 (Cancelled): Notification Withdrawn. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6371550069492968510",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KV AFS Kolshet Recruitment 2026: Walk-in for 3 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KV AFS Kolshet Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-753376011725044185",
+      "id": "art-top-6659160806702989666",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Project Research Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JIPMER Project Research Scientist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 34 minutes ago",
+        "Reported: 44 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1631194169214833071",
+      "id": "art-top-4859897310759918082",
       "category": "Jobs & Recruitment Desk",
       "title": "Pathanamthitta District Court Confidential Assistant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -293,12 +267,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Pathanamthitta District Court Confidential Assistant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 50 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4330433292968081544",
+      "id": "art-top-2648111526056167549",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Pathanamthitta District Court Recruitment 2026: 6 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Pathanamthitta District Court Recruitment 2026: 6 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 45 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-269454720182818830",
       "category": "Jobs & Recruitment Desk",
       "title": "HNGU Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6170758620136368701",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Pathanamthitta District Court Recruitment 2026: 6 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Pathanamthitta District Court Recruitment 2026: 6 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 35 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-9171852092755140260",
+      "id": "art-top-3810976419994599505",
       "category": "Jobs & Recruitment Desk",
       "title": "PU Gym Trainer Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -337,7 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5679532341302074459",
+      "id": "art-top-7468173291201193803",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT (ISM) Dhanbad Technical Executive Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT (ISM) Dhanbad Technical Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1442345542490791724",
+      "category": "Jobs & Recruitment Desk",
+      "title": "District TB Centre Erode Radiographer Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "District TB Centre Erode Radiographer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-1866273466411231150",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1479903786679933788",
+      "id": "art-edt-5564181314939953165",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 released at ctet.nic.in: How to download hall ticket",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "CTET Admit Card 2026 released at ctet.nic.in: How to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 13 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-8818453079389373111",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -357,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 38 minutes ago"
+        "Published: 48 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4286726358302880658",
+      "id": "art-edt-8997088343084124483",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card 2026 released for December 12, 13 exams at ctet.nic.in: Direct link to download hall tick",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1215075612671312844",
+      "id": "art-edt-6103430005643062313",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 Admit Card Out Now! Board Releases Alternate Download Links",
       "tag": "REPORTED",
@@ -381,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET December 2026 Admit Card Out Now! Board Releases Alternate Download Links. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Telegraph India",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-4716480845523467159",
+      "id": "art-edt-5587355565444306910",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 (OUT): Download December 12 and 13 Exam Hall Ticket PDF at ctet.nic.in",
       "tag": "REPORTED",
@@ -397,19 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2854708521341903697",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
+      "id": "art-eco-1249140884074778400",
+      "category": "Economy & Industry Hiring",
+      "title": "India's GCC workforce crosses 30 lakh, nearly half work outside tech and engineering",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "India's GCC workforce crosses 30 lakh, nearly half work outside tech and engineering. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
+        "Source: Moneycontrol.com",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-3666955436436232356",
+      "id": "art-eco-2627330390073996190",
       "category": "Economy & Industry Hiring",
       "title": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom",
       "tag": "REPORTED",
@@ -417,139 +429,127 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1722560323532536821",
-      "category": "Economy & Industry Hiring",
-      "title": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
         "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-8492689182161290366",
+      "id": "art-eco-3755173413294194164",
       "category": "Economy & Industry Hiring",
-      "title": "AI may disrupt both manual and cognitive jobs, transition could be painful: CEA Nageswaran",
+      "title": "India needs faster privatisation of PSUs to boost growth, employment",
       "tag": "REPORTED",
-      "sources": "bfsi.economictimes.indiatimes.com",
-      "body": "AI may disrupt both manual and cognitive jobs, transition could be painful: CEA Nageswaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "India needs faster privatisation of PSUs to boost growth, employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: bfsi.economictimes.indiatimes.com",
-        "Timeline: 9 hours ago"
+        "Source: The Economic Times",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-9113049388718584392",
+      "id": "art-eco-2265317494905246773",
       "category": "Economy & Industry Hiring",
-      "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
+      "title": "Former Amazon employee admits to $24 million fraud using shell companies and bogus film marketing invoice",
       "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Former Amazon employee admits to $24 million fraud using shell companies and bogus film marketing invoice. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: HR Katha",
-        "Timeline: Yesterday"
+        "Source: The Times of India",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-3833790932723409500",
+      "id": "art-eco-8471528822593958781",
       "category": "Economy & Industry Hiring",
-      "title": "Indian employers plan workforce expansion for January-March 2027",
+      "title": "India GCC exports to reach USD 260 billion by FY31",
       "tag": "REPORTED",
       "sources": "TechGig",
-      "body": "Indian employers plan workforce expansion for January-March 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India GCC exports to reach USD 260 billion by FY31. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: TechGig",
-        "Timeline: 18 hours ago"
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-3911949399848319689",
+      "id": "art-eco-5166042251161611280",
       "category": "Economy & Industry Hiring",
-      "title": "Spotify is laying off 400 employees globally, India teams may be impacted",
+      "title": "India GCC exports to jump 2.6x to $260B by FY31, jobs to grow slower: Report",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Spotify is laying off 400 employees globally, India teams may be impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "YourStory.com",
+      "body": "India GCC exports to jump 2.6x to $260B by FY31, jobs to grow slower: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
+        "Source: YourStory.com",
         "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-6036799510109260386",
+      "id": "art-gov-3264686140495919720",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar Cabinet approves free land for Biogas plants, solar power subsidy and extension of Student Credit Card scheme",
+      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
-      "sources": "ANI News",
-      "body": "Bihar Cabinet approves free land for Biogas plants, solar power subsidy and extension of Student Credit Card scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TRIPURAINFO",
+      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ANI News",
-        "Update: 10 hours ago"
+        "Source: TRIPURAINFO",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-3554900667151274388",
+      "id": "art-gov-8532080779923054896",
       "category": "Governance & Schemes Desk",
-      "title": "Yogi Adityanath distributes 51,000 tablets in Meerut, hails city’s global sports goods industry",
+      "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
-      "sources": "Open Magazine",
-      "body": "Yogi Adityanath distributes 51,000 tablets in Meerut, hails city’s global sports goods industry. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Open Magazine",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1201717735470305139",
-      "category": "Governance & Schemes Desk",
-      "title": "Indonesia expands skills training access to boost youth employability",
-      "tag": "CONFIRMED",
-      "sources": "hrsea.economictimes.indiatimes.com",
-      "body": "Indonesia expands skills training access to boost youth employability. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: hrsea.economictimes.indiatimes.com",
+        "Source: PW",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2445279495818632117",
+      "id": "art-gov-7261544647540949259",
       "category": "Governance & Schemes Desk",
-      "title": "Nearly half of recognised startups based in Tier-2, Tier-3 cities: PM Modi",
+      "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "Nearly half of recognised startups based in Tier-2, Tier-3 cities: PM Modi. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "https://quettavoice.com/",
+      "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DD News",
-        "Update: 20 hours ago"
+        "Source: https://quettavoice.com/",
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-1532038512604360465",
+      "id": "art-gov-8914367655807703579",
       "category": "Governance & Schemes Desk",
-      "title": "Royal Mail to offer driving lessons in youth employment scheme",
+      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
-      "sources": "Personnel Today",
-      "body": "Royal Mail to offer driving lessons in youth employment scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Bankersadda",
+      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Personnel Today",
-        "Update: 17 hours ago"
+        "Source: Bankersadda",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-5859362168667047424",
+      "id": "art-gov-3739974116440147291",
       "category": "Governance & Schemes Desk",
-      "title": "Keralam considers policy beyond government jobs to secure athletes' livelihoods after competitive sport",
+      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
       "tag": "CONFIRMED",
-      "sources": "The South First",
-      "body": "Keralam considers policy beyond government jobs to secure athletes' livelihoods after competitive sport. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The South First",
-        "Update: 1 hour ago"
+        "Source: Career Power",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9218115757336997496",
+      "category": "Governance & Schemes Desk",
+      "title": "MP scraps 65-year-old recruitment rules, introduces five categories: GAD frames new norms; changes to hirin...",
+      "tag": "CONFIRMED",
+      "sources": "Bhaskar English",
+      "body": "MP scraps 65-year-old recruitment rules, introduces five categories: GAD frames new norms; changes to hirin.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bhaskar English",
+        "Update: 4 hours ago"
       ]
     }
   ]
