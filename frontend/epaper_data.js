@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2266825708330683350",
+      "id": "art-top-8938750408877012808",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 – Apply 1,999 Posts from December 4 for 10th Pass Jobs",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4755120172888571996",
+      "id": "art-top-8318937018309407738",
       "category": "Jobs & Recruitment Desk",
       "title": "GEC Wayanad Trade Instructor Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GEC Wayanad Trade Instructor Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4267538888955796012",
+      "id": "art-top-5580657129256151172",
       "category": "Jobs & Recruitment Desk",
       "title": "MEA Under Secretary/Deputy Secretary Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1403702552338307266",
+      "id": "art-top-2017128848676377430",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Uttarakhand Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5183370715976480527",
+      "id": "art-top-7782019805982640532",
       "category": "Jobs & Recruitment Desk",
       "title": "TIDC Ltd. Company Secretary Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3435090474308035468",
+      "id": "art-top-7305213162241908257",
       "category": "Jobs & Recruitment Desk",
       "title": "Panjab University Project Assistant (State Support Mission) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Panjab University Project Assistant (State Support Mission) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3634621692055768069",
+      "id": "art-top-3494939215870281236",
       "category": "Jobs & Recruitment Desk",
       "title": "Samagra Shiksha Biswanath Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2355120683820870064",
+      "id": "art-edt-3975354883381564299",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3712838158806014620",
+      "id": "art-edt-8984927627369146424",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-240751476864651382",
+      "id": "art-edt-7769997884741119071",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 admit card released; check exam day guidelines",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3470194663785855876",
+      "id": "art-edt-816467803450670672",
       "category": "Admit Cards & Exam Desk",
       "title": "NID DAT Admit Card 2027 OUT @admissions.nid.edu: Here's direct link to download hall tickets",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6785782675357081819",
+      "id": "art-edt-515704078300705262",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 released at ctet.nic.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6929160848061931448",
+      "id": "art-edt-536252584531238366",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4960932016075364145",
+      "id": "art-eco-3685952666191767121",
       "category": "Economy & Industry Hiring",
       "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4175714732381444818",
+      "id": "art-eco-8845138903561810374",
       "category": "Economy & Industry Hiring",
       "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3759739622244700123",
+      "id": "art-eco-3258946658721385003",
       "category": "Economy & Industry Hiring",
       "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2114675904275318482",
+      "id": "art-eco-915786916599647315",
       "category": "Economy & Industry Hiring",
       "title": "Trump visa policy fallout: What do techies returning from US mean for job prospects of Indian IT talent?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1619709281556762628",
+      "id": "art-eco-2433330994606984368",
       "category": "Economy & Industry Hiring",
       "title": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job...",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7788888399348651684",
+      "id": "art-eco-343919563375599643",
       "category": "Economy & Industry Hiring",
       "title": "Beyond classrooms: How apprenticeships can connect education and employment",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-587776803839053581",
+      "id": "art-gov-577477035581326938",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-818267724014207255",
+      "id": "art-gov-8980060645973371256",
       "category": "Governance & Schemes Desk",
       "title": "UP Police Constable Final Cut Off 2026 (OUT): Check Category-Wise Cut Off Marks Here",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7538294563257517278",
+      "id": "art-gov-6004233969433725660",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5590126590036544109",
+      "id": "art-gov-4294328078111798006",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8274338981541743553",
+      "id": "art-gov-3411845517983567249",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3906729811360395402",
       "category": "Governance & Schemes Desk",
       "title": "UP Police Constable Recruitment 2026 Announced",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Udaipur Kiran",
         "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6337513871548861148",
-      "category": "Governance & Schemes Desk",
-      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 9 hours ago"
       ]
     }
   ]
