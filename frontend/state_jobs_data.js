@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 1
+        "count": 2
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -739,6 +739,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, Diploma, MSW",
         "notification_url": "https://cdn.s3waas.gov.in/s3cbcb58ac2e496207586df2854b17995f/uploads/2026/11/17956062704826.pdf",
         "apply_url": "https://rohtas.nic.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "rajasthan-sihfw-10-12-2610-12-2026",
+        "state_id": "rajasthan",
+        "state_name": "Rajasthan",
+        "state_badge": "Rajasthan",
+        "state_color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
+        "post_date": "10/12/2610/12/2026",
+        "title": "SIHFW",
+        "post_name": "SIHFW Vacancy 2026 - 252 Midwifery Educators and Nurse Practitioner Midwifery PostsSIHFW Vacancy 2026",
+        "vacancies": "Midwifery Educators and Nurse Practitioner Midwifery – 252 Posts",
+        "qualification": "252 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://rajswasthya.rajasthan.gov.in/admin/upload/cho_file/2026/12/SHORT%20ADVT.pdf",
+        "apply_url": "https://rajswasthya.rajasthan.gov.in",
         "status": "Application Open"
     },
     {
