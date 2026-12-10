@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 5
+        "count": 4
     },
     "haryana": {
         "name": "Haryana",
@@ -841,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://www.mponline.gov.in/portal/",
         "apply_url": "https://www.mponline.gov.in/portal/",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-manit-bhopal-13-11-2613-11-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "13/11/2613/11/2026",
-        "title": "MANIT Bhopal",
-        "post_name": "MANIT Bhopal Vacancy 2026 - 55 Senior / Junior Assistant, Technician and More PostsMANIT Bhopal Vacancy 2026",
-        "vacancies": "Senior / Junior Assistant, Technician and More – 55 Posts",
-        "qualification": "55 Posts",
-        "last_date": "Any Bachelors Degree, ITI, BPEd, M.Sc, MCA",
-        "notification_url": "https://www.manit.ac.in/sites/default/files/documents/Advertisment_for_the_post_of_various_Group_B_and_Group_C_nonteaching_positions.pdf",
-        "apply_url": "https://www.manit.ac.in/",
         "status": "Application Open"
     },
     {
