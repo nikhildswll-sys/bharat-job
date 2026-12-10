@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6383920265101724340",
+      "id": "art-top-4312597525758826179",
       "category": "Jobs & Recruitment Desk",
       "title": "MEA Under Secretary/Deputy Secretary Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,12 +259,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2119079610530430140",
+      "id": "art-top-4137772501623536128",
       "category": "Jobs & Recruitment Desk",
-      "title": "KPESRB Assistant Manager Recruitment 2026 – Apply Online",
+      "title": "IIFM Recruitment 2026 – Apply Offline for 9 Assistant, Assistant Manager and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "KPESRB Assistant Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIFM Recruitment 2026 – Apply Offline for 9 Assistant, Assistant Manager and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -272,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-106701191678475331",
+      "id": "art-top-5773070733882433213",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KPESRB Assistant Manager Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KPESRB Assistant Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4045461041950583317",
       "category": "Jobs & Recruitment Desk",
       "title": "Panjab University Project Assistant Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Panjab University Project Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7022743271160405259",
+      "id": "art-top-8357857735553451761",
       "category": "Jobs & Recruitment Desk",
       "title": "UFD Recruitment 2026: 6 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UFD Recruitment 2026: 6 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3122883231253186286",
+      "id": "art-top-7095250295190242932",
       "category": "Jobs & Recruitment Desk",
       "title": "Panjab University Field Investigator Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -306,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Panjab University Field Investigator Recruitment 2026 – Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8309767064766402681",
+      "id": "art-top-5828565153539299561",
       "category": "Jobs & Recruitment Desk",
       "title": "CUPB Recruitment 2026: 11 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CUPB Recruitment 2026: 11 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3898238811462872712",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ISI Hindi Officer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ISI Hindi Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
         "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1178793737024390150",
+      "id": "art-edt-4709243207874125684",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-7521089867097446917",
+      "id": "art-edt-2055305465955868219",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2750822806940974965",
+      "id": "art-edt-445619045147400267",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 admit card released; check exam day guidelines",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-682484765436640929",
+      "id": "art-edt-8716741234729081833",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3833246445251433766",
+      "id": "art-edt-3569167188200070542",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card 2026 released for December 12, 13 exams at ctet.nic.in: Direct link to download hall tick",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5573973965820912014",
+      "id": "art-edt-903055826162888556",
       "category": "Admit Cards & Exam Desk",
       "title": "CCSU Admit Card 2026 OUT; Direct Link to Download Hall Ticket PDF at ccsuniversity.ac.in",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CCSU Admit Card 2026 OUT; Direct Link to Download Hall Ticket PDF at ccsuniversity.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 15 minutes ago"
+        "Published: 25 minutes ago"
       ]
     },
     {
-      "id": "art-eco-6517705622177859232",
+      "id": "art-eco-8370520127795583370",
       "category": "Economy & Industry Hiring",
       "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8218662770803109601",
-      "category": "Economy & Industry Hiring",
-      "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Early-career professionals form just 15% of India's GCC workforce: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 14 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-2283977599792026015",
+      "id": "art-eco-1309156828240534463",
       "category": "Economy & Industry Hiring",
       "title": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job...",
       "tag": "REPORTED",
@@ -445,19 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2369339270141645456",
+      "id": "art-eco-3519968154091270966",
       "category": "Economy & Industry Hiring",
-      "title": "1 in 4 SaaS jobs in India demand AI skills, even as sector hiring moderates: foundit Insights Tracker",
+      "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
       "tag": "REPORTED",
-      "sources": "BusinessLine",
-      "body": "1 in 4 SaaS jobs in India demand AI skills, even as sector hiring moderates: foundit Insights Tracker. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "Early-career professionals form just 15% of India's GCC workforce: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BusinessLine",
-        "Timeline: 3 hours ago"
+        "Source: Business Standard",
+        "Timeline: 24 minutes ago"
       ]
     },
     {
-      "id": "art-eco-6739662122810112754",
+      "id": "art-eco-8147569167497574839",
       "category": "Economy & Industry Hiring",
       "title": "Beyond classrooms: How apprenticeships can connect education and employment",
       "tag": "REPORTED",
@@ -465,47 +453,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Beyond classrooms: How apprenticeships can connect education and employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-5243145660724277715",
+      "id": "art-eco-2686079753980053689",
       "category": "Economy & Industry Hiring",
-      "title": "India cannot build a $72 billion care economy on invisible labour | Hindustan Times",
+      "title": "1 in 4 SaaS jobs in India demand AI skills, even as sector hiring moderates: foundit Insights Tracker",
       "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "India cannot build a $72 billion care economy on invisible labour | Hindustan Times. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "BusinessLine",
+      "body": "1 in 4 SaaS jobs in India demand AI skills, even as sector hiring moderates: foundit Insights Tracker. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Hindustan Times",
-        "Timeline: 3 hours ago"
+        "Source: BusinessLine",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-1311171538424972401",
-      "category": "Governance & Schemes Desk",
-      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-3456106170328938572",
+      "category": "Economy & Industry Hiring",
+      "title": "77% of Indian Employers Expanded Workforce in 2026; 71% Plan Further Hiring in Early 2027",
+      "tag": "REPORTED",
+      "sources": "India Education Diary",
+      "body": "77% of Indian Employers Expanded Workforce in 2026; 71% Plan Further Hiring in Early 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
+        "Source: India Education Diary",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-2128995317827738835",
-      "category": "Governance & Schemes Desk",
-      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6314450655444451741",
+      "id": "art-gov-3160506907783620488",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -517,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7938440287463211925",
+      "id": "art-gov-1044757414032633037",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3266252636652020973",
+      "id": "art-gov-3545776168789128637",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -541,15 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3631975009768328724",
+      "id": "art-gov-3524367693368538297",
       "category": "Governance & Schemes Desk",
-      "title": "UP Police Constable 2026 Notification Out for 2954 Posts; Check Eligibility, Vacancy & Other Details Here",
+      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
+      "tag": "CONFIRMED",
+      "sources": "Bankersadda",
+      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bankersadda",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2723369600534357166",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police Constable Final Cut Off 2026 (OUT): Check Category-Wise Cut Off Marks Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "UP Police Constable 2026 Notification Out for 2954 Posts; Check Eligibility, Vacancy & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UP Police Constable Final Cut Off 2026 (OUT): Check Category-Wise Cut Off Marks Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 5 hours ago"
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2047310843616751919",
+      "category": "Governance & Schemes Desk",
+      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 3 hours ago"
       ]
     }
   ]
