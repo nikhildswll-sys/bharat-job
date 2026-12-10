@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-bel-10-12-2610-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "10/12/2610/12/2026",
+        "title": "BEL",
+        "post_name": "BEL Vacancy 2026 - 155 Trainee Engineer-I, Trainee Officer-I PostsBEL Vacancy 2026",
+        "vacancies": "Trainee Engineer-I, Trainee Officer-I – 155 Posts",
+        "qualification": "155 Posts",
+        "last_date": "B.A, B.Sc, B.Tech/B.E, MBA/PGDM, MSW, PG Diploma",
+        "notification_url": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
+        "apply_url": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-district-programme-officer-saharanp-09-12-2609-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "M.Phil/Ph.D",
         "notification_url": "https://iiitl.ac.in/wp-content/uploads/2026/11/Faculty-dvertisement.pdf",
         "apply_url": "https://iiitl.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-programme-officer-sambhal-30-11-2630-11-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "30/11/2630/11/2026",
-        "title": "District Programme Officer, Sambhal",
-        "post_name": "District Programme Officer, Sambhal Vacancy 2026 - 53 Anganwadi Worker PostsDistrict Programme Officer, Sambhal Anganwadi Worker Vacancy 2026",
-        "vacancies": "Anganwadi Worker – 53 Posts",
-        "qualification": "53 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1795849969_54e07495.pdf",
-        "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1795849969_54e07495.pdf",
         "status": "Application Open"
     },
     {
