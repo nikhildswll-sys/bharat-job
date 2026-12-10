@@ -1247,8 +1247,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Operation Theatre Technician, Professor and More – 60 Posts",
         "qualification": "60 Posts",
         "last_date": "B.Sc, DM, DNB, M.Ch, MS/MD",
-        "notification_url": "https://sssb.punjab.gov.in",
-        "apply_url": "https://sssb.punjab.gov.in",
+        "notification_url": "https://pilbs.punjab.gov.in/media/documents/advertisement.pdf",
+        "apply_url": "https://pilbs.punjab.gov.in",
         "status": "Application Open"
     },
     {
