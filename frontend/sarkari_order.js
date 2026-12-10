@@ -1,12 +1,12 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bseb-deled-2027",
+    "sbi-specialist-officer-sco-2026",
     "up-anganwadi-bharti-2026",
     "up-polytechnic-jeecup",
     "rbi-officer-grade-a-2026",
     "indian-coast-guard-01-2028-batch",
-    "bseb-deled-2027",
-    "sbi-specialist-officer-sco-2026",
     "uksssc-police-constable-2026",
     "nscl-national-seeds-2026",
     "bpsc-district-arts-culture-officer-2026",
@@ -108,8 +108,8 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
-    "up-polytechnic-jeecup",
     "bseb-deled",
+    "up-polytechnic-jeecup",
     "up-tablet-laptop-e-kyc-portal",
     "nta-aissee",
     "nta-cmat",
