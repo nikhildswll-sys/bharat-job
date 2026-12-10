@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8390897947028782039",
+      "id": "art-top-5738187026981795176",
       "category": "Jobs & Recruitment Desk",
       "title": "JCI Deputy Manager (Law) Recruitment 2026 (Cancelled): Notification Withdrawn",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7287334240434777867",
+      "id": "art-top-6666808670508419107",
       "category": "Jobs & Recruitment Desk",
       "title": "NEC Superintending Engineer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEC Superintending Engineer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 50 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1461706394445896269",
+      "id": "art-top-6135736893121093885",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Chief Manager – Buyer Management – Central Ministries & CPSEs Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GeM Chief Manager – Buyer Management – Central Ministries & CPSEs Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3114064780394943354",
+      "id": "art-top-6034534974599265154",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager-RTI/Grievance Cell Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GeM Manager-RTI/Grievance Cell Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7006649732173989657",
+      "id": "art-top-2323792896379495358",
       "category": "Jobs & Recruitment Desk",
       "title": "KV AFS Kolshet Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3262419591420142837",
+      "id": "art-top-5552118911706576849",
       "category": "Jobs & Recruitment Desk",
       "title": "Ahmedabad Collector Office Recruitment 2026 at a Glance",
       "tag": "CONFIRMED",
@@ -324,12 +324,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8030348683326712386",
+      "id": "art-top-5236922403409488476",
       "category": "Jobs & Recruitment Desk",
-      "title": "Pathanamthitta District Court Confidential Assistant Recruitment 2026 – Apply Offline",
+      "title": "JIPMER Project Research Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Pathanamthitta District Court Confidential Assistant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "JIPMER Project Research Scientist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-110184873034939109",
+      "id": "art-edt-2994569602692641529",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-178403507925650004",
+      "id": "art-edt-7221211112343510431",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 released at ctet.nic.in: How to download hall ticket",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 released at ctet.nic.in: How to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 53 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-8972730073979949488",
+      "id": "art-edt-4568523624476409118",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4260525299033665609",
+      "id": "art-edt-2175533157399721544",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 released at ctet.nic.in, download link here | Competitive Exams",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "CTET Admit Card 2026 released at ctet.nic.in, download link here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5934177974833415886",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card 2026 released for December 12, 13 exams at ctet.nic.in: Direct link to download hall tick",
       "tag": "REPORTED",
@@ -385,43 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3273517884820645086",
+      "id": "art-edt-5769217487235698029",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET December 2026 Admit Card Out Now! Board Releases Alternate Download Links",
+      "title": "CTET December 2026 Admit Card: How To Check, Get Direct Link To Download Here",
       "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "CTET December 2026 Admit Card Out Now! Board Releases Alternate Download Links. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "News18",
+      "body": "CTET December 2026 Admit Card: How To Check, Get Direct Link To Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Telegraph India",
-        "Published: 2 hours ago"
+        "Source: News18",
+        "Published: 36 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8565226315392869535",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 (OUT): Download December 12 and 13 Exam Hall Ticket PDF at ctet.nic.in",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "CTET Admit Card 2026 (OUT): Download December 12 and 13 Exam Hall Ticket PDF at ctet.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2276780152009483758",
-      "category": "Economy & Industry Hiring",
-      "title": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8186578507619215839",
+      "id": "art-eco-258316120134001508",
       "category": "Economy & Industry Hiring",
       "title": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8560384382826031697",
+      "id": "art-eco-6807188206114588795",
+      "category": "Economy & Industry Hiring",
+      "title": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8480999992357556099",
       "category": "Economy & Industry Hiring",
       "title": "AI may disrupt both manual and cognitive jobs, transition could be painful: CEA Nageswaran",
       "tag": "REPORTED",
@@ -445,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8795879272200383138",
+      "id": "art-eco-6282956321208967186",
+      "category": "Economy & Industry Hiring",
+      "title": "India needs faster privatisation of PSUs to boost growth, employment",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India needs faster privatisation of PSUs to boost growth, employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3979085971892011094",
       "category": "Economy & Industry Hiring",
       "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
       "tag": "REPORTED",
@@ -457,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4939305805730739484",
-      "category": "Economy & Industry Hiring",
-      "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-5387107025690930188",
+      "id": "art-eco-971362864884891436",
       "category": "Economy & Industry Hiring",
       "title": "Indian employers plan workforce expansion for January-March 2027",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7088993801902163271",
-      "category": "Governance & Schemes Desk",
-      "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5278947703858404463",
+      "id": "art-gov-6559411219370496340",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -505,7 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8973550581867433369",
+      "id": "art-gov-2035839793498339318",
+      "category": "Governance & Schemes Desk",
+      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4988019514161312822",
+      "category": "Governance & Schemes Desk",
+      "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7322256415587255388",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -517,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5446790383046159315",
+      "id": "art-gov-8853152761879940430",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "RRB NTPC CBT 1 Exam Dates Announced: Check Details for UG & Graduate Level Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6793196313541750257",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
@@ -526,30 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Bankersadda",
         "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6840224642375180349",
-      "category": "Governance & Schemes Desk",
-      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7354552386175905415",
-      "category": "Governance & Schemes Desk",
-      "title": "MP scraps 65-year-old recruitment rules, introduces five categories: GAD frames new norms; changes to hirin...",
-      "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "MP scraps 65-year-old recruitment rules, introduces five categories: GAD frames new norms; changes to hirin.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Bhaskar English",
-        "Update: 5 hours ago"
       ]
     }
   ]
