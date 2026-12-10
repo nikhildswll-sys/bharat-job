@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "KPESRB Assistant Manager Recruitment 2026 – Apply Online",
+    "title": "Department of Employment and Training Recruitment 2026: 2255 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 10 December 2026",
-    "content": "KPESRB Assistant Manager Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "Department of Employment and Training Recruitment 2026: 2255 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -93,6 +93,13 @@ window.ROZGAR_EPAPER_DATA = {
       "recruitment": "UP Police Constable Final Result 2020",
       "posts": "Check Notice",
       "key_date": "Application Closed",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "AFCAT 01/2027 Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "PSPCL Lineman Apprentice Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5793654053817089962",
+      "id": "art-top-445613680549036344",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KPESRB Assistant Manager Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KPESRB Assistant Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 45 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7172088253279131368",
       "category": "Jobs & Recruitment Desk",
       "title": "Raichur District Court Recruitment 2026: 7 Posts",
       "tag": "CONFIRMED",
@@ -254,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Raichur District Court Recruitment 2026: 7 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 48 minutes ago",
+        "Reported: 59 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8664649016045738565",
+      "id": "art-top-8772383949787882207",
       "category": "Jobs & Recruitment Desk",
       "title": "Mayiladuthurai District Sanitary Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4989272867768501393",
+      "id": "art-top-3611908234466924812",
       "category": "Jobs & Recruitment Desk",
       "title": "ANGRAU Young Professional-I Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4560987244128231477",
+      "id": "art-top-6583919392044333154",
       "category": "Jobs & Recruitment Desk",
       "title": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1926169145376354392",
+      "id": "art-top-7151413117414163979",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Coimbatore Recruitment 2026 – Apply Offline for 99 Multi purpose Worker, Consultant and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5713618247825231926",
+      "id": "art-top-8286086422350164491",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Tiruvannamalai Recruitment 2026: 27 DEO & Other Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7138530664087658079",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CCM Anna University Recruitment 2026: 4 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CCM Anna University Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6535641278855381372",
+      "id": "art-edt-6627941092216305996",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4168340450754185243",
+      "id": "art-edt-6849381350956128891",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 13 minutes ago"
+        "Published: 24 minutes ago"
       ]
     },
     {
-      "id": "art-edt-9217130436657326638",
+      "id": "art-edt-4463628565497617409",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 admit card released; check exam day guidelines",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3792220999282709145",
+      "id": "art-edt-129668504459190019",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-249164144728536594",
+      "id": "art-edt-5059964844547790761",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card 2026 released for December 12, 13 exams at ctet.nic.in: Direct link to download hall tick",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6900096790992918996",
+      "id": "art-edt-3440609597922823586",
       "category": "Admit Cards & Exam Desk",
-      "title": "NID DAT Admit Card 2027 Released at admissions.nid.edu: Download Link Here",
+      "title": "SNAP 2026 Test 2 Hall Ticket Tomorrow: Check Release Timing, Download Link and Exam Guidelines",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "NID DAT Admit Card 2027 Released at admissions.nid.edu: Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "SNAP 2026 Test 2 Hall Ticket Tomorrow: Check Release Timing, Download Link and Exam Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 1 hour ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-6312061128150853889",
+      "id": "art-eco-4542562675448874335",
       "category": "Economy & Industry Hiring",
       "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UK announces £500 million India deals, expected to create 2,600 jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
-        "Timeline: 17 minutes ago"
+        "Timeline: 28 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1795870836586983895",
+      "id": "art-eco-2715780157767996445",
       "category": "Economy & Industry Hiring",
       "title": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job...",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4198742888690729846",
+      "id": "art-eco-1273544632016314366",
       "category": "Economy & Industry Hiring",
       "title": "Indeed Report: 70% of Freshers Struggle for First Job Finding and secure",
       "tag": "REPORTED",
@@ -441,23 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Indeed Report: 70% of Freshers Struggle for First Job Finding and secure. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-1323326424588589816",
-      "category": "Economy & Industry Hiring",
-      "title": "Beyond classrooms: How apprenticeships can connect education and employment",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Beyond classrooms: How apprenticeships can connect education and employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
         "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-8152929013760968099",
+      "id": "art-eco-4414342603948252249",
       "category": "Economy & Industry Hiring",
       "title": "1 in 4 SaaS jobs in India demand AI skills, even as sector hiring moderates: foundit Insights Tracker",
       "tag": "REPORTED",
@@ -469,19 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5770984110901255480",
+      "id": "art-eco-7470913755552891717",
       "category": "Economy & Industry Hiring",
-      "title": "77% of Indian Employers Expanded Workforce in 2026; 71% Plan Further Hiring in Early 2027",
+      "title": "Beyond classrooms: How apprenticeships can connect education and employment",
       "tag": "REPORTED",
-      "sources": "India Education Diary",
-      "body": "77% of Indian Employers Expanded Workforce in 2026; 71% Plan Further Hiring in Early 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Beyond classrooms: How apprenticeships can connect education and employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Education Diary",
+        "Source: India Today",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-715501931416476430",
+      "category": "Economy & Industry Hiring",
+      "title": "News On AIR | December 10, 2026 1:01 PM",
+      "tag": "REPORTED",
+      "sources": "News On AIR",
+      "body": "News On AIR | December 10, 2026 1:01 PM. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: News On AIR",
         "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-58011444493547890",
+      "id": "art-gov-8882392405898529798",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6446065831200443705",
+      "id": "art-gov-4837195238108417651",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: https://quettavoice.com/",
-        "Update: 19 hours ago"
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-3326525790940828911",
+      "id": "art-gov-6678728918515546124",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -513,23 +513,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: TRIPURAINFO",
-        "Update: 7 hours ago"
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-7828143312867520710",
+      "id": "art-gov-3524839209418189899",
       "category": "Governance & Schemes Desk",
-      "title": "UP Police Constable Final Cut Off 2026 (OUT): Check Category-Wise Cut Off Marks Here",
+      "title": "UP Police Constable Final Cut off 2026 (OUT): Check General, OBC, SC & ST Cutoff Marks Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "UP Police Constable Final Cut Off 2026 (OUT): Check Category-Wise Cut Off Marks Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UP Police Constable Final Cut off 2026 (OUT): Check General, OBC, SC & ST Cutoff Marks Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
         "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-2455217730302991101",
+      "id": "art-gov-3546928904585249001",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7167668755226851950",
+      "id": "art-gov-1812392316778700403",
       "category": "Governance & Schemes Desk",
-      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
+      "title": "UP Police Constable Recruitment 2026 Announced",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Udaipur Kiran",
+      "body": "UP Police Constable Recruitment 2026 Announced. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
+        "Source: Udaipur Kiran",
+        "Update: 50 minutes ago"
       ]
     }
   ]

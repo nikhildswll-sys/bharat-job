@@ -2,6 +2,7 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "up-police-constable",
+    "afcat-01-2027-nov26",
     "bseb-deled-2027",
     "sbi-specialist-officer-sco-2026",
     "up-anganwadi-bharti-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "pspcl-lineman-apprentice-2026",
     "bpsc-aedo-nov26",
     "bpsc-ageqd-2026",
-    "assam-rifles-technical-tradesman-2026",
-    "exim-bank-mt-manager-2026"
+    "assam-rifles-technical-tradesman-2026"
   ],
   "admit_cards": [
     "ctet-september",
