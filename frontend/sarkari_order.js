@@ -1,16 +1,16 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "up-anganwadi-bharti-2026",
+    "up-polytechnic-jeecup",
+    "rbi-officer-grade-a-2026",
+    "indian-coast-guard-01-2028-batch",
     "bseb-deled-2027",
     "sbi-specialist-officer-sco-2026",
     "uksssc-police-constable-2026",
     "nscl-national-seeds-2026",
-    "up-anganwadi-bharti-2026",
     "bpsc-district-arts-culture-officer-2026",
     "uksssc-si-other-post-2026",
-    "indian-coast-guard-01-2028-batch",
-    "rbi-officer-grade-a-2026",
-    "up-polytechnic-jeecup",
     "uptet-2027-feb-exam",
     "ukpsc-lower-pcs-2026",
     "up-tablet-laptop-e-kyc-portal-2026",
@@ -80,6 +80,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-analyst-food-result-2025"
   ],
   "answer_keys": [
+    "clat",
     "ssc-je",
     "nfl-management-trainee",
     "supreme-court-sci-court-master",
@@ -93,8 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-cpo-si-paper-i",
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
     "cisf-constable-driver-trade-test-dv-admit-card",
-    "cisf-constable-fire-dv-pet-pst-exam-date",
-    "iim-cat"
+    "cisf-constable-fire-dv-pet-pst-exam-date"
   ],
   "syllabus": [
     "ctet-september",
@@ -108,8 +108,8 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
-    "bseb-deled",
     "up-polytechnic-jeecup",
+    "bseb-deled",
     "up-tablet-laptop-e-kyc-portal",
     "nta-aissee",
     "nta-cmat",
