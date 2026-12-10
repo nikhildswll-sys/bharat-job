@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-595995543384654930",
+      "id": "art-top-3216998362741945985",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 – Apply 1,999 Posts from December 4 for 10th Pass Jobs",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5310176464979356870",
+      "id": "art-top-1548558774238547777",
       "category": "Jobs & Recruitment Desk",
       "title": "GEC Wayanad Trade Instructor Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5776038421280894278",
+      "id": "art-top-7361822285171736785",
       "category": "Jobs & Recruitment Desk",
       "title": "MEA Under Secretary/Deputy Secretary Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2094203152524915407",
+      "id": "art-top-1037709862317353460",
       "category": "Jobs & Recruitment Desk",
       "title": "SHSRC-Kerala Project Research Scientist II Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4856435922992430428",
+      "id": "art-top-9055264374151211641",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Uttarakhand Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -306,25 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIT Uttarakhand Recruitment 2026: 6 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-686889980861783080",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TIDC Ltd. Company Secretary Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TIDC Ltd. Company Secretary Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5326383503519265235",
+      "id": "art-top-6798763302374711365",
       "category": "Jobs & Recruitment Desk",
       "title": "TISS Senior Executive (Guest House and Event Mgmt) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TISS Senior Executive (Guest House and Event Mgmt) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5134942670905617384",
+      "id": "art-top-4007121322622430895",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TIDC Ltd. Company Secretary Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TIDC Ltd. Company Secretary Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2799294666267227300",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 21 minutes ago"
+        "Published: 2 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2886987505530589535",
+      "id": "art-edt-4237338621571523855",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3563127670716589176",
+      "id": "art-edt-6296377329100369712",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 admit card released; check exam day guidelines",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET December 2026 admit card released; check exam day guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Deccan Herald",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-6857523057847678487",
+      "id": "art-edt-1283428960347574328",
       "category": "Admit Cards & Exam Desk",
       "title": "NID DAT Admit Card 2027 OUT @admissions.nid.edu: Here's direct link to download hall tickets",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NID DAT Admit Card 2027 OUT @admissions.nid.edu: Here's direct link to download hall tickets. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-3882941479752465745",
+      "id": "art-edt-5913331675171362527",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3779345761834570406",
+      "id": "art-edt-6740752642422597084",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 released at ctet.nic.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-954297648311515820",
+      "id": "art-eco-8231692497971135544",
       "category": "Economy & Industry Hiring",
       "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6388543717005574382",
+      "id": "art-eco-6070152381535217800",
+      "category": "Economy & Industry Hiring",
+      "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "UK announces £500 million India deals, expected to create 2,600 jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7148228565846889176",
       "category": "Economy & Industry Hiring",
       "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
       "tag": "REPORTED",
@@ -433,31 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2575056205612048485",
-      "category": "Economy & Industry Hiring",
-      "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
-      "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "UK announces £500 million India deals, expected to create 2,600 jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: DD News",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3256527487768266131",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job...",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-581637866346138935",
+      "id": "art-eco-5401158815122055369",
       "category": "Economy & Industry Hiring",
       "title": "Trump visa policy fallout: What do techies returning from US mean for job prospects of Indian IT talent?",
       "tag": "REPORTED",
@@ -469,87 +457,99 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3514459525868184290",
+      "id": "art-eco-3601196916341251890",
       "category": "Economy & Industry Hiring",
-      "title": "1 in 4 SaaS jobs in India demand AI skills, even as sector hiring moderates: foundit Insights Tracker",
+      "title": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job...",
       "tag": "REPORTED",
-      "sources": "BusinessLine",
-      "body": "1 in 4 SaaS jobs in India demand AI skills, even as sector hiring moderates: foundit Insights Tracker. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BusinessLine",
+        "Source: Moneycontrol.com",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-529095301981249783",
+      "category": "Economy & Industry Hiring",
+      "title": "Beyond classrooms: How apprenticeships can connect education and employment",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Beyond classrooms: How apprenticeships can connect education and employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
         "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-6029752996716438869",
+      "id": "art-gov-6334582619613634021",
       "category": "Governance & Schemes Desk",
-      "title": "UP Cabinet approves purchase of 25 lakh tablets for youth",
+      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "UP Cabinet approves purchase of 25 lakh tablets for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TRIPURAINFO",
+      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DD News",
+        "Source: TRIPURAINFO",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5891380265158501650",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police Constable Final Cut Off 2026 (OUT): Check Category-Wise Cut Off Marks Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP Police Constable Final Cut Off 2026 (OUT): Check Category-Wise Cut Off Marks Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-540537860849419952",
+      "id": "art-gov-5732897115497073989",
       "category": "Governance & Schemes Desk",
-      "title": "Leverage Edu Partners with Telangana Govt on Global Education and Job Skills",
+      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
-      "sources": "Deccan Chronicle",
-      "body": "Leverage Edu Partners with Telangana Govt on Global Education and Job Skills. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Bankersadda",
+      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Deccan Chronicle",
-        "Update: 5 hours ago"
+        "Source: Bankersadda",
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-5788300784119187263",
+      "id": "art-gov-7910644410727364447",
       "category": "Governance & Schemes Desk",
-      "title": "𝐊𝐰𝐚𝐥𝐞 𝐲𝐨𝐮𝐭𝐡 𝐭𝐮𝐫𝐧 𝐭𝐨 𝐟𝐞𝐬𝐭𝐢𝐯𝐞 𝐬𝐞𝐚𝐬𝐨𝐧 𝐣𝐨𝐛𝐬 𝐚𝐦𝐢𝐝 𝐠𝐫𝐨𝐰𝐢𝐧𝐠 𝐞𝐦𝐩𝐥𝐨𝐲𝐦𝐞𝐧𝐭 𝐮𝐧𝐜𝐞𝐫𝐭𝐚𝐢𝐧𝐭𝐲\n\nAs hotels and other tourism establishments along the South Coast prepare for the Christmas and New Year festivities, the season presents a glimmer of hope for unemployed youth in Kwale County seeking temporary employment opportunities amid persistent challenges in securing formal employment.\n\nFor young people in Diani and its environs, the festive season presents an opportunity to secure employment in hotels, restaurants, holiday apartments and entertainment establishments, even if only for a few weeks.\n\nHowever, beyond the anticipated festivities lies a broader concern over the accessibility of employment opportunities, particularly among university and college graduates who continue to struggle to secure jobs despite possessing relevant academic and professional qualifications.\n\nFour years into President William Ruto's administration, employment creation remains a critical issue among young Kenyans, with con",
+      "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
-      "sources": "Facebook",
-      "body": "𝐊𝐰𝐚𝐥𝐞 𝐲𝐨𝐮𝐭𝐡 𝐭𝐮𝐫𝐧 𝐭𝐨 𝐟𝐞𝐬𝐭𝐢𝐯𝐞 𝐬𝐞𝐚𝐬𝐨𝐧 𝐣𝐨𝐛𝐬 𝐚𝐦𝐢𝐝 𝐠𝐫𝐨𝐰𝐢𝐧𝐠 𝐞𝐦𝐩𝐥𝐨𝐲𝐦𝐞𝐧𝐭 𝐮𝐧𝐜𝐞𝐫𝐭𝐚𝐢𝐧𝐭𝐲\n\nAs hotels and other tourism establishments along the South Coast prepare for the Christmas and New Year festivities, the season presents a glimmer of hope for unemployed youth in Kwale County seeking temporary employment opportunities amid persistent challenges in securing formal employment.\n\nFor young people in Diani and its environs, the festive season presents an opportunity to secure employment in hotels, restaurants, holiday apartments and entertainment establishments, even if only for a few weeks.\n\nHowever, beyond the anticipated festivities lies a broader concern over the accessibility of employment opportunities, particularly among university and college graduates who continue to struggle to secure jobs despite possessing relevant academic and professional qualifications.\n\nFour years into President William Ruto's administration, employment creation remains a critical issue among young Kenyans, with con. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "https://quettavoice.com/",
+      "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Facebook",
-        "Update: 38 minutes ago"
+        "Source: https://quettavoice.com/",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8485411225590190437",
+      "id": "art-gov-1738915748270700779",
       "category": "Governance & Schemes Desk",
-      "title": "Mission YUVA Signs Tripartite MoU to establish Incubation Centre at KU under Neo-Innovative Enterprises Scheme",
+      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
-      "sources": "Kashmir Convener",
-      "body": "Mission YUVA Signs Tripartite MoU to establish Incubation Centre at KU under Neo-Innovative Enterprises Scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Kashmir Convener",
-        "Update: 4 hours ago"
+        "Source: Career Power",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-3954330679602692538",
+      "id": "art-gov-7538134504268774751",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar Cabinet approves free land for Biogas plants, solar power subsidy and extension of Student Credit Card scheme",
+      "title": "UP Police Constable Recruitment 2026 Announced",
       "tag": "CONFIRMED",
-      "sources": "ANI News",
-      "body": "Bihar Cabinet approves free land for Biogas plants, solar power subsidy and extension of Student Credit Card scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Udaipur Kiran",
+      "body": "UP Police Constable Recruitment 2026 Announced. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ANI News",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5715221049230440376",
-      "category": "Governance & Schemes Desk",
-      "title": "Kashi MP Rojgar Mahakumbh-2026 on Dec 15 – 16 offering domestic & overseas jobs",
-      "tag": "CONFIRMED",
-      "sources": "Hindusthan Samachar English",
-      "body": "Kashi MP Rojgar Mahakumbh-2026 on Dec 15 – 16 offering domestic & overseas jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Hindusthan Samachar English",
-        "Update: 10 hours ago"
+        "Source: Udaipur Kiran",
+        "Update: 6 hours ago"
       ]
     }
   ]
