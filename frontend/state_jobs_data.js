@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dpcc-10-12-2610-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "10/12/2610/12/2026",
+        "title": "DPCC",
+        "post_name": "DPCC Vacancy 2026 - 60 Legal Assistant, Scientific Assistant and More PostsDPCC Vacancy 2026",
+        "vacancies": "Legal Assistant, Scientific Assistant and More – 60 Posts",
+        "qualification": "60 Posts",
+        "last_date": "Graduate, Post Graduate, LLB, M.E/M.Tech",
+        "notification_url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/important-news/rolling%27_0001.pdf",
+        "apply_url": "http://dpcc.delhigovt.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiesl-09-12-2609-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, Post Graduate",
         "notification_url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19311&cntnt01returnid=219https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19383&cntnt01returnid=219",
         "apply_url": "https://www.du.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dshm-02-12-2602-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/12/2602/12/2026",
-        "title": "DSHM",
-        "post_name": "DSHM Vacancy 2026 - 800 Medical Officer, MPHW and More PostsDSHM Vacancy 2026",
-        "vacancies": "Medical Officer, MPHW and More – 800 Posts",
-        "qualification": "800 Posts",
-        "last_date": "12TH, ANM, B.Pharma, Diploma, D.Pharm, MBBS",
-        "notification_url": "https://dshm.delhi.gov.in/mis/PDF/052026_PMABHIM.pdf",
-        "apply_url": "https://www.dshm.delhi.gov.in",
         "status": "Application Open"
     },
     {
