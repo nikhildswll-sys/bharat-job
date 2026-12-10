@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 10
+        "count": 8
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -861,23 +861,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "haryana-shkm-medical-college-08-12-2608-12-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "SHKM Medical College",
-        "post_name": "SHKM Medical College Vacancy 2026 - 44 Junior Resident PostsSHKM Medical College Junior Resident Vacancy 2026",
-        "vacancies": "Junior Resident – 44 Posts",
-        "qualification": "44 Posts",
-        "last_date": "MBBS",
-        "notification_url": "https://www.gmcmewat.ac.in/",
-        "apply_url": "https://www.gmcmewat.ac.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "haryana-iocl-04-12-2604-12-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -892,23 +875,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, B.A, B.Com, B.Sc, Diploma, ITI",
         "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
         "apply_url": "https://apprenticeshipindia.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-bel-26-11-2626-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "26/11/2626/11/2026",
-        "title": "BEL",
-        "post_name": "BEL Vacancy 2026 - 49 Trainee Engineer PostsBEL Trainee Engineer Vacancy 2026",
-        "vacancies": "Trainee Engineer – 49 Posts",
-        "qualification": "49 Posts",
-        "last_date": "B.Tech/B.E, B.Sc",
-        "notification_url": "https://bel-india.in/wp-content/uploads/2026/11/Trainee-Engineer-Advertisement.pdf",
-        "apply_url": "https://bel-india.in/wp-content/uploads/2026/11/Trainee-Engineer-Advertisement.pdf",
         "status": "Application Open"
     },
     {
