@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 4
+        "count": 5
     },
     "haryana": {
         "name": "Haryana",
@@ -756,6 +756,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1794922282.pdf",
         "apply_url": "https://sso.rajasthan.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-esic-medical-college-hospital-indor-10-12-2610-12-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "10/12/2610/12/2026",
+        "title": "ESIC Medical College & Hospital Indore",
+        "post_name": "ESIC Medical College & Hospital Indore Vacancy 2026 - 77 Professor, Associate Professor and More PostsESIC Medical College & Hospital Indore Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 77 Posts",
+        "qualification": "77 Posts",
+        "last_date": "DNB, MBBS, MS/MD",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_interview_for_Recruitment_of_Teaching_Faculty_and_Senior_Residents_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Indore_M_P_1796876552.pdf",
+        "apply_url": "https://esic.gov.in",
         "status": "Application Open"
     },
     {
