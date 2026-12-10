@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-bel-10-12-2610-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "10/12/2610/12/2026",
+        "title": "BEL",
+        "post_name": "BEL Vacancy 2026 - 155 Trainee Engineer-I, Trainee Officer-I PostsBEL Vacancy 2026",
+        "vacancies": "Trainee Engineer-I, Trainee Officer-I – 155 Posts",
+        "qualification": "155 Posts",
+        "last_date": "B.A, B.Sc, B.Tech/B.E, MBA/PGDM, PG Diploma, MSW",
+        "notification_url": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
+        "apply_url": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-upprpb-10-12-2610-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -348,23 +365,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH",
         "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
         "apply_url": "https://uppbpb.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-bel-10-12-2610-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "10/12/2610/12/2026",
-        "title": "BEL",
-        "post_name": "BEL Vacancy 2026 - 155 Trainee Engineer-I, Trainee Officer-I PostsBEL Vacancy 2026",
-        "vacancies": "Trainee Engineer-I, Trainee Officer-I – 155 Posts",
-        "qualification": "155 Posts",
-        "last_date": "B.A, B.Sc, B.Tech/B.E, MBA/PGDM, MSW, PG Diploma",
-        "notification_url": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
-        "apply_url": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
         "status": "Application Open"
     },
     {
