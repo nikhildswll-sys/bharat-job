@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7448493851893886229",
+      "id": "art-top-7234454766131492786",
       "category": "Jobs & Recruitment Desk",
       "title": "NIHE Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -254,51 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIHE Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3422400030949563922",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CRPF Recruitment 2026: Walk-in for 19 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CRPF Recruitment 2026: Walk-in for 19 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2951000588323810786",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TNRD Village Panchayat Secretary Recruitment 2026 – Apply 1,999 Posts from December 4 for 10th Pass Jobs",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNRD Village Panchayat Secretary Recruitment 2026 – Apply 1,999 Posts from December 4 for 10th Pass Jobs. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6291320588503927321",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MEA Under Secretary/Deputy Secretary Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MEA Under Secretary/Deputy Secretary Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4935302928993416064",
+      "id": "art-top-5353371787864772361",
       "category": "Jobs & Recruitment Desk",
       "title": "GEC Wayanad Trade Instructor Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1998285203913838626",
+      "id": "art-top-2957941376579900830",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TNRD Village Panchayat Secretary Recruitment 2026 – Apply 1,999 Posts from December 4 for 10th Pass Jobs",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TNRD Village Panchayat Secretary Recruitment 2026 – Apply 1,999 Posts from December 4 for 10th Pass Jobs. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5776884366681266691",
       "category": "Jobs & Recruitment Desk",
       "title": "SHSRC-Kerala Project Research Scientist II Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,92 +298,118 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-980838368223590092",
+      "id": "art-top-3175948320443793230",
       "category": "Jobs & Recruitment Desk",
-      "title": "Panjab University Project Assistant (State Support Mission) Recruitment 2026 – Walkin",
+      "title": "NIT Uttarakhand Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Panjab University Project Assistant (State Support Mission) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NIT Uttarakhand Recruitment 2026: 6 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
+        "Reported: 10 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3264389672126963638",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-6554252511294529728",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Collectorate West Champaran Gender Specialist Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Collectorate West Champaran Gender Specialist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 2 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-242216058224083955",
-      "category": "Admit Cards & Exam Desk",
-      "title": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-989612543706421583",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TIDC Ltd. Company Secretary Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TIDC Ltd. Company Secretary Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Business Standard",
-        "Published: 16 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2243609562518740251",
+      "id": "art-edt-5289671647828376279",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET December 2026 admit card released; check exam day guidelines",
+      "title": "TNPSC Annual Planner 2027 Released: Check Group 1, 2, 2A, 4 Notification and Exam Dates",
       "tag": "REPORTED",
-      "sources": "Deccan Herald",
-      "body": "CTET December 2026 admit card released; check exam day guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "TNPSC Annual Planner 2027 Released: Check Group 1, 2, 2A, 4 Notification and Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Deccan Herald",
-        "Published: 14 hours ago"
+        "Source: StudyIQ",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-6691380755557691567",
+      "id": "art-edt-6679157983174154838",
       "category": "Admit Cards & Exam Desk",
-      "title": "NID DAT Admit Card 2027 OUT @admissions.nid.edu: Here's direct link to download hall tickets",
+      "title": "PW UPSC Prarambh 3.0 2029, 3-Year UPSC Batch Launch",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "NID DAT Admit Card 2027 OUT @admissions.nid.edu: Here's direct link to download hall tickets. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "PW UPSC Prarambh 3.0 2029, 3-Year UPSC Batch Launch. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 8 hours ago"
+        "Source: PW",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-6231652604604071633",
+      "id": "art-edt-5649652050707713241",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 released at ctet.nic.in, download link here | Competitive Exams",
+      "title": "An IIT Bombay Fresher in 2010 to Leading the City: The Inspiring Rise of Mumbai Collector Ashima Mittal",
       "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "CTET Admit Card 2026 released at ctet.nic.in, download link here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "An IIT Bombay Fresher in 2010 to Leading the City: The Inspiring Rise of Mumbai Collector Ashima Mittal. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Hindustan Times",
-        "Published: 19 hours ago"
+        "Source: Jagran Josh",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-990068604308575164",
+      "id": "art-edt-8959561557564016513",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
+      "title": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 19 hours ago"
+        "Source: PW",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-1909206351364875126",
+      "id": "art-edt-5270851428535621545",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ESIC IMO Recruitment 2026: Apply for 871 Medical Officer Posts, Check Eligibility, Vacancy and Application Process",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "ESIC IMO Recruitment 2026: Apply for 871 Medical Officer Posts, Check Eligibility, Vacancy and Application Process. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-8394571157732334058",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC CISF Assistant Commandant Recruitment 2026 – Apply Online for 7 Posts",
+      "tag": "REPORTED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UPSC CISF Assistant Commandant Recruitment 2026 – Apply Online for 7 Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-6700425620573953110",
       "category": "Economy & Industry Hiring",
       "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UK announces £500 million India deals, expected to create 2,600 jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-9077941269956689684",
+      "id": "art-eco-7070998243285473593",
       "category": "Economy & Industry Hiring",
       "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6333972630952110341",
+      "id": "art-eco-318709436771591805",
       "category": "Economy & Industry Hiring",
       "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7343586714552930100",
+      "id": "art-eco-6092894253712346015",
       "category": "Economy & Industry Hiring",
       "title": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job...",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Timeline: 15 hours ago"
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-1391744173289278562",
+      "id": "art-eco-3842428095650579826",
       "category": "Economy & Industry Hiring",
       "title": "foundit Dec 2026: 24.6% of India SaaS Jobs Seek AI Skills Amid 7% Hiring Dip",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2027702410583483358",
+      "id": "art-eco-5118918001814504557",
       "category": "Economy & Industry Hiring",
       "title": "Beyond classrooms: How apprenticeships can connect education and employment",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6776873631261036294",
+      "id": "art-gov-4294218124839649885",
       "category": "Governance & Schemes Desk",
-      "title": "UP Cabinet approves purchase of 25 lakh tablets for youth",
+      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "UP Cabinet approves purchase of 25 lakh tablets for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TRIPURAINFO",
+      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DD News",
-        "Update: 13 hours ago"
+        "Source: TRIPURAINFO",
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-8163989552062856999",
+      "id": "art-gov-6942673082557840941",
       "category": "Governance & Schemes Desk",
-      "title": "Nottingham College lands role in Government’s flagship youth jobs scheme",
+      "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
-      "sources": "TheBusinessDesk.com",
-      "body": "Nottingham College lands role in Government’s flagship youth jobs scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "https://quettavoice.com/",
+      "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: TheBusinessDesk.com",
-        "Update: 1 hour ago"
+        "Source: https://quettavoice.com/",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5298902776591641272",
+      "id": "art-gov-9134640985922223747",
       "category": "Governance & Schemes Desk",
-      "title": "Leverage Edu Partners with Telangana Govt on Global Education and Job Skills",
+      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
-      "sources": "Deccan Chronicle",
-      "body": "Leverage Edu Partners with Telangana Govt on Global Education and Job Skills. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Bankersadda",
+      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Deccan Chronicle",
+        "Source: Bankersadda",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8439029647065160082",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9076409345918839870",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9109805946621845304",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
         "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2662793326104928130",
-      "category": "Governance & Schemes Desk",
-      "title": "J&K generates 76.51 lakh person-days under rural employment scheme",
-      "tag": "CONFIRMED",
-      "sources": "Kashmir News Service",
-      "body": "J&K generates 76.51 lakh person-days under rural employment scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Kashmir News Service",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1029771880275611593",
-      "category": "Governance & Schemes Desk",
-      "title": "Bengal plans CM Setu scheme to boost job opportunities for technical students",
-      "tag": "CONFIRMED",
-      "sources": "MillenniumPost",
-      "body": "Bengal plans CM Setu scheme to boost job opportunities for technical students. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: MillenniumPost",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4182729130853616381",
-      "category": "Governance & Schemes Desk",
-      "title": "Mission YUVA Signs Tripartite MoU to establish Incubation Centre at KU under Neo-Innovative Enterprises Scheme",
-      "tag": "CONFIRMED",
-      "sources": "Kashmir Convener",
-      "body": "Mission YUVA Signs Tripartite MoU to establish Incubation Centre at KU under Neo-Innovative Enterprises Scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Kashmir Convener",
-        "Update: 10 hours ago"
       ]
     }
   ]
