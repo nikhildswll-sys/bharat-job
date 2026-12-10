@@ -1,8 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "bseb-deled-2027",
     "up-police-constable",
+    "bseb-deled-2027",
     "afcat-01-2027-nov26",
     "sbi-specialist-officer-sco-2026",
     "up-anganwadi-bharti-2026",
