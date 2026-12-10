@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "NAMS Lower Division Clerk Recruitment 2026 – Apply Online",
+    "title": "DST Scientific Attaché Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 10 December 2026",
-    "content": "NAMS Lower Division Clerk Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "DST Scientific Attaché Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -89,6 +89,13 @@ window.ROZGAR_EPAPER_DATA = {
     ]
   },
   "jobs_table": [
+    {
+      "recruitment": "UP Police Constable Final Result 2020",
+      "posts": "Check Notice",
+      "key_date": "Application Closed",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
     {
       "recruitment": "Bihar BSEB DElEd Admission Form 2027",
       "posts": "Check Notice",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "BPSC AEDO Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,72 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4464144113239252966",
+      "id": "art-top-887293038609110138",
       "category": "Jobs & Recruitment Desk",
-      "title": "JCI Deputy Manager Recruitment 2026 (Cancelled) – Notification Withdrawn",
+      "title": "JCBUST Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "JCI Deputy Manager Recruitment 2026 (Cancelled) – Notification Withdrawn. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "JCBUST Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5811544389895821378",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DST Scientific Attaché Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DST Scientific Attaché Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 24 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7122046144731197876",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APSLSA Chairperson Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APSLSA Chairperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1012690391107835137",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JIPMER Project Research Scientist Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JIPMER Project Research Scientist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5469053039072797102",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District TB Centre Erode Radiographer Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District TB Centre Erode Radiographer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1144182308070736016",
+      "id": "art-top-9209550545482714258",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Assistant Manager Techno-Functional - Services Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,164 +272,216 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2649386672570667236",
+      "id": "art-top-5570550782135232652",
       "category": "Jobs & Recruitment Desk",
-      "title": "JCBUST Recruitment 2026: 4 Posts, Offline Form",
+      "title": "JCI Deputy Manager Recruitment 2026 (Cancelled) – Notification Withdrawn",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "JCBUST Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "JCI Deputy Manager Recruitment 2026 (Cancelled) – Notification Withdrawn. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5872623046621337596",
-      "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC Prarambh 3.0 2029, 3-Year UPSC Batch Launch",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC Prarambh 3.0 2029, 3-Year UPSC Batch Launch. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-1943726154687181478",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Tirunelveli District Support Person Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Tirunelveli District Support Person Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4126317612202523786",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Annual Planner 2027 Released: Check Group 1, 2, 2A, 4 Notification and Exam Dates",
-      "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "TNPSC Annual Planner 2027 Released: Check Group 1, 2, 2A, 4 Notification and Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-4990428627092617353",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GeM Chief Manager – Buyer Management – Central Ministries & CPSEs Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GeM Chief Manager – Buyer Management – Central Ministries & CPSEs Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6426444378702277928",
+      "id": "art-top-6601561274438410240",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NEC Superintending Engineer Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NEC Superintending Engineer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5794244463527337874",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Kanpur Project Multi Skilled Worker Level 1 Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Kanpur Project Multi Skilled Worker Level 1 Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 51 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-1417032728256007008",
       "category": "Admit Cards & Exam Desk",
-      "title": "\"Questions Were Tricky\": UPSC Candidate Vishal Goswami Shares Interview Experience",
+      "title": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 24 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-5529080824626088547",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8667581348734669930",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET Admit Card 2026 OUT @ugcnet.nta.nic.in; Get Link to Download December Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "UGC NET Admit Card 2026 OUT @ugcnet.nta.nic.in; Get Link to Download December Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1450151505896862614",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET admit card 2026 released for December 12, 13 exams at ctet.nic.in: Direct link to download hall tick",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CTET admit card 2026 released for December 12, 13 exams at ctet.nic.in: Direct link to download hall tick. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3689755461982793373",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET December 2026 Admit Card Out Now! Board Releases Alternate Download Links",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "CTET December 2026 Admit Card Out Now! Board Releases Alternate Download Links. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-80301221677427027",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 released at ctet.nic.in: How to download hall ticket",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "CTET Admit Card 2026 released at ctet.nic.in: How to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9039099745520192239",
+      "category": "Economy & Industry Hiring",
+      "title": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom",
       "tag": "REPORTED",
       "sources": "NDTV",
-      "body": "\"Questions Were Tricky\": UPSC Candidate Vishal Goswami Shares Interview Experience. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Published: Yesterday"
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-edt-5770051075218009788",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Important Indigenous Peoples of North America and Their Tribal Governance",
-      "tag": "REPORTED",
-      "sources": "GK Today",
-      "body": "Important Indigenous Peoples of North America and Their Tribal Governance. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: GK Today",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-3686659888015476760",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-9112467202714632320",
-      "category": "Admit Cards & Exam Desk",
-      "title": "GPSC Mains Exam Schedule 2027 Out, Check Class 1 and 2 Dates",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "GPSC Mains Exam Schedule 2027 Out, Check Class 1 and 2 Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5991864241738825491",
+      "id": "art-eco-2132533939601987006",
       "category": "Economy & Industry Hiring",
-      "title": "IIT placements start strong, but ‘stagnant offers’ cast shadow as jobs market turns ‘selective’",
+      "title": "77% of Indian Employers Expanded Workforce in 2026; 71% Plan Further Hiring in Early 2027",
       "tag": "REPORTED",
-      "sources": "ThePrint",
-      "body": "IIT placements start strong, but ‘stagnant offers’ cast shadow as jobs market turns ‘selective’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Education Diary",
+      "body": "77% of Indian Employers Expanded Workforce in 2026; 71% Plan Further Hiring in Early 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ThePrint",
+        "Source: India Education Diary",
+        "Timeline: 9 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-9201294470104114092",
+      "category": "Economy & Industry Hiring",
+      "title": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4164392924157017073",
+      "category": "Economy & Industry Hiring",
+      "title": "AI may disrupt both manual and cognitive jobs, transition could be painful: CEA Nageswaran",
+      "tag": "REPORTED",
+      "sources": "bfsi.economictimes.indiatimes.com",
+      "body": "AI may disrupt both manual and cognitive jobs, transition could be painful: CEA Nageswaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: bfsi.economictimes.indiatimes.com",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7155366997064141383",
+      "category": "Economy & Industry Hiring",
+      "title": "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "Tata Chemicals deploys new HR platform for employees in India, US, UK, Kenya and Singapore - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
         "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-8761851497491421071",
+      "id": "art-eco-5947950372479223200",
       "category": "Economy & Industry Hiring",
-      "title": "Explained: PM Modi’s ‘job’ question to industry",
+      "title": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data",
       "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "Explained: PM Modi’s ‘job’ question to industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "DD News",
+      "body": "India lifted nearly 50 crore people out of poverty between 2011 and 2023: World Bank data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 22 hours ago"
+        "Source: DD News",
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-6614304542903411336",
-      "category": "Economy & Industry Hiring",
-      "title": "Anthropic jobs offer salaries of up to Rs 7.65 crore: Eligibility, skills and how Indians can apply",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Anthropic jobs offer salaries of up to Rs 7.65 crore: Eligibility, skills and how Indians can apply. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-450507111384677480",
-      "category": "Economy & Industry Hiring",
-      "title": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-1819911912663975134",
-      "category": "Economy & Industry Hiring",
-      "title": "IIT Delhi placements 2026-27: Over 1,270 offers, including overseas opportunities; check median salary for such jobs",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "IIT Delhi placements 2026-27: Over 1,270 offers, including overseas opportunities; check median salary for such jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2981398166886796613",
-      "category": "Economy & Industry Hiring",
-      "title": "Startup jobs pay more, but are they worth the risk?",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Startup jobs pay more, but are they worth the risk?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-6130354322404996209",
+      "id": "art-gov-2000897049120186891",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,31 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6572059994026599858",
-      "category": "Governance & Schemes Desk",
-      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
-      "tag": "CONFIRMED",
-      "sources": "TRIPURAINFO",
-      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: TRIPURAINFO",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8237303802154518829",
-      "category": "Governance & Schemes Desk",
-      "title": "CTET Admit Card 2026 (OUT): Download December 12 and 13 Exam Hall Ticket PDF at ctet.nic.in",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CTET Admit Card 2026 (OUT): Download December 12 and 13 Exam Hall Ticket PDF at ctet.nic.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5369978700766795878",
+      "id": "art-gov-8480528047279389307",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-323717413541303400",
+      "id": "art-gov-5586966052449058975",
+      "category": "Governance & Schemes Desk",
+      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
+      "tag": "CONFIRMED",
+      "sources": "TRIPURAINFO",
+      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: TRIPURAINFO",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5611430471210467659",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
@@ -541,15 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6451051381879292226",
+      "id": "art-gov-6778580977547011402",
       "category": "Governance & Schemes Desk",
-      "title": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 11 hours ago"
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2014912969795636226",
+      "category": "Governance & Schemes Desk",
+      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 55 minutes ago"
       ]
     }
   ]

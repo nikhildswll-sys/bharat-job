@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "up-police-constable",
     "bseb-deled-2027",
     "sbi-specialist-officer-sco-2026",
     "up-anganwadi-bharti-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-aedo-nov26",
     "bpsc-ageqd-2026",
     "assam-rifles-technical-tradesman-2026",
-    "exim-bank-mt-manager-2026",
-    "sbi-sco-rajbhasha-adhikari-2026"
+    "exim-bank-mt-manager-2026"
   ],
   "admit_cards": [
     "ctet-september",
