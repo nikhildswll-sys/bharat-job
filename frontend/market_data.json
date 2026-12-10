@@ -1,5 +1,5 @@
 {
-  "timestamp": "10 Dec 2026 | 07:11 PM IST",
+  "timestamp": "10 Dec 2026 | 07:21 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -47,9 +47,9 @@
       "name": "US Dollar (USD)",
       "code": "USD",
       "symbol": "$",
-      "rate": 92.68,
-      "change": "+0.25",
-      "percent": "+0.27%",
+      "rate": 92.75,
+      "change": "+0.33",
+      "percent": "+0.35%",
       "is_up": true
     },
     {
@@ -110,7 +110,7 @@
       "name": "Saudi Riyal (SAR)",
       "code": "SAR",
       "symbol": "﷼",
-      "rate": 24.71,
+      "rate": 24.73,
       "change": "-0.08",
       "percent": "-0.32%",
       "is_up": false
@@ -119,7 +119,7 @@
       "name": "Kuwaiti Dinar (KWD)",
       "code": "KWD",
       "symbol": "KD",
-      "rate": 301.21,
+      "rate": 301.45,
       "change": "-1.05",
       "percent": "-0.34%",
       "is_up": false
@@ -129,33 +129,33 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹129,970",
-      "raw_price": 129970.0,
-      "percent": "-0.23%",
-      "is_up": false
+      "price": "₹130,640",
+      "raw_price": 130640.0,
+      "percent": "+0.20%",
+      "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹119,050",
-      "raw_price": 119050.0,
-      "percent": "-0.23%",
-      "is_up": false
+      "price": "₹119,670",
+      "raw_price": 119670.0,
+      "percent": "+0.20%",
+      "is_up": true
     },
     {
       "name": "Silver (99.9% Fine)",
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-0.58%",
+      "percent": "-0.12%",
       "is_up": false
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$90.64 (₹8,401)",
-      "raw_price": 90.64,
-      "percent": "+1.05%",
+      "price": "$90.47 (₹8,392)",
+      "raw_price": 90.47,
+      "percent": "+0.86%",
       "is_up": true
     }
   ],
