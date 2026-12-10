@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "APCRDA Assistant Manager-Legal Recruitment 2026: 2 Posts",
+    "title": "KV AFS Kolshet Recruitment 2026: Walk-in for 3 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 10 December 2026",
-    "content": "APCRDA Assistant Manager-Legal Recruitment 2026: 2 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "KV AFS Kolshet Recruitment 2026: Walk-in for 3 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,12 +246,12 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5676134127920346009",
+      "id": "art-top-693535470977343049",
       "category": "Jobs & Recruitment Desk",
-      "title": "CMOH Purulia Medical Officer - AYUSH RBSK Recruitment 2026 – Apply Online",
+      "title": "APCRDA Assistant Manager-Legal Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CMOH Purulia Medical Officer - AYUSH RBSK Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "APCRDA Assistant Manager-Legal Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7139130460906317",
+      "id": "art-top-6858736824178545732",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CMOH Purulia Medical Officer - AYUSH RBSK Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CMOH Purulia Medical Officer - AYUSH RBSK Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5046082896951113987",
       "category": "Jobs & Recruitment Desk",
       "title": "ISI Project-Linked Research Associate-II (RA-II) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8094170519149897848",
+      "id": "art-top-2388372259544012827",
       "category": "Jobs & Recruitment Desk",
       "title": "NICDC Expert – Legal & Regulatory Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8617021975620736744",
+      "id": "art-top-8021372113553860288",
       "category": "Jobs & Recruitment Desk",
       "title": "DW&CW Recruitment 2026 – Apply Offline for 12 Assistant cum DEO, ANM and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3848017099746791561",
+      "id": "art-top-6862624188216474698",
       "category": "Jobs & Recruitment Desk",
       "title": "SMPK Chief Medical Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-845459059734091093",
+      "id": "art-top-8245954518077872383",
       "category": "Jobs & Recruitment Desk",
       "title": "NITRD Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1730315021834402052",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Coimbatore District Rural Development Jeep Driver Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Coimbatore District Rural Development Jeep Driver Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2746474730837236084",
+      "id": "art-edt-1539346286367588651",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 10 minutes ago"
+        "Published: 20 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5460752543286788693",
+      "id": "art-edt-8307286634556755354",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card 2026 released for December 12, 13 exams at ctet.nic.in: Direct link to download hall tick",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7751020645668445010",
+      "id": "art-edt-3648606725296933427",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 Admit Card Out Now! Board Releases Alternate Download Links",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET December 2026 Admit Card Out Now! Board Releases Alternate Download Links. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Telegraph India",
-        "Published: 15 minutes ago"
+        "Published: 24 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4460858564958372359",
+      "id": "art-edt-8892151667334487159",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 (OUT): Download December 12 and 13 Exam Hall Ticket PDF at ctet.nic.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5827977389293530280",
+      "id": "art-edt-6136259069774428364",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1719696327556515178",
+      "id": "art-edt-2245801558474579471",
       "category": "Admit Cards & Exam Desk",
       "title": "JK Police Constable admit card 2026 released at jkssb.nic.in, exam scheduled for December 13, check downl",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JK Police Constable admit card 2026 released at jkssb.nic.in, exam scheduled for December 13, check downl. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 28 minutes ago"
+        "Published: 37 minutes ago"
       ]
     },
     {
-      "id": "art-eco-5375431907830125121",
+      "id": "art-eco-4379581480624297753",
       "category": "Economy & Industry Hiring",
       "title": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7179097173021453340",
+      "id": "art-eco-5080079371447303750",
       "category": "Economy & Industry Hiring",
       "title": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3294272751367531544",
+      "id": "art-eco-5086712214407634753",
       "category": "Economy & Industry Hiring",
       "title": "AI may disrupt both manual and cognitive jobs, transition could be painful: CEA Nageswaran",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI may disrupt both manual and cognitive jobs, transition could be painful: CEA Nageswaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: bfsi.economictimes.indiatimes.com",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-7197660766188226903",
+      "id": "art-eco-8519091581342646684",
       "category": "Economy & Industry Hiring",
       "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6561632355324752329",
+      "id": "art-eco-7973290400262758327",
       "category": "Economy & Industry Hiring",
       "title": "Indian employers plan workforce expansion for January-March 2027",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8964105303424679920",
+      "id": "art-eco-4234448987327280045",
       "category": "Economy & Industry Hiring",
       "title": "Spotify is laying off 400 employees globally, India teams may be impacted",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7933779651281982",
+      "id": "art-gov-8994916453690500534",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-367683965968803773",
+      "id": "art-gov-5449593773983058328",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: TRIPURAINFO",
-        "Update: 9 minutes ago"
+        "Update: 19 minutes ago"
       ]
     },
     {
-      "id": "art-gov-8503777491407461639",
+      "id": "art-gov-179408578960496184",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7371941590170576480",
+      "id": "art-gov-8364076947953509965",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7223884521152462292",
+      "id": "art-gov-1728050261075379318",
       "category": "Governance & Schemes Desk",
       "title": "APPSC Group 2 Recruitment 2026 Apply Online By 11 December, Check Direct Link",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4103860208349735072",
+      "id": "art-gov-8400793551767949744",
       "category": "Governance & Schemes Desk",
       "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
       "tag": "CONFIRMED",
