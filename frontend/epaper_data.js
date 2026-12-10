@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6682946471964887408",
+      "id": "art-top-2299568984605185722",
       "category": "Jobs & Recruitment Desk",
       "title": "Directorate of AYUSH Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -254,12 +254,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Directorate of AYUSH Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4137315921406295397",
+      "id": "art-top-9054562517373064202",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constable, SI, Driver and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constable, SI, Driver and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1099596671793398159",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Tiruchirappalli Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-979525899062705214",
+      "id": "art-top-7378634345379942601",
       "category": "Jobs & Recruitment Desk",
       "title": "Yadgir Women and Child Development Department District Bal Bhavan Office Helper Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5295584247057601999",
+      "id": "art-top-6916496390192202696",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health Society Tiruchirappalli Lab Technician Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7596739653838052986",
+      "id": "art-top-1883311767437942969",
       "category": "Jobs & Recruitment Desk",
       "title": "JCBUST Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -311,33 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4445412520615011495",
+      "id": "art-top-3146008911324420252",
       "category": "Jobs & Recruitment Desk",
-      "title": "GeM Assistant Manager Techno-Functional - Services Recruitment 2026 – Apply Online",
+      "title": "Rampurhat Health District Recruitment 2026 – Apply Online for 12 Medical Officer and GDMO Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "GeM Assistant Manager Techno-Functional - Services Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Rampurhat Health District Recruitment 2026 – Apply Online for 12 Medical Officer and GDMO Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-939219685958847115",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SJU Receptionist, Shift III Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SJU Receptionist, Shift III Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-3037501519046334908",
+      "id": "art-edt-3949281683138055331",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check",
       "tag": "REPORTED",
@@ -349,31 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8635249129833396673",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-871625451074048200",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET December 2026 admit card released; check exam day guidelines",
-      "tag": "REPORTED",
-      "sources": "Deccan Herald",
-      "body": "CTET December 2026 admit card released; check exam day guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Deccan Herald",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-5091024218517036619",
+      "id": "art-edt-7718255231838830839",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -385,7 +361,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1492556650365296351",
+      "id": "art-edt-556447279406744199",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET December 2026 admit card released; check exam day guidelines",
+      "tag": "REPORTED",
+      "sources": "Deccan Herald",
+      "body": "CTET December 2026 admit card released; check exam day guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Deccan Herald",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-514768936782138426",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5785934156444453124",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card 2026 released for December 12, 13 exams at ctet.nic.in: Direct link to download hall tick",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8021109153513389029",
+      "id": "art-edt-4587944458172623812",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 Admit Card Out Now! Board Releases Alternate Download Links",
       "tag": "REPORTED",
@@ -409,79 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7267538110708854029",
+      "id": "art-eco-3426057772736019789",
       "category": "Economy & Industry Hiring",
-      "title": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job...",
+      "title": "IIT placements start strong, but ‘stagnant offers’ cast shadow as jobs market turns ‘selective’",
+      "tag": "REPORTED",
+      "sources": "ThePrint",
+      "body": "IIT placements start strong, but ‘stagnant offers’ cast shadow as jobs market turns ‘selective’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ThePrint",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4549081224512163892",
+      "category": "Economy & Industry Hiring",
+      "title": "IIT Delhi placements 2026-27: Over 1,270 offers, including overseas opportunities; check median salary for such jobs",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "IIT Delhi placements 2026-27: Over 1,270 offers, including overseas opportunities; check median salary for such jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5158953140457198188",
+      "category": "Economy & Industry Hiring",
+      "title": "Explained: PM Modi’s ‘job’ question to industry",
+      "tag": "REPORTED",
+      "sources": "The New Indian Express",
+      "body": "Explained: PM Modi’s ‘job’ question to industry. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The New Indian Express",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2685926966573714686",
+      "category": "Economy & Industry Hiring",
+      "title": "Anthropic jobs offer salaries of up to Rs 7.65 crore: Eligibility, skills and how Indians can apply",
       "tag": "REPORTED",
       "sources": "Moneycontrol.com",
-      "body": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Anthropic jobs offer salaries of up to Rs 7.65 crore: Eligibility, skills and how Indians can apply. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Timeline: 2 hours ago"
+        "Timeline: 22 hours ago"
       ]
     },
     {
-      "id": "art-eco-977722160201882480",
+      "id": "art-eco-3588347809535254446",
       "category": "Economy & Industry Hiring",
-      "title": "1 in 4 SaaS jobs in India demand AI skills, even as sector hiring moderates: foundit Insights Tracker",
-      "tag": "REPORTED",
-      "sources": "BusinessLine",
-      "body": "1 in 4 SaaS jobs in India demand AI skills, even as sector hiring moderates: foundit Insights Tracker. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BusinessLine",
-        "Timeline: 32 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-5781098789360998237",
-      "category": "Economy & Industry Hiring",
-      "title": "77% of Indian Employers Expanded Workforce in 2026; 71% Plan Further Hiring in Early 2027",
-      "tag": "REPORTED",
-      "sources": "India Education Diary",
-      "body": "77% of Indian Employers Expanded Workforce in 2026; 71% Plan Further Hiring in Early 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Education Diary",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7780849176541309473",
-      "category": "Economy & Industry Hiring",
-      "title": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom",
+      "title": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply",
       "tag": "REPORTED",
       "sources": "NDTV",
-      "body": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Anthropic Is Hiring AI Researchers At Rs 7.6 Crore Salary, Indians Can Apply. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 20 hours ago"
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-8565184013014413998",
+      "id": "art-eco-4263629052830405559",
       "category": "Economy & Industry Hiring",
-      "title": "News On AIR | December 10, 2026 1:01 PM",
+      "title": "From contactless payments to contemporary art: Inside the HSBC x Apple Pay launch",
       "tag": "REPORTED",
-      "sources": "News On AIR",
-      "body": "News On AIR | December 10, 2026 1:01 PM. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "From contactless payments to contemporary art: Inside the HSBC x Apple Pay launch. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: News On AIR",
-        "Timeline: 2 hours ago"
+        "Source: The Times of India",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-5422103748927706057",
-      "category": "Economy & Industry Hiring",
-      "title": "84% of undergraduate students yet to receive job offers, report finds",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "84% of undergraduate students yet to receive job offers, report finds. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3747454193296958930",
+      "id": "art-gov-6903620300297936366",
       "category": "Governance & Schemes Desk",
       "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2214958975526293880",
+      "id": "art-gov-4543145716613647545",
       "category": "Governance & Schemes Desk",
       "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3366883399326027401",
+      "id": "art-gov-4568449008459533196",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6920007908344938070",
+      "id": "art-gov-8031367455114660516",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -525,11 +525,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: TRIPURAINFO",
-        "Update: 5 hours ago"
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-4768774905059588049",
+      "id": "art-gov-4029393565011336000",
+      "category": "Governance & Schemes Desk",
+      "title": "Kolkata Police Constable Mains Result 2026 Out at prb.wb.gov.in, Download Male & Female PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Kolkata Police Constable Mains Result 2026 Out at prb.wb.gov.in, Download Male & Female PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 36 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-7089398599615193588",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -537,19 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: https://quettavoice.com/",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6169586679622543320",
-      "category": "Governance & Schemes Desk",
-      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
-      "tag": "CONFIRMED",
-      "sources": "Bankersadda",
-      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Bankersadda",
-        "Update: 12 hours ago"
+        "Update: 18 hours ago"
       ]
     }
   ]
