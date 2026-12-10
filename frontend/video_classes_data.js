@@ -110,7 +110,36 @@ window.ROZGAR_VIDEO_CLASSES = {
             "id": "gk",
             "name": "General Studies, Polity & Static GK",
             "description": "Indian Constitution, historical events, geography maps, and static general awareness.",
-            "videos": []
+            "videos": [
+                {
+                    "id": "gk-LEItiqpfZTw",
+                    "title": "Geography Marathon Class | Earth , Universe & Geomorphology Complete Revision | SSC CGL & Railway",
+                    "channel": "Parcham Classes",
+                    "videoId": "LEItiqpfZTw",
+                    "duration": "48:00",
+                    "views": "Top Class",
+                    "exam": "UPSC, SSC, State PSC, Police, Railways",
+                    "tags": [
+                        "Indian Polity",
+                        "Samvidhan",
+                        "Static GK"
+                    ]
+                },
+                {
+                    "id": "gk-s0_uW1FHkms",
+                    "title": "Polity Marathon | Making and Fundamentals of Indian Constitution | SSC/Railway/One Day Exams",
+                    "channel": "Parcham Classes",
+                    "videoId": "s0_uW1FHkms",
+                    "duration": "48:00",
+                    "views": "Top Class",
+                    "exam": "UPSC, SSC, State PSC, Police, Railways",
+                    "tags": [
+                        "Indian Polity",
+                        "Samvidhan",
+                        "Static GK"
+                    ]
+                }
+            ]
         },
         {
             "id": "english",
