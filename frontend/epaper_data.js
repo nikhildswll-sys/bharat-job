@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+    "title": "CMOH Purulia Medical Officer - AYUSH RBSK Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 10 December 2026",
-    "content": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 10 December 2026",
+    "content": "CMOH Purulia Medical Officer - AYUSH RBSK Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,110 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8494729818985516828",
+      "id": "art-top-2206492415436999624",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Nursing Superintendent Answer Key 2026 Out at rrb.indianrailways.gov.in, Download (CEN 05/2026) PDF",
+      "title": "ISI Project-Linked Research Associate-II (RA-II) Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Nursing Superintendent Answer Key 2026 Out at rrb.indianrailways.gov.in, Download (CEN 05/2026) PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "ISI Project-Linked Research Associate-II (RA-II) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1463665433861694099",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Location",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Location. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3847703105642358474",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Exam Date 2027, Check Schedule For 1265 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3990406507995701085",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SIDBI Grade A Notification 2026 Out, Last Date to Apply Online 11 December",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SIDBI Grade A Notification 2026 Out, Last Date to Apply Online 11 December. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7376163590154321122",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GMC Mahabubabad Recruitment 2026: Apply Online Till 10 December",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "GMC Mahabubabad Recruitment 2026: Apply Online Till 10 December. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-858584450932684886",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 8 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2464114785302318845",
-      "category": "Jobs & Recruitment Desk",
-      "title": "National Seeds Corporation Recruitment 2026, Apply Online Starts from Today for 177 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "National Seeds Corporation Recruitment 2026, Apply Online Starts from Today for 177 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6804948108242782209",
+      "id": "art-top-4192225502837308723",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NICDC Expert – Legal & Regulatory Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NICDC Expert – Legal & Regulatory Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1733536287614883147",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DW&CW Recruitment 2026 – Apply Offline for 12 Assistant cum DEO, ANM and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DW&CW Recruitment 2026 – Apply Offline for 12 Assistant cum DEO, ANM and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4930442098531506221",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SMPK Chief Medical Officer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SMPK Chief Medical Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8163410448698069565",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Coimbatore District Rural Development Jeep Driver Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Coimbatore District Rural Development Jeep Driver Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7680573700588774464",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NITRD Recruitment 2026: Walk-in for 4 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NITRD Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5412821639640788245",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PSLSA Chairperson Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PSLSA Chairperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-1974247288198527320",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET admit card 2026 released for December 12, 13 exams at ctet.nic.in: Direct link to download hall tick",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CTET admit card 2026 released for December 12, 13 exams at ctet.nic.in: Direct link to download hall tick. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 16 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-2715658370762450482",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 (OUT): Download December 12 and 13 Exam Hall Ticket PDF at ctet.nic.in",
       "tag": "REPORTED",
@@ -349,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2599728822116602576",
+      "id": "art-edt-3016788027272909612",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card released; check exam dates and schedule",
       "tag": "REPORTED",
@@ -361,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3898938591752354021",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Bihar SAV Class 6 admit card 2026 released for main examination at biharsimultala.com; Direct link to dow. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6262812063748446958",
+      "id": "art-edt-6526587771295243095",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 Hall Tickets Available For Six Exam Dates",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5876176130085508214",
+      "id": "art-edt-8319941165379390515",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 admit card out today on official website",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5969836975408361749",
+      "id": "art-edt-1985793678891227245",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC-NET December 2026 Admit Card Out, Download Here; Exam From December 14",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1695896256870276798",
+      "id": "art-eco-5946746875206997576",
       "category": "Economy & Industry Hiring",
       "title": "AI may change India's job market, but the transition could be painful: CEA V Anantha Nageswaran",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7507621262538008695",
+      "id": "art-eco-3037159252091868033",
       "category": "Economy & Industry Hiring",
       "title": "India Tops Global Hiring Outlook For 2027, These 2 Sectors Lead The Boom",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6960635642607983207",
+      "id": "art-eco-5563212075686560840",
       "category": "Economy & Industry Hiring",
       "title": "AI may disrupt both manual and cognitive jobs, transition could be painful: CEA Nageswaran",
       "tag": "REPORTED",
@@ -445,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8016702163317262868",
+      "id": "art-eco-2304151310947132375",
+      "category": "Economy & Industry Hiring",
+      "title": "India needs faster privatisation of PSUs to boost growth, employment",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India needs faster privatisation of PSUs to boost growth, employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9037044075384790715",
       "category": "Economy & Industry Hiring",
       "title": "India stays the world’s hiring hotspot as 71% employers plan workforce expansion",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7229755855153395988",
+      "id": "art-eco-699261896731895548",
       "category": "Economy & Industry Hiring",
       "title": "Indian employers plan workforce expansion for January-March 2027",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2854613144625720072",
-      "category": "Economy & Industry Hiring",
-      "title": "Spotify is laying off 400 employees globally, India teams may be impacted",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Spotify is laying off 400 employees globally, India teams may be impacted. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6390003699949268789",
+      "id": "art-gov-4542903090813025919",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Upcoming Government Jobs in December 2026: Latest Govt Vacancy, Eligibility and Last Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4707456878900103261",
+      "id": "art-gov-1055531557517489421",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7148930485479217426",
+      "id": "art-gov-7650206725863860095",
       "category": "Governance & Schemes Desk",
       "title": "WBPSC Livestock Development Assistant Notification 2026 Out, 270 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8450550980160800739",
+      "id": "art-gov-1433013654751956205",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-893986473676050291",
+      "id": "art-gov-743102332959571370",
       "category": "Governance & Schemes Desk",
       "title": "APPSC Group 2 Recruitment 2026 Apply Online By 11 December, Check Direct Link",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2982635456241605066",
+      "id": "art-gov-6520880734537505802",
       "category": "Governance & Schemes Desk",
       "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out for 64 Posts, Apply Online Now",
       "tag": "CONFIRMED",
