@@ -1,6 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bseb-deled-2027",
+    "sbi-specialist-officer-sco-2026",
     "uksssc-police-constable-2026",
     "nscl-national-seeds-2026",
     "up-anganwadi-bharti-2026",
@@ -10,7 +12,6 @@ window.SARKARI_SLUG_ORDER = {
     "rbi-officer-grade-a-2026",
     "up-polytechnic-jeecup",
     "uptet-2027-feb-exam",
-    "bseb-deled-2027",
     "ukpsc-lower-pcs-2026",
     "up-tablet-laptop-e-kyc-portal-2026",
     "railway-rrc-nr-apprentice-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-ageqd-2026",
     "assam-rifles-technical-tradesman-2026",
     "exim-bank-mt-manager-2026",
-    "sbi-sco-rajbhasha-adhikari-2026",
-    "uksssc-draughtsman-other-post-2026"
+    "sbi-sco-rajbhasha-adhikari-2026"
   ],
   "admit_cards": [
     "ctet-september",
@@ -108,8 +108,8 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
-    "up-polytechnic-jeecup",
     "bseb-deled",
+    "up-polytechnic-jeecup",
     "up-tablet-laptop-e-kyc-portal",
     "nta-aissee",
     "nta-cmat",
