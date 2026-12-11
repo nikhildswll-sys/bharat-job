@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-102331441816989519",
+      "id": "art-top-4980479900438470284",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager/Senior Manager – Incident Management Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2586383211548310501",
+      "id": "art-top-8228573799263804614",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Sambhal Medical Officer Recruitment 2026 - Apply Offline for 26 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3845541601218917965",
+      "id": "art-top-3753587611800107597",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS New Delhi Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS New Delhi Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4178662992807280357",
+      "id": "art-top-2131754487551558560",
       "category": "Jobs & Recruitment Desk",
       "title": "TANUVAS Technician Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5453564399076378161",
+      "id": "art-top-1663076291290477168",
       "category": "Jobs & Recruitment Desk",
       "title": "Panjab University Project Assistant (Healthcare) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7303394891285823526",
+      "id": "art-top-995547987773170149",
       "category": "Jobs & Recruitment Desk",
       "title": "MAIDS Project Research Scientist I Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,12 +324,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8251740267764788850",
+      "id": "art-top-2034297336011040425",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Delhi Recruitment 2026: 2 Posts, Apply Online",
+      "title": "IIT Guwahati Project Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIT Delhi Recruitment 2026: 2 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Guwahati Project Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-464678857200964164",
+      "id": "art-edt-934363468621326083",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 7 minutes ago"
+        "Published: 18 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2238913950678077630",
+      "id": "art-edt-8453521682895508863",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 13 minutes ago"
+        "Published: 24 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5485982218634289259",
+      "id": "art-edt-945551960414333768",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC EPFO APFC Admit Card 2026 out: Download hall ticket for December 20 examination",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSC EPFO APFC Admit Card 2026 out: Download hall ticket for December 20 examination. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 48 minutes ago"
+        "Published: 59 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1282589720353507490",
+      "id": "art-edt-7443592478063288616",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Exam 2026 begins tomorrow- check admit card link, dress code, exam timings and other exam day guidelines | Competitive Exams",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4652556726672222022",
+      "id": "art-edt-8753842818335417955",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-7312126991750784973",
       "category": "Admit Cards & Exam Desk",
       "title": "SLS AIAT 2027 Admit Card 2027 Released @symlaw.ac.in, Check Hall Ticket Download Link Here",
       "tag": "REPORTED",
@@ -397,159 +409,147 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6372568109836694259",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NMMS Odisha Exam 2027 - Admit Card, Exam Date, Answer Key, Result",
+      "id": "art-eco-6131137508283305314",
+      "category": "Economy & Industry Hiring",
+      "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NMMS Odisha Exam 2027 - Admit Card, Exam Date, Answer Key, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "India Today",
+      "body": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 5 hours ago"
+        "Source: India Today",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-8990245932079852823",
+      "id": "art-eco-4725897687002183119",
       "category": "Economy & Industry Hiring",
-      "title": "Higher wage rule for H-1Bs clears White House review; Indian workers to face tougher job market",
+      "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Higher wage rule for H-1Bs clears White House review; Indian workers to face tougher job market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "Early-career professionals form just 15% of India's GCC workforce: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
+        "Source: Business Standard",
+        "Timeline: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6131348259167448378",
+      "category": "Economy & Industry Hiring",
+      "title": "Job cuts in India's banking GCCs amid projected workforce growth to 600,000 by FY27",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld.com",
+      "body": "Job cuts in India's banking GCCs amid projected workforce growth to 600,000 by FY27. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld.com",
         "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-6597895329473100651",
+      "id": "art-eco-2760161371417602596",
       "category": "Economy & Industry Hiring",
-      "title": "70% of freshers say first job harder to secure than 3-5 years ago: Report",
+      "title": "The fraying social contract",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "70% of freshers say first job harder to secure than 3-5 years ago: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The New Indian Express",
+      "body": "The fraying social contract. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 21 hours ago"
+        "Source: The New Indian Express",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-6280507796329684399",
+      "id": "art-eco-5002592853924896222",
       "category": "Economy & Industry Hiring",
-      "title": "US Raises Minimum Wage for H-1B & Foreign Workers",
+      "title": "US Labor Dept freezes Kroger’s green card filings amid 3,000 job cuts; India offshoring push",
       "tag": "REPORTED",
-      "sources": "Rediff MoneyWiz",
-      "body": "US Raises Minimum Wage for H-1B & Foreign Workers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Today",
+      "body": "US Labor Dept freezes Kroger’s green card filings amid 3,000 job cuts; India offshoring push. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Rediff MoneyWiz",
-        "Timeline: 1 hour ago"
+        "Source: Business Today",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-5087738770487081734",
+      "id": "art-eco-1590685652187490152",
       "category": "Economy & Industry Hiring",
-      "title": "IIT placements start strong, but ‘stagnant offers’ cast shadow as jobs market turns ‘selective’",
+      "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
       "tag": "REPORTED",
-      "sources": "ThePrint",
-      "body": "IIT placements start strong, but ‘stagnant offers’ cast shadow as jobs market turns ‘selective’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Education Times",
+      "body": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ThePrint",
-        "Timeline: Yesterday"
+        "Source: Education Times",
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-654240159317882074",
-      "category": "Economy & Industry Hiring",
-      "title": "IIT Delhi placements 2026-27: Over 1,270 offers, including overseas opportunities; check median salary for such jobs",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "IIT Delhi placements 2026-27: Over 1,270 offers, including overseas opportunities; check median salary for such jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-2733438183424673167",
-      "category": "Economy & Industry Hiring",
-      "title": "Hyderabad techie in US takes up Domino's pizza delivery job for $12 an hour after losing $1 lakh IT salar",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Hyderabad techie in US takes up Domino's pizza delivery job for $12 an hour after losing $1 lakh IT salar. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1622404821449174454",
+      "id": "art-gov-5215016139623533447",
       "category": "Governance & Schemes Desk",
-      "title": "Leverage Edu partners with Government of Telangana on International Education & Skilling-for-Jobs",
+      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
-      "sources": "TheWire.in",
-      "body": "Leverage Edu partners with Government of Telangana on International Education & Skilling-for-Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TRIPURAINFO",
+      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: TheWire.in",
-        "Update: 1 hour ago"
+        "Source: TRIPURAINFO",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7645264604223119159",
+      "id": "art-gov-5051699271882567308",
       "category": "Governance & Schemes Desk",
-      "title": "Nottingham College lands role in Government’s flagship youth jobs scheme",
+      "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
-      "sources": "TheBusinessDesk.com",
-      "body": "Nottingham College lands role in Government’s flagship youth jobs scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "https://quettavoice.com/",
+      "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: TheBusinessDesk.com",
-        "Update: 9 hours ago"
+        "Source: https://quettavoice.com/",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4329883742814644294",
+      "id": "art-gov-3209089083196542906",
       "category": "Governance & Schemes Desk",
-      "title": "J&K: The Road from Security to Sustainable Development",
+      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
-      "sources": "Daily Excelsior",
-      "body": "J&K: The Road from Security to Sustainable Development. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Daily Excelsior",
-        "Update: 8 hours ago"
+        "Source: Career Power",
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-9215546412236523949",
+      "id": "art-gov-7445415105898305390",
       "category": "Governance & Schemes Desk",
-      "title": "Birmingham consultancy receives approval from DWP to deliver jobs guarantee scheme",
+      "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
       "tag": "CONFIRMED",
-      "sources": "Greater Birmingham Chambers of Commerce",
-      "body": "Birmingham consultancy receives approval from DWP to deliver jobs guarantee scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Greater Birmingham Chambers of Commerce",
-        "Update: 3 hours ago"
+        "Source: Jagran Josh",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-1799086360515850053",
+      "id": "art-gov-1851804845172917605",
       "category": "Governance & Schemes Desk",
-      "title": "Ladki Bahin Scheme: Beyond Cash Transfers toward True Economic Independence",
+      "title": "SBI DGM Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Peoples Democracy",
-      "body": "Ladki Bahin Scheme: Beyond Cash Transfers toward True Economic Independence. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "SBI DGM Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Peoples Democracy",
-        "Update: 1 hour ago"
+        "Source: FreeJobAlert.Com",
+        "Update: 22 hours ago"
       ]
     },
     {
-      "id": "art-gov-7274496990103919577",
+      "id": "art-gov-2511339117523523422",
       "category": "Governance & Schemes Desk",
-      "title": "Bengal plans CM Setu scheme to boost job opportunities for technical students",
+      "title": "KPESRB Engineer / Officer (GIS Specialist) Recruitment 2026: 3 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "MillenniumPost",
-      "body": "Bengal plans CM Setu scheme to boost job opportunities for technical students. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "KPESRB Engineer / Officer (GIS Specialist) Recruitment 2026: 3 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: MillenniumPost",
-        "Update: 13 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
       ]
     }
   ]
