@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 4
+        "count": 5
     },
     "haryana": {
         "name": "Haryana",
@@ -790,6 +790,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1794922282.pdf",
         "apply_url": "https://sso.rajasthan.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-pdtc-mpmkvvcl-11-12-2611-12-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "11/12/2611/12/2026",
+        "title": "PDTC MPMKVVCL",
+        "post_name": "PDTC MPMKVVCL Vacancy 2026 - 79 Graduate Apprentice, Technician (Diploma) Apprentice PostsPDTC MPMKVVCL Vacancy 2026",
+        "vacancies": "Graduate Apprentice, Technician (Diploma) Apprentice – 79 Posts",
+        "qualification": "79 Posts",
+        "last_date": "B.Tech/B.E, Diploma",
+        "notification_url": "https://portal.mpcz.in/upload_files/Advertisement_for_Graduate_and_Technical_Apprentice_Training.pdf",
+        "apply_url": "https://portal.mpcz.in/upload_files/Advertisement_for_Graduate_and_Technical_Apprentice_Training.pdf",
         "status": "Application Open"
     },
     {
