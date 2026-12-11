@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5432723274067641344",
+      "id": "art-top-6659559844648575265",
       "category": "Jobs & Recruitment Desk",
       "title": "Govt. of India Press Recruitment 2026 – Apply Online for 18 DTP Operator, Book Binder and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5619774642936480678",
+      "id": "art-top-6594370661525764498",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Bhubaneswar Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-92199213066144994",
+      "id": "art-top-8617128424273359279",
       "category": "Jobs & Recruitment Desk",
       "title": "CMSS Assistant General Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-379465847125482445",
+      "id": "art-top-6884793178460320243",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health and Family Welfare Society Rohtak Recruitment 2026: 6 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4332053632785516028",
+      "id": "art-top-166583473687933477",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPDCL Recruitment 2026: 11 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8320679369404211670",
+      "id": "art-top-2201379196073046534",
       "category": "Jobs & Recruitment Desk",
       "title": "USAC Project Associate I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "USAC Project Associate I Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-877504016463773861",
+      "id": "art-top-7911644625565037162",
       "category": "Jobs & Recruitment Desk",
       "title": "GGSMCH Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,31 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5978721587742179549",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4924226756010604745",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7560083024664210856",
+      "id": "art-edt-5229730438975616989",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure",
       "tag": "REPORTED",
@@ -373,19 +349,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5741993077852248009",
+      "id": "art-edt-4651455886098685867",
       "category": "Admit Cards & Exam Desk",
-      "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
+      "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV Profit",
+      "body": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Business Standard",
-        "Published: 12 hours ago"
+        "Source: NDTV Profit",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-279402475416327704",
+      "id": "art-edt-9221229374541584996",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3821752356428664633",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3292711504048357259",
+      "id": "art-edt-4668172053325155959",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4767115377187096132",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC EPFO APFC Admit Card 2026 RELEASED @upsc.gov.in! Check steps to download hall ticket here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6006080095982543802",
+      "id": "art-eco-5401606643608743076",
       "category": "Economy & Industry Hiring",
       "title": "IT sector not big enough to meet rising job needs: CEA Nageswaran",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7291012366339455733",
+      "id": "art-eco-4434155730118920307",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-821659806206887446",
+      "id": "art-eco-1079536181598838040",
       "category": "Economy & Industry Hiring",
       "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5946874319640646093",
+      "id": "art-eco-7215355925486735538",
       "category": "Economy & Industry Hiring",
       "title": "India’s frontline jobs shift beyond the big four metros: Report",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5949821364928357265",
+      "id": "art-eco-6894964888282922337",
       "category": "Economy & Industry Hiring",
       "title": "Hyderabad techie in US takes up Domino's pizza delivery job for $12 an hour after losing $1 lakh IT salar",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-493527417856593466",
+      "id": "art-eco-4251540686291179629",
       "category": "Economy & Industry Hiring",
       "title": "UK Announces £550 Million Investment Deals in India, Projects to Generate Over 2,600 Jobs",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1528317208989310851",
-      "category": "Governance & Schemes Desk",
-      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
-      "tag": "CONFIRMED",
-      "sources": "TRIPURAINFO",
-      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: TRIPURAINFO",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5033189577603606513",
+      "id": "art-gov-7921434359535373774",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -505,51 +493,63 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4991348575189765559",
+      "id": "art-gov-4035709640005720414",
       "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TRIPURAINFO",
+      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
+        "Source: TRIPURAINFO",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4549716575148494582",
+      "id": "art-gov-1047375332874554499",
       "category": "Governance & Schemes Desk",
-      "title": "KPESRB Assistant Manager Recruitment 2026 – Apply Online",
+      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KPESRB Assistant Manager Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Sakshi Education",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6273704140451739851",
+      "id": "art-gov-7062097508322942666",
       "category": "Governance & Schemes Desk",
-      "title": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts",
+      "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Jagran Josh",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7572177403791691158",
+      "category": "Governance & Schemes Desk",
+      "title": "RRC Apprentice Alert: Last Date Tomorrow for 4,651 Vacancies | 10th & ITI Eligible",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "RRC Apprentice Alert: Last Date Tomorrow for 4,651 Vacancies | 10th & ITI Eligible. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4672771080279199302",
+      "id": "art-gov-8520310402421672442",
       "category": "Governance & Schemes Desk",
-      "title": "Tirunelveli District Support Person Recruitment 2026 – Apply Offline",
+      "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Tirunelveli District Support Person Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Economic Times",
+      "body": "Fed rate hike exposes Trump's dimming influence over US central bank. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
+        "Source: The Economic Times",
+        "Update: 18 hours ago"
       ]
     }
   ]
