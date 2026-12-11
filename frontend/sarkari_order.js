@@ -1,11 +1,14 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "railway-rrc-nr-apprentice-2026",
+    "dsssb-mts-je-2026",
+    "exim-bank-mt-manager-2026",
+    "sidbi-bank-grade-a-b-2026",
     "up-anganwadi-bharti-2026",
     "up-police-constable",
     "bseb-deled-2027",
     "afcat-01-2027-nov26",
-    "sbi-specialist-officer-sco-2026",
     "up-polytechnic-jeecup",
     "rbi-officer-grade-a-2026",
     "indian-coast-guard-01-2028-batch",
@@ -16,15 +19,12 @@ window.SARKARI_SLUG_ORDER = {
     "uptet-2027-feb-exam",
     "ukpsc-lower-pcs-2026",
     "up-tablet-laptop-e-kyc-portal-2026",
-    "railway-rrc-nr-apprentice-2026",
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
     "iocl-panipath-refinary-apprentice-2026",
     "ccl-apprentice-2026",
     "pspcl-lineman-apprentice-2026",
-    "bpsc-aedo-nov26",
-    "bpsc-ageqd-2026",
-    "assam-rifles-technical-tradesman-2026"
+    "bpsc-aedo-nov26"
   ],
   "admit_cards": [
     "ctet-september",
