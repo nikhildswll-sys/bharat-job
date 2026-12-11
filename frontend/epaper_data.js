@@ -246,25 +246,12 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2511253744315852980",
+      "id": "art-top-2017473780761012620",
       "category": "Jobs & Recruitment Desk",
-      "title": "SJHIFM Assistant Recruitment 2026 – Apply Online",
+      "title": "RIMS Recruitment 2026: 20 Posts, Offline Form",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "SJHIFM Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4481065242382100302",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CMSS Assistant General Manager (Logistics & Supply Chain) Recruitment 2026: Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CMSS Assistant General Manager (Logistics & Supply Chain) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "RIMS Recruitment 2026: 20 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -272,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6992685774400472589",
+      "id": "art-top-6748433387575671980",
       "category": "Jobs & Recruitment Desk",
       "title": "Govt. of India Press Recruitment 2026 – Apply Online for 18 DTP Operator, Book Binder and More Posts",
       "tag": "CONFIRMED",
@@ -285,46 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7406757983343120987",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RIMS Recruitment 2026: 20 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RIMS Recruitment 2026: 20 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 52 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1704495104163206337",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TN Forest Department GIS Expert Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TN Forest Department GIS Expert Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8956432713239020105",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District Health and Family Welfare Society Rohtak Recruitment 2026: 6 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Health and Family Welfare Society Rohtak Recruitment 2026: 6 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 22 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3155797492141736340",
+      "id": "art-top-5682112790705333132",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Bhubaneswar Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -332,24 +280,64 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIIT Bhubaneswar Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1311485931594181821",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-2416343694121406942",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CMSS Assistant General Manager Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CMSS Assistant General Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 8 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4389539685819001748",
+      "id": "art-top-6900290669872465209",
+      "category": "Jobs & Recruitment Desk",
+      "title": "WBPDCL Recruitment 2026: 11 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "WBPDCL Recruitment 2026: 11 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3515873558340447397",
+      "category": "Jobs & Recruitment Desk",
+      "title": "District Health and Family Welfare Society Rohtak Recruitment 2026: 6 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Health and Family Welfare Society Rohtak Recruitment 2026: 6 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5162134360647977907",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TN Forest Department GIS Expert Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TN Forest Department GIS Expert Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-9166195264359165484",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
       "tag": "REPORTED",
@@ -361,31 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8423584337415368346",
+      "id": "art-edt-1156174848235692560",
       "category": "Admit Cards & Exam Desk",
-      "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
+      "title": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 2 hours ago"
+        "Source: NDTV",
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-29455921451714393",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7804453965409274016",
+      "id": "art-edt-5849596739484003756",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -397,7 +373,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3771870161124384573",
+      "id": "art-edt-6491810320177861059",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4410076273051109505",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8333975034400437462",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC EPFO APFC Admit Card 2026 RELEASED @upsc.gov.in! Check steps to download hall ticket here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-565821556975034725",
+      "id": "art-eco-288339976520812617",
       "category": "Economy & Industry Hiring",
       "title": "IT sector, GCCs too small to meet India's growing employment needs: CEA",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3871799978444687720",
+      "id": "art-eco-7642547726710251801",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -433,19 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2344788534808955121",
+      "id": "art-eco-4585171306538166494",
       "category": "Economy & Industry Hiring",
-      "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
+      "title": "Frontline hiring gathers pace in smaller cities",
       "tag": "REPORTED",
-      "sources": "Deccan Chronicle",
-      "body": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "Frontline hiring gathers pace in smaller cities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Deccan Chronicle",
-        "Timeline: 10 hours ago"
+        "Source: The Economic Times",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-3892527428055170955",
+      "id": "art-eco-3636560612114518799",
       "category": "Economy & Industry Hiring",
       "title": "India’s frontline jobs shift beyond the big four metros: Report",
       "tag": "REPORTED",
@@ -457,31 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4916948291127229968",
+      "id": "art-eco-4722173243360481787",
       "category": "Economy & Industry Hiring",
-      "title": "Hyderabad techie in US takes up Domino's pizza delivery job for $12 an hour after losing $1 lakh IT salar",
+      "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Hyderabad techie in US takes up Domino's pizza delivery job for $12 an hour after losing $1 lakh IT salar. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Deccan Chronicle",
+      "body": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3536395573015509732",
-      "category": "Economy & Industry Hiring",
-      "title": "UK Announces £550 Million Investment Deals in India, Projects to Generate Over 2,600 Jobs",
-      "tag": "REPORTED",
-      "sources": "Bold News",
-      "body": "UK Announces £550 Million Investment Deals in India, Projects to Generate Over 2,600 Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Bold News",
+        "Source: Deccan Chronicle",
         "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-5428928972407716945",
+      "id": "art-eco-2771027359953523878",
+      "category": "Economy & Industry Hiring",
+      "title": "AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report",
+      "tag": "REPORTED",
+      "sources": "Firstpost",
+      "body": "AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Firstpost",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7301586298877117829",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7993511309553458050",
+      "id": "art-gov-7994567402324598701",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1311881298232051988",
+      "id": "art-gov-7372804053317323253",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9126882261492320414",
+      "id": "art-gov-439620516162021334",
       "category": "Governance & Schemes Desk",
       "title": "ISDC Principal and Professor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3834567298568416107",
+      "id": "art-gov-985389725753530601",
       "category": "Governance & Schemes Desk",
       "title": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-241531398073279152",
+      "id": "art-gov-2120483308650268378",
       "category": "Governance & Schemes Desk",
       "title": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts",
       "tag": "CONFIRMED",
