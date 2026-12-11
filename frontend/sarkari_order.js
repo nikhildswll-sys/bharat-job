@@ -15,6 +15,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-police-constable-2026",
     "nscl-national-seeds-2026",
     "bpsc-district-arts-culture-officer-2026",
+    "bpsc-exploration-excavation-officer-assistant-director-2026",
     "uksssc-si-other-post-2026",
     "uptet-2027-feb-exam",
     "ukpsc-lower-pcs-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-cds-i-2027",
     "iocl-panipath-refinary-apprentice-2026",
     "ccl-apprentice-2026",
-    "pspcl-lineman-apprentice-2026",
-    "bpsc-aedo-nov26"
+    "pspcl-lineman-apprentice-2026"
   ],
   "admit_cards": [
     "upsc-epfo-2026",
