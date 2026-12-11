@@ -246,7 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7540248572510096052",
+      "id": "art-top-6371442206939880217",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIT Raipur Recruitment 2026: 2 Posts, Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIT Raipur Recruitment 2026: 2 Posts, Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-196083828770397780",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ChPA Deputy Traffic Manager Recruitment 2026: 2 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ChPA Deputy Traffic Manager Recruitment 2026: 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6269600573771758428",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS New Delhi Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS New Delhi Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3407636586606264275",
+      "id": "art-top-6088417102298147931",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Project Technical Support III Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1281107403152116733",
+      "id": "art-top-3113834743149702249",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIT Goa Faculty (Temporary Basis) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIT Goa Faculty (Temporary Basis) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1211195436848734798",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager/Senior Manager – Incident Management Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1188808254697423598",
+      "id": "art-top-7097747260307510346",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Sambhal Medical Officer Recruitment 2026 - Apply Offline for 26 Posts",
       "tag": "CONFIRMED",
@@ -298,46 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4205087067406141094",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Guwahati Project Officer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Guwahati Project Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-694230461714639021",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TANUVAS Technician Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TANUVAS Technician Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2178688064193354457",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Panjab University Project Assistant (Healthcare) Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Panjab University Project Assistant (Healthcare) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7772500995910729697",
+      "id": "art-edt-4384372023284965163",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 38 minutes ago"
+        "Published: 48 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3034799158716885292",
+      "id": "art-edt-3959260214092524122",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -357,11 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 43 minutes ago"
+        "Published: 53 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5973306150600492496",
+      "id": "art-edt-4577384168168498855",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICSI CS December 2026 admit card released for Executive and Professional exams; check download link, steps...",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "ICSI CS December 2026 admit card released for Executive and Professional exams; check download link, steps.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 8 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-7360144368918043197",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC EPFO APFC Admit Card 2026 out: Download hall ticket for December 20 examination",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7734762202943708499",
+      "id": "art-edt-8663184904808037927",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Exam 2026 begins tomorrow- check admit card link, dress code, exam timings and other exam day guidelines | Competitive Exams",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8099766322310430079",
+      "id": "art-edt-1945392043835317007",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2318575867002607987",
-      "category": "Admit Cards & Exam Desk",
-      "title": "SLS AIAT 2027 Admit Card 2027 Released @symlaw.ac.in, Check Hall Ticket Download Link Here",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "SLS AIAT 2027 Admit Card 2027 Released @symlaw.ac.in, Check Hall Ticket Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4937296085814830096",
+      "id": "art-eco-6526634521084382701",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2898916437945502195",
+      "id": "art-eco-1925956214173481797",
+      "category": "Economy & Industry Hiring",
+      "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
+      "tag": "REPORTED",
+      "sources": "Deccan Chronicle",
+      "body": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Deccan Chronicle",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-5310608869964525585",
       "category": "Economy & Industry Hiring",
       "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8372286026287683843",
+      "id": "art-eco-2938346262976198592",
       "category": "Economy & Industry Hiring",
       "title": "Job cuts in India's banking GCCs amid projected workforce growth to 600,000 by FY27",
       "tag": "REPORTED",
@@ -445,31 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2717425200373170212",
-      "category": "Economy & Industry Hiring",
-      "title": "The fraying social contract",
-      "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "The fraying social contract. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7429670880029089189",
-      "category": "Economy & Industry Hiring",
-      "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
-      "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "UK announces £500 million India deals, expected to create 2,600 jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: DD News",
-        "Timeline: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8645282392512481382",
+      "id": "art-eco-3382234651547652230",
       "category": "Economy & Industry Hiring",
       "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
       "tag": "REPORTED",
@@ -481,75 +469,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1284764278925480395",
-      "category": "Governance & Schemes Desk",
-      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
-      "tag": "CONFIRMED",
-      "sources": "TRIPURAINFO",
-      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-844220494089898177",
+      "category": "Economy & Industry Hiring",
+      "title": "The fraying social contract",
+      "tag": "REPORTED",
+      "sources": "The New Indian Express",
+      "body": "The fraying social contract. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: TRIPURAINFO",
-        "Update: Yesterday"
+        "Source: The New Indian Express",
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-5412247213179151768",
+      "id": "art-gov-1619428652600211384",
       "category": "Governance & Schemes Desk",
-      "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
+      "title": "Leverage Edu partners with Government of Telangana on International Education & Skilling-for-Jobs",
       "tag": "CONFIRMED",
-      "sources": "https://quettavoice.com/",
-      "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TheWire.in",
+      "body": "Leverage Edu partners with Government of Telangana on International Education & Skilling-for-Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: https://quettavoice.com/",
-        "Update: Yesterday"
+        "Source: TheWire.in",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-4399818970525356317",
+      "id": "art-gov-7173932405826565069",
       "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "title": "Nottingham College lands role in Government’s flagship youth jobs scheme",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TheBusinessDesk.com",
+      "body": "Nottingham College lands role in Government’s flagship youth jobs scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 7 hours ago"
+        "Source: TheBusinessDesk.com",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-7306908443608974168",
+      "id": "art-gov-7358261984677957413",
       "category": "Governance & Schemes Desk",
-      "title": "UP Police Constable Recruitment 2026: Apply Online Begins for 2954 Posts; Check Step-by-Step Process & Direct Link Here",
+      "title": "Birmingham consultancy receives approval from DWP to deliver jobs guarantee scheme",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Police Constable Recruitment 2026: Apply Online Begins for 2954 Posts; Check Step-by-Step Process & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Greater Birmingham Chambers of Commerce",
+      "body": "Birmingham consultancy receives approval from DWP to deliver jobs guarantee scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: Greater Birmingham Chambers of Commerce",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8863555843810776807",
+      "category": "Governance & Schemes Desk",
+      "title": "J&K: The Road from Security to Sustainable Development",
+      "tag": "CONFIRMED",
+      "sources": "Daily Excelsior",
+      "body": "J&K: The Road from Security to Sustainable Development. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Daily Excelsior",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4061913652727868515",
+      "category": "Governance & Schemes Desk",
+      "title": "Ladki Bahin Scheme: Beyond Cash Transfers toward True Economic Independence",
+      "tag": "CONFIRMED",
+      "sources": "Peoples Democracy",
+      "body": "Ladki Bahin Scheme: Beyond Cash Transfers toward True Economic Independence. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Peoples Democracy",
         "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-8718115300763088309",
+      "id": "art-gov-5064656239267410252",
       "category": "Governance & Schemes Desk",
-      "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
+      "title": "National rollout of Youth Hubs to help young people into work reaches halfway point with new opening in Salford",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "GOV.UK",
+      "body": "National rollout of Youth Hubs to help young people into work reaches halfway point with new opening in Salford. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7217335575597449574",
-      "category": "Governance & Schemes Desk",
-      "title": "SBI DGM Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SBI DGM Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 22 hours ago"
+        "Source: GOV.UK",
+        "Update: 8 hours ago"
       ]
     }
   ]
