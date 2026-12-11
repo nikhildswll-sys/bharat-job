@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-aedo-nov26"
   ],
   "admit_cards": [
+    "upsssc-junior-assistant-2026",
     "ctet-september-2026",
     "ssc-chsl-sep-2026",
     "rrb-concerns-form",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-excise-constable-2026",
     "uksssc-group-c-scaler-2026",
     "upsssc-stenographer-2025",
-    "hssc-group-d-05-2026",
-    "nta-swayam-2026-2"
+    "hssc-group-d-05-2026"
   ],
   "results": [
     "rssb-reet-mains-upper-teacher-2026",
