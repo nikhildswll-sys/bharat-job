@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2920889377053730094",
+      "id": "art-top-2511253744315852980",
       "category": "Jobs & Recruitment Desk",
       "title": "SJHIFM Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SJHIFM Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 32 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2074878490044849212",
+      "id": "art-top-4481065242382100302",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CMSS Assistant General Manager (Logistics & Supply Chain) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CMSS Assistant General Manager (Logistics & Supply Chain) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6992685774400472589",
       "category": "Jobs & Recruitment Desk",
       "title": "Govt. of India Press Recruitment 2026 – Apply Online for 18 DTP Operator, Book Binder and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-357361227767862269",
+      "id": "art-top-7406757983343120987",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RIMS Recruitment 2026: 20 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RIMS Recruitment 2026: 20 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 52 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1704495104163206337",
       "category": "Jobs & Recruitment Desk",
       "title": "TN Forest Department GIS Expert Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,33 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-414691485483816469",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CMSS Assistant General Manager (Logistics & Supply Chain) Recruitment 2026: Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CMSS Assistant General Manager (Logistics & Supply Chain) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8662564151218507835",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RIMS Recruitment 2026: 20 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RIMS Recruitment 2026: 20 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7126694624830382152",
+      "id": "art-top-8956432713239020105",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health and Family Welfare Society Rohtak Recruitment 2026: 6 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "District Health and Family Welfare Society Rohtak Recruitment 2026: 6 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 22 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4993223312822816879",
+      "id": "art-top-3155797492141736340",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Bhubaneswar Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIIT Bhubaneswar Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5775665831542756020",
+      "id": "art-edt-1311485931594181821",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9131719778902685300",
+      "id": "art-edt-4389539685819001748",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2731674785808403591",
+      "id": "art-edt-8423584337415368346",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-4508190354378551945",
+      "id": "art-edt-29455921451714393",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-68433739457303318",
+      "id": "art-edt-7804453965409274016",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1758747575427263602",
+      "id": "art-edt-3771870161124384573",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC EPFO APFC Admit Card 2026 RELEASED @upsc.gov.in! Check steps to download hall ticket here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8026532300748834641",
+      "id": "art-eco-565821556975034725",
       "category": "Economy & Industry Hiring",
       "title": "IT sector, GCCs too small to meet India's growing employment needs: CEA",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2508861578753403556",
+      "id": "art-eco-3871799978444687720",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-3115137404575828437",
+      "id": "art-eco-2344788534808955121",
       "category": "Economy & Industry Hiring",
       "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Deccan Chronicle",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-8154646734765392870",
+      "id": "art-eco-3892527428055170955",
       "category": "Economy & Industry Hiring",
       "title": "India’s frontline jobs shift beyond the big four metros: Report",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5981851321833093203",
+      "id": "art-eco-4916948291127229968",
       "category": "Economy & Industry Hiring",
       "title": "Hyderabad techie in US takes up Domino's pizza delivery job for $12 an hour after losing $1 lakh IT salar",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Hyderabad techie in US takes up Domino's pizza delivery job for $12 an hour after losing $1 lakh IT salar. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 13 hours ago"
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-8766287158369925374",
+      "id": "art-eco-3536395573015509732",
       "category": "Economy & Industry Hiring",
       "title": "UK Announces £550 Million Investment Deals in India, Projects to Generate Over 2,600 Jobs",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1356429470080801165",
+      "id": "art-gov-5428928972407716945",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1716719635667379780",
+      "id": "art-gov-7993511309553458050",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-4059270907899771647",
+      "id": "art-gov-1311881298232051988",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-27546801890680798",
+      "id": "art-gov-9126882261492320414",
       "category": "Governance & Schemes Desk",
       "title": "ISDC Principal and Professor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8737438552857392458",
+      "id": "art-gov-3834567298568416107",
       "category": "Governance & Schemes Desk",
       "title": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7850796823450072250",
+      "id": "art-gov-241531398073279152",
       "category": "Governance & Schemes Desk",
       "title": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts",
       "tag": "CONFIRMED",

@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 3
+        "count": 4
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -739,6 +739,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, Diploma, MSW",
         "notification_url": "https://cdn.s3waas.gov.in/s3cbcb58ac2e496207586df2854b17995f/uploads/2026/11/17956062704826.pdf",
         "apply_url": "https://rohtas.nic.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "rajasthan-iiit-kota-11-12-2611-12-2026",
+        "state_id": "rajasthan",
+        "state_name": "Rajasthan",
+        "state_badge": "Rajasthan",
+        "state_color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
+        "post_date": "11/12/2611/12/2026",
+        "title": "IIIT Kota",
+        "post_name": "IIIT Kota Vacancy 2026 - 30 Junior Assistant, Junior Technician and More PostsIIIT Kota Vacancy 2026",
+        "vacancies": "Junior Assistant, Junior Technician and More – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://www.iiitkota.ac.in",
+        "apply_url": "https://www.iiitkota.ac.in",
         "status": "Application Open"
     },
     {
