@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-851633745576698222",
+      "id": "art-top-6632770449241411286",
       "category": "Jobs & Recruitment Desk",
       "title": "PDUNIPPD Recruitment 2026: 100 DEO & Other Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PDUNIPPD Recruitment 2026: 100 DEO & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
+        "Reported: 42 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2198844811444329861",
+      "id": "art-top-2154018251568257474",
       "category": "Jobs & Recruitment Desk",
       "title": "SIHFW Midwifery Educator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-825710406373117130",
+      "id": "art-top-7130306705585078133",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Andhra Pradesh Faculty Recruitment 2026: 104 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9013250622095656112",
+      "id": "art-top-7075092298586281512",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PDTC MPMKVVCL Apprentice Recruitment 2026: 79 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PDTC MPMKVVCL Apprentice Recruitment 2026: 79 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1933666591291175217",
       "category": "Jobs & Recruitment Desk",
       "title": "SIHFW Nurse Practitioner Midwifery Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7644781774136229568",
+      "id": "art-top-452289814134010776",
       "category": "Jobs & Recruitment Desk",
       "title": "BBMKU Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3761874346374241323",
+      "id": "art-top-5541904391149154849",
       "category": "Jobs & Recruitment Desk",
       "title": "CRPF Recruitment 2026: Walk-in for 19 Vacancies",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6556532286526955758",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JBU Office Assistant Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JBU Office Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6139451343075739152",
+      "id": "art-edt-741393859293969937",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -345,11 +345,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 2 hours ago"
+        "Published: 8 minutes ago"
       ]
     },
     {
-      "id": "art-edt-9015274503607514555",
+      "id": "art-edt-6610267274390134441",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Exam 2026 begins tomorrow- check admit card link, dress code, exam timings and other exam day guidelines | Competitive Exams",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "CTET Exam 2026 begins tomorrow- check admit card link, dress code, exam timings and other exam day guidelines | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Published: 15 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-8609565145775603166",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check",
       "tag": "REPORTED",
@@ -361,31 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3400730297693421637",
-      "category": "Admit Cards & Exam Desk",
-      "title": "XAT 2027 registration process ends today at xatonline.in, exam on January 3- check admit card release date | Competitive Exams",
-      "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "XAT 2027 registration process ends today at xatonline.in, exam on January 3- check admit card release date | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Hindustan Times",
-        "Published: 40 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-8768901034346459633",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Telangana Police Constable Hall Ticket 2026 at tgprb.in: Download TGPRB Admit Card Link From Dec 12, Check Details",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Telangana Police Constable Hall Ticket 2026 at tgprb.in: Download TGPRB Admit Card Link From Dec 12, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 13 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-8452168674493971309",
+      "id": "art-edt-8887473499922120344",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4672257364873445889",
+      "id": "art-edt-8945123466265496769",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 admit card released; check exam day guidelines",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3441258277131080914",
+      "id": "art-edt-1949891193635657072",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NID DAT Admit Card 2027 OUT @admissions.nid.edu: Here's direct link to download hall tickets",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "NID DAT Admit Card 2027 OUT @admissions.nid.edu: Here's direct link to download hall tickets. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8265405398211123148",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3362699800134418909",
+      "id": "art-eco-3671849132093254134",
       "category": "Economy & Industry Hiring",
       "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8759192428717947921",
-      "category": "Economy & Industry Hiring",
-      "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
-      "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "UK announces £500 million India deals, expected to create 2,600 jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: DD News",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1590395972088138582",
+      "id": "art-eco-5529618642453301826",
       "category": "Economy & Industry Hiring",
       "title": "The fraying social contract",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4420553873970013159",
+      "id": "art-eco-581498696537570847",
+      "category": "Economy & Industry Hiring",
+      "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "UK announces £500 million India deals, expected to create 2,600 jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9129124749980637529",
       "category": "Economy & Industry Hiring",
       "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Education Times",
-        "Timeline: 16 hours ago"
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-1837376238777760267",
+      "id": "art-eco-3611493280408093661",
       "category": "Economy & Industry Hiring",
       "title": "Trump visa policy fallout: What do techies returning from US mean for job prospects of Indian IT talent?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3776120463820854966",
+      "id": "art-gov-4208395114395816721",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-357093109464876855",
+      "id": "art-gov-8756650867902253161",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4493699198989347506",
+      "id": "art-gov-1440774718699058887",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7470763522526948160",
+      "id": "art-gov-7418589005994942629",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8475529766753366059",
+      "id": "art-gov-2283224074536867518",
       "category": "Governance & Schemes Desk",
       "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8390436562388818411",
+      "id": "art-gov-2655149354288915296",
       "category": "Governance & Schemes Desk",
-      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
+      "title": "HNGU Recruitment 2026 – Apply Online for 8 Laboratory Assistant, Accountant and More Posts",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "HNGU Recruitment 2026 – Apply Online for 8 Laboratory Assistant, Accountant and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: 22 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
       ]
     }
   ]
