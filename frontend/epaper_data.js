@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "SSC CGL 2027 Exam Notification, Expected Dates and Vacancy, Selection Process, Eligibility",
+    "title": "BBMKU Director Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 11 December 2026",
-    "content": "SSC CGL 2027 Exam Notification, Expected Dates and Vacancy, Selection Process, Eligibility. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 11 December 2026",
+    "content": "BBMKU Director Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2509829784414131275",
+      "id": "art-top-4911705031659871244",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+      "title": "JBU Office Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "JBU Office Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5126341110978147139",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GSSSB Gujarat FSO Recruitment 2026 Out For 84 Posts, Apply Online Till 10th December",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "GSSSB Gujarat FSO Recruitment 2026 Out For 84 Posts, Apply Online Till 10th December. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5513319166646043120",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AP Police SI Notification 2026 Out For 378 Civil, AR and SPF Posts, Apply Online Starts On 27 Nov",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "AP Police SI Notification 2026 Out For 378 Civil, AR and SPF Posts, Apply Online Starts On 27 Nov. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5192018788174779582",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SIDBI Grade A Notification 2026 Out, Last Date to Apply Online 11 December",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SIDBI Grade A Notification 2026 Out, Last Date to Apply Online 11 December. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 16 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4375295508290126795",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NICL AO Prelims Result 2026 Out, Download Merit List PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "NICL AO Prelims Result 2026 Out, Download Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1449744124975908418",
+      "id": "art-top-5855707351219547737",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Location",
+      "title": "NIHE Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Location. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIHE Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6601156867702334417",
+      "id": "art-top-2060200195325339362",
       "category": "Jobs & Recruitment Desk",
-      "title": "CGSSB Forest Guard Recruitment 2026 Notification Out For 260 Posts, Apply Online from 8 Dec",
+      "title": "CRPF Recruitment 2026: Walk-in for 19 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "CGSSB Forest Guard Recruitment 2026 Notification Out For 260 Posts, Apply Online from 8 Dec. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "CRPF Recruitment 2026: Walk-in for 19 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4682713900280532641",
+      "id": "art-top-7407567740469291267",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MEA Under Secretary/Deputy Secretary Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MEA Under Secretary/Deputy Secretary Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 16 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8862376218334611077",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GEC Wayanad Trade Instructor Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GEC Wayanad Trade Instructor Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 13 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7490205249084767042",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TNRD Village Panchayat Secretary Recruitment 2026 – Apply 1,999 Posts from December 4 for 10th Pass Jobs",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TNRD Village Panchayat Secretary Recruitment 2026 – Apply 1,999 Posts from December 4 for 10th Pass Jobs. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 16 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4462446593847368955",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Panjab University Project Assistant (State Support Mission) Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Panjab University Project Assistant (State Support Mission) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 15 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7037870693040313790",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Annual Planner 2027 Released: Check Group 1, 2, 2A, 4 Notification and Exam Dates",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-34358621710647873",
+      "id": "art-edt-5518499099640103224",
       "category": "Admit Cards & Exam Desk",
       "title": "PW UPSC Prarambh 3.0 2029, 3-Year UPSC Batch Launch",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3482808374978658810",
+      "id": "art-edt-1953320888073102396",
       "category": "Admit Cards & Exam Desk",
       "title": "An IIT Bombay Fresher in 2010 to Leading the City: The Inspiring Rise of Mumbai Collector Ashima Mittal",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9222105341615526583",
+      "id": "art-edt-6689017353447109562",
       "category": "Admit Cards & Exam Desk",
       "title": "UPPSC PCS Prelims GS Paper 1 Analysis 2026, Shift 1 Topics Asked & Difficulty Level",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-970325894855709356",
+      "id": "art-edt-8090634685823481826",
       "category": "Admit Cards & Exam Desk",
       "title": "ESIC IMO Recruitment 2026: Apply for 871 Medical Officer Posts, Check Eligibility, Vacancy and Application Process",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5114926831224554809",
+      "id": "art-edt-3016666958444290653",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC CISF Assistant Commandant Recruitment 2026 – Apply Online for 7 Posts",
       "tag": "REPORTED",
@@ -409,79 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4721022059469430615",
+      "id": "art-eco-5111602722006680372",
       "category": "Economy & Industry Hiring",
-      "title": "Trump visa policy fallout: What do techies returning from US mean for job prospects of Indian IT talent?",
+      "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Trump visa policy fallout: What do techies returning from US mean for job prospects of Indian IT talent?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6409478169944500064",
-      "category": "Economy & Industry Hiring",
-      "title": "70% of freshers say first job harder to secure than 3-5 years ago: Report",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "70% of freshers say first job harder to secure than 3-5 years ago: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5883516955537478215",
-      "category": "Economy & Industry Hiring",
-      "title": "Higher H-1B salaries from 2027: What Indian workers and students need to know",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "Higher H-1B salaries from 2027: What Indian workers and students need to know. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-1493823272332978134",
-      "category": "Economy & Industry Hiring",
-      "title": "US raises minimum salary requirements for H-1B workers, making foreign hiring costlier",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "US raises minimum salary requirements for H-1B workers, making foreign hiring costlier. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
+        "Source: India Today",
         "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-6145069085563993589",
+      "id": "art-eco-4583100174663825271",
       "category": "Economy & Industry Hiring",
-      "title": "IIT placements start strong, but ‘stagnant offers’ cast shadow as jobs market turns ‘selective’",
+      "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
       "tag": "REPORTED",
-      "sources": "ThePrint",
-      "body": "IIT placements start strong, but ‘stagnant offers’ cast shadow as jobs market turns ‘selective’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "Early-career professionals form just 15% of India's GCC workforce: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ThePrint",
-        "Timeline: Yesterday"
+        "Source: Business Standard",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-2450499369267930684",
+      "id": "art-eco-1827780094214831962",
       "category": "Economy & Industry Hiring",
-      "title": "IIT Delhi placements 2026-27: Over 1,270 offers, including overseas opportunities; check median salary for such jobs",
+      "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
       "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "IIT Delhi placements 2026-27: Over 1,270 offers, including overseas opportunities; check median salary for such jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Education Times",
+      "body": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Livemint",
-        "Timeline: Yesterday"
+        "Source: Education Times",
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-3305237703437762497",
+      "id": "art-eco-6290094149081278920",
+      "category": "Economy & Industry Hiring",
+      "title": "The fraying social contract",
+      "tag": "REPORTED",
+      "sources": "The New Indian Express",
+      "body": "The fraying social contract. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The New Indian Express",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7971588614249368721",
+      "category": "Economy & Industry Hiring",
+      "title": "US Labor Dept freezes Kroger’s green card filings amid 3,000 job cuts; India offshoring push",
+      "tag": "REPORTED",
+      "sources": "Business Today",
+      "body": "US Labor Dept freezes Kroger’s green card filings amid 3,000 job cuts; India offshoring push. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Today",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-4200038360839702472",
+      "category": "Economy & Industry Hiring",
+      "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "UK announces £500 million India deals, expected to create 2,600 jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6640629197686026424",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2783528215850948463",
+      "id": "art-gov-5979495272400196080",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8199847609304372320",
+      "id": "art-gov-7414435645780964677",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1360101069271649071",
+      "id": "art-gov-8121373992990443280",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2720365824310539153",
+      "id": "art-gov-6446120321134713128",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4642337299634384477",
+      "id": "art-gov-8165471331563264750",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: Yesterday"
+        "Update: 16 hours ago"
       ]
     }
   ]

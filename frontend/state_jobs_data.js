@@ -742,20 +742,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-sihfw-10-12-2610-12-2026",
+        "id": "rajasthan-sihfw-jaipur-11-12-2611-12-2026",
         "state_id": "rajasthan",
         "state_name": "Rajasthan",
         "state_badge": "Rajasthan",
         "state_color": "orange",
         "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "10/12/2610/12/2026",
-        "title": "SIHFW",
-        "post_name": "SIHFW Vacancy 2026 - 252 Midwifery Educators and Nurse Practitioner Midwifery PostsSIHFW Vacancy 2026",
+        "post_date": "11/12/2611/12/2026",
+        "title": "SIHFW Jaipur",
+        "post_name": "SIHFW Jaipur Vacancy 2026 - 252 Midwifery Educators and Nurse Practitioner Midwifery PostsSIHFW Jaipur Vacancy 2026",
         "vacancies": "Midwifery Educators and Nurse Practitioner Midwifery – 252 Posts",
         "qualification": "252 Posts",
-        "last_date": "Post Graduate",
-        "notification_url": "https://rajswasthya.rajasthan.gov.in/admin/upload/cho_file/2026/12/SHORT%20ADVT.pdf",
-        "apply_url": "https://rajswasthya.rajasthan.gov.in",
+        "last_date": "B.Sc, GNM, M.Sc",
+        "notification_url": "https://rajswasthya.rajasthan.gov.in/admin/upload/cho_file/2026/12/DETAILED%20ADVT.pdf",
+        "apply_url": "https://rajswasthya.rajasthan.gov.in/",
         "status": "Application Open"
     },
     {
