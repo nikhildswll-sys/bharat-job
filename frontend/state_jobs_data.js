@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-iaf-11-12-2611-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "11/12/2611/12/2026",
+        "title": "IAF",
+        "post_name": "IAF Vacancy 2026 - 284 Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches PostsIAF Vacancy 2026",
+        "vacancies": "Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches – 284 Posts",
+        "qualification": "284 Posts",
+        "last_date": "B.Tech/B.E, 12TH, MBA/PGDM",
+        "notification_url": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
+        "apply_url": "https://careerairforce.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dpcc-10-12-2610-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Sc, B.Tech/B.E",
         "notification_url": "https://www.upsc.gov.in/exam-notification/",
         "apply_url": "https://www.upsc.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-du-02-12-2602-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/12/2602/12/2026",
-        "title": "DU",
-        "post_name": "DU Vacancy 2026 - 112 Senior Technical Assistant, Technical Assistant and More PostsDU Vacancy 2026",
-        "vacancies": "Senior Technical Assistant, Technical Assistant and More – 112 Posts",
-        "qualification": "112 Posts",
-        "last_date": "Graduate, Post Graduate",
-        "notification_url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19311&cntnt01returnid=219https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19383&cntnt01returnid=219",
-        "apply_url": "https://www.du.ac.in/",
         "status": "Application Open"
     },
     {
