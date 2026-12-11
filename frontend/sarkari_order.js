@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "hssc-group-d-05-2026"
   ],
   "results": [
+    "kvs-nvs-teaching-non-teaching-2026",
     "rpsc-assistant-agriculture-engineer-2025",
     "rssb-reet-mains-upper-teacher-2026",
     "rssb-forester-2026",
@@ -63,7 +64,6 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-stet-2026",
     "skau-non-teaching-2026",
     "rpsc-ras-2026",
-    "kvs-nvs-teaching-non-teaching-2026",
     "union-bank-so-2026",
     "upessc-prt-assistant-teacher-2026",
     "ssc-cpo-si-paper-i-2025",
