@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 2
+        "count": 3
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -78,6 +78,40 @@ window.ROZGAR_STATE_SUMMARIES = {
 };
 
 window.ROZGAR_STATE_JOBS = [
+    {
+        "id": "delhi-pdunippd-11-12-2611-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "11/12/2611/12/2026",
+        "title": "PDUNIPPD",
+        "post_name": "PDUNIPPD Vacancy 2026 - 100 DEO, Nurse and More PostsPDUNIPPD Vacancy 2026",
+        "vacancies": "DEO, Nurse and More – 100 Posts",
+        "qualification": "100 Posts",
+        "last_date": "Diploma, M.Phil/Ph.D, MBBS, B.Sc, M.Sc, M.A, B.Ed, PG Diploma, BPT, BASLP, MOT, B.Optom, BOT",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d3b1fb02964aa64e257f9f26a31f72cf/uploads/2026/12/20261210385500233.pdf",
+        "apply_url": "https://pdunippd.nic.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-nfsu-11-12-2611-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "11/12/2611/12/2026",
+        "title": "NFSU",
+        "post_name": "NFSU Vacancy 2026 - 42 Laboratory Assistant, Associate Professor and More PostsNFSU Vacancy 2026",
+        "vacancies": "Laboratory Assistant, Associate Professor and More – 42 Posts",
+        "qualification": "42 Posts",
+        "last_date": "B.Tech/B.E, M.Phil/Ph.D, M.Sc, M.A, MCA",
+        "notification_url": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/Advertisement%20for%20engagement%20of%20Teaching_technical_contractual.pdf",
+        "apply_url": "https://www.nfsu.ac.in",
+        "status": "Application Open"
+    },
     {
         "id": "delhi-lhmc-11-12-2611-12-2026",
         "state_id": "delhi",
@@ -300,37 +334,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-national-seeds-corporation-04-12-2604-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "04/12/2604/12/2026",
-        "title": "National Seeds Corporation",
-        "post_name": "National Seeds Corporation Vacancy 2026 - 177 Management Trainee, Junior Officer and More PostsNational Seeds Corporation Vacancy 2026",
-        "vacancies": "Management Trainee, Junior Officer and More – 177 Posts",
-        "qualification": "177 Posts",
-        "last_date": "Diploma, B.Sc, M.Sc, B.Com, MBA/PGDM",
-        "notification_url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
-        "apply_url": "https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-upsc-02-12-2602-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/12/2602/12/2026",
-        "title": "UPSC",
-        "post_name": "UPSC Vacancy 2026 - 394 National Defence Academy, Naval Academy Examination-I and More PostsUPSC Vacancy 2026",
-        "vacancies": "National Defence Academy, Naval Academy Examination-I and More – 394 Posts",
-        "qualification": "394 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://upsc.gov.in/",
-        "apply_url": "https://upsc.gov.in/",
+        "id": "up-pdunippd-11-12-2611-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "11/12/2611/12/2026",
+        "title": "PDUNIPPD",
+        "post_name": "PDUNIPPD Vacancy 2026 - 100 DEO, Nurse and More PostsPDUNIPPD Vacancy 2026",
+        "vacancies": "DEO, Nurse and More – 100 Posts",
+        "qualification": "100 Posts",
+        "last_date": "Diploma, M.Phil/Ph.D, MBBS, B.Sc, M.Sc, M.A, B.Ed, PG Diploma, BPT, BASLP, MOT, B.Optom, BOT",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d3b1fb02964aa64e257f9f26a31f72cf/uploads/2026/12/20261210385500233.pdf",
+        "apply_url": "https://pdunippd.nic.in",
         "status": "Application Open"
     },
     {
@@ -572,23 +589,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-up-anganwadi-meerut-03-12-2603-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "03/12/2603/12/2026",
-        "title": "UP Anganwadi Meerut",
-        "post_name": "UP Anganwadi Meerut Vacancy 2026 - 59 Anganwadi Worker PostsUP Anganwadi Meerut Anganwadi Worker Vacancy 2026",
-        "vacancies": "Anganwadi Worker – 59 Posts",
-        "qualification": "59 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796207818_6b6708f7.pdf",
-        "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796207818_6b6708f7.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "bihar-biada-09-12-2609-12-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -739,6 +739,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, Diploma, MSW",
         "notification_url": "https://cdn.s3waas.gov.in/s3cbcb58ac2e496207586df2854b17995f/uploads/2026/11/17956062704826.pdf",
         "apply_url": "https://rohtas.nic.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "rajasthan-pdunippd-11-12-2611-12-2026",
+        "state_id": "rajasthan",
+        "state_name": "Rajasthan",
+        "state_badge": "Rajasthan",
+        "state_color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
+        "post_date": "11/12/2611/12/2026",
+        "title": "PDUNIPPD",
+        "post_name": "PDUNIPPD Vacancy 2026 - 100 DEO, Nurse and More PostsPDUNIPPD Vacancy 2026",
+        "vacancies": "DEO, Nurse and More – 100 Posts",
+        "qualification": "100 Posts",
+        "last_date": "Diploma, M.Phil/Ph.D, MBBS, B.Sc, M.Sc, M.A, B.Ed, PG Diploma, BPT, BASLP, MOT, B.Optom, BOT",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d3b1fb02964aa64e257f9f26a31f72cf/uploads/2026/12/20261210385500233.pdf",
+        "apply_url": "https://pdunippd.nic.in",
         "status": "Application Open"
     },
     {

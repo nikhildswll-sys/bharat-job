@@ -3,11 +3,11 @@ window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "railway-rrc-nr-apprentice-2026",
     "dsssb-mts-je-2026",
+    "bseb-deled-2027",
     "exim-bank-mt-manager-2026",
     "sidbi-bank-grade-a-b-2026",
     "up-anganwadi-bharti-2026",
     "up-police-constable",
-    "bseb-deled-2027",
     "afcat-01-2027-nov26",
     "up-polytechnic-jeecup",
     "rbi-officer-grade-a-2026",
