@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ihbas-11-12-2611-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "11/12/2611/12/2026",
+        "title": "IHBAS",
+        "post_name": "IHBAS Vacancy 2026 - 38 Professor, Associate Professor and More PostsIHBAS Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 38 Posts",
+        "qualification": "38 Posts",
+        "last_date": "M.Phil/Ph.D, MS/MD, DM, M.Ch",
+        "notification_url": "https://ihbas.delhi.gov.in/sites/default/files/ihbas/circulars-orders/faculty_26.pdf",
+        "apply_url": "https://ihbas.delhi.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-pdunippd-11-12-2611-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -317,20 +334,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-iocl-04-12-2604-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "04/12/2604/12/2026",
-        "title": "IOCL",
-        "post_name": "IOCL Vacancy 2026 - 324 Trade Apprentice, Technician Apprentice PostsIOCL Vacancy 2026",
-        "vacancies": "Trade Apprentice, Technician Apprentice – 324 Posts",
-        "qualification": "324 Posts",
-        "last_date": "12TH, B.A, B.Com, B.Sc, Diploma, ITI",
-        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
+        "id": "up-kgbv-mathura-11-12-2611-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "11/12/2611/12/2026",
+        "title": "KGBV Mathura",
+        "post_name": "KGBV Mathura Vacancy 2026 - 43 Peon, Lab Assistant and More PostsKGBV Mathura Vacancy 2026",
+        "vacancies": "Peon, Lab Assistant and More – 43 Posts",
+        "qualification": "43 Posts",
+        "last_date": "12TH, 8TH, B.A, B.Ed, B.Sc, B.Tech/B.E, Diploma, M.A, M.E/M.Tech, M.Sc, MCA, PG Diploma, PGDCA",
+        "notification_url": "https://cdn.s3waas.gov.in/s326e359e83860db1d11b6acca57d8ea88/uploads/2026/12/17969069798189.pdf",
+        "apply_url": "https://mathura.nic.in",
         "status": "Application Open"
     },
     {
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
         "apply_url": "https://uppbpb.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-office-of-the-deputy-commissioner-s-03-12-2603-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "03/12/2603/12/2026",
-        "title": "Office of the Deputy Commissioner Self Employment Amethi",
-        "post_name": "Office of the Deputy Commissioner Self Employment Amethi Vacancy 2026 - 155 BC Sakhi (Banking Correspondent Sakhi) PostsOffice of the Deputy Commissioner Self Employment Amethi BC Sakhi (Banking Correspondent Sakhi) Vacancy 2026",
-        "vacancies": "BC Sakhi (Banking Correspondent Sakhi) – 155 Posts",
-        "qualification": "155 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://cdn.s3waas.gov.in/s3cfa0860e83a4c3a763a7e62d825349f7/uploads/2026/12/17962960606863.pdf",
-        "apply_url": "https://amethi.nic.in/",
         "status": "Application Open"
     },
     {
