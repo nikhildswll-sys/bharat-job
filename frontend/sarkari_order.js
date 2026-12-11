@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "hssc-group-d-05-2026"
   ],
   "results": [
+    "rpsc-assistant-agriculture-engineer-2025",
     "rssb-reet-mains-upper-teacher-2026",
     "rssb-forester-2026",
     "rssb-jamadar-grade-ii-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-health-worker-2026",
     "upcisb-cooperative-bank-2026",
     "up-special-tet-2026",
-    "indian-army-agniveer-cee-2026",
-    "upsssc-junior-analyst-food-result-2025"
+    "indian-army-agniveer-cee-2026"
   ],
   "answer_keys": [
     "clat",
