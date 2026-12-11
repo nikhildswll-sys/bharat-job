@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "SIHFW Midwifery Educator Recruitment 2026 – Apply Offline",
+    "title": "PDUNIPPD Recruitment 2026: 100 DEO & Other Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 11 December 2026",
-    "content": "SIHFW Midwifery Educator Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "PDUNIPPD Recruitment 2026: 100 DEO & Other Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6819656135714619562",
+      "id": "art-top-5879143350962116372",
       "category": "Jobs & Recruitment Desk",
-      "title": "PDUNIPPD Recruitment 2026: 100 DEO & Other Posts",
+      "title": "SIHFW Midwifery Educator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "PDUNIPPD Recruitment 2026: 100 DEO & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "SIHFW Midwifery Educator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5695270350095178972",
+      "id": "art-top-7238445660932327473",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Andhra Pradesh Faculty Recruitment 2026: 104 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5647808018308117272",
+      "id": "art-top-441523122323585076",
       "category": "Jobs & Recruitment Desk",
       "title": "SIHFW Nurse Practitioner Midwifery Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6506901998885713157",
+      "id": "art-top-3113236538860352130",
       "category": "Jobs & Recruitment Desk",
       "title": "BBMKU Director Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5267340080611593744",
+      "id": "art-top-7240891695191105530",
       "category": "Jobs & Recruitment Desk",
       "title": "CRPF Recruitment 2026: Walk-in for 19 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2537522710877211090",
+      "id": "art-top-335377979953840674",
       "category": "Jobs & Recruitment Desk",
       "title": "JBU Office Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1636137022110507922",
+      "id": "art-top-4579060052667266092",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 – Apply 1,999 Posts from December 4 for 10th Pass Jobs",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3711965563528098615",
+      "id": "art-edt-8658765423550440153",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6608893422765517621",
+      "id": "art-edt-1238623799252059360",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 registration process ends today at xatonline.in, exam on January 3- check admit card release date | Competitive Exams",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT 2027 registration process ends today at xatonline.in, exam on January 3- check admit card release date | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Hindustan Times",
-        "Published: 20 minutes ago"
+        "Published: 31 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3111652840507015232",
+      "id": "art-edt-6695035244852557066",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-813847238989054160",
+      "id": "art-edt-3608484405645706932",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8551658480939355183",
+      "id": "art-edt-6469096869092207840",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 admit card released; check exam day guidelines",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3936351825824213652",
+      "id": "art-edt-4523085246375717054",
       "category": "Admit Cards & Exam Desk",
       "title": "NID DAT Admit Card 2027 OUT @admissions.nid.edu: Here's direct link to download hall tickets",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-346580600167345887",
+      "id": "art-eco-8469428781591683145",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8059651774422374962",
+      "id": "art-eco-1838174727886567345",
       "category": "Economy & Industry Hiring",
       "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4615527321404780424",
+      "id": "art-eco-2428577037755272789",
       "category": "Economy & Industry Hiring",
       "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3090091641745220676",
+      "id": "art-eco-677679196384477730",
       "category": "Economy & Industry Hiring",
       "title": "The fraying social contract",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "The fraying social contract. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The New Indian Express",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-702085325407644644",
+      "id": "art-eco-3721406115274633216",
       "category": "Economy & Industry Hiring",
       "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1354693049819302922",
+      "id": "art-eco-2828252967025445044",
       "category": "Economy & Industry Hiring",
       "title": "Trump visa policy fallout: What do techies returning from US mean for job prospects of Indian IT talent?",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6410990301501694919",
+      "id": "art-gov-4027128605953389037",
       "category": "Governance & Schemes Desk",
-      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
+      "title": "Nottingham College lands role in Government’s flagship youth jobs scheme",
       "tag": "CONFIRMED",
-      "sources": "TRIPURAINFO",
-      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TheBusinessDesk.com",
+      "body": "Nottingham College lands role in Government’s flagship youth jobs scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: TRIPURAINFO",
-        "Update: Yesterday"
+        "Source: TheBusinessDesk.com",
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-6150754188527209172",
+      "id": "art-gov-7123686700472686219",
       "category": "Governance & Schemes Desk",
-      "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
+      "title": "J&K: The Road from Security to Sustainable Development",
       "tag": "CONFIRMED",
-      "sources": "https://quettavoice.com/",
-      "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Daily Excelsior",
+      "body": "J&K: The Road from Security to Sustainable Development. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: https://quettavoice.com/",
-        "Update: Yesterday"
+        "Source: Daily Excelsior",
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-372140349527775706",
+      "id": "art-gov-8154576002106806250",
       "category": "Governance & Schemes Desk",
-      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
+      "title": "Birmingham consultancy receives approval from DWP to deliver jobs guarantee scheme",
       "tag": "CONFIRMED",
-      "sources": "Bankersadda",
-      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Greater Birmingham Chambers of Commerce",
+      "body": "Birmingham consultancy receives approval from DWP to deliver jobs guarantee scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Bankersadda",
-        "Update: Yesterday"
+        "Source: Greater Birmingham Chambers of Commerce",
+        "Update: 43 minutes ago"
       ]
     },
     {
-      "id": "art-gov-56694961454565959",
+      "id": "art-gov-6753805083370732877",
       "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "title": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DD News",
+      "body": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 4 hours ago"
+        "Source: DD News",
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-8504586839629208697",
+      "id": "art-gov-2682816693488360275",
       "category": "Governance & Schemes Desk",
-      "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
+      "title": "Leverage Edu Partners with Telangana Govt on Global Education and Job Skills",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Leverage Edu Partners with Telangana Govt on Global Education and Job Skills. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 1 hour ago"
+        "Source: Deccan Chronicle",
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-9080810638802610508",
+      "id": "art-gov-1542332363415653348",
       "category": "Governance & Schemes Desk",
-      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
+      "title": "National rollout of Youth Hubs to help young people into work reaches halfway point with new opening in Salford",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "GOV.UK",
+      "body": "National rollout of Youth Hubs to help young people into work reaches halfway point with new opening in Salford. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: 22 hours ago"
+        "Source: GOV.UK",
+        "Update: 5 hours ago"
       ]
     }
   ]
