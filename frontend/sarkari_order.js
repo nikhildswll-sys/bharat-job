@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "pspcl-lineman-apprentice-2026"
   ],
   "admit_cards": [
+    "rrb-ntpc-graduate-level-06-2026",
     "upsc-epfo-2026",
     "upsssc-junior-assistant-2026",
     "ctet-september-2026",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-mp-police-constable-sep26",
     "upsssc-excise-constable-2026",
     "uksssc-group-c-scaler-2026",
-    "upsssc-stenographer-2025",
-    "hssc-group-d-05-2026"
+    "upsssc-stenographer-2025"
   ],
   "results": [
     "kvs-nvs-teaching-non-teaching-2026",
