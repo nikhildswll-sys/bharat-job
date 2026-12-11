@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-jssh-11-12-2611-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "11/12/2611/12/2026",
+        "title": "JSSH",
+        "post_name": "JSSH Vacancy 2026 - 70 Senior Resident PostsJSSH Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 70 Posts",
+        "qualification": "70 Posts",
+        "last_date": "Post Graduate, Diploma, DM, DNB, MBBS, MS/MD",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
+        "apply_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ihbas-11-12-2611-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Other",
         "notification_url": "https://delhi.gov.in/sites/default/files/documents/document.pdf",
         "apply_url": "https://delhi.gov.in/sites/default/files/documents/document.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-crpf-04-12-2604-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "04/12/2604/12/2026",
-        "title": "CRPF",
-        "post_name": "CRPF Vacancy 2026 - 30 Assistant Sub Inspector and Head Constable (Ministerial) PostsCRPF Vacancy 2026",
-        "vacancies": "Assistant Sub Inspector and Head Constable (Ministerial) – 30 Posts",
-        "qualification": "30 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://rect.crpf.gov.in/Upload/Recruitment/ADVERTISEMENT_NOTICE_360122026_ASSISTANT_SUB_INSPECTOR_STENOGRAPHER_AND_HEAD_CONSTABLE_MINISTERIAL_ON_COMPASSIONATE_GROUND-715.pdf",
-        "apply_url": "https://crpf.mha.gov.in/",
         "status": "Application Open"
     },
     {
