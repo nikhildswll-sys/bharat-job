@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-lhmc-11-12-2611-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "11/12/2611/12/2026",
+        "title": "LHMC",
+        "post_name": "LHMC Vacancy 2026 - 215 Junior Resident & Senior Resident PostsLHMC Junior Resident & Senior Resident Vacancy 2026",
+        "vacancies": "Junior Resident & Senior Resident – 215 Posts",
+        "qualification": "215 Posts",
+        "last_date": "BDS, DNB, Master of Dental Surgery, MBBS, MS/MD",
+        "notification_url": "https://lhmc-hosp.gov.in/showfile.php?lid=2274",
+        "apply_url": "https://lhmc-hosp.gov.in/showfile.php?lid=2274",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-iaf-11-12-2611-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH",
         "notification_url": "https://upsc.gov.in/",
         "apply_url": "https://upsc.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-upsc-02-12-2602-12-2026-2",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "02/12/2602/12/2026",
-        "title": "UPSC",
-        "post_name": "UPSC Vacancy 2026 - 451 Combined Defence Services Examination (I), 2027 PostsUPSC Vacancy 2026",
-        "vacancies": "Combined Defence Services Examination (I), 2027 – 451 Posts",
-        "qualification": "451 Posts",
-        "last_date": "Graduate, B.Sc, B.Tech/B.E",
-        "notification_url": "https://www.upsc.gov.in/exam-notification/",
-        "apply_url": "https://www.upsc.gov.in/",
         "status": "Application Open"
     },
     {
