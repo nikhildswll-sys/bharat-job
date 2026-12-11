@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 3
+        "count": 2
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -436,23 +436,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-gsvm-09-12-2609-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "09/12/2609/12/2026",
-        "title": "GSVM",
-        "post_name": "GSVM Vacancy 2026 - 133 Professor, Associate Professor and More PostsGSVM Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 133 Posts",
-        "qualification": "133 Posts",
-        "last_date": "Post Graduate",
-        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/Notice-no-294.pdf",
-        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/Notice-no-294.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "up-aiims-raebareli-09-12-2609-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -586,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
         "apply_url": "https://uppbpb.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-office-of-the-deputy-commissioner-s-03-12-2603-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "03/12/2603/12/2026",
+        "title": "Office of the Deputy Commissioner Self Employment Amethi",
+        "post_name": "Office of the Deputy Commissioner Self Employment Amethi Vacancy 2026 - 155 BC Sakhi (Banking Correspondent Sakhi) PostsOffice of the Deputy Commissioner Self Employment Amethi BC Sakhi (Banking Correspondent Sakhi) Vacancy 2026",
+        "vacancies": "BC Sakhi (Banking Correspondent Sakhi) – 155 Posts",
+        "qualification": "155 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://cdn.s3waas.gov.in/s3cfa0860e83a4c3a763a7e62d825349f7/uploads/2026/12/17962960606863.pdf",
+        "apply_url": "https://amethi.nic.in/",
         "status": "Application Open"
     },
     {
@@ -1266,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/1601578120.pdf",
         "apply_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/1601578120.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-pilbs-09-12-2609-12-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "09/12/2609/12/2026",
-        "title": "PILBS",
-        "post_name": "PILBS Vacancy 2026 - 60 Operation Theatre Technician, Professor and More PostsPILBS Vacancy 2026",
-        "vacancies": "Operation Theatre Technician, Professor and More – 60 Posts",
-        "qualification": "60 Posts",
-        "last_date": "B.Sc, DM, DNB, M.Ch, MS/MD",
-        "notification_url": "https://pilbs.punjab.gov.in/media/documents/advertisement.pdf",
-        "apply_url": "https://pilbs.punjab.gov.in",
         "status": "Application Open"
     },
     {
