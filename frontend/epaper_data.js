@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2976669490788819470",
+      "id": "art-top-4204262267349060580",
       "category": "Jobs & Recruitment Desk",
       "title": "Tamil Nadu Forest Department Software Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6069293462365858513",
+      "id": "art-top-4906513186224055013",
       "category": "Jobs & Recruitment Desk",
       "title": "Govt. of India Press Recruitment 2026 – Apply Online for 18 DTP Operator, Book Binder and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6172042188453919422",
+      "id": "art-top-2733872503794087841",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Bhubaneswar Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5309866105559171916",
+      "id": "art-top-512955586950766406",
       "category": "Jobs & Recruitment Desk",
       "title": "CMSS Assistant General Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4350792749285276150",
+      "id": "art-top-7181027356213717218",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health and Family Welfare Society Rohtak Recruitment 2026: 6 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -311,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9088988346619428658",
+      "id": "art-top-3278677288937329256",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIIT Kota Recruitment 2026: 30 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIIT Kota Recruitment 2026: 30 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5038632082689560033",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPDCL Recruitment 2026: 11 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,44 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7697319144086958412",
-      "category": "Jobs & Recruitment Desk",
-      "title": "State Waste Management Cell Graduate Intern Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "State Waste Management Cell Graduate Intern Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6493148605162093989",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1662383533246819525",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7245594132689748941",
+      "id": "art-edt-5677210320005263966",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,19 +349,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5979493795263352123",
+      "id": "art-edt-1663587428021357045",
       "category": "Admit Cards & Exam Desk",
-      "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
+      "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV Profit",
+      "body": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 4 hours ago"
+        "Source: NDTV Profit",
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-1499441250163155989",
+      "id": "art-edt-7772940639986282422",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5728170991534689822",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7932386175023522560",
+      "id": "art-edt-1267585432414547508",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7344167269253055174",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC EPFO APFC Admit Card 2026 RELEASED @upsc.gov.in! Check steps to download hall ticket here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-667432434737164847",
+      "id": "art-eco-5731888229257950368",
       "category": "Economy & Industry Hiring",
       "title": "IT sector not big enough to meet rising job needs: CEA Nageswaran",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4047641153888588413",
+      "id": "art-eco-5486307876872879051",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -433,43 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6926719580200442281",
-      "category": "Economy & Industry Hiring",
-      "title": "Frontline hiring gathers pace in smaller cities",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Frontline hiring gathers pace in smaller cities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5490625206560209675",
-      "category": "Economy & Industry Hiring",
-      "title": "IT sector, global capability centres insufficient to meet India’s rising employment requirements: CEA Nageswaran",
-      "tag": "REPORTED",
-      "sources": "The Tribune",
-      "body": "IT sector, global capability centres insufficient to meet India’s rising employment requirements: CEA Nageswaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Tribune",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-8807887329658895595",
-      "category": "Economy & Industry Hiring",
-      "title": "AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report",
-      "tag": "REPORTED",
-      "sources": "Firstpost",
-      "body": "AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Firstpost",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3794640582087176718",
+      "id": "art-eco-2147930255868922579",
       "category": "Economy & Industry Hiring",
       "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
       "tag": "REPORTED",
@@ -481,75 +445,111 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4070356789089424482",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar Govt Targets 1 Crore Employment Opportunities by 2030, Focuses on Youth Skill Development",
-      "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Bihar Govt Targets 1 Crore Employment Opportunities by 2030, Focuses on Youth Skill Development. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-8154226201365410235",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s frontline jobs shift beyond the big four metros: Report",
+      "tag": "REPORTED",
+      "sources": "BusinessLine",
+      "body": "India’s frontline jobs shift beyond the big four metros: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Indian Masterminds",
-        "Update: 5 hours ago"
+        "Source: BusinessLine",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-725401413025304959",
-      "category": "Governance & Schemes Desk",
-      "title": "Madhya Pradesh: Three Years of Transformation",
-      "tag": "CONFIRMED",
-      "sources": "MillenniumPost",
-      "body": "Madhya Pradesh: Three Years of Transformation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-8630859774105523192",
+      "category": "Economy & Industry Hiring",
+      "title": "Hyderabad techie in US takes up Domino's pizza delivery job for $12 an hour after losing $1 lakh IT salar",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Hyderabad techie in US takes up Domino's pizza delivery job for $12 an hour after losing $1 lakh IT salar. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: MillenniumPost",
-        "Update: 1 hour ago"
+        "Source: The Times of India",
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-8408674125219286462",
-      "category": "Governance & Schemes Desk",
-      "title": "AIDSO Hyderabad council opposes proposed merger of intermediate education",
-      "tag": "CONFIRMED",
-      "sources": "Telangana Today",
-      "body": "AIDSO Hyderabad council opposes proposed merger of intermediate education. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-4729023120963208233",
+      "category": "Economy & Industry Hiring",
+      "title": "UK Announces £550 Million Investment Deals in India, Projects to Generate Over 2,600 Jobs",
+      "tag": "REPORTED",
+      "sources": "Bold News",
+      "body": "UK Announces £550 Million Investment Deals in India, Projects to Generate Over 2,600 Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Telangana Today",
-        "Update: 3 hours ago"
+        "Source: Bold News",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-659540077549845347",
+      "id": "art-gov-6801320777760628841",
       "category": "Governance & Schemes Desk",
-      "title": "Project Praveen important initiative towards making youth self-reliant via education, skills and entrepreneurship: Minister Kapil Dev Agarwal",
+      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
-      "sources": "Hindusthan Samachar English",
-      "body": "Project Praveen important initiative towards making youth self-reliant via education, skills and entrepreneurship: Minister Kapil Dev Agarwal. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TRIPURAINFO",
+      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hindusthan Samachar English",
+        "Source: TRIPURAINFO",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4491328780179874538",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
         "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-2294640126337325639",
+      "id": "art-gov-2890973341424880039",
       "category": "Governance & Schemes Desk",
-      "title": "Governor calls for progress, peace in eastern Nagaland",
+      "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
-      "sources": "Eastern Mirror",
-      "body": "Governor calls for progress, peace in eastern Nagaland. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Eastern Mirror",
-        "Update: 6 hours ago"
+        "Source: Jagran Josh",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-6640605244102275409",
+      "id": "art-gov-6995771434716281515",
       "category": "Governance & Schemes Desk",
-      "title": "Leverage Edu partners with Government of Telangana on International Education & Skilling-for-Jobs",
+      "title": "ISDC Principal and Professor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "TheWire.in",
-      "body": "Leverage Edu partners with Government of Telangana on International Education & Skilling-for-Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "ISDC Principal and Professor Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: TheWire.in",
-        "Update: 12 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-387555512918567070",
+      "category": "Governance & Schemes Desk",
+      "title": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1876973733688386791",
+      "category": "Governance & Schemes Desk",
+      "title": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
       ]
     }
   ]

@@ -130,23 +130,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-nfsu-11-12-2611-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "11/12/2611/12/2026",
-        "title": "NFSU",
-        "post_name": "NFSU Vacancy 2026 - 42 Laboratory Assistant, Associate Professor and More PostsNFSU Vacancy 2026",
-        "vacancies": "Laboratory Assistant, Associate Professor and More – 42 Posts",
-        "qualification": "42 Posts",
-        "last_date": "B.Tech/B.E, M.Phil/Ph.D, M.Sc, M.A, MCA",
-        "notification_url": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/Advertisement%20for%20engagement%20of%20Teaching_technical_contractual.pdf",
-        "apply_url": "https://www.nfsu.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-lhmc-11-12-2611-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Other",
         "notification_url": "https://delhi.gov.in/sites/default/files/documents/document.pdf",
         "apply_url": "https://delhi.gov.in/sites/default/files/documents/document.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-crpf-04-12-2604-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "04/12/2604/12/2026",
+        "title": "CRPF",
+        "post_name": "CRPF Vacancy 2026 - 30 Assistant Sub Inspector and Head Constable (Ministerial) PostsCRPF Vacancy 2026",
+        "vacancies": "Assistant Sub Inspector and Head Constable (Ministerial) – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://rect.crpf.gov.in/Upload/Recruitment/ADVERTISEMENT_NOTICE_360122026_ASSISTANT_SUB_INSPECTOR_STENOGRAPHER_AND_HEAD_CONSTABLE_MINISTERIAL_ON_COMPASSIONATE_GROUND-715.pdf",
+        "apply_url": "https://crpf.mha.gov.in/",
         "status": "Application Open"
     },
     {
