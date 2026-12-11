@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6197393741512957500",
+      "id": "art-top-4204875739865227365",
       "category": "Jobs & Recruitment Desk",
       "title": "CRPF Recruitment 2026: Walk-in for 19 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5911246853633601807",
+      "id": "art-top-233597743252373523",
       "category": "Jobs & Recruitment Desk",
       "title": "TNRD Village Panchayat Secretary Recruitment 2026 – Apply 1,999 Posts from December 4 for 10th Pass Jobs",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-512031304102295065",
+      "id": "art-top-8124000170775092267",
       "category": "Jobs & Recruitment Desk",
       "title": "NIHE Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5688804368047926359",
+      "id": "art-top-7137737996322090960",
       "category": "Jobs & Recruitment Desk",
       "title": "MEA Under Secretary/Deputy Secretary Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2315795003609095367",
+      "id": "art-top-2047130847893449888",
       "category": "Jobs & Recruitment Desk",
       "title": "GEC Wayanad Trade Instructor Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3636832465591946449",
+      "id": "art-top-4536404708132820088",
       "category": "Jobs & Recruitment Desk",
       "title": "Panjab University Project Assistant (State Support Mission) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7311156259295588437",
+      "id": "art-top-158346833834080581",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Uttarakhand Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,19 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8418031569941864199",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7337712891765665585",
+      "id": "art-edt-2949506331776204710",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check",
       "tag": "REPORTED",
@@ -357,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 17 hours ago"
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-4815225338356769379",
+      "id": "art-edt-2495479016227746921",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET December 2026 admit card released; check exam day guidelines",
       "tag": "REPORTED",
@@ -373,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-467367306220641713",
+      "id": "art-edt-7813693070594859136",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -381,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 13 minutes ago"
+        "Published: 23 minutes ago"
       ]
     },
     {
-      "id": "art-edt-9029902229221029559",
+      "id": "art-edt-7976331469969710758",
       "category": "Admit Cards & Exam Desk",
       "title": "NID DAT Admit Card 2027 OUT @admissions.nid.edu: Here's direct link to download hall tickets",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5183060822028052715",
+      "id": "art-edt-7395800056564853489",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 released at ctet.nic.in, download link here | Competitive Exams",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "CTET Admit Card 2026 released at ctet.nic.in, download link here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Published: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3907719895695281913",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET admit card December 2026 out at ctet.nic.in: exam on December 12 and 13, how to download hall ticket, reporting time and what to carry",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9028232468439900127",
-      "category": "Economy & Industry Hiring",
-      "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Early-career professionals form just 15% of India's GCC workforce: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4325716158078850182",
+      "id": "art-eco-3891982113499469032",
       "category": "Economy & Industry Hiring",
       "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2846797549133133895",
+      "id": "art-eco-6821068741059609265",
+      "category": "Economy & Industry Hiring",
+      "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Early-career professionals form just 15% of India's GCC workforce: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-870726286557044638",
       "category": "Economy & Industry Hiring",
       "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
       "tag": "REPORTED",
@@ -445,7 +445,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4106401211442870875",
+      "id": "art-eco-3245481316290208721",
+      "category": "Economy & Industry Hiring",
+      "title": "Trump visa policy fallout: What do techies returning from US mean for job prospects of Indian IT talent?",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Trump visa policy fallout: What do techies returning from US mean for job prospects of Indian IT talent?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8363557293482775270",
+      "category": "Economy & Industry Hiring",
+      "title": "foundit Dec 2026: 24.6% of India SaaS Jobs Seek AI Skills Amid 7% Hiring Dip",
+      "tag": "REPORTED",
+      "sources": "CXOToday.com",
+      "body": "foundit Dec 2026: 24.6% of India SaaS Jobs Seek AI Skills Amid 7% Hiring Dip. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: CXOToday.com",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1297397706225852738",
       "category": "Economy & Industry Hiring",
       "title": "India’s hiring outlook for FY 2027-28 stands at 11%; AI, logistics and infrastructure emerge as key job...",
       "tag": "REPORTED",
@@ -457,55 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4092678970589043648",
-      "category": "Economy & Industry Hiring",
-      "title": "foundit Dec 2026: 24.6% of India SaaS Jobs Seek AI Skills Amid 7% Hiring Dip",
-      "tag": "REPORTED",
-      "sources": "CXOToday.com",
-      "body": "foundit Dec 2026: 24.6% of India SaaS Jobs Seek AI Skills Amid 7% Hiring Dip. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: CXOToday.com",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-206525717408655674",
-      "category": "Economy & Industry Hiring",
-      "title": "Beyond classrooms: How apprenticeships can connect education and employment",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Beyond classrooms: How apprenticeships can connect education and employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4826122264991111263",
-      "category": "Governance & Schemes Desk",
-      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7192152365389029226",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Police Constable Final Cut Off 2026 (OUT): Check Category-Wise Cut Off Marks Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Police Constable Final Cut Off 2026 (OUT): Check Category-Wise Cut Off Marks Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-997664984985993809",
+      "id": "art-gov-8524298042716403557",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -517,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1251578790970388598",
+      "id": "art-gov-5488240094020808908",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9100024043220703025",
+      "id": "art-gov-4212309959610318308",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
       "tag": "CONFIRMED",
@@ -541,15 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3684423450149520216",
+      "id": "art-gov-8710950219850115703",
       "category": "Governance & Schemes Desk",
-      "title": "RRC Apprentice Alert: Last Date Tomorrow for 4,651 Vacancies | 10th & ITI Eligible",
+      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4642500198498014969",
+      "category": "Governance & Schemes Desk",
+      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
       "tag": "CONFIRMED",
       "sources": "Sakshi Education",
-      "body": "RRC Apprentice Alert: Last Date Tomorrow for 4,651 Vacancies | 10th & ITI Eligible. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
         "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7327205643780400184",
+      "category": "Governance & Schemes Desk",
+      "title": "KPESRB Officer Recruitment 2027: 3 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KPESRB Officer Recruitment 2027: 3 Posts, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
       ]
     }
   ]
