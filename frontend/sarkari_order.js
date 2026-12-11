@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-stenographer-2025"
   ],
   "results": [
+    "ibps-rrb-15th-2026",
     "kvs-nvs-teaching-non-teaching-2026",
     "rpsc-assistant-agriculture-engineer-2025",
     "rssb-reet-mains-upper-teacher-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "cci-various-post-2026",
     "upsssc-health-worker-2026",
     "upcisb-cooperative-bank-2026",
-    "up-special-tet-2026",
-    "indian-army-agniveer-cee-2026"
+    "up-special-tet-2026"
   ],
   "answer_keys": [
     "clat",

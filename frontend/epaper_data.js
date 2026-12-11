@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4440811840936021111",
+      "id": "art-top-8341386151851459896",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPDCL Recruitment 2026: 11 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPDCL Recruitment 2026: 11 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7077874860871850385",
+      "id": "art-top-3614125407437995130",
+      "category": "Jobs & Recruitment Desk",
+      "title": "USAC Project Associate-I Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "USAC Project Associate-I Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2161083924137234422",
       "category": "Jobs & Recruitment Desk",
       "title": "Shivaji University Recruitment 2026: 24 Posts, Walk-in",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Shivaji University Recruitment 2026: 24 Posts, Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 50 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8205598113266488567",
+      "id": "art-top-3907736735768221704",
       "category": "Jobs & Recruitment Desk",
       "title": "GDCH Recruitment 2026: 3 Posts, Walk-in",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GDCH Recruitment 2026: 3 Posts, Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4814425252739795201",
+      "id": "art-top-5507441624637036903",
       "category": "Jobs & Recruitment Desk",
       "title": "AnSI Human Ecologist Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AnSI Human Ecologist Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8572050437099628576",
+      "id": "art-top-6170681862525696982",
       "category": "Jobs & Recruitment Desk",
       "title": "UPMSCL General Manager Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -306,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPMSCL General Manager Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 25 minutes ago",
+        "Reported: 35 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4391548322891069557",
+      "id": "art-top-3986561759215824153",
       "category": "Jobs & Recruitment Desk",
       "title": "UoH Guest Faculty (Education and Education Technology) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UoH Guest Faculty (Education and Education Technology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2441899585076024017",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IISER Kolkata Research Associate II Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IISER Kolkata Research Associate II Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7569233371085490723",
+      "id": "art-edt-8098328310750022211",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-194317049764905656",
+      "id": "art-edt-6922588194906227092",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure",
       "tag": "REPORTED",
@@ -361,7 +361,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7977786528133731228",
+      "id": "art-edt-9042107432495727870",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AP DSC Hall Ticket 2026, Admit Card for School Assistants, SGT, TGT, PGT, and Principal",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "AP DSC Hall Ticket 2026, Admit Card for School Assistants, SGT, TGT, PGT, and Principal. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4175677144867669275",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 (OUT): Download December 12 and 13 Exam Hall Ticket PDF at ctet.nic.in",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "CTET Admit Card 2026 (OUT): Download December 12 and 13 Exam Hall Ticket PDF at ctet.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6525261901368431885",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS December 2026 admit card released for Executive and Professional exams; check download link, steps...",
       "tag": "REPORTED",
@@ -373,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3137511545625575210",
+      "id": "art-edt-5110530191850078017",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC EPFO APFC Admit Card 2026 out: Download hall ticket for December 20 examination",
       "tag": "REPORTED",
@@ -385,43 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5389017322524698778",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC EPFO Admit Card 2026 for written test out at upsc.gov.in, download link here | Competitive Exams",
-      "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "UPSC EPFO Admit Card 2026 for written test out at upsc.gov.in, download link here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Hindustan Times",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2293399226238878786",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICSI CS admit card 2026 released for Executive, Professional exams at icsi.edu: Direct link to download h",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "ICSI CS admit card 2026 released for Executive, Professional exams at icsi.edu: Direct link to download h. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8614412683450494504",
-      "category": "Economy & Industry Hiring",
-      "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-708329254245036469",
+      "id": "art-eco-6833547460082783823",
       "category": "Economy & Industry Hiring",
       "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
       "tag": "REPORTED",
@@ -433,31 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3943955005813794967",
+      "id": "art-eco-728961848854563809",
       "category": "Economy & Industry Hiring",
-      "title": "India’s frontline jobs shift beyond the big four metros: Report",
+      "title": "US hikes H-1B salary levels: How this raises hiring costs, affects Indian workers",
       "tag": "REPORTED",
-      "sources": "BusinessLine",
-      "body": "India’s frontline jobs shift beyond the big four metros: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Indian Express",
+      "body": "US hikes H-1B salary levels: How this raises hiring costs, affects Indian workers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BusinessLine",
+        "Source: The Indian Express",
         "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-6938781654627694142",
-      "category": "Economy & Industry Hiring",
-      "title": "Gadkari: Employment & Infra Drive India's Economic Growth",
-      "tag": "REPORTED",
-      "sources": "Rediff MoneyWiz",
-      "body": "Gadkari: Employment & Infra Drive India's Economic Growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff MoneyWiz",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-793248414988113212",
+      "id": "art-eco-4037754220043279818",
       "category": "Economy & Industry Hiring",
       "title": "Hyderabad techie in US takes up Domino's pizza delivery job for $12 an hour after losing $1 lakh IT salar",
       "tag": "REPORTED",
@@ -469,19 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6911187160223492971",
+      "id": "art-eco-6163304910551409838",
       "category": "Economy & Industry Hiring",
-      "title": "UK Announces £550 Million Investment Deals in India, Projects to Generate Over 2,600 Jobs",
+      "title": "70% of freshers say first job harder to secure than 3-5 years ago: Report",
       "tag": "REPORTED",
-      "sources": "Bold News",
-      "body": "UK Announces £550 Million Investment Deals in India, Projects to Generate Over 2,600 Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "70% of freshers say first job harder to secure than 3-5 years ago: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Bold News",
-        "Timeline: 5 hours ago"
+        "Source: Business Standard",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5344269048006433883",
+      "id": "art-eco-7545048865962948609",
+      "category": "Economy & Industry Hiring",
+      "title": "Nearly 6 in 10 young employees quit over lack of growth opportunities: Report",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Nearly 6 in 10 young employees quit over lack of growth opportunities: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-8925411623082145612",
+      "category": "Economy & Industry Hiring",
+      "title": "How will higher salary requirements affect Indians working in US?",
+      "tag": "REPORTED",
+      "sources": "India Weekly",
+      "body": "How will higher salary requirements affect Indians working in US?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Weekly",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-5414591974370688350",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4316463792470994775",
+      "id": "art-gov-2853143724257665699",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2687712007028101534",
+      "id": "art-gov-5670279403830014580",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3632924615469965901",
+      "id": "art-gov-5279659048270432483",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7885932692075537831",
+      "id": "art-gov-6792584495013180948",
       "category": "Governance & Schemes Desk",
       "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7977909821122494999",
+      "id": "art-gov-7747768545432159078",
       "category": "Governance & Schemes Desk",
-      "title": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts",
+      "title": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 23 hours ago"
+        "Update: Yesterday"
       ]
     }
   ]
