@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1648092256194347644",
+      "id": "art-top-8115150532656314235",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ESIC Recruitment 2026 – Apply Online for 7 Junior Engineer Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ESIC Recruitment 2026 – Apply Online for 7 Junior Engineer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2671862239278893332",
       "category": "Jobs & Recruitment Desk",
       "title": "Nilgiris District Support Person Recruitment 2026 – Apply Offline for 20 Posts",
       "tag": "CONFIRMED",
@@ -254,25 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Nilgiris District Support Person Recruitment 2026 – Apply Offline for 20 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4837394513669012475",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ESIC Recruitment 2026: 7 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ESIC Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3372435096279575935",
+      "id": "art-top-7268226704472378625",
       "category": "Jobs & Recruitment Desk",
       "title": "Chennai Central Prison Sanitary Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Chennai Central Prison Sanitary Worker Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2757357845939144705",
+      "id": "art-top-748119837982032814",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Government College Diu Assistant Professor Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Government College Diu Assistant Professor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7594882854088981372",
       "category": "Jobs & Recruitment Desk",
       "title": "NADA Recruitment 2026: 2 Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -293,25 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NADA Recruitment 2026: 2 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1839337117755832111",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIT Raipur Recruitment 2026: 2 Posts, Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIT Raipur Recruitment 2026: 2 Posts, Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6073138019759703531",
+      "id": "art-top-2640355109758479729",
       "category": "Jobs & Recruitment Desk",
       "title": "ChPA Deputy Traffic Manager Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
@@ -324,12 +324,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7603676948151310518",
+      "id": "art-top-8123127366499003524",
       "category": "Jobs & Recruitment Desk",
-      "title": "IRCON Company Secretary Recruitment 2026: 3 Posts, Apply Offline",
+      "title": "NIT Raipur Recruitment 2026: 2 Posts, Walk-in",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IRCON Company Secretary Recruitment 2026: 3 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NIT Raipur Recruitment 2026: 2 Posts, Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5742126515486210328",
+      "id": "art-edt-6661541785392078212",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-1932961454814723521",
+      "id": "art-edt-4834863934613346525",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3403486416152493642",
+      "id": "art-edt-5162510142939599082",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS admit card 2026 released for Executive, Professional exams at icsi.edu: Direct link to download h",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICSI CS admit card 2026 released for Executive, Professional exams at icsi.edu: Direct link to download h. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 50 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-6453136403851268393",
+      "id": "art-edt-4996648720374352462",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS December 2026 admit card released for Executive and Professional exams; check download link, steps...",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7893392713747193793",
+      "id": "art-edt-7533423579791032822",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Exam 2026 begins tomorrow- check admit card link, dress code, exam timings and other exam day guidelines | Competitive Exams",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5857235132773268732",
+      "id": "art-edt-2614206862741706979",
       "category": "Admit Cards & Exam Desk",
       "title": "SLS AIAT 2027 Admit Card 2027 Released @symlaw.ac.in, Check Hall Ticket Download Link Here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6182756489561513094",
+      "id": "art-eco-2652847006435317081",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2273607470853456134",
-      "category": "Economy & Industry Hiring",
-      "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
-      "tag": "REPORTED",
-      "sources": "Deccan Chronicle",
-      "body": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Deccan Chronicle",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5030749435143112063",
+      "id": "art-eco-2826169345156998351",
       "category": "Economy & Industry Hiring",
       "title": "India’s frontline jobs shift beyond the big four metros: Report",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7161006941887898418",
+      "id": "art-eco-6155220192404165697",
+      "category": "Economy & Industry Hiring",
+      "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
+      "tag": "REPORTED",
+      "sources": "Deccan Chronicle",
+      "body": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Deccan Chronicle",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7204842496566055694",
       "category": "Economy & Industry Hiring",
       "title": "UK Announces £550 Million Investment Deals in India, Projects to Generate Over 2,600 Jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6361132957604205236",
+      "id": "art-eco-7541096985293922412",
       "category": "Economy & Industry Hiring",
       "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8668101621546205691",
+      "id": "art-eco-2528715470770779782",
       "category": "Economy & Industry Hiring",
       "title": "Job cuts in India's banking GCCs amid projected workforce growth to 600,000 by FY27",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Job cuts in India's banking GCCs amid projected workforce growth to 600,000 by FY27. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ETHRWorld.com",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-6744210490776061245",
+      "id": "art-gov-470490961615223444",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5722492748237794423",
+      "id": "art-gov-2350298411651974706",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5144798309281521545",
+      "id": "art-gov-558914091217605408",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7446043677068368433",
+      "id": "art-gov-1132372123540159397",
       "category": "Governance & Schemes Desk",
       "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1749710328361030340",
+      "id": "art-gov-6862110593985275777",
       "category": "Governance & Schemes Desk",
       "title": "Tirunelveli District Support Person Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2979298098973820927",
+      "id": "art-gov-4750883261991602759",
       "category": "Governance & Schemes Desk",
       "title": "SBI DGM Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
