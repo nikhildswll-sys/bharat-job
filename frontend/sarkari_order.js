@@ -27,12 +27,12 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-aedo-nov26"
   ],
   "admit_cards": [
+    "upsc-epfo-2026",
     "upsssc-junior-assistant-2026",
     "ctet-september-2026",
     "ssc-chsl-sep-2026",
     "rrb-concerns-form",
     "uppsc-scientific-officer-2023-admit-card",
-    "upsc-epfo-2026",
     "nta-ugc-net-december2026",
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "bihar-bssc-field-assistant-pre-result-2026",
