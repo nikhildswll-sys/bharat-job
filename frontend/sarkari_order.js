@@ -27,6 +27,8 @@ window.SARKARI_SLUG_ORDER = {
     "pspcl-lineman-apprentice-2026"
   ],
   "admit_cards": [
+    "upsssc-vidhan-bhawan-guard-fire-guard-2026",
+    "upsssc-veterinary-18-exam-2026",
     "upsssc-livestock-17-exam-2026",
     "upsssc-computer-operator-2026",
     "nta-csir-ugc-net-december-2026",
@@ -48,9 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-atp-november25",
     "uptet-2027-feb-exam",
     "up-board-exam-2027",
-    "rpsc-physical-edu-teacher-08-2022",
-    "ibps-po-x-2020",
-    "2026-mp-police-constable-sep26"
+    "rpsc-physical-edu-teacher-08-2022"
   ],
   "results": [
     "ibps-rrb-15th-2026",
