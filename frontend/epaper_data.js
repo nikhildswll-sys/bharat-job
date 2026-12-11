@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "JIPMER Project Technical Support III Recruitment 2026 – Apply Online",
+    "title": "NADA Recruitment 2026: 2 Posts, Apply Offline",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 11 December 2026",
-    "content": "JIPMER Project Technical Support III Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "NADA Recruitment 2026: 2 Posts, Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-933640966200806751",
+      "id": "art-top-7737318448970586955",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JIPMER Project Technical Support III Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JIPMER Project Technical Support III Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 53 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4249633450486388682",
       "category": "Jobs & Recruitment Desk",
       "title": "Panjab University Project Assistant (Healthcare) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -254,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Panjab University Project Assistant (Healthcare) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 43 minutes ago",
+        "Reported: 54 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-197679288214470342",
+      "id": "art-top-1227133313123240191",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Sambhal Medical Officer Recruitment 2026 - Apply Offline for 26 Posts",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NHM Sambhal Medical Officer Recruitment 2026 - Apply Offline for 26 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 19 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2246255977896805930",
+      "id": "art-top-9067588303030416680",
       "category": "Jobs & Recruitment Desk",
       "title": "OIL Consultant (Land & Coordination) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-252527455425230535",
+      "id": "art-top-9054700541359367896",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Delhi Recruitment 2026: 2 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 37 minutes ago",
+        "Reported: 48 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4768685178147237790",
+      "id": "art-top-6004748743019163832",
       "category": "Jobs & Recruitment Desk",
       "title": "MAIDS Project Research Scientist I (Medical) Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -306,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MAIDS Project Research Scientist I (Medical) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1134942376705152383",
+      "id": "art-top-6343910711325556891",
       "category": "Jobs & Recruitment Desk",
       "title": "MDU Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MDU Research Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 45 minutes ago",
+        "Reported: 55 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-570750102661905142",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KGBV Mathura Teaching and Non Teaching Recruitment 2026",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KGBV Mathura Teaching and Non Teaching Recruitment 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 39 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-924610975782441404",
+      "id": "art-edt-6182865687802314590",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4264562409677526637",
+      "id": "art-edt-9216022145571494062",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Exam 2026 begins tomorrow- check admit card link, dress code, exam timings and other exam day guidelines | Competitive Exams",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7442771323787610097",
+      "id": "art-edt-666498862657392781",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Police Constable Executive Exam Admit Card 2026 released; how to check",
       "tag": "REPORTED",
@@ -373,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6171471102888708913",
+      "id": "art-edt-4508893262919569849",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Telangana Police Constable Hall Ticket 2026 at tgprb.in: Download TGPRB Admit Card Link From Dec 12, Check Details",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "Telangana Police Constable Hall Ticket 2026 at tgprb.in: Download TGPRB Admit Card Link From Dec 12, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-700677672284772593",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -381,35 +393,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-7675367675155445503",
+      "id": "art-edt-9001849078306578223",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET December 2026 admit card released; check exam day guidelines",
+      "title": "SLS AIAT 2027 Admit Card 2027 Released @symlaw.ac.in, Check Hall Ticket Download Link Here",
       "tag": "REPORTED",
-      "sources": "Deccan Herald",
-      "body": "CTET December 2026 admit card released; check exam day guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Shiksha.com",
+      "body": "SLS AIAT 2027 Admit Card 2027 Released @symlaw.ac.in, Check Hall Ticket Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Deccan Herald",
-        "Published: 22 hours ago"
+        "Source: Shiksha.com",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-4978893882983102599",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NID DAT Admit Card 2027 OUT @admissions.nid.edu: Here's direct link to download hall tickets",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "NID DAT Admit Card 2027 OUT @admissions.nid.edu: Here's direct link to download hall tickets. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8689964047796263495",
+      "id": "art-eco-4050479035879445937",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-5523751322133427511",
+      "id": "art-eco-5660112932481169092",
       "category": "Economy & Industry Hiring",
       "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
       "tag": "REPORTED",
@@ -429,23 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Early-career professionals form just 15% of India's GCC workforce: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 13 hours ago"
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-5375488210239421997",
-      "category": "Economy & Industry Hiring",
-      "title": "The fraying social contract",
-      "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "The fraying social contract. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7525568704515816893",
+      "id": "art-eco-5634033499123090029",
       "category": "Economy & Industry Hiring",
       "title": "84% of undergraduate students without job offers despite active hiring: Unstop Talent Report 2026 reveals India's placement gap",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-305772884606052980",
+      "id": "art-eco-6155035531135445999",
+      "category": "Economy & Industry Hiring",
+      "title": "The fraying social contract",
+      "tag": "REPORTED",
+      "sources": "The New Indian Express",
+      "body": "The fraying social contract. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The New Indian Express",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1719783578026958554",
       "category": "Economy & Industry Hiring",
       "title": "US Labor Dept freezes Kroger’s green card filings amid 3,000 job cuts; India offshoring push",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2999490947032540666",
+      "id": "art-eco-4658345971242753445",
       "category": "Economy & Industry Hiring",
       "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
       "tag": "REPORTED",
@@ -481,55 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3139568096226012746",
-      "category": "Governance & Schemes Desk",
-      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
-      "tag": "CONFIRMED",
-      "sources": "TRIPURAINFO",
-      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: TRIPURAINFO",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6846751569887865672",
-      "category": "Governance & Schemes Desk",
-      "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
-      "tag": "CONFIRMED",
-      "sources": "https://quettavoice.com/",
-      "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: https://quettavoice.com/",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8231198355256523331",
-      "category": "Governance & Schemes Desk",
-      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
-      "tag": "CONFIRMED",
-      "sources": "Bankersadda",
-      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Bankersadda",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1518454517144593222",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4803300662453916786",
+      "id": "art-gov-4829988667991797408",
       "category": "Governance & Schemes Desk",
       "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
       "tag": "CONFIRMED",
@@ -541,14 +493,62 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1070545347114719515",
+      "id": "art-gov-2417577688985150599",
       "category": "Governance & Schemes Desk",
-      "title": "HNGU Recruitment 2026 – Apply Online for 8 Laboratory Assistant, Accountant and More Posts",
+      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HNGU Recruitment 2026 – Apply Online for 8 Laboratory Assistant, Accountant and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TRIPURAINFO",
+      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: TRIPURAINFO",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7507413897884463960",
+      "category": "Governance & Schemes Desk",
+      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1672564111138336441",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police Constable Notification 2026 Out for 2954 Vacancies, Official PDF and Online Form",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "UP Police Constable Notification 2026 Out for 2954 Vacancies, Official PDF and Online Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2782882188681805614",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Police Constable Recruitment 2026: Apply Online Begins for 2954 Posts; Check Step-by-Step Process & Direct Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP Police Constable Recruitment 2026: Apply Online Begins for 2954 Posts; Check Step-by-Step Process & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-3238038620345550805",
+      "category": "Governance & Schemes Desk",
+      "title": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern",
+      "tag": "CONFIRMED",
+      "sources": "Bankersadda",
+      "body": "ICAR Technical Assistant Recruitment 2026 OUT For 1,393 Vacancies, Apply Online, Eligibility and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bankersadda",
         "Update: Yesterday"
       ]
     }
