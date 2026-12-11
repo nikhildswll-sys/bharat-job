@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8115150532656314235",
+      "id": "art-top-4873989922345171431",
       "category": "Jobs & Recruitment Desk",
       "title": "ESIC Recruitment 2026 – Apply Online for 7 Junior Engineer Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2671862239278893332",
+      "id": "art-top-9090073629025872721",
       "category": "Jobs & Recruitment Desk",
       "title": "Nilgiris District Support Person Recruitment 2026 – Apply Offline for 20 Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Nilgiris District Support Person Recruitment 2026 – Apply Offline for 20 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7268226704472378625",
+      "id": "art-top-6259604193649024237",
       "category": "Jobs & Recruitment Desk",
       "title": "Chennai Central Prison Sanitary Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Chennai Central Prison Sanitary Worker Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-748119837982032814",
+      "id": "art-top-8399050282308206729",
       "category": "Jobs & Recruitment Desk",
       "title": "Government College Diu Assistant Professor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government College Diu Assistant Professor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7594882854088981372",
+      "id": "art-top-627054609988979692",
       "category": "Jobs & Recruitment Desk",
       "title": "NADA Recruitment 2026: 2 Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2640355109758479729",
+      "id": "art-top-5808526985902930678",
       "category": "Jobs & Recruitment Desk",
       "title": "ChPA Deputy Traffic Manager Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8123127366499003524",
+      "id": "art-top-3988194322826590970",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Raipur Recruitment 2026: 2 Posts, Walk-in",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6661541785392078212",
+      "id": "art-edt-2425399889638959879",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4834863934613346525",
+      "id": "art-edt-1204266281450677963",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5162510142939599082",
+      "id": "art-edt-3363776425333229289",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS admit card 2026 released for Executive, Professional exams at icsi.edu: Direct link to download h",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4996648720374352462",
+      "id": "art-edt-8667330640111601289",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS December 2026 admit card released for Executive and Professional exams; check download link, steps...",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7533423579791032822",
+      "id": "art-edt-3861668944267819595",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Exam 2026 begins tomorrow- check admit card link, dress code, exam timings and other exam day guidelines | Competitive Exams",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2614206862741706979",
+      "id": "art-edt-8101892005933153965",
       "category": "Admit Cards & Exam Desk",
       "title": "SLS AIAT 2027 Admit Card 2027 Released @symlaw.ac.in, Check Hall Ticket Download Link Here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2652847006435317081",
+      "id": "art-eco-4010551553771127347",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-2826169345156998351",
+      "id": "art-eco-7427753182423919492",
       "category": "Economy & Industry Hiring",
       "title": "India’s frontline jobs shift beyond the big four metros: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6155220192404165697",
+      "id": "art-eco-416607311962779737",
       "category": "Economy & Industry Hiring",
       "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
       "tag": "REPORTED",
@@ -441,11 +441,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Deccan Chronicle",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-7204842496566055694",
+      "id": "art-eco-6606948553311912825",
+      "category": "Economy & Industry Hiring",
+      "title": "AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report",
+      "tag": "REPORTED",
+      "sources": "Firstpost",
+      "body": "AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Firstpost",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-8234672212475657573",
+      "category": "Economy & Industry Hiring",
+      "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Early-career professionals form just 15% of India's GCC workforce: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3350732828872736582",
       "category": "Economy & Industry Hiring",
       "title": "UK Announces £550 Million Investment Deals in India, Projects to Generate Over 2,600 Jobs",
       "tag": "REPORTED",
@@ -457,99 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7541096985293922412",
-      "category": "Economy & Industry Hiring",
-      "title": "Early-career professionals form just 15% of India's GCC workforce: Report",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Early-career professionals form just 15% of India's GCC workforce: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2528715470770779782",
-      "category": "Economy & Industry Hiring",
-      "title": "Job cuts in India's banking GCCs amid projected workforce growth to 600,000 by FY27",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld.com",
-      "body": "Job cuts in India's banking GCCs amid projected workforce growth to 600,000 by FY27. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld.com",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-470490961615223444",
+      "id": "art-gov-2481669148342696166",
       "category": "Governance & Schemes Desk",
-      "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
+      "title": "Leverage Edu partners with Government of Telangana on International Education & Skilling-for-Jobs",
       "tag": "CONFIRMED",
-      "sources": "TRIPURAINFO",
-      "body": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TheWire.in",
+      "body": "Leverage Edu partners with Government of Telangana on International Education & Skilling-for-Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: TRIPURAINFO",
-        "Update: Yesterday"
+        "Source: TheWire.in",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-2350298411651974706",
+      "id": "art-gov-4495113854061573533",
       "category": "Governance & Schemes Desk",
-      "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
+      "title": "Nottingham College joins Government youth employment scheme",
       "tag": "CONFIRMED",
-      "sources": "https://quettavoice.com/",
-      "body": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "East Midlands Business Link",
+      "body": "Nottingham College joins Government youth employment scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: https://quettavoice.com/",
-        "Update: Yesterday"
+        "Source: East Midlands Business Link",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-558914091217605408",
+      "id": "art-gov-6040866581234276716",
       "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "title": "Maharashtra government: Aadhaar card not mandatory for students to access educational facilities",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "Maharashtra government: Aadhaar card not mandatory for students to access educational facilities. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
+        "Source: The Times of India",
+        "Update: 41 minutes ago"
       ]
     },
     {
-      "id": "art-gov-1132372123540159397",
+      "id": "art-gov-7207584791523429470",
       "category": "Governance & Schemes Desk",
-      "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
+      "title": "Nottingham College lands role in Government’s flagship youth jobs scheme",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TheBusinessDesk.com",
+      "body": "Nottingham College lands role in Government’s flagship youth jobs scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 6 hours ago"
+        "Source: TheBusinessDesk.com",
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-6862110593985275777",
+      "id": "art-gov-4317504220017443599",
       "category": "Governance & Schemes Desk",
-      "title": "Tirunelveli District Support Person Recruitment 2026 – Apply Offline",
+      "title": "Birmingham consultancy receives approval from DWP to deliver jobs guarantee scheme",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Tirunelveli District Support Person Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Greater Birmingham Chambers of Commerce",
+      "body": "Birmingham consultancy receives approval from DWP to deliver jobs guarantee scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
+        "Source: Greater Birmingham Chambers of Commerce",
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-4750883261991602759",
+      "id": "art-gov-5255620482502569104",
       "category": "Governance & Schemes Desk",
-      "title": "SBI DGM Recruitment 2026 – Apply Online",
+      "title": "J&K: The Road from Security to Sustainable Development",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SBI DGM Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Daily Excelsior",
+      "body": "J&K: The Road from Security to Sustainable Development. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
+        "Source: Daily Excelsior",
+        "Update: 10 hours ago"
       ]
     }
   ]
