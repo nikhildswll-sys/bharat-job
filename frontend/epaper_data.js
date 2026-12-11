@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Govt. of India Press Recruitment 2026 – Apply Online for 18 DTP Operator, Book Binder and More Posts",
+    "title": "Tamil Nadu Forest Department Software Engineer Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 11 December 2026",
-    "content": "Govt. of India Press Recruitment 2026 – Apply Online for 18 DTP Operator, Book Binder and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "Tamil Nadu Forest Department Software Engineer Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1811107621190838359",
+      "id": "art-top-8801836720934078520",
       "category": "Jobs & Recruitment Desk",
-      "title": "Tamil Nadu Forest Department Software Engineer Recruitment 2026 – Apply Online",
+      "title": "Govt. of India Press Recruitment 2026 – Apply Online for 18 DTP Operator, Book Binder and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Tamil Nadu Forest Department Software Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Govt. of India Press Recruitment 2026 – Apply Online for 18 DTP Operator, Book Binder and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8495329852051711429",
+      "id": "art-top-3574230917275726993",
       "category": "Jobs & Recruitment Desk",
       "title": "TN Forest Department GIS Expert Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,25 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TN Forest Department GIS Expert Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5531797758370551269",
-      "category": "Jobs & Recruitment Desk",
-      "title": "WBPDCL Recruitment 2026: 11 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "WBPDCL Recruitment 2026: 11 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-804540941851793615",
+      "id": "art-top-7212225096866429240",
       "category": "Jobs & Recruitment Desk",
       "title": "USAC Project Associate I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8270521251307808987",
+      "id": "art-top-1103642369606513346",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Shivaji University Recruitment 2026: 24 Posts, Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Shivaji University Recruitment 2026: 24 Posts, Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4771104284874833401",
       "category": "Jobs & Recruitment Desk",
       "title": "GGSMCH Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GGSMCH Recruitment 2026: 5 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3286651143297754549",
+      "id": "art-top-1968927449416274216",
       "category": "Jobs & Recruitment Desk",
       "title": "ARI Project Associate - I Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-416543357695843946",
+      "id": "art-top-5277955462858527188",
       "category": "Jobs & Recruitment Desk",
       "title": "NRLM Karnataka Office Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7177416418645796551",
+      "id": "art-edt-5462790425172497202",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6541079992398588518",
+      "id": "art-edt-6430044726976948811",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 20 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-8472702948632918998",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -357,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-3827649696385713251",
+      "id": "art-edt-5525859625992651003",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC EPFO APFC Admit Card 2026 RELEASED @upsc.gov.in! Check steps to download hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4691070703141891550",
+      "id": "art-edt-625970571012626611",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC EPFO APFC Admit Card 2026 out: Download hall ticket for December 20 examination",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6872258766222851056",
+      "id": "art-edt-6123364337389682132",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026 admit cards out; check subject-wise exam dates",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4424202345860358720",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICSI CS December 2026 admit card released for Executive and Professional exams; check download link, steps...",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "ICSI CS December 2026 admit card released for Executive and Professional exams; check download link, steps.... Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3887366959349804594",
+      "id": "art-eco-4205356732617569443",
       "category": "Economy & Industry Hiring",
       "title": "IT sector, GCCs too small to meet India's growing employment needs: CEA",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7482932683355205211",
+      "id": "art-eco-6080944650034539833",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -433,19 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1127714182823244213",
+      "id": "art-eco-4644231173465814951",
       "category": "Economy & Industry Hiring",
-      "title": "India’s frontline jobs shift beyond the big four metros: Report",
+      "title": "India news: US raises H-1B visa wage requirements, Indian professionals likely to be affected",
       "tag": "REPORTED",
-      "sources": "BusinessLine",
-      "body": "India’s frontline jobs shift beyond the big four metros: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "DW.com",
+      "body": "India news: US raises H-1B visa wage requirements, Indian professionals likely to be affected. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BusinessLine",
-        "Timeline: 7 hours ago"
+        "Source: DW.com",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-2912060215068056525",
+      "id": "art-eco-4006846467952401485",
       "category": "Economy & Industry Hiring",
       "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
       "tag": "REPORTED",
@@ -457,55 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-858159441428239302",
+      "id": "art-eco-5045537401042122660",
       "category": "Economy & Industry Hiring",
-      "title": "AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report",
+      "title": "India’s frontline jobs shift beyond the big four metros: Report",
       "tag": "REPORTED",
-      "sources": "Firstpost",
-      "body": "AI could reshape India's cybersecurity jobs, threaten entry-level hiring: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "BusinessLine",
+      "body": "India’s frontline jobs shift beyond the big four metros: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Firstpost",
-        "Timeline: 5 hours ago"
+        "Source: BusinessLine",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-5329006181707711436",
+      "id": "art-eco-5051927110050660298",
       "category": "Economy & Industry Hiring",
-      "title": "Move over metros: Punjab, Rajasthan, Haryana and Bihar lead India's frontline jobs boom",
+      "title": "Hyderabad techie in US takes up Domino's pizza delivery job for $12 an hour after losing $1 lakh IT salar",
       "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "Move over metros: Punjab, Rajasthan, Haryana and Bihar lead India's frontline jobs boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Hyderabad techie in US takes up Domino's pizza delivery job for $12 an hour after losing $1 lakh IT salar. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Today",
-        "Timeline: 6 hours ago"
+        "Source: The Times of India",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-810992428888993217",
-      "category": "Governance & Schemes Desk",
-      "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5295362567196418959",
-      "category": "Governance & Schemes Desk",
-      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1552801740818549265",
+      "id": "art-gov-8968233986027795829",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -517,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3735784259149083431",
-      "category": "Governance & Schemes Desk",
-      "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7096080260809118937",
+      "id": "art-gov-5115178332961727311",
       "category": "Governance & Schemes Desk",
       "title": "Balochistan High Court Directs Province-Wide Quota Allocation for 5,204 Federal Jobs",
       "tag": "CONFIRMED",
@@ -541,15 +505,51 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6683287452506282724",
+      "id": "art-gov-4501079653634791123",
       "category": "Governance & Schemes Desk",
-      "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
+      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
-      "sources": "The Economic Times",
-      "body": "Fed rate hike exposes Trump's dimming influence over US central bank. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Economic Times",
-        "Update: 12 hours ago"
+        "Source: Career Power",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7795470584043705126",
+      "category": "Governance & Schemes Desk",
+      "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8186898312002566215",
+      "category": "Governance & Schemes Desk",
+      "title": "MCD Chief Vigilance Officer Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MCD Chief Vigilance Officer Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-816262252919960073",
+      "category": "Governance & Schemes Desk",
+      "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 11 hours ago"
       ]
     }
   ]

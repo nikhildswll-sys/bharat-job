@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "pspcl-lineman-apprentice-2026"
   ],
   "admit_cards": [
+    "upsssc-14-exam-2026",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "upsssc-veterinary-18-exam-2026",
     "upsssc-livestock-17-exam-2026",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "allahabad-high-court-ro-aro-ca-2026",
     "uppsc-atp-november25",
     "uptet-2027-feb-exam",
-    "up-board-exam-2027",
-    "rpsc-physical-edu-teacher-08-2022"
+    "up-board-exam-2027"
   ],
   "results": [
     "ibps-rrb-15th-2026",
