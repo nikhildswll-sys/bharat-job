@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 8
+        "count": 7
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -926,23 +926,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, Diploma, Graduate",
         "notification_url": "https://aft.gov.in/public/upload_document/1795670671.pdf",
         "apply_url": "https://aft.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-cra-college-25-11-2625-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "25/11/2625/11/2026",
-        "title": "CRA College",
-        "post_name": "CRA College Vacancy 2026 - 38 Teaching Posts and Librarian PostsCRA College Vacancy 2026",
-        "vacancies": "Teaching Posts and Librarian – 38 Posts",
-        "qualification": "38 Posts",
-        "last_date": "Any Masters Degree, M.Phil/Ph.D",
-        "notification_url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Nov/4_11-25-2026_13-19-23_advertisement%20of%20cra%20college.pdf",
-        "apply_url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Nov/4_11-25-2026_13-19-23_advertisement%20of%20cra%20college.pdf",
         "status": "Application Open"
     },
     {
