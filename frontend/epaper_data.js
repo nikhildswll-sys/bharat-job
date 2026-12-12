@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3248024683244792245",
+      "id": "art-top-4466748398311535322",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS New Delhi Project Research Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,33 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-670395602105695267",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIHE Recruitment 2026: 8 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIHE Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6369625297607249753",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIPER Hyderabad Recruitment 2026: 7 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIPER Hyderabad Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 9 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1098347235589366551",
+      "id": "art-top-2546298499452131637",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Application Support Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,25 +267,64 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TMC Application Support Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 minutes ago",
+        "Reported: 27 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2546054079870627436",
+      "id": "art-top-2680743175398061716",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIM Mumbai Facility Administrator Recruitment 2026 – Apply Online",
+      "title": "NIPER Hyderabad Recruitment 2026: 7 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIM Mumbai Facility Administrator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NIPER Hyderabad Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 19 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4180437234224554470",
+      "id": "art-top-1182569625225036428",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CUK Junior Engineer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CUK Junior Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 23 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2363696285773103075",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Sainik School Tilaiya TGT Hindi Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Sainik School Tilaiya TGT Hindi Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5890116856393181416",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ITI Budgam Guest Faculty Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ITI Budgam Guest Faculty Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8109504144513435213",
       "category": "Jobs & Recruitment Desk",
       "title": "SVBP Hospital Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SVBP Hospital Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9117082175410544363",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DGMS Young Professional (Legal) Recruitment 2026 – Apply Offline for 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DGMS Young Professional (Legal) Recruitment 2026 – Apply Offline for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5519084791837757873",
+      "id": "art-edt-557081461192467648",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8374656747234381444",
+      "id": "art-edt-8148420362195403939",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 admit card out at mpbse.mponline.gov.in; download hall ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6566153641757389758",
+      "id": "art-edt-5755314995542219721",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4716419885830994165",
+      "id": "art-edt-4592319864449536398",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026: NTA releases admit card; check exam dates, timings",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7758091469779162458",
+      "id": "art-edt-8791187056657721682",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 19 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-5058227078934687655",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2643483736607630615",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 9 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-5500286995721328820",
+      "id": "art-eco-552854655697328203",
       "category": "Economy & Industry Hiring",
       "title": "India's job market in 2026: The sectors hiring, the jobs shrinking and the skills in demand",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6136344978891248332",
+      "id": "art-eco-361127637196198765",
       "category": "Economy & Industry Hiring",
       "title": "AI Reshapes India's Tech Jobs in 2026 | Jeevan Utsah News",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1293040272951156345",
+      "id": "art-eco-2113252632375600615",
       "category": "Economy & Industry Hiring",
       "title": "IT sector not big enough to meet rising job needs: CEA Nageswaran",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1114296113014367263",
+      "id": "art-eco-2623380893774894058",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -457,43 +457,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4977170431186582298",
+      "id": "art-eco-499745859065724601",
       "category": "Economy & Industry Hiring",
-      "title": "Frontline hiring gathers pace in smaller cities",
+      "title": "Opinion: How Mexico can turn its India ties into better jobs",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Frontline hiring gathers pace in smaller cities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Mexico News Daily",
+      "body": "Opinion: How Mexico can turn its India ties into better jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 18 hours ago"
+        "Source: Mexico News Daily",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-2541948101588644249",
+      "id": "art-eco-2859030571518018624",
       "category": "Economy & Industry Hiring",
-      "title": "India’s next phase of growth must be inclusive and employment-led: Vineet Jain",
+      "title": "SC approves updation of pensions of retired government bank officials | India News",
       "tag": "REPORTED",
-      "sources": "MediaBrief",
-      "body": "India’s next phase of growth must be inclusive and employment-led: Vineet Jain. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Hindustan Times",
+      "body": "SC approves updation of pensions of retired government bank officials | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: MediaBrief",
-        "Timeline: 6 hours ago"
+        "Source: Hindustan Times",
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-5193883743025487332",
+      "id": "art-gov-5893343230097519336",
       "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "title": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec",
       "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: Yesterday"
+        "Source: Career Power",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-3729929133644010766",
+      "id": "art-gov-5883008911275471393",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -505,50 +505,50 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6765794729906665429",
+      "id": "art-gov-3195427063563256291",
       "category": "Governance & Schemes Desk",
-      "title": "Spices Board Clerical Assistant Recruitment 2026 – Apply Online",
+      "title": "Telangana Police Constable Hall Ticket 2026: Prelims Dec 20",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Spices Board Clerical Assistant Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "Telangana Police Constable Hall Ticket 2026: Prelims Dec 20. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: AglaSem News",
+        "Update: 10 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-1092523362171755533",
+      "category": "Governance & Schemes Desk",
+      "title": "IBPS RRB PO Prelims Result 2026 Out: Check Status Till December 18, Mains Next",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "IBPS RRB PO Prelims Result 2026 Out: Check Status Till December 18, Mains Next. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4426099432228730767",
+      "category": "Governance & Schemes Desk",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7955816610001974461",
+      "id": "art-gov-1293546093572126490",
       "category": "Governance & Schemes Desk",
-      "title": "MCD Chief Vigilance Officer Recruitment 2026 – Apply Offline",
+      "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MCD Chief Vigilance Officer Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Economic Times",
+      "body": "Fed rate hike exposes Trump's dimming influence over US central bank. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-445905777534005725",
-      "category": "Governance & Schemes Desk",
-      "title": "ESIC Dental College Kalaburagi Faculty Recruitment 2026",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ESIC Dental College Kalaburagi Faculty Recruitment 2026. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4908998245280360530",
-      "category": "Governance & Schemes Desk",
-      "title": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: The Economic Times",
         "Update: Yesterday"
       ]
     }
