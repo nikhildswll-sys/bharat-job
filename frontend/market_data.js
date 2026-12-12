@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "12 Dec 2026 | 09:11 AM IST",
+    "timestamp": "12 Dec 2026 | 09:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,9 +13,9 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "84,623.56",
-            "change": "+111.06",
-            "percent": "+0.13%",
+            "price": "84,605.19",
+            "change": "+92.69",
+            "percent": "+0.11%",
             "is_up": true
         },
         {
@@ -136,23 +136,23 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹127,510",
             "raw_price": 127510.0,
-            "percent": "+0.20%",
-            "is_up": true
+            "percent": "-0.06%",
+            "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
             "price": "₹116,800",
             "raw_price": 116800.0,
-            "percent": "+0.20%",
-            "is_up": true
+            "percent": "-0.06%",
+            "is_up": false
         },
         {
             "name": "Silver (99.9% Fine)",
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-0.99%",
+            "percent": "-1.45%",
             "is_up": false
         },
         {
@@ -200,9 +200,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹441.40",
-            "change": "+2.05",
-            "percent": "+0.47%",
+            "price": "₹440.40",
+            "change": "+1.05",
+            "percent": "+0.24%",
             "is_up": true
         }
     ],
