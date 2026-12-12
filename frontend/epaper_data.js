@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1255371499151588889",
+      "id": "art-top-5283289593705210839",
       "category": "Jobs & Recruitment Desk",
       "title": "Maa Manikeshwari University Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2228421604677284948",
+      "id": "art-top-1124772754611466465",
       "category": "Jobs & Recruitment Desk",
       "title": "IIITDM Jabalpur Project Assistant (ME) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,46 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3301643369531902538",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIPER Hyderabad Recruitment 2026: 7 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIPER Hyderabad Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1337373212776875777",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JPCH Recruitment 2026: Walk-in for 7 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JPCH Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3482252777610270483",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TMC Application Support Engineer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TMC Application Support Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-741744188006467811",
+      "id": "art-top-3559835264896644951",
       "category": "Jobs & Recruitment Desk",
       "title": "AYJNISHD Recruitment 2026 - Apply Offline for 63 DEO, Assistant, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +285,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4161386125825061208",
+      "id": "art-top-7922737315193334058",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIPER Hyderabad Recruitment 2026: 7 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIPER Hyderabad Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6910539950234500852",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JPCH Recruitment 2026: Walk-in for 7 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JPCH Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8999635934672518276",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TMC Application Support Engineer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TMC Application Support Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8796394777214382212",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC HBCH Varanasi Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,19 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2645778035867532672",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6986946630351120867",
+      "id": "art-edt-2229653883968584604",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Admit Card January 2027 for Foundation & Intermediate Exams Releasing Soon at eservices.icai.org; Know More",
       "tag": "REPORTED",
@@ -357,11 +345,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CA Admit Card January 2027 for Foundation & Intermediate Exams Releasing Soon at eservices.icai.org; Know More. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 48 minutes ago"
+        "Published: 58 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3958639915714473797",
+      "id": "art-edt-6828020821424791140",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8041983629677073562",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 admit card out at mpbse.mponline.gov.in: Direct link and steps to download hall ticket here",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7059525508395955693",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8801504540955330685",
+      "id": "art-edt-451521651572052308",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026: NTA releases admit card; check exam dates, timings",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2384365144278295975",
+      "id": "art-edt-2337015509722230953",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7212752382022987928",
+      "id": "art-edt-1736034729662169054",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3005048859878934998",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 36 minutes ago"
+        "Timeline: 46 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1595654622890621972",
+      "id": "art-eco-1441164745562375445",
       "category": "Economy & Industry Hiring",
       "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6750460331557122476",
+      "id": "art-eco-1928840167216389364",
       "category": "Economy & Industry Hiring",
       "title": "Smaller Cities Drive 75% New Frontline Jobs in India",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4968486463454824159",
+      "id": "art-eco-8306170456630360780",
       "category": "Economy & Industry Hiring",
       "title": "AI Reshapes India's Tech Jobs in 2026 | Jeevan Utsah News",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-789866957025152840",
+      "id": "art-eco-4613653484559970959",
       "category": "Economy & Industry Hiring",
       "title": "IT sector not big enough to meet rising job needs: CEA Nageswaran",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4181620117390681454",
+      "id": "art-eco-8240037548301897317",
       "category": "Economy & Industry Hiring",
-      "title": "India’s next phase of growth must be inclusive and employment-led: Vineet Jain",
+      "title": "Industry leaders call for employment-led overhaul of India’s ITI ecosystem under PM-SETU",
       "tag": "REPORTED",
-      "sources": "MediaBrief",
-      "body": "India’s next phase of growth must be inclusive and employment-led: Vineet Jain. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "ET Government",
+      "body": "Industry leaders call for employment-led overhaul of India’s ITI ecosystem under PM-SETU. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: MediaBrief",
-        "Timeline: 10 hours ago"
+        "Source: ET Government",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-795826101217096153",
+      "id": "art-gov-6704137703556767540",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8011577820943262351",
+      "id": "art-gov-2063470241316110956",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7736852393872755005",
+      "id": "art-gov-701539621394417146",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-300413151920233605",
+      "id": "art-gov-7255649767178147468",
       "category": "Governance & Schemes Desk",
       "title": "Spices Board Clerical Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4164018794471944921",
+      "id": "art-gov-8784876937973268054",
       "category": "Governance & Schemes Desk",
       "title": "PSSSB Jail Warder Result 2026 (OUT): Download Final Merit List PDF at sssb.punjab.gov.in",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6374100288631081130",
+      "id": "art-gov-6637022326239477483",
       "category": "Governance & Schemes Desk",
       "title": "MCD Chief Vigilance Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
