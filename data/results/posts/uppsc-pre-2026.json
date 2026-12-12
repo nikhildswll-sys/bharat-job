@@ -17,7 +17,8 @@
     "Correction Last Date": "10 August 2026",
     "Pre Exam Date": "06 December 2026",
     "Exam City Details": "27 November 2026",
-    "Admit Card": "01 December 2026 Available Now",
+    "Admit Card": "01 December 2026",
+    "Answer Key": "12 December 2026 Available Now",
     "Result Date": "Will be Updated Here Soon"
   },
   "application_fee": {
@@ -54,6 +55,13 @@
       }
     ],
     "download_notification": [
+      {
+        "label": "Check Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
       {
         "label": "Check Date Extend Notice",
         "text": "Download PDF",
@@ -106,6 +114,13 @@
     ],
     "other_links": [
       {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://uppsc.up.nic.in/CandidatePages/Status/ViewAnswerKey.aspx?ID=5",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
         "label": "Check Syllabus & Exam Pattern",
         "text": "Download PDF",
         "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/UPPSC-PCS-Pre-Syllabus-Exam-Pattern-Hindi-PDF-2026.pdf",
@@ -134,6 +149,20 @@
       "text": "Click Here",
       "url": "https://uppsc.up.nic.in/Default.aspx",
       "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download Answer Key",
+      "text": "Click Here",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Status/ViewAnswerKey.aspx?ID=5",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Check Answer Key Notice",
+      "text": "Download PDF",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
+      "is_pdf": true,
       "is_official_portal": true
     },
     {
