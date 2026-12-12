@@ -2,11 +2,7 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "up-police-constable",
-    "railway-rrc-nr-apprentice-2026",
-    "dsssb-mts-je-2026",
     "bseb-deled-2027",
-    "exim-bank-mt-manager-2026",
-    "sidbi-bank-grade-a-b-2026",
     "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
     "up-polytechnic-jeecup",
@@ -24,7 +20,11 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-cds-i-2027",
     "iocl-panipath-refinary-apprentice-2026",
     "ccl-apprentice-2026",
-    "pspcl-lineman-apprentice-2026"
+    "pspcl-lineman-apprentice-2026",
+    "bpsc-aedo-nov26",
+    "bpsc-ageqd-2026",
+    "assam-rifles-technical-tradesman-2026",
+    "sbi-sco-rajbhasha-adhikari-2026"
   ],
   "admit_cards": [
     "upsssc-14-exam-2026",
