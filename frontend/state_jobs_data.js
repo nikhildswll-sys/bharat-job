@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-aiims-nagpur-12-12-2612-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "12/12/2612/12/2026",
+        "title": "AIIMS Nagpur",
+        "post_name": "AIIMS Nagpur Vacancy 2026 - 72 Professor, Associate Professor and More PostsAIIMS Nagpur Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 72 Posts",
+        "qualification": "72 Posts",
+        "last_date": "MBBS, MS/MD, DM, M.Ch, M.Phil/Ph.D",
+        "notification_url": "https://aiimsnagpur.edu.in/upload/recruitment/Faculty_Advt_2026_02.pdf",
+        "apply_url": "https://aiimsnagpur.edu.in/recruitment",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-arde-09-12-2609-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/1601578120.pdf",
         "apply_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/1601578120.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mbpa-19-11-2619-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "19/11/2619/11/2026",
-        "title": "MbPA",
-        "post_name": "MbPA Vacancy 2026 - 48 Graduate Apprentice PostsMbPA Graduate Apprentice Vacancy 2026",
-        "vacancies": "Graduate Apprentice – 48 Posts",
-        "qualification": "48 Posts",
-        "last_date": "B.A, BCA, B.Com, B.Sc",
-        "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013754.pdf",
-        "apply_url": "https://nats.education.gov.in",
         "status": "Application Open"
     },
     {
