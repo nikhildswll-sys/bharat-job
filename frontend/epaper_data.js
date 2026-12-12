@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5986204237910970724",
+      "id": "art-top-2160653932188921009",
       "category": "Jobs & Recruitment Desk",
       "title": "GU Research Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GU Research Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2507712915934682867",
+      "id": "art-top-8806158804123629682",
       "category": "Jobs & Recruitment Desk",
       "title": "Chennai Central Prison-I Sanitation Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Chennai Central Prison-I Sanitation Worker Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 54 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4808042101755673852",
+      "id": "art-top-8017658858726407034",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Bhilai Project Assistant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3624223096137487465",
+      "id": "art-top-5119054812837093671",
+      "category": "Jobs & Recruitment Desk",
+      "title": "APPSC Group 2 Recruitment 2026 – Apply Online for 720 Executive and Non-Executive Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "APPSC Group 2 Recruitment 2026 – Apply Online for 720 Executive and Non-Executive Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 42 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-675440142070287276",
       "category": "Jobs & Recruitment Desk",
       "title": "ABVIMS & Dr RML Hospital Recruitment 2026 – Apply Online for 6 DEO, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9222640567701868360",
+      "id": "art-top-6586408981500127287",
       "category": "Jobs & Recruitment Desk",
       "title": "DRDO DIS Consultant (Admin) Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -306,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DRDO DIS Consultant (Admin) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8440013629127742732",
+      "id": "art-top-5923357135922859205",
       "category": "Jobs & Recruitment Desk",
       "title": "SXCJ Student administrative work under Earn While You Learn Scheme Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7393238951869414511",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DGMS Young Professional (IT) Recruitment 2026: Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DGMS Young Professional (IT) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5148272200922237547",
+      "id": "art-edt-3556931778999050881",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7132414808514650775",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-2696888030657978301",
+      "id": "art-edt-2276773482288701767",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
       "tag": "REPORTED",
@@ -369,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV Profit",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-146384997608492101",
+      "id": "art-edt-2765120237480380302",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026 admit card released at csirnet.nta.nic.in: Direct link to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9098771078422968553",
+      "id": "art-edt-7399304551428905482",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-638106348714731631",
+      "id": "art-edt-7022467817734561503",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6821131258081465824",
+      "id": "art-edt-440140994116221539",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CSIR UGC NET December 2026 Admit Cards OUT; Check subject-wise exam dates here",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "CSIR UGC NET December 2026 Admit Cards OUT; Check subject-wise exam dates here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7609425250130004513",
       "category": "Economy & Industry Hiring",
       "title": "IT sector not big enough to meet rising job needs: CEA Nageswaran",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3674786067133884224",
+      "id": "art-eco-1461592070709745059",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3811683438518774336",
+      "id": "art-eco-7605785582906428941",
       "category": "Economy & Industry Hiring",
       "title": "SC approves updation of pensions of retired government bank officials | India News",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4255704458695092120",
+      "id": "art-eco-89749286560428936",
       "category": "Economy & Industry Hiring",
       "title": "Opinion: How Mexico can turn its India ties into better jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1025690637671714130",
+      "id": "art-eco-8796055602816165520",
       "category": "Economy & Industry Hiring",
       "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5073417733644932208",
+      "id": "art-eco-3688362785648320875",
       "category": "Economy & Industry Hiring",
       "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1037044207279508228",
-      "category": "Governance & Schemes Desk",
-      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
-      "tag": "CONFIRMED",
-      "sources": "ABC News - Breaking News, Latest News and Videos",
-      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ABC News - Breaking News, Latest News and Videos",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6849089815156967035",
+      "id": "art-gov-1755129293579908507",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -505,50 +493,62 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8666406845447338149",
+      "id": "art-gov-8788558448615897309",
       "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
+        "Source: Sakshi Education",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3275037763863784634",
+      "id": "art-gov-6370946579542376416",
       "category": "Governance & Schemes Desk",
-      "title": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts",
+      "title": "IBPS RRB PO Prelims Result 2026 Out, Check by Dec 18",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "IBPS RRB PO Prelims Result 2026 Out, Check by Dec 18. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: AglaSem News",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6994411101861558189",
+      "category": "Governance & Schemes Desk",
+      "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
+      "tag": "CONFIRMED",
+      "sources": "ABC News - Breaking News, Latest News and Videos",
+      "body": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ABC News - Breaking News, Latest News and Videos",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7636125616154935419",
+      "id": "art-gov-5716689229076346429",
       "category": "Governance & Schemes Desk",
-      "title": "KPESRB Assistant Manager Recruitment 2026 – Apply Online",
+      "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KPESRB Assistant Manager Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-9001762015604647440",
+      "id": "art-gov-1071067618349178418",
       "category": "Governance & Schemes Desk",
-      "title": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts",
+      "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Economic Times",
+      "body": "Fed rate hike exposes Trump's dimming influence over US central bank. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: The Economic Times",
         "Update: Yesterday"
       ]
     }

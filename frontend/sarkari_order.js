@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-ageqd-2026"
   ],
   "admit_cards": [
+    "rpsc-1st-grade-teacher-2025",
     "upsssc-14-exam-2026",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "upsssc-veterinary-18-exam-2026",
