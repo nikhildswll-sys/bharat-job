@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "exim-bank-mt-manager-2026",
     "up-police-constable",
     "ukpsc-lower-pcs-2026",
     "assam-rifles-technical-tradesman-2026",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "iocl-panipath-refinary-apprentice-2026",
     "ccl-apprentice-2026",
     "pspcl-lineman-apprentice-2026",
-    "bpsc-aedo-nov26",
-    "bpsc-ageqd-2026"
+    "bpsc-aedo-nov26"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-level-06-2026",
