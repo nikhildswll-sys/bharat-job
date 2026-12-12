@@ -1094,8 +1094,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Graduate Apprentice, Diploma Apprentice – 38 Posts",
         "qualification": "38 Posts",
         "last_date": "B.Tech/B.E, Diploma",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
+        "apply_url": "https://nats.education.gov.in",
         "status": "Application Open"
     },
     {
@@ -1111,8 +1111,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Deputy Manager, Assistant Vice President and More – 138 Posts",
         "qualification": "138 Posts",
         "last_date": "B.Tech/B.E, M.Com, M.Sc, M.E/M.Tech, MCA, PGDCA",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
+        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
         "status": "Application Open"
     },
     {
@@ -1128,8 +1128,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Manager AI Engineer, Company Secretariat Officer – 105 Posts",
         "qualification": "105 Posts",
         "last_date": "B.Tech/B.E, CS, Diploma, ICSI, ICWA, LLB, MCA, M.E/M.Tech, PG Diploma",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
+        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
         "status": "Application Open"
     },
     {
@@ -1145,8 +1145,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "ITI, Graduate and More – 38 Posts",
         "qualification": "38 Posts",
         "last_date": "B.Tech/B.E, Diploma, ITI, B.Sc, B.Com, B.A, B.B.A",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://bel-india.in/wp-content/uploads/2026/12/ADV_FINAL_07122026.pdf",
+        "apply_url": "https://nats.education.gov.in",
         "status": "Application Open"
     },
     {
@@ -1162,8 +1162,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Technician Trainee, Equipment Attendant & More – 56 Posts",
         "qualification": "56 Posts",
         "last_date": "B.Sc, Diploma, ITI, 12TH, 10TH",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://www.rcfltd.com/files/Corrigendum%20-%20Advt%20No_%2015072026(1).pdf",
+        "apply_url": "https://www.rcfltd.com/files/Corrigendum%20-%20Advt%20No_%2015072026(1).pdf",
         "status": "Application Open"
     },
     {
@@ -1179,8 +1179,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Grade A Officer – 40 Posts",
         "qualification": "40 Posts",
         "last_date": "Any Graduate",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
+        "apply_url": "https://www.rbi.org.in/",
         "status": "Application Open"
     },
     {
@@ -1196,8 +1196,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Apprentice Trainee – 113 Posts",
         "qualification": "113 Posts",
         "last_date": "Diploma, B.Tech/B.E, B.Sc, B.Com, B.A, B.B.A",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20for%20engagement%20of%20Apprentice%20Trainee_2.pdf",
+        "apply_url": "https://nats.education.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1213,8 +1213,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Peon, Driver and More – 103 Posts",
         "qualification": "103 Posts",
         "last_date": "10TH, ITI, B.Sc, B.Lib, M.Lib",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://cdn.s3waas.gov.in/s3f0e52b27a7a5d6a1a87373dffa53dbe5/uploads/2026/11/17956715891686.pdf",
+        "apply_url": "https://akola.gov.in",
         "status": "Application Open"
     },
     {
@@ -1230,8 +1230,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Junior Engineer, Clerk Typist and Other – 156 Posts",
         "qualification": "156 Posts",
         "last_date": "10TH, 12TH, Post Graduate, B.Lib, B.Sc, Diploma, ITI",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
+        "apply_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
         "status": "Application Open"
     },
     {
@@ -1247,8 +1247,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Peon, Watchman and More – 101 Posts",
         "qualification": "101 Posts",
         "last_date": "10TH",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/1601578120.pdf",
+        "apply_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/1601578120.pdf",
         "status": "Application Open"
     },
     {
@@ -1281,8 +1281,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Senior Resident – 49 Posts",
         "qualification": "49 Posts",
         "last_date": "M.Phil/Ph.D, MS/MD",
-        "notification_url": "https://sssb.punjab.gov.in",
-        "apply_url": "https://sssb.punjab.gov.in",
+        "notification_url": "https://www.gmc.edu.in/_files/ugd/9090ab_a5e5ab82dc884b13b5482d9399ae026a.pdf",
+        "apply_url": "http://gmc.edu.in",
         "status": "Application Open"
     },
     {
@@ -1298,8 +1298,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Lineman – 2500 Posts",
         "qualification": "2500 Posts",
         "last_date": "ITI",
-        "notification_url": "https://sssb.punjab.gov.in",
-        "apply_url": "https://sssb.punjab.gov.in",
+        "notification_url": "https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27-FINAL(1)-30_11_2026_04_33_05.pdf",
+        "apply_url": "https://www.apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
