@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-ageqd-2026"
   ],
   "admit_cards": [
+    "rrb-ntpc-graduate-level-06-2026",
     "rpsc-1st-grade-teacher-2025",
     "allahabad-high-court-ro-aro-ca-2026",
     "mpesb-mspstet-2026",
@@ -34,14 +35,12 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-chsl-sep-2026",
     "upsc-epfo-2026",
     "nta-csir-ugc-net-december-2026",
-    "rrb-ntpc-graduate-level-06-2026",
     "upsssc-14-exam-2026",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "upsssc-veterinary-18-exam-2026",
     "upsssc-livestock-17-exam-2026",
     "upsssc-computer-operator-2026",
     "upsssc-junior-assistant-2026",
-    "rrb-concerns-form",
     "uppsc-scientific-officer-2023-admit-card",
     "nta-ugc-net-december2026",
     "bihar-bssc-stenographer-recruitment-2025-chk",

@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-rml-hospital-12-12-2612-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "12/12/2612/12/2026",
+        "title": "RML Hospital",
+        "post_name": "RML Hospital Vacancy 2026 - 58 Assistant Professor PostsRML Hospital Assistant Professor Vacancy 2026",
+        "vacancies": "Assistant Professor – 58 Posts",
+        "qualification": "58 Posts",
+        "last_date": "MBBS",
+        "notification_url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/document%20(21)_removed71d8ac89-f740-4319-aadd-a1ecaee89cd9.pdf",
+        "apply_url": "https://rmlh.mohfw.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-nielit-delhi-12-12-2612-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E",
         "notification_url": "https://indiancoastguard.gov.in/",
         "apply_url": "https://indiancoastguard.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-hrh-05-12-2605-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "05/12/2605/12/2026",
-        "title": "HRH",
-        "post_name": "HRH Vacancy 2026 - 67 Senior Resident PostsHRH Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 67 Posts",
-        "qualification": "67 Posts",
-        "last_date": "MBBS, BDS, DNB, Diploma",
-        "notification_url": "https://mcdonline.nic.in/portal/downloadFile/cci03122026_0001_2612051034561256.pdf",
-        "apply_url": "https://www.mcdonline.nic.in",
         "status": "Application Open"
     },
     {
