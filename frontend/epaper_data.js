@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2478769360604146356",
+      "id": "art-top-5264408690530654270",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS New Delhi Project Research Scientist Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS New Delhi Project Research Scientist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2999130881467962384",
       "category": "Jobs & Recruitment Desk",
       "title": "NIHE Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,20 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8375436339243005375",
+      "id": "art-top-1768238942406797554",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS New Delhi Recruitment 2026: 2 Vacancies, Apply Online",
+      "title": "TMC Application Support Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "AIIMS New Delhi Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "TMC Application Support Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 7 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3697424828448056485",
+      "id": "art-top-2496683492709156854",
       "category": "Jobs & Recruitment Desk",
       "title": "SVBP Hospital Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7425811618123551647",
+      "id": "art-top-2801529655485315874",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Mumbai Facility Administrator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7893304750880016680",
+      "id": "art-top-7221870856498913777",
       "category": "Jobs & Recruitment Desk",
       "title": "DGMS Young Professional (Legal) Recruitment 2026 – Apply Offline for 2 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4177104188994204041",
+      "id": "art-top-1557389949712220601",
       "category": "Jobs & Recruitment Desk",
       "title": "Vellore District Case Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4675480225085922879",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Sainik School Tilaiya TGT Hindi Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Sainik School Tilaiya TGT Hindi Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1836827631095968779",
+      "id": "art-edt-7277977184728872890",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3349042384341243469",
+      "id": "art-edt-8799632099426770088",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 admit card out at mpbse.mponline.gov.in; download hall ticket",
       "tag": "REPORTED",
@@ -361,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6218183092449653202",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3830436718537245230",
+      "id": "art-edt-6185448212322435578",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC PGT admit card 2026 released for 2,607 posts, check details here",
       "tag": "REPORTED",
@@ -385,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1186291082345471687",
+      "id": "art-edt-454486461350427240",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2401409974398126103",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8554313519507249460",
+      "id": "art-edt-8023141789938760489",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-3729937418539791635",
+      "id": "art-eco-6305906828970665503",
       "category": "Economy & Industry Hiring",
       "title": "AI Reshapes India's Tech Jobs in 2026 | Jeevan Utsah News",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5542308484909304196",
+      "id": "art-eco-8248126902394586505",
       "category": "Economy & Industry Hiring",
       "title": "IT sector not big enough to meet rising job needs: CEA Nageswaran",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4257510831441142114",
+      "id": "art-eco-5969937028270963636",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -445,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-586189569760472737",
+      "id": "art-eco-2785603048015109763",
       "category": "Economy & Industry Hiring",
-      "title": "SC approves updation of pensions of retired government bank officials | India News",
+      "title": "India’s next phase of growth must be inclusive and employment-led: Vineet Jain",
       "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "SC approves updation of pensions of retired government bank officials | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "MediaBrief",
+      "body": "India’s next phase of growth must be inclusive and employment-led: Vineet Jain. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Hindustan Times",
-        "Timeline: 7 hours ago"
+        "Source: MediaBrief",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-2134262184656402015",
+      "id": "art-eco-7094151972520045847",
       "category": "Economy & Industry Hiring",
       "title": "Opinion: How Mexico can turn its India ties into better jobs",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8384252476083135987",
+      "id": "art-eco-2173627823725634103",
       "category": "Economy & Industry Hiring",
-      "title": "India’s frontline jobs shift beyond the big four metros: Report",
+      "title": "SC approves updation of pensions of retired government bank officials | India News",
       "tag": "REPORTED",
-      "sources": "BusinessLine",
-      "body": "India’s frontline jobs shift beyond the big four metros: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Hindustan Times",
+      "body": "SC approves updation of pensions of retired government bank officials | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BusinessLine",
-        "Timeline: Yesterday"
+        "Source: Hindustan Times",
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-4467063623230409318",
+      "id": "art-gov-4287244056053613678",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5394485592853740380",
+      "id": "art-gov-8716258859509458048",
       "category": "Governance & Schemes Desk",
       "title": "IBPS RRB PO Prelims Result 2026 Out: Check Status Till December 18, Mains Next",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2638134884284973336",
+      "id": "art-gov-4279647769820819150",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2269901471098817972",
-      "category": "Governance & Schemes Desk",
-      "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-9058860684194355435",
+      "id": "art-gov-8549307796724546654",
       "category": "Governance & Schemes Desk",
       "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
       "tag": "CONFIRMED",
@@ -541,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6909722739117254375",
+      "id": "art-gov-6312681681619205167",
+      "category": "Governance & Schemes Desk",
+      "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3157309915557956497",
       "category": "Governance & Schemes Desk",
       "title": "HPBOSE Date Sheet 2027 Provisional: Suggest by Dec 15",
       "tag": "CONFIRMED",
