@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "IIM Lucknow Manager Recruitment 2026 – Apply Online",
+    "title": "RRB Station Master Syllabus 2026, Check Subject-Wise Topics, Exam Pattern and CBAT",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 12 December 2026",
-    "content": "IIM Lucknow Manager Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 12 December 2026",
+    "content": "RRB Station Master Syllabus 2026, Check Subject-Wise Topics, Exam Pattern and CBAT. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3990041688155538294",
+      "id": "art-top-8053650452358974301",
       "category": "Jobs & Recruitment Desk",
-      "title": "GU Research Associate Recruitment 2026 – Apply Online",
+      "title": "SSC CGL 2027 Exam Notification, Expected Dates and Vacancy, Selection Process, Eligibility",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GU Research Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SSC CGL 2027 Exam Notification, Expected Dates and Vacancy, Selection Process, Eligibility. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4013894074402170783",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Centre",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Centre. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5323611918215334229",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TIFR Hyderabad Recruitment 2026 Notification Out for Clerk & Other Posts, Apply Online Till 01 Jan",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "TIFR Hyderabad Recruitment 2026 Notification Out for Clerk & Other Posts, Apply Online Till 01 Jan. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8992537119261083155",
+      "id": "art-top-8982889892615560476",
       "category": "Jobs & Recruitment Desk",
-      "title": "ISI Apprentice Recruitment 2026: 52 Vacancies, Apply Online",
+      "title": "IBPS RRB Clerk Prelims Exam Analysis 2026 Shift 1 for 12 December: Difficulty Level, Good Attempts, Questions Asked",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ISI Apprentice Recruitment 2026: 52 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "IBPS RRB Clerk Prelims Exam Analysis 2026 Shift 1 for 12 December: Difficulty Level, Good Attempts, Questions Asked. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 15 minutes ago",
+        "Source: Adda247",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4202963866685449577",
+      "id": "art-top-1770660718836564373",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIPER Guwahati Director Recruitment 2026 – Apply Offline",
+      "title": "Telangana Police Constable Hall Ticket 2026 Out at tgprb.in, Download TSLPRB Admit Card PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIPER Guwahati Director Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Telangana Police Constable Hall Ticket 2026 Out at tgprb.in, Download TSLPRB Admit Card PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2562397519064061061",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Bhilai Project Assistant Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Bhilai Project Assistant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3095814127625223729",
+      "id": "art-top-1730194101722049307",
       "category": "Jobs & Recruitment Desk",
-      "title": "ABVIMS & Dr RML Hospital Recruitment 2026 – Apply Online for 6 DEO, MTS and More Posts",
+      "title": "SIDBI Grade A Notification 2026 Out, Online Applications Close Today 11 December",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ABVIMS & Dr RML Hospital Recruitment 2026 – Apply Online for 6 DEO, MTS and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SIDBI Grade A Notification 2026 Out, Online Applications Close Today 11 December. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Adda247",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4173264356600597577",
+      "id": "art-top-2293314827676212426",
       "category": "Jobs & Recruitment Desk",
-      "title": "APPSC Group 2 Recruitment 2026 – Apply Online for 720 Executive and Non-Executive Posts",
+      "title": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APPSC Group 2 Recruitment 2026 – Apply Online for 720 Executive and Non-Executive Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "UPSC EPFO APFC Exam Date 2026 Out, Check Exam Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Source: Adda247",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3411244745529190435",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SXCJ Student administrative work under Earn While You Learn Scheme Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SXCJ Student administrative work under Earn While You Learn Scheme Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6297075709131480428",
+      "id": "art-edt-1834796945957087380",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
       "tag": "REPORTED",
@@ -349,19 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5564259384365606791",
+      "id": "art-edt-4347543005767237890",
       "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
+      "title": "MP TET 2026 admit card out at mpbse.mponline.gov.in; download hall ticket",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "MP TET 2026 admit card out at mpbse.mponline.gov.in; download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 3 hours ago"
+        "Source: Careers360",
+        "Published: 15 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8881855543998987161",
+      "id": "art-edt-6104323515968839011",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4254372372389429648",
+      "id": "art-edt-1517176749951416879",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026 admit card released at csirnet.nta.nic.in: Direct link to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3564973650181115359",
+      "id": "art-edt-892304042878268175",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4124608887370061390",
+      "id": "art-edt-4219827796099385228",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6383810783833876345",
-      "category": "Economy & Industry Hiring",
-      "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-7583638261979464686",
+      "id": "art-eco-1726612554940087379",
       "category": "Economy & Industry Hiring",
       "title": "IT sector not big enough to meet rising job needs: CEA Nageswaran",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1725114177101626864",
+      "id": "art-eco-5972813067999587027",
+      "category": "Economy & Industry Hiring",
+      "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2137662468932475722",
       "category": "Economy & Industry Hiring",
       "title": "SC approves updation of pensions of retired government bank officials | India News",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7669873929328349066",
+      "id": "art-eco-668542075640062728",
       "category": "Economy & Industry Hiring",
       "title": "Opinion: How Mexico can turn its India ties into better jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2606666506209464289",
+      "id": "art-eco-6593660044207114529",
       "category": "Economy & Industry Hiring",
       "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6854017912819112883",
+      "id": "art-eco-8596200760729979049",
       "category": "Economy & Industry Hiring",
       "title": "Growing without hiring: India's IT firms, revenue vs jobs",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5608271679027690085",
+      "id": "art-gov-7989116346101355679",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5392981621792241511",
+      "id": "art-gov-8853404337594456413",
+      "category": "Governance & Schemes Desk",
+      "title": "NIPER Guwahati Director Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIPER Guwahati Director Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-2895973298114574525",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -505,51 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3957533700835315924",
+      "id": "art-gov-6094958078328736692",
       "category": "Governance & Schemes Desk",
-      "title": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts",
+      "title": "ICGEB Programme Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "ICGEB Programme Assistant Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-1169040743694827389",
+      "id": "art-gov-4527808187408735075",
       "category": "Governance & Schemes Desk",
-      "title": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts",
+      "title": "IIIT Kota Recruitment 2026: 30 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "IIIT Kota Recruitment 2026: 30 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-4055125840842059417",
+      "id": "art-gov-8323435551988891214",
       "category": "Governance & Schemes Desk",
-      "title": "KPESRB Assistant Manager Recruitment 2026 – Apply Online",
+      "title": "WBPDCL Recruitment 2026: 11 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "KPESRB Assistant Manager Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "WBPDCL Recruitment 2026: 11 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2248195735758510501",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
+        "Update: 18 hours ago"
       ]
     }
   ]

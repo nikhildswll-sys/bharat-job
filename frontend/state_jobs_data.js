@@ -91,8 +91,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "System Analyst, Programmer and More – 45 Posts",
         "qualification": "45 Posts",
         "last_date": "-",
-        "notification_url": "https://www.nielit.gov.in/blog?blogName=Empanelment-of-IT-Resource-Persons-Sr-System-Analyst-Project-Team-Leader-System-Analyst-Sr-11034&center=DEL",
-        "apply_url": "https://www.nielit.gov.in",
+        "notification_url": "https://www.nielit.gov.in/form?formName=Recruitments&center=DEL",
+        "apply_url": "https://www.nielit.gov.in/",
         "status": "Application Open"
     },
     {
