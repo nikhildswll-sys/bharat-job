@@ -28,8 +28,9 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-level-06-2026",
-    "rpsc-1st-grade-teacher-2025",
     "allahabad-high-court-ro-aro-ca-2026",
+    "ibps-rrb-xi-2022",
+    "rpsc-1st-grade-teacher-2025",
     "mpesb-mspstet-2026",
     "ctet-september-2026",
     "ssc-chsl-sep-2026",
@@ -48,8 +49,7 @@ window.SARKARI_SLUG_ORDER = {
     "bhel-artisan-various-trade-post-2026",
     "sav-bihar-class-6-2026",
     "cisf-paramadical-june-2026",
-    "ssb-constable-tradesman-mar26",
-    "uptet-2027-feb-exam"
+    "ssb-constable-tradesman-mar26"
   ],
   "results": [
     "uppsc-pre-2026",
@@ -61,7 +61,6 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-jamadar-grade-ii-2026",
     "upsc-ies-iss-2026",
     "nicl-ao-2026",
-    "ibps-so-xvi-2026",
     "bihar-stet-2026",
     "skau-non-teaching-2026",
     "rpsc-ras-2026",
@@ -76,7 +75,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-engineering-services-final-result-2025",
     "cci-various-post-2026",
     "upsssc-health-worker-2026",
-    "upcisb-cooperative-bank-2026"
+    "upcisb-cooperative-bank-2026",
+    "up-special-tet-2026"
   ],
   "answer_keys": [
     "uppsc-pre",
