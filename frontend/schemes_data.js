@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-12-12 19:02:01 UTC
+ * Last Updated: 2026-12-12 19:11:47 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3331,9 +3331,9 @@ window.ROZGAR_SCHEMES_DATA = [
         "stipend": "Annual Financial Assistance & Tuition Fee Waiver",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
         "summary": "UP Scholarship Online Form 2026-27 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "apply_url": "https://sarkariresult.com.cm/up-scholarship-2026/",
+        "status_url": "https://sarkariresult.com.cm/up-scholarship-2026/",
+        "guidelines_pdf": "https://sarkariresult.com.cm/up-scholarship-2026/",
         "tags": [
             "student",
             "yojana",
