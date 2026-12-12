@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-nielit-delhi-12-12-2612-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "12/12/2612/12/2026",
+        "title": "NIELIT Delhi",
+        "post_name": "NIELIT Delhi Vacancy 2026 - 45 System Analyst, Programmer and More PostsNIELIT Delhi Vacancy 2026",
+        "vacancies": "System Analyst, Programmer and More – 45 Posts",
+        "qualification": "45 Posts",
+        "last_date": "-",
+        "notification_url": "https://www.nielit.gov.in/blog?blogName=Empanelment-of-IT-Resource-Persons-Sr-System-Analyst-Project-Team-Leader-System-Analyst-Sr-11034&center=DEL",
+        "apply_url": "https://www.nielit.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ucms-12-12-2612-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, BDS, DNB, Diploma",
         "notification_url": "https://mcdonline.nic.in/portal/downloadFile/cci03122026_0001_2612051034561256.pdf",
         "apply_url": "https://www.mcdonline.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dusib-04-12-2604-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "04/12/2604/12/2026",
-        "title": "DUSIB",
-        "post_name": "DUSIB Vacancy 2026 - 42 Chief Engineer, Superintending Engineer and More PostsDUSIB Vacancy 2026",
-        "vacancies": "Chief Engineer, Superintending Engineer and More – 42 Posts",
-        "qualification": "42 Posts",
-        "last_date": "Other",
-        "notification_url": "https://delhi.gov.in/sites/default/files/documents/document.pdf",
-        "apply_url": "https://delhi.gov.in/sites/default/files/documents/document.pdf",
         "status": "Application Open"
     },
     {
