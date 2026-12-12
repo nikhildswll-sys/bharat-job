@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-760031031441971296",
+      "id": "art-top-2069260895400992445",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4304227837765732338",
+      "id": "art-top-2836859666505062184",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2803417157796970236",
+      "id": "art-top-6465348041049379428",
       "category": "Jobs & Recruitment Desk",
       "title": "Maa Manikeshwari University Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8215766402207616579",
+      "id": "art-top-540681968653133232",
       "category": "Jobs & Recruitment Desk",
       "title": "Murshidabad University Recruitment 2026: Walk-in for 8 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7216817715399782636",
+      "id": "art-top-5024881668793112119",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Jodhpur Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Jodhpur Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2275944533036234545",
+      "id": "art-top-6841202830801895901",
       "category": "Jobs & Recruitment Desk",
       "title": "IIITDM Jabalpur Project Assistant (ME) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3487525171440544575",
+      "id": "art-top-6765088629123361758",
       "category": "Jobs & Recruitment Desk",
       "title": "AYJNISHD Recruitment 2026 - Apply Offline for 63 DEO, Assistant, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8233409693256321422",
+      "id": "art-edt-7263984725638256490",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Admit Card January 2027 for Foundation & Intermediate Exams Releasing Soon at eservices.icai.org; Know More",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4650434831409094333",
+      "id": "art-edt-794374795646606904",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8996122642228799929",
+      "id": "art-edt-342966012665313388",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 admit card out at mpbse.mponline.gov.in: Direct link and steps to download hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7130540124349667520",
+      "id": "art-edt-67444800979224256",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 18 minutes ago"
+        "Published: 28 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6892920303254251816",
+      "id": "art-edt-8713766112287795218",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6867290657316991029",
+      "id": "art-edt-1709739195470107065",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026: NTA releases admit card; check exam dates, timings",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2896510791617090363",
+      "id": "art-eco-8737517947983587088",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6408286485765635138",
+      "id": "art-eco-7277595015333543512",
       "category": "Economy & Industry Hiring",
       "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7105173785637950387",
+      "id": "art-eco-8318903708090268766",
       "category": "Economy & Industry Hiring",
       "title": "Smaller Cities Drive 75% New Frontline Jobs in India",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-304472542013001378",
+      "id": "art-eco-617916427650331888",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1259162820868423718",
+      "id": "art-eco-2324649095789799114",
       "category": "Economy & Industry Hiring",
       "title": "AI Reshapes India's Tech Jobs in 2026 | Jeevan Utsah News",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI Reshapes India's Tech Jobs in 2026 | Jeevan Utsah News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-6283263328134265878",
+      "id": "art-eco-1163241850561195322",
       "category": "Economy & Industry Hiring",
       "title": "Frontline recruitment accelerates in India’s smaller cities",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5139773806711150976",
+      "id": "art-gov-5968589672436128390",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4643857115691906140",
+      "id": "art-gov-9064807105200950843",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -505,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4981830682598341293",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8823218186092583297",
+      "id": "art-gov-4564940908026279712",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5446341123045450449",
+      "id": "art-gov-7667112137040020472",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com",
       "tag": "CONFIRMED",
@@ -537,11 +525,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 3 hours ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-7738677288165820370",
+      "id": "art-gov-8216859121924850751",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7237612475665665725",
       "category": "Governance & Schemes Desk",
       "title": "Spices Board Clerical Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
