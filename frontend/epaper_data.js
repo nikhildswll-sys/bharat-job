@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-732970681994347432",
+      "id": "art-top-7867359470296764081",
       "category": "Jobs & Recruitment Desk",
       "title": "DGMS Young Professional (IT) Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3049772244036071675",
+      "id": "art-top-2679194886971754772",
       "category": "Jobs & Recruitment Desk",
       "title": "ICGEB Programme Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICGEB Programme Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9219426814075233443",
+      "id": "art-top-7269409901863655324",
       "category": "Jobs & Recruitment Desk",
       "title": "ICGEB Programme Specialist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICGEB Programme Specialist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-542794281094647926",
+      "id": "art-top-7553490119004453023",
       "category": "Jobs & Recruitment Desk",
       "title": "BMC Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2920799614857157715",
+      "id": "art-top-3982252644102401337",
       "category": "Jobs & Recruitment Desk",
       "title": "Govt. of India Press Recruitment 2026 – Apply Online for 18 DTP Operator, Book Binder and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5734268878561266242",
+      "id": "art-top-1024550194346308846",
       "category": "Jobs & Recruitment Desk",
       "title": "Tamil Nadu Forest Department Software Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7456958415062730531",
+      "id": "art-top-5659623159946595814",
       "category": "Jobs & Recruitment Desk",
       "title": "SJHIFM Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,31 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4819124818198083127",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-250389057864814583",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5646616107736833856",
+      "id": "art-edt-2671497360602591670",
       "category": "Admit Cards & Exam Desk",
       "title": "Symbiosis Law Admission Test 1 Admit Card 2027 Out: Check How To Access, Test Structure",
       "tag": "REPORTED",
@@ -373,7 +349,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8495086056922876960",
+      "id": "art-edt-78373472510629774",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Published: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8065310502596069639",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4208006415978776756",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC EPFO APFC Admit Card 2026 RELEASED @upsc.gov.in! Check steps to download hall ticket here",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "UPSC EPFO APFC Admit Card 2026 RELEASED @upsc.gov.in! Check steps to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4121826103677917917",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -381,35 +393,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 33 minutes ago"
+        "Published: 43 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8835123420900213681",
+      "id": "art-edt-5328072505179881349",
       "category": "Admit Cards & Exam Desk",
-      "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
+      "title": "CSIR UGC NET December 2026 admit cards out; check subject-wise exam dates",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Indian Express",
+      "body": "CSIR UGC NET December 2026 admit cards out; check subject-wise exam dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 10 hours ago"
+        "Source: The Indian Express",
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-4639814031845105782",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5072355077733812179",
+      "id": "art-eco-2192791029819190048",
       "category": "Economy & Industry Hiring",
       "title": "IT sector not big enough to meet rising job needs: CEA Nageswaran",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7118105044424952549",
-      "category": "Economy & Industry Hiring",
-      "title": "Frontline hiring gathers pace in smaller cities",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Frontline hiring gathers pace in smaller cities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3305557110016012748",
+      "id": "art-eco-4351601369884553791",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -445,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1293817137468815167",
-      "category": "Economy & Industry Hiring",
-      "title": "IT sector, global capability centres insufficient to meet India’s rising employment requirements: CEA Nageswaran",
-      "tag": "REPORTED",
-      "sources": "The Tribune",
-      "body": "IT sector, global capability centres insufficient to meet India’s rising employment requirements: CEA Nageswaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Tribune",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8219200666158332631",
+      "id": "art-eco-5770788481057582477",
       "category": "Economy & Industry Hiring",
       "title": "Opinion: How Mexico can turn its India ties into better jobs",
       "tag": "REPORTED",
@@ -469,55 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1464082409176882262",
+      "id": "art-eco-4352375661715133335",
       "category": "Economy & Industry Hiring",
-      "title": "More than half of professionals hesitate to report job scams, study finds",
+      "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
       "tag": "REPORTED",
-      "sources": "The Hans India",
-      "body": "More than half of professionals hesitate to report job scams, study finds. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Deccan Chronicle",
+      "body": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hans India",
-        "Timeline: 1 hour ago"
+        "Source: Deccan Chronicle",
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-4463224080185430481",
-      "category": "Governance & Schemes Desk",
-      "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-5444793647481587378",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s frontline jobs shift beyond the big four metros: Report",
+      "tag": "REPORTED",
+      "sources": "BusinessLine",
+      "body": "India’s frontline jobs shift beyond the big four metros: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 15 hours ago"
+        "Source: BusinessLine",
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-2592076003852979026",
-      "category": "Governance & Schemes Desk",
-      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-7918326156866479576",
+      "category": "Economy & Industry Hiring",
+      "title": "UK announces £500 million India deals, expected to create 2,600 jobs",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "UK announces £500 million India deals, expected to create 2,600 jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
+        "Source: DD News",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4953900555738802890",
-      "category": "Governance & Schemes Desk",
-      "title": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "IAF Applications Alert: Deadline for Flying and Ground Duty Branches. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2753768030050232503",
+      "id": "art-gov-7963869837833930695",
       "category": "Governance & Schemes Desk",
       "title": "Tripura High Court Forced to Intervene Repeatedly to Fill Long-Pending Vacancies, Unemployed Youths Continue Street Protests as Government Recruitment Remains Delayed",
       "tag": "CONFIRMED",
@@ -529,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-63370100560252425",
+      "id": "art-gov-1831669095281888947",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -541,15 +505,51 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8846127701423842863",
+      "id": "art-gov-3878834626532369937",
       "category": "Governance & Schemes Desk",
-      "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
+      "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 22 hours ago"
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8013893497157575280",
+      "category": "Governance & Schemes Desk",
+      "title": "ISDC Principal and Professor Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ISDC Principal and Professor Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4756522154376758758",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4437845867605122190",
+      "category": "Governance & Schemes Desk",
+      "title": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
       ]
     }
   ]
