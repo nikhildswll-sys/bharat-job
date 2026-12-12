@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "12 Dec 2026 | 10:51 AM IST",
+    "timestamp": "12 Dec 2026 | 11:02 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -158,9 +158,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$82.74 (₹7,647)",
-            "raw_price": 82.74,
-            "percent": "-6.16%",
+            "price": "$83.04 (₹7,675)",
+            "raw_price": 83.04,
+            "percent": "-5.82%",
             "is_up": false
         }
     ],
