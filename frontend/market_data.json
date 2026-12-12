@@ -1,5 +1,5 @@
 {
-  "timestamp": "12 Dec 2026 | 09:21 AM IST",
+  "timestamp": "12 Dec 2026 | 09:31 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -131,16 +131,16 @@
       "unit": "10 Grams",
       "price": "₹127,510",
       "raw_price": 127510.0,
-      "percent": "-0.06%",
-      "is_up": false
+      "percent": "+0.20%",
+      "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
       "price": "₹116,800",
       "raw_price": 116800.0,
-      "percent": "-0.06%",
-      "is_up": false
+      "percent": "+0.20%",
+      "is_up": true
     },
     {
       "name": "Silver (99.9% Fine)",
