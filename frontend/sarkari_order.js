@@ -1,20 +1,22 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "up-police-constable",
+    "ukpsc-lower-pcs-2026",
+    "ecil-graduates-diploma-apprentices-2026",
+    "assam-rifles-technical-tradesman-2026",
+    "nscl-national-seeds-2026",
+    "uksssc-si-other-post-2026",
     "bseb-deled-2027",
-    "up-anganwadi-bharti-2026",
     "afcat-01-2027-nov26",
+    "up-police-constable",
+    "up-anganwadi-bharti-2026",
     "up-polytechnic-jeecup",
     "rbi-officer-grade-a-2026",
     "indian-coast-guard-01-2028-batch",
     "uksssc-police-constable-2026",
-    "nscl-national-seeds-2026",
     "bpsc-district-arts-culture-officer-2026",
     "bpsc-exploration-excavation-officer-assistant-director-2026",
-    "uksssc-si-other-post-2026",
     "uptet-2027-feb-exam",
-    "ukpsc-lower-pcs-2026",
     "up-tablet-laptop-e-kyc-portal-2026",
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
@@ -22,9 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "ccl-apprentice-2026",
     "pspcl-lineman-apprentice-2026",
     "bpsc-aedo-nov26",
-    "bpsc-ageqd-2026",
-    "assam-rifles-technical-tradesman-2026",
-    "sbi-sco-rajbhasha-adhikari-2026"
+    "bpsc-ageqd-2026"
   ],
   "admit_cards": [
     "upsssc-14-exam-2026",
