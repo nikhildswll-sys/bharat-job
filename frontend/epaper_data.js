@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB Station Master Syllabus 2026, Check Subject-Wise Topics, Exam Pattern and CBAT",
+    "title": "JPCH Recruitment 2026: Walk-in for 7 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 12 December 2026",
-    "content": "RRB Station Master Syllabus 2026, Check Subject-Wise Topics, Exam Pattern and CBAT. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 12 December 2026",
+    "content": "JPCH Recruitment 2026: Walk-in for 7 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8391378602809722569",
+      "id": "art-top-8626630570401090774",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate CBT 1 Official Mock Test 2026 Link Active, Attempt Now",
+      "title": "IIM Mumbai Facility Administrator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB NTPC Graduate CBT 1 Official Mock Test 2026 Link Active, Attempt Now. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIM Mumbai Facility Administrator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
+        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7009877838214497383",
+      "id": "art-top-962695722233456141",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC CGL 2027 Exam Notification, Expected Dates and Vacancy, Selection Process, Eligibility",
+      "title": "SVBP Hospital Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CGL 2027 Exam Notification, Expected Dates and Vacancy, Selection Process, Eligibility. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "SVBP Hospital Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4716614223008923201",
+      "id": "art-top-2486669937474895963",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Centre",
+      "title": "Vellore District Case Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CHSL Exam City 2026 Out, Check Tier 1 City Intimation Slip and Exam Centre. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Vellore District Case Worker Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 20 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8593150872554218147",
+      "id": "art-top-289550832053849881",
       "category": "Jobs & Recruitment Desk",
-      "title": "TIFR Hyderabad Recruitment 2026 Notification Out for Clerk & Other Posts, Apply Online Till 01 Jan",
+      "title": "ASMC Bahraich Recruitment 2026 – Apply Online for 16 Senior Resident Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "TIFR Hyderabad Recruitment 2026 Notification Out for Clerk & Other Posts, Apply Online Till 01 Jan. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "ASMC Bahraich Recruitment 2026 – Apply Online for 16 Senior Resident Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 44 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1447383918963745706",
+      "id": "art-top-1344570372848300568",
       "category": "Jobs & Recruitment Desk",
-      "title": "IBPS RRB Officer Scale 2 and 3 Admit Card 2026 Out (Today), Online Exam Call Letter",
+      "title": "IIM Mumbai Post-Doctoral Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "IBPS RRB Officer Scale 2 and 3 Admit Card 2026 Out (Today), Online Exam Call Letter. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIM Mumbai Post-Doctoral Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
-        "Reported: 3 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6437465364201622584",
+      "id": "art-top-2736456881799914986",
       "category": "Jobs & Recruitment Desk",
-      "title": "IBPS RRB Clerk Prelims Exam Analysis 2026 Shift 1 for 12 December: Difficulty Level, Good Attempts, Questions Asked",
+      "title": "AIIMS Delhi Project Research Scientist I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "IBPS RRB Clerk Prelims Exam Analysis 2026 Shift 1 for 12 December: Difficulty Level, Good Attempts, Questions Asked. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Delhi Project Research Scientist I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 37 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5925435739847397834",
+      "id": "art-top-976237286673970027",
       "category": "Jobs & Recruitment Desk",
-      "title": "BPSC AEDO Recruitment 2026 Out for 935 Assistant Education Development Officer Vacancy, Form Last Date 31 December",
+      "title": "ISI Apprentice Recruitment 2026: 52 Vacancies, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "BPSC AEDO Recruitment 2026 Out for 935 Assistant Education Development Officer Vacancy, Form Last Date 31 December. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "ISI Apprentice Recruitment 2026: 52 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5862520696699589630",
+      "id": "art-edt-5623815866194444358",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3807133400635129576",
+      "id": "art-edt-1939272462369061395",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 admit card out at mpbse.mponline.gov.in; download hall ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8744576103009533370",
+      "id": "art-edt-1535423830170706686",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 admit card released at mpbse.mponline.gov.in: Direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9021797203234839778",
+      "id": "art-edt-6675986919081958861",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6282620573280257704",
+      "id": "art-edt-5679438207534697631",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 22 minutes ago"
+        "Published: 32 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3651579516436699422",
+      "id": "art-edt-8410587620199672087",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-464820126607934321",
+      "id": "art-eco-2412778571444116789",
       "category": "Economy & Industry Hiring",
       "title": "India's job market in 2026: The sectors hiring, the jobs shrinking and the skills in demand",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1757896029577725656",
+      "id": "art-eco-4952862636460538093",
+      "category": "Economy & Industry Hiring",
+      "title": "AI Reshapes India's Tech Jobs in 2026 | Jeevan Utsah News",
+      "tag": "REPORTED",
+      "sources": "jeevanutsahnews.in",
+      "body": "AI Reshapes India's Tech Jobs in 2026 | Jeevan Utsah News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: jeevanutsahnews.in",
+        "Timeline: 7 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-8324899876366981045",
       "category": "Economy & Industry Hiring",
       "title": "IT sector not big enough to meet rising job needs: CEA Nageswaran",
       "tag": "REPORTED",
@@ -429,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IT sector not big enough to meet rising job needs: CEA Nageswaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 17 hours ago"
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-8163960662066012875",
+      "id": "art-eco-505783315604188443",
       "category": "Economy & Industry Hiring",
       "title": "AI jobs rise 20%, auto hiring jumps 16% as India's job market shifts gears: Report",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4998857943703545671",
+      "id": "art-eco-4085003780539701200",
       "category": "Economy & Industry Hiring",
       "title": "SC approves updation of pensions of retired government bank officials | India News",
       "tag": "REPORTED",
@@ -457,55 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1786573019664700935",
+      "id": "art-eco-8548945442459018277",
       "category": "Economy & Industry Hiring",
-      "title": "IT sector, global capability centres insufficient to meet India’s rising employment requirements: CEA Nageswaran",
+      "title": "Frontline hiring gathers pace in smaller cities",
       "tag": "REPORTED",
-      "sources": "The Tribune",
-      "body": "IT sector, global capability centres insufficient to meet India’s rising employment requirements: CEA Nageswaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "Frontline hiring gathers pace in smaller cities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Tribune",
-        "Timeline: 13 hours ago"
+        "Source: The Economic Times",
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-2151478916939234594",
-      "category": "Economy & Industry Hiring",
-      "title": "Opinion: How Mexico can turn its India ties into better jobs",
-      "tag": "REPORTED",
-      "sources": "Mexico News Daily",
-      "body": "Opinion: How Mexico can turn its India ties into better jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Mexico News Daily",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8160910800519900057",
-      "category": "Governance & Schemes Desk",
-      "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2611588456701025497",
-      "category": "Governance & Schemes Desk",
-      "title": "IBPS RRB PO Prelims Result 2026 Out, Check by Dec 18",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "IBPS RRB PO Prelims Result 2026 Out, Check by Dec 18. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1341465297433259192",
+      "id": "art-gov-7380222243101700644",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -517,39 +493,63 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3533742564459952941",
+      "id": "art-gov-920860791753269868",
       "category": "Governance & Schemes Desk",
-      "title": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs",
+      "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "UKSSSC Eligibility Criteria 2026: Check Post-Wise Qualification, Age Relaxations & Domicile Proofs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-624699253824182658",
+      "category": "Governance & Schemes Desk",
+      "title": "Spices Board Clerical Assistant Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Spices Board Clerical Assistant Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-9198379117001037849",
+      "id": "art-gov-3764337045793881832",
       "category": "Governance & Schemes Desk",
-      "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
+      "title": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts",
       "tag": "CONFIRMED",
-      "sources": "The Economic Times",
-      "body": "Fed rate hike exposes Trump's dimming influence over US central bank. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "DSSSB MTS Recruitment 2026, Apply Online Ends on 11 December for 1075 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Economic Times",
+        "Source: Career Power",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7046065643598670965",
+      "id": "art-gov-7388674281092240539",
       "category": "Governance & Schemes Desk",
-      "title": "HPBOSE Date Sheet 2027 Provisional: Suggest by Dec 15",
+      "title": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "HPBOSE Date Sheet 2027 Provisional: Suggest by Dec 15. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "KPESRB Deputy Engineer Recruitment 2026: 2 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 23 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4922169268185738012",
+      "category": "Governance & Schemes Desk",
+      "title": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CUPB Recruitment 2026 – Apply Online for 11 LDC, UDC and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
       ]
     }
   ]
