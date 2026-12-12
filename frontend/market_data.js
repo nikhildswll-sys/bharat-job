@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "12 Dec 2026 | 09:31 AM IST",
+    "timestamp": "12 Dec 2026 | 09:41 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,30 +13,30 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "84,605.19",
-            "change": "+92.69",
-            "percent": "+0.11%",
+            "price": "84,605.20",
+            "change": "+765.40",
+            "percent": "+0.91%",
             "is_up": true
         },
         {
             "name": "NIFTY 50",
             "price": "25,921.80",
-            "change": "-41.50",
-            "percent": "-0.16%",
-            "is_up": false
+            "change": "+202.40",
+            "percent": "+0.79%",
+            "is_up": true
         },
         {
             "name": "BANK NIFTY",
             "price": "64,552.90",
-            "change": "+257.00",
-            "percent": "+0.40%",
+            "change": "+683.30",
+            "percent": "+1.07%",
             "is_up": true
         },
         {
             "name": "NIFTY IT",
             "price": "34,191.60",
-            "change": "-952.20",
-            "percent": "-2.71%",
+            "change": "-303.50",
+            "percent": "-0.88%",
             "is_up": false
         },
         {
@@ -152,7 +152,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-1.45%",
+            "percent": "-0.99%",
             "is_up": false
         },
         {
