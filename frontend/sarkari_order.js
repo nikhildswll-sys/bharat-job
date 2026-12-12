@@ -27,8 +27,8 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-aedo-nov26"
   ],
   "admit_cards": [
-    "allahabad-high-court-ro-aro-ca-2026",
     "rrb-ntpc-graduate-level-06-2026",
+    "allahabad-high-court-ro-aro-ca-2026",
     "ibps-rrb-xi-2022",
     "rpsc-1st-grade-teacher-2025",
     "mpesb-mspstet-2026",
