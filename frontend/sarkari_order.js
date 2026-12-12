@@ -49,9 +49,10 @@ window.SARKARI_SLUG_ORDER = {
     "sav-bihar-class-6-2026",
     "cisf-paramadical-june-2026",
     "ssb-constable-tradesman-mar26",
-    "uppsc-atp-november25"
+    "uptet-2027-feb-exam"
   ],
   "results": [
+    "uppsc-pre-2026",
     "ibps-rrb-15th-2026",
     "kvs-nvs-teaching-non-teaching-2026",
     "rpsc-assistant-agriculture-engineer-2025",
@@ -75,10 +76,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-engineering-services-final-result-2025",
     "cci-various-post-2026",
     "upsssc-health-worker-2026",
-    "upcisb-cooperative-bank-2026",
-    "up-special-tet-2026"
+    "upcisb-cooperative-bank-2026"
   ],
   "answer_keys": [
+    "uppsc-pre",
     "clat",
     "ssc-je",
     "nfl-management-trainee",
@@ -92,8 +93,7 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-prt-assistant-teacher",
     "ssc-cpo-si-paper-i",
     "cisf-constable-tradesmen-trade-test-dv-admit-card",
-    "cisf-constable-driver-trade-test-dv-admit-card",
-    "cisf-constable-fire-dv-pet-pst-exam-date"
+    "cisf-constable-driver-trade-test-dv-admit-card"
   ],
   "syllabus": [
     "ctet-september",
