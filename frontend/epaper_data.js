@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1716628651860416304",
+      "id": "art-top-3979345447192155507",
       "category": "Jobs & Recruitment Desk",
       "title": "Sanskrit Mahavidyalaya Rampur Principal Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1817321166553106633",
+      "id": "art-top-665205412259012853",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Gandhinagar Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3411632780153691545",
+      "id": "art-top-9099950359248258686",
       "category": "Jobs & Recruitment Desk",
       "title": "Mandi Samiti Sakti Assistant Grade-03 Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6424700369984664237",
+      "id": "art-top-6943432480424159171",
       "category": "Jobs & Recruitment Desk",
       "title": "DRSC Karimnagar District Road Safety Coordinator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DRSC Karimnagar District Road Safety Coordinator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2042064278631632251",
+      "id": "art-top-3096103898934616729",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
+        "Reported: 19 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6621683425070881455",
+      "id": "art-top-1948569154252566820",
       "category": "Jobs & Recruitment Desk",
       "title": "BAU Sabour Young Professional I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4359570421222235105",
+      "id": "art-top-7872255711076721508",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,156 +332,108 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
+        "Reported: 21 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4377127917400158064",
+      "id": "art-edt-601038458035996420",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
+      "title": "Who Is IPS Officer Sanjeev Shukla? 2004-Batch Officer Appointed CGPSC Member, Likely to Become Chairman",
       "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Indian Masterminds",
+      "body": "Who Is IPS Officer Sanjeev Shukla? 2004-Batch Officer Appointed CGPSC Member, Likely to Become Chairman. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV Profit",
-        "Published: 6 hours ago"
+        "Source: Indian Masterminds",
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-8039072043226679914",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4250217086991720316",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 7 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-2695624240356357663",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RBSE 2027 Board Exams: Rajasthan Board Class 10, 12 timetable expected in January; check exam dates, admi",
+      "id": "art-eco-7817583884726282892",
+      "category": "Economy & Industry Hiring",
+      "title": "An Ahmedabad quality analyst quit his IT job fearing AI anxiety, invests Rs 20 lakh in car perfume manufa",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "RBSE 2027 Board Exams: Rajasthan Board Class 10, 12 timetable expected in January; check exam dates, admi. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "An Ahmedabad quality analyst quit his IT job fearing AI anxiety, invests Rs 20 lakh in car perfume manufa. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 4 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-595267190605004663",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT City Intimation Slip 2026 Out at upessc.up.gov.in, Direct Download Link",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UP TGT City Intimation Slip 2026 Out at upessc.up.gov.in, Direct Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8064447444150191128",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-3412477134910811742",
+      "id": "art-eco-6868595754842436716",
       "category": "Economy & Industry Hiring",
-      "title": "One in four SaaS job openings in India seek AI skills",
+      "title": "US raises minimum salary benchmarks for H-1B workers: Check how much Indians may need to earn per month in rupees",
       "tag": "REPORTED",
-      "sources": "TechGig",
-      "body": "One in four SaaS job openings in India seek AI skills. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "US raises minimum salary benchmarks for H-1B workers: Check how much Indians may need to earn per month in rupees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: TechGig",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-718823454140523209",
-      "category": "Economy & Industry Hiring",
-      "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3081875068605621688",
-      "category": "Economy & Industry Hiring",
-      "title": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-625133117021799389",
-      "category": "Economy & Industry Hiring",
-      "title": "India-Canada trade deal will boost exports, generate employment: BJP",
-      "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "India-Canada trade deal will boost exports, generate employment: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6062395432867614066",
-      "category": "Economy & Industry Hiring",
-      "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
+        "Source: Livemint",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-8144656988513293144",
+      "id": "art-eco-284678840718261147",
       "category": "Economy & Industry Hiring",
-      "title": "From tariff cuts to jobs and market access: Key questions on India-Canada trade pact answered | India News",
+      "title": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market",
       "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "From tariff cuts to jobs and market access: Key questions on India-Canada trade pact answered | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Deccan Chronicle",
+      "body": "Degree No Longer Enough? AI Skills, Practical Experience Reshape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Hindustan Times",
-        "Timeline: 8 hours ago"
+        "Source: Deccan Chronicle",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-1516465111224584156",
+      "id": "art-eco-3862474318993115553",
+      "category": "Economy & Industry Hiring",
+      "title": "US hikes H-1B salary levels: Will US companies hire fewer Indians? What workers need to know",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "US hikes H-1B salary levels: Will US companies hire fewer Indians? What workers need to know. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-8246559283842553565",
+      "category": "Economy & Industry Hiring",
+      "title": "Indian techies head home as American dream fades: H-1B curbs, US layoffs and family priorities drive retur",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "Indian techies head home as American dream fades: H-1B curbs, US layoffs and family priorities drive retur. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-995029249292350204",
+      "category": "Economy & Industry Hiring",
+      "title": "US H-1B salary rules: What Indian workers, fresh graduates and green card applicants should know",
+      "tag": "REPORTED",
+      "sources": "Business Today",
+      "body": "US H-1B salary rules: What Indian workers, fresh graduates and green card applicants should know. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Today",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5454167814602870524",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-126436134423818289",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -489,11 +441,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 3 hours ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-3256662376753513665",
+      "id": "art-gov-7927022686769187867",
+      "category": "Governance & Schemes Desk",
+      "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2404573905155468527",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6044941579365761201",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -505,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3201853315442880619",
+      "id": "art-gov-5675962623374409845",
       "category": "Governance & Schemes Desk",
       "title": "Odisha job scam: Over 15 aspirants allegedly cheated of more than Rs 3 crore",
       "tag": "CONFIRMED",
@@ -513,43 +489,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Odisha job scam: Over 15 aspirants allegedly cheated of more than Rs 3 crore. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Odisha TV",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-4259730826234436692",
-      "category": "Governance & Schemes Desk",
-      "title": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-9133724889427793463",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7133391751312805060",
-      "category": "Governance & Schemes Desk",
-      "title": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce...",
-      "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Bhaskar English",
-        "Update: 13 hours ago"
+        "Update: 2 hours ago"
       ]
     }
   ]
