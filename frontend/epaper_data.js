@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3701178379233055029",
+      "id": "art-top-1504241718442501196",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Gandhinagar Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8646896717076435106",
+      "id": "art-top-8055630223761183540",
       "category": "Jobs & Recruitment Desk",
       "title": "Mandi Samiti Sakti Assistant Grade-03 Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6322166365858237358",
+      "id": "art-top-2448909758349136253",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6892324201486246472",
+      "id": "art-top-8828135814244149196",
       "category": "Jobs & Recruitment Desk",
       "title": "BAU Sabour Young Professional I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7238203374744546533",
+      "id": "art-top-2419001090746376235",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Pune Recruitment 2026 – Apply Online for 3 NPDF, Senior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-14126797376087665",
+      "id": "art-top-1998440996938293546",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2370870619501359243",
+      "id": "art-top-6216621490207402389",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1187780910985190484",
+      "id": "art-edt-8259547282222025739",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5246780710413911186",
+      "id": "art-edt-3597434271799992319",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8131476960189892480",
+      "id": "art-edt-2773431612067225035",
       "category": "Admit Cards & Exam Desk",
       "title": "RBSE 2027 Board Exams: Rajasthan Board Class 10, 12 timetable expected in January; check exam dates, admi",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RBSE 2027 Board Exams: Rajasthan Board Class 10, 12 timetable expected in January; check exam dates, admi. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-6850926576083564319",
+      "id": "art-edt-1359644955810045973",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT City Intimation Slip 2026 Out at upessc.up.gov.in, Direct Download Link",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT City Intimation Slip 2026 Out at upessc.up.gov.in, Direct Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 49 minutes ago"
+        "Published: 59 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1477127557961504736",
+      "id": "art-edt-4461325072459488308",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-853139986973468266",
+      "id": "art-edt-719731786418804402",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026: NTA releases admit card; check exam dates, timings",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-943198516679065025",
+      "id": "art-eco-8355812040371021662",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5888065015121262382",
+      "id": "art-eco-5620609316234927058",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1026357698895486005",
+      "id": "art-eco-7312423770767289764",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 42 minutes ago"
+        "Timeline: 52 minutes ago"
       ]
     },
     {
-      "id": "art-eco-7779886623777623205",
+      "id": "art-eco-4949634244721374074",
       "category": "Economy & Industry Hiring",
       "title": "From tariff cuts to jobs and market access: Key questions on India-Canada trade pact answered | India News",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "From tariff cuts to jobs and market access: Key questions on India-Canada trade pact answered | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Hindustan Times",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-2456625566153371232",
+      "id": "art-eco-681687687646234161",
       "category": "Economy & Industry Hiring",
       "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8053950992133768731",
+      "id": "art-eco-9026639184456801139",
       "category": "Economy & Industry Hiring",
       "title": "Smaller Cities Drive 75% New Frontline Jobs in India",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7174513022238035796",
+      "id": "art-gov-1729780041203991052",
       "category": "Governance & Schemes Desk",
       "title": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4076770764790367677",
+      "id": "art-gov-8935832153400806059",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3775318749964806755",
+      "id": "art-gov-4029360344244335146",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3197190753015679571",
+      "id": "art-gov-8436459408234725797",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -529,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1165575951653168609",
-      "category": "Governance & Schemes Desk",
-      "title": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce...",
-      "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Bhaskar English",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8217275651710794588",
+      "id": "art-gov-55620630836883275",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Career Power",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3486126566467201831",
+      "category": "Governance & Schemes Desk",
+      "title": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce...",
+      "tag": "CONFIRMED",
+      "sources": "Bhaskar English",
+      "body": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bhaskar English",
+        "Update: 11 hours ago"
       ]
     }
   ]
