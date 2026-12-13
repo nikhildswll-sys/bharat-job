@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3578867840699403339",
+      "id": "art-top-1437221229829789624",
       "category": "Jobs & Recruitment Desk",
       "title": "Mandi Samiti Sakti Assistant Grade-03 Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8474468230469783548",
+      "id": "art-top-1642133290487618827",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DRSC Karimnagar District Road Safety Coordinator Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DRSC Karimnagar District Road Safety Coordinator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7711996939159572623",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 42 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4811990434169923687",
+      "id": "art-top-1759457933700768516",
       "category": "Jobs & Recruitment Desk",
       "title": "BAU Sabour Young Professional I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6328840790789518698",
+      "id": "art-top-7995188611441740101",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Pune Recruitment 2026 – Apply Online for 3 NPDF, Senior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4401909163423299912",
+      "id": "art-top-6856532476098605397",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5613109978609774444",
+      "id": "art-top-6740644264023999672",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-81087186827775182",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Maa Manikeshwari University Recruitment 2026: Walk-in for 12 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Maa Manikeshwari University Recruitment 2026: Walk-in for 12 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1881652269432526396",
+      "id": "art-edt-2232205640049455605",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV Profit",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-5201540853452274536",
+      "id": "art-edt-5913462765373904353",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7057037798640041602",
+      "id": "art-edt-7543497097920577171",
       "category": "Admit Cards & Exam Desk",
       "title": "RBSE 2027 Board Exams: Rajasthan Board Class 10, 12 timetable expected in January; check exam dates, admi",
       "tag": "REPORTED",
@@ -369,23 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RBSE 2027 Board Exams: Rajasthan Board Class 10, 12 timetable expected in January; check exam dates, admi. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 39 minutes ago"
+        "Published: 50 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5842752894131492145",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3967242268695480181",
+      "id": "art-edt-5495124826755362857",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT City Intimation Slip 2026 Out at upessc.up.gov.in, Direct Download Link",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4026784371703650379",
+      "id": "art-edt-7171622055169722022",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5414585872119383304",
+      "id": "art-edt-5994899534319074553",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CSIR UGC NET December 2026: NTA releases admit card; check exam dates, timings",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "CSIR UGC NET December 2026: NTA releases admit card; check exam dates, timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-6072955339949412482",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2290337414918878169",
+      "id": "art-eco-1035738453463796278",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2571223789292125164",
+      "id": "art-eco-4665523831430895088",
       "category": "Economy & Industry Hiring",
       "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 21 hours ago"
+        "Timeline: 22 hours ago"
       ]
     },
     {
-      "id": "art-eco-192659678515722542",
+      "id": "art-eco-8276726630477968843",
       "category": "Economy & Industry Hiring",
       "title": "From tariff cuts to jobs and market access: Key questions on India-Canada trade pact answered | India News",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4367010823667304410",
+      "id": "art-eco-6984733660624525893",
       "category": "Economy & Industry Hiring",
       "title": "Smaller Cities Drive 75% New Frontline Jobs in India",
       "tag": "REPORTED",
@@ -465,23 +465,71 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Smaller Cities Drive 75% New Frontline Jobs in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Rediff MoneyWiz",
-        "Timeline: 21 hours ago"
+        "Timeline: 22 hours ago"
       ]
     },
     {
-      "id": "art-eco-2823816166437273805",
+      "id": "art-eco-7645688596965261254",
       "category": "Economy & Industry Hiring",
-      "title": "AI Reshapes India's Tech Jobs in 2026",
+      "title": "IT sector not big enough to meet rising job needs: CEA Nageswaran",
       "tag": "REPORTED",
-      "sources": "jeevanutsahnews.in",
-      "body": "AI Reshapes India's Tech Jobs in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "IT sector not big enough to meet rising job needs: CEA Nageswaran. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: jeevanutsahnews.in",
+        "Source: Business Standard",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5879895407704842540",
+      "id": "art-gov-6127919807266918827",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3657500740468977871",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3137118734931053016",
+      "category": "Governance & Schemes Desk",
+      "title": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1471675972194966906",
+      "category": "Governance & Schemes Desk",
+      "title": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce...",
+      "tag": "CONFIRMED",
+      "sources": "Bhaskar English",
+      "body": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bhaskar English",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5293730739425406781",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -493,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4423747927739156681",
+      "id": "art-gov-1905551957058542800",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List",
       "tag": "CONFIRMED",
@@ -501,55 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 51 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-262424816511011213",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3573942161048824331",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Police Constable Hall Ticket 2026: Prelims Dec 20",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Telangana Police Constable Hall Ticket 2026: Prelims Dec 20. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-366796690612152242",
-      "category": "Governance & Schemes Desk",
-      "title": "IBPS RRB PO Prelims Result 2026 Out: Check Status Till December 18, Mains Next",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "IBPS RRB PO Prelims Result 2026 Out: Check Status Till December 18, Mains Next. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4948241809818995285",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 16 hours ago"
+        "Update: 1 hour ago"
       ]
     }
   ]
