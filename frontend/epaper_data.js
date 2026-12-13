@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6894776089887830933",
+      "id": "art-top-2759215325187129238",
       "category": "Jobs & Recruitment Desk",
       "title": "BAU Sabour Young Professional I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6228749069996861788",
+      "id": "art-top-3131248884325097524",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8057236372994193413",
+      "id": "art-top-1915682506363305718",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-166967707096654774",
+      "id": "art-top-1328934840316532186",
       "category": "Jobs & Recruitment Desk",
       "title": "Maa Manikeshwari University Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2174986302538860393",
+      "id": "art-top-8585324899237116597",
       "category": "Jobs & Recruitment Desk",
       "title": "Murshidabad University Recruitment 2026: Walk-in for 8 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7665760669440248142",
+      "id": "art-top-8912324106788213679",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Jodhpur Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8706261536907058169",
+      "id": "art-top-2715623276558682553",
       "category": "Jobs & Recruitment Desk",
       "title": "NIPER Hyderabad Recruitment 2026: 7 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4759511315196273108",
+      "id": "art-edt-3964711496335768101",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Admit Card January 2027 for Foundation & Intermediate Exams Releasing Soon at eservices.icai.org; Know More",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3608319086100063875",
+      "id": "art-edt-7080146811929253085",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4612992017606319321",
+      "id": "art-edt-7050195868703326822",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4538088810029464968",
+      "id": "art-edt-6620375656365797896",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3817206418972339207",
+      "id": "art-edt-8120227492305291915",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4870232269067577494",
+      "id": "art-edt-181116235373717583",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5508045574807933985",
+      "id": "art-eco-7539578402954973596",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7618419070083649626",
+      "id": "art-eco-103250292587631966",
       "category": "Economy & Industry Hiring",
       "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8610439968222033167",
+      "id": "art-eco-1038430926315982335",
       "category": "Economy & Industry Hiring",
       "title": "Smaller Cities Drive 75% New Frontline Jobs in India",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5281538850874296946",
+      "id": "art-eco-5441728009445741626",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit",
       "tag": "REPORTED",
@@ -457,43 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4695065521192747070",
+      "id": "art-eco-463379234795429811",
       "category": "Economy & Industry Hiring",
-      "title": "PM Modi says India-Canada CEPA to boost trade, create jobs",
+      "title": "India-Canada trade pact FAQs: From tariff cuts to jobs and market access | India News",
       "tag": "REPORTED",
-      "sources": "The Siasat Daily",
-      "body": "PM Modi says India-Canada CEPA to boost trade, create jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Hindustan Times",
+      "body": "India-Canada trade pact FAQs: From tariff cuts to jobs and market access | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Siasat Daily",
-        "Timeline: 2 hours ago"
+        "Source: Hindustan Times",
+        "Timeline: 11 minutes ago"
       ]
     },
     {
-      "id": "art-eco-6085139598163836232",
+      "id": "art-eco-1401910681195861012",
       "category": "Economy & Industry Hiring",
-      "title": "India's job market in 2026: The sectors hiring, the jobs shrinking and the skills in demand",
+      "title": "AI Reshapes India's Tech Jobs in 2026",
       "tag": "REPORTED",
-      "sources": "CNBC TV18",
-      "body": "India's job market in 2026: The sectors hiring, the jobs shrinking and the skills in demand. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "jeevanutsahnews.in",
+      "body": "AI Reshapes India's Tech Jobs in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: CNBC TV18",
-        "Timeline: 22 hours ago"
+        "Source: jeevanutsahnews.in",
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-2526406667575583451",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4173463939947721489",
+      "id": "art-gov-4633661008984540695",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-744487669345271371",
+      "id": "art-gov-1484720543369040587",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Police Constable Hall Ticket 2026: Prelims Dec 20",
       "tag": "CONFIRMED",
@@ -513,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Telangana Police Constable Hall Ticket 2026: Prelims Dec 20. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 18 hours ago"
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-3939512504836142361",
+      "id": "art-gov-7861692711804331283",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7045536724774832826",
+      "id": "art-gov-991220570057111689",
       "category": "Governance & Schemes Desk",
       "title": "IBPS RRB PO Prelims Result 2026 Out: Check Status Till December 18, Mains Next",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5049805872707376161",
+      "id": "art-gov-6663583473030642657",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3531543949301178047",
+      "category": "Governance & Schemes Desk",
+      "title": "HPBOSE Date Sheet 2027 Provisional: Suggest by Dec 15",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "HPBOSE Date Sheet 2027 Provisional: Suggest by Dec 15. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: Yesterday"
       ]
     }
   ]
