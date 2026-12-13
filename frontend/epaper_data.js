@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2566124758454145702",
+      "id": "art-top-2047098112491968940",
       "category": "Jobs & Recruitment Desk",
       "title": "BIADA Recruitment 2026 – Apply Online for 14 General Manager, Deputy General Manager Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7366653818638663856",
+      "id": "art-top-947358960266123838",
       "category": "Jobs & Recruitment Desk",
       "title": "KAU Assistant Professor Recruitment 2026: 2 Posts, Walk-in",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1104554294061148248",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RIMS Imphal Recruitment 2026 – Apply Online for 3 Research Scientist, Lab Technician Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RIMS Imphal Recruitment 2026 – Apply Online for 3 Research Scientist, Lab Technician Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5274258830177067603",
+      "id": "art-top-2463658026567971882",
       "category": "Jobs & Recruitment Desk",
       "title": "SSVV Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8173077289337254501",
+      "id": "art-top-108784406154558740",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RIMS Imphal Recruitment 2026 – Apply Online for 3 Research Scientist, Lab Technician Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RIMS Imphal Recruitment 2026 – Apply Online for 3 Research Scientist, Lab Technician Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2457300107580287537",
       "category": "Jobs & Recruitment Desk",
       "title": "Sanskrit Mahavidyalaya Rampur Principal Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6935122757057049409",
+      "id": "art-top-297603049028158026",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Gandhinagar Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3698687016799057889",
+      "id": "art-top-5584598715304870247",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,19 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5717616345332757814",
+      "id": "art-edt-3755879389476836812",
       "category": "Admit Cards & Exam Desk",
-      "title": "Who Is IPS Officer Sanjeev Shukla? 2004-Batch Officer Appointed CGPSC Member, Likely to Become Chairman",
+      "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
       "tag": "REPORTED",
-      "sources": "Indian Masterminds",
-      "body": "Who Is IPS Officer Sanjeev Shukla? 2004-Batch Officer Appointed CGPSC Member, Likely to Become Chairman. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV Profit",
+      "body": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Indian Masterminds",
-        "Published: 1 hour ago"
+        "Source: NDTV Profit",
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-8884285734061294608",
+      "id": "art-edt-1698602679322420518",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6914870071555630659",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6867247978528860571",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CWC admit card 2026 hall ticket expected to be released soon for 327 Assistant Manager, Junior Executive",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CWC admit card 2026 hall ticket expected to be released soon for 327 Assistant Manager, Junior Executive. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4789248134015395308",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RMS CET Application Form 2026-27 Out for Class 6 and 9: How to Apply Online",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "RMS CET Application Form 2026-27 Out for Class 6 and 9: How to Apply Online. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-748969057775861246",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CSIR UGC NET December 2026: NTA releases admit card; check exam dates, timings",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "CSIR UGC NET December 2026: NTA releases admit card; check exam dates, timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-1308812809026306892",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills",
       "tag": "REPORTED",
@@ -361,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-322912638969272814",
+      "id": "art-eco-6383589379278929767",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -373,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8326314615965972464",
+      "id": "art-eco-8154892753418509202",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada trade deal will boost exports, generate employment: BJP",
       "tag": "REPORTED",
@@ -385,31 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8079559457514803723",
-      "category": "Economy & Industry Hiring",
-      "title": "Kroger faces US heat over 3,000 layoffs, India hiring; senator demands answers by Dec 21",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "Kroger faces US heat over 3,000 layoffs, India hiring; senator demands answers by Dec 21. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3344541019050237061",
-      "category": "Economy & Industry Hiring",
-      "title": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report",
-      "tag": "REPORTED",
-      "sources": "Mashable India",
-      "body": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Mashable India",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3907055619473344593",
+      "id": "art-eco-7938399770072646830",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP",
       "tag": "REPORTED",
@@ -421,7 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3179191077872564224",
+      "id": "art-eco-5061883431286477249",
+      "category": "Economy & Industry Hiring",
+      "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-5510433279174109374",
+      "category": "Economy & Industry Hiring",
+      "title": "Sudhanshu Trivedi hails India-Canada CEPA as major boost for Indian exports and jobs",
+      "tag": "REPORTED",
+      "sources": "ANI News",
+      "body": "Sudhanshu Trivedi hails India-Canada CEPA as major boost for Indian exports and jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ANI News",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5480513078440857368",
       "category": "Governance & Schemes Desk",
       "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
@@ -433,19 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3551182372635009979",
+      "id": "art-gov-1127109215694673583",
       "category": "Governance & Schemes Desk",
-      "title": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF",
+      "title": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 4 hours ago"
+        "Source: Jagran Josh",
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-7773825927359300505",
+      "id": "art-gov-4938140832675960349",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1076736230830121714",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -457,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5530183955153386028",
+      "id": "art-gov-166952722987529863",
       "category": "Governance & Schemes Desk",
       "title": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories",
       "tag": "CONFIRMED",
@@ -469,27 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8478395598449277221",
+      "id": "art-gov-4180074966828723008",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
+      "title": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3182867248098376149",
-      "category": "Governance & Schemes Desk",
-      "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 14 hours ago"
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     }
   ]
