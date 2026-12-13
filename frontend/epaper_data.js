@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1315788610338821507",
+      "id": "art-top-8826515660413905480",
       "category": "Jobs & Recruitment Desk",
       "title": "KAU Assistant Professor Recruitment 2026: 2 Posts, Walk-in",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6471458651337712816",
+      "id": "art-top-7242348437179326952",
       "category": "Jobs & Recruitment Desk",
       "title": "SSVV Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-588462093527240894",
+      "id": "art-top-5967210199409123118",
       "category": "Jobs & Recruitment Desk",
       "title": "RIMS Imphal Recruitment 2026 – Apply Online for 3 Research Scientist, Lab Technician Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-803913224706567987",
+      "id": "art-top-3805964475189030493",
       "category": "Jobs & Recruitment Desk",
       "title": "Sanskrit Mahavidyalaya Rampur Principal Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1341465793412061862",
+      "id": "art-top-2379278319834028006",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Gandhinagar Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7236238570809329636",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8269535232527009184",
+      "id": "art-top-8100406657163298506",
       "category": "Jobs & Recruitment Desk",
       "title": "Mandi Samiti Sakti Assistant Grade-03 Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3933388975595194648",
+      "id": "art-top-1130633752621858280",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7158243770063534563",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3643634644671407736",
+      "id": "art-edt-5185934895457118249",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-777165623120656102",
+      "id": "art-edt-8996584645204434793",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-7263109408896809407",
+      "id": "art-edt-3279299204556753057",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC admit card 2026 hall ticket expected to be released soon for 327 Assistant Manager, Junior Executive",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1171880582640536028",
+      "id": "art-edt-6854719055897557026",
       "category": "Admit Cards & Exam Desk",
       "title": "RMS CET Application Form 2026-27 Out for Class 6 and 9: How to Apply Online",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2024448827465991042",
+      "id": "art-edt-8595658636884232913",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2440738406593149883",
+      "id": "art-eco-966669272484093076",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3268590310702612092",
+      "id": "art-eco-4546552220164200884",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada trade deal will boost exports, generate employment: BJP",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-Canada trade deal will boost exports, generate employment: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The New Indian Express",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-8157260929226797971",
+      "id": "art-eco-7819702507667188909",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5522039291620606880",
+      "id": "art-eco-349961513662536707",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1471117073543299915",
+      "id": "art-eco-5679711933446014637",
       "category": "Economy & Industry Hiring",
       "title": "Sudhanshu Trivedi hails India-Canada CEPA as major boost for Indian exports and jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8040198168217095019",
+      "id": "art-eco-4517821021499043557",
       "category": "Economy & Industry Hiring",
       "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
       "tag": "REPORTED",
@@ -481,7 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7797345769428212488",
+      "id": "art-gov-1593401298143324140",
+      "category": "Governance & Schemes Desk",
+      "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
+      "tag": "CONFIRMED",
+      "sources": "Deccan Chronicle",
+      "body": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Deccan Chronicle",
+        "Update: 5 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-8925535759607825709",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7992662509464063967",
+      "id": "art-gov-7515576041200663591",
       "category": "Governance & Schemes Desk",
       "title": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5818220844651280352",
+      "id": "art-gov-4880472906390741087",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8376021446546518401",
+      "id": "art-gov-7618493382284339177",
       "category": "Governance & Schemes Desk",
       "title": "Odisha job scam: Over 15 aspirants allegedly cheated of more than Rs 3 crore",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-579284955109128735",
+      "id": "art-gov-1712414522615170643",
       "category": "Governance & Schemes Desk",
       "title": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1177842916166462893",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
       ]
     }
   ]
