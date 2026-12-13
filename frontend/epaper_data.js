@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "BAU Sabour Young Professional I Recruitment 2026 – Apply Online",
+    "title": "Mandi Samiti Sakti Assistant Grade-03 Recruitment 2026: 5 Posts, Apply Offline",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 13 December 2026",
-    "content": "BAU Sabour Young Professional I Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "Mandi Samiti Sakti Assistant Grade-03 Recruitment 2026: 5 Posts, Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -90,140 +90,140 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
-      "recruitment": "UP Police Constable Recruitment 2026",
+      "recruitment": "Hindustan Urvarak and Rasayan Limited Various Post Recruitment 2026 Apply Online for 80 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UP Police SI Recruitment 2026",
+      "recruitment": "BEL Ghaziabad Trainee Engineer Recruitment 2026 for 155 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "ECIL Graduates / Diploma Apprentices Recruitment 2026",
+      "recruitment": "Indian Oil Corporation Limited Mathura Refinery Apprentice Recruitments 2026 Online Form for 59 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "RBI Bank Officer Grade-A Recruitment 2026",
+      "recruitment": "UKSSSC Graduate Level Recruitment 2026: Apply Online for 293 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPTET February Exam Recruitment 2027",
+      "recruitment": "India Exim Bank Management Trainee & Manager Recruitment 2026 Apply Online for 120 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Assam Rifles Technical / Tradesman Recruitment 2026",
+      "recruitment": "IFFCO Management Trainee Recruitment 2026 Apply Online",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Exim Bank Management Trainee, Manager Recruitment 2026",
+      "recruitment": "Bihar Industrial Area Development Authority Various Post Recruitment 2026 : Apply Form for 92 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Bihar BSEB DElEd Admission Form 2027",
+      "recruitment": "Indian Airforce AFCAT 01/2027 Batch Recruitment 2026 Apply Online for Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UP Polytechnic JEECUP Admission Form 2027",
+      "recruitment": "CSIR Delhi Security Officer, Security Assistant, Junior Hindi Translator, Driver And MTS Recruitment 2026 Apply Online for 29 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UP Anganwadi Bharti Recruitment 2026",
+      "recruitment": "UP Police UPPRPB Constable Recruitment 2026-27 Apply Online for 2954 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "National Seeds NSCL Various Post Recruitment 2026",
+      "recruitment": "MDNL Various Post Recruitment 2026 Apply Offline for 17 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UKSSSC SI & Other Post Recruitment 2026",
+      "recruitment": "ESIC Insurance Medical Officer Grade-II Recruitment 2026 Application Form for 871 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "AFCAT 01/2027 Recruitment 2026",
+      "recruitment": "UP Police Sub Inspector SI & Various Post Recruitment 2026-27 Apply Online for 1668 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Indian Coast Guard AC 01/2027 Batch Result 2025",
+      "recruitment": "Uttar Pradesh UPESSC UP Teacher Eligibility Test UPTET Advt No 10/2026 : Apply Online for February 2027 Exam",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UKSSSC Constable Various Post Recruitment 2026",
+      "recruitment": "Bihar BPSC Assistant Education Development Officer AEDO Recruitment 2026 Apply Online for 935 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "BPSC District Arts & Culture Officer Recruitment 2026",
+      "recruitment": "Reserve Bank of India RBI Officers Grade A Recruitment 2026 Apply Online for 40 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "BPSC Exploration & Excavation Officer/Assistant Director Recruitment 2026",
+      "recruitment": "UPPSC Civil Judge PCS Junior Division Recruitment 2026 Pre Online Form, Syllabus for 365 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UP Free TABLET / Laptop E KYC Portal 2026",
+      "recruitment": "Jammu and Kashmir Bank Apprentices Recruitments 2026 Apply Online for 614 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPSC NDA / NA-I Recruitment 2027",
+      "recruitment": "National Seeds Corporation NSC Various Post Recruitment 2026-27 Apply Online for 177 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPSC CDS-I Final Result 2026",
+      "recruitment": "Bank of Baroda BOB Various Post Recruitment 2026 Apply Online for 138 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4351905617734209909",
+      "id": "art-top-1958874339845914551",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BAU Sabour Young Professional I Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BAU Sabour Young Professional I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 14 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3009479955174668363",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Pune Recruitment 2026 – Apply Online for 3 NPDF, Senior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1378957736943106250",
+      "id": "art-top-5054609890720622868",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4805841385558516011",
+      "id": "art-top-8365812885288197714",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8842559143722890209",
+      "id": "art-top-3575703857668896985",
       "category": "Jobs & Recruitment Desk",
       "title": "Maa Manikeshwari University Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -298,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6667913057790700684",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CSIR-NIIST Recruitment 2026: Walk-in for 7 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSIR-NIIST Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-181126982835429269",
+      "id": "art-top-7348836153645066873",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Jodhpur Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-110114096644302618",
+      "id": "art-top-2138857104288004672",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIITDM Jabalpur Project Assistant (ME) Recruitment 2026 – Apply Online",
+      "title": "CSIR-NIIST Recruitment 2026: Walk-in for 7 Vacancies",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIITDM Jabalpur Project Assistant (ME) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "CSIR-NIIST Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 hours ago",
+        "Reported: 21 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2522383548476711384",
+      "id": "art-edt-8621217045735151678",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV Profit",
-        "Published: 45 minutes ago"
+        "Published: 57 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6491224525232367471",
+      "id": "art-edt-5194173166865776715",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4101561777464822214",
+      "id": "art-edt-2956809877796776981",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -369,23 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 49 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3592790702399932997",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-654937287860355033",
+      "id": "art-edt-1822050928829526060",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT City Intimation Slip 2026 Out at upessc.up.gov.in, Direct Download Link",
       "tag": "REPORTED",
@@ -393,23 +381,47 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT City Intimation Slip 2026 Out at upessc.up.gov.in, Direct Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 21 minutes ago"
+        "Published: 33 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2909892542386211312",
+      "id": "art-edt-4643866072626354373",
       "category": "Admit Cards & Exam Desk",
-      "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
+      "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "MP TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
+        "Source: Adda247",
+        "Published: 53 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-2520235119679857717",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-7271922266529089509",
+      "id": "art-eco-7716250155344966073",
+      "category": "Economy & Industry Hiring",
+      "title": "One in four SaaS job openings in India seek AI skills",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "One in four SaaS job openings in India seek AI skills. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: TechGig",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5211738646712534807",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8170828622098391057",
+      "id": "art-eco-1965992291778433018",
       "category": "Economy & Industry Hiring",
       "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
       "tag": "REPORTED",
@@ -429,35 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 19 hours ago"
+        "Timeline: 20 hours ago"
       ]
     },
     {
-      "id": "art-eco-4016352980583865882",
-      "category": "Economy & Industry Hiring",
-      "title": "Smaller Cities Drive 75% New Frontline Jobs in India",
-      "tag": "REPORTED",
-      "sources": "Rediff MoneyWiz",
-      "body": "Smaller Cities Drive 75% New Frontline Jobs in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff MoneyWiz",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5726929623331107052",
-      "category": "Economy & Industry Hiring",
-      "title": "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit",
-      "tag": "REPORTED",
-      "sources": "Storyboard18",
-      "body": "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Storyboard18",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7887588193449566116",
+      "id": "art-eco-4286683788921662341",
       "category": "Economy & Industry Hiring",
       "title": "From tariff cuts to jobs and market access: Key questions on India-Canada trade pact answered | India News",
       "tag": "REPORTED",
@@ -469,19 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6864875826306389186",
+      "id": "art-eco-7937830736612793304",
       "category": "Economy & Industry Hiring",
-      "title": "$48-Billion trade, jobs, task force on terrorism: India-Canada seal mega deal as Modi meets Carney",
+      "title": "Smaller Cities Drive 75% New Frontline Jobs in India",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "$48-Billion trade, jobs, task force on terrorism: India-Canada seal mega deal as Modi meets Carney. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Rediff MoneyWiz",
+      "body": "Smaller Cities Drive 75% New Frontline Jobs in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 3 hours ago"
+        "Source: Rediff MoneyWiz",
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-4804288778139396295",
+      "id": "art-eco-2171366639034278581",
+      "category": "Economy & Industry Hiring",
+      "title": "India-Canada CEPA to boost ‘labour-intensive exports’, create jobs: Commerce Secy",
+      "tag": "REPORTED",
+      "sources": "ANI News",
+      "body": "India-Canada CEPA to boost ‘labour-intensive exports’, create jobs: Commerce Secy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ANI News",
+        "Timeline: 22 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-5795071774625175865",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-399822341211159093",
+      "id": "art-gov-5385644514395194105",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2719420595277608339",
+      "id": "art-gov-6566960378324203626",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5729036409782335744",
+      "id": "art-gov-6386235447391825886",
       "category": "Governance & Schemes Desk",
       "title": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce...",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4064201940088109942",
+      "id": "art-gov-4299739764937902550",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6051589492110085066",
+      "id": "art-gov-7584097458340209141",
       "category": "Governance & Schemes Desk",
       "title": "MCD Chief Vigilance Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
