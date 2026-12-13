@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1015382559050669787",
+      "id": "art-top-3371246495664369497",
       "category": "Jobs & Recruitment Desk",
       "title": "BAU Sabour Young Professional I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4840869686720258157",
+      "id": "art-top-1332653200658722534",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
+        "Reported: 11 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8454330941416045557",
+      "id": "art-top-9104683062121563179",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2582519206195128152",
+      "id": "art-top-1477093553026589446",
       "category": "Jobs & Recruitment Desk",
       "title": "Maa Manikeshwari University Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3670621206511276002",
+      "id": "art-top-931228482962254588",
       "category": "Jobs & Recruitment Desk",
       "title": "Murshidabad University Recruitment 2026: Walk-in for 8 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2375401316908598862",
+      "id": "art-top-5496298918603676572",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Jodhpur Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4346499700478033281",
+      "id": "art-top-3936883359970358681",
       "category": "Jobs & Recruitment Desk",
       "title": "NIPER Hyderabad Recruitment 2026: 7 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3981617497423599638",
+      "id": "art-edt-6363423495772062867",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Admit Card January 2027 for Foundation & Intermediate Exams Releasing Soon at eservices.icai.org; Know More",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5854267660400159119",
+      "id": "art-edt-883358599627395581",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-485645439935911726",
+      "id": "art-edt-8057400586626807266",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-865737540640743195",
+      "id": "art-edt-3390985396731630118",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7744369614896797918",
+      "id": "art-edt-717071733826333865",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 admit card out at mpbse.mponline.gov.in; download hall ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4609771832545631188",
+      "id": "art-edt-8201196554480977868",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026 Admit Card Released: Direct Link, Steps To Download",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5750343650227769223",
+      "id": "art-eco-6086319630602849570",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3870627384129112762",
-      "category": "Economy & Industry Hiring",
-      "title": "Smaller Cities Drive 75% New Frontline Jobs in India",
-      "tag": "REPORTED",
-      "sources": "Rediff MoneyWiz",
-      "body": "Smaller Cities Drive 75% New Frontline Jobs in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff MoneyWiz",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5802990567000467894",
+      "id": "art-eco-75659835255404189",
       "category": "Economy & Industry Hiring",
       "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7463220781694263071",
+      "id": "art-eco-6632519485294746193",
+      "category": "Economy & Industry Hiring",
+      "title": "Smaller Cities Drive 75% New Frontline Jobs in India",
+      "tag": "REPORTED",
+      "sources": "Rediff MoneyWiz",
+      "body": "Smaller Cities Drive 75% New Frontline Jobs in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Rediff MoneyWiz",
+        "Timeline: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2327495940012417061",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6975078595423022691",
+      "id": "art-eco-270342317578822236",
       "category": "Economy & Industry Hiring",
       "title": "AI Reshapes India's Tech Jobs in 2026",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5384649778621564471",
+      "id": "art-eco-3894454687344319444",
       "category": "Economy & Industry Hiring",
       "title": "Large-scale tech job losses continue due to rising adoption of AI, automation",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2420078616502258804",
+      "id": "art-gov-3306077856189327401",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3099961242517065562",
+      "id": "art-gov-6869129339047262178",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 12 hours ago"
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-8195679337777984578",
+      "id": "art-gov-124376286028376935",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8730159906926030066",
+      "id": "art-gov-9141882476180930993",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4310392979860157815",
+      "id": "art-gov-4292440859193552129",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3072928778232332189",
+      "id": "art-gov-6060203227799995938",
       "category": "Governance & Schemes Desk",
       "title": "Spices Board Clerical Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
