@@ -1,0 +1,84 @@
+{
+  "id": "certificate",
+  "slug": "certificate",
+  "source_url": "https://sarkariresult.com/certificate/",
+  "category_id": "documents",
+  "title": "Certificate",
+  "short_title": "Certificate",
+  "organization": "Certificate",
+  "post_date": "",
+  "update_date": "",
+  "short_info": "The Certificates section of .Com, powered by , is one of the most important pages for users searching for government job updates. Established since 2012,has become a trusted platform providing the latest government job notifications, results, admit cards, and important updates in 2026. The Latest Job section is specially designed to help users quickly find new vacancies, online forms, and recruitment updates in one place. With a user-friendly interface and regular updates,  ensures that users get fast and accurate information.  continues to be a top choice for candidates looking for the latest job opportunities online.",
+  "total_vacancies": "Check Notification",
+  "important_dates": {},
+  "application_fee": {},
+  "age_limit": {},
+  "vacancies": [],
+  "vacancy_details": [
+    {
+      "post_name": "Certificate",
+      "total": "Check Notification",
+      "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
+    }
+  ],
+  "category_wise_vacancies": [],
+  "eligibility_summary": [],
+  "how_to_apply": [],
+  "selection_procedure": "",
+  "important_links": {
+    "apply_online": [],
+    "download_notification": [],
+    "download_admit_card": [],
+    "download_answer_key": [],
+    "download_result": [
+      {
+        "label": "Rojgar Result",
+        "text": "Click Here",
+        "url": "https://rojgarresult.com/",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "download_syllabus": [],
+    "official_website": [],
+    "other_links": []
+  },
+  "all_links": [
+    {
+      "label": "Skip to content",
+      "text": "Click Here",
+      "url": "#content",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Certificate",
+      "text": "Click Here",
+      "url": "https://tinyurl.com/yw3cjjmy",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Certificate",
+      "text": "Download PDF",
+      "url": "https://doc.sarkariresults.org.in/UPSSSC_Exam_Calendar_2026.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "Rojgar Result",
+      "text": "Click Here",
+      "url": "https://rojgarresult.com/",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Linkedin",
+      "text": "Click Here",
+      "url": "https://www.linkedin.com/company/sarkariresult-com/",
+      "is_pdf": false,
+      "is_official_portal": false
+    }
+  ],
+  "status": "Active Service"
+}
