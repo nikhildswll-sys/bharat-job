@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1001881161819984799",
+      "id": "art-top-7582935172724718557",
       "category": "Jobs & Recruitment Desk",
       "title": "BIADA Recruitment 2026 – Apply Online for 14 General Manager, Deputy General Manager Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-136128438667104032",
+      "id": "art-top-6039568387109100675",
       "category": "Jobs & Recruitment Desk",
       "title": "KAU Assistant Professor Recruitment 2026: 2 Posts, Walk-in",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6953432118042374249",
+      "id": "art-top-1210505418788289436",
       "category": "Jobs & Recruitment Desk",
       "title": "SSVV Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4967140694322442029",
+      "id": "art-top-1710400603510476300",
       "category": "Jobs & Recruitment Desk",
       "title": "RIMS Imphal Recruitment 2026 – Apply Online for 3 Research Scientist, Lab Technician Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-450692310524959365",
+      "id": "art-top-4381900529447270667",
       "category": "Jobs & Recruitment Desk",
       "title": "Sanskrit Mahavidyalaya Rampur Principal Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5176281573868619055",
+      "id": "art-top-5200685419875891754",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Gandhinagar Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-646579868408877989",
+      "id": "art-top-3686722863349430611",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
+        "Reported: 11 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6257226498126929468",
+      "id": "art-edt-8922076024957952644",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3067162644677110677",
+      "id": "art-edt-976687236017208571",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2910885535791750081",
+      "id": "art-edt-2302088417184894022",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-5028011583951499074",
+      "id": "art-edt-3470985999698944615",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC admit card 2026 hall ticket expected to be released soon for 327 Assistant Manager, Junior Executive",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3242147882920582275",
+      "id": "art-edt-2702535694146501588",
       "category": "Admit Cards & Exam Desk",
       "title": "RMS CET Application Form 2026-27 Out for Class 6 and 9: How to Apply Online",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4197139374438581081",
+      "id": "art-edt-5191427518178792607",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR UGC NET December 2026: NTA releases admit card; check exam dates, timings",
       "tag": "REPORTED",
@@ -409,19 +409,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-831394870674181859",
+      "id": "art-eco-3940815043742450479",
       "category": "Economy & Industry Hiring",
-      "title": "India's hiring outlook for 2027: India leads global hiring outlook for early 2027: 71% of employers plan wo...",
+      "title": "India-Canada trade deal will boost exports, generate employment: BJP",
       "tag": "REPORTED",
-      "sources": "Bhaskar English",
-      "body": "India's hiring outlook for 2027: India leads global hiring outlook for early 2027: 71% of employers plan wo.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The New Indian Express",
+      "body": "India-Canada trade deal will boost exports, generate employment: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Bhaskar English",
-        "Timeline: 13 hours ago"
+        "Source: The New Indian Express",
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-4531804490697325016",
+      "id": "art-eco-3840114121550759254",
+      "category": "Economy & Industry Hiring",
+      "title": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8488962981964083005",
+      "category": "Economy & Industry Hiring",
+      "title": "Sudhanshu Trivedi hails India-Canada CEPA as major boost for Indian exports and jobs",
+      "tag": "REPORTED",
+      "sources": "ANI News",
+      "body": "Sudhanshu Trivedi hails India-Canada CEPA as major boost for Indian exports and jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ANI News",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6970897710906843584",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills",
       "tag": "REPORTED",
@@ -433,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6060144126785072535",
-      "category": "Economy & Industry Hiring",
-      "title": "India-Canada trade deal will boost exports, generate employment: BJP",
-      "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "India-Canada trade deal will boost exports, generate employment: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7228184451444861305",
+      "id": "art-eco-4427644027052251644",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -457,99 +469,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5828820072040354849",
+      "id": "art-eco-3418853016322213594",
       "category": "Economy & Industry Hiring",
-      "title": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report",
+      "title": "From tariff cuts to jobs and market access: Key questions on India-Canada trade pact answered | India News",
       "tag": "REPORTED",
-      "sources": "Mashable India",
-      "body": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Hindustan Times",
+      "body": "From tariff cuts to jobs and market access: Key questions on India-Canada trade pact answered | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Mashable India",
-        "Timeline: 8 hours ago"
+        "Source: Hindustan Times",
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-5268028705745690353",
-      "category": "Economy & Industry Hiring",
-      "title": "Kroger faces US heat over 3,000 layoffs, India hiring; senator demands answers by Dec 21",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "Kroger faces US heat over 3,000 layoffs, India hiring; senator demands answers by Dec 21. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6633680527406443945",
+      "id": "art-gov-7896735611710555573",
       "category": "Governance & Schemes Desk",
-      "title": "Employment scheme cuts would abandon a generation of young people, provider warns",
+      "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
-      "sources": "BBC",
-      "body": "Employment scheme cuts would abandon a generation of young people, provider warns. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: BBC",
+        "Source: Deccan Chronicle",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-500168276191718359",
+      "category": "Governance & Schemes Desk",
+      "title": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories",
+      "tag": "CONFIRMED",
+      "sources": "MSME Africa",
+      "body": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: MSME Africa",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-751491235956133050",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
         "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-6777209493121129346",
+      "id": "art-gov-6271038360806927878",
       "category": "Governance & Schemes Desk",
-      "title": "Global Care Economy",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Global Care Economy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: 16 hours ago"
+        "Source: Adda247",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8620427674595492863",
+      "id": "art-gov-4223848151477293410",
       "category": "Governance & Schemes Desk",
-      "title": "Madhya Pradesh: Three years of progress and the road ahead",
+      "title": "Odisha job scam: Over 15 aspirants allegedly cheated of more than Rs 3 crore",
       "tag": "CONFIRMED",
-      "sources": "The New Indian Express",
-      "body": "Madhya Pradesh: Three years of progress and the road ahead. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Odisha TV",
+      "body": "Odisha job scam: Over 15 aspirants allegedly cheated of more than Rs 3 crore. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6895616092732848565",
-      "category": "Governance & Schemes Desk",
-      "title": "Modi govt giving youth direct role in shaping india's economic future: Sat Sharma",
-      "tag": "CONFIRMED",
-      "sources": "Greater Kashmir",
-      "body": "Modi govt giving youth direct role in shaping india's economic future: Sat Sharma. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Greater Kashmir",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7796787538943179932",
-      "category": "Governance & Schemes Desk",
-      "title": "UP CM gave Kanpur gift of 286 development projects worth more than Rs. 2,940 cr",
-      "tag": "CONFIRMED",
-      "sources": "Hindusthan Samachar English",
-      "body": "UP CM gave Kanpur gift of 286 development projects worth more than Rs. 2,940 cr. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Hindusthan Samachar English",
+        "Source: Odisha TV",
         "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-1007492829615132062",
+      "id": "art-gov-8439425772249676741",
       "category": "Governance & Schemes Desk",
-      "title": "Shabbir urges minorities to utilise government schemes for self-employment",
+      "title": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility",
       "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "Shabbir urges minorities to utilise government schemes for self-employment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Hindu",
-        "Update: 6 hours ago"
+        "Source: Jagran Josh",
+        "Update: 16 hours ago"
       ]
     }
   ]
