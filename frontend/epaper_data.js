@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7568911612909834432",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6931166662619417130",
+      "id": "art-top-751414312047436701",
       "category": "Jobs & Recruitment Desk",
       "title": "Mandi Samiti Sakti Assistant Grade-03 Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4561789124289909702",
+      "id": "art-top-1364639408619395858",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIT Durgapur Senior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3350358063875064898",
       "category": "Jobs & Recruitment Desk",
       "title": "BAU Sabour Young Professional I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5710802242684583003",
+      "id": "art-top-6828575681678594725",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6259188800943361349",
+      "id": "art-top-3201178397582452061",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Pune Recruitment 2026 – Apply Online for 3 NPDF, Senior Research Fellow Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1303563338124129126",
+      "id": "art-top-1155671392445153124",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-25491607674509721",
+      "id": "art-top-6680645823104544939",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-NIIST Recruitment 2026: Walk-in for 7 Vacancies",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2974245431098123732",
+      "id": "art-edt-6069691682799031163",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV Profit",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-8259636414719419443",
+      "id": "art-edt-686184033317922872",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3935083694546340070",
+      "id": "art-edt-8894106263024256833",
       "category": "Admit Cards & Exam Desk",
       "title": "RBSE 2027 Board Exams: Rajasthan Board Class 10, 12 timetable expected in January; check exam dates, admi",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3044605005420563117",
+      "id": "art-edt-1659311531006482300",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Admit Card 2026: Download Hall Ticket PDF at upessc.up.gov.in- Link Active Shortly",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1548509108350747308",
+      "id": "art-edt-1103912382429110773",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-3993933667661128912",
+      "id": "art-edt-2147053637323623063",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET 2026: Check Dress Code Rules, Permitted Items, Exam Guidelines",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5472996911508751667",
+      "id": "art-eco-6177716280944254131",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5328869557450661673",
+      "id": "art-eco-7496872217925470205",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6826795876726871008",
+      "id": "art-eco-1332275440737008188",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5790045123953128680",
+      "id": "art-eco-8795441408018880904",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada trade deal will boost exports, generate employment: BJP",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-Canada trade deal will boost exports, generate employment: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The New Indian Express",
-        "Timeline: 30 minutes ago"
+        "Timeline: 40 minutes ago"
       ]
     },
     {
-      "id": "art-eco-3337018740201298882",
+      "id": "art-eco-7664865058612224132",
       "category": "Economy & Industry Hiring",
       "title": "From tariff cuts to jobs and market access: Key questions on India-Canada trade pact answered | India News",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8413622901411053402",
+      "id": "art-eco-6885762323685260096",
       "category": "Economy & Industry Hiring",
-      "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
+      "title": "India's job market in 2026: The sectors hiring, the jobs shrinking and the skills in demand",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "CNBC TV18",
+      "body": "India's job market in 2026: The sectors hiring, the jobs shrinking and the skills in demand. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 23 hours ago"
+        "Source: CNBC TV18",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5836450355785051945",
+      "id": "art-gov-2574738952564618796",
       "category": "Governance & Schemes Desk",
       "title": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6189147909346906969",
+      "id": "art-gov-5478253215403410741",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List",
       "tag": "CONFIRMED",
@@ -501,23 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-8449909261947189015",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5371354514255305380",
+      "id": "art-gov-3906806396631115188",
       "category": "Governance & Schemes Desk",
       "title": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1147966014880762594",
+      "id": "art-gov-1944754294296809276",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com",
       "tag": "CONFIRMED",
@@ -541,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8231010140769885194",
+      "id": "art-gov-2614496148234856143",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4503819703291546840",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Police Constable Hall Ticket 2026: Prelims Dec 20",
       "tag": "CONFIRMED",
