@@ -1,5 +1,5 @@
 {
-  "timestamp": "13 Dec 2026 | 11:51 PM IST",
+  "timestamp": "14 Dec 2026 | 12:02 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -8,9 +8,9 @@
   "indices": [
     {
       "name": "BSE SENSEX",
-      "price": "84,623.56",
-      "change": "+111.06",
-      "percent": "+0.13%",
+      "price": "84,605.19",
+      "change": "+92.69",
+      "percent": "+0.11%",
       "is_up": true
     },
     {
