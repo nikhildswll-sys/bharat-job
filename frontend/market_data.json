@@ -1,5 +1,5 @@
 {
-  "timestamp": "13 Dec 2026 | 11:21 PM IST",
+  "timestamp": "13 Dec 2026 | 11:32 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -65,9 +65,9 @@
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 119.42,
-      "change": "-0.21",
-      "percent": "-0.18%",
+      "rate": 119.28,
+      "change": "-0.35",
+      "percent": "-0.29%",
       "is_up": false
     },
     {
@@ -83,19 +83,19 @@
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 64.19,
-      "change": "-0.11",
-      "percent": "-0.17%",
+      "rate": 64.21,
+      "change": "-0.09",
+      "percent": "-0.15%",
       "is_up": false
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 60.28,
-      "change": "+0.01",
-      "percent": "+0.02%",
-      "is_up": true
+      "rate": 60.22,
+      "change": "-0.05",
+      "percent": "-0.08%",
+      "is_up": false
     },
     {
       "name": "Singapore Dollar (SGD)",
