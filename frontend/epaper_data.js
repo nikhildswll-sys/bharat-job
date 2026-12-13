@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7254646244389050219",
+      "id": "art-top-1716628651860416304",
       "category": "Jobs & Recruitment Desk",
       "title": "Sanskrit Mahavidyalaya Rampur Principal Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8617950380811788475",
+      "id": "art-top-1817321166553106633",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Gandhinagar Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7075728125583337217",
+      "id": "art-top-3411632780153691545",
       "category": "Jobs & Recruitment Desk",
       "title": "Mandi Samiti Sakti Assistant Grade-03 Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7805819672954808038",
+      "id": "art-top-6424700369984664237",
       "category": "Jobs & Recruitment Desk",
       "title": "DRSC Karimnagar District Road Safety Coordinator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5515826807928822828",
+      "id": "art-top-2042064278631632251",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2221328152045699696",
+      "id": "art-top-6621683425070881455",
       "category": "Jobs & Recruitment Desk",
       "title": "BAU Sabour Young Professional I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4810799120190226021",
+      "id": "art-top-4359570421222235105",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8654927009370937898",
+      "id": "art-edt-4377127917400158064",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7631682034752012185",
+      "id": "art-edt-8039072043226679914",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -361,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3057435864258534522",
+      "id": "art-edt-4250217086991720316",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 7 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-2695624240356357663",
       "category": "Admit Cards & Exam Desk",
       "title": "RBSE 2027 Board Exams: Rajasthan Board Class 10, 12 timetable expected in January; check exam dates, admi",
       "tag": "REPORTED",
@@ -369,23 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RBSE 2027 Board Exams: Rajasthan Board Class 10, 12 timetable expected in January; check exam dates, admi. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-7284728729183306259",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RMS CET Application Form 2026-27 Out for Class 6 and 9: How to Apply Online",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "RMS CET Application Form 2026-27 Out for Class 6 and 9: How to Apply Online. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-7561059886598368818",
+      "id": "art-edt-595267190605004663",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT City Intimation Slip 2026 Out at upessc.up.gov.in, Direct Download Link",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3393798455576394600",
+      "id": "art-edt-8064447444150191128",
       "category": "Admit Cards & Exam Desk",
-      "title": "CSIR UGC NET December 2026: NTA releases admit card; check exam dates, timings",
+      "title": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CSIR UGC NET December 2026: NTA releases admit card; check exam dates, timings. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "MP TET 2026 exam date out: MPBSE schedules test for Dec 20; candidates can download admit card from 2 websites. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
+        "Source: Careers360",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-7032292098743965226",
+      "id": "art-eco-3412477134910811742",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4805401788731902250",
-      "category": "Economy & Industry Hiring",
-      "title": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2810653807936847439",
+      "id": "art-eco-718823454140523209",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8077683308234263560",
+      "id": "art-eco-3081875068605621688",
+      "category": "Economy & Industry Hiring",
+      "title": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India-Canada trade deal to boost exports, jobs, protect farmers: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-625133117021799389",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada trade deal will boost exports, generate employment: BJP",
       "tag": "REPORTED",
@@ -453,59 +453,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-Canada trade deal will boost exports, generate employment: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The New Indian Express",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-3739143320889965996",
+      "id": "art-eco-6062395432867614066",
       "category": "Economy & Industry Hiring",
-      "title": "Sudhanshu Trivedi: India-Canada CEPA to boost exports and jobs",
+      "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
       "tag": "REPORTED",
-      "sources": "The News Mill",
-      "body": "Sudhanshu Trivedi: India-Canada CEPA to boost exports and jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The News Mill",
-        "Timeline: 3 minutes ago"
+        "Source: India Today",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-8096537465520528971",
+      "id": "art-eco-8144656988513293144",
       "category": "Economy & Industry Hiring",
-      "title": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report",
+      "title": "From tariff cuts to jobs and market access: Key questions on India-Canada trade pact answered | India News",
       "tag": "REPORTED",
-      "sources": "Mashable India",
-      "body": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Hindustan Times",
+      "body": "From tariff cuts to jobs and market access: Key questions on India-Canada trade pact answered | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Mashable India",
-        "Timeline: 1 hour ago"
+        "Source: Hindustan Times",
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-6275314763947101599",
-      "category": "Governance & Schemes Desk",
-      "title": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-613414282265990131",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1752273383744572013",
+      "id": "art-gov-1516465111224584156",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -517,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1465240931047012105",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3071341066377105774",
+      "id": "art-gov-3256662376753513665",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -541,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1572224733518379783",
+      "id": "art-gov-3201853315442880619",
       "category": "Governance & Schemes Desk",
       "title": "Odisha job scam: Over 15 aspirants allegedly cheated of more than Rs 3 crore",
       "tag": "CONFIRMED",
@@ -550,6 +514,42 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Odisha TV",
         "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-4259730826234436692",
+      "category": "Governance & Schemes Desk",
+      "title": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9133724889427793463",
+      "category": "Governance & Schemes Desk",
+      "title": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "Telangana Police Constable Exam Date 2026 Out for 7139 Posts, Prelims Exam on 20 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7133391751312805060",
+      "category": "Governance & Schemes Desk",
+      "title": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce...",
+      "tag": "CONFIRMED",
+      "sources": "Bhaskar English",
+      "body": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bhaskar English",
+        "Update: 13 hours ago"
       ]
     }
   ]
