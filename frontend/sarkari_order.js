@@ -28,10 +28,10 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-ageqd-2026"
   ],
   "admit_cards": [
-    "upessc-up-tgt-07-2026",
     "rrb-ntpc-graduate-cen-06-2026",
-    "ibps-so-16th-june26",
+    "upessc-up-tgt-07-2026",
     "railway-rrb-ntpc-ug-level-07-2026",
+    "ibps-so-16th-june26",
     "upessc-up-pgt-teacher-sept26",
     "mpesb-mspstet-2026",
     "ctet-december-2024",
