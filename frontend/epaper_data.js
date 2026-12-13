@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-741538193178246837",
+      "id": "art-top-2050892594218064320",
       "category": "Jobs & Recruitment Desk",
       "title": "BAU Sabour Young Professional I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2610459211044287027",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2498389677449875839",
+      "id": "art-top-3662413767984369123",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Junior Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5021868327624521061",
+      "id": "art-top-3178642612980465110",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Mandi Senior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-9066836111209697880",
       "category": "Jobs & Recruitment Desk",
       "title": "Murshidabad University Recruitment 2026: Walk-in for 8 Vacancies",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Murshidabad University Recruitment 2026: Walk-in for 8 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
+        "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6610389826696483585",
+      "id": "art-top-693280737845400176",
       "category": "Jobs & Recruitment Desk",
       "title": "Maa Manikeshwari University Recruitment 2026: Walk-in for 12 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5661495930438447550",
+      "id": "art-top-5247575231683138653",
       "category": "Jobs & Recruitment Desk",
       "title": "AYJNISHD Recruitment 2026 - Apply Offline for 63 DEO, Assistant, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AYJNISHD Recruitment 2026 - Apply Offline for 63 DEO, Assistant, MTS and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
+        "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2367290197149732758",
+      "id": "art-top-5044197563978767162",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Jodhpur Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3520622212371711149",
+      "id": "art-edt-7039520263059985851",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Admit Card January 2027 for Foundation & Intermediate Exams Releasing Soon at eservices.icai.org; Know More",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CA Admit Card January 2027 for Foundation & Intermediate Exams Releasing Soon at eservices.icai.org; Know More. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 49 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-4563046266429465814",
+      "id": "art-edt-7177341496717183278",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET 2026 Admit Card Out: Check Important Details Mentioned On Hall Ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8431917786246333370",
+      "id": "art-edt-5536899105085603245",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in , Download December Hall Ticket PDF",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6953838495818509964",
+      "id": "art-edt-2306043178168788907",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET 2026 admit card out at mpbse.mponline.gov.in; download hall ticket",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5686360493632687642",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2650276953942792578",
+      "id": "art-edt-3633440687405275987",
       "category": "Admit Cards & Exam Desk",
       "title": "ICSI CS Executive, Professional admit card 2026 released at icsi.edu",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-516447348996555033",
+      "id": "art-edt-8875226567041267372",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "UP PGT admit card 2026 released at upsessc.up.gov.in: Check shift timings, direct link to download hall t. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5734302832648736293",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -421,31 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4159836440468816854",
-      "category": "Economy & Industry Hiring",
-      "title": "Smaller Cities Drive 75% New Frontline Jobs in India",
-      "tag": "REPORTED",
-      "sources": "Rediff MoneyWiz",
-      "body": "Smaller Cities Drive 75% New Frontline Jobs in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff MoneyWiz",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4018639264697051141",
-      "category": "Economy & Industry Hiring",
-      "title": "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit",
-      "tag": "REPORTED",
-      "sources": "Storyboard18",
-      "body": "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Storyboard18",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7262942163134030432",
+      "id": "art-eco-2801409018039513319",
       "category": "Economy & Industry Hiring",
       "title": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad",
       "tag": "REPORTED",
@@ -453,35 +429,59 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's next job hubs may be these smaller cities, not Bengaluru or Hyderabad. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1721300110386151621",
+      "category": "Economy & Industry Hiring",
+      "title": "Smaller Cities Drive 75% New Frontline Jobs in India",
+      "tag": "REPORTED",
+      "sources": "Rediff MoneyWiz",
+      "body": "Smaller Cities Drive 75% New Frontline Jobs in India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Rediff MoneyWiz",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-294056608537929485",
+      "category": "Economy & Industry Hiring",
+      "title": "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit",
+      "tag": "REPORTED",
+      "sources": "Storyboard18",
+      "body": "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Storyboard18",
         "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-3257124196772765390",
+      "id": "art-eco-4847771027432512851",
       "category": "Economy & Industry Hiring",
-      "title": "India's job market in 2026: The sectors hiring, the jobs shrinking and the skills in demand",
+      "title": "AI Reshapes India's Tech Jobs in 2026",
       "tag": "REPORTED",
-      "sources": "CNBC TV18",
-      "body": "India's job market in 2026: The sectors hiring, the jobs shrinking and the skills in demand. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "jeevanutsahnews.in",
+      "body": "AI Reshapes India's Tech Jobs in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: CNBC TV18",
-        "Timeline: 17 hours ago"
+        "Source: jeevanutsahnews.in",
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-3343559812260147483",
+      "id": "art-eco-5525139977538622360",
       "category": "Economy & Industry Hiring",
-      "title": "Three in four new frontline jobs in India came from outside four metros: WorkIndia report",
+      "title": "Frontline recruitment accelerates in India’s smaller cities",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Three in four new frontline jobs in India came from outside four metros: WorkIndia report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "FlipItMoney",
+      "body": "Frontline recruitment accelerates in India’s smaller cities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 11 hours ago"
+        "Source: FlipItMoney",
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-4685533081520059518",
+      "id": "art-gov-1621921998565645091",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7739929527672324863",
+      "id": "art-gov-5257778740527502875",
       "category": "Governance & Schemes Desk",
       "title": "Telangana Police Constable Hall Ticket 2026: Prelims Dec 20",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8677615417517357104",
+      "id": "art-gov-7042294362594064392",
       "category": "Governance & Schemes Desk",
       "title": "AP Police Recruitment 2026 Apply Online Closing Soon for 1534 Posts; Check Vacancy & Direct Link Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1110711794095536521",
+      "id": "art-gov-1528823213246279762",
       "category": "Governance & Schemes Desk",
       "title": "Hiring worse than expected in June, but White House says labor market on 'upward trajectory' - ABC News",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7438159820184302181",
+      "id": "art-gov-5843123994548000834",
       "category": "Governance & Schemes Desk",
       "title": "IBPS RRB PO Prelims Result 2026 Out: Check Status Till December 18, Mains Next",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-990142350261121424",
+      "id": "art-gov-3648251823476465554",
       "category": "Governance & Schemes Desk",
       "title": "PSSSB Jail Warder Result 2026 (OUT): Download Final Merit List PDF at sssb.punjab.gov.in",
       "tag": "CONFIRMED",
