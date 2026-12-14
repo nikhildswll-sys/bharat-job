@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7885339193078015345",
+      "id": "art-top-6662456182245234467",
       "category": "Jobs & Recruitment Desk",
       "title": "Sikkim University Project Associate - I Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Sikkim University Project Associate - I Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4105762303287197638",
+      "id": "art-top-3270796753774187789",
       "category": "Jobs & Recruitment Desk",
       "title": "Balmer Lawrie Senior Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1891992205114715512",
+      "id": "art-top-3280113435750177300",
       "category": "Jobs & Recruitment Desk",
       "title": "Department of Employment and Training Recruitment 2026: 2255 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6690229195336447056",
+      "id": "art-top-6642411803435045537",
       "category": "Jobs & Recruitment Desk",
       "title": "UIDAI Director Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UIDAI Director Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7799985360742883661",
+      "id": "art-top-329189449901874537",
       "category": "Jobs & Recruitment Desk",
       "title": "DCPU Support Persons Recruitment 2026 – Apply Offline for 20 Posts",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DCPU Support Persons Recruitment 2026 – Apply Offline for 20 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-496315300737188049",
+      "id": "art-top-1334647446480434857",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Goa Senior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Goa Senior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5874180548933317259",
+      "id": "art-top-6373781182556980660",
       "category": "Jobs & Recruitment Desk",
       "title": "ARI Research Associate - I Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ARI Research Associate - I Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 32 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7510337699241189654",
+      "id": "art-edt-6899420414813919972",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV Profit",
-        "Published: 23 hours ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-8633508613439318180",
+      "id": "art-edt-513001556404404808",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -361,31 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8930685829260316244",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8921104692357860496",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JKBOSE Class 10 result 2026: Education Minister to announce date today",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "JKBOSE Class 10 result 2026: Education Minister to announce date today. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-8736112965727290090",
+      "id": "art-edt-5697785361272951451",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams",
       "tag": "REPORTED",
@@ -397,7 +373,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8147249865464382654",
+      "id": "art-edt-5227978110687402472",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7148680473374880543",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JKBOSE Class 10 result 2026: Education Minister to announce date today",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "JKBOSE Class 10 result 2026: Education Minister to announce date today. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-2387440137766882744",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC admit card 2026 hall ticket expected to be released soon for 327 Assistant Manager, Junior Executive",
       "tag": "REPORTED",
@@ -409,19 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9040841210244285769",
+      "id": "art-eco-401808051903464925",
       "category": "Economy & Industry Hiring",
-      "title": "Accenture withdraws 80 IIT job offers over suspected malpractice, 50 students affected",
+      "title": "Why are American companies expanding operations in India while cutting jobs at home?",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "Accenture withdraws 80 IIT job offers over suspected malpractice, 50 students affected. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Why are American companies expanding operations in India while cutting jobs at home?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 2 hours ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-7383083309164778329",
+      "id": "art-eco-4337117396062114050",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1097623144948253613",
+      "id": "art-eco-5792190401841337423",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4826427477868922061",
+      "id": "art-eco-9135515556995207659",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada trade deal will boost exports, generate employment: BJP",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-134527197204043182",
+      "id": "art-eco-8883478682218574799",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada pact may rebuild student confidence, open skilled job pathways",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3372298990064131784",
+      "id": "art-eco-7193353444733698389",
       "category": "Economy & Industry Hiring",
       "title": "Sudhanshu Trivedi hails India-Canada CEPA as major boost for Indian exports and jobs",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-817829879359364963",
+      "id": "art-gov-652229053305703408",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2906910575327713205",
+      "id": "art-gov-7150648382013765141",
       "category": "Governance & Schemes Desk",
       "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2087425520532969407",
+      "id": "art-gov-1547352719345177525",
       "category": "Governance & Schemes Desk",
       "title": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7118367140296971104",
+      "id": "art-gov-3082573753905306760",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7769255640308554772",
+      "id": "art-gov-5564733739081475711",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6093536362647973737",
+      "id": "art-gov-4047834807886157863",
       "category": "Governance & Schemes Desk",
       "title": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts",
       "tag": "CONFIRMED",
