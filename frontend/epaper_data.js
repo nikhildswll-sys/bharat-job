@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1677291398831525203",
+      "id": "art-top-2212881640010146975",
       "category": "Jobs & Recruitment Desk",
       "title": "IIEST Shibpur Field Worker Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,25 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIEST Shibpur Field Worker Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 42 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3963219569781306501",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NITC Recruitment 2026: 6 Hostel Attendant & Other Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NITC Recruitment 2026: 6 Hostel Attendant & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-914410298009601648",
+      "id": "art-top-7284419532365123602",
       "category": "Jobs & Recruitment Desk",
       "title": "BOBCAPS Digital Business Development Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2841905116356096969",
+      "id": "art-top-6504074275905292106",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JIPMER Project Technical Support II (Pharmacology) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JIPMER Project Technical Support II (Pharmacology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 52 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3584398903799136682",
       "category": "Jobs & Recruitment Desk",
       "title": "DCPC Deputy Industrial Advisor Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
@@ -298,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9072511554871565546",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JIPMER Project Technical Support II (Pharmacology) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JIPMER Project Technical Support II (Pharmacology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7531165446097999596",
+      "id": "art-top-4539704153139692742",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Guwahati Research Associate (I) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Guwahati Research Associate (I) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 32 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9005044841671678017",
+      "id": "art-top-6505310724037471237",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Sri City Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1059929277563205480",
+      "id": "art-top-7906354755123687180",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BOBCAPS Customer Service Executive Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BOBCAPS Customer Service Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7406388508037858582",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7819376267763145950",
+      "id": "art-edt-7917522974995190173",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6235356411262741805",
+      "id": "art-edt-5500035533172404305",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8492809241495920882",
+      "id": "art-edt-8726116949220209932",
       "category": "Admit Cards & Exam Desk",
       "title": "GUJCET 2027 registration: Apply online from December 16; Exam in March 2027",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1268850777780351016",
+      "id": "art-edt-3873987974132308996",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5502618595232770538",
+      "id": "art-edt-5468236229408198486",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Gujarat 2026-27: Admit Card Out, Exam Date, Sample Paper, Result",
       "tag": "REPORTED",
@@ -409,19 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6210371609118871485",
+      "id": "art-eco-4680722453662611061",
       "category": "Economy & Industry Hiring",
-      "title": "PM Modi highlights opportunities under India-Canada CEPA, says agreement will boost trade and jobs",
+      "title": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros",
       "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "PM Modi highlights opportunities under India-Canada CEPA, says agreement will boost trade and jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD News",
-        "Timeline: 1 hour ago"
+        "Source: Livemint",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-2978161982826829863",
+      "id": "art-eco-6452935506312888271",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: Where The Jobs Are And Aren't As India Heads Into 2027",
       "tag": "REPORTED",
@@ -433,7 +433,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5392983400729411098",
+      "id": "art-eco-1441173779268988634",
+      "category": "Economy & Industry Hiring",
+      "title": "PM Modi highlights opportunities under India-Canada CEPA, says agreement will boost trade and jobs",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "PM Modi highlights opportunities under India-Canada CEPA, says agreement will boost trade and jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-1457426323197654783",
+      "category": "Economy & Industry Hiring",
+      "title": "With various FTAs in place, exports to bring in scale and jobs: Rajiv Gauba, Member, NITI Aayog",
+      "tag": "REPORTED",
+      "sources": "ANI News",
+      "body": "With various FTAs in place, exports to bring in scale and jobs: Rajiv Gauba, Member, NITI Aayog. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ANI News",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-9087368412446581875",
       "category": "Economy & Industry Hiring",
       "title": "Why are American companies expanding operations in India while cutting jobs at home?",
       "tag": "REPORTED",
@@ -445,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5920073269177317189",
+      "id": "art-eco-4489430840495531208",
       "category": "Economy & Industry Hiring",
       "title": "Shivakumar promises to constitute panel to examine private-sector job quotas for Kannadigas | India News",
       "tag": "REPORTED",
@@ -454,102 +478,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Hindustan Times",
         "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8155325734534434462",
-      "category": "Economy & Industry Hiring",
-      "title": "With various FTAs in place, exports to bring in scale and jobs: Rajiv Gauba, Member, NITI Aayog",
-      "tag": "REPORTED",
-      "sources": "ANI News",
-      "body": "With various FTAs in place, exports to bring in scale and jobs: Rajiv Gauba, Member, NITI Aayog. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ANI News",
-        "Timeline: 56 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-4467483799580299433",
-      "category": "Economy & Industry Hiring",
-      "title": "Rs 23 Lakh Job Offer, Then A Shock: Why Accenture Dropped IIT Students After Selection",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Rs 23 Lakh Job Offer, Then A Shock: Why Accenture Dropped IIT Students After Selection. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7132569623617874367",
-      "category": "Governance & Schemes Desk",
-      "title": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-5587489900410212696",
-      "category": "Governance & Schemes Desk",
-      "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
-      "tag": "CONFIRMED",
-      "sources": "jeevanutsahnews.in",
-      "body": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: jeevanutsahnews.in",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3481603625769098167",
-      "category": "Governance & Schemes Desk",
-      "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
-      "tag": "CONFIRMED",
-      "sources": "Deccan Chronicle",
-      "body": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Deccan Chronicle",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2886970002309409921",
-      "category": "Governance & Schemes Desk",
-      "title": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce...",
-      "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Bhaskar English",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-9111180580386491878",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3765226118799113905",
-      "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
       ]
     }
   ]

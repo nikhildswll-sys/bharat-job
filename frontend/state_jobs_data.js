@@ -903,12 +903,12 @@ window.ROZGAR_STATE_JOBS = [
         "official_portal": "https://hssc.gov.in",
         "post_date": "14/12/2614/12/2026",
         "title": "WAPCOS",
-        "post_name": "WAPCOS Vacancy 2026 - 163 Field Supervisor, Field Engineer and More PostsWAPCOS Vacancy 2026",
-        "vacancies": "Field Supervisor, Field Engineer and More – 163 Posts",
-        "qualification": "163 Posts",
-        "last_date": "Diploma, B.Tech/B.E, MBA/PGDM, MCA, CA, ICWA",
-        "notification_url": "https://rep.wapcos.co.in/careers/WAPCOS/HR/TPI%20&%20RDSS/TECH/2026//",
-        "apply_url": "https://rep.wapcos.co.in/careers/WAPCOS/HR/TPI%20&%20RDSS/TECH/2026//",
+        "post_name": "WAPCOS Vacancy 2026 - 184 Engineer, Field Supervisor and Other Posts PostsWAPCOS Vacancy 2026",
+        "vacancies": "Engineer, Field Supervisor and Other Posts – 184 Posts",
+        "qualification": "184 Posts",
+        "last_date": "B.Tech/B.E, Diploma, CA, ICWA, MBA/PGDM, MCA",
+        "notification_url": "https://hssc.gov.in",
+        "apply_url": "https://hssc.gov.in",
         "status": "Application Open"
     },
     {
