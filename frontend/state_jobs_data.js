@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 7
+        "count": 8
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 5
+        "count": 6
     }
 };
 
@@ -895,6 +895,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-nhpc-14-12-2614-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "14/12/2614/12/2026",
+        "title": "NHPC",
+        "post_name": "NHPC Vacancy 2026 - 136 Graduate Apprentice, Diploma Apprentice and More PostsNHPC Vacancy 2026",
+        "vacancies": "Graduate Apprentice, Diploma Apprentice and More – 136 Posts",
+        "qualification": "136 Posts",
+        "last_date": "B.Tech/B.E, MBA/PGDM, Diploma, ITI, B.Sc, B.Com, M.A, LLB, GNM, MSW, PGDM",
+        "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797243920_8498.pdf",
+        "apply_url": "https://nats.education.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-mcgmc-08-12-2608-12-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1351,6 +1368,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, MBA/PGDM",
         "notification_url": "https://rimsranchi.ac.in/",
         "apply_url": "https://rimsranchi.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-echs-uttarakhand-14-12-2614-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "14/12/2614/12/2026",
+        "title": "ECHS Uttarakhand",
+        "post_name": "ECHS Uttarakhand Vacancy 2026 - 33 Driver, Peon and More PostsECHS Uttarakhand Vacancy 2026",
+        "vacancies": "Driver, Peon and More – 33 Posts",
+        "qualification": "33 Posts",
+        "last_date": "8TH, Graduate, B.Sc, BDS, D.Pharm, Diploma, DMLT, DNB, GNM, MBBS, MS/MD",
+        "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20joshimath.pdf",
+        "apply_url": "https://www.echs.gov.in",
         "status": "Application Open"
     },
     {
