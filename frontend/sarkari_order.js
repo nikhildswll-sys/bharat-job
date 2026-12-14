@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "sav-class-6th-admission-august26"
   ],
   "results": [
+    "uptet-2026",
     "ssc-chte-2025",
     "allahabad-high-court-ro-aro-ca-2026",
     "uppsc-pre-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "ibps-clerk-16th-2026",
     "upsc-engineering-services-final-result-2025",
     "cci-various-post-2026",
-    "upsssc-health-worker-2026",
-    "upcisb-cooperative-bank-2026"
+    "upsssc-health-worker-2026"
   ],
   "answer_keys": [
     "bihar-bssc-stenographer-recruitment-2025-chk",
