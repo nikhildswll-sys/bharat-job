@@ -52,9 +52,10 @@ window.SARKARI_SLUG_ORDER = {
     "sav-class-6th-admission-august26",
     "cisf-paramadical-june-2026",
     "crpf-constable-tradesman-apr26",
-    "ahc-ro-aro-ca-june2026"
+    "3ht2a62m"
   ],
   "results": [
+    "allahabad-high-court-ro-aro-ca-2026",
     "uppsc-pre-2026",
     "ibps-rrb-15th-2026",
     "kvs-nvs-teaching-non-teaching-2026",
@@ -78,10 +79,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-engineering-services-final-result-2025",
     "cci-various-post-2026",
     "upsssc-health-worker-2026",
-    "upcisb-cooperative-bank-2026",
-    "up-special-tet-exam"
+    "upcisb-cooperative-bank-2026"
   ],
   "answer_keys": [
+    "allahabad-high-court-ro-aro-ca",
     "uppsc-pre",
     "clat",
     "ssc-je",
@@ -95,8 +96,7 @@ window.SARKARI_SLUG_ORDER = {
     "rpsc-ras",
     "upessc-prt-assistant-teacher",
     "ssc-cpo-si-paper-i",
-    "cisf-constable-tradesmen-trade-test-dv-admit-card",
-    "cisf-constable-driver-trade-test-dv-admit-card"
+    "cisf-constable-tradesmen-trade-test-dv-admit-card"
   ],
   "syllabus": [
     "ctet-september",

@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-12-14 06:21:33 UTC
+ * Last Updated: 2026-12-14 06:31:50 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3282,26 +3282,6 @@ window.ROZGAR_SCHEMES_DATA = [
         ]
     },
     {
-        "id": "up-special-tet-2026",
-        "title": "UP Special TET E-Certificate 2026 – Out",
-        "hindi_title": "UP Special TET E-Certificate 2026 – Out",
-        "category": "student",
-        "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
-        "stipend": "Official Online Certificate / Degree Download",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "UP Special TET E-Certificate 2026 – Out ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "tags": [
-            "student",
-            "yojana",
-            "sarkari",
-            "up special tet 2026"
-        ]
-    },
-    {
         "id": "nielit-ccc-exam-2026",
         "title": "NIELIT CCC Online Form, Admit Card, Result 2026",
         "hindi_title": "NIELIT CCC Online Form, Admit Card, Result 2026",
@@ -3559,6 +3539,26 @@ window.ROZGAR_SCHEMES_DATA = [
             "yojana",
             "sarkari",
             "muit diploma admissions online form 2025"
+        ]
+    },
+    {
+        "id": "muit-admissions-online-form-2025",
+        "title": "MUIT Admissions Online Form 2025",
+        "hindi_title": "MUIT Admissions Online Form 2025",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "MUIT Admissions Online Form 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "muit admissions online form 2025"
         ]
     }
 ];

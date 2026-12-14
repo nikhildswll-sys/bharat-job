@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-indian-navy-14-12-2614-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "14/12/2614/12/2026",
+        "title": "Indian Navy",
+        "post_name": "Indian Navy Vacancy 2026 - 60 10+2 B.Tech Cadet Entry PostsIndian Navy 10+2 B.Tech Cadet Entry Vacancy 2026",
+        "vacancies": "10+2 B.Tech Cadet Entry – 60 Posts",
+        "qualification": "60 Posts",
+        "last_date": "12TH, B.Tech/B.E",
+        "notification_url": "https://www.joinindiannavy.gov.in/",
+        "apply_url": "https://www.joinindiannavy.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-bcas-14-12-2614-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Other",
         "notification_url": "https://home.wb.gov.in/public/uploads/notices/2026/notice_88_20261001.pdf",
         "apply_url": "https://bprd.mha.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-hurl-07-12-2607-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "07/12/2607/12/2026",
-        "title": "HURL",
-        "post_name": "HURL Vacancy 2026 - 80 Executive, Non-Executive & FTC PostsHURL Vacancy 2026",
-        "vacancies": "Executive, Non-Executive & FTC – 80 Posts",
-        "qualification": "80 Posts",
-        "last_date": "Graduate, B.Tech/B.E, Diploma, LLB, MBA/PGDM, MBBS, MCA, MSW",
-        "notification_url": "https://hrms.hurl.net.in/files/Advt%20E-06-26%20-%20final7d6ec1.pdf",
-        "apply_url": "https://hrms.hurl.net.in/files/Advt%20E-06-26%20-%20final7d6ec1.pdf",
         "status": "Application Open"
     },
     {
