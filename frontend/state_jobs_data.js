@@ -90,7 +90,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "Indian Navy Vacancy 2026 - 60 10+2 B.Tech Cadet Entry PostsIndian Navy 10+2 B.Tech Cadet Entry Vacancy 2026",
         "vacancies": "10+2 B.Tech Cadet Entry – 60 Posts",
         "qualification": "60 Posts",
-        "last_date": "12TH, B.Tech/B.E",
+        "last_date": "12TH",
         "notification_url": "https://www.joinindiannavy.gov.in/",
         "apply_url": "https://www.joinindiannavy.gov.in/",
         "status": "Application Open"
