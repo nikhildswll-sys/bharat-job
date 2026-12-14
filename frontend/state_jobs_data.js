@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 6
+        "count": 7
     }
 };
 
@@ -1371,6 +1371,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-csir-cbri-14-12-2614-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "14/12/2614/12/2026",
+        "title": "CSIR-CBRI",
+        "post_name": "CSIR-CBRI Vacancy 2026 - 49 Electrician, Medical Lab Technician and More PostsCSIR-CBRI Vacancy 2026",
+        "vacancies": "Electrician, Medical Lab Technician and More – 49 Posts",
+        "qualification": "49 Posts",
+        "last_date": "10TH, ITI",
+        "notification_url": "https://cbri.res.in/wp-content/uploads/2026/12/Technician-advt.-F.pdf",
+        "apply_url": "https://www.cbri.res.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-echs-uttarakhand-14-12-2614-12-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -1405,7 +1422,7 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "uttarakhand-csir-cbri-14-12-2614-12-2026",
+        "id": "uttarakhand-csir-cbri-14-12-2614-12-2026-2",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
         "state_badge": "Uttarakhand",

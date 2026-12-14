@@ -4,8 +4,9 @@ window.SARKARI_SLUG_ORDER = {
     "up-cm-kamal-yojana",
     "assam-rifles-technical-tradesman-2026",
     "up-police-constable",
-    "afcat-01-2027-nov26",
     "up-police-sub-inspector-dec26",
+    "indian-navy-102-b-tech-july-2027",
+    "afcat-01-2027-nov26",
     "rbi-officer-grade-a-2026",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
@@ -24,8 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-cds-i-2027",
     "iocl-panipath-refinary-apprentice-2026",
     "ccl-apprentice-2026",
-    "pspcl-lineman-apprentice-2026",
-    "bpsc-aedo-nov26"
+    "pspcl-lineman-apprentice-2026"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-cen-06-2026",
