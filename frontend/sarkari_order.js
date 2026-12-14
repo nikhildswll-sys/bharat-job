@@ -1,15 +1,15 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "assam-rifles-technical-tradesman-2026",
+    "up-police-constable",
+    "afcat-01-2027-nov26",
     "up-police-sub-inspector-dec26",
     "rbi-officer-grade-a-2026",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
     "up-polytechnic-jeecup",
-    "assam-rifles-technical-tradesman-2026",
-    "afcat-01-2027-nov26",
     "asrb-icar-technical-assistant-2026",
-    "up-police-constable",
     "exim-bank-mt-manager-2026",
     "up-anganwadi-bharti-2026",
     "nscl-national-seeds-2026",
@@ -28,13 +28,13 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-ageqd-2026"
   ],
   "admit_cards": [
-    "rrb-ntpc-graduate-cen-06-2026",
     "upessc-up-tgt-07-2026",
+    "rrb-ntpc-graduate-cen-06-2026",
+    "upessc-up-pgt-teacher-sept26",
+    "ctet-december-2024",
     "railway-rrb-ntpc-ug-level-07-2026",
     "ibps-so-16th-june26",
-    "upessc-up-pgt-teacher-sept26",
     "mpesb-mspstet-2026",
-    "ctet-december-2024",
     "ssc-chsl-sep-2026",
     "upsc-epfo-apfc-august26",
     "nta-csir-ugc-net-dec2026",
@@ -99,8 +99,8 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-driver-trade-test-dv-admit-card"
   ],
   "syllabus": [
-    "asrb-icar-technical-assistant",
     "ctet-september",
+    "asrb-icar-technical-assistant",
     "rrb-isolated-categories",
     "uppsc-various-posts",
     "rrb-je",
