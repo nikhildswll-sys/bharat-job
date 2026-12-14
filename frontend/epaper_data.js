@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2946126235892922767",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HPNLU Field Investigator Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HPNLU Field Investigator Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 38 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3645966269058024846",
+      "id": "art-top-1402891770841003941",
       "category": "Jobs & Recruitment Desk",
       "title": "BBMKU Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3463520897302273127",
+      "id": "art-top-6015968935297197085",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Kolkata Recruitment 2026 – Apply for 2 Senior Research Fellow, Research Associate Posts",
       "tag": "CONFIRMED",
@@ -280,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IISER Kolkata Recruitment 2026 – Apply for 2 Senior Research Fellow, Research Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 minutes ago",
+        "Reported: 22 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2032151610768101347",
+      "id": "art-top-486204249554159150",
       "category": "Jobs & Recruitment Desk",
       "title": "KSCSTE NATPAC Project Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KSCSTE NATPAC Project Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 23 minutes ago",
+        "Reported: 33 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7216137117994088306",
+      "id": "art-top-1531411748912155444",
       "category": "Jobs & Recruitment Desk",
       "title": "CEG Cybersecurity Internship Recruitment 2026: 5 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CEG Cybersecurity Internship Recruitment 2026: 5 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-258084747638313586",
+      "id": "art-top-9065095162821352237",
       "category": "Jobs & Recruitment Desk",
       "title": "NSI Kanpur Assistant Professor Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
@@ -319,25 +306,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NSI Kanpur Assistant Professor Recruitment 2026: 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 29 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3360054934576191536",
+      "id": "art-top-8475493564725538999",
       "category": "Jobs & Recruitment Desk",
-      "title": "CWC Admit Card 2026 Out - Download Assistant Manager and Junior Executive Hall Ticket",
+      "title": "NSKFDC Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CWC Admit Card 2026 Out - Download Assistant Manager and Junior Executive Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NSKFDC Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3214936311300555326",
+      "id": "art-top-4216078327790559741",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Balmer Lawrie Senior Associate Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Balmer Lawrie Senior Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-8458092560101578779",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1625708791051238327",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7822372874529726230",
+      "id": "art-edt-2855480305111894037",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +361,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6830848227218521857",
+      "id": "art-edt-6328043229011910271",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5966934888617923001",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JKBOSE Class 10 result 2026: Education Minister to announce date today",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "JKBOSE Class 10 result 2026: Education Minister to announce date today. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 27 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-3604566468245039154",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams",
       "tag": "REPORTED",
@@ -385,19 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2815154452923954490",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JKBOSE Class 10 result 2026: Education Minister to announce date today",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "JKBOSE Class 10 result 2026: Education Minister to announce date today. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 18 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-519200982960897017",
+      "id": "art-edt-695208711280749210",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC admit card 2026 hall ticket expected to be released soon for 327 Assistant Manager, Junior Executive",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CWC admit card 2026 hall ticket expected to be released soon for 327 Assistant Manager, Junior Executive. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-1854738935899460671",
+      "id": "art-eco-5476207738232968182",
       "category": "Economy & Industry Hiring",
       "title": "Accenture withdraws 80 IIT job offers over suspected malpractice, 50 students affected",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Accenture withdraws 80 IIT job offers over suspected malpractice, 50 students affected. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 57 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-7712496247983636928",
+      "id": "art-eco-2272472837030789934",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4265568986793331768",
+      "id": "art-eco-3554370890857602933",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada trade deal will boost exports, generate employment: BJP",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4224125209146428546",
-      "category": "Economy & Industry Hiring",
-      "title": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report",
-      "tag": "REPORTED",
-      "sources": "Mashable India",
-      "body": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Mashable India",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4916195218719448516",
+      "id": "art-eco-300653595607253560",
       "category": "Economy & Industry Hiring",
       "title": "Kroger faces US heat over 3,000 layoffs, India hiring; senator demands answers by Dec 21",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-779917125777403166",
+      "id": "art-eco-995752145443894345",
+      "category": "Economy & Industry Hiring",
+      "title": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report",
+      "tag": "REPORTED",
+      "sources": "Mashable India",
+      "body": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Mashable India",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2201630277855872064",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2047889730630583987",
+      "id": "art-gov-8097997267478835159",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-952781050769397668",
+      "id": "art-gov-297678181388319365",
       "category": "Governance & Schemes Desk",
       "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
@@ -505,51 +505,51 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7454917562866024658",
+      "id": "art-gov-5069409218028037347",
       "category": "Governance & Schemes Desk",
-      "title": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories",
+      "title": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility",
       "tag": "CONFIRMED",
-      "sources": "MSME Africa",
-      "body": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: MSME Africa",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3413153744542841746",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7118190379113862052",
-      "category": "Governance & Schemes Desk",
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7466168508823406103",
+      "id": "art-gov-7100344819499150470",
       "category": "Governance & Schemes Desk",
-      "title": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts",
+      "title": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 8 hours ago"
+        "Source: AglaSem News",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5431794737844131968",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2394745082195964731",
+      "category": "Governance & Schemes Desk",
+      "title": "Telangana Police Constable Hall Ticket 2026: Prelims Dec 20",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Telangana Police Constable Hall Ticket 2026: Prelims Dec 20. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: Yesterday"
       ]
     }
   ]
