@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "15 Dec 2026 | 04:11 AM IST",
+    "timestamp": "15 Dec 2026 | 04:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -70,8 +70,8 @@ window.ROZGAR_MARKET = {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 118.42,
-            "change": "-0.86",
+            "rate": 118.43,
+            "change": "-0.85",
             "percent": "-0.72%",
             "is_up": false
         },
@@ -160,7 +160,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Barrel",
             "price": "$84.52 (₹7,790)",
             "raw_price": 84.52,
-            "percent": "-0.29%",
+            "percent": "-0.31%",
             "is_up": false
         }
     ],
