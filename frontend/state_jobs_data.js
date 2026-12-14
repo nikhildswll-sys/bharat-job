@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 8
+        "count": 9
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -895,6 +895,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-wapcos-14-12-2614-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "14/12/2614/12/2026",
+        "title": "WAPCOS",
+        "post_name": "WAPCOS Vacancy 2026 - 163 Field Supervisor, Field Engineer and More PostsWAPCOS Vacancy 2026",
+        "vacancies": "Field Supervisor, Field Engineer and More – 163 Posts",
+        "qualification": "163 Posts",
+        "last_date": "Diploma, B.Tech/B.E, MBA/PGDM, MCA, CA, ICWA",
+        "notification_url": "https://rep.wapcos.co.in/careers/WAPCOS/HR/TPI%20&%20RDSS/TECH/2026//",
+        "apply_url": "https://rep.wapcos.co.in/careers/WAPCOS/HR/TPI%20&%20RDSS/TECH/2026//",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-nhpc-14-12-2614-12-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1379,10 +1396,10 @@ window.ROZGAR_STATE_JOBS = [
         "official_portal": "https://sssc.uk.gov.in",
         "post_date": "14/12/2614/12/2026",
         "title": "CSIR-CBRI",
-        "post_name": "CSIR-CBRI Vacancy 2026 - 49 Electrician, Medical Lab Technician and More PostsCSIR-CBRI Vacancy 2026",
-        "vacancies": "Electrician, Medical Lab Technician and More – 49 Posts",
+        "post_name": "CSIR-CBRI Vacancy 2026 - 49 Technician PostsCSIR-CBRI Technician Vacancy 2026",
+        "vacancies": "Technician – 49 Posts",
         "qualification": "49 Posts",
-        "last_date": "10TH, ITI",
+        "last_date": "ITI",
         "notification_url": "https://cbri.res.in/wp-content/uploads/2026/12/Technician-advt.-F.pdf",
         "apply_url": "https://www.cbri.res.in/",
         "status": "Application Open"
