@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-grid-india-14-12-2614-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "14/12/2614/12/2026",
+        "title": "GRID India",
+        "post_name": "GRID India Vacancy 2026 - 52 Graduate Apprentice PostsGRID India Graduate Apprentice Vacancy 2026",
+        "vacancies": "Graduate Apprentice – 52 Posts",
+        "qualification": "52 Posts",
+        "last_date": "B.Tech/B.E, B.Sc, B.Com, B.A, B.B.A",
+        "notification_url": "https://webcdn.grid-india.in/files/grdw/2026/12/Advt%20Apprentice%202026-27%20-%20FINAL_196.pdf",
+        "apply_url": "https://webcdn.grid-india.in/files/grdw/2026/12/Advt%20Apprentice%202026-27%20-%20FINAL_196.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-indian-navy-14-12-2614-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS",
         "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf",
         "apply_url": "https://www.esic.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-bprd-08-12-2608-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "BPRD",
-        "post_name": "BPRD Vacancy 2026 - 98 Stenographer, Staff Nurse and More PostsBPRD Vacancy 2026",
-        "vacancies": "Stenographer, Staff Nurse and More – 98 Posts",
-        "qualification": "98 Posts",
-        "last_date": "Other",
-        "notification_url": "https://home.wb.gov.in/public/uploads/notices/2026/notice_88_20261001.pdf",
-        "apply_url": "https://bprd.mha.gov.in/",
         "status": "Application Open"
     },
     {
