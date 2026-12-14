@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "15 Dec 2026 | 04:41 AM IST",
+    "timestamp": "15 Dec 2026 | 04:51 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -70,8 +70,8 @@ window.ROZGAR_MARKET = {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 118.4,
-            "change": "-0.88",
+            "rate": 118.39,
+            "change": "-0.89",
             "percent": "-0.74%",
             "is_up": false
         },
@@ -88,9 +88,9 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 63.87,
-            "change": "-0.33",
-            "percent": "-0.51%",
+            "rate": 63.88,
+            "change": "-0.32",
+            "percent": "-0.50%",
             "is_up": false
         },
         {
@@ -108,7 +108,7 @@ window.ROZGAR_MARKET = {
             "symbol": "S$",
             "rate": 70.95,
             "change": "-0.26",
-            "percent": "-0.36%",
+            "percent": "-0.37%",
             "is_up": false
         },
         {
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹124,790",
-            "raw_price": 124790.0,
-            "percent": "-0.15%",
+            "price": "₹124,720",
+            "raw_price": 124720.0,
+            "percent": "-0.19%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹114,310",
-            "raw_price": 114310.0,
-            "percent": "-0.15%",
+            "price": "₹114,240",
+            "raw_price": 114240.0,
+            "percent": "-0.19%",
             "is_up": false
         },
         {
@@ -152,7 +152,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-0.32%",
+            "percent": "-0.53%",
             "is_up": false
         },
         {
