@@ -82,6 +82,7 @@ window.SARKARI_SLUG_ORDER = {
     "upcisb-cooperative-bank-2026"
   ],
   "answer_keys": [
+    "bihar-bssc-stenographer-recruitment-2025-chk",
     "allahabad-high-court-ro-aro-ca",
     "uppsc-pre",
     "clat",
@@ -95,8 +96,7 @@ window.SARKARI_SLUG_ORDER = {
     "bsf-constable-tradesman",
     "rpsc-ras",
     "upessc-prt-assistant-teacher",
-    "ssc-cpo-si-paper-i",
-    "cisf-constable-tradesmen-trade-test-dv-admit-card"
+    "ssc-cpo-si-paper-i"
   ],
   "syllabus": [
     "ctet-september",

@@ -906,7 +906,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "NHPC Vacancy 2026 - 136 Graduate Apprentice, Diploma Apprentice and More PostsNHPC Vacancy 2026",
         "vacancies": "Graduate Apprentice, Diploma Apprentice and More – 136 Posts",
         "qualification": "136 Posts",
-        "last_date": "B.Tech/B.E, MBA/PGDM, Diploma, ITI, B.Sc, B.Com, M.A, LLB, GNM, MSW, PGDM",
+        "last_date": "B.Com, B.Sc, B.Tech/B.E, Diploma, GNM, ITI, LLB, MBA/PGDM",
         "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797243920_8498.pdf",
         "apply_url": "https://nats.education.gov.in",
         "status": "Application Open"
