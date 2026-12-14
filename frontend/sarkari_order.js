@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "pspcl-lineman-apprentice-2026"
   ],
   "admit_cards": [
+    "nicl-ao-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "upessc-up-tgt-07-2026",
     "ctet-december-2024",
@@ -51,10 +52,10 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bssc-field-assistant-pre-result-2026",
     "bhel-artisan-various-trade-oct26",
     "sav-class-6th-admission-august26",
-    "cisf-paramadical-june-2026",
-    "crpf-constable-tradesman-apr26"
+    "cisf-paramadical-june-2026"
   ],
   "results": [
+    "ssc-chte-2025",
     "allahabad-high-court-ro-aro-ca-2026",
     "uppsc-pre-2026",
     "ibps-rrb-15th-2026",
@@ -64,7 +65,6 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-forester-2026",
     "rssb-jamadar-grade-ii-2026",
     "upsc-ies-iss-2026",
-    "nicl-ao-2026",
     "bihar-stet-2026",
     "skau-non-teaching-2026",
     "rpsc-ras-2026",
