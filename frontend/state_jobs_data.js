@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-aees-14-12-2614-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "14/12/2614/12/2026",
+        "title": "AEES",
+        "post_name": "AEES Vacancy 2026 - 71 Post Graduate Teacher (PGT) and Trained Graduate Teacher (TGT) PostsAEES Vacancy 2026",
+        "vacancies": "Post Graduate Teacher (PGT) and Trained Graduate Teacher (TGT) – 71 Posts",
+        "qualification": "71 Posts",
+        "last_date": "B.Sc, M.Sc, B.A, B.Ed",
+        "notification_url": "https://www.aees.gov.in/DOCUMENTS/rv/PGT%20%20TGT%20promotion%20circular%20for%20vacancy%20year%202025.pdf",
+        "apply_url": "https://www.aees.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-exim-bank-12-12-2612-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/1601578120.pdf",
         "apply_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/1601578120.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mbpa-19-11-2619-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "19/11/2619/11/2026",
-        "title": "MbPA",
-        "post_name": "MbPA Vacancy 2026 - 48 Graduate Apprentice PostsMbPA Graduate Apprentice Vacancy 2026",
-        "vacancies": "Graduate Apprentice – 48 Posts",
-        "qualification": "48 Posts",
-        "last_date": "B.A, BCA, B.Com, B.Sc",
-        "notification_url": "https://mumbaiport.gov.in/WriteReadData/RTF1984/1795013754.pdf",
-        "apply_url": "https://nats.education.gov.in",
         "status": "Application Open"
     },
     {
