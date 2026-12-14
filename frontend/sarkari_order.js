@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "up-cm-kamal-yojana",
     "assam-rifles-technical-tradesman-2026",
     "up-police-constable",
     "afcat-01-2027-nov26",
@@ -24,15 +25,14 @@ window.SARKARI_SLUG_ORDER = {
     "iocl-panipath-refinary-apprentice-2026",
     "ccl-apprentice-2026",
     "pspcl-lineman-apprentice-2026",
-    "bpsc-aedo-nov26",
-    "bpsc-ageqd-2026"
+    "bpsc-aedo-nov26"
   ],
   "admit_cards": [
-    "cwc-assistant-manager-junior-executive-2026",
-    "upessc-up-tgt-07-2026",
     "rrb-ntpc-graduate-cen-06-2026",
-    "upessc-up-pgt-teacher-sept26",
+    "upessc-up-tgt-07-2026",
     "ctet-december-2024",
+    "cwc-assistant-manager-junior-executive-2026",
+    "upessc-up-pgt-teacher-sept26",
     "railway-rrb-ntpc-ug-level-07-2026",
     "ibps-so-16th-june26",
     "mpesb-mspstet-2026",
@@ -110,6 +110,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
+    "up-cm-kamal-yojana",
     "nta-cmat",
     "bseb-deled",
     "up-polytechnic-jeecup",
@@ -123,7 +124,6 @@ window.SARKARI_SLUG_ORDER = {
     "muit-diploma-admissions-online-form",
     "muit-noida-majmc-bajmc-bachelor-of-animation-online-form",
     "central-sanskrit-university-csu-prak-shastri-online-form",
-    "muit-admissions-online-form",
-    "rajasthan-b-ed-2025-online-form"
+    "muit-admissions-online-form"
   ]
 };
