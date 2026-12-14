@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8345648193947030978",
+      "id": "art-top-6052896683666402083",
       "category": "Jobs & Recruitment Desk",
       "title": "Chief Medical Officer Mainpuri Recruitment 2026: 6 Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Chief Medical Officer Mainpuri Recruitment 2026: 6 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8606693698021473023",
+      "id": "art-top-6010429705254370616",
       "category": "Jobs & Recruitment Desk",
       "title": "Rampur Raza Library Multi Tasking Staff Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Rampur Raza Library Multi Tasking Staff Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 15 minutes ago",
+        "Reported: 24 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7183516780546295578",
+      "id": "art-top-4273337677342644825",
       "category": "Jobs & Recruitment Desk",
       "title": "NIPER Ahmedabad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -285,46 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6540112906139935225",
-      "category": "Jobs & Recruitment Desk",
-      "title": "India Optel Recruitment 2026 – Apply Offline for 19 Project Technician, Divisional Project Manager and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "India Optel Recruitment 2026 – Apply Offline for 19 Project Technician, Divisional Project Manager and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1701417962798168080",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DHS Tiruvallur Recruitment 2026: 9 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DHS Tiruvallur Recruitment 2026: 9 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-360319114163573982",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Spices Board Publicity Trainees Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Spices Board Publicity Trainees Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3695391327223548388",
+      "id": "art-top-7243252664984816226",
       "category": "Jobs & Recruitment Desk",
       "title": "ECHS Recruitment 2026 – Apply Offline for 25 Clerk, DEO and More Posts",
       "tag": "CONFIRMED",
@@ -337,31 +298,118 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3035163519525599803",
+      "id": "art-top-2049266343532288097",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DHS Tiruvallur Recruitment 2026: 9 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DHS Tiruvallur Recruitment 2026: 9 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8177187883674577529",
+      "category": "Jobs & Recruitment Desk",
+      "title": "India Optel Recruitment 2026 – Apply Offline for 19 Project Technician, Divisional Project Manager and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "India Optel Recruitment 2026 – Apply Offline for 19 Project Technician, Divisional Project Manager and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1842202023229798242",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Spices Board Publicity Trainees Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Spices Board Publicity Trainees Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-6629089241124010737",
       "category": "Admit Cards & Exam Desk",
-      "title": "Meet Uttar Pradesh’s ‘Potato King’ Bhanwarpal Singh, who once aspired to become a civil servant but event",
+      "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "Meet Uttar Pradesh’s ‘Potato King’ Bhanwarpal Singh, who once aspired to become a civil servant but event. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 7 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-9121366225678034299",
+      "id": "art-edt-5038675479608381064",
       "category": "Admit Cards & Exam Desk",
-      "title": "Who Is IPS Officer Sanjeev Shukla? 2004-Batch Officer Appointed CGPSC Member, Likely to Become Chairman",
+      "title": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams",
       "tag": "REPORTED",
-      "sources": "Indian Masterminds",
-      "body": "Who Is IPS Officer Sanjeev Shukla? 2004-Batch Officer Appointed CGPSC Member, Likely to Become Chairman. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Hindustan Times",
+      "body": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Indian Masterminds",
-        "Published: 14 hours ago"
+        "Source: Hindustan Times",
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-6356100732543361401",
+      "id": "art-edt-8972780565763653197",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NMMS Gujarat 2026-27: Admit Card Out, Exam Date, Sample Paper, Result",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "NMMS Gujarat 2026-27: Admit Card Out, Exam Date, Sample Paper, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4959879780194956608",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-1543565343293137919",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-2208342279823545720",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JKBOSE Class 10 result 2026: Education Minister to announce date today",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "JKBOSE Class 10 result 2026: Education Minister to announce date today. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6972816740496981392",
       "category": "Economy & Industry Hiring",
       "title": "Why are American companies expanding operations in India while cutting jobs at home?",
       "tag": "REPORTED",
@@ -369,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Why are American companies expanding operations in India while cutting jobs at home?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-208720163103524968",
+      "id": "art-eco-1029354410926678920",
       "category": "Economy & Industry Hiring",
       "title": "Shivakumar promises to constitute panel to examine private-sector job quotas for Kannadigas | India News",
       "tag": "REPORTED",
@@ -385,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8189706134550455713",
+      "id": "art-eco-3799144149645404206",
       "category": "Economy & Industry Hiring",
       "title": "Rs 23 Lakh Job Offer, Then A Shock: Why Accenture Dropped IIT Students After Selection",
       "tag": "REPORTED",
@@ -397,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7855706038202388111",
+      "id": "art-eco-3266441299531245451",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -409,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5540145925766014644",
+      "id": "art-eco-803309276082362530",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit",
       "tag": "REPORTED",
@@ -421,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-962276776388622566",
+      "id": "art-eco-5978699653046161419",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada CEPA goes beyond trade, to boost jobs and mobility: Piyush Goyal",
       "tag": "REPORTED",
@@ -433,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6961783073977424010",
+      "id": "art-gov-6748815503276423283",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -441,23 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 14 hours ago"
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-99002518422660543",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5395259038727402187",
+      "id": "art-gov-1051168757201445430",
       "category": "Governance & Schemes Desk",
       "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
@@ -469,31 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4455799024760936876",
+      "id": "art-gov-4811449290406340049",
       "category": "Governance & Schemes Desk",
-      "title": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 10 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-848717119790457275",
-      "category": "Governance & Schemes Desk",
-      "title": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories",
-      "tag": "CONFIRMED",
-      "sources": "MSME Africa",
-      "body": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: MSME Africa",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2563802200685042021",
+      "id": "art-gov-9140865560122880619",
       "category": "Governance & Schemes Desk",
       "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
       "tag": "CONFIRMED",
@@ -502,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8556496911539718285",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1055097325741349377",
+      "category": "Governance & Schemes Desk",
+      "title": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 2 hours ago"
       ]
     }
   ]

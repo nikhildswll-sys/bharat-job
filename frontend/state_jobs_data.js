@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-sainik-bank-satara-14-12-2614-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "14/12/2614/12/2026",
+        "title": "Sainik Bank Satara",
+        "post_name": "Sainik Bank Satara Vacancy 2026 - 43 Junior Officer PostsSainik Bank Satara Junior Officer Vacancy 2026",
+        "vacancies": "Junior Officer – 43 Posts",
+        "qualification": "43 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer_Recruitment_Detalied__Website__Advertiesment.pdf",
+        "apply_url": "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer_Recruitment_Detalied__Website__Advertiesment.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-aees-14-12-2614-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, Post Graduate, B.Lib, B.Sc, Diploma, ITI",
         "notification_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
         "apply_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-gmc-akola-23-11-2623-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "23/11/2623/11/2026",
-        "title": "GMC Akola",
-        "post_name": "GMC Akola Vacancy 2026 - 101 Peon, Watchman and More PostsGMC Akola Vacancy 2026",
-        "vacancies": "Peon, Watchman and More – 101 Posts",
-        "qualification": "101 Posts",
-        "last_date": "10TH",
-        "notification_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/1601578120.pdf",
-        "apply_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/1601578120.pdf",
         "status": "Application Open"
     },
     {
