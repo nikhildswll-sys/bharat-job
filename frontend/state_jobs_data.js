@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-rlbcau-14-12-2614-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "14/12/2614/12/2026",
+        "title": "RLBCAU",
+        "post_name": "RLBCAU Vacancy 2026 - 82 Professor, Associate Professor and More PostsRLBCAU Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 82 Posts",
+        "qualification": "82 Posts",
+        "last_date": "M.Phil/Ph.D",
+        "notification_url": "https://rlbcau.ac.in/wp-content/uploads/2026/11/Advt_09_26.pdf",
+        "apply_url": "https://rlbcau.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-kgbv-mathura-11-12-2611-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
         "apply_url": "https://uppbpb.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-office-of-the-deputy-commissioner-s-03-12-2603-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "03/12/2603/12/2026",
-        "title": "Office of the Deputy Commissioner Self Employment Amethi",
-        "post_name": "Office of the Deputy Commissioner Self Employment Amethi Vacancy 2026 - 155 BC Sakhi (Banking Correspondent Sakhi) PostsOffice of the Deputy Commissioner Self Employment Amethi BC Sakhi (Banking Correspondent Sakhi) Vacancy 2026",
-        "vacancies": "BC Sakhi (Banking Correspondent Sakhi) – 155 Posts",
-        "qualification": "155 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://cdn.s3waas.gov.in/s3cfa0860e83a4c3a763a7e62d825349f7/uploads/2026/12/17962960606863.pdf",
-        "apply_url": "https://amethi.nic.in/",
         "status": "Application Open"
     },
     {
