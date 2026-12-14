@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "14 Dec 2026 | 11:42 PM IST",
+    "timestamp": "14 Dec 2026 | 11:51 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -52,54 +52,54 @@ window.ROZGAR_MARKET = {
             "name": "US Dollar (USD)",
             "code": "USD",
             "symbol": "$",
-            "rate": 92.15,
-            "change": "-0.17",
-            "percent": "-0.18%",
+            "rate": 92.17,
+            "change": "-0.15",
+            "percent": "-0.16%",
             "is_up": false
         },
         {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 99.05,
-            "change": "-0.53",
-            "percent": "-0.53%",
+            "rate": 99.04,
+            "change": "-0.54",
+            "percent": "-0.54%",
             "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 118.55,
-            "change": "-0.73",
-            "percent": "-0.62%",
+            "rate": 118.37,
+            "change": "-0.91",
+            "percent": "-0.76%",
             "is_up": false
         },
         {
             "name": "UAE Dirham (AED)",
             "code": "AED",
             "symbol": "د.إ",
-            "rate": 25.04,
-            "change": "-0.05",
-            "percent": "-0.20%",
+            "rate": 25.05,
+            "change": "-0.04",
+            "percent": "-0.15%",
             "is_up": false
         },
         {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 63.8,
-            "change": "-0.40",
-            "percent": "-0.62%",
+            "rate": 63.85,
+            "change": "-0.35",
+            "percent": "-0.54%",
             "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 59.58,
-            "change": "-0.66",
-            "percent": "-1.10%",
+            "rate": 59.49,
+            "change": "-0.75",
+            "percent": "-1.24%",
             "is_up": false
         },
         {
@@ -108,14 +108,14 @@ window.ROZGAR_MARKET = {
             "symbol": "S$",
             "rate": 70.94,
             "change": "-0.27",
-            "percent": "-0.38%",
+            "percent": "-0.37%",
             "is_up": false
         },
         {
             "name": "Saudi Riyal (SAR)",
             "code": "SAR",
             "symbol": "﷼",
-            "rate": 24.57,
+            "rate": 24.58,
             "change": "-0.08",
             "percent": "-0.32%",
             "is_up": false
@@ -124,7 +124,7 @@ window.ROZGAR_MARKET = {
             "name": "Kuwaiti Dinar (KWD)",
             "code": "KWD",
             "symbol": "KD",
-            "rate": 299.49,
+            "rate": 299.55,
             "change": "-1.05",
             "percent": "-0.34%",
             "is_up": false
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹124,730",
-            "raw_price": 124730.0,
+            "price": "₹124,790",
+            "raw_price": 124790.0,
             "percent": "-1.61%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹114,250",
-            "raw_price": 114250.0,
+            "price": "₹114,310",
+            "raw_price": 114310.0,
             "percent": "-1.61%",
             "is_up": false
         },
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-3.72%",
+            "percent": "-3.80%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$84.80 (₹7,814)",
-            "raw_price": 84.8,
-            "percent": "+0.04%",
+            "price": "$85.02 (₹7,836)",
+            "raw_price": 85.02,
+            "percent": "+0.29%",
             "is_up": true
         }
     ],
