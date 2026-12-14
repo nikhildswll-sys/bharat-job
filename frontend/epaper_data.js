@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1373692178203693572",
+      "id": "art-top-4900067182456223632",
       "category": "Jobs & Recruitment Desk",
       "title": "Chennai Port Authority Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-46386010864242533",
+      "id": "art-top-3828234267131731592",
       "category": "Jobs & Recruitment Desk",
       "title": "MGU Instrument Technician Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1335377261189626517",
+      "id": "art-top-221123466076136763",
       "category": "Jobs & Recruitment Desk",
       "title": "GRI Teaching Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2670400507621519505",
+      "id": "art-top-7365576837065977094",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Bhilai Project Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8224457911610307007",
+      "id": "art-top-4154540015415950693",
       "category": "Jobs & Recruitment Desk",
       "title": "MSWWDA Executive Engineer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MSWWDA Executive Engineer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-379840088151323094",
+      "id": "art-top-1666372415620642268",
       "category": "Jobs & Recruitment Desk",
       "title": "Collector Office Bharuch Additional Public Prosecutor Recruitment 2026 – Apply Offline for 9 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5102704193246677487",
+      "id": "art-top-5059835863662682454",
       "category": "Jobs & Recruitment Desk",
       "title": "Collector Office Bharuch Female Public Prosecutor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5526881961606809614",
+      "id": "art-edt-9135131640893432422",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6283640900901745991",
+      "id": "art-edt-3739391354483032178",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2498437058783273232",
+      "id": "art-edt-1107000921974613470",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4412560553015825838",
-      "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket 2026 Out, Download APTRT Admit Card for SA, SGT, TGT, PGT and Principal",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "AP DSC Hall Ticket 2026 Out, Download APTRT Admit Card for SA, SGT, TGT, PGT and Principal. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Career Power",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2772277348540458307",
+      "id": "art-edt-2140711179629437578",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1391818533914274494",
+      "id": "art-edt-4674657589311650248",
       "category": "Admit Cards & Exam Desk",
       "title": "GUJCET 2027 registration: Apply online from December 16; Exam in March 2027",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8733031718904577302",
+      "id": "art-edt-2178071299462758402",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NMMS Gujarat 2026-27: Admit Card Out, Exam Date, Sample Paper, Result",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "NMMS Gujarat 2026-27: Admit Card Out, Exam Date, Sample Paper, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5719890859171487951",
       "category": "Economy & Industry Hiring",
       "title": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3940591330048001732",
+      "id": "art-eco-7359805960305168488",
       "category": "Economy & Industry Hiring",
       "title": "Train replacements before you leave or lose severance pay: Attorney Mehek Cooke claims Kroger asked emplo",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7593278611593859517",
+      "id": "art-eco-7933926526649667251",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: Where The Jobs Are And Aren't As India Heads Into 2027",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7076039012401019472",
+      "id": "art-eco-4939196676109635714",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi highlights opportunities under India-Canada CEPA, says agreement will boost trade and jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8684605917265465207",
+      "id": "art-eco-8663472857288885275",
       "category": "Economy & Industry Hiring",
       "title": "Why are American companies expanding operations in India while cutting jobs at home?",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1429957109531590095",
+      "id": "art-eco-6725045036164396096",
       "category": "Economy & Industry Hiring",
       "title": "With various FTAs in place, exports to bring in scale and jobs: Rajiv Gauba, Member, NITI Aayog",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5537762483550085411",
+      "id": "art-gov-2079501420713690243",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1484332626885751828",
-      "category": "Governance & Schemes Desk",
-      "title": "TGPSC AEE 2026: Prelims Exam Results Out | Direct Link- tgpsc.gov.in",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "TGPSC AEE 2026: Prelims Exam Results Out | Direct Link- tgpsc.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-510646994014871107",
+      "id": "art-gov-5550178095905329402",
       "category": "Governance & Schemes Desk",
       "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2352379132992534312",
+      "id": "art-gov-4520839339943468077",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -529,26 +517,38 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4844945131321467979",
+      "id": "art-gov-1410387650295988096",
       "category": "Governance & Schemes Desk",
-      "title": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts",
+      "title": "ISRO Scientist Engineer Final Answer Key 2026 OUT: Download Revised Response Sheet PDF at isro.gov.in",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "ISRO Scientist Engineer Final Answer Key 2026 OUT: Download Revised Response Sheet PDF at isro.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
+        "Source: Jagran Josh",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-7184950805078033892",
+      "id": "art-gov-7042763114291422779",
       "category": "Governance & Schemes Desk",
-      "title": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce...",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Bhaskar English",
+        "Source: Adda247",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4815716058598339706",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
         "Update: Yesterday"
       ]
     }
