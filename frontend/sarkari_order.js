@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "pspcl-lineman-apprentice-2026"
   ],
   "admit_cards": [
+    "gate-2027",
     "nicl-ao-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "upessc-up-tgt-07-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "bihar-bssc-field-assistant-pre-result-2026",
     "bhel-artisan-various-trade-oct26",
-    "sav-class-6th-admission-august26",
-    "cisf-paramadical-june-2026"
+    "sav-class-6th-admission-august26"
   ],
   "results": [
     "ssc-chte-2025",
