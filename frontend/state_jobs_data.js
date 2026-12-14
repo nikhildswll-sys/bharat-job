@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 9
+        "count": 8
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -926,23 +926,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Com, B.Sc, B.Tech/B.E, Diploma, GNM, ITI, LLB, MBA/PGDM",
         "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797243920_8498.pdf",
         "apply_url": "https://nats.education.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-mcgmc-08-12-2608-12-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "MCGMC",
-        "post_name": "MCGMC Vacancy 2026 - 45 Senior Resident PostsMCGMC Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 45 Posts",
-        "qualification": "45 Posts",
-        "last_date": "Post Graduate, M.Phil/Ph.D, PG Diploma",
-        "notification_url": "https://www.gmcmewat.ac.in/",
-        "apply_url": "https://www.gmcmewat.ac.in/",
         "status": "Application Open"
     },
     {
