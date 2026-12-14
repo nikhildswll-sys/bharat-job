@@ -1,7 +1,20 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "14 December 2026, 04:41 IST",
+  "updated_at": "14 December 2026, 04:51 IST",
   "total": 9,
   "syllabus": [
+    {
+      "title": "ASRB ICAR Technical Assistant Online Form 2026",
+      "category": "Official Exam Syllabus",
+      "url": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
+      "slug": "asrb-icar-technical-assistant",
+      "pattern": "Tier 1 & Tier 2 / Scheme",
+      "subjects": [
+        "General Awareness",
+        "Reasoning",
+        "Quantitative Aptitude",
+        "Technical Subject"
+      ]
+    },
     {
       "title": "CTET Exam Admit Card 2026",
       "category": "Official Exam Syllabus",
@@ -33,19 +46,6 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/uppsc-various-posts-2026/",
       "slug": "uppsc-various-posts",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "ASRB ICAR Technical Assistant Online Form 2026",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
-      "slug": "asrb-icar-technical-assistant",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",

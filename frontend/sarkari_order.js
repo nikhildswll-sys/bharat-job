@@ -1,19 +1,19 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "up-police-constable",
     "up-police-sub-inspector-dec26",
-    "ecil-graduates-diploma-apprentices-2026",
     "rbi-officer-grade-a-2026",
     "uptet-2027-feb-exam",
-    "assam-rifles-technical-tradesman-2026",
-    "exim-bank-mt-manager-2026",
     "bseb-deled-2027",
     "up-polytechnic-jeecup",
+    "assam-rifles-technical-tradesman-2026",
+    "afcat-01-2027-nov26",
+    "asrb-icar-technical-assistant-2026",
+    "up-police-constable",
+    "exim-bank-mt-manager-2026",
     "up-anganwadi-bharti-2026",
     "nscl-national-seeds-2026",
     "uksssc-si-other-post-2026",
-    "afcat-01-2027-nov26",
     "indian-coast-guard-01-2028-batch",
     "uksssc-police-constable-2026",
     "bpsc-district-arts-culture-officer-2026",
@@ -99,10 +99,10 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-driver-trade-test-dv-admit-card"
   ],
   "syllabus": [
+    "asrb-icar-technical-assistant",
     "ctet-september",
     "rrb-isolated-categories",
     "uppsc-various-posts",
-    "asrb-icar-technical-assistant",
     "rrb-je",
     "bpsc-school-teacher-tre-4-0",
     "aai-junior-executive-manager",
