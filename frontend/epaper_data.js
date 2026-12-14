@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "GRI Teaching Assistant Recruitment 2026 – Walkin",
+    "title": "AERA Director Recruitment 2026 – Apply Offline",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 14 December 2026",
-    "content": "GRI Teaching Assistant Recruitment 2026 – Walkin. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "AERA Director Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-165361506161197545",
+      "id": "art-top-5223747642479008920",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ICAR-CIFT Young Professional II Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ICAR-CIFT Young Professional II Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3454330442408908094",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GRI Teaching Assistant Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GRI Teaching Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2668214802586311349",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Bhilai Project Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7355775456599467099",
+      "id": "art-top-3816797324817750319",
       "category": "Jobs & Recruitment Desk",
       "title": "MSWWDA Executive Engineer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5069288927834728387",
+      "id": "art-top-6140944278031785888",
       "category": "Jobs & Recruitment Desk",
       "title": "Collector Office Bharuch Additional Public Prosecutor Recruitment 2026: 9 Posts, Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Collector Office Bharuch Additional Public Prosecutor Recruitment 2026: 9 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1397977173922628060",
+      "id": "art-top-9010228613825270104",
       "category": "Jobs & Recruitment Desk",
       "title": "M R Bangur Hospital Senior Resident Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8658115321767947504",
+      "id": "art-top-3615520917850575539",
       "category": "Jobs & Recruitment Desk",
       "title": "Collector Office Bharuch Female Public Prosecutor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -306,38 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Collector Office Bharuch Female Public Prosecutor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3690966779469255592",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ICAR-CRRI Assistant Manager Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICAR-CRRI Assistant Manager Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2011092314751898104",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIM Ranchi Student Intern Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIM Ranchi Student Intern Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1989274437974230599",
+      "id": "art-edt-5167871870948104153",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV Profit",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-6121098993046348126",
+      "id": "art-edt-2124853189263703500",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-568803755380820341",
+      "id": "art-edt-965572484912244440",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7355368152627376203",
+      "id": "art-edt-4800380290188818698",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7788153839213532241",
+      "id": "art-edt-6368339765732229666",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Gujarat 2026-27: Admit Card Out, Exam Date, Sample Paper, Result",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7236958098296549240",
+      "id": "art-edt-1742269096208750536",
       "category": "Admit Cards & Exam Desk",
       "title": "GUJCET 2027 registration: Apply online from December 16; Exam in March 2027",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3283335793660067536",
+      "id": "art-eco-6103923996030160929",
       "category": "Economy & Industry Hiring",
       "title": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7511889471121700559",
+      "id": "art-eco-8435892811644619095",
       "category": "Economy & Industry Hiring",
       "title": "Train replacements before you leave or lose severance pay: Attorney Mehek Cooke claims Kroger asked emplo",
       "tag": "REPORTED",
@@ -429,11 +429,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Train replacements before you leave or lose severance pay: Attorney Mehek Cooke claims Kroger asked emplo. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-4766506082010586371",
+      "id": "art-eco-491095417243007985",
+      "category": "Economy & Industry Hiring",
+      "title": "Budget 2027: Where The Jobs Are And Aren't As India Heads Into 2027",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "Budget 2027: Where The Jobs Are And Aren't As India Heads Into 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7359505470183727285",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi highlights opportunities under India-Canada CEPA, says agreement will boost trade and jobs",
       "tag": "REPORTED",
@@ -445,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8525711101539314507",
-      "category": "Economy & Industry Hiring",
-      "title": "Upskilling Employees Can Do A Lot Good For India's Microfinance Sector, Reveals Study",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "Upskilling Employees Can Do A Lot Good For India's Microfinance Sector, Reveals Study. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8121023501363170459",
+      "id": "art-eco-9220391119177792016",
       "category": "Economy & Industry Hiring",
       "title": "Why are American companies expanding operations in India while cutting jobs at home?",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2205011521130983627",
+      "id": "art-eco-3731772787013269403",
       "category": "Economy & Industry Hiring",
       "title": "With various FTAs in place, exports to bring in scale and jobs: Rajiv Gauba, Member, NITI Aayog",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6172380512393340836",
+      "id": "art-gov-1801353225244435413",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2744080172908123292",
+      "id": "art-gov-3399088746771788606",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-911651864813415997",
+      "id": "art-gov-1307438672474406614",
       "category": "Governance & Schemes Desk",
       "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4683524893725829452",
+      "id": "art-gov-3828858921950636917",
       "category": "Governance & Schemes Desk",
       "title": "ISRO Scientist Engineer Final Answer Key 2026 OUT: Download Revised Response Sheet PDF at isro.gov.in",
       "tag": "CONFIRMED",
@@ -529,19 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8307805320817093624",
+      "id": "art-gov-3830058394466698804",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "CTET Answer Key 2026: Download Paper 1 & 2 Response Sheet PDF at ctet.nic.in- Link Active Shortly",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CTET Answer Key 2026: Download Paper 1 & 2 Response Sheet PDF at ctet.nic.in- Link Active Shortly. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 9 hours ago"
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2708757841961386605",
+      "id": "art-gov-2825574180932649509",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List",
       "tag": "CONFIRMED",
