@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-ageqd-2026"
   ],
   "admit_cards": [
+    "cwc-assistant-manager-junior-executive-2026",
     "upessc-up-tgt-07-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "upessc-up-pgt-teacher-sept26",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "bhel-artisan-various-trade-oct26",
     "sav-class-6th-admission-august26",
     "cisf-paramadical-june-2026",
-    "crpf-constable-tradesman-apr26",
-    "3ht2a62m"
+    "crpf-constable-tradesman-apr26"
   ],
   "results": [
     "allahabad-high-court-ro-aro-ca-2026",
