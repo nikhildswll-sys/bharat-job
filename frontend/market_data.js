@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "15 Dec 2026 | 04:02 AM IST",
+    "timestamp": "15 Dec 2026 | 04:11 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -88,18 +88,18 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 63.88,
-            "change": "-0.31",
-            "percent": "-0.49%",
+            "rate": 63.86,
+            "change": "-0.33",
+            "percent": "-0.52%",
             "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 59.5,
-            "change": "-0.74",
-            "percent": "-1.23%",
+            "rate": 59.51,
+            "change": "-0.73",
+            "percent": "-1.22%",
             "is_up": false
         },
         {
