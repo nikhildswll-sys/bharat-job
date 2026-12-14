@@ -736,7 +736,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "Jaipur Police Commissionerate Vacancy 2026 - 80 Assistant Sub Inspector PostsJaipur Police Commissionerate Assistant Sub Inspector Vacancy 2026",
         "vacancies": "Assistant Sub Inspector – 80 Posts",
         "qualification": "80 Posts",
-        "last_date": "Graduate",
+        "last_date": "Other",
         "notification_url": "https://police.rajasthan.gov.in/uploads/2020_21_41e0af55dc.pdf",
         "apply_url": "https://police.rajasthan.gov.in/",
         "status": "Application Open"

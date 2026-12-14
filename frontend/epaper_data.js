@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "DU Junior Research Fellow Recruitment 2026 – Apply Online",
+    "title": "DUK Recruitment 2026: 2 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 14 December 2026",
-    "content": "DU Junior Research Fellow Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "DUK Recruitment 2026: 2 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2212881640010146975",
+      "id": "art-top-6337958814274975838",
       "category": "Jobs & Recruitment Desk",
       "title": "IIEST Shibpur Field Worker Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIEST Shibpur Field Worker Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 42 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7284419532365123602",
+      "id": "art-top-8395433741503375807",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DU Junior Research Fellow Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DU Junior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 51 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1206446797266201211",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JIPMER Project Technical Support II (Pharmacology) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JIPMER Project Technical Support II (Pharmacology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-586410515209685527",
       "category": "Jobs & Recruitment Desk",
       "title": "BOBCAPS Digital Business Development Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6504074275905292106",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JIPMER Project Technical Support II (Pharmacology) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JIPMER Project Technical Support II (Pharmacology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 52 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3584398903799136682",
+      "id": "art-top-3174461293936867024",
       "category": "Jobs & Recruitment Desk",
       "title": "DCPC Deputy Industrial Advisor Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DCPC Deputy Industrial Advisor Recruitment 2026: 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4539704153139692742",
+      "id": "art-top-1403873560951424578",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Guwahati Research Associate (I) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,17 +319,17 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Guwahati Research Associate (I) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6505310724037471237",
+      "id": "art-top-5949990928141892104",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIIT Sri City Recruitment 2026: Apply Online",
+      "title": "DCPC Joint Industrial Advisor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIIT Sri City Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "DCPC Joint Industrial Advisor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7906354755123687180",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BOBCAPS Customer Service Executive Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BOBCAPS Customer Service Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7406388508037858582",
+      "id": "art-edt-8887172226952710316",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7917522974995190173",
+      "id": "art-edt-4316568903327798295",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-5500035533172404305",
+      "id": "art-edt-7393657178674806865",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Hindustan Times",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-8726116949220209932",
+      "id": "art-edt-1416708501833641311",
       "category": "Admit Cards & Exam Desk",
       "title": "GUJCET 2027 registration: Apply online from December 16; Exam in March 2027",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3873987974132308996",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-5468236229408198486",
+      "id": "art-edt-8674948642221516053",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Gujarat 2026-27: Admit Card Out, Exam Date, Sample Paper, Result",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4680722453662611061",
+      "id": "art-edt-1168713415391007081",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-5784974156573317338",
       "category": "Economy & Industry Hiring",
       "title": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros",
       "tag": "REPORTED",
@@ -417,23 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Livemint",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-6452935506312888271",
-      "category": "Economy & Industry Hiring",
-      "title": "Budget 2027: Where The Jobs Are And Aren't As India Heads Into 2027",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "Budget 2027: Where The Jobs Are And Aren't As India Heads Into 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1441173779268988634",
+      "id": "art-eco-5903609267220476765",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi highlights opportunities under India-Canada CEPA, says agreement will boost trade and jobs",
       "tag": "REPORTED",
@@ -441,11 +429,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PM Modi highlights opportunities under India-Canada CEPA, says agreement will boost trade and jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-1457426323197654783",
+      "id": "art-eco-6190082905346686642",
+      "category": "Economy & Industry Hiring",
+      "title": "Why are American companies expanding operations in India while cutting jobs at home?",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Why are American companies expanding operations in India while cutting jobs at home?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5488110588469360616",
+      "category": "Economy & Industry Hiring",
+      "title": "IT Jobs That Pay Over Rs 1 Crore Annual Package: Check Which Skills And Cities Offer Best Salaries In India",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "IT Jobs That Pay Over Rs 1 Crore Annual Package: Check Which Skills And Cities Offer Best Salaries In India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1900011048487634635",
       "category": "Economy & Industry Hiring",
       "title": "With various FTAs in place, exports to bring in scale and jobs: Rajiv Gauba, Member, NITI Aayog",
       "tag": "REPORTED",
@@ -457,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9087368412446581875",
-      "category": "Economy & Industry Hiring",
-      "title": "Why are American companies expanding operations in India while cutting jobs at home?",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Why are American companies expanding operations in India while cutting jobs at home?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4489430840495531208",
+      "id": "art-eco-7426620820805629420",
       "category": "Economy & Industry Hiring",
       "title": "Shivakumar promises to constitute panel to examine private-sector job quotas for Kannadigas | India News",
       "tag": "REPORTED",
@@ -478,6 +478,78 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Hindustan Times",
         "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4579666240399285274",
+      "category": "Governance & Schemes Desk",
+      "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
+      "tag": "CONFIRMED",
+      "sources": "jeevanutsahnews.in",
+      "body": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: jeevanutsahnews.in",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8281156964862603853",
+      "category": "Governance & Schemes Desk",
+      "title": "CWC Call Letter 2026 Out: 327 Posts, Exam Pattern",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "CWC Call Letter 2026 Out: 327 Posts, Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8729458515260438696",
+      "category": "Governance & Schemes Desk",
+      "title": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1018802972818859006",
+      "category": "Governance & Schemes Desk",
+      "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
+      "tag": "CONFIRMED",
+      "sources": "Deccan Chronicle",
+      "body": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Deccan Chronicle",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1242448200732044598",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-999902236746767377",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
       ]
     }
   ]
