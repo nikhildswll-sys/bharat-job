@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "ECHS Recruitment 2026 – Apply Offline for 25 Clerk, DEO and More Posts",
+    "title": "AIIMS Madurai Recruitment 2026: 45 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 14 December 2026",
-    "content": "ECHS Recruitment 2026 – Apply Offline for 25 Clerk, DEO and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "AIIMS Madurai Recruitment 2026: 45 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5389275398056546630",
+      "id": "art-top-4685089843457864755",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ECHS Recruitment 2026 – Apply Offline for 25 Clerk, DEO and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ECHS Recruitment 2026 – Apply Offline for 25 Clerk, DEO and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-9074320898483308689",
       "category": "Jobs & Recruitment Desk",
       "title": "India Optel Recruitment 2026 – Apply Offline for 19 Project Technician, Divisional Project Manager and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4904343310316662414",
+      "id": "art-top-5869495752453472383",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DCPU Tiruvallur Support Persons Recruitment 2026 – Apply Offline for 20 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DCPU Tiruvallur Support Persons Recruitment 2026 – Apply Offline for 20 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5029144861257303936",
       "category": "Jobs & Recruitment Desk",
       "title": "Spices Board Publicity Trainees Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -267,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Spices Board Publicity Trainees Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 54 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4187700207344976127",
+      "id": "art-top-5487439022684418309",
       "category": "Jobs & Recruitment Desk",
       "title": "D. R. Mane Mahavidyalaya Recruitment 2026: 14 Posts",
       "tag": "CONFIRMED",
@@ -285,25 +311,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6522044041950103307",
+      "id": "art-top-6305868827450999063",
       "category": "Jobs & Recruitment Desk",
-      "title": "NCERT Junior Project Fellow Recruitment 2026: Walk-in",
+      "title": "ECHS Recruitment 2026 – Apply Offline for 10 Clerks / DEO, Peon and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NCERT Junior Project Fellow Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5444616569121332271",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Sikkim University Project Associate - I Recruitment 2026: Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Sikkim University Project Associate - I Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "ECHS Recruitment 2026 – Apply Offline for 10 Clerks / DEO, Peon and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
@@ -311,33 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2307972811448644763",
+      "id": "art-top-353442261556498755",
       "category": "Jobs & Recruitment Desk",
-      "title": "CSIR CBRI Multi-Tasking Staff Recruitment 2026 – Apply Online",
+      "title": "CSIR-IIIM Recruitment 2026: Walk-in for 7 Vacancies",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CSIR CBRI Multi-Tasking Staff Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "CSIR-IIIM Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4408094610026843716",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Anna University CEG Recruitment 2026: 2 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Anna University CEG Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-4400873487946054600",
+      "id": "art-edt-8146320097876888675",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4605133555072065244",
+      "id": "art-edt-7348062111316276951",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 for Assistant Manager and Junior Executive posts out at cwceportal.com, download link here | Hindustan Times",
       "tag": "REPORTED",
@@ -357,23 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CWC Admit Card 2026 for Assistant Manager and Junior Executive posts out at cwceportal.com, download link here | Hindustan Times. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Hindustan Times",
-        "Published: 20 minutes ago"
+        "Published: 31 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2117653642553447440",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NMMS Gujarat 2026-27: Admit Card Out, Exam Date, Sample Paper, Result",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NMMS Gujarat 2026-27: Admit Card Out, Exam Date, Sample Paper, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5154285578278092835",
+      "id": "art-edt-8805259713082559796",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
       "tag": "REPORTED",
@@ -385,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-95887238090498645",
+      "id": "art-edt-2547117840672116696",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3450290202705417308",
+      "id": "art-edt-4664753668946159357",
       "category": "Admit Cards & Exam Desk",
       "title": "JKBOSE Class 10 result 2026: Education Minister to announce date today",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5010495597136096404",
+      "id": "art-edt-3924864825906922876",
+      "category": "Admit Cards & Exam Desk",
+      "title": "WBPSC Clerkship Admit Card 2026: Part-I Exam on December 26 and 27, E-Admit Cards From December 14",
+      "tag": "REPORTED",
+      "sources": "AglaSem News",
+      "body": "WBPSC Clerkship Admit Card 2026: Part-I Exam on December 26 and 27, E-Admit Cards From December 14. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7321484387678218981",
       "category": "Economy & Industry Hiring",
       "title": "Why are American companies expanding operations in India while cutting jobs at home?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2782055502518504847",
+      "id": "art-eco-7647850312512012043",
       "category": "Economy & Industry Hiring",
       "title": "Shivakumar promises to constitute panel to examine private-sector job quotas for Kannadigas | India News",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3016673306647183786",
+      "id": "art-eco-7226395643739148161",
       "category": "Economy & Industry Hiring",
       "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5128749196296905242",
-      "category": "Economy & Industry Hiring",
-      "title": "India-Canada trade deal will boost exports, generate employment: BJP",
-      "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "India-Canada trade deal will boost exports, generate employment: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7731835769811430448",
+      "id": "art-eco-7875389555678971239",
       "category": "Economy & Industry Hiring",
       "title": "One in four SaaS job openings in India seek AI skills as sector hiring falls 7%: foundit",
       "tag": "REPORTED",
@@ -469,43 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2982653556632195318",
+      "id": "art-eco-511126182085034395",
       "category": "Economy & Industry Hiring",
-      "title": "India-Canada CEPA goes beyond trade, to boost jobs and mobility: Piyush Goyal",
+      "title": "India-Canada trade deal will boost exports, generate employment: BJP",
       "tag": "REPORTED",
-      "sources": "EdexLive",
-      "body": "India-Canada CEPA goes beyond trade, to boost jobs and mobility: Piyush Goyal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The New Indian Express",
+      "body": "India-Canada trade deal will boost exports, generate employment: BJP. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: EdexLive",
-        "Timeline: 1 hour ago"
+        "Source: The New Indian Express",
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-3192055700522854968",
-      "category": "Governance & Schemes Desk",
-      "title": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-8962420514371128335",
+      "category": "Economy & Industry Hiring",
+      "title": "India-Canada pact may rebuild student confidence, open skilled job pathways",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India-Canada pact may rebuild student confidence, open skilled job pathways. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 1 hour ago"
+        "Source: Business Standard",
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-8816926579565928713",
-      "category": "Governance & Schemes Desk",
-      "title": "TGPSC AEE 2026: Prelims Exam Results Out | Direct Link- tgpsc.gov.in",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "TGPSC AEE 2026: Prelims Exam Results Out | Direct Link- tgpsc.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8759164964465823346",
+      "id": "art-gov-5134988638854867977",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -517,19 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3928841020225622383",
+      "id": "art-gov-137217756791262543",
       "category": "Governance & Schemes Desk",
-      "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
-      "sources": "Deccan Chronicle",
-      "body": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Deccan Chronicle",
-        "Update: 14 hours ago"
+        "Source: Adda247",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-5323965712099148035",
+      "id": "art-gov-2972618221434844322",
       "category": "Governance & Schemes Desk",
       "title": "DRDO Recruitment 2027: 144 Internship and Apprenticeship Positions Announced, Check Stipend and Eligibility",
       "tag": "CONFIRMED",
@@ -541,14 +517,38 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-147092393032954829",
+      "id": "art-gov-2541661797869591057",
       "category": "Governance & Schemes Desk",
-      "title": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce...",
+      "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "Weekly top jobs: ASRB announces 1,393 vacancies, Central Coalfields 1,181; over 3,000 job openings announce.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Bhaskar English",
+        "Source: Deccan Chronicle",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6655998204949363047",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1351052829021380032",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB NTPC Graduate City Intimation Slip 2026 (OUT): Check CBT 1 Exam City Details at rrb.digialm.com. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     }
