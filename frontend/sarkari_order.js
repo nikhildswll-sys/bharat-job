@@ -110,11 +110,11 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
+    "nta-cmat",
     "bseb-deled",
     "up-polytechnic-jeecup",
     "up-tablet-laptop-e-kyc-portal",
     "nta-aissee",
-    "nta-cmat",
     "nta-niftee",
     "bihar-bseb-deled-spot-admission-2025",
     "bcece-online-mop-up-counselling",
