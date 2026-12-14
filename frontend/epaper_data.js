@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1032682794459160824",
+      "id": "art-top-5470007918970534875",
       "category": "Jobs & Recruitment Desk",
       "title": "Balmer Lawrie Senior Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Balmer Lawrie Senior Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 19 minutes ago",
+        "Reported: 28 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5843501211361463308",
+      "id": "art-top-1472209308842442140",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Sikkim University Project Associate - I Recruitment 2026: Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Sikkim University Project Associate - I Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4966408386903088247",
       "category": "Jobs & Recruitment Desk",
       "title": "Department of Employment and Training Recruitment 2026: 2255 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Department of Employment and Training Recruitment 2026: 2255 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 35 minutes ago",
+        "Reported: 44 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3295471178217332866",
+      "id": "art-top-2733089873041709984",
       "category": "Jobs & Recruitment Desk",
       "title": "UIDAI Director Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2244542166545640978",
+      "id": "art-top-116053415949837143",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DHS Arunachal Pradesh Recruitment 2026: 10 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DHS Arunachal Pradesh Recruitment 2026: 10 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7332674263397976348",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Kolkata Recruitment 2026 – Apply for 2 Senior Research Fellow, Research Associate Posts",
       "tag": "CONFIRMED",
@@ -293,25 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IISER Kolkata Recruitment 2026 – Apply for 2 Senior Research Fellow, Research Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 42 minutes ago",
+        "Reported: 52 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1045544478427672421",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BBMKU Recruitment 2026: 3 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BBMKU Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-200987704250176042",
+      "id": "art-top-7569910276870661071",
       "category": "Jobs & Recruitment Desk",
       "title": "KSCSTE NATPAC Project Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KSCSTE NATPAC Project Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 53 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2952787067361529350",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DHFWS Purulia Recruitment 2026 – Apply Online for 52 Staff Nurse, Medical Officer and Other Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DHFWS Purulia Recruitment 2026 – Apply Online for 52 Staff Nurse, Medical Officer and Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 58 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6162638903977593552",
+      "id": "art-edt-8949854368355234809",
       "category": "Admit Cards & Exam Desk",
       "title": "UP PGT Admit Card 2026 Released For 2,607 Vacancies; Check Exam Schedule And Download Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1719364440569170343",
+      "id": "art-edt-6395432169494479570",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 23 hours ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-4077265415932550707",
+      "id": "art-edt-6475870307065129312",
       "category": "Admit Cards & Exam Desk",
       "title": "CTET Admit Card 2026 OUT @ctet.nic.in; Get Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7510119358059029090",
+      "id": "art-edt-4955580302205897790",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Hindustan Times",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-6899490257520774614",
+      "id": "art-edt-6881373922815395479",
       "category": "Admit Cards & Exam Desk",
       "title": "JKBOSE Class 10 result 2026: Education Minister to announce date today",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JKBOSE Class 10 result 2026: Education Minister to announce date today. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 48 minutes ago"
+        "Published: 57 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8242184457717761430",
+      "id": "art-edt-953249627859804415",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC admit card 2026 hall ticket expected to be released soon for 327 Assistant Manager, Junior Executive",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6275444480554990758",
-      "category": "Economy & Industry Hiring",
-      "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-7479241137136878865",
+      "id": "art-eco-1420916674591032943",
       "category": "Economy & Industry Hiring",
       "title": "Accenture withdraws 80 IIT job offers over suspected malpractice, 50 students affected",
       "tag": "REPORTED",
@@ -433,7 +421,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4589821279689508338",
+      "id": "art-eco-7950466566869524711",
+      "category": "Economy & Industry Hiring",
+      "title": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "India's frontline hiring shifts beyond big metros, smaller cities account for 75% of new jobs: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2987688649713210264",
+      "category": "Economy & Industry Hiring",
+      "title": "One in four SaaS job openings in India seek AI skills",
+      "tag": "REPORTED",
+      "sources": "TechGig",
+      "body": "One in four SaaS job openings in India seek AI skills. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: TechGig",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-7909853203841945518",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada trade deal will boost exports, generate employment: BJP",
       "tag": "REPORTED",
@@ -445,31 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-278201314117978624",
-      "category": "Economy & Industry Hiring",
-      "title": "India's hiring outlook for 2027: India leads global hiring outlook for early 2027: 71% of employers plan wo...",
-      "tag": "REPORTED",
-      "sources": "Bhaskar English",
-      "body": "India's hiring outlook for 2027: India leads global hiring outlook for early 2027: 71% of employers plan wo.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Bhaskar English",
-        "Timeline: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8592127692623154161",
-      "category": "Economy & Industry Hiring",
-      "title": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report",
-      "tag": "REPORTED",
-      "sources": "Mashable India",
-      "body": "SaaS Hiring Declines 7 Percent In 2026, But AI Skills Feature In 25 Percent Of Job Listings: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Mashable India",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5324184906777478013",
+      "id": "art-eco-6234960894830555043",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada pact may rebuild student confidence, open skilled job pathways",
       "tag": "REPORTED",
@@ -477,11 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-Canada pact may rebuild student confidence, open skilled job pathways. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 15 hours ago"
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-7479428404541760729",
+      "id": "art-eco-5973748388719602272",
+      "category": "Economy & Industry Hiring",
+      "title": "Sudhanshu Trivedi hails India-Canada CEPA as major boost for Indian exports and jobs",
+      "tag": "REPORTED",
+      "sources": "ANI News",
+      "body": "Sudhanshu Trivedi hails India-Canada CEPA as major boost for Indian exports and jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ANI News",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1824655243978788276",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 10 hours ago"
+        "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-6866900866279560591",
+      "id": "art-gov-6837033080157008794",
       "category": "Governance & Schemes Desk",
       "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
@@ -505,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1976543426823311493",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Police Constable Hall Ticket 2026 Out at tgprb.in, Download TSLPRB Admit Card PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Telangana Police Constable Hall Ticket 2026 Out at tgprb.in, Download TSLPRB Admit Card PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6847666309036614737",
+      "id": "art-gov-5696449380378006368",
       "category": "Governance & Schemes Desk",
       "title": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories",
       "tag": "CONFIRMED",
@@ -529,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2932444308476375549",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC Graduate City Intimation Slip 2026 Out, Download Exam City Details",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB NTPC Graduate City Intimation Slip 2026 Out, Download Exam City Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5528058953726535117",
+      "id": "art-gov-6935624118530260377",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7013603094005536722",
+      "category": "Governance & Schemes Desk",
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7810957729260338706",
+      "category": "Governance & Schemes Desk",
+      "title": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "CWC Exam Date 2026 Out, Official Schedule For 327 Assistant Manager and Junior Executive Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 8 hours ago"
       ]
     }
   ]

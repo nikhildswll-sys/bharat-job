@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-bcas-14-12-2614-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "14/12/2614/12/2026",
+        "title": "BCAS",
+        "post_name": "BCAS Vacancy 2026 - 35 Aviation Security Officer, Dispatch Rider and More PostsBCAS Vacancy 2026",
+        "vacancies": "Aviation Security Officer, Dispatch Rider and More – 35 Posts",
+        "qualification": "35 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://vacancy.dopt.gov.in/Uploads/cicvilqR1Sm.pdf",
+        "apply_url": "https://dopt.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-rml-hospital-12-12-2612-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Tech/B.E, Diploma, LLB, MBA/PGDM, MBBS, MCA, MSW",
         "notification_url": "https://hrms.hurl.net.in/files/Advt%20E-06-26%20-%20final7d6ec1.pdf",
         "apply_url": "https://hrms.hurl.net.in/files/Advt%20E-06-26%20-%20final7d6ec1.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-indian-coast-guard-07-12-2607-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "07/12/2607/12/2026",
-        "title": "Indian Coast Guard",
-        "post_name": "Indian Coast Guard Vacancy 2026 - 170 Assistant Commandant PostsIndian Coast Guard Assistant Commandant Vacancy 2026",
-        "vacancies": "Assistant Commandant – 170 Posts",
-        "qualification": "170 Posts",
-        "last_date": "B.Tech/B.E",
-        "notification_url": "https://indiancoastguard.gov.in/",
-        "apply_url": "https://indiancoastguard.gov.in/",
         "status": "Application Open"
     },
     {
