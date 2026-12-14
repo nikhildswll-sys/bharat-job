@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8587334068002141206",
+      "id": "art-top-8480644105938700939",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MNNIT Allahabad Research Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5469764463968496075",
+      "id": "art-top-8341671788380508985",
       "category": "Jobs & Recruitment Desk",
       "title": "ANGRAU Young Professional-I Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5224273800279558510",
+      "id": "art-top-4138385177885916743",
       "category": "Jobs & Recruitment Desk",
       "title": "Chennai Port Authority Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-892745459266078216",
+      "id": "art-top-1952211162066358308",
       "category": "Jobs & Recruitment Desk",
       "title": "UCO Bank Recruitment 2026 – Apply Online for 2 AI/ML Advisor, Cyber Security Advisor Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8450560498197017147",
+      "id": "art-top-5645081102028025691",
       "category": "Jobs & Recruitment Desk",
       "title": "MGU Instrument Technician Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4068927047870245863",
+      "id": "art-top-1561971536119396379",
       "category": "Jobs & Recruitment Desk",
       "title": "GRI Teaching Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7961034663096867178",
+      "id": "art-top-2310622444119145180",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Bhilai Project Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Bhilai Project Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5354566840467891575",
+      "id": "art-edt-3603613791049183382",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9068434803283232364",
+      "id": "art-edt-1762355863259462076",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-3772548550246766111",
+      "id": "art-edt-5146203885791113761",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7071501144823860614",
+      "id": "art-edt-9011694296939701444",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Hindustan Times",
-        "Published: 16 hours ago"
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-edt-997877906588155081",
+      "id": "art-edt-5532430073175028458",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Gujarat 2026-27: Admit Card Out, Exam Date, Sample Paper, Result",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5207260459174192231",
+      "id": "art-edt-3222516131324814270",
       "category": "Admit Cards & Exam Desk",
       "title": "GUJCET 2027 registration: Apply online from December 16; Exam in March 2027",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9047941505415028848",
+      "id": "art-eco-4006793432611047835",
       "category": "Economy & Industry Hiring",
       "title": "Train replacements before you leave or lose severance pay: Attorney Mehek Cooke claims Kroger asked emplo",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5375637570454858830",
+      "id": "art-eco-5192124102747157601",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi highlights opportunities under India-Canada CEPA, says agreement will boost trade and jobs",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PM Modi highlights opportunities under India-Canada CEPA, says agreement will boost trade and jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-4446926078412563006",
+      "id": "art-eco-4762399212405288383",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: Where The Jobs Are And Aren't As India Heads Into 2027",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3456917962299579812",
+      "id": "art-eco-4443787694639820077",
       "category": "Economy & Industry Hiring",
       "title": "Shivakumar promises to constitute panel to examine private-sector job quotas for Kannadigas | India News",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3806527045800394324",
+      "id": "art-eco-6731183775166535898",
       "category": "Economy & Industry Hiring",
       "title": "Why are American companies expanding operations in India while cutting jobs at home?",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Why are American companies expanding operations in India while cutting jobs at home?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 15 hours ago"
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-5884376283735130250",
+      "id": "art-eco-5933591731827480563",
       "category": "Economy & Industry Hiring",
       "title": "Rs 23 Lakh Job Offer, Then A Shock: Why Accenture Dropped IIT Students After Selection",
       "tag": "REPORTED",
@@ -481,43 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3223365119328102525",
-      "category": "Governance & Schemes Desk",
-      "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Hyderabad Mail",
-      "body": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Hyderabad Mail",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-8886199611081125023",
-      "category": "Governance & Schemes Desk",
-      "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
-      "tag": "CONFIRMED",
-      "sources": "jeevanutsahnews.in",
-      "body": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: jeevanutsahnews.in",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8166359624880162326",
-      "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6752785681895451408",
+      "id": "art-gov-220872466439741132",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here",
       "tag": "CONFIRMED",
@@ -529,27 +493,63 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5642647853050124856",
+      "id": "art-gov-6079268578711397922",
       "category": "Governance & Schemes Desk",
-      "title": "AIIMS Awantipora Recruitment 2026 – Apply Online for 31 Senior Resident / Senior Demonstrator Posts",
+      "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Awantipora Recruitment 2026 – Apply Online for 31 Senior Resident / Senior Demonstrator Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Hyderabad Mail",
+      "body": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Hyderabad Mail",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-7027160431171793233",
+      "category": "Governance & Schemes Desk",
+      "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3012855341101309940",
+      "category": "Governance & Schemes Desk",
+      "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
+      "tag": "CONFIRMED",
+      "sources": "jeevanutsahnews.in",
+      "body": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: jeevanutsahnews.in",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3467873267348286295",
+      "category": "Governance & Schemes Desk",
+      "title": "ISRO Scientist Engineer Final Answer Key 2026 OUT: Download Revised Response Sheet PDF at isro.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "ISRO Scientist Engineer Final Answer Key 2026 OUT: Download Revised Response Sheet PDF at isro.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-6904718877938903086",
+      "id": "art-gov-2690262771035477011",
       "category": "Governance & Schemes Desk",
-      "title": "ISRO Scientist Engineer Final Answer Key 2026 Out – Download Revised Answer Key and Response Sheet",
+      "title": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ISRO Scientist Engineer Final Answer Key 2026 Out – Download Revised Answer Key and Response Sheet. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "DSSSB Result Schedule Dec 2026-Feb 2027: Post-wise List. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 9 hours ago"
+        "Source: AglaSem News",
+        "Update: Yesterday"
       ]
     }
   ]
