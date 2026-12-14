@@ -1337,6 +1337,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-uksssc-14-12-2614-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "14/12/2614/12/2026",
+        "title": "UKSSSC",
+        "post_name": "UKSSSC Vacancy 2026 - 1694 Constable, Fireman and More PostsUKSSSC Vacancy 2026",
+        "vacancies": "Constable, Fireman and More – 1694 Posts",
+        "qualification": "1694 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
+        "apply_url": "https://sssc.uk.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-csir-cbri-14-12-2614-12-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -1351,23 +1368,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Arch, B.Sc, B.Tech/B.E, Diploma, ITI, M.Arch, M.Sc, M.E/M.Tech, MCA, M.Phil/Ph.D",
         "notification_url": "https://cbri.res.in/wp-content/uploads/2026/12/Advt-07-2026.pdf",
         "apply_url": "https://cbri.res.in/advt-no-csir-cbri-project-staff-07-2026/",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-uksssc-08-12-2608-12-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "UKSSSC",
-        "post_name": "UKSSSC Vacancy 2026 - 1694 Constable, Fireman and More PostsUKSSSC Vacancy 2026",
-        "vacancies": "Constable, Fireman and More – 1694 Posts",
-        "qualification": "1694 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
-        "apply_url": "https://www.sssc.uk.gov.in",
         "status": "Application Open"
     },
     {
