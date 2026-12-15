@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 3
+        "count": 2
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -1334,23 +1334,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, B.A, B.Com, B.Sc, Diploma, ITI, LLB",
         "notification_url": "https://www.apprenticeshipindia.gov.in/",
         "apply_url": "https://www.apprenticeshipindia.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-jrhms-21-11-2621-11-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "21/11/2621/11/2026",
-        "title": "JRHMS",
-        "post_name": "JRHMS Vacancy 2026 - 1038 Community Health Officer PostsJRHMS Community Health Officer Vacancy 2026",
-        "vacancies": "Community Health Officer – 1038 Posts",
-        "qualification": "1038 Posts",
-        "last_date": "B.Sc",
-        "notification_url": "https://jrhms.jharkhand.gov.in/uploads/reports/2a268726-7b4a-4ed4-bd2d-c08b4c836a5f.pdf",
-        "apply_url": "http://jrhms.jharkhand.gov.in",
         "status": "Application Open"
     },
     {
