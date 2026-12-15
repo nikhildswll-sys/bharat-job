@@ -1048,23 +1048,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-tmc-15-12-2615-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "15/12/2615/12/2026",
-        "title": "TMC",
-        "post_name": "TMC Vacancy 2026 - 48 Scientific Assistant, Technician and More PostsTMC Vacancy 2026",
-        "vacancies": "Scientific Assistant, Technician and More – 48 Posts",
-        "qualification": "48 Posts",
-        "last_date": "M.Ch, B.Sc, M.Sc, 10TH, 12TH, Diploma, PG Diploma, BPT, DMLT, MLT, MS/MD",
-        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2791",
-        "apply_url": "https://tmc.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-bank-of-maharashtra-15-12-2615-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1300,6 +1283,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Tech/B.E, B.Sc, B.Com, B.A, B.B.A",
         "notification_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20for%20engagement%20of%20Apprentice%20Trainee_2.pdf",
         "apply_url": "https://nats.education.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-akola-nagar-parishad-26-11-2626-11-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "26/11/2626/11/2026",
+        "title": "Akola Nagar Parishad",
+        "post_name": "Akola Nagar Parishad Vacancy 2026 - 103 Peon, Driver and More PostsAkola Nagar Parishad Vacancy 2026",
+        "vacancies": "Peon, Driver and More – 103 Posts",
+        "qualification": "103 Posts",
+        "last_date": "10TH, ITI, B.Sc, B.Lib, M.Lib",
+        "notification_url": "https://cdn.s3waas.gov.in/s3f0e52b27a7a5d6a1a87373dffa53dbe5/uploads/2026/11/17956715891686.pdf",
+        "apply_url": "https://akola.gov.in",
         "status": "Application Open"
     },
     {
