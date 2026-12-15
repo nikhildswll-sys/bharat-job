@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-12-15 05:11:35 UTC
+ * Last Updated: 2026-12-15 05:21:26 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3443,14 +3443,14 @@ window.ROZGAR_SCHEMES_DATA = [
     },
     {
         "id": "up-cm-kamal-yojana-2026",
-        "title": "UP CM Kamal Yojana 2026",
-        "hindi_title": "UP CM Kamal Yojana 2026",
+        "title": "CM Kamal Yojana 2026",
+        "hindi_title": "CM Kamal Yojana 2026",
         "category": "all",
         "ministry": "Government of India / State Administration",
         "badge": "Public Service",
         "stipend": "Government Scheme / Verification Portal",
         "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "UP CM Kamal Yojana 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "summary": "CM Kamal Yojana 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
         "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
         "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
         "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
