@@ -1,17 +1,16 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bseb-deled-2027",
+    "asrb-icar-technical-assistant-2026",
+    "afcat-01-2027-nov26",
     "up-cm-kamal-yojana",
-    "assam-rifles-technical-tradesman-2026",
     "up-police-constable",
     "up-police-sub-inspector-dec26",
     "indian-navy-102-b-tech-july-2027",
-    "afcat-01-2027-nov26",
     "rbi-officer-grade-a-2026",
     "uptet-2027-feb-exam",
-    "bseb-deled-2027",
     "up-polytechnic-jeecup",
-    "asrb-icar-technical-assistant-2026",
     "exim-bank-mt-manager-2026",
     "up-anganwadi-bharti-2026",
     "nscl-national-seeds-2026",
@@ -25,7 +24,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-cds-i-2027",
     "iocl-panipath-refinary-apprentice-2026",
     "ccl-apprentice-2026",
-    "pspcl-lineman-apprentice-2026"
+    "pspcl-lineman-apprentice-2026",
+    "bpsc-aedo-nov26"
   ],
   "admit_cards": [
     "gate-2027",
@@ -99,8 +99,8 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-cpo-si-paper-i"
   ],
   "syllabus": [
-    "ctet-september",
     "asrb-icar-technical-assistant",
+    "ctet-september",
     "rrb-isolated-categories",
     "uppsc-various-posts",
     "rrb-je",
@@ -110,9 +110,9 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
+    "bseb-deled",
     "up-cm-kamal-yojana",
     "nta-cmat",
-    "bseb-deled",
     "up-polytechnic-jeecup",
     "up-tablet-laptop-e-kyc-portal",
     "nta-aissee",
