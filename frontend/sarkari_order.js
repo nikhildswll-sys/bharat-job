@@ -51,8 +51,8 @@ window.SARKARI_SLUG_ORDER = {
     "nta-ugc-net-december2026",
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "bihar-bssc-field-assistant-pre-result-2026",
-    "bhel-artisan-various-trade-oct26",
-    "sav-class-6th-admission-august26"
+    "sav-class-6th-admission-august26",
+    "cisf-paramadical-june-2026"
   ],
   "results": [
     "uptet-2026",
@@ -82,6 +82,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-health-worker-2026"
   ],
   "answer_keys": [
+    "bhel-artisan-various-trade-post",
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "allahabad-high-court-ro-aro-ca",
     "uppsc-pre",
@@ -95,8 +96,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-paramedical-staff-05",
     "bsf-constable-tradesman",
     "rpsc-ras",
-    "upessc-prt-assistant-teacher",
-    "ssc-cpo-si-paper-i"
+    "upessc-prt-assistant-teacher"
   ],
   "syllabus": [
     "asrb-icar-technical-assistant",
