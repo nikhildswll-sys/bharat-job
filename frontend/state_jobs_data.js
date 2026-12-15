@@ -1031,6 +1031,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-bank-of-maharashtra-15-12-2615-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "15/12/2615/12/2026",
+        "title": "Bank of Maharashtra",
+        "post_name": "Bank of Maharashtra Vacancy 2026 - 500 Generalist Officer PostsBank of Maharashtra Generalist Officer Vacancy 2026",
+        "vacancies": "Generalist Officer – 500 Posts",
+        "qualification": "500 Posts",
+        "last_date": "Graduate, CA, ICWA",
+        "notification_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+        "apply_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sainik-bank-satara-14-12-2614-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1266,23 +1283,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, ITI, B.Sc, B.Lib, M.Lib",
         "notification_url": "https://cdn.s3waas.gov.in/s3f0e52b27a7a5d6a1a87373dffa53dbe5/uploads/2026/11/17956715891686.pdf",
         "apply_url": "https://akola.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-vvcmc-26-11-2626-11-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "26/11/2626/11/2026",
-        "title": "VVCMC",
-        "post_name": "VVCMC Vacancy 2026 - 156 Junior Engineer, Clerk Typist and Other PostsVVCMC Vacancy 2026",
-        "vacancies": "Junior Engineer, Clerk Typist and Other – 156 Posts",
-        "qualification": "156 Posts",
-        "last_date": "10TH, 12TH, Post Graduate, B.Lib, B.Sc, Diploma, ITI",
-        "notification_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
-        "apply_url": "https://vvcmc.in/wp-content/uploads/2026/11/%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4.pdf",
         "status": "Application Open"
     },
     {
