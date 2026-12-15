@@ -28,6 +28,8 @@ window.SARKARI_SLUG_ORDER = {
     "iocl-panipath-refinary-apprentice-2026"
   ],
   "admit_cards": [
+    "ibps-so-16th-june26",
+    "ibps-rrb-15th-2026",
     "cisf-paramadical-june-2026",
     "gate-2027",
     "rrb-ntpc-graduate-cen-06-2026",
@@ -37,7 +39,6 @@ window.SARKARI_SLUG_ORDER = {
     "cwc-assistant-manager-junior-executive-2026",
     "upessc-up-pgt-teacher-sept26",
     "railway-rrb-ntpc-ug-level-07-2026",
-    "ibps-so-16th-june26",
     "mpesb-mspstet-2026",
     "ssc-chsl-sep-2026",
     "upsc-epfo-apfc-august26",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-direct-d6-dec2025",
     "nta-ugc-net-december2026",
     "bihar-bssc-stenographer-recruitment-2025-chk",
-    "bihar-bssc-field-assistant-pre-result-2026",
-    "sav-class-6th-admission-august26"
+    "bihar-bssc-field-assistant-pre-result-2026"
   ],
   "results": [
     "kvs-nvs-teaching-non-teaching-2026",
@@ -61,7 +61,6 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-chte-2025",
     "allahabad-high-court-ro-aro-ca-2026",
     "uppsc-pre-2026",
-    "ibps-rrb-15th-2026",
     "rpsc-assistant-agriculture-engineer-2025",
     "rssb-reet-mains-upper-teacher-2026",
     "rssb-forester-2026",
@@ -79,9 +78,11 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "ibps-clerk-16th-2026",
     "upsc-engineering-services-final-result-2025",
-    "cci-various-post-2026"
+    "cci-various-post-2026",
+    "upsssc-health-worker-2026"
   ],
   "answer_keys": [
+    "ncl-foreman",
     "bhel-artisan-various-trade-post",
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "allahabad-high-court-ro-aro-ca",
@@ -95,8 +96,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-stet",
     "rrb-paramedical-staff-05",
     "bsf-constable-tradesman",
-    "rpsc-ras",
-    "upessc-prt-assistant-teacher"
+    "rpsc-ras"
   ],
   "syllabus": [
     "asrb-icar-technical-assistant",
