@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ircon-15-12-2615-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "15/12/2615/12/2026",
+        "title": "IRCON",
+        "post_name": "IRCON Vacancy 2026 - 54 Apprentices PostsIRCON Apprentices Vacancy 2026",
+        "vacancies": "Apprentices – 54 Posts",
+        "qualification": "54 Posts",
+        "last_date": "Any Graduate, Diploma",
+        "notification_url": "https://ircon.org/sites/default/files/2026-10/Final_advt_of_apprentice_a01_2026.pdf",
+        "apply_url": "https://ircon.org/sites/default/files/2026-10/Final_advt_of_apprentice_a01_2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-jmi-15-12-2615-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -91,7 +108,7 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "UDC, Assistant and More – 85 Posts",
         "qualification": "85 Posts",
         "last_date": "B.Sc, B.Tech/B.E, Diploma, ITI, 12TH, 10TH, M.Sc, MBA/PGDM, PG Diploma",
-        "notification_url": "https://jmi.ac.in/upload/advertisement/Advt_nt-No-012026-27_2026nov10.pdf",
+        "notification_url": "https://jmi.ac.in/upload/advertisement/notice_extension_jobs_nt_2026dec14.pdf",
         "apply_url": "https://www.jmi.ac.in",
         "status": "Application Open"
     },
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, ITI, 12TH",
         "notification_url": "https://aiesl.in/public/storage/careers/documents/1796303332_6b1169e465dd5.pdf",
         "apply_url": "https://aiesl.in/public/storage/careers/documents/1796303332_6b1169e465dd5.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ssc-08-12-2608-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "SSC",
-        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
-        "vacancies": "Stenographers Grade C – 320 Posts",
-        "qualification": "320 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
-        "apply_url": "https://ssc.gov.in/",
         "status": "Application Open"
     },
     {
