@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9129779436683807616",
+      "id": "art-top-302427107814615782",
       "category": "Jobs & Recruitment Desk",
       "title": "SGMH Recruitment 2026 – Apply Online for 25 Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1319901036967342980",
+      "id": "art-top-681410746701890513",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CGSSB Sub Engineer Recruitment 2026 - Apply Online for 215 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CGSSB Sub Engineer Recruitment 2026 - Apply Online for 215 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5259555985476719525",
       "category": "Jobs & Recruitment Desk",
       "title": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8101655145961940635",
+      "id": "art-top-5406192553221657309",
       "category": "Jobs & Recruitment Desk",
       "title": "PPCL Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7797502235177529529",
+      "id": "art-top-3974495938360852618",
       "category": "Jobs & Recruitment Desk",
       "title": "Presidency University Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6343361689109681152",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Collector Office, Mancherial District Recruitment 2026 – Apply Offline for 16 Mali, Junior Assistant and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Collector Office, Mancherial District Recruitment 2026 – Apply Offline for 16 Mali, Junior Assistant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-285880364347604513",
+      "id": "art-top-3768732071552744875",
       "category": "Jobs & Recruitment Desk",
       "title": "THSTI Recruitment 2026: 2 Data Manager & Other Posts",
       "tag": "CONFIRMED",
@@ -319,85 +319,97 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "THSTI Recruitment 2026: 2 Data Manager & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8003228315162971625",
+      "id": "art-top-3461718506472503822",
       "category": "Jobs & Recruitment Desk",
-      "title": "DVC Medical Officer Recruitment 2026 – Apply Online for 16 Posts",
+      "title": "Collector Office, Mancherial District Recruitment 2026 – Apply Offline for 16 Mali, Junior Assistant and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "DVC Medical Officer Recruitment 2026 – Apply Online for 16 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Collector Office, Mancherial District Recruitment 2026 – Apply Offline for 16 Mali, Junior Assistant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7431423257602016945",
+      "id": "art-edt-3754045580624800144",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Recruitment 2026, Apply for 8 Posts Online",
+      "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC Recruitment 2026, Apply for 8 Posts Online. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-5419937779215898478",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC CTS Notification 2026 Out for 1166 Non-Interview Posts, Check Exam Date and Apply Online Link",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "TNPSC CTS Notification 2026 Out for 1166 Non-Interview Posts, Check Exam Date and Apply Online Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: NDTV",
         "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-6330589637688017563",
+      "id": "art-edt-1961803333479101938",
       "category": "Admit Cards & Exam Desk",
-      "title": "Meet Uttar Pradesh’s ‘Potato King’ Bhanwarpal Singh, who once aspired to become a civil servant but event",
+      "title": "XAT 2027 Hall Ticket Download Link on December 20; Check Exam Day Instructions",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "XAT 2027 Hall Ticket Download Link on December 20; Check Exam Day Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-362008486142400898",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6788365588507159115",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP TGT Admit Card 2026: Release Date, Download Link & Hall Ticket Updates",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "UP TGT Admit Card 2026: Release Date, Download Link & Hall Ticket Updates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4898959111091832958",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-6908212962423465403",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "Meet Uttar Pradesh’s ‘Potato King’ Bhanwarpal Singh, who once aspired to become a civil servant but event. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-5590377843972011515",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CJI Surya Kant on All India Judicial Service: One Exam to Become a Judge",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "CJI Surya Kant on All India Judicial Service: One Exam to Become a Judge. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8983206221648210737",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC vs State Police Service: Know How IPS Aarti Singh and Chiranjeev Nath Sinha Reached Same Rank Through Different Routes",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UPSC vs State Police Service: Know How IPS Aarti Singh and Chiranjeev Nath Sinha Reached Same Rank Through Different Routes. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8580343993323672112",
+      "id": "art-eco-8743188554771428342",
       "category": "Economy & Industry Hiring",
       "title": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA",
       "tag": "REPORTED",
@@ -409,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1042426449689449407",
+      "id": "art-eco-6040053705697805892",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8417396972878310933",
+      "id": "art-eco-7747619076692442391",
       "category": "Economy & Industry Hiring",
       "title": "India-US Trade Deal May Generate Jobs Across Export Sectors",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2264936144354091545",
+      "id": "art-eco-5706644079001814623",
       "category": "Economy & Industry Hiring",
       "title": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3573223056642107341",
+      "id": "art-eco-5870063020764869085",
       "category": "Economy & Industry Hiring",
       "title": "India’s employment rate rises to 12-month high in November",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-207229568451594083",
+      "id": "art-eco-7367077318740529464",
       "category": "Economy & Industry Hiring",
       "title": "Aggregator guidelines could generate 10 crore jobs by 2030: Gadkari",
       "tag": "REPORTED",
@@ -469,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7227024719919288852",
+      "id": "art-gov-2511976566994615062",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Rediff.com",
+      "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
+        "Source: Rediff.com",
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6290265169196876995",
+      "category": "Governance & Schemes Desk",
+      "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Hyderabad Mail",
+      "body": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hyderabad Mail",
+        "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2420706436736900823",
+      "category": "Governance & Schemes Desk",
+      "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
+      "tag": "CONFIRMED",
+      "sources": "jeevanutsahnews.in",
+      "body": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: jeevanutsahnews.in",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6738099412309455235",
+      "id": "art-gov-8155266075812295538",
       "category": "Governance & Schemes Desk",
-      "title": "West Bengal plans 500 content creator labs, targets training over 1 lakh youth annually in AVGC-XR sector",
+      "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
       "tag": "CONFIRMED",
-      "sources": "The Economic Times",
-      "body": "West Bengal plans 500 content creator labs, targets training over 1 lakh youth annually in AVGC-XR sector. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Economic Times",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4720318772076394928",
-      "category": "Governance & Schemes Desk",
-      "title": "Employment scheme cuts would abandon a generation of young people, provider warns",
-      "tag": "CONFIRMED",
-      "sources": "BBC",
-      "body": "Employment scheme cuts would abandon a generation of young people, provider warns. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: BBC",
+        "Source: AglaSem News",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7141651854941218262",
+      "id": "art-gov-5948525157654750380",
       "category": "Governance & Schemes Desk",
-      "title": "Madhya Pradesh Youth Year 2027: CM Mohan Yadav Announces 1 Lakh Government Jobs, Two MPPSC Exams",
+      "title": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day",
       "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Madhya Pradesh Youth Year 2027: CM Mohan Yadav Announces 1 Lakh Government Jobs, Two MPPSC Exams. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Indian Masterminds",
-        "Update: 14 hours ago"
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-410713766242741999",
+      "id": "art-gov-1691190066329913194",
       "category": "Governance & Schemes Desk",
-      "title": "Azamgarh leads Uttar Pradesh in Yogi government’s self-employment drive",
+      "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Azamgarh leads Uttar Pradesh in Yogi government’s self-employment drive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "5050 Markets Kenya",
+      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Times of India",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4577675500603026194",
-      "category": "Governance & Schemes Desk",
-      "title": "NEWS RECEIVED FROM PUNJAB STATE UNDER THE LEADERSHIP OF C.M.SH.BHAGWANT SINGH MANN AND OTHER NEWS",
-      "tag": "CONFIRMED",
-      "sources": ":: India News Calling ::",
-      "body": "NEWS RECEIVED FROM PUNJAB STATE UNDER THE LEADERSHIP OF C.M.SH.BHAGWANT SINGH MANN AND OTHER NEWS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: :: India News Calling ::",
-        "Update: 13 hours ago"
+        "Source: 5050 Markets Kenya",
+        "Update: 17 hours ago"
       ]
     }
   ]
