@@ -1,5 +1,5 @@
 {
-  "timestamp": "15 Dec 2026 | 05:01 PM IST",
+  "timestamp": "15 Dec 2026 | 05:21 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -8,9 +8,9 @@
   "indices": [
     {
       "name": "BSE SENSEX",
-      "price": "84,459.91",
-      "change": "-145.29",
-      "percent": "-0.17%",
+      "price": "84,489.31",
+      "change": "-115.89",
+      "percent": "-0.14%",
       "is_up": false
     },
     {
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹125,680",
-      "raw_price": 125680.0,
-      "percent": "+0.78%",
+      "price": "₹125,750",
+      "raw_price": 125750.0,
+      "percent": "+0.73%",
       "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹115,120",
-      "raw_price": 115120.0,
-      "percent": "+0.78%",
+      "price": "₹115,190",
+      "raw_price": 115190.0,
+      "percent": "+0.73%",
       "is_up": true
     },
     {

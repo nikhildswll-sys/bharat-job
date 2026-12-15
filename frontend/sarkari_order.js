@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rrc-er-apprentice-2026",
     "up-cm-kamal-yojana",
     "up-police-constable",
     "bpsc-ageqd-2026",
@@ -24,11 +25,9 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-exploration-excavation-officer-assistant-director-2026",
     "up-tablet-laptop-e-kyc-portal-2026",
     "upsc-nda-na-i-2027",
-    "upsc-cds-i-2027",
-    "iocl-panipath-refinary-apprentice-2026"
+    "upsc-cds-i-2027"
   ],
   "admit_cards": [
-    "ibps-so-16th-june26",
     "ibps-rrb-15th-2026",
     "cisf-paramadical-june-2026",
     "gate-2027",
@@ -52,11 +51,13 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-direct-d6-dec2025",
     "nta-ugc-net-december2026",
     "bihar-bssc-stenographer-recruitment-2025-chk",
-    "bihar-bssc-field-assistant-pre-result-2026"
+    "bihar-bssc-field-assistant-pre-result-2026",
+    "sav-class-6th-admission-august26"
   ],
   "results": [
-    "kvs-nvs-teaching-non-teaching-2026",
     "indian-coast-guard-ac-01-2027-batch-result-2025",
+    "ibps-so-xvi-2026",
+    "kvs-nvs-teaching-non-teaching-2026",
     "uptet-2026",
     "ssc-chte-2025",
     "allahabad-high-court-ro-aro-ca-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "ibps-clerk-16th-2026",
     "upsc-engineering-services-final-result-2025",
-    "cci-various-post-2026",
-    "upsssc-health-worker-2026"
+    "cci-various-post-2026"
   ],
   "answer_keys": [
     "ncl-foreman",
