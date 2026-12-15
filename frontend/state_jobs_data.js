@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 5
+        "count": 4
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -722,23 +722,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, Diploma, MSW",
         "notification_url": "https://cdn.s3waas.gov.in/s3cbcb58ac2e496207586df2854b17995f/uploads/2026/11/17956062704826.pdf",
         "apply_url": "https://rohtas.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "rajasthan-jaipur-police-commissionerate-14-12-2614-12-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "14/12/2614/12/2026",
-        "title": "Jaipur Police Commissionerate",
-        "post_name": "Jaipur Police Commissionerate Vacancy 2026 - 80 Assistant Sub Inspector PostsJaipur Police Commissionerate Assistant Sub Inspector Vacancy 2026",
-        "vacancies": "Assistant Sub Inspector – 80 Posts",
-        "qualification": "80 Posts",
-        "last_date": "Other",
-        "notification_url": "https://police.rajasthan.gov.in/uploads/2020_21_41e0af55dc.pdf",
-        "apply_url": "https://police.rajasthan.gov.in/",
         "status": "Application Open"
     },
     {
