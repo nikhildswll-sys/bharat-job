@@ -90,20 +90,6 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
-      "recruitment": "BPSC AGEQD Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "BPSC Agriculture Various Post Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "UP CM Kamal Yojana Online Form 2026",
       "posts": "Check Notice",
       "key_date": "Result Declared",
@@ -114,6 +100,20 @@ window.ROZGAR_EPAPER_DATA = {
       "recruitment": "UP Police Constable Final Result 2020",
       "posts": "Check Notice",
       "key_date": "Application Closed",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "BPSC AGEQD Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "BPSC Agriculture Various Post Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
@@ -133,6 +133,13 @@ window.ROZGAR_EPAPER_DATA = {
     },
     {
       "recruitment": "UPTET February Exam Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UKSSSC Graduate Level Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "BPSC Exploration & Excavation Officer/Assistant Director Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3268353668194801644",
+      "id": "art-top-5156503151559149765",
       "category": "Jobs & Recruitment Desk",
       "title": "JMI Non Teaching Recruitment 2026 Last date Extended – Apply Online for 81 UDC, Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5608441588456199201",
+      "id": "art-top-1811330326811991956",
       "category": "Jobs & Recruitment Desk",
       "title": "WB Home and Hill Affairs Department Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WB Home and Hill Affairs Department Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-320361383665475194",
+      "id": "art-top-3409423349448598760",
       "category": "Jobs & Recruitment Desk",
       "title": "KMSCL Recruitment 2026 – Apply Online for 108 DEO, Pharmacist and More Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KMSCL Recruitment 2026 – Apply Online for 108 DEO, Pharmacist and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3504328504735804091",
+      "id": "art-top-3338963889073706234",
       "category": "Jobs & Recruitment Desk",
       "title": "GBPNIHE Field Worker Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3735796928640369972",
+      "id": "art-top-8610436833101877089",
       "category": "Jobs & Recruitment Desk",
       "title": "Mandre College Assistant Professor in Commerce Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Mandre College Assistant Professor in Commerce Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8889122083146492784",
+      "id": "art-top-7329614142385268620",
       "category": "Jobs & Recruitment Desk",
       "title": "GMCTVM Project Research Scientist I - Data Entry Operator Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-895406072112988009",
+      "id": "art-top-7359234899366370865",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Raipur Staff Nurse Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIM Raipur Staff Nurse Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1263385031922932546",
+      "id": "art-edt-5422486066595060324",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 26 minutes ago"
+        "Published: 37 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6977631926306921805",
+      "id": "art-edt-1044650716341995961",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -361,31 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6082415779526825473",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 City Slip: NTA to release exam intimation slip by Nov 25",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "UGC NET December 2026 City Slip: NTA to release exam intimation slip by Nov 25. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2272912540337625390",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JKBOSE Class 10th result 2026 Out; here's how to check",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "JKBOSE Class 10th result 2026 Out; here's how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2661640545485583781",
+      "id": "art-edt-6769835303239769685",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City Intimation 2026 Out @upessc.up.gov.in, Check Your Exam City & District",
       "tag": "REPORTED",
@@ -397,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4021773431867006802",
+      "id": "art-edt-4790997811036330261",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JKBOSE Class 10th result 2026 Out; here's how to check",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "JKBOSE Class 10th result 2026 Out; here's how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2963725017180405463",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5015887213613221468",
+      "id": "art-edt-478361425541950442",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICAI Released CA Intermediate Admit Card 2027 for January Session at SSP Portal; Find Download Link Here",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "ICAI Released CA Intermediate Admit Card 2027 for January Session at SSP Portal; Find Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 35 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-3260784033279383953",
       "category": "Economy & Industry Hiring",
       "title": "India-US trade deal puts 30 billion-dollar job-intensive sectors in focus",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6732551107642285921",
-      "category": "Economy & Industry Hiring",
-      "title": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi",
-      "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: DD News",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8805947248223854815",
+      "id": "art-eco-6453963370847005618",
       "category": "Economy & Industry Hiring",
       "title": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3540683507263476205",
+      "id": "art-eco-1750736480557158190",
+      "category": "Economy & Industry Hiring",
+      "title": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3861807562847726150",
       "category": "Economy & Industry Hiring",
       "title": "India-US trade deal could generate 10 lakh jobs, boost $30 billion in exports: CTI",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2211754738433084297",
-      "category": "Economy & Industry Hiring",
-      "title": "India-US trade deal could create 10 lakh jobs, benefit USD 30 billion exports: CTI",
-      "tag": "REPORTED",
-      "sources": "ANI News",
-      "body": "India-US trade deal could create 10 lakh jobs, benefit USD 30 billion exports: CTI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ANI News",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3720048548806609699",
+      "id": "art-eco-5064767703496694519",
       "category": "Economy & Industry Hiring",
       "title": "India Inc plans 9% salary hikes in 2027, but AI and labour codes are rewriting who gets paid",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3248584883928459875",
+      "id": "art-eco-717771757485448836",
+      "category": "Economy & Industry Hiring",
+      "title": "India-US trade deal could create 10 lakh jobs, benefit USD 30 billion exports: CTI",
+      "tag": "REPORTED",
+      "sources": "ANI News",
+      "body": "India-US trade deal could create 10 lakh jobs, benefit USD 30 billion exports: CTI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ANI News",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9432831394102900",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1459601851378288367",
-      "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3066072303556172609",
+      "id": "art-gov-3637075172146473101",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -517,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1415209190810767119",
-      "category": "Governance & Schemes Desk",
-      "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6095837976330558636",
+      "id": "art-gov-7039961182132602362",
       "category": "Governance & Schemes Desk",
       "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
@@ -541,15 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5534389531554517703",
+      "id": "art-gov-6241303837172000075",
       "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC UG Application Status 2026 Released: Check CEN 07/2026 Status Link at rrbapply.gov.in",
+      "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB NTPC UG Application Status 2026 Released: Check CEN 07/2026 Status Link at rrbapply.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "5050 Markets Kenya",
+      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Source: 5050 Markets Kenya",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5957963095508400221",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-643370349885893667",
+      "category": "Governance & Schemes Desk",
+      "title": "AMU Assistant Professor (Kulliyat) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AMU Assistant Professor (Kulliyat) Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 21 hours ago"
       ]
     }
   ]

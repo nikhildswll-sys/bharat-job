@@ -1,13 +1,14 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "bpsc-ageqd-2026",
-    "bpsc-agriculture-various-post-2026",
     "up-cm-kamal-yojana",
     "up-police-constable",
+    "bpsc-ageqd-2026",
+    "bpsc-agriculture-various-post-2026",
     "indian-navy-102-b-tech-july-2027",
     "up-police-sub-inspector-dec26",
     "uptet-2027-feb-exam",
+    "uksssc-graduate-level-recruitment-2026",
     "bseb-deled-2027",
     "asrb-icar-technical-assistant-2026",
     "afcat-01-2027-nov26",
@@ -24,8 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-tablet-laptop-e-kyc-portal-2026",
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
-    "iocl-panipath-refinary-apprentice-2026",
-    "ccl-apprentice-2026"
+    "iocl-panipath-refinary-apprentice-2026"
   ],
   "admit_cards": [
     "gate-2027",
