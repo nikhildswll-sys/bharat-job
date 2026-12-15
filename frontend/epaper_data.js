@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3589769603968046020",
+      "id": "art-top-1285160259990298319",
       "category": "Jobs & Recruitment Desk",
       "title": "Bank of Maharashtra Generalist Officer Recruitment 2026 – Apply Online for 500 Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bank of Maharashtra Generalist Officer Recruitment 2026 – Apply Online for 500 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 55 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-374009906181508259",
+      "id": "art-top-717536053099993774",
       "category": "Jobs & Recruitment Desk",
       "title": "AIR Lucknow Part Time Correspondent Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4150860826225656640",
+      "id": "art-top-2928272806785378395",
       "category": "Jobs & Recruitment Desk",
       "title": "JMI Non Teaching Recruitment 2026 Last date Extended – Apply Online for 81 UDC, Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5631559426184516356",
+      "id": "art-top-8632795331026130092",
       "category": "Jobs & Recruitment Desk",
       "title": "ZP Chandrapur Recruitment 2026: 2 Gynecologist & Other Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5139833380126188121",
+      "id": "art-top-8649056659015603597",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4419156211426306099",
+      "id": "art-top-2850123050409421989",
       "category": "Jobs & Recruitment Desk",
       "title": "Chennai Port Authority Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-358285559841935234",
+      "id": "art-top-2910012205919172421",
       "category": "Jobs & Recruitment Desk",
       "title": "ANGRAU Young Professional-I Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ANGRAU Young Professional-I Recruitment 2026 – Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1590278434018163496",
+      "id": "art-edt-3238959101853171054",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4149253298310565594",
+      "id": "art-edt-5184085914520855423",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -361,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6709017250116074126",
+      "id": "art-edt-3985302180004616061",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET December 2026 City Slip: NTA to release exam intimation slip by Nov 25",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "UGC NET December 2026 City Slip: NTA to release exam intimation slip by Nov 25. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-9036432156900360856",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
@@ -373,43 +385,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3345615660993803946",
+      "id": "art-edt-5382202792938440752",
       "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF",
+      "title": "UP TGT Exam City Intimation 2026 Out @upessc.up.gov.in, Check Your Exam City & District",
       "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UP TGT Exam City Intimation 2026 Out @upessc.up.gov.in, Check Your Exam City & District. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 3 hours ago"
+        "Published: 5 minutes ago"
       ]
     },
     {
-      "id": "art-edt-294461735236276040",
+      "id": "art-edt-31380371164170830",
       "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 City Slip: NTA to release exam intimation slip by Nov 25",
+      "title": "JKBOSE Class 10th result 2026 Out; here's how to check",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "UGC NET December 2026 City Slip: NTA to release exam intimation slip by Nov 25. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Business Standard",
+      "body": "JKBOSE Class 10th result 2026 Out; here's how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Indian Express",
-        "Published: 7 hours ago"
+        "Source: Business Standard",
+        "Published: 23 minutes ago"
       ]
     },
     {
-      "id": "art-edt-9046932970779343060",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CWC Admit Card 2026 for Assistant Manager and Junior Executive posts out at cwceportal.com, download link here | Hindustan Times",
-      "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "CWC Admit Card 2026 for Assistant Manager and Junior Executive posts out at cwceportal.com, download link here | Hindustan Times. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Hindustan Times",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6718025167669824289",
+      "id": "art-eco-8289904836248073381",
       "category": "Economy & Industry Hiring",
       "title": "India-US trade deal puts 30 billion-dollar job-intensive sectors in focus",
       "tag": "REPORTED",
@@ -421,19 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2228687499161263980",
+      "id": "art-eco-5469317488497633061",
       "category": "Economy & Industry Hiring",
-      "title": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi",
+      "title": "India-US trade deal could generate 10 lakh jobs, boost $30 billion in exports: CTI",
       "tag": "REPORTED",
       "sources": "DD India",
-      "body": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India-US trade deal could generate 10 lakh jobs, boost $30 billion in exports: CTI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD India",
-        "Timeline: 2 hours ago"
+        "Timeline: 12 minutes ago"
       ]
     },
     {
-      "id": "art-eco-3658898079557217373",
+      "id": "art-eco-44754672574144622",
       "category": "Economy & Industry Hiring",
       "title": "India-US trade deal could create 10 lakh jobs, benefit USD 30 billion exports: CTI",
       "tag": "REPORTED",
@@ -441,35 +441,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-US trade deal could create 10 lakh jobs, benefit USD 30 billion exports: CTI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ANI News",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-8534006372165472476",
+      "id": "art-eco-342691492569455358",
       "category": "Economy & Industry Hiring",
-      "title": "India-US Trade Deal Is About Jobs, Exports, Investment; Agri And Dairy Sectors Safeguarded On Import Side: Piyush Goyal",
+      "title": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros",
       "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "India-US Trade Deal Is About Jobs, Exports, Investment; Agri And Dairy Sectors Safeguarded On Import Side: Piyush Goyal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 3 hours ago"
+        "Source: Livemint",
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-1843663701914344206",
-      "category": "Economy & Industry Hiring",
-      "title": "India-US trade agreement a ‘major breakthrough’, will boost exports, jobs: Piyush Goyal | India News",
-      "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "India-US trade agreement a ‘major breakthrough’, will boost exports, jobs: Piyush Goyal | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Hindustan Times",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3903703360029676846",
+      "id": "art-eco-5174294866762626862",
       "category": "Economy & Industry Hiring",
       "title": "'India-US Trade Deal Is About Jobs, Exports, Investment, Innovation', Says Commerce Minister Piyush Goyal",
       "tag": "REPORTED",
@@ -481,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6974418848268013575",
-      "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-6408102997621895214",
+      "category": "Economy & Industry Hiring",
+      "title": "India-US Trade Deal Is About Jobs, Exports, Investment; Agri And Dairy Sectors Safeguarded On Import Side: Piyush Goyal",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "India-US Trade Deal Is About Jobs, Exports, Investment; Agri And Dairy Sectors Safeguarded On Import Side: Piyush Goyal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 20 hours ago"
+        "Source: NDTV Profit",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-4955801050278165962",
+      "id": "art-gov-4753467983520843280",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7758807009816210467",
+      "id": "art-gov-5355788480871004053",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -517,39 +505,51 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7419830008953005406",
+      "id": "art-gov-5934989798952237220",
       "category": "Governance & Schemes Desk",
-      "title": "TGPSC AEE 2026: Prelims Exam Results Out | Direct Link- tgpsc.gov.in",
+      "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "TGPSC AEE 2026: Prelims Exam Results Out | Direct Link- tgpsc.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: 22 hours ago"
+        "Source: Deccan Chronicle",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1320878205285554018",
+      "id": "art-gov-911736339397872106",
       "category": "Governance & Schemes Desk",
-      "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
+      "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "5050 Markets Kenya",
+      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 20 hours ago"
+        "Source: 5050 Markets Kenya",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-572785752969841272",
+      "id": "art-gov-2369018417333284175",
       "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC UG Application Status 2026 Released: Check CEN 07/2026 Status Link at rrbapply.gov.in",
+      "title": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB NTPC UG Application Status 2026 Released: Check CEN 07/2026 Status Link at rrbapply.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "MSME Africa",
+      "body": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 22 hours ago"
+        "Source: MSME Africa",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8377806877601089842",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 18 hours ago"
       ]
     }
   ]

@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 8
+        "count": 9
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -892,6 +892,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://www.mponline.gov.in/portal/",
         "apply_url": "https://www.mponline.gov.in/portal/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-tits-bhiwani-15-12-2615-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "15/12/2615/12/2026",
+        "title": "TITS Bhiwani",
+        "post_name": "TITS Bhiwani Vacancy 2026 - 34 Professor, Associate Professor and More PostsTITS Bhiwani Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 34 Posts",
+        "qualification": "34 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Dec/4_12-15-2026_10-28-20_Adv%20The%20Tech%20Inst%20of%20Textile%20and%20Sc.pdf",
+        "apply_url": "http://www.titsbhiwani.ac.in",
         "status": "Application Open"
     },
     {
