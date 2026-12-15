@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6225254706902628273",
+      "id": "art-top-4957783196280110299",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3408800133429064878",
+      "id": "art-top-487062556278132",
       "category": "Jobs & Recruitment Desk",
       "title": "ANGRAU Young Professional-I Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1031669583964332481",
+      "id": "art-top-676757299914623957",
       "category": "Jobs & Recruitment Desk",
       "title": "MGU Instrument Technician Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MGU Instrument Technician Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-613779248192264103",
+      "id": "art-top-6130487665092260294",
       "category": "Jobs & Recruitment Desk",
       "title": "GRI Teaching Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2882620104504694393",
+      "id": "art-top-4635958287782195481",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Bhilai Project Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3942623374704030892",
+      "id": "art-top-7141064506040376770",
       "category": "Jobs & Recruitment Desk",
       "title": "Collector Office Bharuch Additional Public Prosecutor Recruitment 2026 – Apply Offline for 9 Posts",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Collector Office Bharuch Additional Public Prosecutor Recruitment 2026 – Apply Offline for 9 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6492637149535479088",
+      "id": "art-top-333836518822581454",
       "category": "Jobs & Recruitment Desk",
       "title": "MSWWDA Executive Engineer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5172736502393796344",
+      "id": "art-edt-6856575399033648468",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -349,31 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7870562929088192423",
-      "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket 2026 Out, Download APTRT Admit Card for SA, SGT, TGT, PGT and Principal",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "AP DSC Hall Ticket 2026 Out, Download APTRT Admit Card for SA, SGT, TGT, PGT and Principal. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Career Power",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2112066388468976324",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7103629010449345294",
+      "id": "art-edt-3238405218377910018",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -385,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2983336032316540196",
+      "id": "art-edt-3450542373548864084",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8715589066047447016",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 City Slip: NTA to release exam intimation slip by Nov 25",
       "tag": "REPORTED",
@@ -397,19 +385,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3099109381065877435",
+      "id": "art-edt-7934185140615199724",
       "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Admit Card 2026 OUT, Download Hall Ticket PDF @apdsc.apcfss.in",
+      "title": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "AP DSC Admit Card 2026 OUT, Download Hall Ticket PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Hindustan Times",
+      "body": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 9 hours ago"
+        "Source: Hindustan Times",
+        "Published: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-1749584631276608897",
+      "id": "art-edt-5037308085575057826",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NMMS Gujarat 2026-27: Admit Card Out, Exam Date, Sample Paper, Result",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "NMMS Gujarat 2026-27: Admit Card Out, Exam Date, Sample Paper, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8437657323177104351",
       "category": "Economy & Industry Hiring",
       "title": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5287895418216527983",
+      "id": "art-eco-6742281224744676042",
       "category": "Economy & Industry Hiring",
       "title": "Train replacements before you leave or lose severance pay: Attorney Mehek Cooke claims Kroger asked emplo",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2612153894578464454",
+      "id": "art-eco-8904380520738504539",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi highlights opportunities under India-Canada CEPA, says agreement will boost trade and jobs",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6803441965240644527",
-      "category": "Economy & Industry Hiring",
-      "title": "Shivakumar promises to constitute panel to examine private-sector job quotas for Kannadigas | India News",
-      "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "Shivakumar promises to constitute panel to examine private-sector job quotas for Kannadigas | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Hindustan Times",
-        "Timeline: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2297463284460864318",
+      "id": "art-eco-7246753382675601719",
       "category": "Economy & Industry Hiring",
       "title": "India-US Trade Deal Finalized: Boost for Exports & Jobs",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4371705641289988293",
+      "id": "art-eco-8485227967917391038",
+      "category": "Economy & Industry Hiring",
+      "title": "Shivakumar promises to constitute panel to examine private-sector job quotas for Kannadigas | India News",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "Shivakumar promises to constitute panel to examine private-sector job quotas for Kannadigas | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8091271244776539723",
       "category": "Economy & Industry Hiring",
       "title": "Deal about jobs, exports, investment, innovation: Piyush Goyal hails signing of landmark India-US trade deal, calls it \"historic big win\"",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3022270319849028780",
+      "id": "art-gov-7166544576349985086",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1370420763095161871",
+      "id": "art-gov-8985057519991668770",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-297528868499640580",
+      "id": "art-gov-2406347301959319373",
       "category": "Governance & Schemes Desk",
       "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7639906683799914123",
+      "id": "art-gov-8389493968127998433",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4686661073915274588",
+      "id": "art-gov-7017243669248458684",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 14 hours ago"
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-1306600337531904469",
+      "id": "art-gov-5928923320186534230",
       "category": "Governance & Schemes Desk",
       "title": "AIIMS Awantipora Recruitment 2026 – Apply Online for 31 Senior Resident / Senior Demonstrator Posts",
       "tag": "CONFIRMED",
