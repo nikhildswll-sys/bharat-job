@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-302427107814615782",
+      "id": "art-top-8389819806879919832",
       "category": "Jobs & Recruitment Desk",
       "title": "SGMH Recruitment 2026 – Apply Online for 25 Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-681410746701890513",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CGSSB Sub Engineer Recruitment 2026 - Apply Online for 215 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CGSSB Sub Engineer Recruitment 2026 - Apply Online for 215 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5259555985476719525",
+      "id": "art-top-2547849755391042437",
       "category": "Jobs & Recruitment Desk",
       "title": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5406192553221657309",
+      "id": "art-top-4240909662156938046",
       "category": "Jobs & Recruitment Desk",
       "title": "PPCL Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3974495938360852618",
+      "id": "art-top-6642443633368058271",
       "category": "Jobs & Recruitment Desk",
       "title": "Presidency University Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Presidency University Project Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3768732071552744875",
+      "id": "art-top-699950157992896323",
       "category": "Jobs & Recruitment Desk",
       "title": "THSTI Recruitment 2026: 2 Data Manager & Other Posts",
       "tag": "CONFIRMED",
@@ -319,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "THSTI Recruitment 2026: 2 Data Manager & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3461718506472503822",
+      "id": "art-top-4378215126720298949",
       "category": "Jobs & Recruitment Desk",
       "title": "Collector Office, Mancherial District Recruitment 2026 – Apply Offline for 16 Mali, Junior Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3754045580624800144",
+      "id": "art-top-4537469853272567159",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Ram Lal Anand College Guest Faculty (Microbiology) Recruitment 2026: 2 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Ram Lal Anand College Guest Faculty (Microbiology) Recruitment 2026: 2 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 50 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-6913265601322740861",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1961803333479101938",
+      "id": "art-edt-1200515946761165538",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Hall Ticket Download Link on December 20; Check Exam Day Instructions",
       "tag": "REPORTED",
@@ -361,31 +361,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-362008486142400898",
+      "id": "art-edt-4930014450572459637",
       "category": "Admit Cards & Exam Desk",
-      "title": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link",
+      "title": "ICAI Admit Card 2027: CA Intermediate & Foundation Exam Hall Ticket Released; Download Link Here",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "ICAI Admit Card 2027: CA Intermediate & Foundation Exam Hall Ticket Released; Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
+        "Source: Jagran Josh",
+        "Published: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5319128170867748057",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AP DSC Hall Ticket Download 2026 Link Out, SA, SGT, TGT, PGT and Principal Admit Card",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "AP DSC Hall Ticket Download 2026 Link Out, SA, SGT, TGT, PGT and Principal Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
         "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-6788365588507159115",
+      "id": "art-edt-4897327169630570460",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Admit Card 2026: Release Date, Download Link & Hall Ticket Updates",
+      "title": "AP DSC Hall Ticket 2026 Released: Download Admit Card",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UP TGT Admit Card 2026: Release Date, Download Link & Hall Ticket Updates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Sakshi Education",
+      "body": "AP DSC Hall Ticket 2026 Released: Download Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 3 hours ago"
+        "Source: Sakshi Education",
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-4898959111091832958",
+      "id": "art-edt-6072162211821056472",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6908212962423465403",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-8743188554771428342",
+      "id": "art-eco-4495473255049971051",
       "category": "Economy & Industry Hiring",
       "title": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA",
       "tag": "REPORTED",
@@ -421,19 +421,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6040053705697805892",
+      "id": "art-eco-5818738036208659795",
       "category": "Economy & Industry Hiring",
-      "title": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement",
+      "title": "Gadkari rules out driverless cars in India, cites threat to jobs",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "Gadkari rules out driverless cars in India, cites threat to jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 1 hour ago"
+        "Source: Livemint",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-7747619076692442391",
+      "id": "art-eco-8976097343513831806",
+      "category": "Economy & Industry Hiring",
+      "title": "India-US trade deal puts 30 billion-dollar job-intensive sectors in focus",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "India-US trade deal puts 30 billion-dollar job-intensive sectors in focus. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4065695313384923843",
       "category": "Economy & Industry Hiring",
       "title": "India-US Trade Deal May Generate Jobs Across Export Sectors",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5706644079001814623",
+      "id": "art-eco-7046078163230485679",
       "category": "Economy & Industry Hiring",
       "title": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi",
       "tag": "REPORTED",
@@ -453,35 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4971854360269263394",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
         "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-5870063020764869085",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s employment rate rises to 12-month high in November",
-      "tag": "REPORTED",
-      "sources": "tennews.in",
-      "body": "India’s employment rate rises to 12-month high in November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: tennews.in",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7367077318740529464",
-      "category": "Economy & Industry Hiring",
-      "title": "Aggregator guidelines could generate 10 crore jobs by 2030: Gadkari",
-      "tag": "REPORTED",
-      "sources": "Awaz The Voice",
-      "body": "Aggregator guidelines could generate 10 crore jobs by 2030: Gadkari. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Awaz The Voice",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2511976566994615062",
+      "id": "art-gov-8843528412354331886",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6290265169196876995",
+      "id": "art-gov-3951738969737782231",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2420706436736900823",
+      "id": "art-gov-8022995347011770500",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8155266075812295538",
-      "category": "Governance & Schemes Desk",
-      "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5948525157654750380",
+      "id": "art-gov-8147139013966180862",
       "category": "Governance & Schemes Desk",
       "title": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day",
       "tag": "CONFIRMED",
@@ -541,15 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1691190066329913194",
+      "id": "art-gov-5140381130664582332",
       "category": "Governance & Schemes Desk",
-      "title": "Court halts Nairobi revenue job interviews over board challenge",
+      "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
       "tag": "CONFIRMED",
-      "sources": "5050 Markets Kenya",
-      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: 5050 Markets Kenya",
-        "Update: 17 hours ago"
+        "Source: AglaSem News",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3984973433585568858",
+      "category": "Governance & Schemes Desk",
+      "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
+      "tag": "CONFIRMED",
+      "sources": "Deccan Chronicle",
+      "body": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Deccan Chronicle",
+        "Update: Yesterday"
       ]
     }
   ]
