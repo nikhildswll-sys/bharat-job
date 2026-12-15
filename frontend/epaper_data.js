@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Department of Consumer Affairs Director Recruitment 2026 – Apply Offline",
+    "title": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 16 December 2026",
-    "content": "Department of Consumer Affairs Director Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,38 +246,12 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5523889632961941498",
+      "id": "art-top-5787265811201231318",
       "category": "Jobs & Recruitment Desk",
-      "title": "SGMH Recruitment 2026 – Apply Online for 25 Senior Resident Posts",
+      "title": "Department of Consumer Affairs Director Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "SGMH Recruitment 2026 – Apply Online for 25 Senior Resident Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5612437523266968608",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4375263480397092559",
-      "category": "Jobs & Recruitment Desk",
-      "title": "THSTI Recruitment 2026 – Walkin for 2 Data Manager, Project Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "THSTI Recruitment 2026 – Walkin for 2 Data Manager, Project Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Department of Consumer Affairs Director Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 7 hours ago",
@@ -285,33 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6973633919614977863",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PPCL Recruitment 2026: 3 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PPCL Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4268431721226874098",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GGSIPU Recruitment 2026: 3 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GGSIPU Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2231418150607335837",
+      "id": "art-top-4734899047005801659",
       "category": "Jobs & Recruitment Desk",
       "title": "CGSSB Sub Engineer Recruitment 2026 - Apply Online for 215 Posts",
       "tag": "CONFIRMED",
@@ -324,12 +272,64 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9046777530465306481",
+      "id": "art-top-3900871635053280198",
       "category": "Jobs & Recruitment Desk",
-      "title": "Presidency University Project Associate I Recruitment 2026 – Apply Online",
+      "title": "AP DSC Recruitment 2026: Detailed Notification Out for 2,721 Teacher Posts, Apply Online from 11 November",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Presidency University Project Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AP DSC Recruitment 2026: Detailed Notification Out for 2,721 Teacher Posts, Apply Online from 11 November. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-877129360525855105",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TISS Executive Assistant Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TISS Executive Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 17 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1662826647716495829",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SGMH Recruitment 2026 – Apply Online for 25 Senior Resident Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SGMH Recruitment 2026 – Apply Online for 25 Senior Resident Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5632197770193648010",
+      "category": "Jobs & Recruitment Desk",
+      "title": "THSTI Recruitment 2026 – Walkin for 2 Data Manager, Project Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "THSTI Recruitment 2026 – Walkin for 2 Data Manager, Project Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6838200577201538825",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PPCL Recruitment 2026: 3 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PPCL Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 9 hours ago",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1751891831945801736",
+      "id": "art-edt-6858967985184739103",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 10 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-7445781993020124444",
+      "id": "art-edt-775685360654765311",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6230735882358100438",
+      "id": "art-edt-2687957352045934196",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI Admit Card 2027: CA Intermediate & Foundation Exam Hall Ticket Released; Download Link Here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7141212344898027750",
+      "id": "art-edt-7779432452534722140",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4684161556612352022",
+      "id": "art-edt-5901534125369741915",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-511363321605990936",
+      "id": "art-edt-7938057401303654067",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4992320313477534011",
+      "id": "art-eco-3883089109902177480",
       "category": "Economy & Industry Hiring",
       "title": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5244171153892366915",
+      "id": "art-eco-827922949589606514",
       "category": "Economy & Industry Hiring",
       "title": "Datanomics: Job creation in India needs a broader non-farm base",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5430287048926335964",
+      "id": "art-eco-6080930888967032665",
       "category": "Economy & Industry Hiring",
       "title": "10 crore more jobs through aggregators; no driverless cars in India, says Gadkari",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "10 crore more jobs through aggregators; no driverless cars in India, says Gadkari. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-937358008006835707",
+      "id": "art-eco-4113702602147104661",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2495532661542213941",
+      "id": "art-eco-3349561721731923270",
       "category": "Economy & Industry Hiring",
       "title": "India-US Interim Trade Agreement: What It Means for Indian Exports, Jobs and Investment",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1029676356684363770",
+      "id": "art-eco-4881082544322680785",
       "category": "Economy & Industry Hiring",
       "title": "India-US Interim Trade Agreement to Create Jobs, Boost Investments and Innovation: Sitharaman",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2524152279364837538",
-      "category": "Governance & Schemes Desk",
-      "title": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8078027835243751435",
+      "id": "art-gov-2148234726727512468",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -501,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Rediff.com",
-        "Update: 11 hours ago"
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-3488212031285554373",
+      "id": "art-gov-1780941320900544441",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -517,31 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8097245747497750047",
-      "category": "Governance & Schemes Desk",
-      "title": "Power board staff threaten stir over OPS",
-      "tag": "CONFIRMED",
-      "sources": "The Tribune",
-      "body": "Power board staff threaten stir over OPS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Tribune",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7820177774416820237",
-      "category": "Governance & Schemes Desk",
-      "title": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7909297115355074213",
+      "id": "art-gov-7689136068109970949",
       "category": "Governance & Schemes Desk",
       "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
@@ -549,6 +513,42 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: 5050 Markets Kenya",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-856027875105122004",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4726681898997404794",
+      "category": "Governance & Schemes Desk",
+      "title": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6751154372860259376",
+      "category": "Governance & Schemes Desk",
+      "title": "Spices Board Publicity Trainees Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Spices Board Publicity Trainees Recruitment 2026 – Walkin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Update: Yesterday"
       ]
     }
