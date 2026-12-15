@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bssc-field-assistant-pre-result-2026"
   ],
   "results": [
+    "upsssc-pet-2026",
     "2026-ssc-cpo-si-sep26",
     "indian-coast-guard-ac-01-2027-batch-result-2025",
     "ibps-so-xvi-2026",
@@ -78,10 +79,10 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "cisf-constable-fire-dv-pet-pst-exam-date",
-    "ibps-clerk-16th-2026",
-    "upsc-engineering-services-final-result-2025"
+    "ibps-clerk-16th-2026"
   ],
   "answer_keys": [
+    "upsssc-pet",
     "2026-ssc-cpo-si-sep26",
     "ncl-foreman",
     "bhel-artisan-various-trade-post",
@@ -95,8 +96,7 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-junior-court-assistant",
     "supreme-court-spa",
     "bihar-stet",
-    "rrb-paramedical-staff-05",
-    "bsf-constable-tradesman"
+    "rrb-paramedical-staff-05"
   ],
   "syllabus": [
     "asrb-icar-technical-assistant",
