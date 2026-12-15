@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "sav-class-6th-admission-august26"
   ],
   "results": [
+    "indian-coast-guard-ac-01-2027-batch-result-2025",
     "uptet-2026",
     "ssc-chte-2025",
     "allahabad-high-court-ro-aro-ca-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-fire-dv-pet-pst-exam-date",
     "ibps-clerk-16th-2026",
     "upsc-engineering-services-final-result-2025",
-    "cci-various-post-2026",
-    "upsssc-health-worker-2026"
+    "cci-various-post-2026"
   ],
   "answer_keys": [
     "bhel-artisan-various-trade-post",
