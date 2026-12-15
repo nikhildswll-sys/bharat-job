@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "NEHU Guest Faculty Recruitment 2026 Notification Out – Apply Online for 103 Posts",
+    "title": "KMSCL Recruitment 2026: 108 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 15 December 2026",
-    "content": "NEHU Guest Faculty Recruitment 2026 Notification Out – Apply Online for 103 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "KMSCL Recruitment 2026: 108 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,77 +246,12 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6069378348574825881",
+      "id": "art-top-8892032263172582774",
       "category": "Jobs & Recruitment Desk",
-      "title": "TITS Bhiwani Recruitment 2026: 34 Posts, Offline Form",
+      "title": "NEHU Guest Faculty Recruitment 2026 Notification Out – Apply Online for 103 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "TITS Bhiwani Recruitment 2026: 34 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-158559141555722714",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CSIR IMTECH Senior Project Associate Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSIR IMTECH Senior Project Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8142334422175999058",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APS Gwalior TGT Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APS Gwalior TGT Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7738405313476075891",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APS Belagavi School Bus Driver Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APS Belagavi School Bus Driver Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7640609677199770344",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KAU Farm Assistant Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KAU Farm Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 33 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3225088040666552993",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JMI Non Teaching Recruitment 2026 Last date Extended – Apply Online for 81 UDC, Assistant and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JMI Non Teaching Recruitment 2026 Last date Extended – Apply Online for 81 UDC, Assistant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NEHU Guest Faculty Recruitment 2026 Notification Out – Apply Online for 103 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -324,20 +259,85 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8198553902021270011",
+      "id": "art-top-17240888687668903",
       "category": "Jobs & Recruitment Desk",
-      "title": "Directorate of Tribal Welfare Andaman Junior Research Officer Recruitment 2026 – Apply Offline",
+      "title": "TITS Bhiwani Recruitment 2026: 34 Posts, Offline Form",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Directorate of Tribal Welfare Andaman Junior Research Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "TITS Bhiwani Recruitment 2026: 34 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 27 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5537146768888328407",
+      "id": "art-top-1674637086839725",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Bank of Maharashtra Generalist Officer Recruitment 2026 – Apply Online for 500 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Bank of Maharashtra Generalist Officer Recruitment 2026 – Apply Online for 500 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8132879931697551938",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CSIR IMTECH Senior Project Associate Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CSIR IMTECH Senior Project Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4985134936152116559",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIR Lucknow Part Time Correspondent Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIR Lucknow Part Time Correspondent Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5520330778721229261",
+      "category": "Jobs & Recruitment Desk",
+      "title": "APS Gwalior TGT Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "APS Gwalior TGT Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 39 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3983624899762086002",
+      "category": "Jobs & Recruitment Desk",
+      "title": "APS Belagavi School Bus Driver Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "APS Belagavi School Bus Driver Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-5747006971039292211",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -349,43 +349,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7618803706470866825",
+      "id": "art-edt-638202328754237299",
       "category": "Admit Cards & Exam Desk",
-      "title": "UGC NET December 2026 City Slip: NTA to release exam intimation slip by Nov 25",
+      "title": "AP DSC Hall Ticket 2026 Out, Download APTRT Admit Card for SA, SGT, TGT, PGT and Principal",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "UGC NET December 2026 City Slip: NTA to release exam intimation slip by Nov 25. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Career Power",
+      "body": "AP DSC Hall Ticket 2026 Out, Download APTRT Admit Card for SA, SGT, TGT, PGT and Principal. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Indian Express",
-        "Published: 8 hours ago"
+        "Source: Career Power",
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-433154608784935735",
+      "id": "art-edt-8145390517272896004",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
+      "title": "ARCI Hall Ticket 2026 Released: Download CBT Admit Card for Scientist, Technician & Other Posts",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Sakshi Education",
+      "body": "ARCI Hall Ticket 2026 Released: Download CBT Admit Card for Scientist, Technician & Other Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
+        "Source: Sakshi Education",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-2164494160865045460",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3103268408694607330",
+      "id": "art-edt-7553086579583058975",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City Intimation 2026 Out @upessc.up.gov.in, Check Your Exam City & District",
       "tag": "REPORTED",
@@ -393,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City Intimation 2026 Out @upessc.up.gov.in, Check Your Exam City & District. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 35 minutes ago"
+        "Published: 44 minutes ago"
       ]
     },
     {
-      "id": "art-edt-505767027982306877",
+      "id": "art-edt-3247518013560940199",
       "category": "Admit Cards & Exam Desk",
       "title": "JKBOSE Class 10th result 2026 Out; here's how to check",
       "tag": "REPORTED",
@@ -405,11 +393,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JKBOSE Class 10th result 2026 Out; here's how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 53 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-6796432495885502650",
+      "id": "art-edt-8973012150407588041",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5760544824558790484",
       "category": "Economy & Industry Hiring",
       "title": "India-US trade deal puts 30 billion-dollar job-intensive sectors in focus",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8461657175681271425",
+      "id": "art-eco-241631660616984863",
       "category": "Economy & Industry Hiring",
       "title": "India-US trade deal could generate 10 lakh jobs, boost $30 billion in exports: CTI",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-US trade deal could generate 10 lakh jobs, boost $30 billion in exports: CTI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD India",
-        "Timeline: 42 minutes ago"
+        "Timeline: 51 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8440039064446699250",
+      "id": "art-eco-7793983308498853583",
       "category": "Economy & Industry Hiring",
       "title": "India-US trade deal could create 10 lakh jobs, benefit USD 30 billion exports: CTI",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7109631438758672110",
+      "id": "art-eco-485025357144327432",
       "category": "Economy & Industry Hiring",
       "title": "'India-US Trade Deal Is About Jobs, Exports, Investment, Innovation', Says Commerce Minister Piyush Goyal",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6142958172765358863",
-      "category": "Economy & Industry Hiring",
-      "title": "Train replacements before you leave or lose severance pay: Attorney Mehek Cooke claims Kroger asked emplo",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Train replacements before you leave or lose severance pay: Attorney Mehek Cooke claims Kroger asked emplo. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6719697230221575008",
+      "id": "art-eco-2631247436748012239",
       "category": "Economy & Industry Hiring",
       "title": "Central Government Notifies 17th September 2026 As Effective Date Of Enhancement Of EPFO Wage Ceiling From Rs 15000 To Rs 25000",
       "tag": "REPORTED",
@@ -481,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4895321472156008948",
-      "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-7290488561322910106",
+      "category": "Economy & Industry Hiring",
+      "title": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 21 hours ago"
+        "Source: Livemint",
+        "Timeline: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-2794841432108258012",
+      "id": "art-gov-2155799856520657746",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4006182296574931223",
+      "id": "art-gov-1692477326992043157",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -517,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5005562633305309724",
-      "category": "Governance & Schemes Desk",
-      "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5443222774582524527",
+      "id": "art-gov-331132390936011008",
       "category": "Governance & Schemes Desk",
       "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
@@ -541,15 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5087449041584635354",
+      "id": "art-gov-7835470322997973547",
       "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC UG Application Status 2026 Released: Check CEN 07/2026 Status Link at rrbapply.gov.in",
+      "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB NTPC UG Application Status 2026 Released: Check CEN 07/2026 Status Link at rrbapply.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "5050 Markets Kenya",
+      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 23 hours ago"
+        "Source: 5050 Markets Kenya",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2119541354541808245",
+      "category": "Governance & Schemes Desk",
+      "title": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories",
+      "tag": "CONFIRMED",
+      "sources": "MSME Africa",
+      "body": "FG Announces Fresh Recruitment for SSCE, NCE, OND, HND and Degree Holders Across 90 Job Categories. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: MSME Africa",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4761626151853348948",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 19 hours ago"
       ]
     }
   ]
