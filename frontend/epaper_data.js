@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2885852047625490121",
+      "id": "art-top-3811118543828786786",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Coast Guard Group C Recruitment 2026 – Apply Offline for 5 Engine Driver, MTS and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8788446449612860548",
+      "id": "art-top-6923854195822607185",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSC Recruitment 2026 – Apply Online for 32 Food Safety Officer, Veterinary Assistant Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-47026229544814589",
+      "id": "art-top-3310526724043376802",
+      "category": "Jobs & Recruitment Desk",
+      "title": "WB Home and Hill Affairs Department Consultant Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "WB Home and Hill Affairs Department Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1687196518386997023",
       "category": "Jobs & Recruitment Desk",
       "title": "SEB TET I - English Medium Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,33 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-831972937007918091",
-      "category": "Jobs & Recruitment Desk",
-      "title": "WB Home and Hill Affairs Department Consultant Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "WB Home and Hill Affairs Department Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6389665836301328213",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IARI Recruitment 2026: 6 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IARI Recruitment 2026: 6 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7855146159917133489",
+      "id": "art-top-9039596104193035132",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Rajkot Project Technical Support - II Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +306,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Rajkot Project Technical Support - II Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-11178881360895073",
+      "id": "art-top-8684557636856242414",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IARI Recruitment 2026: 6 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IARI Recruitment 2026: 6 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8658713002422929556",
       "category": "Jobs & Recruitment Desk",
       "title": "BSFCL Company Secretary Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,19 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6431808741782433801",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICAI Admit Card 2027: CA Intermediate & Foundation Exam Hall Ticket Released; Download Link Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "ICAI Admit Card 2027: CA Intermediate & Foundation Exam Hall Ticket Released; Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-7905420341529045518",
+      "id": "art-edt-8358266166228041097",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here",
       "tag": "REPORTED",
@@ -361,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4834877317258996301",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6298709030512136335",
+      "id": "art-edt-7435807388703573715",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -385,19 +361,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2329508377889383517",
+      "id": "art-edt-3027064243045283994",
       "category": "Admit Cards & Exam Desk",
-      "title": "ARCI Hall Ticket 2026 Released: Download CBT Admit Card for Scientist, Technician & Other Posts",
+      "title": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link",
       "tag": "REPORTED",
-      "sources": "Sakshi Education",
-      "body": "ARCI Hall Ticket 2026 Released: Download CBT Admit Card for Scientist, Technician & Other Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Published: 8 hours ago"
+        "Source: Adda247",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-8540476823271065480",
+      "id": "art-edt-2530298113195348644",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-51743367082744175",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 City Slip: NTA to release exam intimation slip by Nov 25",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2729476738439426430",
+      "id": "art-edt-7666316546435856117",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JKBOSE 10th Result 2026 Out - Check Class 10 Winter Zone Result by Name",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "JKBOSE 10th Result 2026 Out - Check Class 10 Winter Zone Result by Name. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-1997791303181948381",
       "category": "Economy & Industry Hiring",
       "title": "India-US trade deal puts 30 billion-dollar job-intensive sectors in focus",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8403559290047238306",
+      "id": "art-eco-5049005100263004458",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8447367118176033128",
       "category": "Economy & Industry Hiring",
       "title": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi",
       "tag": "REPORTED",
@@ -433,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3018942450105088723",
-      "category": "Economy & Industry Hiring",
-      "title": "Industry leaders hail India-US trade deal, see opportunities for startups, manufacturing and jobs",
-      "tag": "REPORTED",
-      "sources": "ANI News",
-      "body": "Industry leaders hail India-US trade deal, see opportunities for startups, manufacturing and jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ANI News",
-        "Timeline: 28 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-1570305159158609728",
+      "id": "art-eco-259010819121736245",
       "category": "Economy & Industry Hiring",
       "title": "India-US trade deal could generate 10 lakh jobs, boost $30 billion in exports: CTI",
       "tag": "REPORTED",
@@ -457,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7991302091679866094",
+      "id": "art-eco-2739525771475084542",
+      "category": "Economy & Industry Hiring",
+      "title": "Industry leaders hail India-US trade deal, see opportunities for startups, manufacturing and jobs",
+      "tag": "REPORTED",
+      "sources": "ANI News",
+      "body": "Industry leaders hail India-US trade deal, see opportunities for startups, manufacturing and jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ANI News",
+        "Timeline: 39 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-8215071943239922708",
       "category": "Economy & Industry Hiring",
       "title": "‘Jobs For Goans First’: GFP’s Vijai Sardesai Turns Industrial Employment Into Poll Issue",
       "tag": "REPORTED",
@@ -465,91 +477,79 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "‘Jobs For Goans First’: GFP’s Vijai Sardesai Turns Industrial Employment Into Poll Issue. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: News18",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-3269827946516963961",
-      "category": "Economy & Industry Hiring",
-      "title": "Central Government Notifies 17th September 2026 As Effective Date Of Enhancement Of EPFO Wage Ceiling From Rs 15000 To Rs 25000",
-      "tag": "REPORTED",
-      "sources": "Legal 500",
-      "body": "Central Government Notifies 17th September 2026 As Effective Date Of Enhancement Of EPFO Wage Ceiling From Rs 15000 To Rs 25000. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Legal 500",
-        "Timeline: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7354298962693097045",
+      "id": "art-gov-6366867464450465565",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Rediff.com",
+      "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
+        "Source: Rediff.com",
+        "Update: 17 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-7734446465596757017",
+      "category": "Governance & Schemes Desk",
+      "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Hyderabad Mail",
+      "body": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hyderabad Mail",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2602145022601027875",
+      "category": "Governance & Schemes Desk",
+      "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
+      "tag": "CONFIRMED",
+      "sources": "jeevanutsahnews.in",
+      "body": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: jeevanutsahnews.in",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-19651964040753106",
+      "id": "art-gov-2585977395771350285",
       "category": "Governance & Schemes Desk",
-      "title": "Madhya Pradesh Youth Year 2027: CM Mohan Yadav Announces 1 Lakh Government Jobs, Two MPPSC Exams",
-      "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Madhya Pradesh Youth Year 2027: CM Mohan Yadav Announces 1 Lakh Government Jobs, Two MPPSC Exams. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Indian Masterminds",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3811491262021749136",
-      "category": "Governance & Schemes Desk",
-      "title": "Employment scheme cuts would abandon a generation of young people, provider warns",
-      "tag": "CONFIRMED",
-      "sources": "BBC",
-      "body": "Employment scheme cuts would abandon a generation of young people, provider warns. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: BBC",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6641007088910736539",
-      "category": "Governance & Schemes Desk",
-      "title": "Azamgarh leads Uttar Pradesh in Yogi government’s self-employment drive",
-      "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Azamgarh leads Uttar Pradesh in Yogi government’s self-employment drive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Times of India",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5182674105901134145",
-      "category": "Governance & Schemes Desk",
-      "title": "Schemes on paper aren’t enough, benefits must reach people: Com Secy Saurabh Bhagat in Kulgam",
-      "tag": "CONFIRMED",
-      "sources": "Kashmir News Observer",
-      "body": "Schemes on paper aren’t enough, benefits must reach people: Com Secy Saurabh Bhagat in Kulgam. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Kashmir News Observer",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8163176807183575200",
-      "category": "Governance & Schemes Desk",
-      "title": "District-Wise Action Plans To Tackle Drought Conditions",
+      "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
       "sources": "Deccan Chronicle",
-      "body": "District-Wise Action Plans To Tackle Drought Conditions. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Deccan Chronicle",
-        "Update: 18 hours ago"
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4438114837205272612",
+      "category": "Governance & Schemes Desk",
+      "title": "Court halts Nairobi revenue job interviews over board challenge",
+      "tag": "CONFIRMED",
+      "sources": "5050 Markets Kenya",
+      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: 5050 Markets Kenya",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5284370065257751320",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 23 hours ago"
       ]
     }
   ]
