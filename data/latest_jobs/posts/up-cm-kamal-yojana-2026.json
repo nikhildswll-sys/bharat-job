@@ -36,7 +36,22 @@
   "how_to_apply": [],
   "selection_procedure": "",
   "important_links": {
-    "apply_online": [],
+    "apply_online": [
+      {
+        "label": "Apply Online (Self)",
+        "text": "Click Here",
+        "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Other Person",
+        "text": "Click Here",
+        "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
     "download_notification": [],
     "download_admit_card": [],
     "download_answer_key": [],
@@ -65,6 +80,20 @@
       "label": "UP Chief Minister’s Self-Reliant Working Women Benefit Scheme",
       "text": "Click Here",
       "url": "https://cmkamal.up.gov.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Apply Online (Self)",
+      "text": "Click Here",
+      "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Apply Online Other Person",
+      "text": "Click Here",
+      "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya",
       "is_pdf": false,
       "is_official_portal": true
     },

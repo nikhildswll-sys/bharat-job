@@ -28,9 +28,9 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-aedo-nov26"
   ],
   "admit_cards": [
+    "gate-2027",
     "rrb-ntpc-graduate-cen-06-2026",
     "upessc-up-tgt-07-2026",
-    "gate-2027",
     "nicl-ao-2026",
     "ctet-december-2024",
     "cwc-assistant-manager-junior-executive-2026",
