@@ -55,13 +55,13 @@ window.SARKARI_SLUG_ORDER = {
     "sav-class-6th-admission-august26"
   ],
   "results": [
+    "kvs-nvs-teaching-non-teaching-2026",
     "indian-coast-guard-ac-01-2027-batch-result-2025",
     "uptet-2026",
     "ssc-chte-2025",
     "allahabad-high-court-ro-aro-ca-2026",
     "uppsc-pre-2026",
     "ibps-rrb-15th-2026",
-    "kvs-nvs-teaching-non-teaching-2026",
     "rpsc-assistant-agriculture-engineer-2025",
     "rssb-reet-mains-upper-teacher-2026",
     "rssb-forester-2026",
