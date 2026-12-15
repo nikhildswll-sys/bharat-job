@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-cds-i-2027"
   ],
   "admit_cards": [
+    "rrvunl-je-junior-assistant-2026",
     "ibps-rrb-15th-2026",
     "cisf-paramadical-june-2026",
     "gate-2027",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-direct-d6-dec2025",
     "nta-ugc-net-december2026",
     "bihar-bssc-stenographer-recruitment-2025-chk",
-    "bihar-bssc-field-assistant-pre-result-2026",
-    "sav-class-6th-admission-august26"
+    "bihar-bssc-field-assistant-pre-result-2026"
   ],
   "results": [
     "indian-coast-guard-ac-01-2027-batch-result-2025",
