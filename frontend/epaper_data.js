@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Bank of Maharashtra Generalist Officer Recruitment 2026 – Apply Online for 500 Posts",
+    "title": "ZP Chandrapur Recruitment 2026: 2 Gynecologist & Other Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 15 December 2026",
-    "content": "Bank of Maharashtra Generalist Officer Recruitment 2026 – Apply Online for 500 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "ZP Chandrapur Recruitment 2026: 2 Gynecologist & Other Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3154609899440650260",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ZP Chandrapur Recruitment 2026: 2 Gynecologist & Other Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ZP Chandrapur Recruitment 2026: 2 Gynecologist & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7933513536406707408",
+      "id": "art-top-7182757448449907360",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Research Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1499675602175918749",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ANGRAU Young Professional-I Recruitment 2026 – Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ANGRAU Young Professional-I Recruitment 2026 – Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4236485519250198137",
+      "id": "art-top-6602456437288567324",
       "category": "Jobs & Recruitment Desk",
       "title": "UCO Bank Recruitment 2026 – Apply Online for 2 AI/ML Advisor, Cyber Security Advisor Posts",
       "tag": "CONFIRMED",
@@ -298,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8358821653138206514",
+      "id": "art-top-4334328745098941760",
       "category": "Jobs & Recruitment Desk",
       "title": "MGU Instrument Technician Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2895030278409935150",
+      "id": "art-top-6459559825020308399",
       "category": "Jobs & Recruitment Desk",
       "title": "MSWWDA Executive Engineer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -319,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MSWWDA Executive Engineer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6477113588770757857",
+      "id": "art-top-505388860357318023",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Bhilai Project Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8700251612613810505",
+      "id": "art-top-5708519293799100841",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GRI Teaching Assistant Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GRI Teaching Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3022959986415170043",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Collector Office Bharuch Additional Public Prosecutor Recruitment 2026 – Apply Offline for 9 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Collector Office Bharuch Additional Public Prosecutor Recruitment 2026 – Apply Offline for 9 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-8517574514887769644",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4405327008801945775",
+      "id": "art-edt-1178795840759250442",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Post Graduate Teacher 2026 Admit Card Out: Exam To Be Held On December 15, 16",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8661101483323721373",
+      "id": "art-edt-921020059731228507",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 City Slip: NTA to release exam intimation slip by Nov 25",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-597260089254218185",
+      "id": "art-edt-3505173478974792262",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4899938643905253016",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CWC Admit Card 2026 for Assistant Manager and Junior Executive posts out at cwceportal.com, download link here | Hindustan Times",
-      "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "CWC Admit Card 2026 for Assistant Manager and Junior Executive posts out at cwceportal.com, download link here | Hindustan Times. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Hindustan Times",
-        "Published: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2534770089362018602",
+      "id": "art-edt-2258591953216989799",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City Intimation 2026 Out @upessc.up.gov.in, Check Your Exam City & District",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-958414167206339805",
+      "id": "art-edt-6808883040257941934",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CWC Admit Card 2026 for Assistant Manager and Junior Executive posts out at cwceportal.com, download link here | Hindustan Times",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "CWC Admit Card 2026 for Assistant Manager and Junior Executive posts out at cwceportal.com, download link here | Hindustan Times. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Published: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1090331499391290658",
       "category": "Economy & Industry Hiring",
       "title": "India-Canada trade pact: Will it open new job pathways for skilled Indians?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-884827248121867639",
+      "id": "art-eco-235462678106804259",
       "category": "Economy & Industry Hiring",
       "title": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi",
       "tag": "REPORTED",
@@ -429,11 +429,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD India",
-        "Timeline: 22 minutes ago"
+        "Timeline: 32 minutes ago"
       ]
     },
     {
-      "id": "art-eco-4543769185053684853",
+      "id": "art-eco-7305646993124784714",
+      "category": "Economy & Industry Hiring",
+      "title": "India-US trade deal could create 10 lakh jobs, benefit USD 30 billion exports: CTI",
+      "tag": "REPORTED",
+      "sources": "ANI News",
+      "body": "India-US trade deal could create 10 lakh jobs, benefit USD 30 billion exports: CTI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ANI News",
+        "Timeline: 26 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-1624662257197103192",
       "category": "Economy & Industry Hiring",
       "title": "'India-US Trade Deal Is About Jobs, Exports, Investment, Innovation', Says Commerce Minister Piyush Goyal",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5247807169805015882",
+      "id": "art-eco-3849310192232966957",
       "category": "Economy & Industry Hiring",
       "title": "Train replacements before you leave or lose severance pay: Attorney Mehek Cooke claims Kroger asked emplo",
       "tag": "REPORTED",
@@ -457,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5044918233450283951",
-      "category": "Economy & Industry Hiring",
-      "title": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Job opportunities shifting? Smaller cities generate 75% of hiring, add 32% new postings—more than 4 biggest metros. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4825610469988839971",
+      "id": "art-eco-4722345946348081544",
       "category": "Economy & Industry Hiring",
       "title": "India-US Trade Deal Is About Jobs, Exports, Investment; Agri And Dairy Sectors Safeguarded On Import Side: Piyush Goyal",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8207308763020506359",
+      "id": "art-gov-5550233952535542651",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Hyderabad Mail",
-        "Update: 7 hours ago"
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-5521516384780359921",
+      "id": "art-gov-1318938243179198482",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1747613445939447877",
+      "id": "art-gov-9024819578240240400",
       "category": "Governance & Schemes Desk",
       "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2184262743021924272",
+      "id": "art-gov-1669310145407633050",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-98628437765391018",
+      "id": "art-gov-8124084226972335476",
       "category": "Governance & Schemes Desk",
       "title": "RSSB Conductor Final Result 2026 Out - Download Non-Joiner Final Selection List & Cut Off PDF",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3048977876924049587",
+      "id": "art-gov-914614757109802983",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here",
       "tag": "CONFIRMED",
