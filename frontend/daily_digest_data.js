@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "16 दिसंबर 2026",
   "date_en": "16 December 2026",
   "day_hi": "बुधवार",
-  "updated_at": "2026-12-16 03:41:42 IST",
+  "updated_at": "2026-12-16 03:51:57 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (16 दिसंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (16 December 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
