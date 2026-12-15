@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2772721802413915110",
+      "id": "art-top-2749793385057279144",
       "category": "Jobs & Recruitment Desk",
       "title": "PPCL Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3854943942181643310",
+      "id": "art-top-953200845479487329",
       "category": "Jobs & Recruitment Desk",
       "title": "Presidency University Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Presidency University Project Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8816240416802468089",
+      "id": "art-top-2253518884790305343",
       "category": "Jobs & Recruitment Desk",
       "title": "GGSIPU Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,51 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GGSIPU Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6841214043143379145",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Mysuru City Corporation Community Mobilizer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Mysuru City Corporation Community Mobilizer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1982229237269062343",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AP DSC Recruitment 2026: Detailed Notification Out for 2,721 Teacher Posts, Apply Online from 11 November",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AP DSC Recruitment 2026: Detailed Notification Out for 2,721 Teacher Posts, Apply Online from 11 November. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8439527430879592550",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TISS Executive Assistant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TISS Executive Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8408577372928918935",
+      "id": "art-top-4438038403188046090",
       "category": "Jobs & Recruitment Desk",
       "title": "Collector Office, Mancherial District Recruitment 2026 – Apply Offline for 16 Mali, Junior Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +298,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3596948839308242688",
+      "id": "art-top-4933901257987163831",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BAVMC Recruitment 2026: Walk-in for 45 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BAVMC Recruitment 2026: Walk-in for 45 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 50 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1366624042021640588",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PCU Web Developer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PCU Web Developer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2152753354597123909",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AP DSC Recruitment 2026: Detailed Notification Out for 2,721 Teacher Posts, Apply Online from 11 November",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AP DSC Recruitment 2026: Detailed Notification Out for 2,721 Teacher Posts, Apply Online from 11 November. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7187549760075993239",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4610378584088431781",
+      "id": "art-edt-8320779646293677937",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI Admit Card 2027: CA Intermediate & Foundation Exam Hall Ticket Released; Download Link Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7768547657715374013",
+      "id": "art-edt-8861818788560229162",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Hall Ticket Download Link on December 20; Check Exam Day Instructions",
       "tag": "REPORTED",
@@ -373,31 +373,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2648222333075927253",
+      "id": "art-edt-2848493821467989676",
       "category": "Admit Cards & Exam Desk",
-      "title": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link",
+      "title": "AP DSC Hall Ticket 2026 Released: Download Admit Card",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Sakshi Education",
+      "body": "AP DSC Hall Ticket 2026 Released: Download Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
+        "Source: Sakshi Education",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-2896998067212826983",
+      "id": "art-edt-4744942426854247897",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Admit Card 2026: Release Date, Download Link & Hall Ticket Updates",
+      "title": "AP DSC Hall Ticket Download 2026 Link Out, SA, SGT, TGT, PGT and Principal Admit Card",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UP TGT Admit Card 2026: Release Date, Download Link & Hall Ticket Updates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Career Power",
+      "body": "AP DSC Hall Ticket Download 2026 Link Out, SA, SGT, TGT, PGT and Principal Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 2 hours ago"
+        "Source: Career Power",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-5958415394801151740",
+      "id": "art-edt-998255363978499732",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5358017470599221826",
+      "id": "art-eco-4293324348425631274",
       "category": "Economy & Industry Hiring",
       "title": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9170255227607291254",
+      "id": "art-eco-2598753089382884641",
       "category": "Economy & Industry Hiring",
       "title": "Gadkari rules out driverless cars in India, cites threat to jobs",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5968376482028224204",
+      "id": "art-eco-1124368012498099004",
       "category": "Economy & Industry Hiring",
       "title": "India-US trade deal puts 30 billion-dollar job-intensive sectors in focus",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-US trade deal puts 30 billion-dollar job-intensive sectors in focus. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-1202674060247582576",
+      "id": "art-eco-2358569602750709005",
       "category": "Economy & Industry Hiring",
       "title": "India-US Trade Deal May Generate Jobs Across Export Sectors",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-355602960170608923",
+      "id": "art-eco-5694063745971725478",
       "category": "Economy & Industry Hiring",
       "title": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: DD News",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-2338567227963656453",
+      "id": "art-eco-2733826710188897721",
       "category": "Economy & Industry Hiring",
       "title": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-515549234327493974",
+      "id": "art-gov-9013361775874359159",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4383431395867242773",
+      "id": "art-gov-474154590653867588",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4309237086384484281",
+      "id": "art-gov-2119387609512999020",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3084170357187782658",
+      "id": "art-gov-7641482847259463028",
       "category": "Governance & Schemes Desk",
       "title": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-948654698465352829",
+      "id": "art-gov-6643010577831186469",
       "category": "Governance & Schemes Desk",
       "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5180032694979517127",
+      "id": "art-gov-3055817532598625150",
       "category": "Governance & Schemes Desk",
       "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
