@@ -1314,7 +1314,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "PSPCL Vacancy 2026 - 1450 Lineman (retired), Sub-Station Attendant (retired) PostsPSPCL Vacancy 2026",
         "vacancies": "Lineman (retired), Sub-Station Attendant (retired) – 1450 Posts",
         "qualification": "1450 Posts",
-        "last_date": "ITI",
+        "last_date": "Retired Staff",
         "notification_url": "https://docs.pspcl.in/docs/dysecyrect20261215103223514.pdf",
         "apply_url": "https://docs.pspcl.in/docs/dysecyrect20261215103223514.pdf",
         "status": "Application Open"
