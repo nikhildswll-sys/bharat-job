@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "TISS Executive Assistant Recruitment 2026 – Apply Online",
+    "title": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 15 December 2026",
-    "content": "TISS Executive Assistant Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3811118543828786786",
+      "id": "art-top-8659674298144395274",
       "category": "Jobs & Recruitment Desk",
-      "title": "Indian Coast Guard Group C Recruitment 2026 – Apply Offline for 5 Engine Driver, MTS and More Posts",
+      "title": "TISS Executive Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Indian Coast Guard Group C Recruitment 2026 – Apply Offline for 5 Engine Driver, MTS and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "TISS Executive Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6923854195822607185",
+      "id": "art-top-5858349445524644884",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSC Recruitment 2026 – Apply Online for 32 Food Safety Officer, Veterinary Assistant Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3310526724043376802",
+      "id": "art-top-6563176128985117661",
       "category": "Jobs & Recruitment Desk",
       "title": "WB Home and Hill Affairs Department Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1687196518386997023",
+      "id": "art-top-2267565965272390424",
       "category": "Jobs & Recruitment Desk",
       "title": "SEB TET I - English Medium Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9039596104193035132",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Rajkot Project Technical Support - II Recruitment 2026: Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Rajkot Project Technical Support - II Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8684557636856242414",
+      "id": "art-top-6683110526382325722",
       "category": "Jobs & Recruitment Desk",
       "title": "IARI Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,12 +311,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8658713002422929556",
+      "id": "art-top-3634009800248034597",
       "category": "Jobs & Recruitment Desk",
-      "title": "BSFCL Company Secretary Recruitment 2026 – Apply Offline",
+      "title": "AIIMS Rajkot Project Technical Support - II Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "BSFCL Company Secretary Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AIIMS Rajkot Project Technical Support - II Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8358266166228041097",
+      "id": "art-top-7790373378821321654",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Indian Coast Guard Group C Recruitment 2026 – Apply Offline for 5 Engine Driver, MTS and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Indian Coast Guard Group C Recruitment 2026 – Apply Offline for 5 Engine Driver, MTS and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7582770413511035339",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7435807388703573715",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Published: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3027064243045283994",
+      "id": "art-edt-13432893681233451",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link",
       "tag": "REPORTED",
@@ -373,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2530298113195348644",
+      "id": "art-edt-4598150657184971970",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Published: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3341059919755448323",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 released for Assistant Manager, Junior Executive posts; exam on December 31",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-51743367082744175",
+      "id": "art-edt-8836774816654284636",
       "category": "Admit Cards & Exam Desk",
       "title": "UGC NET December 2026 City Slip: NTA to release exam intimation slip by Nov 25",
       "tag": "REPORTED",
@@ -397,19 +397,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7666316546435856117",
+      "id": "art-edt-931135324413299197",
       "category": "Admit Cards & Exam Desk",
-      "title": "JKBOSE 10th Result 2026 Out - Check Class 10 Winter Zone Result by Name",
+      "title": "ICAI Released CA Intermediate Admit Card 2027 for January Session at SSP Portal; Find Download Link Here",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "JKBOSE 10th Result 2026 Out - Check Class 10 Winter Zone Result by Name. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Shiksha.com",
+      "body": "ICAI Released CA Intermediate Admit Card 2027 for January Session at SSP Portal; Find Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 1 hour ago"
+        "Source: Shiksha.com",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-1997791303181948381",
+      "id": "art-eco-4030067801262356580",
+      "category": "Economy & Industry Hiring",
+      "title": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA",
+      "tag": "REPORTED",
+      "sources": "Saur Energy",
+      "body": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Saur Energy",
+        "Timeline: 10 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-7013596998135919233",
       "category": "Economy & Industry Hiring",
       "title": "India-US trade deal puts 30 billion-dollar job-intensive sectors in focus",
       "tag": "REPORTED",
@@ -421,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5049005100263004458",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8447367118176033128",
+      "id": "art-eco-1749790132636939198",
       "category": "Economy & Industry Hiring",
       "title": "India-US Trade Deal to Boost Exports, Create Jobs: PM Modi",
       "tag": "REPORTED",
@@ -445,7 +445,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-259010819121736245",
+      "id": "art-eco-4262928002500210094",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7353806545936378486",
+      "category": "Economy & Industry Hiring",
+      "title": "Industry leaders hail India-US trade deal, see opportunities for startups, manufacturing and jobs",
+      "tag": "REPORTED",
+      "sources": "ANI News",
+      "body": "Industry leaders hail India-US trade deal, see opportunities for startups, manufacturing and jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ANI News",
+        "Timeline: 48 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-59022241662940224",
       "category": "Economy & Industry Hiring",
       "title": "India-US trade deal could generate 10 lakh jobs, boost $30 billion in exports: CTI",
       "tag": "REPORTED",
@@ -457,31 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2739525771475084542",
-      "category": "Economy & Industry Hiring",
-      "title": "Industry leaders hail India-US trade deal, see opportunities for startups, manufacturing and jobs",
-      "tag": "REPORTED",
-      "sources": "ANI News",
-      "body": "Industry leaders hail India-US trade deal, see opportunities for startups, manufacturing and jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ANI News",
-        "Timeline: 39 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-8215071943239922708",
-      "category": "Economy & Industry Hiring",
-      "title": "‘Jobs For Goans First’: GFP’s Vijai Sardesai Turns Industrial Employment Into Poll Issue",
-      "tag": "REPORTED",
-      "sources": "News18",
-      "body": "‘Jobs For Goans First’: GFP’s Vijai Sardesai Turns Industrial Employment Into Poll Issue. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: News18",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6366867464450465565",
+      "id": "art-gov-6713799047648274910",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Rediff.com",
-        "Update: 17 minutes ago"
+        "Update: 27 minutes ago"
       ]
     },
     {
-      "id": "art-gov-7734446465596757017",
+      "id": "art-gov-3524188073860395850",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2602145022601027875",
+      "id": "art-gov-3293601633978552090",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs 2026: Army, JKSSB & ICMR Last Date | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2585977395771350285",
+      "id": "art-gov-2058782387607159433",
       "category": "Governance & Schemes Desk",
       "title": "APSSDC Free Coaching to Students for Competitive Exams at Three Hubs",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4438114837205272612",
+      "id": "art-gov-4003792205003189065",
       "category": "Governance & Schemes Desk",
       "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5284370065257751320",
+      "id": "art-gov-8949361456323093824",
       "category": "Governance & Schemes Desk",
       "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
       "tag": "CONFIRMED",
