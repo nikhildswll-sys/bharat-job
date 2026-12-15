@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-tmc-15-12-2615-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "15/12/2615/12/2026",
+        "title": "TMC",
+        "post_name": "TMC Vacancy 2026 - 48 Scientific Assistant, Technician and More PostsTMC Vacancy 2026",
+        "vacancies": "Scientific Assistant, Technician and More – 48 Posts",
+        "qualification": "48 Posts",
+        "last_date": "10TH, 12TH, BPT, B.Sc, Diploma, DMLT, M.Ch, MLT, MS/MD, M.Sc, PG Diploma",
+        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2791",
+        "apply_url": "https://tmc.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-csir-nbri-15-12-2615-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
         "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-cihts-04-12-2604-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "04/12/2604/12/2026",
-        "title": "CIHTS",
-        "post_name": "CIHTS Vacancy 2026 - 45 Librarian, Deputy Librarian and More PostsCIHTS Vacancy 2026",
-        "vacancies": "Librarian, Deputy Librarian and More – 45 Posts",
-        "qualification": "45 Posts",
-        "last_date": "12TH, B.Tech/B.E, M.Phil/Ph.D, B.Sc, MCA, PGDCA, Professional Degree",
-        "notification_url": "https://cihts.ac.in/wp-content/uploads/2026/12/Advertisement-03_2026.pdf",
-        "apply_url": "https://www.cihts.ac.in",
         "status": "Application Open"
     },
     {
