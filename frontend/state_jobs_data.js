@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-csir-nbri-15-12-2615-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "15/12/2615/12/2026",
+        "title": "CSIR NBRI",
+        "post_name": "CSIR NBRI Vacancy 2026 - 38 Project Associate, Project Assistant and More PostsCSIR NBRI Vacancy 2026",
+        "vacancies": "Project Associate, Project Assistant and More – 38 Posts",
+        "qualification": "38 Posts",
+        "last_date": "B.Sc, B.Tech/B.E, BAMS, Diploma, M.Pharma, M.Phil/Ph.D, M.Sc",
+        "notification_url": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
+        "apply_url": "https://nbri.res.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-rlbcau-14-12-2614-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, B.Tech/B.E, M.Phil/Ph.D, B.Sc, MCA, PGDCA, Professional Degree",
         "notification_url": "https://cihts.ac.in/wp-content/uploads/2026/12/Advertisement-03_2026.pdf",
         "apply_url": "https://www.cihts.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-upprpb-04-12-2604-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "04/12/2604/12/2026",
-        "title": "UPPRPB",
-        "post_name": "UPPRPB Vacancy 2026 - 1668 Sub Inspector PostsUPPRPB Sub Inspector Vacancy 2026",
-        "vacancies": "Sub Inspector – 1668 Posts",
-        "qualification": "1668 Posts",
-        "last_date": "Graduate",
-        "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
-        "apply_url": "https://uppbpb.gov.in/",
         "status": "Application Open"
     },
     {

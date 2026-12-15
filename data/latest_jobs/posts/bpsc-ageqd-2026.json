@@ -4,11 +4,11 @@
   "source_url": "https://sarkariresult.com.cm/bpsc-ageqd-2026/",
   "category_id": "latest_jobs",
   "title": "BPSC AGEQD Recruitment 2026",
-  "short_title": "BPSC AGEQD Online Form 2026",
+  "short_title": "BPSC AGEQD Online Form 2026 - Start",
   "organization": "Bihar Public Service Commission (BPSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Bihar Public Service Commission (BPSC)has releaseda Notificationon itsofficial websitefor the recruitment ofAssistant Government Examiner of Questioned Documents (AGEQD)posts.This recruitment is for06 positions.TheBPSC application processwill start on15 December 2026, and the candidates can apply until14 January 2027. The minimum age is21 Years & the maximum age is 37 – 42 years as on 01 August 2026.Candidates must check the complete details for theBPSC AGEQD Recruitment 2026provided below.(Advt. No. 22/2026)",
+  "short_info": "Bihar Public Service Commission (BPSC)has releaseda Notificationon itsofficial websitefor the recruitment ofAssistant Government Examiner of Questioned Documents (AGEQD)posts.This recruitment is for06 positions.TheBPSC application processhas started on15 December 2026, and the candidates can apply until14 January 2027. The minimum age is21 Years & the maximum age is 37 – 42 years as on 01 August 2026.Candidates must check the complete details for theBPSC AGEQD Recruitment 2026provided below.(Advt. No. 22/2026)",
   "total_vacancies": "06 Posts",
   "important_dates": {
     "Online Apply Start Date": "15 December 2026",
@@ -39,7 +39,15 @@
   "how_to_apply": [],
   "selection_procedure": "Written Exam Document Verification Medical Examination",
   "important_links": {
-    "apply_online": [],
+    "apply_online": [
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://bpsconline.bihar.gov.in/candidate/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
     "download_notification": [
       {
         "label": "Check Short Notice",
@@ -97,6 +105,13 @@
       "label": "official website of BPSC",
       "text": "Click Here",
       "url": "https://bpsc.bihar.gov.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Apply Online",
+      "text": "Click Here",
+      "url": "https://bpsconline.bihar.gov.in/candidate/login",
       "is_pdf": false,
       "is_official_portal": true
     },
