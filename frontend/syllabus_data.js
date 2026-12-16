@@ -1,6 +1,6 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "16 December 2026, 13:21 IST",
-  "total": 9,
+  "updated_at": "16 December 2026, 13:31 IST",
+  "total": 8,
   "syllabus": [
     {
       "title": "ASRB ICAR Technical Assistant Online Form 2026",
@@ -20,19 +20,6 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/ctet-september-2026/",
       "slug": "ctet-september",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "Railway RRB Isolated Categories Online Form 2026",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/",
-      "slug": "rrb-isolated-categories",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",
