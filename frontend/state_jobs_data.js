@@ -397,8 +397,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Project Associate, Project Assistant and More – 38 Posts",
         "qualification": "38 Posts",
         "last_date": "B.Sc, B.Tech/B.E, BAMS, Diploma, M.Pharma, M.Phil/Ph.D, M.Sc",
-        "notification_url": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
-        "apply_url": "https://nbri.res.in",
+        "notification_url": "https://uppsc.up.nic.in",
+        "apply_url": "https://uppsc.up.nic.in",
         "status": "Application Open"
     },
     {
