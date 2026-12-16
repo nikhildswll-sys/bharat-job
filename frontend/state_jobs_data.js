@@ -873,8 +873,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Professor, Associate Professor and More – 34 Posts",
         "qualification": "34 Posts",
         "last_date": "Graduate",
-        "notification_url": "https://hssc.gov.in",
-        "apply_url": "https://hssc.gov.in",
+        "notification_url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Dec/4_12-15-2026_10-28-20_Adv%20The%20Tech%20Inst%20of%20Textile%20and%20Sc.pdf",
+        "apply_url": "http://www.titsbhiwani.ac.in",
         "status": "Application Open"
     },
     {
