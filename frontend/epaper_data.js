@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7805113020031588538",
+      "id": "art-top-915980694547732442",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7920884086276444081",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-661645950587045717",
+      "id": "art-top-2333331413677148168",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Recruitment 2026 – Apply Online for 13 Assistant Registrar, Counsellor and More Posts",
       "tag": "CONFIRMED",
@@ -285,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3814623198989822434",
+      "id": "art-top-4130282381699497300",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4902707214024734318",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Tirupati Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6967918981465606222",
+      "id": "art-top-3100133325271159900",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2534632426960292005",
+      "id": "art-top-64472260701055741",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026 – Apply Online for 2 Research Manager, Senior Project Scientist Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7026260584533952173",
+      "id": "art-top-7375225296313443088",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -332,96 +332,84 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4870682233676672261",
+      "id": "art-edt-9083113903915494035",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC ESE Cutoff 2026: Check Course-Wise Expected Qualifying Score Analysis",
+      "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UPSC ESE Cutoff 2026: Check Course-Wise Expected Qualifying Score Analysis. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 7 hours ago"
+        "Source: Education Times",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-5782125806718589034",
+      "id": "art-edt-3310893958378265906",
       "category": "Admit Cards & Exam Desk",
-      "title": "AMCA Fighter Jet 2026: India’s 5th Generation Stealth Aircraft | UPSC Current Affairs",
+      "title": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "AMCA Fighter Jet 2026: India’s 5th Generation Stealth Aircraft | UPSC Current Affairs. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Shiksha.com",
+      "body": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: 15 hours ago"
+        "Source: Shiksha.com",
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-3293832982604695622",
+      "id": "art-edt-3249465185857334474",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Recruitment 2026, Apply for 8 Posts Online",
+      "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC Recruitment 2026, Apply for 8 Posts Online. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
+        "Source: Careers360",
+        "Published: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2543194721060472248",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP TET Admit Card 2026 Out, Download Here",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "MP TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2914432763504972612",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8376698774116423947",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-4035693192347459510",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC vs State Police Service: Know How IPS Aarti Singh and Chiranjeev Nath Sinha Reached Same Rank Through Different Routes",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UPSC vs State Police Service: Know How IPS Aarti Singh and Chiranjeev Nath Sinha Reached Same Rank Through Different Routes. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-1420972792815545119",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CJI Surya Kant on All India Judicial Service: One Exam to Become a Judge",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "CJI Surya Kant on All India Judicial Service: One Exam to Become a Judge. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-5577223464869057948",
-      "category": "Economy & Industry Hiring",
-      "title": "Over 47,000 freshers enter formal workforce as tier-2 and tier-3 hiring surges 21%: ISF report",
-      "tag": "REPORTED",
-      "sources": "EdexLive",
-      "body": "Over 47,000 freshers enter formal workforce as tier-2 and tier-3 hiring surges 21%: ISF report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: EdexLive",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8385889886145965727",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Employment Rate Hits 12-Month High In November",
-      "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "India's Employment Rate Hits 12-Month High In November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW People",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-192435788439552893",
+      "id": "art-eco-9072874240356347445",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5691021621216714564",
+      "id": "art-eco-4782730513659281732",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Employment Rate Hits 12-Month High In November",
+      "tag": "REPORTED",
+      "sources": "BW People",
+      "body": "India's Employment Rate Hits 12-Month High In November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW People",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-102727533509777441",
       "category": "Economy & Industry Hiring",
       "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
       "tag": "REPORTED",
@@ -445,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2444889948658735174",
+      "id": "art-eco-4934995241103174920",
       "category": "Economy & Industry Hiring",
-      "title": "India's employment rate rises to 12-month high in November",
+      "title": "India Unemployment Rate 2026: What The Latest Data Reveals",
       "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "India's employment rate rises to 12-month high in November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Brut",
+      "body": "India Unemployment Rate 2026: What The Latest Data Reveals. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 17 hours ago"
+        "Source: Brut",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-5127621312512243605",
+      "id": "art-eco-7778578506857211387",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA Decoded: Duty-Free Exports, Jobs In Europe, And A 22-Year Safety Net. What’s In The Deal",
       "tag": "REPORTED",
@@ -465,11 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-EU FTA Decoded: Duty-Free Exports, Jobs In Europe, And A 22-Year Safety Net. What’s In The Deal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV Profit",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-4428413315179108663",
+      "id": "art-eco-8906945255396766498",
+      "category": "Economy & Industry Hiring",
+      "title": "Accenture's hiring reversal hits 50-plus IIT students selected for Rs 22-23 lakh jobs; IITs scramble to f",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Accenture's hiring reversal hits 50-plus IIT students selected for Rs 22-23 lakh jobs; IITs scramble to f. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-89656627244663973",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -481,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4650033365274286521",
+      "id": "art-gov-6942176747273045823",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -493,31 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-929749659262090484",
-      "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8178006943308454310",
-      "category": "Governance & Schemes Desk",
-      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7448290829656585769",
+      "id": "art-gov-2726343176837100673",
       "category": "Governance & Schemes Desk",
       "title": "Centre Plans to Cut CRPF Direct Recruitment Quota From 50 Percent to 25 Percent, Promotions Raised to 75 Percent",
       "tag": "CONFIRMED",
@@ -529,14 +517,38 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7995978384796124504",
+      "id": "art-gov-5880599579040574809",
       "category": "Governance & Schemes Desk",
-      "title": "Power board staff threaten stir over OPS",
+      "title": "CM Yogi Confirms Offer Letters for 32000 Constables and 8000 Lekhpals After Home Guard Drive",
       "tag": "CONFIRMED",
-      "sources": "The Tribune",
-      "body": "Power board staff threaten stir over OPS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CM Yogi Confirms Offer Letters for 32000 Constables and 8000 Lekhpals After Home Guard Drive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Tribune",
+        "Source: Jagran Josh",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3455453517591349635",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB ALP Final Result 2026 (OUT): Download Zone-Wise CBAT Merit List PDF Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB ALP Final Result 2026 (OUT): Download Zone-Wise CBAT Merit List PDF Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2419280067786447263",
+      "category": "Governance & Schemes Desk",
+      "title": "Delhi Govt Schools Shine in Education World Rankings 2026-27: 3 Delhi CM SHRI Schools in Top 15",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Delhi Govt Schools Shine in Education World Rankings 2026-27: 3 Delhi CM SHRI Schools in Top 15. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     }
