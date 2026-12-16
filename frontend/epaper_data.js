@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4927048195216050638",
+      "id": "art-top-5954907169450697475",
       "category": "Jobs & Recruitment Desk",
       "title": "GSVM Medical College Recruitment 2026: Walk-in for 132 Vacancies",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GSVM Medical College Recruitment 2026: Walk-in for 132 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1056820704800714565",
+      "id": "art-top-3184494541443180443",
       "category": "Jobs & Recruitment Desk",
       "title": "MPKV Skilled Helper Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPKV Skilled Helper Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8083347215671647087",
+      "id": "art-top-6623027047089364391",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Senior Project Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7240213915106126536",
+      "id": "art-top-876443189013440595",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Jammu Project Associate-I Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3327656035006776854",
+      "id": "art-top-548829840649277230",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Assistant Project Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3538410070577761849",
+      "id": "art-top-2819785521830684587",
       "category": "Jobs & Recruitment Desk",
       "title": "MPKV Plant Manager Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPKV Plant Manager Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2746964533977690727",
+      "id": "art-top-1741859052940415616",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-AMPRI Recruitment 2026: 3 Research Associate & Project Associate Posts",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSIR-AMPRI Recruitment 2026: 3 Research Associate & Project Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 9 minutes ago",
+        "Reported: 19 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3022761879843460072",
+      "id": "art-edt-947522599152991199",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 18 hours ago"
+        "Published: 19 hours ago"
       ]
     },
     {
-      "id": "art-edt-1236663366383078686",
+      "id": "art-edt-3137389390450877971",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO Mains Admit Card 2026 released for December 20 exam, download Officer Scale II and III call l",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3744978485281254886",
+      "id": "art-edt-2307524182299590985",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO Mains Admit Card 2026 Out | Jeevan Utsah News",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS RRB PO Mains Admit Card 2026 Out | Jeevan Utsah News. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Published: 17 minutes ago"
+        "Published: 27 minutes ago"
       ]
     },
     {
-      "id": "art-edt-7847224857563749700",
+      "id": "art-edt-2757546174759230403",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI CA Intermediate Admit Card 2027 released for January session at SSP portal; Check download link here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2043411434039392805",
+      "id": "art-edt-2707542229198941667",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4982654832346544612",
+      "id": "art-edt-3576523005404638543",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2907676054219739889",
+      "id": "art-eco-1587968751433646540",
       "category": "Economy & Industry Hiring",
       "title": "India's Highest-Paying Jobs Of 2026: Rs 13 Lakh For Freshers To Rs 8 Crore For Top Executives",
       "tag": "REPORTED",
@@ -417,23 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's Highest-Paying Jobs Of 2026: Rs 13 Lakh For Freshers To Rs 8 Crore For Top Executives. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: شبكة تواصل الإخبارية",
-        "Timeline: 50 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-376208571343590695",
-      "category": "Economy & Industry Hiring",
-      "title": "India's aviation jobs market changes as 11 airlines exit and big carriers expand",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "India's aviation jobs market changes as 11 airlines exit and big carriers expand. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3905316689925794439",
+      "id": "art-eco-3076720695795866686",
       "category": "Economy & Industry Hiring",
       "title": "Datanomics: Job creation in India needs a broader non-farm base",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7266349804904437796",
+      "id": "art-eco-100171023919990350",
+      "category": "Economy & Industry Hiring",
+      "title": "India's aviation jobs market changes as 11 airlines exit and big carriers expand",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld",
+      "body": "India's aviation jobs market changes as 11 airlines exit and big carriers expand. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1113631119873543624",
       "category": "Economy & Industry Hiring",
       "title": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1399872265509130657",
+      "id": "art-eco-6341870760092080585",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8980132070143473169",
+      "id": "art-eco-8018014011439860389",
       "category": "Economy & Industry Hiring",
-      "title": "India-US Interim Trade Agreement to Create Jobs, Boost Investments and Innovation: Sitharaman",
+      "title": "India-US trade deal to boost exports, jobs: CTI thanks PM Modi",
       "tag": "REPORTED",
-      "sources": "DD India",
-      "body": "India-US Interim Trade Agreement to Create Jobs, Boost Investments and Innovation: Sitharaman. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The News Mill",
+      "body": "India-US trade deal to boost exports, jobs: CTI thanks PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD India",
-        "Timeline: 13 hours ago"
+        "Source: The News Mill",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-8891510137199211095",
+      "id": "art-gov-5322210486878345520",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Rediff.com",
-        "Update: 19 hours ago"
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-8394629022159684436",
+      "id": "art-gov-8641983923138379172",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -505,7 +505,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2801764535662916379",
+      "id": "art-gov-8862300544968631997",
+      "category": "Governance & Schemes Desk",
+      "title": "Power board staff threaten stir over OPS",
+      "tag": "CONFIRMED",
+      "sources": "The Tribune",
+      "body": "Power board staff threaten stir over OPS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Tribune",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9012409358964033391",
+      "category": "Governance & Schemes Desk",
+      "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8489365157693903060",
+      "category": "Governance & Schemes Desk",
+      "title": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2911266188540351132",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -514,42 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6691141969815437564",
-      "category": "Governance & Schemes Desk",
-      "title": "Court halts Nairobi revenue job interviews over board challenge",
-      "tag": "CONFIRMED",
-      "sources": "5050 Markets Kenya",
-      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: 5050 Markets Kenya",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2451891958181019831",
-      "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-985248983912266562",
-      "category": "Governance & Schemes Desk",
-      "title": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
       ]
     }
   ]
