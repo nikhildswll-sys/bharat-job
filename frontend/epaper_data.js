@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5651764765826404169",
+      "id": "art-top-6378056355323795344",
       "category": "Jobs & Recruitment Desk",
       "title": "CMRL Director (Projects) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CMRL Director (Projects) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2199331705206399933",
+      "id": "art-top-37232075656244202",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AVFCCL Recruitment 2026: Senior Officer & Other Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AVFCCL Recruitment 2026: Senior Officer & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 40 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5754344015582507132",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Senior Project Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4418862616870255709",
+      "id": "art-top-3944674840906076987",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Jammu Project Associate-I Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -285,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2631890363138499442",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AVFCCL Recruitment 2026: Senior Officer & Other Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AVFCCL Recruitment 2026: Senior Officer & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6253445034055433805",
+      "id": "art-top-7003114461795402837",
       "category": "Jobs & Recruitment Desk",
       "title": "MPKV Skilled Helper Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPKV Skilled Helper Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-862637960868142519",
+      "id": "art-top-3505835912923930047",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Assistant Project Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7412747615499395797",
+      "id": "art-top-3861290445720637330",
       "category": "Jobs & Recruitment Desk",
       "title": "Sambandho MBPCL Bandha Master Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2277727707047363779",
+      "id": "art-edt-6933058353756593740",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4361314334698933018",
+      "id": "art-edt-2041000872295367244",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO Mains Admit Card 2026 released for December 20 exam, download Officer Scale II and III call l",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4798432624633270728",
+      "id": "art-edt-6888341608094832715",
       "category": "Admit Cards & Exam Desk",
       "title": "JKSSB Constable Admit Card 2026 at jkssb.nic.in: Download Admit Card PDF Link Active shortly",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5585735320802931653",
+      "id": "art-edt-1112740757474112336",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI CA Intermediate Admit Card 2027 released for January session at SSP portal; Check download link here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1302652451989076264",
+      "id": "art-edt-3408181798971197939",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6627421298853531870",
+      "id": "art-edt-8313080456721793938",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-425716627060801687",
-      "category": "Economy & Industry Hiring",
-      "title": "Datanomics: Job creation in India needs a broader non-farm base",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Datanomics: Job creation in India needs a broader non-farm base. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-57756301921955528",
+      "id": "art-eco-8185154443826954435",
       "category": "Economy & Industry Hiring",
       "title": "India's Highest-Paying Jobs Of 2026: Rs 13 Lakh For Freshers To Rs 8 Crore For Top Executives",
       "tag": "REPORTED",
@@ -429,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's Highest-Paying Jobs Of 2026: Rs 13 Lakh For Freshers To Rs 8 Crore For Top Executives. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: شبكة تواصل الإخبارية",
-        "Timeline: 20 minutes ago"
+        "Timeline: 30 minutes ago"
       ]
     },
     {
-      "id": "art-eco-7074212940489764290",
+      "id": "art-eco-2653925839747755405",
       "category": "Economy & Industry Hiring",
       "title": "India's aviation jobs market changes as 11 airlines exit and big carriers expand",
       "tag": "REPORTED",
@@ -445,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7151839013112922446",
+      "id": "art-eco-1136062810072364345",
       "category": "Economy & Industry Hiring",
       "title": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8878831643637566673",
+      "id": "art-eco-149530955416816837",
+      "category": "Economy & Industry Hiring",
+      "title": "Datanomics: Job creation in India needs a broader non-farm base",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Datanomics: Job creation in India needs a broader non-farm base. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2346213902963191638",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement",
       "tag": "REPORTED",
@@ -465,23 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 15 hours ago"
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-8615022740564150875",
+      "id": "art-eco-6913935045265544435",
       "category": "Economy & Industry Hiring",
-      "title": "India-US trade deal to boost exports, jobs: CTI thanks PM Modi",
+      "title": "India-US Interim Trade Agreement to Create Jobs, Boost Investments and Innovation: Sitharaman",
       "tag": "REPORTED",
-      "sources": "The News Mill",
-      "body": "India-US trade deal to boost exports, jobs: CTI thanks PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "DD India",
+      "body": "India-US Interim Trade Agreement to Create Jobs, Boost Investments and Innovation: Sitharaman. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The News Mill",
-        "Timeline: 38 minutes ago"
+        "Source: DD India",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-4812236313944839711",
+      "id": "art-gov-7622672751711964515",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5099364873695619219",
+      "id": "art-gov-7275990274725925896",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -505,7 +505,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2516913684955715379",
+      "id": "art-gov-1059103089274690115",
+      "category": "Governance & Schemes Desk",
+      "title": "Power board staff threaten stir over OPS",
+      "tag": "CONFIRMED",
+      "sources": "The Tribune",
+      "body": "Power board staff threaten stir over OPS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Tribune",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2479162938225829382",
+      "category": "Governance & Schemes Desk",
+      "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8987197021722362499",
+      "category": "Governance & Schemes Desk",
+      "title": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2370778299355692777",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -514,42 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5575079084951638585",
-      "category": "Governance & Schemes Desk",
-      "title": "Court halts Nairobi revenue job interviews over board challenge",
-      "tag": "CONFIRMED",
-      "sources": "5050 Markets Kenya",
-      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: 5050 Markets Kenya",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3924854988422050898",
-      "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7344369987752286553",
-      "category": "Governance & Schemes Desk",
-      "title": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
       ]
     }
   ]

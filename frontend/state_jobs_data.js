@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-psb-16-12-2616-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "PSB",
+        "post_name": "PSB Vacancy 2026 - 171 Manager, Senior Manager and More PostsPSB Vacancy 2026",
+        "vacancies": "Manager, Senior Manager and More – 171 Posts",
+        "qualification": "171 Posts",
+        "last_date": "B.Tech/B.E, LLB, Diploma, CA, CS, ICWA, LLM, M.Sc, M.E/M.Tech, MBA/PGDM, MCA, PGDBM, PGDBA, PGDM, ICSI",
+        "notification_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
+        "apply_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-jmi-15-12-2615-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, Post Graduate, LLB, M.E/M.Tech",
         "notification_url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/important-news/rolling%27_0001.pdf",
         "apply_url": "http://dpcc.delhigovt.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiesl-09-12-2609-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "09/12/2609/12/2026",
-        "title": "AIESL",
-        "post_name": "AIESL Vacancy 2026 - 60 Junior Aviation Technician (B1 stream), Junior Aviation Technician (B2 stream) and More PostsAIESL Vacancy 2026",
-        "vacancies": "Junior Aviation Technician (B1 stream), Junior Aviation Technician (B2 stream) and More – 60 Posts",
-        "qualification": "60 Posts",
-        "last_date": "Diploma, ITI, 12TH",
-        "notification_url": "https://aiesl.in/public/storage/careers/documents/1796303332_6b1169e465dd5.pdf",
-        "apply_url": "https://aiesl.in/public/storage/careers/documents/1796303332_6b1169e465dd5.pdf",
         "status": "Application Open"
     },
     {
