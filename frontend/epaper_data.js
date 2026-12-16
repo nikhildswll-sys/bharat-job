@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "PU Recruitment 2026: 3 Posts, Offline Form",
+    "title": "ORGI Recruitment 2026: 26 Posts, Offline Form",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 16 December 2026",
-    "content": "PU Recruitment 2026: 3 Posts, Offline Form. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "ORGI Recruitment 2026: 26 Posts, Offline Form. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5919495632963805779",
+      "id": "art-top-7433690625000563825",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NISE Deputy Director General Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NISE Deputy Director General Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-24546776964486594",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PU Recruitment 2026: 3 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PU Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-143857563351594156",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-NEIST Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8383909113052345452",
+      "id": "art-top-303543724289556834",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2026: Walk-in for 8 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2115901885101533719",
+      "id": "art-top-8858710297212436162",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Recruitment 2026 – Apply Online for 232 Sub Fire Officer, Fireman Posts",
       "tag": "CONFIRMED",
@@ -280,25 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HPRCA Recruitment 2026 – Apply Online for 232 Sub Fire Officer, Fireman Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1410513952675789383",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CMOH Purulia Recruitment 2026: 9 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CMOH Purulia Recruitment 2026: 9 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3481317704837068198",
+      "id": "art-top-6082299145783266890",
       "category": "Jobs & Recruitment Desk",
       "title": "RGU Recruitment 2026: 13 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2637167107650156190",
+      "id": "art-top-8678684516272874445",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Surat Assistant Professor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6334607867500178259",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DDA Senior Consultant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DDA Senior Consultant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8409976437975985756",
+      "id": "art-edt-7637245855738846631",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9032179578450773910",
+      "id": "art-edt-8240211258896647134",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 52 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3659457756353412344",
+      "id": "art-edt-7685909380625500641",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5292445635835959878",
+      "id": "art-edt-928837266877936005",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
@@ -381,23 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-4655656575919823880",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha releases admit cards 2027; internal assessments begin December 22",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CHSE Odisha releases admit cards 2027; internal assessments begin December 22. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 45 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-1938333642901698253",
+      "id": "art-edt-7815261245188319997",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4340839985349531649",
+      "id": "art-edt-3268891975091549470",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4155514798149226102",
       "category": "Economy & Industry Hiring",
       "title": "India's Employment Rate Hits 12-Month High In November",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8718028136318637194",
+      "id": "art-eco-1037534688536450058",
       "category": "Economy & Industry Hiring",
       "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6055894332836982012",
+      "id": "art-eco-7088681633851898345",
       "category": "Economy & Industry Hiring",
       "title": "India Unemployment Rate 2026: What The Latest Data Reveals",
       "tag": "REPORTED",
@@ -445,31 +445,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7285441878300260617",
+      "id": "art-eco-3098334550423612792",
       "category": "Economy & Industry Hiring",
-      "title": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt | India News",
+      "title": "Bengaluru man puts headphones, furniture up for sale after losing his job",
       "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Bengaluru man puts headphones, furniture up for sale after losing his job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Hindustan Times",
-        "Timeline: 5 hours ago"
+        "Source: India Today",
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-328299412884784071",
+      "id": "art-eco-4877392696820919594",
       "category": "Economy & Industry Hiring",
-      "title": "Young India: Why Are More Youth Choosing Business Over Jobs?",
+      "title": "US-India trade pact could create more jobs for blue-collar workers",
       "tag": "REPORTED",
-      "sources": "The Hans India",
-      "body": "Young India: Why Are More Youth Choosing Business Over Jobs?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "US-India trade pact could create more jobs for blue-collar workers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hans India",
-        "Timeline: 8 hours ago"
+        "Source: The Economic Times",
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-7566600930889795397",
+      "id": "art-eco-4866623848046970359",
       "category": "Economy & Industry Hiring",
       "title": "Datanomics: Job creation in India needs a broader non-farm base",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2479044799557785514",
+      "id": "art-gov-5983919730777624901",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 3 hours ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-1505930459723570122",
+      "id": "art-gov-3125797611113262577",
       "category": "Governance & Schemes Desk",
       "title": "CGSSB Sub Engineer Recruitment 2026: Apply Online Started For 215 Posts, Check Eligibility, Application Link & Last Date To Apply",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1020800219037783092",
+      "id": "art-gov-8855266406260533138",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9124797742538551242",
+      "id": "art-gov-693656994141769550",
       "category": "Governance & Schemes Desk",
       "title": "CM Yogi Confirms Offer Letters for 32000 Constables and 8000 Lekhpals After Home Guard Drive",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7433993177954252564",
+      "id": "art-gov-6502842179115809090",
       "category": "Governance & Schemes Desk",
       "title": "KVS NVS TGT PGT Result 2026 Out at kvs.gov.in: Download Trained Graduate Teacher PDF Link Active Here",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7385310511036896065",
+      "id": "art-gov-4637314756385609544",
       "category": "Governance & Schemes Desk",
       "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
