@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-collector-office-palghar-16-12-2616-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "Collector Office Palghar",
+        "post_name": "Collector Office Palghar Vacancy 2026 - 122 Revenue Servant (Kotwal) PostsCollector Office Palghar Revenue Servant (Kotwal) Vacancy 2026",
+        "vacancies": "Revenue Servant (Kotwal) – 122 Posts",
+        "qualification": "122 Posts",
+        "last_date": "10TH, 4th",
+        "notification_url": "https://cdn.s3waas.gov.in/s3a9a1d5317a33ae8cef33961c34144f84/uploads/2026/12/17973981722855.pdf",
+        "apply_url": "https://palghar.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-maha-metro-16-12-2616-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma, ITI, B.Sc, B.Com, B.A, B.B.A",
         "notification_url": "https://bel-india.in/wp-content/uploads/2026/12/ADV_FINAL_07122026.pdf",
         "apply_url": "https://nats.education.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-rcf-05-12-2605-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "05/12/2605/12/2026",
-        "title": "RCF",
-        "post_name": "RCF Vacancy 2026 - 56 Technician Trainee, Equipment Attendant & More PostsRCF Vacancy 2026",
-        "vacancies": "Technician Trainee, Equipment Attendant & More – 56 Posts",
-        "qualification": "56 Posts",
-        "last_date": "B.Sc, Diploma, ITI, 12TH, 10TH",
-        "notification_url": "https://www.rcfltd.com/files/Corrigendum%20-%20Advt%20No_%2015072026(1).pdf",
-        "apply_url": "https://www.rcfltd.com/files/Corrigendum%20-%20Advt%20No_%2015072026(1).pdf",
         "status": "Application Open"
     },
     {
