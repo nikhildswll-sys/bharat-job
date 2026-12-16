@@ -55,8 +55,8 @@ window.SARKARI_SLUG_ORDER = {
     "nta-ugc-net-december2026"
   ],
   "results": [
-    "up-co-operative-bank-various-post-2026",
     "upsssc-pet-2026",
+    "up-co-operative-bank-various-post-2026",
     "2026-ssc-cpo-si-sep26",
     "indian-coast-guard-ac-01-2027-batch-result-2025",
     "ibps-so-xvi-2026",
