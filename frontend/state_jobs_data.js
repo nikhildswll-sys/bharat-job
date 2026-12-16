@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dpiit-16-12-2616-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "DPIIT",
+        "post_name": "DPIIT Vacancy 2026 - 39 Technical Assistant, Young Professional and More PostsDPIIT Vacancy 2026",
+        "vacancies": "Technical Assistant, Young Professional and More – 39 Posts",
+        "qualification": "39 Posts",
+        "last_date": "-",
+        "notification_url": "https://eaindustry.nic.in/recruitment/Short_Advertisement_2026.pdf",
+        "apply_url": "https://eaindustry.nic.in/recruitment",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-psb-16-12-2616-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, 12TH, MBA/PGDM",
         "notification_url": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
         "apply_url": "https://careerairforce.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dpcc-10-12-2610-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "10/12/2610/12/2026",
-        "title": "DPCC",
-        "post_name": "DPCC Vacancy 2026 - 60 Legal Assistant, Scientific Assistant and More PostsDPCC Vacancy 2026",
-        "vacancies": "Legal Assistant, Scientific Assistant and More – 60 Posts",
-        "qualification": "60 Posts",
-        "last_date": "Graduate, Post Graduate, LLB, M.E/M.Tech",
-        "notification_url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/important-news/rolling%27_0001.pdf",
-        "apply_url": "http://dpcc.delhigovt.nic.in",
         "status": "Application Open"
     },
     {
@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-collector-office-nashik-16-12-2616-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "Collector Office Nashik",
+        "post_name": "Collector Office Nashik Vacancy 2026 - 155 Revenue Servant (Kotwal) PostsCollector Office Nashik Revenue Servant (Kotwal) Vacancy 2026",
+        "vacancies": "Revenue Servant (Kotwal) – 155 Posts",
+        "qualification": "155 Posts",
+        "last_date": "-",
+        "notification_url": "https://cdn.s3waas.gov.in/s3b3967a0e938dc2a6340e258630febd5a/uploads/2026/12/17972517274421.pdf",
+        "apply_url": "https://nashik.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-collector-office-palghar-16-12-2616-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1230,8 +1247,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Deputy Manager, Assistant Vice President and More – 138 Posts",
         "qualification": "138 Posts",
         "last_date": "B.Tech/B.E, M.Com, M.Sc, M.E/M.Tech, MCA, PGDCA",
-        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
-        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
+        "notification_url": "https://mpsc.gov.in",
+        "apply_url": "https://mpsc.gov.in",
         "status": "Application Open"
     },
     {
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, CS, Diploma, ICSI, ICWA, LLB, MCA, M.E/M.Tech, PG Diploma",
         "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
         "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bel-07-12-2607-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "07/12/2607/12/2026",
-        "title": "BEL",
-        "post_name": "BEL Vacancy 2026 - 38 ITI, Graduate and More PostsBEL Vacancy 2026",
-        "vacancies": "ITI, Graduate and More – 38 Posts",
-        "qualification": "38 Posts",
-        "last_date": "B.Tech/B.E, Diploma, ITI, B.Sc, B.Com, B.A, B.B.A",
-        "notification_url": "https://bel-india.in/wp-content/uploads/2026/12/ADV_FINAL_07122026.pdf",
-        "apply_url": "https://nats.education.gov.in",
         "status": "Application Open"
     },
     {
