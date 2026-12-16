@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-collector-office-gondia-16-12-2616-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "Collector Office Gondia",
+        "post_name": "Collector Office Gondia Vacancy 2026 - 42 Kotwal PostsCollector Office Gondia Kotwal Vacancy 2026",
+        "vacancies": "Kotwal – 42 Posts",
+        "qualification": "42 Posts",
+        "last_date": "4th",
+        "notification_url": "https://cdn.s3waas.gov.in/s346922a0880a8f11f8f69cbb52b1396be/uploads/2026/12/17974248074767.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s346922a0880a8f11f8f69cbb52b1396be/uploads/2026/12/17974248074767.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mazagon-dock-16-12-2616-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI",
         "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NAPS09122026.pdf",
         "apply_url": "https://www.drdo.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-tmc-09-12-2609-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "09/12/2609/12/2026",
-        "title": "TMC",
-        "post_name": "TMC Vacancy 2026 - 30 Multiskilled (Ward Boy), Multiskilled (Ayah) PostsTMC Vacancy 2026",
-        "vacancies": "Multiskilled (Ward Boy), Multiskilled (Ayah) – 30 Posts",
-        "qualification": "30 Posts",
-        "last_date": "10TH",
-        "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=T151onK6HC4xrvAxkpTlmQ==",
-        "apply_url": "https://tmc.gov.in",
         "status": "Application Open"
     },
     {
