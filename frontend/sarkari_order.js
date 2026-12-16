@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bank-of-maharashtra-generalist-officer-2026",
     "up-cm-kamal-yojana",
     "bseb-deled-2027",
     "up-police-constable",
@@ -24,8 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-district-arts-culture-officer-2026",
     "bpsc-exploration-excavation-officer-assistant-director-2026",
     "up-tablet-laptop-e-kyc-portal-2026",
-    "upsc-nda-na-i-2027",
-    "upsc-cds-i-2027"
+    "upsc-nda-na-i-2027"
   ],
   "admit_cards": [
     "hssc-constable-01-2026",
