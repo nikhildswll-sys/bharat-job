@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-na-i-2027"
   ],
   "admit_cards": [
+    "rssb-cet-graduate-level-july26",
     "upsssc-14-exam-2026",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "hssc-constable-01-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-livestock-17-exam-2026",
     "upsssc-computer-operator-sept26",
     "rssb-ldc-jr-asst-04-2026",
-    "uppsc-direct-d6-dec2025",
-    "nta-ugc-net-december2026"
+    "uppsc-direct-d6-dec2025"
   ],
   "results": [
     "upsssc-pet-2026",
