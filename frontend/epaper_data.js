@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Jalandhar District Court Lift Operator Recruitment 2026 – Apply Offline",
+    "title": "Sindhudurg District Mahsul Sevak (Kotwal) Recruitment 2026 – Apply Offline for 15 Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 16 December 2026",
-    "content": "Jalandhar District Court Lift Operator Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "Sindhudurg District Mahsul Sevak (Kotwal) Recruitment 2026 – Apply Offline for 15 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4650419092651345495",
+      "id": "art-top-1025820413840081349",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RGU Recruitment 2026: 13 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RGU Recruitment 2026: 13 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3359368444716291266",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Jalandhar District Court Lift Operator Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Jalandhar District Court Lift Operator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4726838638247529907",
       "category": "Jobs & Recruitment Desk",
       "title": "MGU Co-Ordinator Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -254,25 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MGU Co-Ordinator Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2023485217107210428",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Punjab & Sind Bank SO Recruitment 2026 Last Date Extended – Apply Online for 171 Manager, Senior Manager and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Punjab & Sind Bank SO Recruitment 2026 Last Date Extended – Apply Online for 171 Manager, Senior Manager and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1125230771044514213",
+      "id": "art-top-318557174260386521",
       "category": "Jobs & Recruitment Desk",
       "title": "District Magistrate Office, Udham Singh Nagar eDistrict Manager Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-200725232495749971",
+      "id": "art-top-8680465256223659260",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Punjab & Sind Bank SO Recruitment 2026 Last Date Extended – Apply Online for 171 Manager, Senior Manager and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Punjab & Sind Bank SO Recruitment 2026 Last Date Extended – Apply Online for 171 Manager, Senior Manager and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-393155459851293891",
       "category": "Jobs & Recruitment Desk",
       "title": "Malkangiri Municipality Recruitment 2026 – Apply Offline for 11 Swachhasathi, Plant Manager Posts",
       "tag": "CONFIRMED",
@@ -298,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-449664476526021474",
+      "id": "art-top-3755908935505598351",
       "category": "Jobs & Recruitment Desk",
       "title": "Wanaparthy District Recruitment 2026 – Apply Offline for 11 Typist, Lab Attendant and More Posts",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6839643125941432496",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Hansraj College Research Associate (RA) Recruitment 2026: Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Hansraj College Research Associate (RA) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1109577020009767586",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PPV&FRA Chairperson Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PPV&FRA Chairperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5571186712141345346",
+      "id": "art-edt-7397508794750459458",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 21 minutes ago"
+        "Published: 31 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2896705784889538692",
+      "id": "art-edt-4257102332937750298",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-203011059979127670",
+      "id": "art-edt-8401466458996537906",
       "category": "Admit Cards & Exam Desk",
       "title": "When Will NTA Allot JEE Main 2027 Exam Date & Shift? Check City Slip & Admit Card Details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6884306830559471134",
+      "id": "art-edt-3215255242211363268",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO Mains Admit Card 2026 Out | Jeevan Utsah News",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3693865181107966326",
+      "id": "art-edt-5356394053287028344",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RVUN LDC Admit Card 2026 Out at energy.rajasthan.gov.in: Download JA Hall Ticket Link Active Here",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "RVUN LDC Admit Card 2026 Out at energy.rajasthan.gov.in: Download JA Hall Ticket Link Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6654747911480319714",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
       "tag": "REPORTED",
@@ -397,31 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4818629478987146027",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JK Police Constable admit card 2026: Hall ticket to be released on December 17 at jkssb.nic.in, written e",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "JK Police Constable admit card 2026: Hall ticket to be released on December 17 at jkssb.nic.in, written e. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3129030471003124419",
-      "category": "Economy & Industry Hiring",
-      "title": "India Unemployment Rate 2026: What The Latest Data Reveals",
-      "tag": "REPORTED",
-      "sources": "Brut",
-      "body": "India Unemployment Rate 2026: What The Latest Data Reveals. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Brut",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7038099499818122971",
+      "id": "art-eco-1320130878838411280",
       "category": "Economy & Industry Hiring",
       "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
       "tag": "REPORTED",
@@ -433,31 +421,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1836110123619253595",
+      "id": "art-eco-962511647233233996",
       "category": "Economy & Industry Hiring",
-      "title": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt",
+      "title": "India Unemployment Rate 2026: What The Latest Data Reveals",
       "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Brut",
+      "body": "India Unemployment Rate 2026: What The Latest Data Reveals. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Hindustan Times",
+        "Source: Brut",
         "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-4676428170430618535",
+      "id": "art-eco-4550107768189226591",
       "category": "Economy & Industry Hiring",
-      "title": "Bengaluru man puts headphones, furniture up for sale after losing his job",
+      "title": "Young India: Why Are More Youth Choosing Business Over Jobs?",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Bengaluru man puts headphones, furniture up for sale after losing his job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Hans India",
+      "body": "Young India: Why Are More Youth Choosing Business Over Jobs?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
+        "Source: The Hans India",
         "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-8280024304400556257",
+      "id": "art-eco-1302254276031816455",
       "category": "Economy & Industry Hiring",
       "title": "Datanomics: Job creation in India needs a broader non-farm base",
       "tag": "REPORTED",
@@ -469,19 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6216744243930386537",
+      "id": "art-eco-3034853254737990254",
       "category": "Economy & Industry Hiring",
-      "title": "India's Highest-Paying Jobs Of 2026: Rs 13 Lakh For Freshers To Rs 8 Crore For Top Executives",
+      "title": "Bengaluru man puts headphones, furniture up for sale after losing his job",
       "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "India's Highest-Paying Jobs Of 2026: Rs 13 Lakh For Freshers To Rs 8 Crore For Top Executives. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Bengaluru man puts headphones, furniture up for sale after losing his job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV Profit",
+        "Source: India Today",
         "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-5775740367259689156",
+      "id": "art-eco-6066927884759038244",
+      "category": "Economy & Industry Hiring",
+      "title": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt | India News",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7223077143516141767",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2984027431824860660",
+      "id": "art-gov-6485969103739198859",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Draft Rules: Direct Entry for AC, SI Cut to 25%",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5482126653755530400",
+      "id": "art-gov-8570815881718506158",
       "category": "Governance & Schemes Desk",
       "title": "CGSSB Sub Engineer Recruitment 2026: Apply Online Started For 215 Posts, Check Eligibility, Application Link & Last Date To Apply",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3076704987191898733",
+      "id": "art-gov-7355523258745052322",
       "category": "Governance & Schemes Desk",
       "title": "Power board staff threaten stir over OPS",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6627017503520866473",
+      "id": "art-gov-2394144249861933921",
       "category": "Governance & Schemes Desk",
       "title": "Uttarakhand Board Date Sheet 2027: Feb 22 to March 18",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-346594329481802976",
+      "id": "art-gov-7673871682752159795",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",

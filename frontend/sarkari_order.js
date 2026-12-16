@@ -82,6 +82,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-fire-dv-pet-pst-exam-date"
   ],
   "answer_keys": [
+    "hppsc-hpas",
     "upsssc-pet",
     "2026-ssc-cpo-si-sep26",
     "ncl-foreman",
@@ -95,8 +96,7 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-sci-court-master",
     "supreme-court-junior-court-assistant",
     "supreme-court-spa",
-    "bihar-stet",
-    "rrb-paramedical-staff-05"
+    "bihar-stet"
   ],
   "syllabus": [
     "asrb-icar-technical-assistant",
