@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-revenue-department-16-12-2616-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "Revenue Department",
+        "post_name": "Revenue Department Vacancy 2026 - 109 Revenue Sevak (Kotwal) PostsRevenue Department Revenue Sevak (Kotwal) Vacancy 2026",
+        "vacancies": "Revenue Sevak (Kotwal) – 109 Posts",
+        "qualification": "109 Posts",
+        "last_date": "4th",
+        "notification_url": "https://cdn.s3waas.gov.in/s345fbc6d3e05ebd93369ce542e8f2322d/uploads/2026/12/17974174114207.pdf",
+        "apply_url": "https://ahilyanagar.maharashtra.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mazagon-dock-16-12-2616-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
         "apply_url": "https://nats.education.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bob-08-12-2608-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "BOB",
-        "post_name": "BOB Vacancy 2026 - 138 Deputy Manager, Assistant Vice President and More PostsBOB Vacancy 2026",
-        "vacancies": "Deputy Manager, Assistant Vice President and More – 138 Posts",
-        "qualification": "138 Posts",
-        "last_date": "B.Tech/B.E, M.Com, M.Sc, M.E/M.Tech, MCA, PGDCA",
-        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
-        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
         "status": "Application Open"
     },
     {
