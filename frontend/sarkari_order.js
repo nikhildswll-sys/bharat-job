@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-cds-i-2027"
   ],
   "admit_cards": [
+    "hssc-constable-01-2026",
     "upessc-up-tgt-07-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "ibps-rrb-15th-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-computer-operator-sept26",
     "rssb-ldc-jr-asst-04-2026",
     "uppsc-direct-d6-dec2025",
-    "nta-ugc-net-december2026",
-    "bihar-bssc-stenographer-recruitment-2025-chk"
+    "nta-ugc-net-december2026"
   ],
   "results": [
     "up-co-operative-bank-various-post-2026",
