@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-pgich-noida-16-12-2616-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "PGICH Noida",
+        "post_name": "PGICH Noida Vacancy 2026 - 74 Professor, Associate Professor and More PostsPGICH Noida Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 74 Posts",
+        "qualification": "74 Posts",
+        "last_date": "DM, DNB, M.Ch, MS/MD",
+        "notification_url": "https://www.pgich.edu.in",
+        "apply_url": "https://www.pgich.edu.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-gsvm-medical-college-16-12-2616-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/12/17967290644016.pdf",
         "apply_url": "https://ballia.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-kgbv-amroha-08-12-2608-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "KGBV Amroha",
-        "post_name": "KGBV Amroha Vacancy 2026 - 31 Peon, Assistant Cook and More PostsKGBV Amroha Vacancy 2026",
-        "vacancies": "Peon, Assistant Cook and More – 31 Posts",
-        "qualification": "31 Posts",
-        "last_date": "8TH, B.A, B.Ed, B.Sc, BCA, BPEd, D.P.Ed, Diploma",
-        "notification_url": "https://cdn.s3waas.gov.in/s349182f81e6a13cf5eaa496d51fea6406/uploads/2026/12/17966416284278.pdf",
-        "apply_url": "https://amroha.nic.in/",
         "status": "Application Open"
     },
     {
