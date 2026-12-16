@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8668262670963755595",
+      "id": "art-top-8632498459497875299",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4795594261174694582",
+      "id": "art-top-1586834864121261061",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1610496290347904426",
+      "id": "art-top-3276793878039175557",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Delhi Recruitment 2026: 6 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-164514945339413027",
+      "id": "art-top-8799702775418049027",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026 – Apply Online for 2 Research Manager, Senior Project Scientist Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Delhi Recruitment 2026 – Apply Online for 2 Research Manager, Senior Project Scientist Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3471591447468741865",
+      "id": "art-top-1051014906558842817",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1091718842519232271",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Uttarakhand Lokayukta Recruitment 2026: 5 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Uttarakhand Lokayukta Recruitment 2026: 5 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3262344069878746403",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad JRA/SRA/RA (Computer Science and Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8739564702327415696",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DLSA Udham Singh Nagar Receptionist-cum-Data Entry Operator Recruitment 2026: Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DLSA Udham Singh Nagar Receptionist-cum-Data Entry Operator Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5427340766322011385",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2044018367908079144",
+      "id": "art-edt-1622542032578601457",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5868540535022097174",
+      "id": "art-edt-339909109536705717",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates",
       "tag": "REPORTED",
@@ -361,31 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4492024421274543160",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5958048959388013076",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP TET Admit Card 2026 Out, Download Here",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "MP TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-339806973657037295",
+      "id": "art-edt-5184633675064500207",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
       "tag": "REPORTED",
@@ -397,31 +373,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6814301175891811737",
+      "id": "art-edt-3500692045464180596",
       "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
+      "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "MP TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Career Power",
-        "Published: 3 hours ago"
+        "Source: Adda247",
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-6714983214848248462",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Employment Rate Hits 12-Month High In November",
+      "id": "art-edt-2567868876865578441",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets",
       "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "India's Employment Rate Hits 12-Month High In November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: BW People",
-        "Timeline: 9 hours ago"
+        "Source: The Times of India",
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-4946853227230594194",
+      "id": "art-edt-7304582483709633969",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-1811687709952658542",
       "category": "Economy & Industry Hiring",
       "title": "Over 47,000 freshers enter formal workforce as tier-2 and tier-3 hiring surges 21%: ISF report",
       "tag": "REPORTED",
@@ -429,11 +417,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Over 47,000 freshers enter formal workforce as tier-2 and tier-3 hiring surges 21%: ISF report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: EdexLive",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-3076109845001825965",
+      "id": "art-eco-3829410301445935161",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Employment Rate Hits 12-Month High In November",
+      "tag": "REPORTED",
+      "sources": "BW People",
+      "body": "India's Employment Rate Hits 12-Month High In November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW People",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9140692453467283339",
       "category": "Economy & Industry Hiring",
       "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
       "tag": "REPORTED",
@@ -445,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6056003099715956424",
+      "id": "art-eco-7546638430913132276",
+      "category": "Economy & Industry Hiring",
+      "title": "India's employment rate rises to 12-month high in November",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld",
+      "body": "India's employment rate rises to 12-month high in November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2243803320989628074",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
       "tag": "REPORTED",
@@ -457,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8041552196786817455",
-      "category": "Economy & Industry Hiring",
-      "title": "India Unemployment Rate 2026: What The Latest Data Reveals",
-      "tag": "REPORTED",
-      "sources": "Brut",
-      "body": "India Unemployment Rate 2026: What The Latest Data Reveals. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Brut",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7248807135437792742",
+      "id": "art-eco-590658798247676051",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA Decoded: Duty-Free Exports, Jobs In Europe, And A 22-Year Safety Net. What’s In The Deal",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-892472432139635051",
+      "id": "art-gov-5998473415182492018",
       "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
+      "title": "NextGen: Morocco youth unemployment at 30.5% tests first-job plan",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DNE Africa",
+      "body": "NextGen: Morocco youth unemployment at 30.5% tests first-job plan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4429225940078995633",
-      "category": "Governance & Schemes Desk",
-      "title": "Top 8 Government Exams After Class 10",
-      "tag": "CONFIRMED",
-      "sources": "Rediff.com",
-      "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Rediff.com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1953270301108540007",
-      "category": "Governance & Schemes Desk",
-      "title": "CM Yogi Confirms Offer Letters for 32000 Constables and 8000 Lekhpals After Home Guard Drive",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CM Yogi Confirms Offer Letters for 32000 Constables and 8000 Lekhpals After Home Guard Drive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6628115449264897425",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB ALP Final Result 2026 (OUT): Download Zone-Wise CBAT Merit List PDF Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB ALP Final Result 2026 (OUT): Download Zone-Wise CBAT Merit List PDF Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
+        "Source: DNE Africa",
         "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-1112427012875418650",
+      "id": "art-gov-7804116848851167592",
       "category": "Governance & Schemes Desk",
-      "title": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec",
+      "title": "Madhya Pradesh Youth Year 2027: CM Mohan Yadav Announces 1 Lakh Government Jobs, Two MPPSC Exams",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Indian Masterminds",
+      "body": "Madhya Pradesh Youth Year 2027: CM Mohan Yadav Announces 1 Lakh Government Jobs, Two MPPSC Exams. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
+        "Source: Indian Masterminds",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-5562993813337146176",
+      "id": "art-gov-3991532967015894463",
       "category": "Governance & Schemes Desk",
-      "title": "KVS NVS TGT PGT Result 2026 Out at kvs.gov.in: Download Trained Graduate Teacher PDF Link Active Here",
+      "title": "CM: Transform Agriculture into Tech-Driven Career for Youth",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "KVS NVS TGT PGT Result 2026 Out at kvs.gov.in: Download Trained Graduate Teacher PDF Link Active Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Rediff MoneyWiz",
+      "body": "CM: Transform Agriculture into Tech-Driven Career for Youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Source: Rediff MoneyWiz",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7001591648623619102",
+      "category": "Governance & Schemes Desk",
+      "title": "Japan and UNESCO strengthen partnership to empower vulnerable youth",
+      "tag": "CONFIRMED",
+      "sources": "UNESCO",
+      "body": "Japan and UNESCO strengthen partnership to empower vulnerable youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: UNESCO",
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5595561395004010039",
+      "category": "Governance & Schemes Desk",
+      "title": "Royal Mail announces new youth employment drive",
+      "tag": "CONFIRMED",
+      "sources": "Printweek",
+      "body": "Royal Mail announces new youth employment drive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Printweek",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4531420037512761087",
+      "category": "Governance & Schemes Desk",
+      "title": "Congress betrayed unemployed youth, failed to deliver jobs: BJP Telangana chief Ramchander Rao",
+      "tag": "CONFIRMED",
+      "sources": "The Hindu",
+      "body": "Congress betrayed unemployed youth, failed to deliver jobs: BJP Telangana chief Ramchander Rao. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Hindu",
+        "Update: 11 hours ago"
       ]
     }
   ]
