@@ -346,7 +346,7 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Professor, Associate Professor and More – 74 Posts",
         "qualification": "74 Posts",
         "last_date": "DM, DNB, M.Ch, MS/MD",
-        "notification_url": "https://www.pgich.edu.in",
+        "notification_url": "https://pgich.edu.in/upload/recruitment/adv/9212_Advt.no._35_to_56_for_Regular_Faculty_2026.pdf",
         "apply_url": "https://www.pgich.edu.in",
         "status": "Application Open"
     },
