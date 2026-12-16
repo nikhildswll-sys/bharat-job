@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "17 Dec 2026 | 01:21 AM IST",
+    "timestamp": "17 Dec 2026 | 01:32 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -97,7 +97,7 @@ window.ROZGAR_MARKET = {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 58.79,
+            "rate": 58.8,
             "change": "-0.41",
             "percent": "-0.69%",
             "is_up": false
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-2.39%",
+            "percent": "-2.35%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$84.70 (₹7,800)",
-            "raw_price": 84.7,
-            "percent": "+3.57%",
+            "price": "$84.86 (₹7,815)",
+            "raw_price": 84.86,
+            "percent": "+3.77%",
             "is_up": true
         }
     ],
