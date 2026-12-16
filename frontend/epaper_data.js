@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1689495655945623764",
+      "id": "art-top-3691034060559379017",
       "category": "Jobs & Recruitment Desk",
       "title": "SGMH Recruitment 2026 – Apply Online for 25 Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8749450348592120484",
+      "id": "art-top-6213341515607027525",
       "category": "Jobs & Recruitment Desk",
       "title": "PPCL Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3362076954411606017",
+      "id": "art-top-4782354620505966161",
       "category": "Jobs & Recruitment Desk",
       "title": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 hours ago",
+        "Reported: 17 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1445850043685422281",
+      "id": "art-top-2169055279829533742",
       "category": "Jobs & Recruitment Desk",
       "title": "THSTI Recruitment 2026 – Walkin for 2 Data Manager, Project Assistant Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4275109099376956527",
+      "id": "art-top-6566927092715348742",
       "category": "Jobs & Recruitment Desk",
       "title": "Presidency University Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-709880844373515223",
+      "id": "art-top-7217231188498137823",
       "category": "Jobs & Recruitment Desk",
       "title": "GGSIPU Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9083856261303547309",
+      "id": "art-top-1567317400883425679",
       "category": "Jobs & Recruitment Desk",
       "title": "CGSSB Sub Engineer Recruitment 2026 - Apply Online for 215 Posts",
       "tag": "CONFIRMED",
@@ -332,60 +332,84 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CGSSB Sub Engineer Recruitment 2026 - Apply Online for 215 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4501929342838223866",
+      "id": "art-edt-3089231147888560922",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC vs State Police Service: Know How IPS Aarti Singh and Chiranjeev Nath Sinha Reached Same Rank Through Different Routes",
+      "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1374114378676588261",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4610663811804382165",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICAI CA Intermediate Admit Card 2027 released for January session at SSP portal; Check download link here",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "ICAI CA Intermediate Admit Card 2027 released for January session at SSP portal; Check download link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7352370258232617906",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICAI Admit Card 2027: CA Intermediate & Foundation Exam Hall Ticket Released; Download Link Here",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "UPSC vs State Police Service: Know How IPS Aarti Singh and Chiranjeev Nath Sinha Reached Same Rank Through Different Routes. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "ICAI Admit Card 2027: CA Intermediate & Foundation Exam Hall Ticket Released; Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 14 hours ago"
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-2650869174437127412",
+      "id": "art-edt-7782509972492298092",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Recruitment 2026, Apply for 8 Posts Online",
+      "title": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC Recruitment 2026, Apply for 8 Posts Online. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 12 hours ago"
+        "Source: Adda247",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-8768860666310478237",
+      "id": "art-edt-6790885543851647743",
       "category": "Admit Cards & Exam Desk",
-      "title": "Meet Uttar Pradesh’s ‘Potato King’ Bhanwarpal Singh, who once aspired to become a civil servant but event",
+      "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Meet Uttar Pradesh’s ‘Potato King’ Bhanwarpal Singh, who once aspired to become a civil servant but event. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV Profit",
+      "body": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
+        "Source: NDTV Profit",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-4119131425591212787",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CJI Surya Kant on All India Judicial Service: One Exam to Become a Judge",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "CJI Surya Kant on All India Judicial Service: One Exam to Become a Judge. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4220637476603328096",
+      "id": "art-eco-3019331676810207218",
       "category": "Economy & Industry Hiring",
       "title": "US-India trade pact could create more jobs for blue-collar workers",
       "tag": "REPORTED",
@@ -397,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2478802033642678444",
+      "id": "art-eco-9125533797373749149",
       "category": "Economy & Industry Hiring",
       "title": "Datanomics: Job creation in India needs a broader non-farm base",
       "tag": "REPORTED",
@@ -409,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1134686850473272042",
+      "id": "art-eco-7256586153441900240",
+      "category": "Economy & Industry Hiring",
+      "title": "India's aviation jobs market changes as 11 airlines exit and big carriers expand",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld",
+      "body": "India's aviation jobs market changes as 11 airlines exit and big carriers expand. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-137920087422281111",
       "category": "Economy & Industry Hiring",
       "title": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA",
       "tag": "REPORTED",
@@ -421,31 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7660864781475978029",
-      "category": "Economy & Industry Hiring",
-      "title": "10 crore more jobs through aggregators; no driverless cars in India, says Gadkari",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "10 crore more jobs through aggregators; no driverless cars in India, says Gadkari. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2482446541353952167",
-      "category": "Economy & Industry Hiring",
-      "title": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2001500315615125971",
+      "id": "art-eco-8631082222902741961",
       "category": "Economy & Industry Hiring",
       "title": "Gadkari rules out driverless cars in India, cites threat to jobs",
       "tag": "REPORTED",
@@ -457,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3848543630100066965",
+      "id": "art-eco-5978632882148103259",
+      "category": "Economy & Industry Hiring",
+      "title": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3881682682282539893",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec",
       "tag": "CONFIRMED",
@@ -469,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9208825558241617185",
+      "id": "art-gov-9185618815213602980",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -481,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-879333041954326843",
+      "id": "art-gov-1275400723579815167",
       "category": "Governance & Schemes Desk",
       "title": "PGIMER Recruitment 2026: 47 Group B & C Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -493,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2594638705774331029",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Punjab Lecturer Cadre Admit Card 2026 Out @erd.punjab.gov.in, Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-161409042175594411",
+      "id": "art-gov-3916864127135505716",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3681892031703522344",
+      "id": "art-gov-5081732139311878721",
       "category": "Governance & Schemes Desk",
       "title": "Power board staff threaten stir over OPS",
       "tag": "CONFIRMED",
@@ -526,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: The Tribune",
         "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6963311188694738643",
+      "category": "Governance & Schemes Desk",
+      "title": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     }
   ]
