@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-direct-d6-dec2025"
   ],
   "results": [
+    "railway-rrb-alp-2026",
     "upsssc-pet-2026",
     "up-co-operative-bank-various-post-2026",
     "2026-ssc-cpo-si-sep26",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-cpo-si-paper-i-2025",
     "nbems-various-post-2026",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
-    "cisf-constable-driver-trade-test-dv-admit-card-2025",
-    "cisf-constable-fire-dv-pet-pst-exam-date"
+    "cisf-constable-driver-trade-test-dv-admit-card-2025"
   ],
   "answer_keys": [
     "hppsc-hpas",
