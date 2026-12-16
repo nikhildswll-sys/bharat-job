@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-na-i-2027"
   ],
   "admit_cards": [
+    "railway-rrb-station-master-2026",
     "rrb-isolated-categories-2026",
     "rssb-cet-graduate-level-july26",
     "upsssc-14-exam-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "nta-csir-ugc-net-dec2026",
     "upsssc-veterinary-18-exam-2026",
     "upsssc-livestock-17-exam-2026",
-    "upsssc-computer-operator-sept26",
-    "rssb-ldc-jr-asst-04-2026"
+    "upsssc-computer-operator-sept26"
   ],
   "results": [
     "railway-rrb-alp-2026",
