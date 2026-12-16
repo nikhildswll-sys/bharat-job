@@ -3,8 +3,8 @@ window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "up-cm-kamal-yojana",
     "up-police-constable",
-    "bank-of-maharashtra-generalist-officer-2026",
     "bseb-deled-2027",
+    "bank-of-maharashtra-generalist-officer-2026",
     "uptet-2027-feb-exam",
     "up-police-sub-inspector-dec26",
     "indian-navy-102-b-tech-july-2027",
