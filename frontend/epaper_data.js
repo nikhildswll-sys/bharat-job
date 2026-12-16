@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "NISE Deputy Director General Recruitment 2026 – Apply Offline",
+    "title": "CERC Recruitment 2026: 3 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 16 December 2026",
-    "content": "NISE Deputy Director General Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "CERC Recruitment 2026: 3 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6458866431806218592",
+      "id": "art-top-3183176946727502518",
       "category": "Jobs & Recruitment Desk",
       "title": "ISI Project Linked Person Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6138310042365651557",
+      "id": "art-top-8026866808560986654",
       "category": "Jobs & Recruitment Desk",
       "title": "ORGI Recruitment 2026: 26 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-408152064274445309",
+      "id": "art-top-8045155773434751003",
       "category": "Jobs & Recruitment Desk",
       "title": "BMH Recruitment 2026: Walk-in for 7 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1596436330984945716",
+      "id": "art-top-2996836982991655769",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Project Engineer/Project Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5010954643558212416",
+      "id": "art-top-418375244385727653",
       "category": "Jobs & Recruitment Desk",
       "title": "CUH Computer Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5898892237691172584",
+      "id": "art-top-1639655029526631597",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Tahsil Office Wani Revenue Servant Recruitment 2026 – Apply Offline for 9 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Tahsil Office Wani Revenue Servant Recruitment 2026 – Apply Offline for 9 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6228213879307662103",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-NEIST Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8563930756176907888",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IISER Kolkata Research Associate II (Centre for Climate and Environmental Studies) Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IISER Kolkata Research Associate II (Centre for Climate and Environmental Studies) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6169308368027171110",
+      "id": "art-edt-1515237926019503466",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6868878665808089979",
+      "id": "art-edt-1182759170781168983",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6710652021872577792",
+      "id": "art-edt-3316650760896543666",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026: Exam date 2026 revised, TGT, PGT and Principal CBT starts December 21, hall tickets soon",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2276092584816109429",
+      "id": "art-edt-1993336486486771900",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2464078199874096861",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha releases admit cards 2027; internal assessments begin December 22",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CHSE Odisha releases admit cards 2027; internal assessments begin December 22. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4897001269238976040",
+      "id": "art-edt-3747417492386121204",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
@@ -409,7 +397,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8653863987100120717",
+      "id": "art-edt-3323918633846452292",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4481797878654053829",
+      "category": "Economy & Industry Hiring",
+      "title": "Top 10 Best Job Portals In India In 2027",
+      "tag": "REPORTED",
+      "sources": "Inventiva",
+      "body": "Top 10 Best Job Portals In India In 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Inventiva",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4818200154486089459",
       "category": "Economy & Industry Hiring",
       "title": "India's Employment Rate Hits 12-Month High In November",
       "tag": "REPORTED",
@@ -417,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's Employment Rate Hits 12-Month High In November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: BW People",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-1299426479950510880",
+      "id": "art-eco-2461147907475250479",
       "category": "Economy & Industry Hiring",
       "title": "Over 47,000 freshers enter formal workforce as tier-2 and tier-3 hiring surges 21%: ISF report",
       "tag": "REPORTED",
@@ -429,23 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Over 47,000 freshers enter formal workforce as tier-2 and tier-3 hiring surges 21%: ISF report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: EdexLive",
-        "Timeline: 51 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-4507897339703910657",
-      "category": "Economy & Industry Hiring",
-      "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
-      "tag": "REPORTED",
-      "sources": "ANI News",
-      "body": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ANI News",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2610943422189095935",
+      "id": "art-eco-2274822587556202432",
       "category": "Economy & Industry Hiring",
       "title": "India's employment rate rises to 12-month high in November",
       "tag": "REPORTED",
@@ -457,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-930863373636795848",
+      "id": "art-eco-7675600265061926416",
+      "category": "Economy & Industry Hiring",
+      "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
+      "tag": "REPORTED",
+      "sources": "ANI News",
+      "body": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ANI News",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2078559620318941811",
       "category": "Economy & Industry Hiring",
       "title": "India Unemployment Rate 2026: What The Latest Data Reveals",
       "tag": "REPORTED",
@@ -469,87 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7495696164630946647",
-      "category": "Economy & Industry Hiring",
-      "title": "Young India: Why Are More Youth Choosing Business Over Jobs?",
-      "tag": "REPORTED",
-      "sources": "The Hans India",
-      "body": "Young India: Why Are More Youth Choosing Business Over Jobs?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-gov-1960017727271195152",
+      "category": "Governance & Schemes Desk",
+      "title": "Top 8 Government Exams After Class 10",
+      "tag": "CONFIRMED",
+      "sources": "Rediff.com",
+      "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Hans India",
-        "Timeline: 11 hours ago"
+        "Source: Rediff.com",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-152998715812367242",
+      "id": "art-gov-3512120544145607211",
       "category": "Governance & Schemes Desk",
-      "title": "Japan and UNESCO strengthen partnership to empower vulnerable youth",
+      "title": "CGSSB Sub Engineer Recruitment 2026: Apply Online Started For 215 Posts, Check Eligibility, Application Link & Last Date To Apply",
       "tag": "CONFIRMED",
-      "sources": "UNESCO",
-      "body": "Japan and UNESCO strengthen partnership to empower vulnerable youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CGSSB Sub Engineer Recruitment 2026: Apply Online Started For 215 Posts, Check Eligibility, Application Link & Last Date To Apply. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: UNESCO",
-        "Update: 1 hour ago"
+        "Source: Jagran Josh",
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-5532406835785633868",
+      "id": "art-gov-3112872582607887515",
       "category": "Governance & Schemes Desk",
-      "title": "Justice Sabyasachi Datta Purkayastha Expresses Concern Over Unemployment Among Tribal Youths, Highlights Tripura’s Untapped Entrepreneurial Potential",
+      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
       "tag": "CONFIRMED",
-      "sources": "TRIPURAINFO",
-      "body": "Justice Sabyasachi Datta Purkayastha Expresses Concern Over Unemployment Among Tribal Youths, Highlights Tripura’s Untapped Entrepreneurial Potential. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: TRIPURAINFO",
-        "Update: 2 hours ago"
+        "Source: AglaSem News",
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-1039290994245693499",
+      "id": "art-gov-3937906453124542449",
       "category": "Governance & Schemes Desk",
-      "title": "Royal Mail announces new youth employment drive",
+      "title": "RRB ALP Final Result 2026 Out, Download Zone-wise Merit List PDF",
       "tag": "CONFIRMED",
-      "sources": "Printweek",
-      "body": "Royal Mail announces new youth employment drive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "RRB ALP Final Result 2026 Out, Download Zone-wise Merit List PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Printweek",
+        "Source: Adda247",
         "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-9203638708878722981",
+      "id": "art-gov-7423342172865032171",
       "category": "Governance & Schemes Desk",
-      "title": "Madhya Pradesh Youth Year 2027: CM Mohan Yadav Announces 1 Lakh Government Jobs, Two MPPSC Exams",
+      "title": "Power board staff threaten stir over OPS",
       "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Madhya Pradesh Youth Year 2027: CM Mohan Yadav Announces 1 Lakh Government Jobs, Two MPPSC Exams. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Tribune",
+      "body": "Power board staff threaten stir over OPS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Indian Masterminds",
-        "Update: 21 hours ago"
+        "Source: The Tribune",
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-7285405682062957122",
+      "id": "art-gov-9123909630970904575",
       "category": "Governance & Schemes Desk",
-      "title": "Congress betrayed unemployed youth, failed to deliver jobs: BJP Telangana chief Ramchander Rao",
+      "title": "CM Yogi Confirms Offer Letters for 32000 Constables and 8000 Lekhpals After Home Guard Drive",
       "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "Congress betrayed unemployed youth, failed to deliver jobs: BJP Telangana chief Ramchander Rao. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CM Yogi Confirms Offer Letters for 32000 Constables and 8000 Lekhpals After Home Guard Drive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Hindu",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3281043838016223432",
-      "category": "Governance & Schemes Desk",
-      "title": "CS Reviews Entrepreneurship, Education and Developmental Infrastructure",
-      "tag": "CONFIRMED",
-      "sources": "Daily Excelsior",
-      "body": "CS Reviews Entrepreneurship, Education and Developmental Infrastructure. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Daily Excelsior",
-        "Update: 18 hours ago"
+        "Source: Jagran Josh",
+        "Update: 5 hours ago"
       ]
     }
   ]

@@ -91,8 +91,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Technical Assistant, Young Professional and More – 39 Posts",
         "qualification": "39 Posts",
         "last_date": "-",
-        "notification_url": "https://eaindustry.nic.in/recruitment/Short_Advertisement_2026.pdf",
-        "apply_url": "https://eaindustry.nic.in/recruitment",
+        "notification_url": "https://dsssb.delhi.gov.in",
+        "apply_url": "https://dsssb.delhi.gov.in",
         "status": "Application Open"
     },
     {
