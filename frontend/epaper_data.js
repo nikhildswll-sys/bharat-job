@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-819440545604544151",
+      "id": "art-top-4482257486913976420",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RGU Recruitment 2026: 13 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RGU Recruitment 2026: 13 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 40 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5551934176047200196",
       "category": "Jobs & Recruitment Desk",
       "title": "Sindhudurg District Mahsul Sevak (Kotwal) Recruitment 2026 – Apply Offline for 15 Posts",
       "tag": "CONFIRMED",
@@ -259,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2835153855712113891",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RGU Recruitment 2026: 13 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RGU Recruitment 2026: 13 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2064791043179053237",
+      "id": "art-top-4512711591882605064",
       "category": "Jobs & Recruitment Desk",
       "title": "MGU Co-Ordinator Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MGU Co-Ordinator Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8214324813668304394",
+      "id": "art-top-630324367109897979",
       "category": "Jobs & Recruitment Desk",
       "title": "Jalandhar District Court Lift Operator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6355384614003556613",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District Magistrate Office, Udham Singh Nagar eDistrict Manager Recruitment 2026: Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Magistrate Office, Udham Singh Nagar eDistrict Manager Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6084566045488287685",
+      "id": "art-top-7276612089375686928",
       "category": "Jobs & Recruitment Desk",
       "title": "GSSSB Technical Assistant (Class-3) Recruitment 2026: 25 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5646472869348651889",
+      "id": "art-top-390613349867590753",
       "category": "Jobs & Recruitment Desk",
-      "title": "Punjab & Sind Bank SO Recruitment 2026 Last Date Extended – Apply Online for 171 Manager, Senior Manager and More Posts",
+      "title": "District Magistrate Office, Udham Singh Nagar eDistrict Manager Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Punjab & Sind Bank SO Recruitment 2026 Last Date Extended – Apply Online for 171 Manager, Senior Manager and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "District Magistrate Office, Udham Singh Nagar eDistrict Manager Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6196584484484385342",
+      "id": "art-top-7452040497665349129",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Khammam District Recruitment 2026: 19 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Khammam District Recruitment 2026: 19 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 40 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4503599103028475431",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
       "tag": "REPORTED",
@@ -345,23 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 51 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3708535734338434708",
-      "category": "Admit Cards & Exam Desk",
-      "title": "When Will NTA Allot JEE Main 2027 Exam Date & Shift? Check City Slip & Admit Card Details",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "When Will NTA Allot JEE Main 2027 Exam Date & Shift? Check City Slip & Admit Card Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-310784289974165163",
+      "id": "art-edt-3958080728183158557",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets",
       "tag": "REPORTED",
@@ -373,19 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5000202137422990569",
+      "id": "art-edt-6579907151043552875",
       "category": "Admit Cards & Exam Desk",
-      "title": "RVUN LDC Admit Card 2026 Out at energy.rajasthan.gov.in: Download JA Hall Ticket Link Active Here",
+      "title": "When Will NTA Allot JEE Main 2027 Exam Date & Shift? Check City Slip & Admit Card Details",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RVUN LDC Admit Card 2026 Out at energy.rajasthan.gov.in: Download JA Hall Ticket Link Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Shiksha.com",
+      "body": "When Will NTA Allot JEE Main 2027 Exam Date & Shift? Check City Slip & Admit Card Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 4 hours ago"
+        "Source: Shiksha.com",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-7140329775152482967",
+      "id": "art-edt-7700054074016198779",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO Mains Admit Card 2026 Out | Jeevan Utsah News",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6925366716582302299",
+      "id": "art-edt-4905398172329295061",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RVUN LDC Admit Card 2026 Out at energy.rajasthan.gov.in: Download JA Hall Ticket Link Active Here",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "RVUN LDC Admit Card 2026 Out at energy.rajasthan.gov.in: Download JA Hall Ticket Link Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5032651151554185196",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7205530763265145987",
+      "id": "art-eco-1464420922477892903",
       "category": "Economy & Industry Hiring",
       "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8340555967764156036",
+      "id": "art-eco-1752921187239270039",
       "category": "Economy & Industry Hiring",
       "title": "India Unemployment Rate 2026: What The Latest Data Reveals",
       "tag": "REPORTED",
@@ -433,31 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1302326342587413922",
+      "id": "art-eco-2266002869365708057",
       "category": "Economy & Industry Hiring",
-      "title": "Bengaluru man puts headphones, furniture up for sale after losing his job",
+      "title": "Young India: Why Are More Youth Choosing Business Over Jobs?",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Bengaluru man puts headphones, furniture up for sale after losing his job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Hans India",
+      "body": "Young India: Why Are More Youth Choosing Business Over Jobs?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 7 hours ago"
+        "Source: The Hans India",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-4556538004125661062",
-      "category": "Economy & Industry Hiring",
-      "title": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt | India News",
-      "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Hindustan Times",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4642439428840727287",
+      "id": "art-eco-1790081230788748847",
       "category": "Economy & Industry Hiring",
       "title": "Datanomics: Job creation in India needs a broader non-farm base",
       "tag": "REPORTED",
@@ -469,87 +457,99 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6701357999129340159",
+      "id": "art-eco-8301770778512864408",
       "category": "Economy & Industry Hiring",
-      "title": "US-India trade pact could create more jobs for blue-collar workers",
+      "title": "Bengaluru man puts headphones, furniture up for sale after losing his job",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "US-India trade pact could create more jobs for blue-collar workers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Bengaluru man puts headphones, furniture up for sale after losing his job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 16 hours ago"
+        "Source: India Today",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-1336041322016997366",
-      "category": "Governance & Schemes Desk",
-      "title": "CS Reviews Entrepreneurship, Education and Developmental Infrastructure",
-      "tag": "CONFIRMED",
-      "sources": "Daily Excelsior",
-      "body": "CS Reviews Entrepreneurship, Education and Developmental Infrastructure. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-4697713166361272561",
+      "category": "Economy & Industry Hiring",
+      "title": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt | India News",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Daily Excelsior",
-        "Update: 14 hours ago"
+        "Source: Hindustan Times",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-3629425523641639169",
+      "id": "art-gov-1746233800150521388",
       "category": "Governance & Schemes Desk",
-      "title": "CM Lalduhoma urges Mizoram youth to focus on vocational skills, entrepreneurship",
+      "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
-      "sources": "ET Government",
-      "body": "CM Lalduhoma urges Mizoram youth to focus on vocational skills, entrepreneurship. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Rediff.com",
+      "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ET Government",
+        "Source: Rediff.com",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8227910379797041486",
+      "id": "art-gov-1584023772906764757",
       "category": "Governance & Schemes Desk",
-      "title": "Ramchander Rao Targets Congress Over Jobs",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
-      "sources": "INDToday",
-      "body": "Ramchander Rao Targets Congress Over Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: INDToday",
-        "Update: 22 hours ago"
+        "Source: Adda247",
+        "Update: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-2999582864895739817",
+      "id": "art-gov-3814519463270591013",
       "category": "Governance & Schemes Desk",
-      "title": "NEWS RECEIVED FROM PUNJAB STATE UNDER THE LEADERSHIP OF C.M.SH.BHAGWANT SINGH MANN AND OTHER NEWS",
+      "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
-      "sources": ":: India News Calling ::",
-      "body": "NEWS RECEIVED FROM PUNJAB STATE UNDER THE LEADERSHIP OF C.M.SH.BHAGWANT SINGH MANN AND OTHER NEWS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "5050 Markets",
+      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: :: India News Calling ::",
+        "Source: 5050 Markets",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8641233718270906171",
+      "id": "art-gov-5721337062928295739",
       "category": "Governance & Schemes Desk",
-      "title": "BJP Announces Continued Agitation Over Unemployment, Education Dues in Telangana",
+      "title": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec",
       "tag": "CONFIRMED",
-      "sources": "Hindusthan Samachar English",
-      "body": "BJP Announces Continued Agitation Over Unemployment, Education Dues in Telangana. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hindusthan Samachar English",
-        "Update: 22 hours ago"
+        "Source: Career Power",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-7466296704370775469",
+      "id": "art-gov-902879024358730105",
       "category": "Governance & Schemes Desk",
-      "title": "More classroom time for children to break cycle of youth crime",
+      "title": "HNBGU Student Intern Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "GOV.UK",
-      "body": "More classroom time for children to break cycle of youth crime. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "HNBGU Student Intern Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: GOV.UK",
-        "Update: 11 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-465805781351209149",
+      "category": "Governance & Schemes Desk",
+      "title": "THSTI Recruitment 2026 – Walkin for 2 Data Manager, Project Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "THSTI Recruitment 2026 – Walkin for 2 Data Manager, Project Assistant Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 21 hours ago"
       ]
     }
   ]
