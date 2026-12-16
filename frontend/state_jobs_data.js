@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 9
+        "count": 8
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -943,23 +943,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, Diploma, Graduate",
         "notification_url": "https://aft.gov.in/public/upload_document/1795670671.pdf",
         "apply_url": "https://aft.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-crsu-25-11-2625-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "25/11/2625/11/2026",
-        "title": "CRSU",
-        "post_name": "CRSU Vacancy 2026 - 68 Assistant Professor, Associate Professor and More PostsCRSU Vacancy 2026",
-        "vacancies": "Assistant Professor, Associate Professor and More – 68 Posts",
-        "qualification": "68 Posts",
-        "last_date": "M.Phil/Ph.D",
-        "notification_url": "https://crsu.ac.in/teaching-recruitment/",
-        "apply_url": "https://crsu.ac.in/",
         "status": "Application Open"
     },
     {
