@@ -28,6 +28,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-na-i-2027"
   ],
   "admit_cards": [
+    "upsssc-14-exam-2026",
+    "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "hssc-constable-01-2026",
     "upessc-up-tgt-07-2026",
     "rrb-ntpc-graduate-cen-06-2026",
@@ -45,8 +47,6 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-chsl-sep-2026",
     "upsc-epfo-apfc-august26",
     "nta-csir-ugc-net-dec2026",
-    "upsssc-14-exam-2026",
-    "upsssc-vidhan-09-exam-2026",
     "upsssc-veterinary-18-exam-2026",
     "upsssc-livestock-17-exam-2026",
     "upsssc-computer-operator-sept26",
