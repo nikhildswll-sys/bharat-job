@@ -28,12 +28,13 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-cds-i-2027"
   ],
   "admit_cards": [
-    "rrvunl-je-junior-assistant-2026",
     "upessc-up-tgt-07-2026",
-    "cisf-paramadical-june-2026",
-    "ibps-rrb-15th-2026",
-    "gate-2027",
     "rrb-ntpc-graduate-cen-06-2026",
+    "ibps-rrb-15th-2026",
+    "cisf-paramadical-june-2026",
+    "rrvunl-je-junior-assistant-2026",
+    "upcisb-cooperative-bank-2026",
+    "gate-2027",
     "nicl-ao-2026",
     "ctet-december-2024",
     "cwc-assistant-manager-junior-executive-2026",
@@ -51,10 +52,10 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-ldc-jr-asst-04-2026",
     "uppsc-direct-d6-dec2025",
     "nta-ugc-net-december2026",
-    "bihar-bssc-stenographer-recruitment-2025-chk",
-    "bihar-bssc-field-assistant-pre-result-2026"
+    "bihar-bssc-stenographer-recruitment-2025-chk"
   ],
   "results": [
+    "up-co-operative-bank-various-post-2026",
     "upsssc-pet-2026",
     "2026-ssc-cpo-si-sep26",
     "indian-coast-guard-ac-01-2027-batch-result-2025",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "nbems-various-post-2026",
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
-    "cisf-constable-fire-dv-pet-pst-exam-date",
-    "ibps-clerk-16th-2026"
+    "cisf-constable-fire-dv-pet-pst-exam-date"
   ],
   "answer_keys": [
     "upsssc-pet",
