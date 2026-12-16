@@ -266,23 +266,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-jssh-11-12-2611-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "11/12/2611/12/2026",
-        "title": "JSSH",
-        "post_name": "JSSH Vacancy 2026 - 70 Senior Resident PostsJSSH Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 70 Posts",
-        "qualification": "70 Posts",
-        "last_date": "Post Graduate, Diploma, DM, DNB, MBBS, MS/MD",
-        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
-        "apply_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-ihbas-11-12-2611-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, 12TH, MBA/PGDM",
         "notification_url": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
         "apply_url": "https://careerairforce.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-dpcc-10-12-2610-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "10/12/2610/12/2026",
+        "title": "DPCC",
+        "post_name": "DPCC Vacancy 2026 - 60 Legal Assistant, Scientific Assistant and More PostsDPCC Vacancy 2026",
+        "vacancies": "Legal Assistant, Scientific Assistant and More – 60 Posts",
+        "qualification": "60 Posts",
+        "last_date": "Graduate, Post Graduate, LLB, M.E/M.Tech",
+        "notification_url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/important-news/rolling%27_0001.pdf",
+        "apply_url": "http://dpcc.delhigovt.nic.in",
         "status": "Application Open"
     },
     {
