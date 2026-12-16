@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-mdl-16-12-2616-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "MDL",
+        "post_name": "MDL Vacancy 2026 - 200 Engineering Graduate Apprentice, Diploma Apprentice and More PostsMDL Vacancy 2026",
+        "vacancies": "Engineering Graduate Apprentice, Diploma Apprentice and More – 200 Posts",
+        "qualification": "200 Posts",
+        "last_date": "Diploma, B.Tech/B.E, B.Com, B.A, B.B.A",
+        "notification_url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
+        "apply_url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-revenue-department-16-12-2616-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1252,23 +1269,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-arde-09-12-2609-12-2026-2",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "09/12/2609/12/2026",
-        "title": "ARDE",
-        "post_name": "ARDE Vacancy 2026 - 38 Graduate Apprentice, Diploma Apprentice PostsARDE Vacancy 2026",
-        "vacancies": "Graduate Apprentice, Diploma Apprentice – 38 Posts",
-        "qualification": "38 Posts",
-        "last_date": "B.Tech/B.E, Diploma",
-        "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
-        "apply_url": "https://nats.education.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "punjab-esic-16-12-2616-12-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -1371,6 +1371,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "uttarakhand-uksssc-16-12-2616-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "UKSSSC",
+        "post_name": "UKSSSC Vacancy 2026 - 1684 Constable, Fireman and More PostsUKSSSC Vacancy 2026",
+        "vacancies": "Constable, Fireman and More – 1684 Posts",
+        "qualification": "1684 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
+        "apply_url": "https://sssc.uk.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "uttarakhand-uksssc-15-12-2615-12-2026",
         "state_id": "uttarakhand",
         "state_name": "Uttarakhand",
@@ -1419,23 +1436,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "8TH, Graduate, B.Sc, BDS, D.Pharm, Diploma, DMLT, DNB, GNM, MBBS, MS/MD",
         "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20joshimath.pdf",
         "apply_url": "https://www.echs.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-uksssc-14-12-2614-12-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "14/12/2614/12/2026",
-        "title": "UKSSSC",
-        "post_name": "UKSSSC Vacancy 2026 - 1694 Constable, Fireman and More PostsUKSSSC Vacancy 2026",
-        "vacancies": "Constable, Fireman and More – 1694 Posts",
-        "qualification": "1694 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
-        "apply_url": "https://sssc.uk.gov.in/",
         "status": "Application Open"
     },
     {
