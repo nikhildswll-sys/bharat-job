@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "17 Dec 2026 | 03:51 AM IST",
+    "timestamp": "17 Dec 2026 | 04:01 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -52,70 +52,70 @@ window.ROZGAR_MARKET = {
             "name": "US Dollar (USD)",
             "code": "USD",
             "symbol": "$",
-            "rate": 92.09,
-            "change": "+0.11",
-            "percent": "+0.12%",
+            "rate": 92.08,
+            "change": "+0.10",
+            "percent": "+0.11%",
             "is_up": true
         },
         {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 98.23,
-            "change": "-0.79",
-            "percent": "-0.80%",
+            "rate": 98.29,
+            "change": "-0.73",
+            "percent": "-0.73%",
             "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 117.38,
-            "change": "-0.75",
-            "percent": "-0.63%",
+            "rate": 117.46,
+            "change": "-0.67",
+            "percent": "-0.57%",
             "is_up": false
         },
         {
             "name": "UAE Dirham (AED)",
             "code": "AED",
             "symbol": "د.إ",
-            "rate": 25.02,
-            "change": "+0.03",
-            "percent": "+0.12%",
+            "rate": 25.03,
+            "change": "+0.04",
+            "percent": "+0.14%",
             "is_up": true
         },
         {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 63.59,
-            "change": "-0.16",
-            "percent": "-0.25%",
+            "rate": 63.58,
+            "change": "-0.17",
+            "percent": "-0.26%",
             "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 58.83,
-            "change": "-0.37",
-            "percent": "-0.63%",
+            "rate": 58.85,
+            "change": "-0.35",
+            "percent": "-0.59%",
             "is_up": false
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 70.59,
-            "change": "-0.21",
-            "percent": "-0.30%",
+            "rate": 70.65,
+            "change": "-0.15",
+            "percent": "-0.22%",
             "is_up": false
         },
         {
             "name": "Saudi Riyal (SAR)",
             "code": "SAR",
             "symbol": "﷼",
-            "rate": 24.56,
+            "rate": 24.55,
             "change": "-0.08",
             "percent": "-0.32%",
             "is_up": false
@@ -124,7 +124,7 @@ window.ROZGAR_MARKET = {
             "name": "Kuwaiti Dinar (KWD)",
             "code": "KWD",
             "symbol": "KD",
-            "rate": 299.29,
+            "rate": 299.26,
             "change": "-1.05",
             "percent": "-0.34%",
             "is_up": false
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹124,560",
-            "raw_price": 124560.0,
+            "price": "₹124,550",
+            "raw_price": 124550.0,
             "percent": "-1.65%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹114,100",
-            "raw_price": 114100.0,
+            "price": "₹114,090",
+            "raw_price": 114090.0,
             "percent": "-1.65%",
             "is_up": false
         },
@@ -158,7 +158,7 @@ window.ROZGAR_MARKET = {
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$84.89 (₹7,818)",
+            "price": "$84.89 (₹7,817)",
             "raw_price": 84.89,
             "percent": "+3.80%",
             "is_up": true
