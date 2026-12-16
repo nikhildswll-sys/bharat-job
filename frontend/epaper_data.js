@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "IIT Kharagpur Recruitment 2026 – Apply Online for 13 Assistant Registrar, Counsellor and More Posts",
+    "title": "NIT Rourkela Recruitment 2026: Walk-in for 2 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 17 December 2026",
-    "content": "IIT Kharagpur Recruitment 2026 – Apply Online for 13 Assistant Registrar, Counsellor and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "NIT Rourkela Recruitment 2026: Walk-in for 2 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7850422966175754235",
+      "id": "art-top-8146099252930423256",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIT Rourkela Recruitment 2026: Walk-in for 2 Vacancies",
+      "title": "IIT Kharagpur Recruitment 2026 – Apply Online for 13 Assistant Registrar, Counsellor and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NIT Rourkela Recruitment 2026: Walk-in for 2 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Kharagpur Recruitment 2026 – Apply Online for 13 Assistant Registrar, Counsellor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6085962747561056468",
+      "id": "art-top-2551157356800224452",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-518519750885953283",
+      "id": "art-top-2580364307963533183",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Tirupati Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7284410120030562547",
+      "id": "art-top-6323579866471638127",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1271287874907293482",
+      "id": "art-top-8615687217719235794",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026 – Apply Online for 2 Research Manager, Senior Project Scientist Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3398112169608344928",
+      "id": "art-top-5724148965232558256",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-960111688133811703",
+      "id": "art-top-748479529752779301",
       "category": "Jobs & Recruitment Desk",
       "title": "Uttarakhand Lokayukta Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,79 +337,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6861996748041186206",
+      "id": "art-edt-3284924033402404165",
       "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
+      "title": "UPSC ESE Cutoff 2026: Check Course-Wise Expected Qualifying Score Analysis",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "UPSC ESE Cutoff 2026: Check Course-Wise Expected Qualifying Score Analysis. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 2 hours ago"
+        "Source: Jagran Josh",
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-3415195287360539432",
+      "id": "art-edt-3753393043008569871",
       "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates",
+      "title": "AMCA Fighter Jet 2026: India’s 5th Generation Stealth Aircraft | UPSC Current Affairs",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "AMCA Fighter Jet 2026: India’s 5th Generation Stealth Aircraft | UPSC Current Affairs. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 8 hours ago"
+        "Source: StudyIQ",
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-8067577989809747578",
+      "id": "art-edt-4928135803521446288",
       "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
+      "title": "UPSC Recruitment 2026, Apply for 8 Posts Online",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC Recruitment 2026, Apply for 8 Posts Online. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6422908770799942394",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP TET Admit Card 2026 Out, Download Here",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "MP TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4808779246054784236",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8217867298977694385",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
+        "Source: PW",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-5095894937668780040",
+      "id": "art-edt-1868201116339658764",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC vs State Police Service: Know How IPS Aarti Singh and Chiranjeev Nath Sinha Reached Same Rank Through Different Routes",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "UPSC vs State Police Service: Know How IPS Aarti Singh and Chiranjeev Nath Sinha Reached Same Rank Through Different Routes. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-3816461813257259749",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CJI Surya Kant on All India Judicial Service: One Exam to Become a Judge",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "CJI Surya Kant on All India Judicial Service: One Exam to Become a Judge. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-7369918647787912780",
       "category": "Economy & Industry Hiring",
       "title": "India's Employment Rate Hits 12-Month High In November",
       "tag": "REPORTED",
@@ -421,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2838315081528847851",
+      "id": "art-eco-3565096137983084484",
       "category": "Economy & Industry Hiring",
       "title": "Over 47,000 freshers enter formal workforce as tier-2 and tier-3 hiring surges 21%: ISF report",
       "tag": "REPORTED",
@@ -433,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-398912919822834519",
+      "id": "art-eco-2025388849772568884",
       "category": "Economy & Industry Hiring",
       "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
       "tag": "REPORTED",
@@ -441,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ANI News",
-        "Timeline: 12 hours ago"
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-2256730473351255038",
+      "id": "art-eco-5565385228579074346",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
       "tag": "REPORTED",
@@ -453,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-3873692277912142137",
+      "id": "art-eco-6652271283472658629",
       "category": "Economy & Industry Hiring",
       "title": "India Unemployment Rate 2026: What The Latest Data Reveals",
       "tag": "REPORTED",
@@ -465,91 +453,91 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India Unemployment Rate 2026: What The Latest Data Reveals. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Brut",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-877456061361438038",
+      "id": "art-eco-4291068502653318610",
       "category": "Economy & Industry Hiring",
-      "title": "India's employment rate rises to 12-month high in November",
+      "title": "India-EU FTA Decoded: Duty-Free Exports, Jobs In Europe, And A 22-Year Safety Net. What’s In The Deal",
       "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "India's employment rate rises to 12-month high in November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV Profit",
+      "body": "India-EU FTA Decoded: Duty-Free Exports, Jobs In Europe, And A 22-Year Safety Net. What’s In The Deal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 16 hours ago"
+        "Source: NDTV Profit",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-7998686039129087147",
+      "id": "art-gov-2574548883754375007",
       "category": "Governance & Schemes Desk",
-      "title": "Top 8 Government Exams After Class 10",
+      "title": "NextGen: Morocco youth unemployment at 30.5% tests first-job plan",
       "tag": "CONFIRMED",
-      "sources": "Rediff.com",
-      "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DNE Africa",
+      "body": "NextGen: Morocco youth unemployment at 30.5% tests first-job plan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Rediff.com",
-        "Update: Yesterday"
+        "Source: DNE Africa",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-4377229970209195159",
+      "id": "art-gov-7072101928069713958",
       "category": "Governance & Schemes Desk",
-      "title": "Court halts Nairobi revenue job interviews over board challenge",
+      "title": "Japan and UNESCO strengthen partnership to empower vulnerable youth",
       "tag": "CONFIRMED",
-      "sources": "5050 Markets",
-      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "UNESCO",
+      "body": "Japan and UNESCO strengthen partnership to empower vulnerable youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: 5050 Markets",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3221974549371123456",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: UNESCO",
         "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-6226906369342543274",
+      "id": "art-gov-3767158490323314056",
       "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
+      "title": "Royal Mail announces new youth employment drive",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Printweek",
+      "body": "Royal Mail announces new youth employment drive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 4 hours ago"
+        "Source: Printweek",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-8380129025235513238",
+      "id": "art-gov-7672472532028197782",
       "category": "Governance & Schemes Desk",
-      "title": "BPRD Recruitment 2026: Applications Open for 98 Positions Including Superintendent of Police",
+      "title": "Congress betrayed unemployed youth, failed to deliver jobs: BJP Telangana chief Ramchander Rao",
       "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "BPRD Recruitment 2026: Applications Open for 98 Positions Including Superintendent of Police. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Hindu",
+      "body": "Congress betrayed unemployed youth, failed to deliver jobs: BJP Telangana chief Ramchander Rao. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Udaipur Kiran",
-        "Update: 5 hours ago"
+        "Source: The Hindu",
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-5289682252165672174",
+      "id": "art-gov-3064918639018545464",
       "category": "Governance & Schemes Desk",
-      "title": "IIT Gandhinagar Project Associate-II Recruitment 2026: Apply Online",
+      "title": "CM: Transform Agriculture into Tech-Driven Career for Youth",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Gandhinagar Project Associate-II Recruitment 2026: Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Rediff MoneyWiz",
+      "body": "CM: Transform Agriculture into Tech-Driven Career for Youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 9 hours ago"
+        "Source: Rediff MoneyWiz",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5695431115882346510",
+      "category": "Governance & Schemes Desk",
+      "title": "Empowering Youth, Transforming India",
+      "tag": "CONFIRMED",
+      "sources": "Press Information Bureau",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Press Information Bureau",
+        "Update: 21 hours ago"
       ]
     }
   ]
