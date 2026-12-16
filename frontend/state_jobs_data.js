@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-gsvm-medical-college-16-12-2616-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "GSVM Medical College",
+        "post_name": "GSVM Medical College Vacancy 2026 - 132 Professor, Associate Professor and More PostsGSVM Medical College Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 132 Posts",
+        "qualification": "132 Posts",
+        "last_date": "MBBS, M.Phil/Ph.D",
+        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/Notice-no-303.pdf",
+        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/Notice-no-303.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-tmc-15-12-2615-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "8TH, B.A, B.Ed, B.Sc, BCA, BPEd, D.P.Ed, Diploma",
         "notification_url": "https://cdn.s3waas.gov.in/s349182f81e6a13cf5eaa496d51fea6406/uploads/2026/12/17966416284278.pdf",
         "apply_url": "https://amroha.nic.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-programme-officer-mahoba-06-12-2606-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "06/12/2606/12/2026",
-        "title": "District Programme Officer, Mahoba",
-        "post_name": "District Programme Officer, Mahoba Vacancy 2026 - 150 Anganwadi Worker PostsDistrict Programme Officer, Mahoba Anganwadi Worker Vacancy 2026",
-        "vacancies": "Anganwadi Worker – 150 Posts",
-        "qualification": "150 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
-        "apply_url": "https://upanganwadibharti.in/worker-v4/uploadOrder/ordercopy_1796450441_5dd21891.pdf",
         "status": "Application Open"
     },
     {
@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-maha-metro-16-12-2616-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "MAHA-Metro",
+        "post_name": "MAHA-Metro Vacancy 2026 - 41 Section Engineer, Assistant Manager and More PostsMAHA-Metro Vacancy 2026",
+        "vacancies": "Section Engineer, Assistant Manager and More – 41 Posts",
+        "qualification": "41 Posts",
+        "last_date": "B.Tech/B.E",
+        "notification_url": "https://www.mahametro.org/pdf/Advt%2009_2026_OnM%20Proj.pdf",
+        "apply_url": "https://www.mahametro.org/pdf/Advt%2009_2026_OnM%20Proj.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-akola-district-administration-16-12-2616-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, Diploma, ITI, 12TH, 10TH",
         "notification_url": "https://www.rcfltd.com/files/Corrigendum%20-%20Advt%20No_%2015072026(1).pdf",
         "apply_url": "https://www.rcfltd.com/files/Corrigendum%20-%20Advt%20No_%2015072026(1).pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-rbi-04-12-2604-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "04/12/2604/12/2026",
-        "title": "RBI",
-        "post_name": "RBI Vacancy 2026 - 40 Grade A Officer PostsRBI Grade A Officer Vacancy 2026",
-        "vacancies": "Grade A Officer – 40 Posts",
-        "qualification": "40 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
-        "apply_url": "https://www.rbi.org.in/",
         "status": "Application Open"
     },
     {
