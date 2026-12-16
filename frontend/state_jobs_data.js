@@ -601,8 +601,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Draftsman, Manager and More – 92 Posts",
         "qualification": "92 Posts",
         "last_date": "B.B.A, B.Tech/B.E, BCA, CA, Diploma, LLB, M.Plan, MBA/PGDM, MCA, PGDM",
-        "notification_url": "https://biada1.bihar.gov.in/UploadFile/LatestNews/2026/Dec/09-Dec-2026/IMG_c740dc4e-4cf1-4d54-831e-3c78c0174d4e.pdf",
-        "apply_url": "https://biada1.bihar.gov.in/Recruitment.aspx",
+        "notification_url": "https://bpsc.bih.nic.in",
+        "apply_url": "https://bpsc.bih.nic.in",
         "status": "Application Open"
     },
     {
@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-mazagon-dock-16-12-2616-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "Mazagon Dock",
+        "post_name": "Mazagon Dock Vacancy 2026 - 200 Apprentice Trainee PostsMazagon Dock Apprentice Trainee Vacancy 2026",
+        "vacancies": "Apprentice Trainee – 200 Posts",
+        "qualification": "200 Posts",
+        "last_date": "B.Tech/B.E, Diploma",
+        "notification_url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
+        "apply_url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mdl-16-12-2616-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1045,23 +1062,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "4th",
         "notification_url": "https://cdn.s3waas.gov.in/s345fbc6d3e05ebd93369ce542e8f2322d/uploads/2026/12/17974174114207.pdf",
         "apply_url": "https://ahilyanagar.maharashtra.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mazagon-dock-16-12-2616-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "16/12/2616/12/2026",
-        "title": "Mazagon Dock",
-        "post_name": "Mazagon Dock Vacancy 2026 - 200 Apprentice Trainee PostsMazagon Dock Apprentice Trainee Vacancy 2026",
-        "vacancies": "Apprentice Trainee – 200 Posts",
-        "qualification": "200 Posts",
-        "last_date": "B.Tech/B.E, Diploma",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
         "status": "Application Open"
     },
     {
