@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-mazagon-dock-16-12-2616-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "Mazagon Dock",
+        "post_name": "Mazagon Dock Vacancy 2026 - 200 Apprentice Trainee PostsMazagon Dock Apprentice Trainee Vacancy 2026",
+        "vacancies": "Apprentice Trainee – 200 Posts",
+        "qualification": "200 Posts",
+        "last_date": "B.Tech/B.E, Diploma",
+        "notification_url": "https://mpsc.gov.in",
+        "apply_url": "https://mpsc.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-collector-office-nashik-16-12-2616-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, M.Com, M.Sc, M.E/M.Tech, MCA, PGDCA",
         "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
         "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bob-08-12-2608-12-2026-2",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "BOB",
-        "post_name": "BOB Vacancy 2026 - 105 Manager AI Engineer, Company Secretariat Officer PostsBOB Vacancy 2026",
-        "vacancies": "Manager AI Engineer, Company Secretariat Officer – 105 Posts",
-        "qualification": "105 Posts",
-        "last_date": "B.Tech/B.E, CS, Diploma, ICSI, ICWA, LLB, MCA, M.E/M.Tech, PG Diploma",
-        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
-        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
         "status": "Application Open"
     },
     {
