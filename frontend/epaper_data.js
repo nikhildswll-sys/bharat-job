@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "ISI Project Linked Person Recruitment 2026: Walk-in",
+    "title": "CERC Recruitment 2026: 3 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 16 December 2026",
-    "content": "ISI Project Linked Person Recruitment 2026: Walk-in. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "CERC Recruitment 2026: 3 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4584984003157717494",
+      "id": "art-top-1475416879985174412",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ORGI Recruitment 2026: 26 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ORGI Recruitment 2026: 26 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-525475011240460700",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ISI Project Linked Person Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ISI Project Linked Person Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4420420694124105554",
       "category": "Jobs & Recruitment Desk",
       "title": "NISE Deputy Director General Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -254,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NISE Deputy Director General Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 29 minutes ago",
+        "Reported: 39 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-513515939975189259",
+      "id": "art-top-5372556622952322654",
       "category": "Jobs & Recruitment Desk",
       "title": "PU Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1092521797820874162",
+      "id": "art-top-8002255775282735005",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-NEIST Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2394221191640852785",
+      "id": "art-top-822363441114747089",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2026: Walk-in for 8 Vacancies",
       "tag": "CONFIRMED",
@@ -293,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JIPMER Recruitment 2026: Walk-in for 8 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5688934223406827705",
+      "id": "art-top-4696032555770596459",
       "category": "Jobs & Recruitment Desk",
       "title": "RGU Recruitment 2026: 13 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5846729185500298477",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPSC Recruitment 2026: 57 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPSC Recruitment 2026: 57 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6871863061806655450",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIIT Surat Assistant Professor Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIIT Surat Assistant Professor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-4978418587809555028",
+      "id": "art-edt-3837903743355243457",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-594360014130819657",
+      "id": "art-edt-4748062429004551967",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-897081763054625090",
+      "id": "art-edt-5731430236600947570",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026: Exam date 2026 revised, TGT, PGT and Principal CBT starts December 21, hall tickets soon",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1686086791586951173",
+      "id": "art-edt-1230910862905004817",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2387848438493237643",
+      "id": "art-edt-2243668265150861529",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2147602027512749147",
+      "id": "art-edt-8337515717779311554",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha releases admit cards 2027; internal assessments begin December 22",
       "tag": "REPORTED",
@@ -409,7 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3251758978965432564",
+      "id": "art-eco-8316016953653299599",
+      "category": "Economy & Industry Hiring",
+      "title": "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1262072036641703241",
       "category": "Economy & Industry Hiring",
       "title": "India's Employment Rate Hits 12-Month High In November",
       "tag": "REPORTED",
@@ -421,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6336567740392338882",
+      "id": "art-eco-1116132975245446558",
+      "category": "Economy & Industry Hiring",
+      "title": "India's employment rate rises to 12-month high in November",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld",
+      "body": "India's employment rate rises to 12-month high in November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8263010088064410691",
       "category": "Economy & Industry Hiring",
       "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
       "tag": "REPORTED",
@@ -433,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4865697072317468940",
+      "id": "art-eco-5066575434916375584",
       "category": "Economy & Industry Hiring",
       "title": "India Unemployment Rate 2026: What The Latest Data Reveals",
       "tag": "REPORTED",
@@ -445,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1331395490927347079",
-      "category": "Economy & Industry Hiring",
-      "title": "Young India: Why Are More Youth Choosing Business Over Jobs?",
-      "tag": "REPORTED",
-      "sources": "The Hans India",
-      "body": "Young India: Why Are More Youth Choosing Business Over Jobs?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Hans India",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2576237021046313313",
+      "id": "art-eco-1793856063127799368",
       "category": "Economy & Industry Hiring",
       "title": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt | India News",
       "tag": "REPORTED",
@@ -465,23 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Hindustan Times",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-8577807768401659185",
-      "category": "Economy & Industry Hiring",
-      "title": "Datanomics: Job creation in India needs a broader non-farm base",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Datanomics: Job creation in India needs a broader non-farm base. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6126310287721381871",
+      "id": "art-gov-6110265871948596147",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -493,19 +493,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-782630170172379824",
+      "id": "art-gov-8698109201168927566",
       "category": "Governance & Schemes Desk",
-      "title": "Court halts Nairobi revenue job interviews over board challenge",
+      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
       "tag": "CONFIRMED",
-      "sources": "5050 Markets",
-      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: 5050 Markets",
+        "Source: AglaSem News",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2690483893434135222",
+      "category": "Governance & Schemes Desk",
+      "title": "KVS NVS TGT PGT Result 2026 Out at kvs.gov.in: Download Trained Graduate Teacher PDF Link Active Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "KVS NVS TGT PGT Result 2026 Out at kvs.gov.in: Download Trained Graduate Teacher PDF Link Active Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3086670816529556166",
+      "id": "art-gov-50565375654763809",
+      "category": "Governance & Schemes Desk",
+      "title": "UPSSSC PET Answer Key 2026: Revised Keys Out for All Six Shifts After Objections; Download by December 21",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "UPSSSC PET Answer Key 2026: Revised Keys Out for All Six Shifts After Objections; Download by December 21. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2611526694394350472",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -517,39 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8658909833121108048",
+      "id": "art-gov-192383584550772247",
       "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
+      "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "5050 Markets",
+      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-5160710744513052695",
-      "category": "Governance & Schemes Desk",
-      "title": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7136213859512001717",
-      "category": "Governance & Schemes Desk",
-      "title": "MDL Recruitment 2026: 200 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MDL Recruitment 2026: 200 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 1 hour ago"
+        "Source: 5050 Markets",
+        "Update: Yesterday"
       ]
     }
   ]
