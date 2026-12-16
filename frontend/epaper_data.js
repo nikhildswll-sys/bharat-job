@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1386921062777067665",
+      "id": "art-top-8588486656196435817",
       "category": "Jobs & Recruitment Desk",
       "title": "INST Project Technical Support-III Recruitment 2026: Walk-in for 2 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4911536236929169998",
+      "id": "art-top-4525359903510193242",
       "category": "Jobs & Recruitment Desk",
       "title": "PPV&FRA Chairperson Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PPV&FRA Chairperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6639394661140092189",
+      "id": "art-top-7436280306271120450",
       "category": "Jobs & Recruitment Desk",
       "title": "CUP Field Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CUP Field Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4744400880528381203",
+      "id": "art-top-120234642179975957",
       "category": "Jobs & Recruitment Desk",
       "title": "CMD Accounts Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CMD Accounts Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6561656238158199240",
+      "id": "art-top-4473332137740508022",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA Assistant Public Prosecutor cum Assistant Government Pleader Recruitment 2026 – Apply Online for 52 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7659059681118573209",
+      "id": "art-top-3567643419173636869",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health Society, Tiruchirappalli Recruitment 2026: 10 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "District Health Society, Tiruchirappalli Recruitment 2026: 10 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4472399573738645706",
+      "id": "art-top-8681924726713077485",
       "category": "Jobs & Recruitment Desk",
       "title": "Kudumbashree Office Secretarial Staff Recruitment 2026 – Apply Offline for 40 Posts",
       "tag": "CONFIRMED",
@@ -332,24 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kudumbashree Office Secretarial Staff Recruitment 2026 – Apply Offline for 40 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8762269932680643566",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP PGT Admit Card 2026 Out, Download Hall Ticket PDF",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP PGT Admit Card 2026 Out, Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-3138381768283646322",
+      "id": "art-edt-4888628683222958297",
       "category": "Admit Cards & Exam Desk",
       "title": "JK Police Constable admit card 2026: Hall ticket to be released on December 17 at jkssb.nic.in, written e",
       "tag": "REPORTED",
@@ -361,31 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7981538702898529309",
+      "id": "art-edt-1518991583739758235",
       "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket Download 2026 Link Out, SA, SGT, TGT, PGT and Principal Admit Card",
+      "title": "UP PGT Admit Card 2026 Out, Download Hall Ticket PDF",
       "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "AP DSC Hall Ticket Download 2026 Link Out, SA, SGT, TGT, PGT and Principal Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "UP PGT Admit Card 2026 Out, Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Career Power",
-        "Published: 3 hours ago"
+        "Source: Adda247",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3056463027808955376",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2375471339051196880",
+      "id": "art-edt-4133010626736832756",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO Mains Admit Card 2026 Out | Jeevan Utsah News",
       "tag": "REPORTED",
@@ -397,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4988361882023872894",
+      "id": "art-edt-8891670586876386932",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
       "tag": "REPORTED",
@@ -409,7 +385,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8776948878133424095",
+      "id": "art-edt-8646991334905885969",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6298773099868902703",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICAI CA Intermediate Admit Card 2027 released for January session at SSP portal; Check download link here",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "ICAI CA Intermediate Admit Card 2027 released for January session at SSP portal; Check download link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7317794029102019230",
       "category": "Economy & Industry Hiring",
       "title": "Datanomics: Job creation in India needs a broader non-farm base",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9006981187891199837",
+      "id": "art-eco-8634515751099239549",
       "category": "Economy & Industry Hiring",
       "title": "India's Highest-Paying Jobs Of 2026: Rs 13 Lakh For Freshers To Rs 8 Crore For Top Executives",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4246659991351013981",
-      "category": "Economy & Industry Hiring",
-      "title": "India's aviation jobs market changes as 11 airlines exit and big carriers expand",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "India's aviation jobs market changes as 11 airlines exit and big carriers expand. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8919943363546679402",
+      "id": "art-eco-3273010751212245181",
       "category": "Economy & Industry Hiring",
       "title": "J&K Woman Called For 'Job Interview' At 5-Star Delhi Hotel, Then Raped",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8220469344128965080",
+      "id": "art-eco-2403290751142845109",
+      "category": "Economy & Industry Hiring",
+      "title": "India's aviation jobs market changes as 11 airlines exit and big carriers expand",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld",
+      "body": "India's aviation jobs market changes as 11 airlines exit and big carriers expand. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4785889313764129427",
       "category": "Economy & Industry Hiring",
       "title": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9142911217348184172",
+      "id": "art-eco-3301981924789200500",
       "category": "Economy & Industry Hiring",
-      "title": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement",
+      "title": "Gadkari rules out driverless cars in India, cites threat to jobs",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "Gadkari rules out driverless cars in India, cites threat to jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 18 hours ago"
+        "Source: Livemint",
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-8247444843351522591",
+      "id": "art-gov-2586120974576236437",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -493,31 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2206491788515621908",
-      "category": "Governance & Schemes Desk",
-      "title": "CGSSB Sub Engineer Recruitment 2026: Apply Online Started For 215 Posts, Check Eligibility, Application Link & Last Date To Apply",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CGSSB Sub Engineer Recruitment 2026: Apply Online Started For 215 Posts, Check Eligibility, Application Link & Last Date To Apply. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 32 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-9093003192251920498",
-      "category": "Governance & Schemes Desk",
-      "title": "CRPF Draft Rules: Direct Entry for AC, SI Cut to 25%",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CRPF Draft Rules: Direct Entry for AC, SI Cut to 25%. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-912181104394142834",
+      "id": "art-gov-8731298407368873694",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -529,26 +505,50 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6227453557548782057",
+      "id": "art-gov-6721266264677633418",
       "category": "Governance & Schemes Desk",
-      "title": "Power board staff threaten stir over OPS",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
-      "sources": "The Tribune",
-      "body": "Power board staff threaten stir over OPS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Tribune",
-        "Update: 12 hours ago"
+        "Source: Adda247",
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-1250562833856917865",
+      "id": "art-gov-6661789898096325611",
       "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here",
+      "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Gujarat Police Recruitment 2026: Apply Online Closing Soon for 13152 Lokrakshak Vacancies, Check Details & Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "5050 Markets Kenya",
+      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: 5050 Markets Kenya",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1884649507243376237",
+      "category": "Governance & Schemes Desk",
+      "title": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-5407288390982748730",
+      "category": "Governance & Schemes Desk",
+      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
         "Update: Yesterday"
       ]
     }
