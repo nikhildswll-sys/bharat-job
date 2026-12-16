@@ -90,13 +90,6 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
-      "recruitment": "Bank of Maharashtra Generalist Officer Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "UP CM Kamal Yojana Online Form 2026",
       "posts": "Check Notice",
       "key_date": "Result Declared",
@@ -104,16 +97,23 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Bihar BSEB DElEd Admission Form 2027",
+      "recruitment": "UP Police Constable Final Result 2020",
+      "posts": "Check Notice",
+      "key_date": "Application Closed",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "Bank of Maharashtra Generalist Officer Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UP Police Constable Final Result 2020",
+      "recruitment": "Bihar BSEB DElEd Admission Form 2027",
       "posts": "Check Notice",
-      "key_date": "Application Closed",
+      "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7941665747458541801",
+      "id": "art-top-5578590969043190897",
       "category": "Jobs & Recruitment Desk",
       "title": "KPTCL Recruitment 2027 - Apply Online for 1375 Junior Station Attendant and Junior Powerman Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2527335580163849929",
+      "id": "art-top-2694264653244705025",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Kancheepuram Rural Development Recruitment 2026",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Kancheepuram Rural Development Recruitment 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 40 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3567935139950996346",
       "category": "Jobs & Recruitment Desk",
       "title": "INST Project Technical Support-III Recruitment 2026: Walk-in for 2 Posts",
       "tag": "CONFIRMED",
@@ -272,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6788177295652865609",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Kancheepuram Rural Development Recruitment 2026",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Kancheepuram Rural Development Recruitment 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3538126335223303035",
+      "id": "art-top-5015676903382647363",
       "category": "Jobs & Recruitment Desk",
       "title": "GBPNIHE Recruitment 2026: 2 Research Officer & Other Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GBPNIHE Recruitment 2026: 2 Research Officer & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5308434227761544249",
+      "id": "art-top-3026007409852541022",
       "category": "Jobs & Recruitment Desk",
       "title": "PPV&FRA Chairperson Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -306,12 +306,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PPV&FRA Chairperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6683796029140811385",
+      "id": "art-top-2805437481400694837",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Malkangiri Municipality Recruitment 2026 – Apply Offline for 11 Swachhasathi, Plant Manager Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Malkangiri Municipality Recruitment 2026 – Apply Offline for 11 Swachhasathi, Plant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5805510347851615334",
       "category": "Jobs & Recruitment Desk",
       "title": "CUP Field Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8246129052569746176",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CMD Accounts Assistant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CMD Accounts Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2657191967295085236",
+      "id": "art-edt-5457153427346880027",
       "category": "Admit Cards & Exam Desk",
       "title": "JK Police Constable admit card 2026: Hall ticket to be released on December 17 at jkssb.nic.in, written e",
       "tag": "REPORTED",
@@ -349,19 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4541282206043562304",
+      "id": "art-edt-3246513529932991812",
       "category": "Admit Cards & Exam Desk",
-      "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
+      "title": "UP PGT Admit Card 2026 Out, Download Hall Ticket PDF",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "UP PGT Admit Card 2026 Out, Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 21 hours ago"
+        "Source: Adda247",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-2001289746246779601",
+      "id": "art-edt-8857094201901772570",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO Mains Admit Card 2026 Out | Jeevan Utsah News",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1025168520067175352",
+      "id": "art-edt-1669665549615699610",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
       "tag": "REPORTED",
@@ -381,23 +381,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-3176429626540463643",
+      "id": "art-edt-2394031886491293378",
       "category": "Admit Cards & Exam Desk",
-      "title": "RVUN LDC Admit Card 2026 Out at energy.rajasthan.gov.in: Download JA Hall Ticket Link Active Here",
+      "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RVUN LDC Admit Card 2026 Out at energy.rajasthan.gov.in: Download JA Hall Ticket Link Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
+        "Source: NDTV",
+        "Published: 22 hours ago"
       ]
     },
     {
-      "id": "art-edt-7308260257741898140",
+      "id": "art-edt-8164748066291739386",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here",
       "tag": "REPORTED",
@@ -409,7 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4661037183086483344",
+      "id": "art-eco-6363377066347856012",
+      "category": "Economy & Industry Hiring",
+      "title": "Bengaluru man puts headphones, furniture up for sale after losing his job",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Bengaluru man puts headphones, furniture up for sale after losing his job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8692766115420033443",
       "category": "Economy & Industry Hiring",
       "title": "Datanomics: Job creation in India needs a broader non-farm base",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8560855818851852526",
+      "id": "art-eco-4350154263908916330",
       "category": "Economy & Industry Hiring",
       "title": "J&K Woman Called For 'Job Interview' At 5-Star Delhi Hotel, Then Raped",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4792722987215690720",
+      "id": "art-eco-8459991394653156564",
       "category": "Economy & Industry Hiring",
       "title": "India's Highest-Paying Jobs Of 2026: Rs 13 Lakh For Freshers To Rs 8 Crore For Top Executives",
       "tag": "REPORTED",
@@ -441,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's Highest-Paying Jobs Of 2026: Rs 13 Lakh For Freshers To Rs 8 Crore For Top Executives. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV Profit",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-694579409146748395",
+      "id": "art-eco-5316063504224984610",
       "category": "Economy & Industry Hiring",
       "title": "India's aviation jobs market changes as 11 airlines exit and big carriers expand",
       "tag": "REPORTED",
@@ -453,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's aviation jobs market changes as 11 airlines exit and big carriers expand. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ETHRWorld",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-2391193553539773347",
+      "id": "art-eco-8597894462442781137",
       "category": "Economy & Industry Hiring",
       "title": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8702742238379950520",
-      "category": "Economy & Industry Hiring",
-      "title": "India-US trade deal to boost exports, jobs: CTI thanks PM Modi",
-      "tag": "REPORTED",
-      "sources": "The News Mill",
-      "body": "India-US trade deal to boost exports, jobs: CTI thanks PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The News Mill",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4498141165639256731",
+      "id": "art-gov-7954531945732563145",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Rediff.com",
-        "Update: 22 hours ago"
+        "Update: 23 hours ago"
       ]
     },
     {
-      "id": "art-gov-3368631827706048942",
+      "id": "art-gov-5826285057483026755",
       "category": "Governance & Schemes Desk",
       "title": "Court halts Nairobi revenue job interviews over board challenge",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5591031827494662023",
+      "id": "art-gov-7939474375237452377",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2175662693519847648",
+      "id": "art-gov-4648750909857825109",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Draft Rules: Direct Entry for AC, SI Cut to 25%",
       "tag": "CONFIRMED",
@@ -529,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6517416292564156727",
-      "category": "Governance & Schemes Desk",
-      "title": "PGIMER Recruitment 2026: 47 Group B & C Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "PGIMER Recruitment 2026: 47 Group B & C Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7515286560140697832",
+      "id": "art-gov-647210088050347280",
       "category": "Governance & Schemes Desk",
       "title": "West Bengal Government ASHA Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-519414509849719017",
+      "category": "Governance & Schemes Desk",
+      "title": "PGIMER Recruitment 2026: 47 Group B & C Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "PGIMER Recruitment 2026: 47 Group B & C Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 20 hours ago"
       ]
     }
   ]

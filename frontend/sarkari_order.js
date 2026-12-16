@@ -1,10 +1,10 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "bank-of-maharashtra-generalist-officer-2026",
     "up-cm-kamal-yojana",
-    "bseb-deled-2027",
     "up-police-constable",
+    "bank-of-maharashtra-generalist-officer-2026",
+    "bseb-deled-2027",
     "uptet-2027-feb-exam",
     "up-police-sub-inspector-dec26",
     "indian-navy-102-b-tech-july-2027",
