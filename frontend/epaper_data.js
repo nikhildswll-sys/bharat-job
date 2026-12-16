@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Department of Consumer Affairs Director Recruitment 2026 – Apply Offline",
+    "title": "RRB NTPC Graduate City Intimation Slip 2026 Out, Check Your Exam City and Centre Name",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 16 December 2026",
-    "content": "Department of Consumer Affairs Director Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 16 December 2026",
+    "content": "RRB NTPC Graduate City Intimation Slip 2026 Out, Check Your Exam City and Centre Name. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6597171501936375533",
+      "id": "art-top-7602443337715423038",
       "category": "Jobs & Recruitment Desk",
-      "title": "SGMH Recruitment 2026 – Apply Online for 25 Senior Resident Posts",
+      "title": "Telangana Police Constable Hall Ticket 2026 Out at tgprb.in, Download TSLPRB Admit Card PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SGMH Recruitment 2026 – Apply Online for 25 Senior Resident Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Telangana Police Constable Hall Ticket 2026 Out at tgprb.in, Download TSLPRB Admit Card PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
+        "Source: Adda247",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1799107920550034325",
+      "id": "art-top-5603075766985044887",
       "category": "Jobs & Recruitment Desk",
-      "title": "PPCL Recruitment 2026: 3 Posts, Offline Form",
+      "title": "Goa SSC Group C Recruitment 2026, 676 Vacancies, Apply Online for MTS, Driver & Other Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PPCL Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Goa SSC Group C Recruitment 2026, 676 Vacancies, Apply Online for MTS, Driver & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
+        "Reported: 21 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8292449315016008987",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "CRPF Admit Card 2026 Out, Download PET PST Hall Ticket & Check CRPF Tradesman Physical Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 34 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2519533914476123777",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB NTPC City Intimation Slip 2026 OUT @rrb.indianrailways.gov.in; Check CBT 1 Exam City & Date",
+      "tag": "CONFIRMED",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC City Intimation Slip 2026 OUT @rrb.indianrailways.gov.in; Check CBT 1 Exam City & Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8677659428353204613",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IBPS RRB PO Admit Card 2026 Out @ibps.in, Check Mains Exam Call Letter and Hall Ticket Link",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "IBPS RRB PO Admit Card 2026 Out @ibps.in, Check Mains Exam Call Letter and Hall Ticket Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
         "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4014989780671054688",
+      "id": "art-top-1927114322483896815",
       "category": "Jobs & Recruitment Desk",
-      "title": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts",
+      "title": "KEA FDA SDA Exam Date 2026, Check Notification, Exam Schedule and Important Dates",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "KEA FDA SDA Exam Date 2026, Check Notification, Exam Schedule and Important Dates. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
+        "Source: Adda247",
+        "Reported: 10 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4955501183325919897",
+      "id": "art-top-3161767121356930154",
       "category": "Jobs & Recruitment Desk",
-      "title": "THSTI Recruitment 2026 – Walkin for 2 Data Manager, Project Assistant Posts",
+      "title": "SSC CPO Answer Key 2026 Out, Download Paper 1 Official Response Sheet PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "THSTI Recruitment 2026 – Walkin for 2 Data Manager, Project Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SSC CPO Answer Key 2026 Out, Download Paper 1 Official Response Sheet PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1200724749731904552",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Presidency University Project Associate I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Presidency University Project Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 15 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8936183759205409649",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GGSIPU Recruitment 2026: 3 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GGSIPU Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7996708646295307180",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CGSSB Sub Engineer Recruitment 2026 - Apply Online for 215 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CGSSB Sub Engineer Recruitment 2026 - Apply Online for 215 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2830892189249289835",
+      "id": "art-edt-5414591523297257714",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2787046842825812881",
+      "id": "art-edt-8461201053112011848",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO Mains Admit Card 2026 released for December 20 exam, download Officer Scale II and III call l",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS RRB PO Mains Admit Card 2026 released for December 20 exam, download Officer Scale II and III call l. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 49 minutes ago"
+        "Published: 59 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3219257593561185604",
+      "id": "art-edt-1676619503037111828",
       "category": "Admit Cards & Exam Desk",
       "title": "ICAI CA Intermediate Admit Card 2027 released for January session at SSP portal; Check download link here",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7660776896211426257",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7459629634434296356",
+      "id": "art-edt-3507833774513360077",
       "category": "Admit Cards & Exam Desk",
       "title": "CWC Admit Card 2026 Released For 327 Vacancies, Check Download Link And Exam Details",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-841603877924725602",
+      "id": "art-edt-2772584740821738371",
       "category": "Admit Cards & Exam Desk",
       "title": "CSIR NET Admit Card 2026 OUT, Download December Hall Ticket PDF Link",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-754426982636216492",
+      "id": "art-edt-2227098731731054390",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "UGC NET Exam 2026 begins today: Check documents to carry, admit card, dress code and other exam day guidelines here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-8583772754653124826",
       "category": "Economy & Industry Hiring",
       "title": "India's aviation jobs market changes as 11 airlines exit and big carriers expand",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1946091043218056647",
+      "id": "art-eco-6831893920119983279",
       "category": "Economy & Industry Hiring",
       "title": "Datanomics: Job creation in India needs a broader non-farm base",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5008558075763164027",
+      "id": "art-eco-703172914378765219",
       "category": "Economy & Industry Hiring",
       "title": "Electricity Jobs Drive Global Energy Employment Growth; India Records 7.7% Rise in 2025: IEA",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7247339124326295515",
+      "id": "art-eco-4904525333639844276",
       "category": "Economy & Industry Hiring",
       "title": "India's unemployment rate falls to 4.7% in November, but shows no yearly improvement",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7322233898473365656",
+      "id": "art-eco-6182001016648456051",
       "category": "Economy & Industry Hiring",
       "title": "Gadkari rules out driverless cars in India, cites threat to jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5437558753422419211",
+      "id": "art-eco-7739102511635407813",
       "category": "Economy & Industry Hiring",
       "title": "India-US Interim Trade Agreement to Create Jobs, Boost Investments and Innovation: Sitharaman",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6874909780367656782",
+      "id": "art-gov-2680344221301490239",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6103145532369276769",
+      "id": "art-gov-507772427516619300",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Recruitment 2026: 8 Assistant Legislative Counsel vacancies announced, check eligibility",
       "tag": "CONFIRMED",
@@ -505,7 +505,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2614568309682805983",
+      "id": "art-gov-1249005487387708163",
+      "category": "Governance & Schemes Desk",
+      "title": "Power board staff threaten stir over OPS",
+      "tag": "CONFIRMED",
+      "sources": "The Tribune",
+      "body": "Power board staff threaten stir over OPS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Tribune",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-312888387630383559",
+      "category": "Governance & Schemes Desk",
+      "title": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "CWC Call Letter 2026 Out for 327 Assistant Manager and Junior Executive Posts: Exam Date Is on the Call Letter. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8689638856103124831",
+      "category": "Governance & Schemes Desk",
+      "title": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP School Holiday on December 14, 2026: Schools, Colleges and Govt Offices Closed for Guru Tegh Bahadur Martyrdom Day. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-224161931981895449",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -514,42 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5807331233369412793",
-      "category": "Governance & Schemes Desk",
-      "title": "Court halts Nairobi revenue job interviews over board challenge",
-      "tag": "CONFIRMED",
-      "sources": "5050 Markets Kenya",
-      "body": "Court halts Nairobi revenue job interviews over board challenge. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: 5050 Markets Kenya",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5171734045593648384",
-      "category": "Governance & Schemes Desk",
-      "title": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Daman and Diu Teacher TGT PRT Answer Key 2026 Out,. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5744607857264102787",
-      "category": "Governance & Schemes Desk",
-      "title": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "ICAR Recruitment 2026 for 1393 T3 and T4 Technical Assistant Posts, Apply By 17 Dec. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
       ]
     }
   ]

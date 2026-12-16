@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-akola-district-administration-16-12-2616-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "16/12/2616/12/2026",
+        "title": "Akola District Administration",
+        "post_name": "Akola District Administration Vacancy 2026 - 80 Mahasul Sevak (Kotwal) PostsAkola District Administration Mahasul Sevak (Kotwal) Vacancy 2026",
+        "vacancies": "Mahasul Sevak (Kotwal) – 80 Posts",
+        "qualification": "80 Posts",
+        "last_date": "4th",
+        "notification_url": "https://cdn.s3waas.gov.in/s3f0e52b27a7a5d6a1a87373dffa53dbe5/uploads/2026/12/17973373515646.pdf",
+        "apply_url": "https://akola.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-bavmc-15-12-2615-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
         "apply_url": "https://www.rbi.org.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-krcl-02-12-2602-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "02/12/2602/12/2026",
-        "title": "KRCL",
-        "post_name": "KRCL Vacancy 2026 - 113 Apprentice Trainee PostsKRCL Apprentice Trainee Vacancy 2026",
-        "vacancies": "Apprentice Trainee – 113 Posts",
-        "qualification": "113 Posts",
-        "last_date": "Diploma, B.Tech/B.E, B.Sc, B.Com, B.A, B.B.A",
-        "notification_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20for%20engagement%20of%20Apprentice%20Trainee_2.pdf",
-        "apply_url": "https://nats.education.gov.in/",
         "status": "Application Open"
     },
     {
