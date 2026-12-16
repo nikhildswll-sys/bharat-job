@@ -601,8 +601,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Draftsman, Manager and More – 92 Posts",
         "qualification": "92 Posts",
         "last_date": "B.B.A, B.Tech/B.E, BCA, CA, Diploma, LLB, M.Plan, MBA/PGDM, MCA, PGDM",
-        "notification_url": "https://bpsc.bih.nic.in",
-        "apply_url": "https://bpsc.bih.nic.in",
+        "notification_url": "https://biada1.bihar.gov.in/UploadFile/LatestNews/2026/Dec/09-Dec-2026/IMG_c740dc4e-4cf1-4d54-831e-3c78c0174d4e.pdf",
+        "apply_url": "https://biada1.bihar.gov.in/Recruitment.aspx",
         "status": "Application Open"
     },
     {
