@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "KPTCL Recruitment 2027 - Apply Online for 1375 Junior Station Attendant and Junior Powerman Posts",
+    "title": "Punjab & Sind Bank SO Recruitment 2026 Last Date Extended – Apply Online for 171 Manager, Senior Manager and More Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 16 December 2026",
-    "content": "KPTCL Recruitment 2027 - Apply Online for 1375 Junior Station Attendant and Junior Powerman Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "Punjab & Sind Bank SO Recruitment 2026 Last Date Extended – Apply Online for 171 Manager, Senior Manager and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6939739573367302320",
+      "id": "art-top-6644430028920086189",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFT Young Professional II Recruitment 2026: 2 Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR-CIFT Young Professional II Recruitment 2026: 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2532409532826823059",
+      "id": "art-top-6006326790291001684",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KPTCL Recruitment 2027 - Apply Online for 1375 Junior Station Attendant and Junior Powerman Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KPTCL Recruitment 2027 - Apply Online for 1375 Junior Station Attendant and Junior Powerman Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1975053096606062235",
       "category": "Jobs & Recruitment Desk",
       "title": "PPV&FRA Chairperson Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PPV&FRA Chairperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6261337122601646142",
+      "id": "art-top-1054949157509991767",
       "category": "Jobs & Recruitment Desk",
       "title": "Wanaparthy District Recruitment 2026: 11 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Wanaparthy District Recruitment 2026: 11 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 50 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7018010900454017267",
+      "id": "art-top-4637019287089687475",
       "category": "Jobs & Recruitment Desk",
       "title": "GBPNIHE Recruitment 2026: 2 Research Officer & Other Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4277486207295505555",
+      "id": "art-top-3188782728298906278",
       "category": "Jobs & Recruitment Desk",
       "title": "Kancheepuram Rural Development Recruitment 2026",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4226669536364092184",
+      "id": "art-top-6199885664548313011",
       "category": "Jobs & Recruitment Desk",
       "title": "Malkangiri Municipality Recruitment 2026 – Apply Offline for 11 Swachhasathi, Plant Manager Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5449193162684333972",
-      "category": "Jobs & Recruitment Desk",
-      "title": "INST Project Technical Support-III Recruitment 2026: Walk-in for 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "INST Project Technical Support-III Recruitment 2026: Walk-in for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "id": "art-edt-8815703958846563447",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Source: The Times of India",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-4507014949325105135",
+      "id": "art-edt-937907088834057006",
       "category": "Admit Cards & Exam Desk",
       "title": "When Will NTA Allot JEE Main 2027 Exam Date & Shift? Check City Slip & Admit Card Details",
       "tag": "REPORTED",
@@ -345,47 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "When Will NTA Allot JEE Main 2027 Exam Date & Shift? Check City Slip & Admit Card Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 11 minutes ago"
+        "Published: 21 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8824805138154572545",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JK Police Constable admit card 2026: Hall ticket to be released on December 17 at jkssb.nic.in, written e",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "JK Police Constable admit card 2026: Hall ticket to be released on December 17 at jkssb.nic.in, written e. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3130034039823742603",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6732602198619582084",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4882182890382617402",
+      "id": "art-edt-4206082744363433862",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS RRB PO Mains Admit Card 2026 Out | Jeevan Utsah News",
       "tag": "REPORTED",
@@ -397,19 +373,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1493528217400194382",
+      "id": "art-edt-6170085071440661795",
       "category": "Admit Cards & Exam Desk",
-      "title": "RVUN LDC Admit Card 2026 Out at energy.rajasthan.gov.in: Download JA Hall Ticket Link Active Here",
+      "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RVUN LDC Admit Card 2026 Out at energy.rajasthan.gov.in: Download JA Hall Ticket Link Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 2 hours ago"
+        "Source: Careers360",
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-3931303093169261368",
+      "id": "art-edt-4118823202853733622",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6469245476820583104",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JK Police Constable admit card 2026: Hall ticket to be released on December 17 at jkssb.nic.in, written e",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "JK Police Constable admit card 2026: Hall ticket to be released on December 17 at jkssb.nic.in, written e. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7504279136109821038",
       "category": "Economy & Industry Hiring",
       "title": "India Unemployment Rate 2026: What The Latest Data Reveals",
       "tag": "REPORTED",
@@ -417,35 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India Unemployment Rate 2026: What The Latest Data Reveals. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Brut",
-        "Timeline: 42 minutes ago"
+        "Timeline: 52 minutes ago"
       ]
     },
     {
-      "id": "art-eco-3452816163481277411",
-      "category": "Economy & Industry Hiring",
-      "title": "Datanomics: Job creation in India needs a broader non-farm base",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Datanomics: Job creation in India needs a broader non-farm base. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3533759785850119697",
-      "category": "Economy & Industry Hiring",
-      "title": "Bengaluru man puts headphones, furniture up for sale after losing his job",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Bengaluru man puts headphones, furniture up for sale after losing his job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1055946370144396631",
+      "id": "art-eco-2690600050182276383",
       "category": "Economy & Industry Hiring",
       "title": "Rural jobs guarantee scheme generates 663.3 million person-days since July 1: Govt",
       "tag": "REPORTED",
@@ -457,19 +433,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6285795862272747545",
+      "id": "art-eco-8699169196986386068",
       "category": "Economy & Industry Hiring",
-      "title": "US-India trade pact could create more jobs for blue-collar workers",
+      "title": "Bengaluru man puts headphones, furniture up for sale after losing his job",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "US-India trade pact could create more jobs for blue-collar workers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Bengaluru man puts headphones, furniture up for sale after losing his job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 14 hours ago"
+        "Source: India Today",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-4135895373332700860",
+      "id": "art-eco-5703567787871365729",
+      "category": "Economy & Industry Hiring",
+      "title": "Datanomics: Job creation in India needs a broader non-farm base",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Datanomics: Job creation in India needs a broader non-farm base. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2073568544331139305",
+      "category": "Economy & Industry Hiring",
+      "title": "J&K Woman Called For 'Job Interview' At 5-Star Delhi Hotel, Then Raped",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "J&K Woman Called For 'Job Interview' At 5-Star Delhi Hotel, Then Raped. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5906540555972000440",
       "category": "Economy & Industry Hiring",
       "title": "India's Highest-Paying Jobs Of 2026: Rs 13 Lakh For Freshers To Rs 8 Crore For Top Executives",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's Highest-Paying Jobs Of 2026: Rs 13 Lakh For Freshers To Rs 8 Crore For Top Executives. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV Profit",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-8482329448160254503",
+      "id": "art-gov-4180430815299797192",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Rediff.com",
-        "Update: 23 hours ago"
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5283179848387636230",
+      "id": "art-gov-893535993638974775",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Draft Rules: Direct Entry for AC, SI Cut to 25%",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7479852806090350823",
+      "id": "art-gov-8327430126526765214",
       "category": "Governance & Schemes Desk",
       "title": "CGSSB Sub Engineer Recruitment 2026: Apply Online Started For 215 Posts, Check Eligibility, Application Link & Last Date To Apply",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8043194952812351460",
+      "id": "art-gov-349900684247101302",
       "category": "Governance & Schemes Desk",
       "title": "Power board staff threaten stir over OPS",
       "tag": "CONFIRMED",
@@ -529,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6302864301698957603",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5265728997702492706",
+      "id": "art-gov-3298861320625769095",
       "category": "Governance & Schemes Desk",
       "title": "Uttarakhand Board Date Sheet 2027: Feb 22 to March 18",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: AglaSem News",
         "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-7697112831483849796",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 14 hours ago"
       ]
     }
   ]

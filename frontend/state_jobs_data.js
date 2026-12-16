@@ -1247,8 +1247,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Deputy Manager, Assistant Vice President and More – 138 Posts",
         "qualification": "138 Posts",
         "last_date": "B.Tech/B.E, M.Com, M.Sc, M.E/M.Tech, MCA, PGDCA",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
+        "notification_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
+        "apply_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
         "status": "Application Open"
     },
     {
