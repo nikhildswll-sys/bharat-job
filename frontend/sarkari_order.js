@@ -1,6 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bseb-deled-2027",
+    "asrb-icar-technical-assistant-2026",
+    "afcat-01-2027-nov26",
     "up-cm-kamal-yojana",
     "up-police-constable",
     "rrc-er-apprentice-2026",
@@ -10,9 +13,6 @@ window.SARKARI_SLUG_ORDER = {
     "up-police-sub-inspector-dec26",
     "uptet-2027-feb-exam",
     "uksssc-graduate-level-recruitment-2026",
-    "bseb-deled-2027",
-    "asrb-icar-technical-assistant-2026",
-    "afcat-01-2027-nov26",
     "rbi-officer-grade-a-2026",
     "up-polytechnic-jeecup",
     "exim-bank-mt-manager-2026",
@@ -110,8 +110,8 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
-    "up-cm-kamal-yojana",
     "bseb-deled",
+    "up-cm-kamal-yojana",
     "nta-cmat",
     "up-polytechnic-jeecup",
     "up-tablet-laptop-e-kyc-portal",
