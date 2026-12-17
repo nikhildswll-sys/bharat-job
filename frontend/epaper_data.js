@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8047886323336694507",
+      "id": "art-top-5475909691748652808",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NCCS Recruitment 2026 – Apply Offline for 4 LDC, Telecom Assistant, Junior Engineer Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NCCS Recruitment 2026 – Apply Offline for 4 LDC, Telecom Assistant, Junior Engineer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2177708461988605051",
       "category": "Jobs & Recruitment Desk",
       "title": "C-DIT Recruitment 2026: 11 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7384961562910929671",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HPRCA Recruitment 2026: 232 Sub Fire Officer & Other Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HPRCA Recruitment 2026: 232 Sub Fire Officer & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8304848809481928263",
+      "id": "art-top-2449334333507422966",
       "category": "Jobs & Recruitment Desk",
       "title": "Mancherial District Recruitment 2026 – Apply Offline for 16 Junior Assistant, Mali and More Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Mancherial District Recruitment 2026 – Apply Offline for 16 Junior Assistant, Mali and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 minutes ago",
+        "Reported: 18 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1174680444690612110",
+      "id": "art-top-8121432216397307321",
       "category": "Jobs & Recruitment Desk",
       "title": "IGIMS Senior Resident Recruitment 2026 – Apply Offline for 195 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IGIMS Senior Resident Recruitment 2026 – Apply Offline for 195 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 56 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4465808307254502320",
+      "id": "art-top-5224707405694366319",
       "category": "Jobs & Recruitment Desk",
       "title": "Rabindranath Thakur Vishwavidyalaya Finance Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6061869136295985209",
+      "id": "art-top-1876914491453799390",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Kalyani Project Research Scientist I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Kalyani Project Research Scientist I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1415368830876251342",
+      "id": "art-top-395535800253526121",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CRRI Young Professional-II (YP-II) Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3879392018410700077",
+      "id": "art-edt-4292492044675958605",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7919429491281058330",
+      "id": "art-edt-812921557125769653",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3782732537603900097",
+      "id": "art-edt-907338890454696945",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out on SAMS Portal; Check Signatures, Verification Rules",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CHSE Odisha Plus Two Admit Card 2027 Out on SAMS Portal; Check Signatures, Verification Rules. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Telegraph India",
-        "Published: 45 minutes ago"
+        "Published: 55 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2376214369884845039",
+      "id": "art-edt-4184679733311260070",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-430973825429379709",
+      "id": "art-edt-4668948820607135559",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 48 minutes ago"
+        "Published: 58 minutes ago"
       ]
     },
     {
-      "id": "art-edt-552448154894398945",
+      "id": "art-edt-4647838489421974016",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-7229155873306435638",
+      "id": "art-eco-8722643881746774728",
       "category": "Economy & Industry Hiring",
       "title": "Do India’s biggest cities offer the best job conditions?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2672569672187919438",
+      "id": "art-eco-3308802414453606595",
       "category": "Economy & Industry Hiring",
       "title": "India's employment needs cannot be met by IT and GCCs | Policy Circle",
       "tag": "REPORTED",
@@ -433,31 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3589767699893011787",
-      "category": "Economy & Industry Hiring",
-      "title": "Big cities lead India's job market, but smaller hubs compete on pay",
-      "tag": "REPORTED",
-      "sources": "Industry Odisha",
-      "body": "Big cities lead India's job market, but smaller hubs compete on pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Industry Odisha",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1393974583746292750",
-      "category": "Economy & Industry Hiring",
-      "title": "India's AI boom has a gender problem: Women in AI roles earn 19% less than men",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "India's AI boom has a gender problem: Women in AI roles earn 19% less than men. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-520379985558809222",
+      "id": "art-eco-4774160925164504325",
       "category": "Economy & Industry Hiring",
       "title": "'People over machines': US Democrats propose 10-point AI Bill of Rights to secure jobs",
       "tag": "REPORTED",
@@ -469,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7196088043586987716",
+      "id": "art-eco-6053876612264030039",
+      "category": "Economy & Industry Hiring",
+      "title": "India's AI boom has a gender problem: Women in AI roles earn 19% less than men",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "India's AI boom has a gender problem: Women in AI roles earn 19% less than men. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4148239987136606554",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2568410842426331822",
+      "id": "art-eco-6499575403758861468",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to...",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3600995315970396984",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7635453671373773886",
+      "id": "art-gov-781812156814556079",
+      "category": "Governance & Schemes Desk",
+      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3099195767988307365",
+      "category": "Governance & Schemes Desk",
+      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3153904543482521278",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -505,31 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1753129389718871789",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates, New Dates Soon",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates, New Dates Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-3642488776265548834",
-      "category": "Governance & Schemes Desk",
-      "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3989016730255863636",
+      "id": "art-gov-6627724717476297096",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here",
       "tag": "CONFIRMED",
@@ -537,19 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 25 minutes ago"
+        "Update: 35 minutes ago"
       ]
     },
     {
-      "id": "art-gov-499107215379986617",
+      "id": "art-gov-7386073287412629942",
       "category": "Governance & Schemes Desk",
-      "title": "CBSE Date Sheet 2027: Class 12 Subject Wise Time Table PDF for Science, Commerce and Arts",
+      "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CBSE Date Sheet 2027: Class 12 Subject Wise Time Table PDF for Science, Commerce and Arts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 17 minutes ago"
+        "Source: PW",
+        "Update: 23 hours ago"
       ]
     }
   ]

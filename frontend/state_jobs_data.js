@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-aiims-delhi-17-12-2617-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "17/12/2617/12/2026",
+        "title": "AIIMS Delhi",
+        "post_name": "AIIMS Delhi Vacancy 2026 - 220 Junior Resident PostsAIIMS Delhi Junior Resident Vacancy 2026",
+        "vacancies": "Junior Resident – 220 Posts",
+        "qualification": "220 Posts",
+        "last_date": "BDS, MBBS",
+        "notification_url": "https://rrpdocuments.aiimsexams.ac.in/1797432885157-761401498.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261217%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T063034Z&X-Amz-Expires=604800&X-Amz-Signature=7504e6716958562be51b8cab7f92cef49cc3c19d12eebe82bbda6e3db32a64f6&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+        "apply_url": "https://www.aiimsexams.ac.in/advertisement/6b1faea82d7ed01f5539d826",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-itpo-17-12-2617-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, M.Phil/Ph.D, MBBS, B.Sc, M.Sc, M.A, B.Ed, PG Diploma, BPT, BASLP, MOT, B.Optom, BOT",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d3b1fb02964aa64e257f9f26a31f72cf/uploads/2026/12/20261210385500233.pdf",
         "apply_url": "https://pdunippd.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-iaf-11-12-2611-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "11/12/2611/12/2026",
-        "title": "IAF",
-        "post_name": "IAF Vacancy 2026 - 284 Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches PostsIAF Vacancy 2026",
-        "vacancies": "Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches – 284 Posts",
-        "qualification": "284 Posts",
-        "last_date": "B.Tech/B.E, 12TH, MBA/PGDM",
-        "notification_url": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
-        "apply_url": "https://careerairforce.gov.in/",
         "status": "Application Open"
     },
     {
