@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2813771565323676692",
+      "id": "art-top-6581474972585821965",
       "category": "Jobs & Recruitment Desk",
       "title": "RGNUL Vice-Chancellor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RGNUL Vice-Chancellor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 39 minutes ago",
+        "Reported: 49 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8461831817112391344",
+      "id": "art-top-1270866027848045654",
       "category": "Jobs & Recruitment Desk",
       "title": "Shivaji University Recruitment 2026: 6 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Shivaji University Recruitment 2026: 6 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5641979687968431177",
+      "id": "art-top-5372899303572628693",
       "category": "Jobs & Recruitment Desk",
       "title": "SI-MET Recruitment 2026: 2 Lecturer & Tutor Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SI-MET Recruitment 2026: 2 Lecturer & Tutor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2592729768306208644",
+      "id": "art-top-4104515764178271280",
       "category": "Jobs & Recruitment Desk",
       "title": "ILBS Project Assistant Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ILBS Project Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6526635030089440695",
+      "id": "art-top-6494423449349578220",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Bhubaneswar Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Bhubaneswar Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5500551638272221106",
+      "id": "art-top-6256038294898239320",
       "category": "Jobs & Recruitment Desk",
       "title": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 49 minutes ago",
+        "Reported: 59 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5898457440931117241",
+      "id": "art-top-1466245562202030709",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health Society Salem Recruitment 2026: 11 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "District Health Society Salem Recruitment 2026: 11 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6992202983055153084",
+      "id": "art-edt-619576540630851727",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5891238708918040909",
+      "id": "art-edt-5403633894543517683",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4313836925144962373",
+      "id": "art-edt-4095810698639184961",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT 1 Admit Card 2027 Released: Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5716074204969956604",
+      "id": "art-edt-1099938112829055460",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-844660107554391123",
+      "id": "art-edt-8759250942103211681",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1021871129683368011",
+      "id": "art-edt-1614601445804820984",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3286701603451418988",
+      "id": "art-eco-4074355563303674397",
       "category": "Economy & Industry Hiring",
       "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4259305834486299208",
+      "id": "art-eco-6829587774758938296",
       "category": "Economy & Industry Hiring",
       "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-609622411000956132",
+      "id": "art-eco-1823819969856658030",
       "category": "Economy & Industry Hiring",
       "title": "IBM News Today, Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
       "tag": "REPORTED",
@@ -445,31 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4308855990819267819",
-      "category": "Economy & Industry Hiring",
-      "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2993472976343674201",
-      "category": "Economy & Industry Hiring",
-      "title": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3547685325817899022",
+      "id": "art-eco-178260152780138614",
       "category": "Economy & Industry Hiring",
       "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
       "tag": "REPORTED",
@@ -481,7 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1405311727470397549",
+      "id": "art-eco-5226491669152187145",
+      "category": "Economy & Industry Hiring",
+      "title": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4579327658099452081",
+      "category": "Economy & Industry Hiring",
+      "title": "India-US Trade Agreement Offers Employment-Focused Model for Developing Economies",
+      "tag": "REPORTED",
+      "sources": "INDIA New England News",
+      "body": "India-US Trade Agreement Offers Employment-Focused Model for Developing Economies. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: INDIA New England News",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1767813554968620914",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -489,11 +489,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 8 hours ago"
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-3047069383342626212",
+      "id": "art-gov-937246748972225484",
+      "category": "Governance & Schemes Desk",
+      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8960416735958768466",
+      "category": "Governance & Schemes Desk",
+      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3099447954946595381",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -505,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6829415670812514008",
+      "id": "art-gov-2836147712862017397",
+      "category": "Governance & Schemes Desk",
+      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4879748537289766531",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -514,42 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6431324186482842338",
-      "category": "Governance & Schemes Desk",
-      "title": "Big Relief For Job Seekers: MP Govt To Fill Over 1.5 Lakh Vacant Posts From January 2027",
-      "tag": "CONFIRMED",
-      "sources": "The Daily Jagran",
-      "body": "Big Relief For Job Seekers: MP Govt To Fill Over 1.5 Lakh Vacant Posts From January 2027. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Daily Jagran",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1827203986925153722",
-      "category": "Governance & Schemes Desk",
-      "title": "IITH Junior Engineer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IITH Junior Engineer Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-288828569644376952",
-      "category": "Governance & Schemes Desk",
-      "title": "BHEL Recruitment 2026 – Apply Offline for 11 Fitter, Machinist and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BHEL Recruitment 2026 – Apply Offline for 11 Fitter, Machinist and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 16 hours ago"
       ]
     }
   ]
