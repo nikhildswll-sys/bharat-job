@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3426434666650191620",
+      "id": "art-top-1333521762956359772",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2491088349384737155",
+      "id": "art-top-650498264213915674",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-189570389989813362",
+      "id": "art-top-4066016237200029707",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Tirupati Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7219777265520397706",
+      "id": "art-top-8094749232958026003",
       "category": "Jobs & Recruitment Desk",
       "title": "UPSC CBI DSP LDCE 2027 Notification Out - Apply Online For 14 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSC CBI DSP LDCE 2027 Notification Out - Apply Online For 14 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 minutes ago",
+        "Reported: 22 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2605819259764375629",
+      "id": "art-top-4326784634121974812",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2525807249582160482",
+      "id": "art-top-4710724995679272362",
       "category": "Jobs & Recruitment Desk",
       "title": "Taluka Selection Committee, Lohara Revenue Sevak Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1659203816793762315",
+      "id": "art-top-8211862130334628334",
       "category": "Jobs & Recruitment Desk",
       "title": "Taluka Selection Committee, Umarga Mahsul Sevak Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5438511407581594805",
+      "id": "art-edt-3350333919383888610",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 50 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3705034379162654809",
+      "id": "art-edt-4804600107570712743",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -361,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7366383271774062957",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP TET Admit Card 2026 Out, Download Here",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "MP TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 58 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-1339553481833798464",
+      "id": "art-edt-5803602753001749174",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
       "tag": "REPORTED",
@@ -385,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3017840987323332127",
-      "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Career Power",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-6471564947795985386",
+      "id": "art-edt-4548707222941312967",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026: Exam date 2026 revised, TGT, PGT and Principal CBT starts December 21, hall tickets soon",
       "tag": "REPORTED",
@@ -409,7 +385,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8402969388652074418",
+      "id": "art-edt-3437704916335390037",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP TET Admit Card 2026 Out, Download Here",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "MP TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3035597156208829051",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8041299402498723655",
+      "category": "Economy & Industry Hiring",
+      "title": "Do India’s biggest cities offer the best job conditions?",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "Do India’s biggest cities offer the best job conditions?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-671950241107399880",
+      "category": "Economy & Industry Hiring",
+      "title": "India's employment needs cannot be met by IT and GCCs | Policy Circle",
+      "tag": "REPORTED",
+      "sources": "Policy Circle",
+      "body": "India's employment needs cannot be met by IT and GCCs | Policy Circle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Policy Circle",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1881157486697950283",
       "category": "Economy & Industry Hiring",
       "title": "'People over machines': US Democrats propose 10-point AI Bill of Rights to secure jobs",
       "tag": "REPORTED",
@@ -421,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2023195097421863353",
-      "category": "Economy & Industry Hiring",
-      "title": "AI engineers in India are cashing in except women are left 19% behind",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "AI engineers in India are cashing in except women are left 19% behind. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2010045918653933630",
+      "id": "art-eco-276298022674010428",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4713260629941869549",
+      "id": "art-eco-3449327254946790828",
       "category": "Economy & Industry Hiring",
       "title": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to...",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2670188181507159562",
+      "id": "art-eco-8601748428580275853",
       "category": "Economy & Industry Hiring",
       "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6218176716394835209",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Employment Rate Hits 12-Month High In November",
-      "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "India's Employment Rate Hits 12-Month High In November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW People",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8135370509181150182",
+      "id": "art-gov-7312815419522871810",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,31 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6455324919666004955",
+      "id": "art-gov-4445757100468857844",
       "category": "Governance & Schemes Desk",
-      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
+      "title": "UPSC Recruitment 2026: Applications open for direct recruitment to central government posts; Check last date and how to apply",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Education Times",
+      "body": "UPSC Recruitment 2026: Applications open for direct recruitment to central government posts; Check last date and how to apply. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 1 hour ago"
+        "Source: Education Times",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5424032058170846196",
+      "id": "art-gov-6834661109588138432",
       "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
+      "title": "UPSC Opens Applications For Direct Recruitment To Various Central Government Posts",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "NDTV",
+      "body": "UPSC Opens Applications For Direct Recruitment To Various Central Government Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: 23 hours ago"
+        "Source: NDTV",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4393667500869235547",
+      "id": "art-gov-2141389645766750613",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -529,26 +529,26 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6275960830358713312",
+      "id": "art-gov-6804884327232376052",
       "category": "Governance & Schemes Desk",
-      "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
+      "title": "Centre Plans to Cut CRPF Direct Recruitment Quota From 50 Percent to 25 Percent, Promotions Raised to 75 Percent",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Centre Plans to Cut CRPF Direct Recruitment Quota From 50 Percent to 25 Percent, Promotions Raised to 75 Percent. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
+        "Source: Jagran Josh",
         "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-2964857975812065381",
+      "id": "art-gov-8011948627107277232",
       "category": "Governance & Schemes Desk",
-      "title": "PGIMER Recruitment 2026: 47 Group B & C Vacancies, Apply Online",
+      "title": "UPSC Direct Recruitment 2026 Out: Apply Online by 1 January 2027",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "PGIMER Recruitment 2026: 47 Group B & C Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "UPSC Direct Recruitment 2026 Out: Apply Online by 1 January 2027. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
+        "Source: PW",
         "Update: Yesterday"
       ]
     }
