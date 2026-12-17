@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "JKSSB Recruitment 2026: Apply Online Begins for 130 Cadre Posts; Check Eligibility & Direct Link Here",
+    "title": "RRB NTPC Graduate City Intimation Slip 2026 Out, Check Your Exam City and Centre Name",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 17 December 2026",
-    "content": "JKSSB Recruitment 2026: Apply Online Begins for 130 Cadre Posts; Check Eligibility & Direct Link Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 17 December 2026",
+    "content": "RRB NTPC Graduate City Intimation Slip 2026 Out, Check Your Exam City and Centre Name. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-80840785199644898",
+      "id": "art-top-3575409268575917819",
       "category": "Jobs & Recruitment Desk",
-      "title": "ESIC Recruitment 2026: Walk-in for 32 Vacancies",
+      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ESIC Recruitment 2026: Walk-in for 32 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5283723618803342862",
+      "id": "art-top-865451449193522041",
       "category": "Jobs & Recruitment Desk",
-      "title": "NBT Recruitment 2026: Walk-in for 3 Vacancies",
+      "title": "RRC Eastern Railway Act Apprentice Recruitment 2026 - 3517 Vacancies announced online",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NBT Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Careers360",
+      "body": "RRC Eastern Railway Act Apprentice Recruitment 2026 - 3517 Vacancies announced online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Source: Careers360",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4304622716096663144",
+      "id": "art-top-1916900320502512246",
       "category": "Jobs & Recruitment Desk",
-      "title": "Malkangiri Municipality Recruitment 2026 – Apply Offline for 11 Swachhasathi, Plant Manager Posts",
+      "title": "Bank of Maharashtra Generalist Officer Recruitment 2027, Apply Online for 500 Scale II Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Malkangiri Municipality Recruitment 2026 – Apply Offline for 11 Swachhasathi, Plant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Bank of Maharashtra Generalist Officer Recruitment 2027, Apply Online for 500 Scale II Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 19 minutes ago",
+        "Source: Adda247",
+        "Reported: 10 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8812424488771106737",
+      "id": "art-top-8219679647020745207",
       "category": "Jobs & Recruitment Desk",
-      "title": "GEC TCR PTA Recruitment 2026: Walk-in for 3 Vacancies",
+      "title": "AP Police SI Notification 2026 Out For 378 Civil & More Posts, Apply Dates & Age Limit Extended",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GEC TCR PTA Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "AP Police SI Notification 2026 Out For 378 Civil & More Posts, Apply Dates & Age Limit Extended. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Source: Adda247",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2243881742025683905",
+      "id": "art-top-8271249309690958366",
       "category": "Jobs & Recruitment Desk",
-      "title": "NCCS Recruitment 2026 – Apply Offline for 4 LDC, Telecom Assistant, Junior Engineer Posts",
+      "title": "RRB Station Master Exam Date 2026 Out For 1265 Posts, Exam in Feb 2027",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NCCS Recruitment 2026 – Apply Offline for 4 LDC, Telecom Assistant, Junior Engineer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB Station Master Exam Date 2026 Out For 1265 Posts, Exam in Feb 2027. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Career Power",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-502801691237838993",
+      "id": "art-top-3373286503673580238",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIPS Mumbai Recruitment 2026: 8 Posts, Walk-in",
+      "title": "Telangana Municipal Recruitment 2026 GO Notice Out For 886 Posts Sanctioned Check List",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIPS Mumbai Recruitment 2026: 8 Posts, Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Telangana Municipal Recruitment 2026 GO Notice Out For 886 Posts Sanctioned Check List. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Source: Adda247",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2142281871893925714",
+      "id": "art-top-2675879139055840770",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIT Arunachal Pradesh Recruitment 2026: Walk-in for 2 Vacancies",
+      "title": "DSHM Pharmacist Recruitment 2026 Out for 800 Posts, Apply Online Last Day Today",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIT Arunachal Pradesh Recruitment 2026: Walk-in for 2 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "DSHM Pharmacist Recruitment 2026 Out for 800 Posts, Apply Online Last Day Today. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Source: Adda247",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8540963870127547968",
+      "id": "art-edt-8156298071416015372",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4510490952507735828",
+      "id": "art-edt-3863438354670530684",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 27 minutes ago"
+        "Published: 37 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8354321641478164637",
+      "id": "art-edt-8305229659225703299",
       "category": "Admit Cards & Exam Desk",
       "title": "MAT PBT Dec 2026 Admit Card Available To Download: Get Link & Steps",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MAT PBT Dec 2026 Admit Card Available To Download: Get Link & Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 55 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-7637500224453377152",
+      "id": "art-edt-1464028140754056070",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT 1 Admit Card 2027 Released: Download Hall Ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4116472022283781747",
+      "id": "art-edt-5493149056264017283",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC APO Mains Exam Date 2026 announced for December 27; check subject-wise timetable, admit card release",
       "tag": "REPORTED",
@@ -397,31 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7043295624976685761",
+      "id": "art-edt-7707612063145555318",
       "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
+      "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: India Today",
-        "Published: 4 hours ago"
+        "Source: Education Times",
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-7196720007007588806",
-      "category": "Economy & Industry Hiring",
-      "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-7619658112417493645",
+      "id": "art-eco-8408250637870442590",
       "category": "Economy & Industry Hiring",
       "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
@@ -433,19 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8999770682148215561",
+      "id": "art-eco-777432355908427452",
       "category": "Economy & Industry Hiring",
-      "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
+      "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 3 hours ago"
+        "Source: Business Standard",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-1761275560367476919",
+      "id": "art-eco-6836364393628222071",
       "category": "Economy & Industry Hiring",
       "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9049232553107683531",
+      "id": "art-eco-2145552703720377756",
+      "category": "Economy & Industry Hiring",
+      "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7884667175762683209",
       "category": "Economy & Industry Hiring",
       "title": "Do India’s biggest cities offer the best job conditions?",
       "tag": "REPORTED",
@@ -465,47 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Do India’s biggest cities offer the best job conditions?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Livemint",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-5102003347386843259",
+      "id": "art-eco-4279548838355176663",
       "category": "Economy & Industry Hiring",
-      "title": "IBM Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
+      "title": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "IBM Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Timeline: 2 hours ago"
+        "Source: India Today",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-6032086117130459229",
-      "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2016360321917431519",
-      "category": "Governance & Schemes Desk",
-      "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Apply Online Ends Today",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Apply Online Ends Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-5692400884330103578",
+      "id": "art-gov-6196015678068375435",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -513,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 6 hours ago"
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-4589098994781831903",
+      "id": "art-gov-1010834538550265287",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
       "tag": "CONFIRMED",
@@ -529,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1907262618938585808",
+      "id": "art-gov-6550316276916600216",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
       "tag": "CONFIRMED",
@@ -541,15 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5147211217213144497",
+      "id": "art-gov-6649996637970179554",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 20 hours ago"
+        "Source: Jagran Josh",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3677846376870221430",
+      "category": "Governance & Schemes Desk",
+      "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7927224679848791878",
+      "category": "Governance & Schemes Desk",
+      "title": "Power board staff threaten stir over OPS",
+      "tag": "CONFIRMED",
+      "sources": "The Tribune",
+      "body": "Power board staff threaten stir over OPS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Tribune",
+        "Update: Yesterday"
       ]
     }
   ]
