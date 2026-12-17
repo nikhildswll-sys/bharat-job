@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "18 Dec 2026 | 03:31 AM IST",
+    "timestamp": "18 Dec 2026 | 03:41 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -136,7 +136,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹126,070",
             "raw_price": 126070.0,
-            "percent": "+2.10%",
+            "percent": "+2.07%",
             "is_up": true
         },
         {
@@ -144,7 +144,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹115,480",
             "raw_price": 115480.0,
-            "percent": "+2.10%",
+            "percent": "+2.07%",
             "is_up": true
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+4.48%",
+            "percent": "+4.41%",
             "is_up": true
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$87.44 (₹8,069)",
-            "raw_price": 87.44,
-            "percent": "+3.36%",
+            "price": "$87.46 (₹8,071)",
+            "raw_price": 87.46,
+            "percent": "+3.38%",
             "is_up": true
         }
     ],
