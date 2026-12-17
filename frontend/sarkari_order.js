@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "indian-navy-102-b-tech-july-2027",
     "up-cm-kamal-yojana",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "up-police-constable",
@@ -12,7 +13,6 @@ window.SARKARI_SLUG_ORDER = {
     "bseb-deled-2027",
     "bank-of-maharashtra-generalist-officer-2026",
     "up-police-sub-inspector-dec26",
-    "indian-navy-102-b-tech-july-2027",
     "rrc-er-apprentice-2026",
     "bpsc-agriculture-various-post-2026",
     "bpsc-ageqd-2026",

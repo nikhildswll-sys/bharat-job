@@ -4,11 +4,11 @@
   "source_url": "https://sarkariresult.com.cm/indian-navy-102-b-tech-july-2027/",
   "category_id": "latest_jobs",
   "title": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Recruitment",
-  "short_title": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form",
+  "short_title": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Online Form - Start",
   "organization": "Indian Navy 10+2 B.Tech Cadet Entry July 2027",
   "post_date": "",
   "update_date": "",
-  "short_info": "Join Indian Navy (Nausena Bharti),has releaseda short noticeon itsofficial websitefor the recruitment of10+2 (B.Tech) Cadet Entry Scheme for the July 2027.This recruitment is for60 positions.Indian NavyApplication Form will start on18 December 2026& the candidates can apply till the11 January 2027. Candidatesborn Between 02 January 2008 To 01 July 2010.Candidates must check the complete details forIndian Navy 10+2 -B.Tech Cadet Entry July Recruitment 2027which has given below.",
+  "short_info": "Join Indian Navy (Nausena Bharti),has releaseda short noticeon itsofficial websitefor the recruitment of10+2 (B.Tech) Cadet Entry Scheme for the July 2027.This recruitment is for60 positions.Indian NavyApplication Form has started on18 December 2026& the candidates can apply till the11 January 2027. Candidatesborn Between 02 January 2008 To 01 July 2010.Candidates must check the complete details forIndian Navy 10+2 -B.Tech Cadet Entry July Recruitment 2027which has given below.",
   "total_vacancies": "60 Posts",
   "important_dates": {
     "Online Apply Start Date": "18 December 2026",
@@ -40,8 +40,24 @@
   "how_to_apply": [],
   "selection_procedure": "Based On JEE (Main) 2025 All India Common Rank List (CRL) SSB Interview Medical Examination Merit List",
   "important_links": {
-    "apply_online": [],
-    "download_notification": [],
+    "apply_online": [
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://www.joinindiannavy.gov.in/account/state",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "download_notification": [
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
     "download_admit_card": [],
     "download_answer_key": [],
     "download_result": [],
@@ -95,11 +111,25 @@
       "is_official_portal": true
     },
     {
+      "label": "Apply Online Link",
+      "text": "Click Here",
+      "url": "https://www.joinindiannavy.gov.in/account/state",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
       "label": "Check Short Notice",
       "text": "Click Here",
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Indian-Navy-12th-BTech-July-2027-Notice.png",
       "is_pdf": false,
       "is_official_portal": false
+    },
+    {
+      "label": "Check Official Notification",
+      "text": "Download PDF",
+      "url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf",
+      "is_pdf": true,
+      "is_official_portal": true
     },
     {
       "label": "Indian Navy Official Website",
