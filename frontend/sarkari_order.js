@@ -1,14 +1,14 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "up-cm-kamal-yojana",
+    "up-police-constable",
+    "uptet-2027-feb-exam",
     "asrb-icar-technical-assistant-2026",
     "rssb-junior-engineer-2026",
     "afcat-01-2027-nov26",
-    "up-cm-kamal-yojana",
-    "up-police-constable",
     "bseb-deled-2027",
     "bank-of-maharashtra-generalist-officer-2026",
-    "uptet-2027-feb-exam",
     "up-police-sub-inspector-dec26",
     "indian-navy-102-b-tech-july-2027",
     "rrc-er-apprentice-2026",
