@@ -164,23 +164,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-jmi-15-12-2615-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "15/12/2615/12/2026",
-        "title": "JMI",
-        "post_name": "JMI Vacancy 2026 - 85 UDC, Assistant and More PostsJMI Vacancy 2026",
-        "vacancies": "UDC, Assistant and More – 85 Posts",
-        "qualification": "85 Posts",
-        "last_date": "B.Sc, B.Tech/B.E, Diploma, ITI, 12TH, 10TH, M.Sc, MBA/PGDM, PG Diploma",
-        "notification_url": "https://jmi.ac.in/upload/advertisement/notice_extension_jobs_nt_2026dec14.pdf",
-        "apply_url": "https://www.jmi.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-bsf-15-12-2615-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, M.Phil/Ph.D, MBBS, B.Sc, M.Sc, M.A, B.Ed, PG Diploma, BPT, BASLP, MOT, B.Optom, BOT",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d3b1fb02964aa64e257f9f26a31f72cf/uploads/2026/12/20261210385500233.pdf",
         "apply_url": "https://pdunippd.nic.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-iaf-11-12-2611-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "11/12/2611/12/2026",
+        "title": "IAF",
+        "post_name": "IAF Vacancy 2026 - 284 Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches PostsIAF Vacancy 2026",
+        "vacancies": "Commissioned Officers in Flying and Ground Duty (Technical and Non-Technical) Branches – 284 Posts",
+        "qualification": "284 Posts",
+        "last_date": "B.Tech/B.E, 12TH, MBA/PGDM",
+        "notification_url": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
+        "apply_url": "https://careerairforce.gov.in/",
         "status": "Application Open"
     },
     {

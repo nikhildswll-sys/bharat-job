@@ -1,9 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "indian-navy-102-b-tech-july-2027",
     "up-cm-kamal-yojana",
-    "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "up-police-constable",
     "uptet-2027-feb-exam",
     "asrb-icar-technical-assistant-2026",
