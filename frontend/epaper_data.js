@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-765763734391207786",
+      "id": "art-top-3764396496808186406",
       "category": "Jobs & Recruitment Desk",
       "title": "PAU Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8508404013881309040",
+      "id": "art-top-1726890372361840535",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Recruitment 2026: 13 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2286405670182241668",
+      "id": "art-top-7922375583963023849",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Recruitment 2026 – Walkin for 2 Accountant, Office Clerk Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KGMU Recruitment 2026 – Walkin for 2 Accountant, Office Clerk Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-166603086590417210",
+      "id": "art-top-8364286493268396563",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Navy 10+2 B.Tech Cadet Entry Recruitment 2026-27 - Apply Online for 60 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4781766790812555628",
+      "id": "art-top-8100475392755823346",
       "category": "Jobs & Recruitment Desk",
       "title": "Punjabi University Junior Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjabi University Junior Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-460909592212781633",
+      "id": "art-top-7842753351310826865",
       "category": "Jobs & Recruitment Desk",
       "title": "Malkangiri Municipality Recruitment 2026 – Apply Offline for 11 Swachhasathi, Plant Manager Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2188871430520715976",
+      "id": "art-top-8835419033384497926",
       "category": "Jobs & Recruitment Desk",
       "title": "Punjabi University Senior Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjabi University Senior Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7956660830156479211",
+      "id": "art-edt-7059605227985363201",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4555934450840988132",
+      "id": "art-edt-2620176857416738022",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7831334273584804604",
+      "id": "art-edt-8217466334939978661",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT 1 Admit Card 2027 Released: Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5728147814653802831",
+      "id": "art-edt-252440707788796987",
       "category": "Admit Cards & Exam Desk",
       "title": "PSSSB JE Admit Card 2026 OUT: Direct Link to Download Junior Engineer Hall Ticket PDF at sssb.punjab.gov.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8314482348693885782",
+      "id": "art-edt-2219365644263805230",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3393622699932949823",
+      "id": "art-edt-3770156897855622644",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC APO Mains Exam Date 2026 announced for December 27; check subject-wise timetable, admit card release",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1337138652600577760",
+      "id": "art-eco-6467211889819163937",
       "category": "Economy & Industry Hiring",
       "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5226465113877751492",
+      "id": "art-eco-3739536002021139089",
       "category": "Economy & Industry Hiring",
       "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3366421166365119174",
+      "id": "art-eco-4630075868917921841",
       "category": "Economy & Industry Hiring",
       "title": "IBM News Today, Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6125868538021044458",
+      "id": "art-eco-1413839707483970209",
       "category": "Economy & Industry Hiring",
       "title": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2554654426836318857",
+      "id": "art-eco-3478445082506280731",
       "category": "Economy & Industry Hiring",
       "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5810860755642681057",
+      "id": "art-eco-7124799512414647559",
       "category": "Economy & Industry Hiring",
-      "title": "IBM layoffs: 230 employees lose jobs in Costa Rica, work may move to India",
+      "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
       "tag": "REPORTED",
-      "sources": "The Statesman",
-      "body": "IBM layoffs: 230 employees lose jobs in Costa Rica, work may move to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "BusinessLine",
+      "body": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Statesman",
-        "Timeline: 5 hours ago"
+        "Source: BusinessLine",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-8306726624980870554",
+      "id": "art-gov-9061142116759938732",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-571538081466493437",
-      "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4651555296941382307",
+      "id": "art-gov-944178109915359606",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -517,31 +505,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5450074852968611767",
+      "id": "art-gov-8923746790412790759",
       "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC Graduate City Intimation Slip 2026 Out, Check Your Exam City and Centre Name",
+      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB NTPC Graduate City Intimation Slip 2026 Out, Check Your Exam City and Centre Name. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
+        "Source: Sakshi Education",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2509277472446349444",
+      "id": "art-gov-4924354923150912841",
       "category": "Governance & Schemes Desk",
-      "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
+      "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
+        "Source: Career Power",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7176083438506711141",
+      "id": "art-gov-5275067596403214307",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8764262264264748414",
+      "category": "Governance & Schemes Desk",
+      "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
+      "tag": "CONFIRMED",
+      "sources": "Kenyans.co.ke",
+      "body": "KRB Explains Reports of Officials Soliciting Money From Job Seekers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Kenyans.co.ke",
+        "Update: 11 hours ago"
       ]
     }
   ]
