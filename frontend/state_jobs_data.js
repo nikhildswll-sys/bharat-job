@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-upessc-17-12-2617-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "17/12/2617/12/2026",
+        "title": "UPESSC",
+        "post_name": "UPESSC Vacancy 2026 - 17735 Assistant Teacher (Graduate Pay Scale) PostsUPESSC Assistant Teacher (Graduate Pay Scale) Vacancy 2026",
+        "vacancies": "Assistant Teacher (Graduate Pay Scale) – 17735 Posts",
+        "qualification": "17735 Posts",
+        "last_date": "Any Graduate, B.Ed, Diploma, 12TH, BPEd, Intermediate",
+        "notification_url": "https://upessc.up.gov.in/Notice/aec5-43c1-45ff-d26e-3fc3.pdf",
+        "apply_url": "https://upessc.up.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-pgich-noida-16-12-2616-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, M.Phil/Ph.D, Post Graduate, B.Arch",
         "notification_url": "https://nmi.gov.in/downloads/Vacancy_Notice_Project_Interns_NM.pdf",
         "apply_url": "https://nmi.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-magistrate-office-ballia-08-12-2608-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "District Magistrate Office, Ballia",
-        "post_name": "District Magistrate Office, Ballia Vacancy 2026 - 44 Panchayat Sahayak / Accountant cum Data Entry Operator PostsDistrict Magistrate Office, Ballia Panchayat Sahayak / Accountant cum Data Entry Operator Vacancy 2026",
-        "vacancies": "Panchayat Sahayak / Accountant cum Data Entry Operator – 44 Posts",
-        "qualification": "44 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/12/17967290644016.pdf",
-        "apply_url": "https://ballia.nic.in/",
         "status": "Application Open"
     },
     {
