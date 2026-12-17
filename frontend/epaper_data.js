@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6651792933256138843",
+      "id": "art-top-616765076103315061",
       "category": "Jobs & Recruitment Desk",
       "title": "ESIC Recruitment 2026: Walk-in for 32 Vacancies",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ESIC Recruitment 2026: Walk-in for 32 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6854013620822791270",
+      "id": "art-top-8120479573548274441",
       "category": "Jobs & Recruitment Desk",
       "title": "UPPRPB Recruitment 2026: 151 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6607665551608279201",
+      "id": "art-top-4237332234467435672",
       "category": "Jobs & Recruitment Desk",
       "title": "NBT Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5151659268165987281",
+      "id": "art-top-4126615432937805617",
       "category": "Jobs & Recruitment Desk",
       "title": "NCCS Recruitment 2026 – Apply Offline for 4 LDC, Telecom Assistant, Junior Engineer Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7460906916507489840",
+      "id": "art-top-8469022190045994511",
+      "category": "Jobs & Recruitment Desk",
+      "title": "C-DIT Recruitment 2026: 11 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "C-DIT Recruitment 2026: 11 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7537278301033732808",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UPSRLM Recruitment 2026: 63 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UPSRLM Recruitment 2026: 63 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 51 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6120835254588911382",
       "category": "Jobs & Recruitment Desk",
       "title": "Siddipet District Recruitment 2026 – Apply Offline for 30 Junior Assistant, Typist and More Posts",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8114811029630443405",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UPSRLM Recruitment 2026: 63 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UPSRLM Recruitment 2026: 63 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5450059390872753730",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIT Arunachal Pradesh Recruitment 2026: Walk-in for 2 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIT Arunachal Pradesh Recruitment 2026: Walk-in for 2 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6637134671674319448",
+      "id": "art-edt-6399188153239320795",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 46 minutes ago"
+        "Published: 56 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6339012153980475757",
+      "id": "art-edt-5947012328594721709",
       "category": "Admit Cards & Exam Desk",
       "title": "MAT PBT Dec 2026 Admit Card Available To Download: Get Link & Steps",
       "tag": "REPORTED",
@@ -357,23 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MAT PBT Dec 2026 Admit Card Available To Download: Get Link & Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 15 minutes ago"
+        "Published: 25 minutes ago"
       ]
     },
     {
-      "id": "art-edt-9039540538628469020",
+      "id": "art-edt-1465831038235558637",
       "category": "Admit Cards & Exam Desk",
-      "title": "SLAT Admit Card 2027: Slot 2 Hall Ticket Out Tomorrow, Here’s How To Download",
+      "title": "RPSC APO Mains Exam Date 2026 announced for December 27; check subject-wise timetable, admit card release",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "SLAT Admit Card 2027: Slot 2 Hall Ticket Out Tomorrow, Here’s How To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "RPSC APO Mains Exam Date 2026 announced for December 27; check subject-wise timetable, admit card release. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 2 hours ago"
+        "Source: The Times of India",
+        "Published: 56 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6534278101587335333",
+      "id": "art-edt-4566434369254760756",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-830078299450697041",
+      "id": "art-edt-4010855776281939304",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9185192178846328295",
+      "id": "art-edt-402263788744150899",
       "category": "Admit Cards & Exam Desk",
-      "title": "RPSC APO Mains Exam Date 2026 announced for December 27; check subject-wise timetable, admit card release",
+      "title": "RPSC APO Exam Date 2026 OUT: Check Exam Schedule and Admit Card Download at rpsc.rajasthan.gov.in",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "RPSC APO Mains Exam Date 2026 announced for December 27; check subject-wise timetable, admit card release. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "RPSC APO Exam Date 2026 OUT: Check Exam Schedule and Admit Card Download at rpsc.rajasthan.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: 46 minutes ago"
+        "Source: Jagran Josh",
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-8551653098333156469",
+      "id": "art-eco-332323539016231358",
       "category": "Economy & Industry Hiring",
       "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
@@ -421,31 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6707713077720189506",
+      "id": "art-eco-7636714568237145488",
       "category": "Economy & Industry Hiring",
-      "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
+      "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 3 hours ago"
+        "Source: Business Standard",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-8745148807807768107",
-      "category": "Economy & Industry Hiring",
-      "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
-      "tag": "REPORTED",
-      "sources": "BusinessLine",
-      "body": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BusinessLine",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8903480553201961620",
+      "id": "art-eco-444627386030494321",
       "category": "Economy & Industry Hiring",
       "title": "Do India’s biggest cities offer the best job conditions?",
       "tag": "REPORTED",
@@ -457,7 +445,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7945546682942257990",
+      "id": "art-eco-3346079800782332566",
+      "category": "Economy & Industry Hiring",
+      "title": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1393574426656554240",
+      "category": "Economy & Industry Hiring",
+      "title": "Big cities lead India's job market, but smaller hubs compete on pay",
+      "tag": "REPORTED",
+      "sources": "Industry Odisha",
+      "body": "Big cities lead India's job market, but smaller hubs compete on pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Industry Odisha",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1812894050698704349",
       "category": "Economy & Industry Hiring",
       "title": "India's employment needs cannot be met by IT and GCCs | Policy Circle",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5798172019408891393",
-      "category": "Economy & Industry Hiring",
-      "title": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-37863537435935426",
+      "id": "art-gov-3945947474382839173",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6829214585681705956",
+      "id": "art-gov-3326340580175421391",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-303805632505773202",
+      "id": "art-gov-29854806544562817",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1358539724018250787",
-      "category": "Governance & Schemes Desk",
-      "title": "Top 8 Government Exams After Class 10",
-      "tag": "CONFIRMED",
-      "sources": "Rediff.com",
-      "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Rediff.com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5316038069620015657",
+      "id": "art-gov-4586622972789080851",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4415306215627791861",
+      "id": "art-gov-2247106615753596285",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5502388475509880030",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 3 hours ago"
       ]
     }
   ]
