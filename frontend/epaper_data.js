@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8085044989465487177",
+      "id": "art-top-3467297346675002470",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8779939459580181236",
+      "id": "art-top-2721841177590558821",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6751403516495337257",
+      "id": "art-top-1329246346875584118",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Tirupati Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1476949914087024013",
+      "id": "art-top-4333891417934155578",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5280424553276789280",
+      "id": "art-top-3039378149795593304",
       "category": "Jobs & Recruitment Desk",
       "title": "Taluka Selection Committee, Lohara Revenue Sevak Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2388237033617113500",
+      "id": "art-top-6579770273507026716",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4777194645518134619",
+      "id": "art-top-3627691383084238982",
       "category": "Jobs & Recruitment Desk",
       "title": "Taluka Selection Committee, Umarga Mahsul Sevak Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1991402952680306443",
+      "id": "art-edt-7824297101716337479",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6323694703831565843",
+      "id": "art-edt-3266083796190111521",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates",
       "tag": "REPORTED",
@@ -357,11 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
+        "Published: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-36782800534283869",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-5104493531390353011",
+      "id": "art-edt-7489706603741913651",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026: Exam date 2026 revised, TGT, PGT and Principal CBT starts December 21, hall tickets soon",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3959970013358094971",
+      "id": "art-edt-1417023501300156800",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8285348224431184124",
+      "id": "art-edt-1657780228528411430",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
@@ -397,55 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4457782264264287127",
-      "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Career Power",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3795028564009769334",
-      "category": "Economy & Industry Hiring",
-      "title": "Do India’s biggest cities offer the best job conditions?",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Do India’s biggest cities offer the best job conditions?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8423754458348447525",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to...",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2448197302923730686",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Employment Rate Hits 12-Month High In November",
-      "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "India's Employment Rate Hits 12-Month High In November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW People",
-        "Timeline: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-9130085825002900749",
+      "id": "art-eco-3997605760271018782",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
       "tag": "REPORTED",
@@ -457,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-458195942575078896",
+      "id": "art-eco-5385777146898726312",
       "category": "Economy & Industry Hiring",
       "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
       "tag": "REPORTED",
@@ -469,7 +433,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8256963341197988338",
+      "id": "art-eco-6045183623523304565",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to...",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7276923676546378808",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Employment Rate Hits 12-Month High In November",
+      "tag": "REPORTED",
+      "sources": "BW People",
+      "body": "India's Employment Rate Hits 12-Month High In November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW People",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4389807974623820288",
+      "category": "Economy & Industry Hiring",
+      "title": "Accenture's hiring reversal hits 50-plus IIT students selected for Rs 22-23 lakh jobs; IITs scramble to f",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Accenture's hiring reversal hits 50-plus IIT students selected for Rs 22-23 lakh jobs; IITs scramble to f. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5551107791918856814",
       "category": "Economy & Industry Hiring",
       "title": "All India SBI Employees Federation Calls for Permanent Recruitment and Opposes Outsourcing",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3438178679972128568",
+      "id": "art-gov-930853181327074359",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5350137424224017125",
-      "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1070447744409839488",
+      "id": "art-gov-861087871042507560",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -517,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6433674314833628127",
+      "id": "art-gov-7077923193739268706",
+      "category": "Governance & Schemes Desk",
+      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4144915256942902631",
       "category": "Governance & Schemes Desk",
       "title": "Centre Plans to Cut CRPF Direct Recruitment Quota From 50 Percent to 25 Percent, Promotions Raised to 75 Percent",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7090192280548274610",
+      "id": "art-gov-5686009190670435681",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5790686134565143600",
+      "id": "art-gov-3965317186692130514",
       "category": "Governance & Schemes Desk",
       "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
       "tag": "CONFIRMED",
