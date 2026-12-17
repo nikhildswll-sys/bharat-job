@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3562694854238409237",
+      "id": "art-top-7214830234861300941",
       "category": "Jobs & Recruitment Desk",
       "title": "PAU Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8812076935623066931",
+      "id": "art-top-4352630357046768901",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Recruitment 2026: 13 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1666806896786664223",
+      "id": "art-top-1351024715042330510",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Recruitment 2026 – Walkin for 2 Accountant, Office Clerk Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1504847919197636846",
+      "id": "art-top-8017375606543317588",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Navy 10+2 B.Tech Cadet Entry Recruitment 2026-27 - Apply Online for 60 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1135115975556708103",
+      "id": "art-top-8796396541932057978",
       "category": "Jobs & Recruitment Desk",
       "title": "Malkangiri Municipality Recruitment 2026 – Apply Offline for 11 Swachhasathi, Plant Manager Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8082125554903952229",
+      "id": "art-top-201988981041206791",
       "category": "Jobs & Recruitment Desk",
       "title": "Punjabi University Junior Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4659683857809239936",
+      "id": "art-top-4494360650573966626",
       "category": "Jobs & Recruitment Desk",
       "title": "Punjabi University Senior Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-643322331400709415",
+      "id": "art-edt-5295976788188453326",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5193887304467589889",
+      "id": "art-edt-8515484586861097486",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4026031796188532288",
+      "id": "art-edt-3429546207167094560",
       "category": "Admit Cards & Exam Desk",
       "title": "PSSSB JE Admit Card 2026 OUT: Direct Link to Download Junior Engineer Hall Ticket PDF at sssb.punjab.gov.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-294157906836104338",
+      "id": "art-edt-177301563139229536",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1496212577854618996",
+      "id": "art-edt-8930790689344188512",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC APO Mains Exam Date 2026 announced for December 27; check subject-wise timetable, admit card release",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3882348842550257889",
+      "id": "art-edt-7421776118690564021",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out on SAMS Portal; Check Signatures, Verification Rules",
       "tag": "REPORTED",
@@ -409,79 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6323316467526889834",
+      "id": "art-eco-1300462202571330406",
       "category": "Economy & Industry Hiring",
-      "title": "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies",
+      "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The India Forum",
+      "body": "The Long Wait by India’s Educated Youth for a Decent Job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 1 hour ago"
+        "Source: The India Forum",
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-3934825670036366126",
+      "id": "art-eco-7566894682930158144",
       "category": "Economy & Industry Hiring",
-      "title": "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-680749904462967955",
-      "category": "Economy & Industry Hiring",
-      "title": "Cover Story | Born To Earn, Destined To Pay Taxes: The Story Of India's Salaried Class",
-      "tag": "REPORTED",
-      "sources": "Outlook India",
-      "body": "Cover Story | Born To Earn, Destined To Pay Taxes: The Story Of India's Salaried Class. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Outlook India",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6042354827669264074",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-7567786075387188474",
-      "category": "Economy & Industry Hiring",
-      "title": "AI engineers earn Rs 42 lakh median salary, twice the pay of software engineers",
+      "title": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "AI engineers earn Rs 42 lakh median salary, twice the pay of software engineers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 2 days ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-3510698947953344578",
+      "id": "art-eco-6138884177514924167",
       "category": "Economy & Industry Hiring",
-      "title": "Michelle Yeung, 29, quit her $250,000 software engineering job in New York, invested $200,000 in a matcha",
+      "title": "IBM News Today, Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Michelle Yeung, 29, quit her $250,000 software engineering job in New York, invested $200,000 in a matcha. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Jagran Josh",
+      "body": "IBM News Today, Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 6 hours ago"
+        "Source: Jagran Josh",
+        "Timeline: 36 minutes ago"
       ]
     },
     {
-      "id": "art-gov-5221533034999810920",
+      "id": "art-eco-7256877694234551744",
+      "category": "Economy & Industry Hiring",
+      "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6094709598959627130",
+      "category": "Economy & Industry Hiring",
+      "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4660960330021309095",
+      "category": "Economy & Industry Hiring",
+      "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
+      "tag": "REPORTED",
+      "sources": "BusinessLine",
+      "body": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BusinessLine",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1431506006984034208",
       "category": "Governance & Schemes Desk",
       "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Apply Online Ends Today",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2877178190427240583",
+      "id": "art-gov-8277204243939305836",
       "category": "Governance & Schemes Desk",
       "title": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-663084801154982071",
+      "id": "art-gov-7239822269175710997",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -513,43 +513,43 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3989494378768278391",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Station Master Exam Date 2026 Out For 1265 Posts, Exam in Feb 2027",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "RRB Station Master Exam Date 2026 Out For 1265 Posts, Exam in Feb 2027. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
         "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-8929098287991100065",
+      "id": "art-gov-8492672674134901181",
       "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
+      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
+        "Source: AglaSem News",
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-3304888508837673978",
+      "id": "art-gov-1891165692132084390",
       "category": "Governance & Schemes Desk",
-      "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
+      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
+        "Source: Sakshi Education",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6398776708527242799",
-      "category": "Governance & Schemes Desk",
-      "title": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 10 hours ago"
       ]
     }
   ]
