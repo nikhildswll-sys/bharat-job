@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-upsrlm-17-12-2617-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "17/12/2617/12/2026",
+        "title": "UPSRLM",
+        "post_name": "UPSRLM Vacancy 2026 - 63 DEO, Account Assistant and More PostsUPSRLM Vacancy 2026",
+        "vacancies": "DEO, Account Assistant and More – 63 Posts",
+        "qualification": "63 Posts",
+        "last_date": "-",
+        "notification_url": "https://srlm.up.gov.in/site/writereaddata/UploadNews/pdf/UPSRLMVacancyNotification4th.pdf",
+        "apply_url": "http://www.srlm.up.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-upprpb-17-12-2617-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, DNB, MS/MD, M.Ch, DM",
         "notification_url": "https://www.aiimsrbl.edu.in",
         "apply_url": "https://www.aiimsrbl.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-iocl-09-12-2609-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "09/12/2609/12/2026",
-        "title": "IOCL",
-        "post_name": "IOCL Vacancy 2026 - 59 Trade Apprentice, Technician Apprentice PostsIOCL Vacancy 2026",
-        "vacancies": "Trade Apprentice, Technician Apprentice – 59 Posts",
-        "qualification": "59 Posts",
-        "last_date": "B.A, B.Com, B.Sc, Diploma, ITI",
-        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
-        "apply_url": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
         "status": "Application Open"
     },
     {
