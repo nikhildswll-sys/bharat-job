@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3526797642196781643",
+      "id": "art-top-3653969158071032985",
       "category": "Jobs & Recruitment Desk",
       "title": "NBT Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NBT Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6611652280584726270",
+      "id": "art-top-4210419332359795336",
       "category": "Jobs & Recruitment Desk",
       "title": "NCCS Recruitment 2026 – Apply Offline for 4 LDC, Telecom Assistant, Junior Engineer Posts",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9000040887073775937",
-      "category": "Jobs & Recruitment Desk",
-      "title": "C-DIT Recruitment 2026: 11 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "C-DIT Recruitment 2026: 11 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3134171654103787209",
+      "id": "art-top-8496466344737748692",
       "category": "Jobs & Recruitment Desk",
       "title": "UPPRPB Recruitment 2026: 151 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPPRPB Recruitment 2026: 151 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5449463462734780475",
+      "id": "art-top-2180784982206852529",
       "category": "Jobs & Recruitment Desk",
       "title": "Siddipet District Recruitment 2026 – Apply Offline for 30 Junior Assistant, Typist and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6112723228193348330",
+      "id": "art-top-6260772658799963003",
       "category": "Jobs & Recruitment Desk",
       "title": "Pondicherry University Guest Faculty (Philosophy) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Pondicherry University Guest Faculty (Philosophy) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3052282682670800011",
+      "id": "art-top-3651070326743815344",
       "category": "Jobs & Recruitment Desk",
       "title": "Mancherial District Recruitment 2026 – Apply Offline for 16 Junior Assistant, Mali and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6412158673176723253",
+      "id": "art-top-8436479433008327982",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIIT Kottayam Recruitment 2026: 2 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIIT Kottayam Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2826111200180147260",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here",
       "tag": "REPORTED",
@@ -349,31 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3034074679045646348",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RPSC APO Exam Date 2026 OUT: Check Exam Schedule and Admit Card Download at rpsc.rajasthan.gov.in",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RPSC APO Exam Date 2026 OUT: Check Exam Schedule and Admit Card Download at rpsc.rajasthan.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7811484683176387725",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: India Today",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6161421910303695707",
+      "id": "art-edt-2854554315110575988",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +361,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2487371917902674841",
+      "id": "art-edt-6444586256918588880",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RPSC APO Exam Date 2026 OUT: Check Exam Schedule and Admit Card Download at rpsc.rajasthan.gov.in",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "RPSC APO Exam Date 2026 OUT: Check Exam Schedule and Admit Card Download at rpsc.rajasthan.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-901397211074174506",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: India Today",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8889675487111129907",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out on SAMS Portal; Check Signatures, Verification Rules",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6314076348763563133",
+      "id": "art-edt-5092911589731641811",
       "category": "Admit Cards & Exam Desk",
-      "title": "MP TET Admit Card 2026 Out, Download Here",
+      "title": "ICAI CA Intermediate January 2027 admit card released; check direct link to download hall ticket",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "MP TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "ICAI CA Intermediate January 2027 admit card released; check direct link to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 5 hours ago"
+        "Source: Moneycontrol.com",
+        "Published: 52 minutes ago"
       ]
     },
     {
-      "id": "art-eco-6304498122542810465",
+      "id": "art-eco-6965803301251015939",
       "category": "Economy & Industry Hiring",
       "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "The Long Wait by India’s Educated Youth for a Decent Job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The India Forum",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-1493423161052570821",
+      "id": "art-eco-4393283108172780752",
       "category": "Economy & Industry Hiring",
       "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5305057292617635153",
+      "id": "art-eco-8576160725540314033",
+      "category": "Economy & Industry Hiring",
+      "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7378710862958471822",
       "category": "Economy & Industry Hiring",
       "title": "Do India’s biggest cities offer the best job conditions?",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3633869212319740039",
+      "id": "art-eco-134478021318600368",
       "category": "Economy & Industry Hiring",
       "title": "IBM Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
       "tag": "REPORTED",
@@ -457,31 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7633693919786770861",
+      "id": "art-eco-8216903403988896592",
       "category": "Economy & Industry Hiring",
-      "title": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
+      "title": "India's employment needs cannot be met by IT and GCCs | Policy Circle",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Policy Circle",
+      "body": "India's employment needs cannot be met by IT and GCCs | Policy Circle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 2 hours ago"
+        "Source: Policy Circle",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-5303496143027948796",
-      "category": "Economy & Industry Hiring",
-      "title": "IBM cuts 230 jobs in Costa Rica, shifts management responsibilities to India: Report",
-      "tag": "REPORTED",
-      "sources": "CNBC TV18",
-      "body": "IBM cuts 230 jobs in Costa Rica, shifts management responsibilities to India: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: CNBC TV18",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7031909158968836330",
+      "id": "art-gov-8264166533044206185",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-805724146753370157",
+      "id": "art-gov-1323061934475167479",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -505,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-124098080666894041",
+      "id": "art-gov-5387820448585775674",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5920257223775730412",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here",
       "tag": "CONFIRMED",
@@ -513,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-8597991298379344270",
+      "id": "art-gov-8772215855015045697",
       "category": "Governance & Schemes Desk",
       "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
       "tag": "CONFIRMED",
@@ -529,19 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9132643466677626200",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6699047081005410264",
+      "id": "art-gov-5627783765837841222",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Date Sheet 2027: Class 12 Subject Wise Time Table PDF for Science, Commerce and Arts",
       "tag": "CONFIRMED",

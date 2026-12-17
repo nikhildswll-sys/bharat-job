@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-esic-17-12-2617-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "17/12/2617/12/2026",
+        "title": "ESIC",
+        "post_name": "ESIC Vacancy 2026 - 32 Senior Resident PostsESIC Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 32 Posts",
+        "qualification": "32 Posts",
+        "last_date": "MBBS, DNB",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Request_for_Senior_Resident_Interview_Advertisement_Esic_MC_amp_Hospital_Noida_1797493589.pdf",
+        "apply_url": "https://esic.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-upsrlm-17-12-2617-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-aiims-raebareli-09-12-2609-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "09/12/2609/12/2026",
-        "title": "AIIMS Raebareli",
-        "post_name": "AIIMS Raebareli Vacancy 2026 - 82 Professor, Associate Professor and More PostsAIIMS Raebareli Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 82 Posts",
-        "qualification": "82 Posts",
-        "last_date": "MBBS, DNB, MS/MD, M.Ch, DM",
-        "notification_url": "https://www.aiimsrbl.edu.in",
-        "apply_url": "https://www.aiimsrbl.edu.in",
         "status": "Application Open"
     },
     {
