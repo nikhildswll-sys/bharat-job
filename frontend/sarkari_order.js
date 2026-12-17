@@ -7,6 +7,7 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant-2026",
     "rssb-junior-engineer-2026",
     "afcat-01-2027-nov26",
+    "haryana-htet-2027",
     "bseb-deled-2027",
     "bank-of-maharashtra-generalist-officer-2026",
     "up-police-sub-inspector-dec26",
@@ -24,8 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-coast-guard-01-2028-batch",
     "uksssc-police-constable-2026",
     "bpsc-district-arts-culture-officer-2026",
-    "bpsc-exploration-excavation-officer-assistant-director-2026",
-    "up-tablet-laptop-e-kyc-portal-2026"
+    "bpsc-exploration-excavation-officer-assistant-director-2026"
   ],
   "admit_cards": [
     "isro-ursc-various-post-2026",
