@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "BHEL Recruitment 2026 – Apply Offline for 11 Fitter, Machinist and More Posts",
+    "title": "HPRCA Recruitment 2026 – Apply Online for 232 Sub Fire Officer, Fireman Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 17 December 2026",
-    "content": "BHEL Recruitment 2026 – Apply Offline for 11 Fitter, Machinist and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "HPRCA Recruitment 2026 – Apply Online for 232 Sub Fire Officer, Fireman Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -89,6 +89,20 @@ window.ROZGAR_EPAPER_DATA = {
     ]
   },
   "jobs_table": [
+    {
+      "recruitment": "ASRB ICAR Technical Assistant Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "RSSB Junior Engineer Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
     {
       "recruitment": "AFCAT 01/2027 Recruitment 2026",
       "posts": "Check Notice",
@@ -160,13 +174,6 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "ASRB ICAR Technical Assistant Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "BPSC AGEQD Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Indian Coast Guard AC 01/2027 Batch Result 2025",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3451983859017065453",
+      "id": "art-top-5575220003391412587",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CEC Matron Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CEC Matron Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1274055657808185603",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BHEL Recruitment 2026 – Apply Offline for 11 Fitter, Machinist and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BHEL Recruitment 2026 – Apply Offline for 11 Fitter, Machinist and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6126620690270190882",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Sports Coach Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HPRCA Sports Coach Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 27 minutes ago",
+        "Reported: 37 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9192390911434168040",
+      "id": "art-top-944369533688912480",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT (ISM) Dhanbad Institute Post-Doctoral Fellowship Recruitment 2026 – Apply Online for 15 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT (ISM) Dhanbad Institute Post-Doctoral Fellowship Recruitment 2026 – Apply Online for 15 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6408395045692081619",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Recruitment 2026 – Apply Online for 13 Assistant Registrar, Counsellor and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7869151753461967440",
+      "id": "art-top-5395534012913132426",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6313306880870273426",
+      "id": "art-top-1803725279364014827",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts",
       "tag": "CONFIRMED",
@@ -298,46 +337,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3694176472826204054",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Tirupati Recruitment 2026: 2 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Tirupati Recruitment 2026: 2 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "id": "art-edt-14716964746639175",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Source: Shiksha.com",
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-top-7952635054499081341",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UPSC CBI DSP LDCE 2027 Notification Out - Apply Online For 14 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UPSC CBI DSP LDCE 2027 Notification Out - Apply Online For 14 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 52 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2126655800461747865",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Delhi Recruitment 2026: 6 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Delhi Recruitment 2026: 6 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6123423686249261404",
+      "id": "art-edt-4472451959825958462",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -349,19 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6840802708154719381",
+      "id": "art-edt-7097941786362419154",
       "category": "Admit Cards & Exam Desk",
-      "title": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here",
+      "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "MP TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
+        "Source: Adda247",
         "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-8102747178138691462",
+      "id": "art-edt-2460145107688995238",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
       "tag": "REPORTED",
@@ -373,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3744511702326438640",
+      "id": "art-edt-397935043883684361",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5058809672361810054",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026: Exam date 2026 revised, TGT, PGT and Principal CBT starts December 21, hall tickets soon",
       "tag": "REPORTED",
@@ -385,31 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5802418013912822884",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
+      "id": "art-eco-8045764224251173871",
+      "category": "Economy & Industry Hiring",
+      "title": "Do India’s biggest cities offer the best job conditions?",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Livemint",
+      "body": "Do India’s biggest cities offer the best job conditions?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 18 hours ago"
+        "Source: Livemint",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-2013709815439037555",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP TET Admit Card 2026 Out, Download Here",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "MP TET Admit Card 2026 Out, Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6627474062390996300",
+      "id": "art-eco-6942593446710236205",
       "category": "Economy & Industry Hiring",
       "title": "India's employment needs cannot be met by IT and GCCs | Policy Circle",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6774510727783982611",
+      "id": "art-eco-6802500896440854972",
       "category": "Economy & Industry Hiring",
       "title": "'People over machines': US Democrats propose 10-point AI Bill of Rights to secure jobs",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7612414691803151636",
+      "id": "art-eco-4736800824039380187",
       "category": "Economy & Industry Hiring",
       "title": "AI engineers in India are cashing in except women are left 19% behind",
       "tag": "REPORTED",
@@ -445,31 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8666247186174224366",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to...",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8629867677159423416",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Employment Rate Hits 12-Month High In November",
-      "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "India's Employment Rate Hits 12-Month High In November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW People",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7322746641531901185",
+      "id": "art-eco-4734419953149566352",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6492430081447560635",
+      "id": "art-eco-1083082087308900171",
+      "category": "Economy & Industry Hiring",
+      "title": "India-EU FTA Decoded: Duty-Free Exports, Jobs In Europe, And A 22-Year Safety Net. What’s In The Deal",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "India-EU FTA Decoded: Duty-Free Exports, Jobs In Europe, And A 22-Year Safety Net. What’s In The Deal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6158885168836059579",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4835335404654670771",
+      "id": "art-gov-94923026953034439",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8427409444693777333",
+      "id": "art-gov-29610908703007088",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6968973920641706174",
+      "id": "art-gov-2481563548902214732",
       "category": "Governance & Schemes Desk",
       "title": "KVS NVS TGT PGT Result 2026 Out at kvs.gov.in: Download Trained Graduate Teacher PDF Link Active Here",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2331885795201450723",
+      "id": "art-gov-102929424167404729",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8626641195444047645",
+      "id": "art-gov-8411011138869316160",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
       "tag": "CONFIRMED",

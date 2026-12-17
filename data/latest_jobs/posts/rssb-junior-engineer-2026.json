@@ -4,18 +4,18 @@
   "source_url": "https://sarkariresult.com.cm/rssb-junior-engineer-2026/",
   "category_id": "latest_jobs",
   "title": "RSSB Junior Engineer Recruitment 2026",
-  "short_title": "RSSB Junior Engineer Online Form 2026 - Re-Open",
+  "short_title": "RSSB Junior Engineer Online Form 2026 - Last Date Today",
   "organization": "RSSB Junior Engineer",
   "post_date": "",
   "update_date": "",
-  "short_info": "Rajasthan Staff Selection Board (RSSB),has released anotificationon itsofficial websitefor the recruitment ofJunior Engineer (JE)Posts.This recruitment is for1909positions.RSSB Application Formwill start on18 November 2026& the candidates can apply until17 December 2026. Minimum age required is18 Years & The Maximum Age Is 40 Years as on 01 January 2027.Candidates must check the complete details forRSSB Junior Engineer Recruitment 2026.which has given below.(Advt. No. 10/2026)",
+  "short_info": "Rajasthan Staff Selection Board (RSSB),has released anotificationon itsofficial websitefor the recruitment ofJunior Engineer (JE)Posts.This recruitment is for1909positions.RSSB Application Formhas started on18 November 2026& the candidates can apply until17 December 2026. Minimum age required is18 Years & The Maximum Age Is 40 Years as on 01 January 2027.Candidates must check the complete details forRSSB Junior Engineer Recruitment 2026.which has given below.(Advt. No. 10/2026)",
   "total_vacancies": "1909 Posts",
   "important_dates": {
     "Online Apply Start Date": "16 August 2026",
     "Online Apply Last Date": "17 December 2026",
     "Last Date For Fee Payment": "17 December 2026",
     "Re-Open Online Apply Start Date": "18 November 2026",
-    "Exam Date": "03 – 05 February 2026",
+    "Exam Date": "Notify Later",
     "Admit Card": "Before Exam",
     "Result Date": "Will Be Updated Here Soon"
   },
@@ -43,7 +43,15 @@
   "how_to_apply": [],
   "selection_procedure": "Written Exam Document Verification Medical Examination",
   "important_links": {
-    "apply_online": [],
+    "apply_online": [
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://sso.rajasthan.gov.in/signin",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
     "download_notification": [
       {
         "label": "Check Form Re-Open Notice",
@@ -94,6 +102,13 @@
       "label": "17 December 2026",
       "text": "Click Here",
       "url": "https://rssb.rajasthan.gov.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Apply Online Link",
+      "text": "Click Here",
+      "url": "https://sso.rajasthan.gov.in/signin",
       "is_pdf": false,
       "is_official_portal": true
     },

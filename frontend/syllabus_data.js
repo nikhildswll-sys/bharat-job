@@ -1,9 +1,9 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "17 December 2026, 05:11 IST",
+  "updated_at": "17 December 2026, 05:21 IST",
   "total": 8,
   "syllabus": [
     {
-      "title": "ASRB ICAR Technical Assistant Online Form 2026",
+      "title": "ASRB ICAR Technical Assistant Online Form 2026 – Last Date Today",
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
       "slug": "asrb-icar-technical-assistant",
