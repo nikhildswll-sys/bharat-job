@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 5
+        "count": 4
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -810,23 +810,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "rajasthan-rssb-18-11-2618-11-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "18/11/2618/11/2026",
-        "title": "RSSB",
-        "post_name": "RSSB Vacancy 2026 - 1909 Junior Engineer PostsRSSB Junior Engineer Vacancy 2026",
-        "vacancies": "Junior Engineer – 1909 Posts",
-        "qualification": "1909 Posts",
-        "last_date": "B.Tech/B.E, Diploma",
-        "notification_url": "https://rssb.rajasthan.gov.in/storage/advertisement_item/1794922282.pdf",
-        "apply_url": "https://sso.rajasthan.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "mp-pdtc-mpmkvvcl-11-12-2611-12-2026",
         "state_id": "mp",
         "state_name": "Madhya Pradesh",
@@ -1218,23 +1201,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-aees-14-12-2614-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "14/12/2614/12/2026",
-        "title": "AEES",
-        "post_name": "AEES Vacancy 2026 - 71 Post Graduate Teacher (PGT) and Trained Graduate Teacher (TGT) PostsAEES Vacancy 2026",
-        "vacancies": "Post Graduate Teacher (PGT) and Trained Graduate Teacher (TGT) – 71 Posts",
-        "qualification": "71 Posts",
-        "last_date": "B.Sc, M.Sc, B.A, B.Ed",
-        "notification_url": "https://www.aees.gov.in/DOCUMENTS/rv/PGT%20%20TGT%20promotion%20circular%20for%20vacancy%20year%202025.pdf",
-        "apply_url": "https://www.aees.gov.in",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-exim-bank-12-12-2612-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1283,6 +1249,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI",
         "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NAPS09122026.pdf",
         "apply_url": "https://www.drdo.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-tmc-09-12-2609-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "09/12/2609/12/2026",
+        "title": "TMC",
+        "post_name": "TMC Vacancy 2026 - 30 Multiskilled (Ward Boy), Multiskilled (Ayah) PostsTMC Vacancy 2026",
+        "vacancies": "Multiskilled (Ward Boy), Multiskilled (Ayah) – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=T151onK6HC4xrvAxkpTlmQ==",
+        "apply_url": "https://tmc.gov.in",
         "status": "Application Open"
     },
     {
