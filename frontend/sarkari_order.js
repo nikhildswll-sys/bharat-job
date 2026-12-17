@@ -56,12 +56,12 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "results": [
     "railway-rrb-alp-2026",
+    "kvs-nvs-teaching-non-teaching-2026",
     "upsssc-pet-2026",
     "up-co-operative-bank-various-post-2026",
     "2026-ssc-cpo-si-sep26",
     "indian-coast-guard-ac-01-2027-batch-result-2025",
     "ibps-so-xvi-2026",
-    "kvs-nvs-teaching-non-teaching-2026",
     "uptet-2026",
     "ssc-chte-2025",
     "allahabad-high-court-ro-aro-ca-2026",
