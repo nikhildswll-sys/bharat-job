@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2419994880399635585",
+      "id": "art-top-5888253991612102135",
       "category": "Jobs & Recruitment Desk",
       "title": "RGNUL Vice-Chancellor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RGNUL Vice-Chancellor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 58 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2207561362265398746",
+      "id": "art-top-4853764677227367169",
       "category": "Jobs & Recruitment Desk",
       "title": "Shivaji University Recruitment 2026: 6 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Shivaji University Recruitment 2026: 6 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8926274072326936071",
+      "id": "art-top-1293013409448600384",
       "category": "Jobs & Recruitment Desk",
       "title": "SI-MET Recruitment 2026: 2 Lecturer & Tutor Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SI-MET Recruitment 2026: 2 Lecturer & Tutor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4600583273990729588",
+      "id": "art-top-2247820818814384676",
       "category": "Jobs & Recruitment Desk",
       "title": "ILBS Project Assistant Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8439708516465676345",
+      "id": "art-top-5367440358328443490",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Bhubaneswar Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7348143316565742000",
+      "id": "art-top-811239922213206313",
       "category": "Jobs & Recruitment Desk",
       "title": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5496374536104003687",
+      "id": "art-top-148374631286497636",
       "category": "Jobs & Recruitment Desk",
-      "title": "District Health Society Salem Recruitment 2026: 11 Posts, Offline Form",
+      "title": "NRLM Karnataka Block Technical Coordinator Recruitment 2026",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "District Health Society Salem Recruitment 2026: 11 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NRLM Karnataka Block Technical Coordinator Recruitment 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3526401670495284666",
+      "id": "art-edt-5970014078514158578",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 12 hours ago"
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-edt-3653641055567671481",
+      "id": "art-edt-886642479775864233",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check",
       "tag": "REPORTED",
@@ -357,35 +357,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8331104540569851954",
-      "category": "Admit Cards & Exam Desk",
-      "title": "SLAT 1 Admit Card 2027 Released: Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Sakshi Education",
-      "body": "SLAT 1 Admit Card 2027 Released: Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Sakshi Education",
         "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-1633944054918440828",
+      "id": "art-edt-6880578846542251664",
       "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
+      "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link soon",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: Yesterday"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-5627677872188471598",
+      "id": "art-edt-7104673283678524750",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CHSE Odisha Plus Two Admit Card 2027 Out on SAMS Portal; Check Signatures, Verification Rules",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "CHSE Odisha Plus Two Admit Card 2027 Out on SAMS Portal; Check Signatures, Verification Rules. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Telegraph India",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3675218395933613096",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4232359533071847805",
+      "id": "art-edt-2613936904656282591",
       "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
+      "title": "RPSC APO Mains Exam Date 2026 announced for December 27; check subject-wise timetable, admit card release",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "RPSC APO Mains Exam Date 2026 announced for December 27; check subject-wise timetable, admit card release. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: Yesterday"
+        "Source: The Times of India",
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-3342067637655052287",
+      "id": "art-eco-7365994212797959111",
       "category": "Economy & Industry Hiring",
       "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4417854130560194018",
+      "id": "art-eco-7863333075394426717",
       "category": "Economy & Industry Hiring",
       "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5743793108383777805",
+      "id": "art-eco-7596841447605681277",
+      "category": "Economy & Industry Hiring",
+      "title": "IBM Cuts 230 Jobs In Costa Rica, India In Focus",
+      "tag": "REPORTED",
+      "sources": "BW People",
+      "body": "IBM Cuts 230 Jobs In Costa Rica, India In Focus. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW People",
+        "Timeline: 57 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-7647173704240766658",
       "category": "Economy & Industry Hiring",
       "title": "IBM News Today, Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8076781652968573317",
+      "id": "art-eco-4552294885161347954",
       "category": "Economy & Industry Hiring",
       "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7295867744797275822",
+      "id": "art-eco-6483532286128977599",
       "category": "Economy & Industry Hiring",
       "title": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
       "tag": "REPORTED",
@@ -469,87 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6589445134982433484",
-      "category": "Economy & Industry Hiring",
-      "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
-      "tag": "REPORTED",
-      "sources": "BusinessLine",
-      "body": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BusinessLine",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8949428366276192661",
+      "id": "art-gov-8101511434004288364",
       "category": "Governance & Schemes Desk",
-      "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
+      "title": "Year Ender 2026: Uttar Pradesh's Biggest Government Schemes, Policies and Benefits Explained; Check All Major UP Yojanas",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Year Ender 2026: Uttar Pradesh's Biggest Government Schemes, Policies and Benefits Explained; Check All Major UP Yojanas. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 9 hours ago"
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-8202143794833678694",
+      "id": "art-gov-6973336872945403273",
       "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
+      "title": "Govt Should Accord Top Priority To Tribal Welfare: Telangana Governor",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Govt Should Accord Top Priority To Tribal Welfare: Telangana Governor. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
+        "Source: Deccan Chronicle",
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-3304224930721949743",
+      "id": "art-gov-3791404282219293933",
       "category": "Governance & Schemes Desk",
-      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
+      "title": "Ministry of Skill Development and Entrepreneurship celebrates India’s achievement in poverty reduction; acknowledges contribution of officers, staff, stakeholders and beneficiaries",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Press Information Bureau",
+      "body": "Ministry of Skill Development and Entrepreneurship celebrates India’s achievement in poverty reduction; acknowledges contribution of officers, staff, stakeholders and beneficiaries. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 18 hours ago"
+        "Source: Press Information Bureau",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-5189074453273890705",
+      "id": "art-gov-8972185104782210050",
       "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
+      "title": "Over 50,000 state youth join workforce every year: Govt",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Meghalayan Express",
+      "body": "Over 50,000 state youth join workforce every year: Govt. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
+        "Source: The Meghalayan Express",
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-3583997415580016859",
+      "id": "art-gov-7399198915184428077",
       "category": "Governance & Schemes Desk",
-      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
+      "title": "UK PM's 10-year plan: Promises fund rail fare cuts and free youth bus travel through £550 million in savin",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Economic Times",
+      "body": "UK PM's 10-year plan: Promises fund rail fare cuts and free youth bus travel through £550 million in savin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
+        "Source: The Economic Times",
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-4234441884818312446",
+      "id": "art-gov-6281326294643953232",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "NextGen: Morocco youth unemployment at 30.5% tests first-job plan",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DNE Africa",
+      "body": "NextGen: Morocco youth unemployment at 30.5% tests first-job plan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 10 hours ago"
+        "Source: DNE Africa",
+        "Update: 22 hours ago"
       ]
     }
   ]
