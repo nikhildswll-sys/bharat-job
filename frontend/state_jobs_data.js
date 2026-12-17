@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-upprpb-17-12-2617-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "17/12/2617/12/2026",
+        "title": "UPPRPB",
+        "post_name": "UPPRPB Vacancy 2026 - 151 Police Sub Inspector, Police Assistant Sub Inspector and More PostsUPPRPB Vacancy 2026",
+        "vacancies": "Police Sub Inspector, Police Assistant Sub Inspector and More – 151 Posts",
+        "qualification": "151 Posts",
+        "last_date": "Graduate, B.Com, Diploma, PG Diploma",
+        "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
+        "apply_url": "https://uppbpb.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-esic-17-12-2617-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -365,23 +382,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "-",
         "notification_url": "https://srlm.up.gov.in/site/writereaddata/UploadNews/pdf/UPSRLMVacancyNotification4th.pdf",
         "apply_url": "http://www.srlm.up.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-upprpb-17-12-2617-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "17/12/2617/12/2026",
-        "title": "UPPRPB",
-        "post_name": "UPPRPB Vacancy 2026 - 151 Police Sub Inspector, Police Assistant Sub Inspector and More PostsUPPRPB Vacancy 2026",
-        "vacancies": "Police Sub Inspector, Police Assistant Sub Inspector and More – 151 Posts",
-        "qualification": "151 Posts",
-        "last_date": "B.Com, Diploma, PG Diploma",
-        "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
-        "apply_url": "https://uppbpb.gov.in",
         "status": "Application Open"
     },
     {
