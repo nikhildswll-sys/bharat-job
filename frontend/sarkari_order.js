@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "up-cm-kamal-yojana",
     "up-police-constable",
     "uptet-2027-feb-exam",
@@ -24,8 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-si-other-post-2026",
     "indian-coast-guard-01-2028-batch",
     "uksssc-police-constable-2026",
-    "bpsc-district-arts-culture-officer-2026",
-    "bpsc-exploration-excavation-officer-assistant-director-2026"
+    "bpsc-district-arts-culture-officer-2026"
   ],
   "admit_cards": [
     "isro-ursc-various-post-2026",
