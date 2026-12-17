@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-asmc-bahraich-17-12-2617-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "17/12/2617/12/2026",
+        "title": "ASMC Bahraich",
+        "post_name": "ASMC Bahraich Vacancy 2026 - 56 Professor, Associate Professor and More PostsASMC Bahraich Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 56 Posts",
+        "qualification": "56 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/12/17974889361492.pdf",
+        "apply_url": "https://www.asmcbrh.edu.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-upprpb-17-12-2617-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Graduate, Post Graduate, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-programme-officer-muzaffar-09-12-2609-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "09/12/2609/12/2026",
-        "title": "District Programme Officer Muzaffarnagar",
-        "post_name": "District Programme Officer Muzaffarnagar Vacancy 2026 - 250 Anganwadi Sahayika PostsDistrict Programme Officer Muzaffarnagar Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 250 Posts",
-        "qualification": "250 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
         "status": "Application Open"
     },
     {
