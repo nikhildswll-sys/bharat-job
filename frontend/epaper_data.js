@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates",
+    "title": "JKSSB Recruitment 2026: Apply Online Begins for 130 Cadre Posts; Check Eligibility & Direct Link Here",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 18 December 2026",
-    "content": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Jagran Josh • 18 December 2026",
+    "content": "JKSSB Recruitment 2026: Apply Online Begins for 130 Cadre Posts; Check Eligibility & Direct Link Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1164338025079132092",
+      "id": "art-top-8387692968668177162",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+      "title": "PAU Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "PAU Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6533628841094286501",
+      "id": "art-top-1430384376019582017",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Exam Date 2026 Out For 1265 Posts, Exam in Feb 2027",
+      "title": "KGMU Recruitment 2026: 13 Posts, Offline Form",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB Station Master Exam Date 2026 Out For 1265 Posts, Exam in Feb 2027. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "KGMU Recruitment 2026: 13 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
-        "Reported: 27 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7901497502657452558",
+      "id": "art-top-6561351876849212305",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Isolated Categories Exam Date 2027 OUT: Download CEN 09/2026 Exam Schedule Notice PDF Here",
+      "title": "KGMU Recruitment 2026 – Walkin for 2 Accountant, Office Clerk Posts",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Isolated Categories Exam Date 2027 OUT: Download CEN 09/2026 Exam Schedule Notice PDF Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "KGMU Recruitment 2026 – Walkin for 2 Accountant, Office Clerk Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 14 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4056503788276879097",
+      "id": "art-top-3187848099701449357",
       "category": "Jobs & Recruitment Desk",
-      "title": "IBPS RRB PO Mains Admit Card 2026 Out @ibps.in, Download Hall Ticket and Exam Schedule",
+      "title": "Indian Navy 10+2 B.Tech Cadet Entry Recruitment 2026-27 - Apply Online for 60 Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "IBPS RRB PO Mains Admit Card 2026 Out @ibps.in, Download Hall Ticket and Exam Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Indian Navy 10+2 B.Tech Cadet Entry Recruitment 2026-27 - Apply Online for 60 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 1 hour ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7995987928203999293",
+      "id": "art-top-40717586645452132",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Isolated Categories Exam Date 2026 Out, CBT on 11 and 12 January 2027, Download Notice",
+      "title": "Malkangiri Municipality Recruitment 2026 – Apply Offline for 11 Swachhasathi, Plant Manager Posts",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB Isolated Categories Exam Date 2026 Out, CBT on 11 and 12 January 2027, Download Notice. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Malkangiri Municipality Recruitment 2026 – Apply Offline for 11 Swachhasathi, Plant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6393810495099484445",
+      "id": "art-top-147543187293540936",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate City Intimation Slip 2026 Out, Check Your Exam City and Centre Name",
+      "title": "Punjabi University Junior Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB NTPC Graduate City Intimation Slip 2026 Out, Check Your Exam City and Centre Name. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Punjabi University Junior Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1856683819979903946",
+      "id": "art-top-6378344271166834515",
       "category": "Jobs & Recruitment Desk",
-      "title": "Gujarat Police Vacancy 2026 Out For 13,152 at gprb.gujarat.gov.in, Apply Online Last Day Today",
+      "title": "Punjabi University Senior Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Gujarat Police Vacancy 2026 Out For 13,152 at gprb.gujarat.gov.in, Apply Online Last Day Today. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Punjabi University Senior Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6280089875016722428",
+      "id": "art-edt-398022047680211464",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6844854723812992398",
+      "id": "art-edt-4794791537932195025",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7146611395047106898",
+      "id": "art-edt-4801312223592486610",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT 1 Admit Card 2027 Released: Download Hall Ticket",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SLAT 1 Admit Card 2027 Released: Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Sakshi Education",
-        "Published: 10 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-2384574375740712725",
+      "id": "art-edt-4926690769604185694",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
       "tag": "REPORTED",
@@ -385,31 +385,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-727930531772842155",
+      "id": "art-edt-2764468055802367995",
       "category": "Admit Cards & Exam Desk",
-      "title": "PSSSB JE Admit Card 2026 OUT: Direct Link to Download Junior Engineer Hall Ticket PDF at sssb.punjab.gov.in",
+      "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "PSSSB JE Admit Card 2026 OUT: Direct Link to Download Junior Engineer Hall Ticket PDF at sssb.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 7 hours ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-5255134488002690639",
+      "id": "art-edt-4268851585115308034",
       "category": "Admit Cards & Exam Desk",
-      "title": "RPSC APO Mains Exam Date 2026 announced for December 27; check subject-wise timetable, admit card release",
+      "title": "Punjab Lecturer Cadre Admit Card 2026, Download PDF",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "RPSC APO Mains Exam Date 2026 announced for December 27; check subject-wise timetable, admit card release. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "Punjab Lecturer Cadre Admit Card 2026, Download PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: 11 hours ago"
+        "Source: Adda247",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-3841238744293237916",
+      "id": "art-eco-8261964643277396155",
       "category": "Economy & Industry Hiring",
       "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "The Long Wait by India’s Educated Youth for a Decent Job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The India Forum",
-        "Timeline: 13 hours ago"
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-5347460270783902654",
+      "id": "art-eco-5390143544687728733",
       "category": "Economy & Industry Hiring",
       "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4826957525704472745",
+      "id": "art-eco-3219574266507266899",
       "category": "Economy & Industry Hiring",
       "title": "IBM News Today, Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
       "tag": "REPORTED",
@@ -445,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3185700110408421848",
+      "id": "art-eco-4226853611561759382",
       "category": "Economy & Industry Hiring",
-      "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
+      "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
       "tag": "REPORTED",
-      "sources": "BusinessLine",
-      "body": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BusinessLine",
+        "Source: The Economic Times",
         "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-2387477483583112778",
+      "id": "art-eco-6723816357587023252",
       "category": "Economy & Industry Hiring",
       "title": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3170352860234199354",
+      "id": "art-eco-8632428377808346815",
       "category": "Economy & Industry Hiring",
-      "title": "Do India’s biggest cities offer the best job conditions?",
+      "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
       "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Do India’s biggest cities offer the best job conditions?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "BusinessLine",
+      "body": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Livemint",
-        "Timeline: 19 hours ago"
+        "Source: BusinessLine",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-8793069614289845716",
+      "id": "art-gov-3742538890854690391",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -493,31 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4003730865189874521",
-      "category": "Governance & Schemes Desk",
-      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5600398390474368701",
-      "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2775268546906391828",
+      "id": "art-gov-7093527242105718387",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -529,26 +505,50 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4099095441836288915",
+      "id": "art-gov-1042345940320343618",
       "category": "Governance & Schemes Desk",
-      "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
+      "title": "Big Relief For Job Seekers: MP Govt To Fill Over 1.5 Lakh Vacant Posts From January 2027",
       "tag": "CONFIRMED",
-      "sources": "Kenyans.co.ke",
-      "body": "KRB Explains Reports of Officials Soliciting Money From Job Seekers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Daily Jagran",
+      "body": "Big Relief For Job Seekers: MP Govt To Fill Over 1.5 Lakh Vacant Posts From January 2027. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Kenyans.co.ke",
-        "Update: 13 hours ago"
+        "Source: The Daily Jagran",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-1425681454777266897",
+      "id": "art-gov-8307562244390475566",
       "category": "Governance & Schemes Desk",
-      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
+      "title": "RGU Recruitment 2026: 13 Vacancies, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FreeJobAlert.Com",
+      "body": "RGU Recruitment 2026: 13 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5165751364914007339",
+      "category": "Governance & Schemes Desk",
+      "title": "GSSSB Technical Assistant Recruitment 2026 – Apply Online for 25 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GSSSB Technical Assistant Recruitment 2026 – Apply Online for 25 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1306438104426431021",
+      "category": "Governance & Schemes Desk",
+      "title": "Kashmir University Associate Professor Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Kashmir University Associate Professor Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Update: Yesterday"
       ]
     }
