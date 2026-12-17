@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2033092710962838928",
+      "id": "art-top-9155756796767184511",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8457137175031147574",
+      "id": "art-top-8384828707086914541",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4625402364666201173",
+      "id": "art-top-4420712430373553723",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Tirupati Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5670813332232153296",
+      "id": "art-top-2321670211027470874",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-853441863781034763",
+      "id": "art-top-5018357348641271083",
       "category": "Jobs & Recruitment Desk",
       "title": "Taluka Selection Committee, Lohara Revenue Sevak Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8124213004493724846",
+      "id": "art-top-3701511129473028901",
       "category": "Jobs & Recruitment Desk",
       "title": "Taluka Selection Committee, Umarga Mahsul Sevak Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9160618340465190676",
+      "id": "art-top-5292315229005113774",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6913523548590131496",
+      "id": "art-edt-3504706562018117931",
       "category": "Admit Cards & Exam Desk",
       "title": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CA Foundation Admit Card January 2027 Released at eserviecs.icai.org; Get Direct Link for Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 30 minutes ago"
+        "Published: 40 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1718961093520094818",
+      "id": "art-edt-6353151646411239228",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7248904374291870297",
+      "id": "art-edt-4962442866170038780",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-788443875397194439",
+      "id": "art-edt-6421763014475802879",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026: Exam date 2026 revised, TGT, PGT and Principal CBT starts December 21, hall tickets soon",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6570308744427670234",
+      "id": "art-edt-3068402061863253311",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4495914617927780119",
+      "id": "art-edt-2060032944178800974",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-641764900532210382",
+      "id": "art-eco-8825243533670218132",
       "category": "Economy & Industry Hiring",
       "title": "Do India’s biggest cities offer the best job conditions?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8290188222719560301",
+      "id": "art-eco-6211756467519758148",
       "category": "Economy & Industry Hiring",
       "title": "India's employment needs cannot be met by IT and GCCs | Policy Circle",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3554175088562622715",
+      "id": "art-eco-2515802084545728057",
       "category": "Economy & Industry Hiring",
       "title": "'People over machines': US Democrats propose 10-point AI Bill of Rights to secure jobs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4689051121091749390",
+      "id": "art-eco-4177955226533911501",
       "category": "Economy & Industry Hiring",
       "title": "AI engineers in India are cashing in except women are left 19% behind",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-703672495717815881",
+      "id": "art-eco-2143115962428575764",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7185044038718207126",
+      "id": "art-eco-6634320819910974017",
       "category": "Economy & Industry Hiring",
       "title": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to...",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2655472826125459792",
+      "id": "art-gov-4293590136060641586",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8732435393822341293",
+      "id": "art-gov-3867256728838867276",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 41 minutes ago"
+        "Update: 51 minutes ago"
       ]
     },
     {
-      "id": "art-gov-4721785371493029152",
+      "id": "art-gov-2875510668870174835",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8535100012755220801",
+      "id": "art-gov-2993389220052028811",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -529,27 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1316471265642675423",
+      "id": "art-gov-4663104638032953425",
       "category": "Governance & Schemes Desk",
-      "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
+      "title": "KVS NVS TGT PGT Result 2026 Out at kvs.gov.in: Download Trained Graduate Teacher PDF Link Active Here",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "KVS NVS TGT PGT Result 2026 Out at kvs.gov.in: Download Trained Graduate Teacher PDF Link Active Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: 20 hours ago"
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7272427356891521403",
+      "id": "art-gov-7447089608797703189",
       "category": "Governance & Schemes Desk",
-      "title": "PGIMER Recruitment 2026: 47 Group B & C Vacancies, Apply Online",
+      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "PGIMER Recruitment 2026: 47 Group B & C Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
+        "Source: AglaSem News",
+        "Update: 21 hours ago"
       ]
     }
   ]
