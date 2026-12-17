@@ -108,8 +108,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Junior Resident – 220 Posts",
         "qualification": "220 Posts",
         "last_date": "BDS, MBBS",
-        "notification_url": "https://dsssb.delhi.gov.in",
-        "apply_url": "https://dsssb.delhi.gov.in",
+        "notification_url": "https://rrpdocuments.aiimsexams.ac.in/1797432885157-761401498.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261217%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T063034Z&X-Amz-Expires=604800&X-Amz-Signature=7504e6716958562be51b8cab7f92cef49cc3c19d12eebe82bbda6e3db32a64f6&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+        "apply_url": "https://www.aiimsexams.ac.in/advertisement/6b1faea82d7ed01f5539d826",
         "status": "Application Open"
     },
     {
@@ -295,8 +295,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Senior Resident / Senior Demonstrator – 43 Posts",
         "qualification": "43 Posts",
         "last_date": "MBBS",
-        "notification_url": "https://dsssb.delhi.gov.in",
-        "apply_url": "https://dsssb.delhi.gov.in",
+        "notification_url": "https://ucms-bucket-mumbai.s3.ap-south-1.amazonaws.com/notifications/2/194/bb4xYpg0fhL6nDqTdHh9QpKyxazHxHVTnyEgilMV.pdf",
+        "apply_url": "https://www.ucms.ac.in/",
         "status": "Application Open"
     },
     {
@@ -1468,8 +1468,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Driver, Peon and More – 33 Posts",
         "qualification": "33 Posts",
         "last_date": "8TH, Graduate, B.Sc, BDS, D.Pharm, Diploma, DMLT, DNB, GNM, MBBS, MS/MD",
-        "notification_url": "https://sssc.uk.gov.in",
-        "apply_url": "https://sssc.uk.gov.in",
+        "notification_url": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20joshimath.pdf",
+        "apply_url": "https://www.echs.gov.in",
         "status": "Application Open"
     },
     {
