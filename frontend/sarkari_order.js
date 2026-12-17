@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "afcat-01-2027-nov26",
     "up-cm-kamal-yojana",
     "up-police-constable",
     "bseb-deled-2027",
@@ -11,7 +12,6 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-er-apprentice-2026",
     "bpsc-agriculture-various-post-2026",
     "asrb-icar-technical-assistant-2026",
-    "afcat-01-2027-nov26",
     "bpsc-ageqd-2026",
     "uksssc-graduate-level-recruitment-2026",
     "rbi-officer-grade-a-2026",
