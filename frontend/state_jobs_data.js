@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-indian-navy-17-12-2617-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "17/12/2617/12/2026",
+        "title": "Indian Navy",
+        "post_name": "Indian Navy Vacancy 2026 - 60 10+2 B.Tech Cadet Entry PostsIndian Navy 10+2 B.Tech Cadet Entry Vacancy 2026",
+        "vacancies": "10+2 B.Tech Cadet Entry – 60 Posts",
+        "qualification": "60 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf",
+        "apply_url": "https://www.joinindiannavy.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-aiims-delhi-17-12-2617-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -212,23 +229,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, B.Sc, B.Com, B.A, B.B.A",
         "notification_url": "https://webcdn.grid-india.in/files/grdw/2026/12/Advt%20Apprentice%202026-27%20-%20FINAL_196.pdf",
         "apply_url": "https://webcdn.grid-india.in/files/grdw/2026/12/Advt%20Apprentice%202026-27%20-%20FINAL_196.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-indian-navy-14-12-2614-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "14/12/2614/12/2026",
-        "title": "Indian Navy",
-        "post_name": "Indian Navy Vacancy 2026 - 60 10+2 B.Tech Cadet Entry PostsIndian Navy 10+2 B.Tech Cadet Entry Vacancy 2026",
-        "vacancies": "10+2 B.Tech Cadet Entry – 60 Posts",
-        "qualification": "60 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://www.joinindiannavy.gov.in/",
-        "apply_url": "https://www.joinindiannavy.gov.in/",
         "status": "Application Open"
     },
     {
