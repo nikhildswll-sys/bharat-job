@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4076704964329894075",
+      "id": "art-top-1699922464642668121",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8003599577372990285",
+      "id": "art-top-6794111413634055023",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5821643570315171550",
+      "id": "art-top-8363454848566330871",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Tirupati Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3447976467870621320",
+      "id": "art-top-470585323401775072",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7699864606346367070",
+      "id": "art-top-6339447869777184287",
       "category": "Jobs & Recruitment Desk",
       "title": "Taluka Selection Committee, Lohara Revenue Sevak Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4817750668636046004",
+      "id": "art-top-7955443902349960796",
       "category": "Jobs & Recruitment Desk",
       "title": "Taluka Selection Committee, Umarga Mahsul Sevak Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4019988952614729105",
+      "id": "art-top-1313283605624508523",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6342097952372905567",
+      "id": "art-edt-1160212313094646752",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 9 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-2690196758423196724",
+      "id": "art-edt-896183914653920068",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7704279126125072170",
+      "id": "art-edt-4787895863261564118",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1931344824650627558",
+      "id": "art-edt-5356768928843596065",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026: Exam date 2026 revised, TGT, PGT and Principal CBT starts December 21, hall tickets soon",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS Admit Card 2026: Exam date 2026 revised, TGT, PGT and Principal CBT starts December 21, hall tickets soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 16 hours ago"
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-edt-2383921869621289411",
+      "id": "art-edt-4943364541685487006",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3945542146932133325",
+      "id": "art-edt-7385388172166018850",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
@@ -409,55 +409,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3207906289496354621",
+      "id": "art-eco-6914140345936813845",
       "category": "Economy & Industry Hiring",
-      "title": "Tribal protesters demanding land and jobs storm India state parliament",
+      "title": "Do India’s biggest cities offer the best job conditions?",
       "tag": "REPORTED",
-      "sources": "Al Jazeera",
-      "body": "Tribal protesters demanding land and jobs storm India state parliament. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "Do India’s biggest cities offer the best job conditions?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Al Jazeera",
-        "Timeline: 17 hours ago"
+        "Source: Livemint",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-2553944365333975098",
+      "id": "art-eco-1492893365446816732",
       "category": "Economy & Industry Hiring",
-      "title": "How 2026 immigration changes are reshaping 2027 overseas job plans for Indian students",
+      "title": "'People over machines': US Democrats propose 10-point AI Bill of Rights to secure jobs",
       "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "How 2026 immigration changes are reshaping 2027 overseas job plans for Indian students. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "'People over machines': US Democrats propose 10-point AI Bill of Rights to secure jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 4 hours ago"
+        "Source: The Times of India",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-1224031357776527146",
+      "id": "art-eco-3441727736731568013",
       "category": "Economy & Industry Hiring",
-      "title": "Over 47,000 freshers enter formal workforce as tier-2 and tier-3 hiring surges 21%: ISF report",
+      "title": "AI engineers in India are cashing in except women are left 19% behind",
       "tag": "REPORTED",
-      "sources": "EdexLive",
-      "body": "Over 47,000 freshers enter formal workforce as tier-2 and tier-3 hiring surges 21%: ISF report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "AI engineers in India are cashing in except women are left 19% behind. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: EdexLive",
-        "Timeline: 12 hours ago"
+        "Source: India Today",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-54736464604398924",
-      "category": "Economy & Industry Hiring",
-      "title": "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6383306086332263885",
+      "id": "art-eco-8399457750359189050",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
       "tag": "REPORTED",
@@ -465,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-8773934040515387817",
+      "id": "art-eco-248315265914039847",
       "category": "Economy & Industry Hiring",
       "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
       "tag": "REPORTED",
@@ -477,79 +465,91 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ANI News",
-        "Timeline: 19 hours ago"
+        "Timeline: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-321812840443555799",
-      "category": "Governance & Schemes Desk",
-      "title": "Top 8 Government Exams After Class 10",
-      "tag": "CONFIRMED",
-      "sources": "Rediff.com",
-      "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-589229032399787668",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to...",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Rediff.com",
-        "Update: Yesterday"
+        "Source: Moneycontrol.com",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-7436201662222523888",
+      "id": "art-gov-5332881587461535364",
       "category": "Governance & Schemes Desk",
-      "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
+      "title": "NextGen: Morocco youth unemployment at 30.5% tests first-job plan",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DNE Africa",
+      "body": "NextGen: Morocco youth unemployment at 30.5% tests first-job plan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: 20 hours ago"
+        "Source: DNE Africa",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-5972900847939893291",
+      "id": "art-gov-2820691083627421485",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "Madhya Pradesh Youth Year 2027: CM Mohan Yadav Announces 1 Lakh Government Jobs, Two MPPSC Exams",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Indian Masterminds",
+      "body": "Madhya Pradesh Youth Year 2027: CM Mohan Yadav Announces 1 Lakh Government Jobs, Two MPPSC Exams. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5177691236495044322",
-      "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-952091487885805454",
-      "category": "Governance & Schemes Desk",
-      "title": "BPRD Recruitment 2026: Applications Open for 98 Positions Including Superintendent of Police",
-      "tag": "CONFIRMED",
-      "sources": "Udaipur Kiran",
-      "body": "BPRD Recruitment 2026: Applications Open for 98 Positions Including Superintendent of Police. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Udaipur Kiran",
+        "Source: Indian Masterminds",
         "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-9006928105662002735",
+      "id": "art-gov-2334075474808608879",
       "category": "Governance & Schemes Desk",
-      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
+      "title": "CM: Transform Agriculture into Tech-Driven Career for Youth",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Rediff MoneyWiz",
+      "body": "CM: Transform Agriculture into Tech-Driven Career for Youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 21 minutes ago"
+        "Source: Rediff MoneyWiz",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5354858656288140087",
+      "category": "Governance & Schemes Desk",
+      "title": "Japan and UNESCO strengthen partnership to empower vulnerable youth",
+      "tag": "CONFIRMED",
+      "sources": "UNESCO",
+      "body": "Japan and UNESCO strengthen partnership to empower vulnerable youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: UNESCO",
+        "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5198224818690860498",
+      "category": "Governance & Schemes Desk",
+      "title": "Make agriculture a rewarding career choice for youth: CM",
+      "tag": "CONFIRMED",
+      "sources": "thekashmirimages.com",
+      "body": "Make agriculture a rewarding career choice for youth: CM. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: thekashmirimages.com",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2463752968039911043",
+      "category": "Governance & Schemes Desk",
+      "title": "Justice Sabyasachi Datta Purkayastha Expresses Concern Over Unemployment Among Tribal Youths, Highlights Tripura’s Untapped Entrepreneurial Potential",
+      "tag": "CONFIRMED",
+      "sources": "TRIPURAINFO",
+      "body": "Justice Sabyasachi Datta Purkayastha Expresses Concern Over Unemployment Among Tribal Youths, Highlights Tripura’s Untapped Entrepreneurial Potential. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: TRIPURAINFO",
+        "Update: 14 hours ago"
       ]
     }
   ]
