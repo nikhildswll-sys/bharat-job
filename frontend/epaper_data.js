@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5606136004440088018",
+      "id": "art-top-4387322657191486765",
       "category": "Jobs & Recruitment Desk",
       "title": "RGNUL Vice-Chancellor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3661644316615253269",
+      "id": "art-top-2268236290513996249",
       "category": "Jobs & Recruitment Desk",
       "title": "Shivaji University Recruitment 2026: 6 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2292063035439195899",
+      "id": "art-top-8071781238592003037",
       "category": "Jobs & Recruitment Desk",
       "title": "SI-MET Recruitment 2026 – Apply Offline for 2 Lecturer, Tutor Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5480445842776136432",
+      "id": "art-top-8500974035430751364",
       "category": "Jobs & Recruitment Desk",
       "title": "ILBS Project Assistant Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8284509321636354876",
+      "id": "art-top-4299759282892516688",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health Society Salem Recruitment 2026: 11 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4832294361241832084",
+      "id": "art-top-6281559248306618452",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Bhubaneswar Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5014898597268297451",
+      "id": "art-top-5387760410250397837",
       "category": "Jobs & Recruitment Desk",
       "title": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6514427139331204585",
+      "id": "art-edt-5813569933121424364",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3134012805607005599",
+      "id": "art-edt-8470193805407649406",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6130507925407612187",
+      "id": "art-edt-7709863056022989107",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link soon",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-163629447371044511",
+      "id": "art-edt-2484185126328699696",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT 1 Admit Card 2027 Released: Download Hall Ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2404183748860841787",
+      "id": "art-edt-5750049783590787442",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2814382279558635934",
+      "id": "art-edt-2185867734262753523",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8847032542648430035",
+      "id": "art-eco-7083304866573768039",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1057469925493410635",
-      "category": "Economy & Industry Hiring",
-      "title": "The Long Wait by India’s Educated Youth for a Decent Job",
-      "tag": "REPORTED",
-      "sources": "The India Forum",
-      "body": "The Long Wait by India’s Educated Youth for a Decent Job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The India Forum",
-        "Timeline: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7581278535503198874",
+      "id": "art-eco-1584134984749302172",
       "category": "Economy & Industry Hiring",
       "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
       "tag": "REPORTED",
@@ -445,19 +433,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7145750953763880305",
+      "id": "art-eco-1999844209719549177",
       "category": "Economy & Industry Hiring",
-      "title": "IBM Cuts 230 Jobs In Costa Rica, India In Focus",
+      "title": "India-US Trade Agreement Offers Employment-Focused Model for Developing Economies",
       "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "IBM Cuts 230 Jobs In Costa Rica, India In Focus. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "INDIA New England News",
+      "body": "India-US Trade Agreement Offers Employment-Focused Model for Developing Economies. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BW People",
-        "Timeline: 2 hours ago"
+        "Source: INDIA New England News",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-4978427504860592489",
+      "id": "art-eco-8237497759743692357",
+      "category": "Economy & Industry Hiring",
+      "title": "India-US trade pact to boost textile exports, jobs, say FIEO, CII",
+      "tag": "REPORTED",
+      "sources": "Fibre2Fashion",
+      "body": "India-US trade pact to boost textile exports, jobs, say FIEO, CII. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fibre2Fashion",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2594755478585778123",
       "category": "Economy & Industry Hiring",
       "title": "IBM News Today, Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
       "tag": "REPORTED",
@@ -465,23 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBM News Today, Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Jagran Josh",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3807850576983683969",
-      "category": "Economy & Industry Hiring",
-      "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
         "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-6043160627767959656",
+      "id": "art-eco-9056178468855156348",
+      "category": "Economy & Industry Hiring",
+      "title": "The Long Wait by India’s Educated Youth for a Decent Job",
+      "tag": "REPORTED",
+      "sources": "The India Forum",
+      "body": "The Long Wait by India’s Educated Youth for a Decent Job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The India Forum",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4431385870816984405",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5916963964074695216",
+      "id": "art-gov-2657349331968125916",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -505,7 +505,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-281773932815918323",
+      "id": "art-gov-1867399780458542950",
+      "category": "Governance & Schemes Desk",
+      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1337651096308430264",
+      "category": "Governance & Schemes Desk",
+      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6160564451203250042",
+      "category": "Governance & Schemes Desk",
+      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4438343690461706555",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -514,42 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Adda247",
         "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4272227128595887980",
-      "category": "Governance & Schemes Desk",
-      "title": "Big Relief For Job Seekers: MP Govt To Fill Over 1.5 Lakh Vacant Posts From January 2027",
-      "tag": "CONFIRMED",
-      "sources": "The Daily Jagran",
-      "body": "Big Relief For Job Seekers: MP Govt To Fill Over 1.5 Lakh Vacant Posts From January 2027. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Daily Jagran",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5015355676589078527",
-      "category": "Governance & Schemes Desk",
-      "title": "RGU Recruitment 2026: 13 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RGU Recruitment 2026: 13 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4297470511385093508",
-      "category": "Governance & Schemes Desk",
-      "title": "IIT Kharagpur Recruitment 2026 – Apply Online for 13 Assistant Registrar, Counsellor and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Kharagpur Recruitment 2026 – Apply Online for 13 Assistant Registrar, Counsellor and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: Yesterday"
       ]
     }
   ]
