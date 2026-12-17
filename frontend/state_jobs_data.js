@@ -992,8 +992,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Trainee Engineer and Officer – 47 Posts",
         "qualification": "47 Posts",
         "last_date": "B.Sc, B.Tech/B.E, M.E/M.Tech, M.Sc, MCA",
-        "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795586047_7633.pdf",
-        "apply_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795586047_7633.pdf",
+        "notification_url": "https://hssc.gov.in",
+        "apply_url": "https://hssc.gov.in",
         "status": "Application Open"
     },
     {
