@@ -246,25 +246,12 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6001949018111718932",
+      "id": "art-top-8285428960823151193",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Bhubaneswar Recruitment 2026: 5 Vacancies, Apply Online",
+      "title": "RGNUL Vice-Chancellor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Bhubaneswar Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2558151609422353979",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "RGNUL Vice-Chancellor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 9 minutes ago",
@@ -272,7 +259,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5684402531840995116",
+      "id": "art-top-3368617244997205380",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ILBS Project Assistant Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ILBS Project Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2100063457358954071",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS Bhubaneswar Recruitment 2026: 5 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Bhubaneswar Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4761534101481378144",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NRLM Karnataka Cluster Supervisor - Skill Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 19 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1446610246027172494",
       "category": "Jobs & Recruitment Desk",
       "title": "NRLM Karnataka Block Manager - Farm Livelihoods Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,17 +306,30 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NRLM Karnataka Block Manager - Farm Livelihoods Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 minutes ago",
+        "Reported: 19 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3893616637695783502",
+      "id": "art-top-4735534946967022004",
       "category": "Jobs & Recruitment Desk",
-      "title": "NRLM Karnataka Taluk Program Manager Recruitment 2026 – Apply Online",
+      "title": "TMV Programmer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NRLM Karnataka Taluk Program Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "TMV Programmer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3535837950228329712",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Gandhigram Rural Institute Guest Faculty Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Gandhigram Rural Institute Guest Faculty Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 10 minutes ago",
@@ -298,46 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3252973392496281645",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NRLM Karnataka District Manager - Farm Livelihood Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NRLM Karnataka District Manager - Farm Livelihood Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5509871420108747283",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PAU Recruitment 2026: 2 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PAU Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3556310416458849215",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PPSM Post-Doctoral Fellow Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PPSM Post-Doctoral Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6684667355246843582",
+      "id": "art-edt-343419389920424042",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-8596567965612671602",
+      "id": "art-edt-8700437312039507958",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check",
       "tag": "REPORTED",
@@ -357,11 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 10 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-6695406135659902212",
+      "id": "art-edt-1171472473387826368",
+      "category": "Admit Cards & Exam Desk",
+      "title": "SLAT 1 Admit Card 2027 Released: Download Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Sakshi Education",
+      "body": "SLAT 1 Admit Card 2027 Released: Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Published: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2916662996623286461",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-750261066144136568",
+      "id": "art-edt-2984003713658238696",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
       "tag": "REPORTED",
@@ -385,31 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1671169221540724523",
+      "id": "art-edt-8405955006995726612",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
+      "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
+        "Source: Education Times",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-7641268266768952467",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Plus Two Admit Card 2027 Out on SAMS Portal; Check Signatures, Verification Rules",
-      "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "CHSE Odisha Plus Two Admit Card 2027 Out on SAMS Portal; Check Signatures, Verification Rules. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Telegraph India",
-        "Published: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3084919692721746071",
+      "id": "art-eco-1197966474387689905",
       "category": "Economy & Industry Hiring",
       "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6177912473971608082",
+      "id": "art-eco-3968753382680820697",
       "category": "Economy & Industry Hiring",
       "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3695001463250486574",
+      "id": "art-eco-1128331173630417439",
       "category": "Economy & Industry Hiring",
       "title": "IBM News Today, Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-728223164508077271",
-      "category": "Economy & Industry Hiring",
-      "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8474418861903305212",
+      "id": "art-eco-6907442748288451037",
       "category": "Economy & Industry Hiring",
       "title": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4829127421511760505",
+      "id": "art-eco-9112373312442868643",
+      "category": "Economy & Industry Hiring",
+      "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5400786656971546149",
       "category": "Economy & Industry Hiring",
       "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5693087197184054605",
+      "id": "art-gov-6733662450265334568",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -493,7 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2895824053580243925",
+      "id": "art-gov-8347039536167391372",
+      "category": "Governance & Schemes Desk",
+      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2925775438619146644",
+      "category": "Governance & Schemes Desk",
+      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8213878176920921694",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -505,51 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5695859997522581846",
+      "id": "art-gov-3395913796867635240",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Kenyans.co.ke",
+      "body": "KRB Explains Reports of Officials Soliciting Money From Job Seekers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 9 hours ago"
+        "Source: Kenyans.co.ke",
+        "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-2000126181188435505",
+      "id": "art-gov-4858500339277991250",
       "category": "Governance & Schemes Desk",
-      "title": "Big Relief For Job Seekers: MP Govt To Fill Over 1.5 Lakh Vacant Posts From January 2027",
+      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
       "tag": "CONFIRMED",
-      "sources": "The Daily Jagran",
-      "body": "Big Relief For Job Seekers: MP Govt To Fill Over 1.5 Lakh Vacant Posts From January 2027. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Daily Jagran",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8800717091480975588",
-      "category": "Governance & Schemes Desk",
-      "title": "RGU Recruitment 2026: 13 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RGU Recruitment 2026: 13 Vacancies, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: AglaSem News",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-801888569782635534",
-      "category": "Governance & Schemes Desk",
-      "title": "BHEL Recruitment 2026 – Apply Offline for 11 Fitter, Machinist and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BHEL Recruitment 2026 – Apply Offline for 11 Fitter, Machinist and More Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 15 hours ago"
       ]
     }
   ]
