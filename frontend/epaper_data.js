@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1505327738748738602",
+      "id": "art-top-6925762179243452414",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8158428006421938417",
+      "id": "art-top-9005962212810683455",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Station Master Exam Date 2026 Out For 1265 Posts, Exam in Feb 2027",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Station Master Exam Date 2026 Out For 1265 Posts, Exam in Feb 2027. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Career Power",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1363591809422734369",
+      "id": "art-top-2526451980272964736",
       "category": "Jobs & Recruitment Desk",
       "title": "Bank of Maharashtra Generalist Officer Recruitment 2027, Apply Online for 500 Scale II Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1011258930314243038",
+      "id": "art-top-309279552211915391",
       "category": "Jobs & Recruitment Desk",
       "title": "UPSSSC Livestock Extension Officer Admit Card 2026 Out at upsssc.gov.in, Download Hall Ticket PDF",
       "tag": "CONFIRMED",
@@ -293,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSSSC Livestock Extension Officer Admit Card 2026 Out at upsssc.gov.in, Download Hall Ticket PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7011550817894577946",
+      "id": "art-top-5881064636200627965",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Punjab and Sind Bank Apply Online 2026, Last Date Extended to 19 December, Direct Link Active",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Punjab and Sind Bank Apply Online 2026, Last Date Extended to 19 December, Direct Link Active. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3588370317348258027",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB NTPC Graduate City Intimation Slip 2026 Out, Check Your Exam City and Centre Name",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7483449934706949442",
+      "id": "art-top-4714112382041313092",
       "category": "Jobs & Recruitment Desk",
       "title": "AP Police SI Notification 2026 Out For 378 Civil & More Posts, Apply Dates & Age Limit Extended",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AP Police SI Notification 2026 Out For 378 Civil & More Posts, Apply Dates & Age Limit Extended. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1044269142852840795",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Telangana Municipal Recruitment 2026 GO Notice Out For 886 Posts Sanctioned Check List",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Telangana Municipal Recruitment 2026 GO Notice Out For 886 Posts Sanctioned Check List. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2251946248689518213",
+      "id": "art-edt-7546225975737252463",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2464379332775576369",
+      "id": "art-edt-2586418802778180914",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check",
       "tag": "REPORTED",
@@ -361,19 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6569115940785079487",
+      "id": "art-edt-1354531171871869485",
       "category": "Admit Cards & Exam Desk",
-      "title": "JKSSB Constable Admit Card 2026 at jkssb.nic.in: Check Steps To Download Admit Card PDF Link shortly",
+      "title": "PSSSB JE Admit Card 2026 OUT: Direct Link to Download Junior Engineer Hall Ticket PDF at sssb.punjab.gov.in",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "JKSSB Constable Admit Card 2026 at jkssb.nic.in: Check Steps To Download Admit Card PDF Link shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "PSSSB JE Admit Card 2026 OUT: Direct Link to Download Junior Engineer Hall Ticket PDF at sssb.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 1 hour ago"
+        "Published: 15 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6720225685582495792",
+      "id": "art-edt-5759494545010719951",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7878238823635346521",
+      "id": "art-edt-8163308322142639413",
       "category": "Admit Cards & Exam Desk",
       "title": "RPSC APO Mains Exam Date 2026 announced for December 27; check subject-wise timetable, admit card release",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2370726068046775712",
+      "id": "art-edt-6572128473997208042",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out on SAMS Portal; Check Signatures, Verification Rules",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7933378765945283626",
+      "id": "art-eco-7442856952627366685",
       "category": "Economy & Industry Hiring",
       "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "The Long Wait by India’s Educated Youth for a Decent Job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The India Forum",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-5697899451945078148",
+      "id": "art-eco-3049523934711435887",
       "category": "Economy & Industry Hiring",
       "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8912652363103094753",
+      "id": "art-eco-8100846565660975122",
       "category": "Economy & Industry Hiring",
       "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-179958926050060042",
-      "category": "Economy & Industry Hiring",
-      "title": "Do India’s biggest cities offer the best job conditions?",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Do India’s biggest cities offer the best job conditions?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4096865857966064378",
+      "id": "art-eco-8929237047663528278",
       "category": "Economy & Industry Hiring",
       "title": "More jobs, uneven gains: India's employment divide",
       "tag": "REPORTED",
@@ -469,87 +457,99 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-50498878466034669",
+      "id": "art-eco-6805282093181485588",
       "category": "Economy & Industry Hiring",
-      "title": "IBM Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
+      "title": "Do India’s biggest cities offer the best job conditions?",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "IBM Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "Do India’s biggest cities offer the best job conditions?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Timeline: 5 hours ago"
+        "Source: Livemint",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-4982751889055341667",
-      "category": "Governance & Schemes Desk",
-      "title": "Year Ender 2026: Uttar Pradesh's Scheme Bonanza! Check Major Yojanas for Women, Youth, Farmers and Students",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Year Ender 2026: Uttar Pradesh's Scheme Bonanza! Check Major Yojanas for Women, Youth, Farmers and Students. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-657861625373545593",
+      "category": "Economy & Industry Hiring",
+      "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 4 hours ago"
+        "Source: The Economic Times",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-7399940421147743482",
+      "id": "art-gov-6457907257510230403",
       "category": "Governance & Schemes Desk",
-      "title": "NextGen: Morocco youth unemployment at 30.5% tests first-job plan",
+      "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
-      "sources": "DNE Africa",
-      "body": "NextGen: Morocco youth unemployment at 30.5% tests first-job plan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DNE Africa",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4372546227284221158",
-      "category": "Governance & Schemes Desk",
-      "title": "𝟏,𝟎𝟒𝟐 𝐘𝐨𝐮𝐭𝐡 𝐆𝐫𝐚𝐝𝐮𝐚𝐭𝐞 𝐚𝐟𝐭𝐞𝐫 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐢𝐧𝐠 𝐊𝐂𝐁 𝐓𝐮𝐣𝐢𝐚𝐣𝐢𝐫𝐢 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐞\n\n \n\nThe air at Hill School in Eldoret was thick with hope and celebrations on Wednesday as 1,042 young men and women from Uasin Gishu County marked a major milestone in their lives.\n\nThey are the first cohort to complete the KCB Tujiajiri Programme, a transformative initiative that has equipped them with vocational skills and startup toolkits, setting them on a path to self-reliance and job creation.\n\nThe graduation ceremony was not just a handing over of certificates; it was a powerful testament to what happens when the public and private sectors join hands to invest in the future of the nation’s youth. \n\nThe colourful event drew a host of leaders from Uasin Gishu, Kericho, and Elgeyo Marakwet counties, alongside senior officials from KCB, all united in their praise for the programme’s impact.\n\nSpeaking at the ceremony, Kericho Governor Eric Mutai, who represented the Council of Governors, delivered a stirring message to th",
-      "tag": "CONFIRMED",
-      "sources": "Facebook",
-      "body": "𝟏,𝟎𝟒𝟐 𝐘𝐨𝐮𝐭𝐡 𝐆𝐫𝐚𝐝𝐮𝐚𝐭𝐞 𝐚𝐟𝐭𝐞𝐫 𝐜𝐨𝐦𝐩𝐥𝐞𝐭𝐢𝐧𝐠 𝐊𝐂𝐁 𝐓𝐮𝐣𝐢𝐚𝐣𝐢𝐫𝐢 𝐏𝐫𝐨𝐠𝐫𝐚𝐦𝐦𝐞\n\n \n\nThe air at Hill School in Eldoret was thick with hope and celebrations on Wednesday as 1,042 young men and women from Uasin Gishu County marked a major milestone in their lives.\n\nThey are the first cohort to complete the KCB Tujiajiri Programme, a transformative initiative that has equipped them with vocational skills and startup toolkits, setting them on a path to self-reliance and job creation.\n\nThe graduation ceremony was not just a handing over of certificates; it was a powerful testament to what happens when the public and private sectors join hands to invest in the future of the nation’s youth. \n\nThe colourful event drew a host of leaders from Uasin Gishu, Kericho, and Elgeyo Marakwet counties, alongside senior officials from KCB, all united in their praise for the programme’s impact.\n\nSpeaking at the ceremony, Kericho Governor Eric Mutai, who represented the Council of Governors, delivered a stirring message to th. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Facebook",
+        "Source: Career Power",
         "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-5372045416827596792",
+      "id": "art-gov-1227960215070312104",
       "category": "Governance & Schemes Desk",
-      "title": "Mukhyamantri Yuva Swarojgar Yojana 2026: Check how 10th Pass Youth Can Get Loans Up to ₹25 Lakh to Start a Business",
+      "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "Mukhyamantri Yuva Swarojgar Yojana 2026: Check how 10th Pass Youth Can Get Loans Up to ₹25 Lakh to Start a Business. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
+        "Update: 37 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-3725904803126489949",
+      "category": "Governance & Schemes Desk",
+      "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Apply Online Ends Today",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Apply Online Ends Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
         "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-7454824140188557582",
+      "id": "art-gov-8448653767962552098",
       "category": "Governance & Schemes Desk",
-      "title": "Omar calls for making agri rewarding, technology-driven career for youth",
+      "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
       "tag": "CONFIRMED",
-      "sources": "Daily Excelsior",
-      "body": "Omar calls for making agri rewarding, technology-driven career for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Daily Excelsior",
-        "Update: 14 hours ago"
+        "Source: PW",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7364240010818375232",
+      "id": "art-gov-80700078610059930",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2339618847345148241",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 2 hours ago"
       ]
     }
   ]
