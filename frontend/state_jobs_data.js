@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 8
+        "count": 9
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -78,6 +78,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 };
 
 window.ROZGAR_STATE_JOBS = [
+    {
+        "id": "delhi-itpo-17-12-2617-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "17/12/2617/12/2026",
+        "title": "ITPO",
+        "post_name": "ITPO Vacancy 2026 - 46 Junior Steno, Assistant and More PostsITPO Vacancy 2026",
+        "vacancies": "Junior Steno, Assistant and More – 46 Posts",
+        "qualification": "46 Posts",
+        "last_date": "Diploma, B.Tech/B.E, Any Graduate",
+        "notification_url": "https://jobapply.in/itpo2026/Adv_Eng.pdf",
+        "apply_url": "https://www.itpo.gov.in/",
+        "status": "Application Open"
+    },
     {
         "id": "delhi-dpiit-16-12-2616-12-2026",
         "state_id": "delhi",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, 12TH, MBA/PGDM",
         "notification_url": "https://afcat.edcil.co.in/assets/images/news/Notification%20for%20AFCAT%2001%20of%202027.pdf",
         "apply_url": "https://careerairforce.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dpcc-10-12-2610-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "10/12/2610/12/2026",
-        "title": "DPCC",
-        "post_name": "DPCC Vacancy 2026 - 60 Legal Assistant, Scientific Assistant and More PostsDPCC Vacancy 2026",
-        "vacancies": "Legal Assistant, Scientific Assistant and More – 60 Posts",
-        "qualification": "60 Posts",
-        "last_date": "Graduate, Post Graduate, LLB, M.E/M.Tech",
-        "notification_url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/important-news/rolling%27_0001.pdf",
-        "apply_url": "http://dpcc.delhigovt.nic.in",
         "status": "Application Open"
     },
     {
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, M.Phil/Ph.D, Post Graduate, B.Arch",
         "notification_url": "https://nmi.gov.in/downloads/Vacancy_Notice_Project_Interns_NM.pdf",
         "apply_url": "https://nmi.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-igims-17-12-2617-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "17/12/2617/12/2026",
+        "title": "IGIMS",
+        "post_name": "IGIMS Vacancy 2026 - 195 Senior Resident PostsIGIMS Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 195 Posts",
+        "qualification": "195 Posts",
+        "last_date": "DNB, MS/MD",
+        "notification_url": "https://www.igims.org/resources/uploads/TenderManagement/179741857799.pdf",
+        "apply_url": "https://www.igims.org/resources/uploads/TenderManagement/179741857799.pdf",
         "status": "Application Open"
     },
     {
