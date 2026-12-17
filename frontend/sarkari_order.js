@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-tablet-laptop-e-kyc-portal-2026"
   ],
   "admit_cards": [
+    "rpsc-apo-19-2024",
     "railway-rrb-station-master-2026",
     "upessc-up-tgt-07-2026",
     "rrb-isolated-categories-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo-apfc-august26",
     "nta-csir-ugc-net-dec2026",
     "upsssc-veterinary-18-exam-2026",
-    "upsssc-livestock-17-exam-2026",
-    "upsssc-computer-operator-sept26"
+    "upsssc-livestock-17-exam-2026"
   ],
   "results": [
     "railway-rrb-alp-2026",
