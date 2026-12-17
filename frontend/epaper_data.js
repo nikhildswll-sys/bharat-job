@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4442873950376015737",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HPRCA Recruitment 2026 – Apply Online for 232 Sub Fire Officer, Fireman Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HPRCA Recruitment 2026 – Apply Online for 232 Sub Fire Officer, Fireman Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-965267189487881807",
+      "id": "art-top-8019797782207734170",
       "category": "Jobs & Recruitment Desk",
       "title": "NCCS Recruitment 2026 – Apply Offline for 4 LDC, Telecom Assistant, Junior Engineer Posts",
       "tag": "CONFIRMED",
@@ -272,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7286820226218254683",
+      "id": "art-top-3313874060979711527",
       "category": "Jobs & Recruitment Desk",
       "title": "C-DIT Recruitment 2026: 11 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4983470005124661677",
+      "id": "art-top-3242149593368198308",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Siddipet District Recruitment 2026 – Apply Offline for 30 Junior Assistant, Typist and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Siddipet District Recruitment 2026 – Apply Offline for 30 Junior Assistant, Typist and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 51 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5819280033218691098",
       "category": "Jobs & Recruitment Desk",
       "title": "Mancherial District Recruitment 2026 – Apply Offline for 16 Junior Assistant, Mali and More Posts",
       "tag": "CONFIRMED",
@@ -298,20 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5819750969848605285",
+      "id": "art-top-1411601955059300523",
       "category": "Jobs & Recruitment Desk",
-      "title": "Siddipet District Recruitment 2026 – Apply Offline for 30 Junior Assistant, Typist and More Posts",
+      "title": "IIIT Kottayam Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Siddipet District Recruitment 2026 – Apply Offline for 30 Junior Assistant, Typist and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIIT Kottayam Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 42 minutes ago",
+        "Reported: 10 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4916636903719478489",
+      "id": "art-top-8537948550353993666",
       "category": "Jobs & Recruitment Desk",
       "title": "UPESSC TGT Recruitment 2026 Reopened - Apply Online 17,735 Assistant Teacher Posts",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC TGT Recruitment 2026 Reopened - Apply Online 17,735 Assistant Teacher Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8216028814447842706",
+      "id": "art-top-1636983799276080280",
       "category": "Jobs & Recruitment Desk",
       "title": "Mahabubnagar District Recruitment 2026 – Apply Offline for 14 Junior Assistant, Typist and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8805064606480746833",
+      "id": "art-edt-2688816905962482393",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT Admit Card 2027: Slot 2 Hall Ticket Out Tomorrow, Here’s How To Download",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SLAT Admit Card 2027: Slot 2 Hall Ticket Out Tomorrow, Here’s How To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 52 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-5571570672582778443",
+      "id": "art-edt-1400698347940971610",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8319972451228810578",
+      "id": "art-edt-3289171592646717387",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out on SAMS Portal; Check Signatures, Verification Rules",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2150259605267902649",
+      "id": "art-edt-6884321710075040911",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3849652490248456215",
+      "id": "art-edt-4279192195902061717",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
@@ -397,19 +397,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8838356738116088897",
+      "id": "art-edt-1090654337301748597",
       "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
+      "title": "CHSE Odisha 12th Admit Card 2027 released at samsodisha.gov.in, download link here | Hindustan Times",
       "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Hindustan Times",
+      "body": "CHSE Odisha 12th Admit Card 2027 released at samsodisha.gov.in, download link here | Hindustan Times. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Career Power",
-        "Published: 2 hours ago"
+        "Source: Hindustan Times",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-2083884243857373655",
+      "id": "art-eco-325731649771527164",
+      "category": "Economy & Industry Hiring",
+      "title": "Do India’s biggest cities offer the best job conditions?",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "Do India’s biggest cities offer the best job conditions?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-70691966782010683",
+      "category": "Economy & Industry Hiring",
+      "title": "India's employment needs cannot be met by IT and GCCs | Policy Circle",
+      "tag": "REPORTED",
+      "sources": "Policy Circle",
+      "body": "India's employment needs cannot be met by IT and GCCs | Policy Circle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Policy Circle",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6336558572968246522",
+      "category": "Economy & Industry Hiring",
+      "title": "IBM's 9 am Meeting Takes An Unexpected Turn, 230 Employees Told Of Layoffs",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "IBM's 9 am Meeting Takes An Unexpected Turn, 230 Employees Told Of Layoffs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1194862497780041396",
+      "category": "Economy & Industry Hiring",
+      "title": "'People over machines': US Democrats propose 10-point AI Bill of Rights to secure jobs",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "'People over machines': US Democrats propose 10-point AI Bill of Rights to secure jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4739525694030081839",
       "category": "Economy & Industry Hiring",
       "title": "Big cities lead India's job market, but smaller hubs compete on pay",
       "tag": "REPORTED",
@@ -421,67 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1737080724392279848",
+      "id": "art-eco-4266118767597529203",
       "category": "Economy & Industry Hiring",
-      "title": "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8377685505545924919",
-      "category": "Economy & Industry Hiring",
-      "title": "How 2026 immigration changes are reshaping 2027 overseas job plans for Indian students",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "How 2026 immigration changes are reshaping 2027 overseas job plans for Indian students. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2154020973103512270",
-      "category": "Economy & Industry Hiring",
-      "title": "India's aviation jobs market changes as 11 airlines exit and big carriers expand",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "India's aviation jobs market changes as 11 airlines exit and big carriers expand. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-2281881745559139217",
-      "category": "Economy & Industry Hiring",
-      "title": "AI engineers earn Rs 42 lakh median salary, twice the pay of software engineers",
+      "title": "India's AI boom has a gender problem: Women in AI roles earn 19% less than men",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "AI engineers earn Rs 42 lakh median salary, twice the pay of software engineers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India's AI boom has a gender problem: Women in AI roles earn 19% less than men. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 2 days ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-8475764142844126022",
-      "category": "Economy & Industry Hiring",
-      "title": "Man cancels Dubai job application in 2 days, visa agency, HR firm told to pay him Rs 1 lakh",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "Man cancels Dubai job application in 2 days, visa agency, HR firm told to pay him Rs 1 lakh. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3238670090639426348",
+      "id": "art-gov-3242159287243621894",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1268266697645974173",
+      "id": "art-gov-7540913907024574767",
+      "category": "Governance & Schemes Desk",
+      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8881326243091550084",
+      "category": "Governance & Schemes Desk",
+      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7562233755134556333",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -505,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3040870247517909081",
+      "id": "art-gov-1069763035675382783",
       "category": "Governance & Schemes Desk",
       "title": "KVS NVS TGT PGT Result 2026 Out at kvs.gov.in: Download Trained Graduate Teacher PDF Link Active Here",
       "tag": "CONFIRMED",
@@ -517,39 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1651242520244183331",
+      "id": "art-gov-7339290007533725438",
       "category": "Governance & Schemes Desk",
-      "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
+      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
+        "Source: AglaSem News",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4987858740175167242",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3455434991139074184",
-      "category": "Governance & Schemes Desk",
-      "title": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CBSE Class 10 Date Sheet 2027: Check Exam Dates, Shift Timings & Complete Schedule Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 1 hour ago"
       ]
     }
   ]
