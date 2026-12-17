@@ -82,6 +82,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-constable-tradesmen-trade-test-dv-admit-card-2025"
   ],
   "answer_keys": [
+    "indian-coast-guard-cgept-01-2027-02",
     "hppsc-hpas",
     "upsssc-pet",
     "2026-ssc-cpo-si-sep26",
@@ -95,8 +96,7 @@ window.SARKARI_SLUG_ORDER = {
     "nfl-management-trainee",
     "supreme-court-sci-court-master",
     "supreme-court-junior-court-assistant",
-    "supreme-court-spa",
-    "bihar-stet"
+    "supreme-court-spa"
   ],
   "syllabus": [
     "asrb-icar-technical-assistant",
