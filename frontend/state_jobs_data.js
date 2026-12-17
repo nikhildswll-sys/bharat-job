@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-bank-of-maharashtra-17-12-2617-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "17/12/2617/12/2026",
+        "title": "Bank of Maharashtra",
+        "post_name": "Bank of Maharashtra Vacancy 2026 - 500 Generalist Officer PostsBank of Maharashtra Generalist Officer Vacancy 2026",
+        "vacancies": "Generalist Officer – 500 Posts",
+        "qualification": "500 Posts",
+        "last_date": "CA, ICWA",
+        "notification_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+        "apply_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-collector-office-gondia-16-12-2616-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1164,23 +1181,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate",
         "notification_url": "https://webadmin.pmc.gov.in/sites/default/files/2026-12/bavmc-jahirat-vidyarthi%3Dpade-15-12-2026.pdf",
         "apply_url": "https://www.bavmcpune.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bank-of-maharashtra-15-12-2615-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "15/12/2615/12/2026",
-        "title": "Bank of Maharashtra",
-        "post_name": "Bank of Maharashtra Vacancy 2026 - 500 Generalist Officer PostsBank of Maharashtra Generalist Officer Vacancy 2026",
-        "vacancies": "Generalist Officer – 500 Posts",
-        "qualification": "500 Posts",
-        "last_date": "Graduate, CA, ICWA",
-        "notification_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
-        "apply_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
         "status": "Application Open"
     },
     {
