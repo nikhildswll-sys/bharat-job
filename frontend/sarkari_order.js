@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo-apfc-august26"
   ],
   "results": [
+    "ibps-clerk-16th-2026",
     "sscjht",
     "railway-rrb-alp-2026",
     "kvs-nvs-teaching-non-teaching-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "union-bank-so-2026",
     "upessc-prt-assistant-teacher-2026",
     "ssc-cpo-si-paper-i-2025",
-    "nbems-various-post-2026",
-    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025"
+    "nbems-various-post-2026"
   ],
   "answer_keys": [
     "indian-coast-guard-cgept-01-2027-02",

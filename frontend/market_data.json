@@ -1,5 +1,5 @@
 {
-  "timestamp": "17 Dec 2026 | 06:51 PM IST",
+  "timestamp": "17 Dec 2026 | 07:01 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -47,70 +47,70 @@
       "name": "US Dollar (USD)",
       "code": "USD",
       "symbol": "$",
-      "rate": 92.09,
-      "change": "+0.01",
-      "percent": "+0.01%",
+      "rate": 92.28,
+      "change": "+0.20",
+      "percent": "+0.22%",
       "is_up": true
     },
     {
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 98.56,
-      "change": "+0.29",
-      "percent": "+0.30%",
+      "rate": 98.86,
+      "change": "+0.59",
+      "percent": "+0.60%",
       "is_up": true
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 117.68,
-      "change": "+0.21",
-      "percent": "+0.18%",
+      "rate": 117.89,
+      "change": "+0.42",
+      "percent": "+0.36%",
       "is_up": true
     },
     {
       "name": "UAE Dirham (AED)",
       "code": "AED",
       "symbol": "د.إ",
-      "rate": 25.02,
-      "change": "-0.00",
-      "percent": "-0.01%",
-      "is_up": false
+      "rate": 25.08,
+      "change": "+0.05",
+      "percent": "+0.22%",
+      "is_up": true
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 63.7,
-      "change": "+0.12",
-      "percent": "+0.18%",
+      "rate": 63.89,
+      "change": "+0.31",
+      "percent": "+0.48%",
       "is_up": true
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 59.11,
-      "change": "+0.26",
-      "percent": "+0.45%",
+      "rate": 59.35,
+      "change": "+0.50",
+      "percent": "+0.85%",
       "is_up": true
     },
     {
       "name": "Singapore Dollar (SGD)",
       "code": "SGD",
       "symbol": "S$",
-      "rate": 70.69,
-      "change": "+0.05",
-      "percent": "+0.08%",
+      "rate": 70.89,
+      "change": "+0.26",
+      "percent": "+0.37%",
       "is_up": true
     },
     {
       "name": "Saudi Riyal (SAR)",
       "code": "SAR",
       "symbol": "﷼",
-      "rate": 24.56,
+      "rate": 24.61,
       "change": "-0.08",
       "percent": "-0.32%",
       "is_up": false
@@ -119,7 +119,7 @@
       "name": "Kuwaiti Dinar (KWD)",
       "code": "KWD",
       "symbol": "KD",
-      "rate": 299.29,
+      "rate": 299.92,
       "change": "-1.05",
       "percent": "-0.34%",
       "is_up": false
@@ -129,17 +129,17 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹125,370",
-      "raw_price": 125370.0,
-      "percent": "+2.07%",
+      "price": "₹125,870",
+      "raw_price": 125870.0,
+      "percent": "+1.90%",
       "is_up": true
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹114,840",
-      "raw_price": 114840.0,
-      "percent": "+2.07%",
+      "price": "₹115,300",
+      "raw_price": 115300.0,
+      "percent": "+1.90%",
       "is_up": true
     },
     {
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "+5.33%",
+      "percent": "+5.18%",
       "is_up": true
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$87.01 (₹8,013)",
-      "raw_price": 87.01,
-      "percent": "+2.85%",
+      "price": "$87.03 (₹8,031)",
+      "raw_price": 87.03,
+      "percent": "+2.87%",
       "is_up": true
     }
   ],
