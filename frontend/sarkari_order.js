@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo-apfc-august26"
   ],
   "results": [
+    "upsssc-lekhpal-2026",
     "ibps-clerk-16th-2026",
     "upsssc-junior-engineer-je-agriculture-2026",
     "upsc-engineering-services-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-stet-2026",
     "skau-non-teaching-2026",
     "rpsc-ras-2026",
-    "union-bank-so-2026",
-    "upessc-prt-assistant-teacher-2026"
+    "union-bank-so-2026"
   ],
   "answer_keys": [
     "indian-coast-guard-cgept-01-2027-02",
