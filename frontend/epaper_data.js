@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6951627804059403357",
+      "id": "art-top-3973516088854691719",
       "category": "Jobs & Recruitment Desk",
       "title": "PAU Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6995702277742206979",
+      "id": "art-top-2001648360885669927",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Recruitment 2026: 13 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1880434943629531279",
+      "id": "art-top-3232204193866774047",
       "category": "Jobs & Recruitment Desk",
       "title": "Indian Navy 10+2 B.Tech Cadet Entry Recruitment 2026-27 - Apply Online for 60 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-351508231635896930",
+      "id": "art-top-3229265946563673360",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Recruitment 2026: 2 Accountant & Other Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3239591250349708283",
+      "id": "art-top-2531787039145533142",
       "category": "Jobs & Recruitment Desk",
       "title": "ESIC Recruitment 2026 – Walkin for 32 Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-442030163816535599",
+      "id": "art-top-5877688778160679379",
       "category": "Jobs & Recruitment Desk",
       "title": "Punjabi University Junior Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5423069090699120774",
+      "id": "art-top-1378164830212883643",
       "category": "Jobs & Recruitment Desk",
       "title": "Punjabi University Senior Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-649439698117993554",
+      "id": "art-edt-3451703229254483995",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-2976760180707120206",
+      "id": "art-edt-6835955405481737637",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-469473321447676242",
+      "id": "art-edt-8117070084266475511",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT 1 Admit Card 2027 Released: Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6462977267667683123",
+      "id": "art-edt-2802773991574948620",
       "category": "Admit Cards & Exam Desk",
       "title": "PSSSB JE Admit Card 2026 OUT: Direct Link to Download Junior Engineer Hall Ticket PDF at sssb.punjab.gov.in",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PSSSB JE Admit Card 2026 OUT: Direct Link to Download Junior Engineer Hall Ticket PDF at sssb.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 55 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-2500140934886193126",
+      "id": "art-edt-2824000816943496448",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two admit card 2027 out; check steps to download here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4083452821150577192",
+      "id": "art-edt-1697107495835048027",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 19 hours ago"
+        "Published: 20 hours ago"
       ]
     },
     {
-      "id": "art-eco-609303890494107535",
+      "id": "art-eco-8608841950140020628",
       "category": "Economy & Industry Hiring",
       "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5699512447267124986",
+      "id": "art-eco-3634140721993979464",
       "category": "Economy & Industry Hiring",
       "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3709516267407968480",
+      "id": "art-eco-3094265967178918327",
       "category": "Economy & Industry Hiring",
       "title": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
       "tag": "REPORTED",
@@ -445,31 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6941664022336920713",
+      "id": "art-eco-585389725210447116",
       "category": "Economy & Industry Hiring",
-      "title": "Do India’s biggest cities offer the best job conditions?",
+      "title": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
       "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Do India’s biggest cities offer the best job conditions?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Livemint",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3761075162429751654",
-      "category": "Economy & Industry Hiring",
-      "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
-      "tag": "REPORTED",
-      "sources": "BusinessLine",
-      "body": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BusinessLine",
+        "Source: The Economic Times",
         "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-3116839214769398991",
+      "id": "art-eco-6727369912056877047",
       "category": "Economy & Industry Hiring",
       "title": "More jobs, uneven gains: India's employment divide",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6910856436300931306",
+      "id": "art-eco-8853664743093758399",
+      "category": "Economy & Industry Hiring",
+      "title": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA",
+      "tag": "REPORTED",
+      "sources": "BusinessLine",
+      "body": "India energy employment grows 7.7% in 2025, fastest among major markets: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BusinessLine",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2200275963332840600",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4385156501399701627",
+      "id": "art-gov-2179462773934923934",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1431716529059525001",
+      "id": "art-gov-5621966002406295814",
       "category": "Governance & Schemes Desk",
       "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Apply Online Ends Today",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Apply Online Ends Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-1723545281462606830",
+      "id": "art-gov-2488535350386547671",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1830522943912322790",
+      "id": "art-gov-4891630619341624989",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1665702584108396950",
+      "id": "art-gov-5448569969943806777",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "National Seeds Corporation Recruitment 2026: Apply Online, Eligibility, Selection Process and Exam Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
+        "Source: PW",
+        "Update: Yesterday"
       ]
     }
   ]
