@@ -28,6 +28,8 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-district-arts-culture-officer-2026"
   ],
   "admit_cards": [
+    "upsssc-livestock-17-exam-2026",
+    "upsssc-veterinary-18-exam-2026",
     "isro-ursc-various-post-2026",
     "rpsc-apo-19-2024",
     "railway-rrb-station-master-2026",
@@ -50,9 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-ntpc-ug-level-07-2026",
     "mpesb-mspstet-2026",
     "ssc-chsl-sep-2026",
-    "upsc-epfo-apfc-august26",
-    "nta-csir-ugc-net-dec2026",
-    "upsssc-veterinary-18-exam-2026"
+    "upsc-epfo-apfc-august26"
   ],
   "results": [
     "sscjht",
