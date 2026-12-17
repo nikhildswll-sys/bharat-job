@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-veterinary-18-exam-2026"
   ],
   "results": [
+    "sscjht",
     "railway-rrb-alp-2026",
     "kvs-nvs-teaching-non-teaching-2026",
     "upsssc-pet-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-prt-assistant-teacher-2026",
     "ssc-cpo-si-paper-i-2025",
     "nbems-various-post-2026",
-    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025",
-    "cisf-constable-driver-trade-test-dv-admit-card-2025"
+    "cisf-constable-tradesmen-trade-test-dv-admit-card-2025"
   ],
   "answer_keys": [
     "hppsc-hpas",
