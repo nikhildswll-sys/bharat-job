@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-upprpb-17-12-2617-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "17/12/2617/12/2026",
+        "title": "UPPRPB",
+        "post_name": "UPPRPB Vacancy 2026 - 151 Police Sub Inspector, Police Assistant Sub Inspector and More PostsUPPRPB Vacancy 2026",
+        "vacancies": "Police Sub Inspector, Police Assistant Sub Inspector and More – 151 Posts",
+        "qualification": "151 Posts",
+        "last_date": "B.Com, Diploma, PG Diploma",
+        "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
+        "apply_url": "https://uppbpb.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-upessc-17-12-2617-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.Com, B.Sc, Diploma, ITI",
         "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
         "apply_url": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-iih-08-12-2608-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "IIH",
-        "post_name": "IIH Vacancy 2026 - 37 Project Interns, Research Assistants and More PostsIIH Vacancy 2026",
-        "vacancies": "Project Interns, Research Assistants and More – 37 Posts",
-        "qualification": "37 Posts",
-        "last_date": "B.Tech/B.E, M.Phil/Ph.D, Post Graduate, B.Arch",
-        "notification_url": "https://nmi.gov.in/downloads/Vacancy_Notice_Project_Interns_NM.pdf",
-        "apply_url": "https://nmi.gov.in",
         "status": "Application Open"
     },
     {
