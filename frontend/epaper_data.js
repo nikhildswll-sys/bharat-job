@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7169967699480525088",
+      "id": "art-top-5167199205764517730",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Recruitment 2026 – Apply Online for 13 Assistant Registrar, Counsellor and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7124408201809989124",
+      "id": "art-top-879097480089507605",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2954281011529591869",
+      "id": "art-top-2255160737098997879",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Tirupati Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5053009002123119799",
+      "id": "art-top-7736573541406101616",
       "category": "Jobs & Recruitment Desk",
       "title": "Taluka Selection Committee, Lohara Revenue Sevak Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5141310411073884625",
+      "id": "art-top-3072446276908932832",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3035698356421506310",
+      "id": "art-top-2100318765632583548",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7743947241531143185",
+      "id": "art-top-4606512591858040397",
       "category": "Jobs & Recruitment Desk",
       "title": "Taluka Selection Committee, Umarga Mahsul Sevak Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3059142922553654916",
+      "id": "art-edt-7731312197992021231",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1276315042703915900",
+      "id": "art-edt-5578203464575449735",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates",
       "tag": "REPORTED",
@@ -361,19 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7893845680189511551",
+      "id": "art-edt-1152138507841907477",
       "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026: Exam date 2026 revised, TGT, PGT and Principal CBT starts December 21, hall tickets soon",
+      "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "OAVS Admit Card 2026: Exam date 2026 revised, TGT, PGT and Principal CBT starts December 21, hall tickets soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: India Today",
-        "Published: 14 hours ago"
+        "Source: Jagran Josh",
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-2525587969755650845",
+      "id": "art-edt-7025641889786558242",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8630945201870690763",
+      "id": "art-edt-2637700362875294888",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
@@ -397,91 +397,91 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1602353736391108832",
+      "id": "art-edt-2846538139277396663",
       "category": "Admit Cards & Exam Desk",
-      "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
+      "title": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
+        "Source: The Times of India",
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-2408628355684220863",
+      "id": "art-eco-7729482548357860582",
       "category": "Economy & Industry Hiring",
-      "title": "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like",
+      "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
       "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "ANI News",
+      "body": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 13 hours ago"
+        "Source: ANI News",
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-3820821475147114976",
+      "id": "art-eco-1072310568676722435",
       "category": "Economy & Industry Hiring",
-      "title": "AI jobs up 81% in two years, but IT hiring flat: Naukri",
+      "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
       "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "AI jobs up 81% in two years, but IT hiring flat: Naukri. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 6 hours ago"
+        "Source: Business Standard",
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-7645359320984362580",
+      "id": "art-eco-7696796439163108559",
       "category": "Economy & Industry Hiring",
-      "title": "India's aviation jobs market changes as 11 airlines exit and big carriers expand",
+      "title": "India's Employment Rate Hits 12-Month High In November",
       "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "India's aviation jobs market changes as 11 airlines exit and big carriers expand. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "BW People",
+      "body": "India's Employment Rate Hits 12-Month High In November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: Yesterday"
+        "Source: BW People",
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-3972114235974200592",
+      "id": "art-eco-6648430902855877577",
       "category": "Economy & Industry Hiring",
-      "title": "Man cancels Dubai job application in 2 days, visa agency, HR firm told to pay him Rs 1 lakh",
+      "title": "Accenture's hiring reversal hits 50-plus IIT students selected for Rs 22-23 lakh jobs; IITs scramble to f",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "Man cancels Dubai job application in 2 days, visa agency, HR firm told to pay him Rs 1 lakh. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "Accenture's hiring reversal hits 50-plus IIT students selected for Rs 22-23 lakh jobs; IITs scramble to f. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Indian Express",
+        "Source: The Times of India",
         "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-6808021175226907654",
+      "id": "art-eco-3674537681219085988",
       "category": "Economy & Industry Hiring",
-      "title": "AI engineers earn Rs 42 lakh median salary, twice the pay of software engineers",
+      "title": "All India SBI Employees Federation Calls for Permanent Recruitment and Opposes Outsourcing",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "AI engineers earn Rs 42 lakh median salary, twice the pay of software engineers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Thekanal",
+      "body": "All India SBI Employees Federation Calls for Permanent Recruitment and Opposes Outsourcing. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: Yesterday"
+        "Source: Thekanal",
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-7760302877639097766",
+      "id": "art-eco-4818881533161524492",
       "category": "Economy & Industry Hiring",
-      "title": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'",
+      "title": "India Unemployment Rate 2026: What The Latest Data Reveals",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India Inc may see 9% pay rise in 2027 amid a 'reshaping of jobs'. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Brut",
+      "body": "India Unemployment Rate 2026: What The Latest Data Reveals. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: Yesterday"
+        "Source: Brut",
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-7483891175543475629",
+      "id": "art-gov-1618854819510883719",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3452967306939838510",
+      "id": "art-gov-2747312649474145418",
+      "category": "Governance & Schemes Desk",
+      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2456270941284666354",
       "category": "Governance & Schemes Desk",
       "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
@@ -505,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6129889486889128333",
+      "id": "art-gov-8054724885494550057",
+      "category": "Governance & Schemes Desk",
+      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5070650432545794547",
       "category": "Governance & Schemes Desk",
       "title": "Centre Plans to Cut CRPF Direct Recruitment Quota From 50 Percent to 25 Percent, Promotions Raised to 75 Percent",
       "tag": "CONFIRMED",
@@ -517,39 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7010959186141691930",
+      "id": "art-gov-887823010486808101",
       "category": "Governance & Schemes Desk",
-      "title": "CM Yogi Confirms Offer Letters for 32000 Constables and 8000 Lekhpals After Home Guard Drive",
+      "title": "Power board staff threaten stir over OPS",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CM Yogi Confirms Offer Letters for 32000 Constables and 8000 Lekhpals After Home Guard Drive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Tribune",
+      "body": "Power board staff threaten stir over OPS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7830873416529010179",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB ALP Final Result 2026 (OUT): Download Zone-Wise CBAT Merit List PDF Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB ALP Final Result 2026 (OUT): Download Zone-Wise CBAT Merit List PDF Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2876063678738015121",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 10 hours ago"
+        "Source: The Tribune",
+        "Update: Yesterday"
       ]
     }
   ]
