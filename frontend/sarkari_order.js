@@ -28,13 +28,13 @@ window.SARKARI_SLUG_ORDER = {
     "up-tablet-laptop-e-kyc-portal-2026"
   ],
   "admit_cards": [
-    "rssb-cet-graduate-level-july26",
     "railway-rrb-station-master-2026",
+    "upessc-up-tgt-07-2026",
     "rrb-isolated-categories-2026",
+    "rssb-cet-graduate-level-july26",
     "upsssc-14-exam-2026",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "hssc-constable-01-2026",
-    "upessc-up-tgt-07-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "ibps-rrb-15th-2026",
     "cisf-paramadical-june-2026",
