@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2769469372453019406",
+      "id": "art-top-2142120836355832645",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4229927452736223150",
+      "id": "art-top-3089367058824961159",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Rourkela Ad-hoc Faculty Recruitment 2026: Walk-in for 3 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3038611926181102893",
+      "id": "art-top-3170083248497045699",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Tirupati Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3310793633018400847",
+      "id": "art-top-111177345723631824",
       "category": "Jobs & Recruitment Desk",
       "title": "Taluka Selection Committee, Lohara Revenue Sevak Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6217522183891756089",
+      "id": "art-top-4696219761708132460",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2620113184496013866",
+      "id": "art-top-6451753317670824650",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IISER Thiruvananthapuram Junior Research Fellow (Research Development and Consultancies) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5874813612395204560",
+      "id": "art-top-7998440048020704903",
       "category": "Jobs & Recruitment Desk",
       "title": "Taluka Selection Committee, Umarga Mahsul Sevak Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,19 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4446838843674820960",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6417191582175925858",
+      "id": "art-edt-4995679649786425062",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 Out: Download Steps and Dates",
       "tag": "REPORTED",
@@ -361,19 +349,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-47928206691967907",
+      "id": "art-edt-6187975794252187341",
       "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution",
+      "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "CHSE Odisha Plus Two Admit Card 2027 Out: Schools asked to verify candidate details before distribution. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
+        "Source: Education Times",
+        "Published: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7518492003419817969",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "CHSE Odisha Class 12th Admit Card 2027 Released; Download Plus Two Exam Hall Ticket; Link here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1426742377185662241",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAVS Admit Card 2026: Exam date 2026 revised, TGT, PGT and Principal CBT starts December 21, hall tickets soon",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "OAVS Admit Card 2026: Exam date 2026 revised, TGT, PGT and Principal CBT starts December 21, hall tickets soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: India Today",
         "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-4094663250224451536",
+      "id": "art-edt-3501633015994125980",
       "category": "Admit Cards & Exam Desk",
       "title": "MP TET Admit Card 2026 Out, Download Here",
       "tag": "REPORTED",
@@ -385,43 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4537800777982830992",
+      "id": "art-edt-5581817750049357508",
       "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets",
+      "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "OAVS Admit Card 2026: Exam Date 2026 revised, TGT, PGT and Principal CBT begins December 21, hall tickets. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Career Power",
+      "body": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Published: 18 hours ago"
+        "Source: Career Power",
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-3990101286683611094",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "ICAI CA Foundation, Intermediate January Session 2027 Admit Card Out: Exam On January 3. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-4853618545521146979",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Employment Rate Hits 12-Month High In November",
-      "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "India's Employment Rate Hits 12-Month High In November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW People",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6139586758715387470",
+      "id": "art-eco-4712719785174740514",
       "category": "Economy & Industry Hiring",
       "title": "India Inc sees export, investment and jobs boost from India-EU FTA; auto sector eyes wider access to...",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2660018547182681345",
+      "id": "art-eco-7476570863293376389",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Employment Rate Hits 12-Month High In November",
+      "tag": "REPORTED",
+      "sources": "BW People",
+      "body": "India's Employment Rate Hits 12-Month High In November. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW People",
+        "Timeline: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-677120722388603393",
       "category": "Economy & Industry Hiring",
       "title": "Accenture's hiring reversal hits 50-plus IIT students selected for Rs 22-23 lakh jobs; IITs scramble to f",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-242974924054012672",
+      "id": "art-eco-2774496765037748365",
       "category": "Economy & Industry Hiring",
       "title": "India Unemployment Rate 2026: What The Latest Data Reveals",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2095202342915351887",
+      "id": "art-eco-982352860436981248",
       "category": "Economy & Industry Hiring",
       "title": "Only 17–18 million formal entry-level jobs available for 55 million youth: FICCI report",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7939016932474210211",
+      "id": "art-eco-5747414340463226150",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA to boost exports, manufacturing, jobs, tech partnerships",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2072192429808913879",
+      "id": "art-gov-7413669668611833609",
       "category": "Governance & Schemes Desk",
-      "title": "NextGen: Morocco youth unemployment at 30.5% tests first-job plan",
+      "title": "Top 8 Government Exams After Class 10",
       "tag": "CONFIRMED",
-      "sources": "DNE Africa",
-      "body": "NextGen: Morocco youth unemployment at 30.5% tests first-job plan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Rediff.com",
+      "body": "Top 8 Government Exams After Class 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DNE Africa",
-        "Update: 2 hours ago"
+        "Source: Rediff.com",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2906991161967918115",
+      "id": "art-gov-77951316348603191",
       "category": "Governance & Schemes Desk",
-      "title": "Madhya Pradesh Youth Year 2027: CM Mohan Yadav Announces 1 Lakh Government Jobs, Two MPPSC Exams",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Madhya Pradesh Youth Year 2027: CM Mohan Yadav Announces 1 Lakh Government Jobs, Two MPPSC Exams. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Indian Masterminds",
+        "Source: Adda247",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7928572111313572241",
+      "category": "Governance & Schemes Desk",
+      "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1692162473402327826",
+      "category": "Governance & Schemes Desk",
+      "title": "BPRD Recruitment 2026: Applications Open for 98 Positions Including Superintendent of Police",
+      "tag": "CONFIRMED",
+      "sources": "Udaipur Kiran",
+      "body": "BPRD Recruitment 2026: Applications Open for 98 Positions Including Superintendent of Police. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Udaipur Kiran",
         "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-2344821782508912733",
+      "id": "art-gov-345776328246076178",
       "category": "Governance & Schemes Desk",
-      "title": "Japan and UNESCO strengthen partnership to empower vulnerable youth",
+      "title": "Job Opportunities at NCMEI for 20 Positions",
       "tag": "CONFIRMED",
-      "sources": "UNESCO",
-      "body": "Japan and UNESCO strengthen partnership to empower vulnerable youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Udaipur Kiran",
+      "body": "Job Opportunities at NCMEI for 20 Positions. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: UNESCO",
-        "Update: 17 hours ago"
+        "Source: Udaipur Kiran",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-2004268511849763094",
+      "id": "art-gov-9154761397546498400",
       "category": "Governance & Schemes Desk",
-      "title": "CM: Transform Agriculture into Tech-Driven Career for Youth",
+      "title": "Sub-Engineer Recruitment in Chhattisgarh: 215 Positions Open",
       "tag": "CONFIRMED",
-      "sources": "Rediff MoneyWiz",
-      "body": "CM: Transform Agriculture into Tech-Driven Career for Youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Udaipur Kiran",
+      "body": "Sub-Engineer Recruitment in Chhattisgarh: 215 Positions Open. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Rediff MoneyWiz",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2028233626283079911",
-      "category": "Governance & Schemes Desk",
-      "title": "Royal Mail announces new youth employment drive",
-      "tag": "CONFIRMED",
-      "sources": "Printweek",
-      "body": "Royal Mail announces new youth employment drive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Printweek",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6779987805624860194",
-      "category": "Governance & Schemes Desk",
-      "title": "Justice Sabyasachi Datta Purkayastha Expresses Concern Over Unemployment Among Tribal Youths, Highlights Tripura’s Untapped Entrepreneurial Potential",
-      "tag": "CONFIRMED",
-      "sources": "TRIPURAINFO",
-      "body": "Justice Sabyasachi Datta Purkayastha Expresses Concern Over Unemployment Among Tribal Youths, Highlights Tripura’s Untapped Entrepreneurial Potential. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: TRIPURAINFO",
-        "Update: 12 hours ago"
+        "Source: Udaipur Kiran",
+        "Update: 10 hours ago"
       ]
     }
   ]
