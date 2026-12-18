@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-sub-divisional-magistrate-office-er-18-12-2618-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "18/12/2618/12/2026",
+        "title": "Sub-Divisional Magistrate Office, Erandol",
+        "post_name": "Sub-Divisional Magistrate Office, Erandol Vacancy 2026 - 41 Police Patil PostsSub-Divisional Magistrate Office, Erandol Police Patil Vacancy 2026",
+        "vacancies": "Police Patil – 41 Posts",
+        "qualification": "41 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976022367722.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976022367722.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sdo-amalner-18-12-2618-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer_Recruitment_Detalied__Website__Advertiesment.pdf",
         "apply_url": "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer_Recruitment_Detalied__Website__Advertiesment.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-exim-bank-12-12-2612-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "12/12/2612/12/2026",
-        "title": "Exim Bank",
-        "post_name": "Exim Bank Vacancy 2026 - 120 Management Trainee & Manager PostsExim Bank Management Trainee & Manager Vacancy 2026",
-        "vacancies": "Management Trainee & Manager – 120 Posts",
-        "qualification": "120 Posts",
-        "last_date": "Any Post Graduate, CA, MBA/PGDM, Member of ICAI",
-        "notification_url": "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%283%29.pdf",
-        "apply_url": "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%283%29.pdf",
         "status": "Application Open"
     },
     {
