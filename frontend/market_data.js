@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "18 Dec 2026 | 05:41 AM IST",
+    "timestamp": "18 Dec 2026 | 05:51 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -53,8 +53,8 @@ window.ROZGAR_MARKET = {
             "code": "USD",
             "symbol": "$",
             "rate": 92.28,
-            "change": "+0.20",
-            "percent": "+0.22%",
+            "change": "+0.00",
+            "percent": "+0.00%",
             "is_up": true
         },
         {
@@ -107,8 +107,8 @@ window.ROZGAR_MARKET = {
             "code": "SGD",
             "symbol": "S$",
             "rate": 70.93,
-            "change": "+0.30",
-            "percent": "+0.43%",
+            "change": "+0.00",
+            "percent": "+0.00%",
             "is_up": true
         },
         {
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹126,010",
-            "raw_price": 126010.0,
-            "percent": "-0.66%",
+            "price": "₹125,850",
+            "raw_price": 125850.0,
+            "percent": "-0.59%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹115,430",
-            "raw_price": 115430.0,
-            "percent": "-0.66%",
+            "price": "₹115,280",
+            "raw_price": 115280.0,
+            "percent": "-0.59%",
             "is_up": false
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-0.58%",
+            "percent": "-0.36%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$87.19 (₹8,046)",
-            "raw_price": 87.19,
-            "percent": "-0.59%",
+            "price": "$87.25 (₹8,052)",
+            "raw_price": 87.25,
+            "percent": "-0.52%",
             "is_up": false
         }
     ],
