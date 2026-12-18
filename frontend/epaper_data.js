@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4961088892249383363",
+      "id": "art-top-1289079127293810884",
       "category": "Jobs & Recruitment Desk",
       "title": "SVNIT Assistant Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SVNIT Assistant Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 50 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2275794502467476486",
+      "id": "art-top-4089801855498591737",
       "category": "Jobs & Recruitment Desk",
       "title": "SVNIT Manager (Career Development Cell) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SVNIT Manager (Career Development Cell) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4555404654324744989",
+      "id": "art-top-4134387748803216343",
       "category": "Jobs & Recruitment Desk",
       "title": "HBL Recruitment 2026: 10 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6645196761011041785",
+      "id": "art-top-8476602651209578039",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MbPA Chief Engineer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MbPA Chief Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5355032570656156332",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Project Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2920045572259919418",
+      "id": "art-top-4683621672397944592",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA Textile Inspector Recruitment 2026 – Apply Online for 22 Posts",
       "tag": "CONFIRMED",
@@ -311,33 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7482637742612070782",
+      "id": "art-top-2529046581726450863",
       "category": "Jobs & Recruitment Desk",
-      "title": "MbPA Chief Engineer Recruitment 2026 – Apply Online",
+      "title": "AIASL Chief Human Resources Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "MbPA Chief Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AIASL Chief Human Resources Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6076546486179965256",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Government Polytechnic College Betul Skilled Assistant Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Government Polytechnic College Betul Skilled Assistant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2686706169912280752",
+      "id": "art-edt-4640685089036577917",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET 2026 Admit Card: Download Hall Ticket at bseh.org.in, Check Exam Schedule and Guidelines",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HTET 2026 Admit Card: Download Hall Ticket at bseh.org.in, Check Exam Schedule and Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 18 minutes ago"
+        "Published: 28 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4170416362426814285",
+      "id": "art-edt-52982246324681557",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3815635672162892890",
+      "id": "art-edt-1158872614398400010",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7155395189841110844",
+      "id": "art-edt-5049249147396133455",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2835230451177955174",
+      "id": "art-edt-2853206292681130379",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5277985587216673557",
+      "id": "art-edt-5359190883622402346",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5021401147472497379",
+      "id": "art-eco-7135516071423906530",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -417,35 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kroger lays off US staff, asks them to train their replacements in India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-4591141927147056979",
-      "category": "Economy & Industry Hiring",
-      "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-2175408320410135631",
-      "category": "Economy & Industry Hiring",
-      "title": "Kroger’s India Expansion Comes Under Scrutiny Amid US Job Cuts And Labour Probe",
-      "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "Kroger’s India Expansion Comes Under Scrutiny Amid US Job Cuts And Labour Probe. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW People",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8753820180685658135",
+      "id": "art-eco-6522742905181956838",
       "category": "Economy & Industry Hiring",
       "title": "India leads major economies in energy job growth: IEA",
       "tag": "REPORTED",
@@ -457,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7897103283556098329",
+      "id": "art-eco-2459167984489237681",
       "category": "Economy & Industry Hiring",
       "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
@@ -469,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6582130503494838005",
+      "id": "art-eco-2775878332597801074",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs confirmed, workforce reduction may impact India teams",
       "tag": "REPORTED",
@@ -481,7 +457,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1864076196526798864",
+      "id": "art-eco-7551912374958050677",
+      "category": "Economy & Industry Hiring",
+      "title": "Kroger’s India Expansion Comes Under Scrutiny Amid US Job Cuts And Labour Probe",
+      "tag": "REPORTED",
+      "sources": "BW People",
+      "body": "Kroger’s India Expansion Comes Under Scrutiny Amid US Job Cuts And Labour Probe. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW People",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1788817125480687636",
+      "category": "Economy & Industry Hiring",
+      "title": "Global firms are expanding in India, so why are GCC jobs disappearing?",
+      "tag": "REPORTED",
+      "sources": "Business Today",
+      "body": "Global firms are expanding in India, so why are GCC jobs disappearing?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Today",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1368587873718152666",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3531003418502284388",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7951264381210810374",
+      "id": "art-gov-1731090953197882214",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5210121502472419759",
+      "id": "art-gov-946490463366168489",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2498967972127908006",
+      "id": "art-gov-354577130163668872",
       "category": "Governance & Schemes Desk",
       "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2185446348900656054",
+      "id": "art-gov-9072359998234208870",
       "category": "Governance & Schemes Desk",
       "title": "Assam LP UP Teacher Recruitment 2027, 36000 Vacancies Expected, Check Details",
       "tag": "CONFIRMED",
@@ -537,19 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Assam LP UP Teacher Recruitment 2027, 36000 Vacancies Expected, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-9070211422623830993",
-      "category": "Governance & Schemes Desk",
-      "title": "PAU Recruitment 2026: 2 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PAU Recruitment 2026: 2 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 23 hours ago"
+        "Update: 5 hours ago"
       ]
     }
   ]
