@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates",
+    "title": "KEA Textile Inspector Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 18 December 2026",
-    "content": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 18 December 2026",
+    "content": "KEA Textile Inspector Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-915342475157402184",
+      "id": "art-top-9071001744776915416",
       "category": "Jobs & Recruitment Desk",
-      "title": "Top Government Jobs After Graduation 2027 – SSC, Banking, Railway & UPSC",
+      "title": "HBL Recruitment 2026: 10 Vacancies, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "Top Government Jobs After Graduation 2027 – SSC, Banking, Railway & UPSC. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "HBL Recruitment 2026: 10 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Careers360",
-        "Reported: 3 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4432485904871244427",
+      "id": "art-top-7380297793824568876",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB ALP Result 2026 Out, Download Final Merit List PDF (Zone Wise) With Roll Number",
+      "title": "AIASL Chief Human Resources Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB ALP Result 2026 Out, Download Final Merit List PDF (Zone Wise) With Roll Number. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIASL Chief Human Resources Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2037055412582895693",
+      "id": "art-top-6024210851138070179",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Station Master Exam Date 2026 Out For 1265 Posts, Exam in Feb 2027",
+      "title": "Government Polytechnic College Betul Skilled Assistant (Electronics Mechanic) Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB Station Master Exam Date 2026 Out For 1265 Posts, Exam in Feb 2027. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Government Polytechnic College Betul Skilled Assistant (Electronics Mechanic) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
+        "Source: FreeJobAlert.Com",
+        "Reported: 30 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2501979316252126657",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DU Project Scientist II Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DU Project Scientist II Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6323492882809021011",
+      "id": "art-top-1383336315705083699",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB Isolated Categories Exam Date 2027 OUT: Download CEN 09/2026 Exam Schedule Notice PDF Here",
+      "title": "Department of Space Group A and Group B Recruitment 2026 – Apply Offline for 60 Personal Assistant, Deputy Secretary and More Posts",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Isolated Categories Exam Date 2027 OUT: Download CEN 09/2026 Exam Schedule Notice PDF Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Department of Space Group A and Group B Recruitment 2026 – Apply Offline for 60 Personal Assistant, Deputy Secretary and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4030908429968852499",
+      "id": "art-top-4433180527372613744",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+      "title": "IIT Indore Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Indore Recruitment 2026: 2 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 42 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8804240722494452043",
+      "id": "art-top-8542543531635496027",
       "category": "Jobs & Recruitment Desk",
-      "title": "KEA AO AAO Recruitment 2026 Notification Out for 1,082 Vacancies, Apply Online Here",
+      "title": "IIT Kharagpur Project Assistant [PA] Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KEA AO AAO Recruitment 2026 Notification Out for 1,082 Vacancies, Apply Online Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Kharagpur Project Assistant [PA] Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 58 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4194180544406732746",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB ALP DV Schedule 2026 Out (CEN 01/2025), Check Document Verification Date & Time",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB ALP DV Schedule 2026 Out (CEN 01/2025), Check Document Verification Date & Time. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Career Power",
-        "Reported: 22 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6138408233291392414",
+      "id": "art-edt-498317808602207267",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1823296671791925368",
+      "id": "art-edt-4646249876471477393",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5551850904338123597",
+      "id": "art-edt-2893750845985387809",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3425257464654127802",
+      "id": "art-edt-853924265945398907",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Hindustan Times",
-        "Published: 55 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-5238377932769250879",
+      "id": "art-edt-7282234193735543057",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT Posts Hall Ticket PDF Link soon",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4827772955634573603",
+      "id": "art-edt-8215384398769514903",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-452174712270057761",
+      "id": "art-eco-4914475686011379334",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3960476555218007692",
+      "id": "art-eco-7054792830877543680",
       "category": "Economy & Industry Hiring",
       "title": "India leads major economies in energy job growth: IEA",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3990537659582179757",
+      "id": "art-eco-476819659012933083",
       "category": "Economy & Industry Hiring",
       "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
@@ -445,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-568938234113728838",
+      "id": "art-eco-2364101770402909512",
+      "category": "Economy & Industry Hiring",
+      "title": "Kroger’s India Expansion Comes Under Scrutiny Amid US Job Cuts And Labour Probe",
+      "tag": "REPORTED",
+      "sources": "BW People",
+      "body": "Kroger’s India Expansion Comes Under Scrutiny Amid US Job Cuts And Labour Probe. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW People",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-1836987804043873397",
       "category": "Economy & Industry Hiring",
       "title": "Global firms are expanding in India, so why are GCC jobs disappearing?",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5588812129514654072",
+      "id": "art-eco-4253694372438283360",
       "category": "Economy & Industry Hiring",
       "title": "Oracle is cutting jobs but hiring for AI roles. Its CEO explains why",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2076167847331740536",
-      "category": "Economy & Industry Hiring",
-      "title": "'Most thankless job in corporate India': Orkestra AI founder Rajnish Kumar's HR manager quits after late-night calls and workplace pressure, why is HR one of the toughest career choices?",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "'Most thankless job in corporate India': Orkestra AI founder Rajnish Kumar's HR manager quits after late-night calls and workplace pressure, why is HR one of the toughest career choices?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Education Times",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7765565803506128498",
+      "id": "art-gov-6309563613429175885",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 20 hours ago"
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-9004386370474157375",
+      "id": "art-gov-6159348472747884648",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1608360256582436588",
+      "id": "art-gov-59395695196130607",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2472040431573691431",
+      "id": "art-gov-4032441707146465770",
       "category": "Governance & Schemes Desk",
       "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
@@ -529,27 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8924021640452557507",
+      "id": "art-gov-8608790648645245952",
       "category": "Governance & Schemes Desk",
-      "title": "PESB Managing Director Recruitment 2026 – Apply Online",
+      "title": "Assam LP UP Teacher Recruitment 2027, 36000 Vacancies Expected, Check Details",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PESB Managing Director Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Assam LP UP Teacher Recruitment 2027, 36000 Vacancies Expected, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 1 hour ago"
+        "Source: Adda247",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-4981676204885952356",
+      "id": "art-gov-9127950663716089336",
       "category": "Governance & Schemes Desk",
-      "title": "PAU Research Fellow Recruitment 2026 – Apply Offline",
+      "title": "PJTAU Teaching Associate (Central Instrumentation Cell) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "PAU Research Fellow Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "PJTAU Teaching Associate (Central Instrumentation Cell) Recruitment 2026 – Walkin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Update: 12 hours ago"
+        "Update: 21 hours ago"
       ]
     }
   ]
