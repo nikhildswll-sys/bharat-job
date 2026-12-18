@@ -96,7 +96,36 @@
       }
     ],
     "download_answer_key": [],
-    "download_result": [],
+    "download_result": [
+      {
+        "label": "RRB Mumbai",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1797587650694Result_18.12.2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Ranchi",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1797589966661Result_SC_03_2026.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Patna",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1797591486296CBT1_Result_03_2026.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Ahmedabad",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1797589630184Result_CBT_of_03-2026_(2).pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
     "download_syllabus": [],
     "official_website": [
       {
@@ -137,6 +166,62 @@
       "text": "Click Here",
       "url": "https://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,7,1281",
       "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Mumbai",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1797587650694Result_18.12.2025.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Mumbai",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1797587650694Result_18.12.2025.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Ranchi",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1797589966661Result_SC_03_2026.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Ranchi",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1797590034680Cut_off_SC_03_2026.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Patna",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1797591486296CBT1_Result_03_2026.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Patna",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1797591591881CBT1_CUTOFF_03_2026.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Ahmedabad",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1797589630184Result_CBT_of_03-2026_(2).pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Ahmedabad",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1797589750866Cut-off_CBT_CEN_03-2026_(2).pdf/examsDocuments",
+      "is_pdf": true,
       "is_official_portal": true
     },
     {
