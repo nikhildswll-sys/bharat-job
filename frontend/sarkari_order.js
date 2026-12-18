@@ -1,8 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "rrb-group-d-2027",
     "up-cm-kamal-yojana",
+    "rrb-group-d-2027",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "up-police-constable",
     "afcat-01-2027-nov26",
@@ -109,8 +109,8 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
-    "up-rte",
     "up-cm-kamal-yojana",
+    "up-rte",
     "bseb-deled",
     "nta-cmat",
     "up-polytechnic-jeecup",

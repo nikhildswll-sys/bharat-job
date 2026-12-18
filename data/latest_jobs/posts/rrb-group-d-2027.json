@@ -35,28 +35,18 @@
       "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
     },
     {
-      "post_name": "Assistant (Track Machine)",
-      "total": "300",
-      "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-    },
-    {
-      "post_name": "Assistant (Bridge)",
-      "total": "400",
-      "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-    },
-    {
-      "post_name": "Track Maintainer Gr. IV",
-      "total": "14000",
-      "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-    },
-    {
-      "post_name": "Assistant P-Way",
+      "post_name": "Assistant TL & АС",
       "total": "500",
       "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
     },
     {
-      "post_name": "Assistant (C&W)",
-      "total": "1300",
+      "post_name": "Assistant Loco Shed (Elect)",
+      "total": "500",
+      "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+    },
+    {
+      "post_name": "Assistant Operations (Elect)",
+      "total": "400",
       "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
     },
     {
@@ -65,22 +55,32 @@
       "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
     },
     {
-      "post_name": "Assistant (S&T)",
-      "total": "3000",
-      "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-    },
-    {
-      "post_name": "Assistant Loco Shed",
-      "total": "1000",
-      "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
-    },
-    {
-      "post_name": "Assistant Operations (Electrical)",
+      "post_name": "Assistant Bridge",
       "total": "400",
       "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
     },
     {
-      "post_name": "Assistant TL & AC",
+      "post_name": "Assistant Track Machine",
+      "total": "300",
+      "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+    },
+    {
+      "post_name": "Assistant P-Way",
+      "total": "500",
+      "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+    },
+    {
+      "post_name": "Track Maintainers",
+      "total": "14,000",
+      "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+    },
+    {
+      "post_name": "Assistant C & W",
+      "total": "1300",
+      "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+    },
+    {
+      "post_name": "Assistant Loco Shed (DSL)",
       "total": "500",
       "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
     },
@@ -90,12 +90,17 @@
       "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
     },
     {
-      "post_name": "General Assistants",
+      "post_name": "Assistant – S & T",
+      "total": "3000",
+      "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
+    },
+    {
+      "post_name": "General Assistant",
       "total": "300",
       "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
     },
     {
-      "post_name": "Office Assistants",
+      "post_name": "Office Assistant",
       "total": "100",
       "eligibility": "Candidates who have completed Class 10 (High School) from a school recognized by NCVT/SCVT or hold a National Apprenticeship Certificate (NAC) issued by NCVT are eligible to apply for the RRB Group D Recruitment Exam."
     }
