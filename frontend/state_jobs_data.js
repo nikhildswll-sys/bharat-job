@@ -1379,12 +1379,12 @@ window.ROZGAR_STATE_JOBS = [
         "official_portal": "https://sssc.uk.gov.in",
         "post_date": "18/12/2618/12/2026",
         "title": "UKMSSB",
-        "post_name": "UKMSSB Vacancy 2026 - 30 Tutor (Nursing) PostsUKMSSB Tutor (Nursing) Vacancy 2026",
-        "vacancies": "Tutor (Nursing) – 30 Posts",
+        "post_name": "UKMSSB Vacancy 2026 - 30 Nursing Tutor PostsUKMSSB Nursing Tutor Vacancy 2026",
+        "vacancies": "Nursing Tutor – 30 Posts",
         "qualification": "30 Posts",
-        "last_date": "Graduate",
-        "notification_url": "https://ukmssb.org/wp-content/uploads/2026/12/Tutor-Advertisment.pdf",
-        "apply_url": "https://ukmssb.org/wp-content/uploads/2026/12/Tutor-Advertisment.pdf",
+        "last_date": "B.Sc, M.Sc",
+        "notification_url": "https://ukmssb.org/wp-content/uploads/2026/12/Detail-Advertisment-Tutor.pdf",
+        "apply_url": "https://ukmssb.org/wp-content/uploads/2026/12/Detail-Advertisment-Tutor.pdf",
         "status": "Application Open"
     },
     {
