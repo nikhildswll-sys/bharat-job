@@ -1,14 +1,13 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
-    "indian-navy-102-b-tech-july-2027",
     "up-cm-kamal-yojana",
+    "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "up-police-constable",
-    "uptet-2027-feb-exam",
-    "asrb-icar-technical-assistant-2026",
-    "rssb-junior-engineer-2026",
     "afcat-01-2027-nov26",
+    "uptet-2027-feb-exam",
+    "indian-navy-102-b-tech-july-2027",
+    "asrb-icar-technical-assistant-2026",
     "haryana-htet-2027",
     "bseb-deled-2027",
     "bank-of-maharashtra-generalist-officer-2026",
@@ -25,7 +24,8 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-si-other-post-2026",
     "indian-coast-guard-01-2028-batch",
     "uksssc-police-constable-2026",
-    "bpsc-district-arts-culture-officer-2026"
+    "bpsc-district-arts-culture-officer-2026",
+    "bpsc-exploration-excavation-officer-assistant-director-2026"
   ],
   "admit_cards": [
     "upsssc-livestock-17-exam-2026",
