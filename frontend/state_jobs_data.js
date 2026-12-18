@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 4
+        "count": 2
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1300,40 +1300,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, M.Phil/Ph.D, MS/MD, DNB, DM, M.Sc, Diploma",
         "notification_url": "https://esic.gov.in/attachments/recruitmentfile/ROLLING_ADVERTISEMENT_FOR_RECRUITMENT_OF_TEACHING_FACULTY_TUTORS_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1797407813.pdf",
         "apply_url": "https://www.mcludhiana.esic.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-pspcl-15-12-2615-12-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "15/12/2615/12/2026",
-        "title": "PSPCL",
-        "post_name": "PSPCL Vacancy 2026 - 1450 Lineman (retired), Sub-Station Attendant (retired) PostsPSPCL Vacancy 2026",
-        "vacancies": "Lineman (retired), Sub-Station Attendant (retired) – 1450 Posts",
-        "qualification": "1450 Posts",
-        "last_date": "Retired Staff",
-        "notification_url": "https://docs.pspcl.in/docs/dysecyrect20261215103223514.pdf",
-        "apply_url": "https://docs.pspcl.in/docs/dysecyrect20261215103223514.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-gmc-03-12-2603-12-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "03/12/2603/12/2026",
-        "title": "GMC",
-        "post_name": "GMC Vacancy 2026 - 49 Senior Resident PostsGMC Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 49 Posts",
-        "qualification": "49 Posts",
-        "last_date": "M.Phil/Ph.D, MS/MD",
-        "notification_url": "https://www.gmc.edu.in/_files/ugd/9090ab_a5e5ab82dc884b13b5482d9399ae026a.pdf",
-        "apply_url": "http://gmc.edu.in",
         "status": "Application Open"
     },
     {
