@@ -55,12 +55,12 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo-apfc-august26"
   ],
   "results": [
+    "railway-rrb-alp-2026",
     "upsssc-lekhpal-2026",
     "ibps-clerk-16th-2026",
     "upsssc-junior-engineer-je-agriculture-2026",
     "upsc-engineering-services-2026",
     "sscjht",
-    "railway-rrb-alp-2026",
     "kvs-nvs-teaching-non-teaching-2026",
     "upsssc-pet-2026",
     "up-co-operative-bank-various-post-2026",
