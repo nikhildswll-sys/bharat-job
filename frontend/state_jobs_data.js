@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 8
+        "count": 9
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -875,6 +875,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://www.mponline.gov.in/portal/",
         "apply_url": "https://www.mponline.gov.in/portal/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-dlsa-18-12-2618-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "18/12/2618/12/2026",
+        "title": "DLSA",
+        "post_name": "DLSA Vacancy 2026 - 50 Para Legal Volunteers PostsDLSA Para Legal Volunteers Vacancy 2026",
+        "vacancies": "Para Legal Volunteers – 50 Posts",
+        "qualification": "50 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec03706608cfdbcc1886bb7eea5513f9/uploads/2026/12/2026121862.pdf",
+        "apply_url": "https://narnaul.dcourts.gov.in",
         "status": "Application Open"
     },
     {
