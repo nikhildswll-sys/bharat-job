@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo-apfc-august26"
   ],
   "results": [
+    "uptet-2027-feb-exam",
     "railway-rrb-alp-2026",
     "upsssc-lekhpal-2026",
     "ibps-clerk-16th-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-ies-iss-2026",
     "bihar-stet-2026",
     "skau-non-teaching-2026",
-    "rpsc-ras-2026",
-    "union-bank-so-2026"
+    "rpsc-ras-2026"
   ],
   "answer_keys": [
     "indian-coast-guard-cgept-01-2027-02",
@@ -91,12 +91,12 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bssc-stenographer-recruitment-2025-chk",
     "allahabad-high-court-ro-aro-ca",
     "uppsc-pre",
-    "clat",
     "ssc-je",
     "nfl-management-trainee",
     "supreme-court-sci-court-master",
     "supreme-court-junior-court-assistant",
-    "supreme-court-spa"
+    "supreme-court-spa",
+    "bihar-stet"
   ],
   "syllabus": [
     "asrb-icar-technical-assistant",
