@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-hemrl-18-12-2618-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "18/12/2618/12/2026",
+        "title": "HEMRL",
+        "post_name": "HEMRL Vacancy 2026 - 40 Paid Intern PostsHEMRL Paid Intern Vacancy 2026",
+        "vacancies": "Paid Intern – 40 Posts",
+        "qualification": "40 Posts",
+        "last_date": "B.Tech/B.E, M.E/M.Tech",
+        "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtHEMRL17122026.pdf",
+        "apply_url": "https://www.drdo.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-bank-of-maharashtra-17-12-2617-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI",
         "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NAPS09122026.pdf",
         "apply_url": "https://www.drdo.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-tmc-09-12-2609-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "09/12/2609/12/2026",
-        "title": "TMC",
-        "post_name": "TMC Vacancy 2026 - 30 Multiskilled (Ward Boy), Multiskilled (Ayah) PostsTMC Vacancy 2026",
-        "vacancies": "Multiskilled (Ward Boy), Multiskilled (Ayah) – 30 Posts",
-        "qualification": "30 Posts",
-        "last_date": "10TH",
-        "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=T151onK6HC4xrvAxkpTlmQ==",
-        "apply_url": "https://tmc.gov.in",
         "status": "Application Open"
     },
     {
