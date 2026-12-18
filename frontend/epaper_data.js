@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4115233650562802134",
+      "id": "art-top-8611260340173016315",
       "category": "Jobs & Recruitment Desk",
       "title": "SVNIT Assistant Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SVNIT Assistant Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7023671584327069527",
+      "id": "art-top-187596364247926800",
       "category": "Jobs & Recruitment Desk",
       "title": "HBL Recruitment 2026: 10 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8448333979537275862",
+      "id": "art-top-2014384341984674631",
       "category": "Jobs & Recruitment Desk",
       "title": "NITRD Recruitment 2026: Walk-in for 9 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2658284397283628911",
+      "id": "art-top-8105915187860642580",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA Textile Inspector Recruitment 2026 – Apply Online for 22 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6533041412790676988",
+      "id": "art-top-6382399239186323833",
       "category": "Jobs & Recruitment Desk",
       "title": "AIASL Chief Human Resources Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4055604581432234778",
+      "id": "art-top-1620191480972813100",
       "category": "Jobs & Recruitment Desk",
       "title": "Government Polytechnic College Betul Skilled Assistant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2283672420221128851",
+      "id": "art-top-9171172191258658563",
       "category": "Jobs & Recruitment Desk",
       "title": "DU Project Scientist II Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-361053053983776667",
+      "id": "art-edt-5567803447170633055",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7011718018037448563",
+      "id": "art-edt-5002858590127924819",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -361,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8176617468354190769",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAVS TGT Admit Card 2026 OUT at oav.edu.in: Download PGT, Principal Call Letter Download Link",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "OAVS TGT Admit Card 2026 OUT at oav.edu.in: Download PGT, Principal Call Letter Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-3704128922627746479",
+      "id": "art-edt-996987433867401362",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -385,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-750829014792464389",
+      "id": "art-edt-6975625396416809675",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAVS TGT Admit Card 2026 OUT at oav.edu.in: Download PGT, Principal Call Letter Download Link",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "OAVS TGT Admit Card 2026 OUT at oav.edu.in: Download PGT, Principal Call Letter Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-1858650821573622754",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8022981162547347797",
+      "id": "art-edt-1325108420637150674",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
       "tag": "REPORTED",
@@ -409,147 +409,147 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1534634718541058946",
+      "id": "art-eco-67296520514170415",
       "category": "Economy & Industry Hiring",
-      "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
+      "title": "Cognizant to roll out salary hikes from April ’27",
       "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "Kroger lays off US staff, asks them to train their replacements in India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "ETHRWorld",
+      "body": "Cognizant to roll out salary hikes from April ’27. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 4 hours ago"
+        "Source: ETHRWorld",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-1678431435107674035",
+      "id": "art-eco-2506065354448647045",
       "category": "Economy & Industry Hiring",
-      "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
+      "title": "Big cities lead India's job market, but smaller hubs compete on pay",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Industry Odisha",
+      "body": "Big cities lead India's job market, but smaller hubs compete on pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 59 minutes ago"
+        "Source: Industry Odisha",
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-8945461058076267983",
+      "id": "art-eco-8478003279917226703",
       "category": "Economy & Industry Hiring",
-      "title": "India leads major economies in energy job growth: IEA",
+      "title": "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "AI Jobs Up 81% In Two Years, But IT Hiring Flat: What India's 2026 Job Market Really Looked Like. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-5425576331072700641",
+      "category": "Economy & Industry Hiring",
+      "title": "From hiring to salaries: How AI will reshape work in 2027",
       "tag": "REPORTED",
       "sources": "The Financial Express",
-      "body": "India leads major economies in energy job growth: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "From hiring to salaries: How AI will reshape work in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Financial Express",
-        "Timeline: 3 hours ago"
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-4268731558812338142",
+      "id": "art-eco-5747578296434998385",
       "category": "Economy & Industry Hiring",
-      "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
+      "title": "Man cancels Dubai job application in 2 days, visa agency, HR firm told to pay him Rs 1 lakh",
       "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Indian Express",
+      "body": "Man cancels Dubai job application in 2 days, visa agency, HR firm told to pay him Rs 1 lakh. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Livemint",
-        "Timeline: 2 hours ago"
+        "Source: The Indian Express",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-5930922886064486664",
+      "id": "art-eco-1519583363552530949",
       "category": "Economy & Industry Hiring",
-      "title": "Qualcomm layoffs confirmed, workforce reduction may impact India teams",
+      "title": "Cover Story | Born To Earn, Destined To Pay Taxes: The Story Of India's Salaried Class",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Qualcomm layoffs confirmed, workforce reduction may impact India teams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Outlook India",
+      "body": "Cover Story | Born To Earn, Destined To Pay Taxes: The Story Of India's Salaried Class. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 2 hours ago"
+        "Source: Outlook India",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-2979121281987955997",
-      "category": "Economy & Industry Hiring",
-      "title": "Kroger’s India Expansion Comes Under Scrutiny Amid US Job Cuts And Labour Probe",
-      "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "Kroger’s India Expansion Comes Under Scrutiny Amid US Job Cuts And Labour Probe. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW People",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8533486381518460348",
+      "id": "art-gov-6627093466600506849",
       "category": "Governance & Schemes Desk",
-      "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
+      "title": "From a daily-wage labourer's family to 11 government job selections: Karnataka youth keeps IAS dream alive | Hindustan Times",
+      "tag": "CONFIRMED",
+      "sources": "Hindustan Times",
+      "body": "From a daily-wage labourer's family to 11 government job selections: Karnataka youth keeps IAS dream alive | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5029175365299764920",
+      "category": "Governance & Schemes Desk",
+      "title": "‘Goa’s Youth Are Paying The Price Of BJP Rule’: Kanhaiya Kumar Targets Government Ahead Of Rahul Gandhi’s Visit",
+      "tag": "CONFIRMED",
+      "sources": "Goemkarponn",
+      "body": "‘Goa’s Youth Are Paying The Price Of BJP Rule’: Kanhaiya Kumar Targets Government Ahead Of Rahul Gandhi’s Visit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Goemkarponn",
+        "Update: 7 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-1313601871040305149",
+      "category": "Governance & Schemes Desk",
+      "title": "Ministry of Skill Development and Entrepreneurship celebrates India’s achievement in poverty reduction; acknowledges contribution of officers, staff, stakeholders and beneficiaries",
+      "tag": "CONFIRMED",
+      "sources": "Press Information Bureau",
+      "body": "Ministry of Skill Development and Entrepreneurship celebrates India’s achievement in poverty reduction; acknowledges contribution of officers, staff, stakeholders and beneficiaries. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Press Information Bureau",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7152147956546174833",
+      "category": "Governance & Schemes Desk",
+      "title": "Year Ender 2026: Uttar Pradesh's Biggest Government Schemes, Policies and Benefits Explained; Check All Major UP Yojanas",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1982715696538715487",
-      "category": "Governance & Schemes Desk",
-      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1802870047213631316",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Year Ender 2026: Uttar Pradesh's Biggest Government Schemes, Policies and Benefits Explained; Check All Major UP Yojanas. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1562449434831856711",
+      "id": "art-gov-742122967107756464",
       "category": "Governance & Schemes Desk",
-      "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
+      "title": "Govt Should Accord Top Priority To Tribal Welfare: Telangana Governor",
       "tag": "CONFIRMED",
-      "sources": "Kenyans.co.ke",
-      "body": "KRB Explains Reports of Officials Soliciting Money From Job Seekers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Govt Should Accord Top Priority To Tribal Welfare: Telangana Governor. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Kenyans.co.ke",
-        "Update: Yesterday"
+        "Source: Deccan Chronicle",
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-8372588509667789125",
+      "id": "art-gov-6721829236591625643",
       "category": "Governance & Schemes Desk",
-      "title": "Assam LP UP Teacher Recruitment 2027, 36000 Vacancies Expected, Check Details",
+      "title": "Over 50,000 state youth join workforce every year: Govt",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Assam LP UP Teacher Recruitment 2027, 36000 Vacancies Expected, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Meghalayan Express",
+      "body": "Over 50,000 state youth join workforce every year: Govt. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2781300509563514273",
-      "category": "Governance & Schemes Desk",
-      "title": "PAU Recruitment 2026: 2 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PAU Recruitment 2026: 2 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 22 hours ago"
+        "Source: The Meghalayan Express",
+        "Update: 18 hours ago"
       ]
     }
   ]

@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-exploration-excavation-officer-assistant-director-2026"
   ],
   "admit_cards": [
+    "haryana-htet-2027",
     "upsssc-livestock-17-exam-2026",
     "upsssc-veterinary-18-exam-2026",
     "isro-ursc-various-post-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-ntpc-ug-level-07-2026",
     "mpesb-mspstet-2026",
     "ssc-chsl-sep-2026",
-    "upsc-epfo-apfc-august26",
-    "nta-csir-ugc-net-dec2026"
+    "upsc-epfo-apfc-august26"
   ],
   "results": [
     "ibps-rrb-15th-2026",
