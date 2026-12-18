@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "IHE Recruitment 2026 – Apply Online for 14 Guest Faculty Posts",
+    "title": "HBL Recruitment 2026: 10 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 18 December 2026",
-    "content": "IHE Recruitment 2026 – Apply Online for 14 Guest Faculty Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "HBL Recruitment 2026: 10 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8623797918148939577",
+      "id": "art-top-6294745015286671557",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IHE Recruitment 2026 – Apply Online for 14 Guest Faculty Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IHE Recruitment 2026 – Apply Online for 14 Guest Faculty Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1873358361516070138",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Lucknow Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1402254538261715030",
+      "id": "art-top-4366686718919616342",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIPS Recruitment 2026 – Walkin for 5 Research Officer, Research Investigator Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIPS Recruitment 2026 – Walkin for 5 Research Officer, Research Investigator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1675480167717749784",
       "category": "Jobs & Recruitment Desk",
       "title": "DUVASU Mathura Recruitment 2026 – Apply Offline for 22 Professor, Associate Professor Posts",
       "tag": "CONFIRMED",
@@ -272,12 +298,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6837285111860416467",
+      "id": "art-top-2669627562891819357",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIPS Recruitment 2026: 5 Research Officer & Other Posts",
+      "title": "DUVASU Mathura Assistant Professor Recruitment 2026 – Apply Offline for 25 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIPS Recruitment 2026: 5 Research Officer & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "DUVASU Mathura Assistant Professor Recruitment 2026 – Apply Offline for 25 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -285,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1298686890112276880",
+      "id": "art-top-24218646520686258",
       "category": "Jobs & Recruitment Desk",
       "title": "GTU Course Coordinator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,17 +319,17 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GTU Course Coordinator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8799557774197709755",
+      "id": "art-top-6047241731529902848",
       "category": "Jobs & Recruitment Desk",
-      "title": "WAPCOS Recruitment 2026: 2 Posts, Apply Online",
+      "title": "Kerala High Court System Assistant Recruitment 2026 – Apply Online for 90 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "WAPCOS Recruitment 2026: 2 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Kerala High Court System Assistant Recruitment 2026 – Apply Online for 90 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8261716527689012757",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Udupi Zilla Panchayat Recruitment 2026 – Apply Offline for 194 Clerk cum Data Entry Operator, Cleaner and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Udupi Zilla Panchayat Recruitment 2026 – Apply Offline for 194 Clerk cum Data Entry Operator, Cleaner and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2116271982863409675",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TMC Clinical Research Coordinator Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TMC Clinical Research Coordinator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7874177651411972635",
+      "id": "art-edt-1179906426209294073",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4427925169548416168",
+      "id": "art-edt-2860710082591170220",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 23 minutes ago"
+        "Published: 33 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1733478697408746597",
+      "id": "art-edt-1334981641027757901",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link",
       "tag": "REPORTED",
@@ -373,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6683583360798328833",
+      "id": "art-edt-5028284270533703550",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7228077000420634705",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -385,19 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6591069183177749736",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-6985594837735065012",
+      "id": "art-edt-7313492077022237622",
       "category": "Admit Cards & Exam Desk",
       "title": "Mumbai: Students facing admit card troubles advised to approach education inspectors",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9100014258968732804",
+      "id": "art-eco-811657062684120848",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kroger lays off US staff, asks them to train their replacements in India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 49 minutes ago"
+        "Timeline: 59 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1575929511360350584",
+      "id": "art-eco-3667731259268068248",
       "category": "Economy & Industry Hiring",
       "title": "Global firms are expanding in India, so why are GCC jobs disappearing?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3120799534030342209",
+      "id": "art-eco-3706423409702446379",
       "category": "Economy & Industry Hiring",
       "title": "IBM Cuts 230 Jobs In Costa Rica, India In Focus",
       "tag": "REPORTED",
@@ -445,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8802966894736080801",
+      "id": "art-eco-8404378850316215947",
       "category": "Economy & Industry Hiring",
-      "title": "'Most thankless job in corporate India': Orkestra AI founder Rajnish Kumar's HR manager quits after late-night calls and workplace pressure, why is HR one of the toughest career choices?",
+      "title": "Astrology app boom in India reveals links with job search, exam preparation",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "'Most thankless job in corporate India': Orkestra AI founder Rajnish Kumar's HR manager quits after late-night calls and workplace pressure, why is HR one of the toughest career choices?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "Astrology app boom in India reveals links with job search, exam preparation. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Education Times",
-        "Timeline: 1 hour ago"
+        "Source: Business Standard",
+        "Timeline: 36 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8657006408516260278",
+      "id": "art-eco-8895150550189075393",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6348785476530189027",
+      "id": "art-eco-7072658496110079828",
       "category": "Economy & Industry Hiring",
-      "title": "India Creates Energy Jobs Faster Than Any Big Market, Says IEA",
+      "title": "'Most thankless job in corporate India': Orkestra AI founder Rajnish Kumar's HR manager quits after late-night calls and workplace pressure, why is HR one of the toughest career choices?",
       "tag": "REPORTED",
-      "sources": "Industry Odisha",
-      "body": "India Creates Energy Jobs Faster Than Any Big Market, Says IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Education Times",
+      "body": "'Most thankless job in corporate India': Orkestra AI founder Rajnish Kumar's HR manager quits after late-night calls and workplace pressure, why is HR one of the toughest career choices?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Industry Odisha",
-        "Timeline: 7 hours ago"
+        "Source: Education Times",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-1274551663315842298",
+      "id": "art-gov-6078458673982487442",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-598184409063901475",
+      "id": "art-gov-3138781045592591135",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8282911064156143432",
+      "id": "art-gov-7971408481370380492",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-740160506446329421",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2929852320931681264",
+      "id": "art-gov-101642424780912667",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8455142210414915904",
+      "id": "art-gov-6492904961668067784",
       "category": "Governance & Schemes Desk",
       "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Kenyans.co.ke",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-286265058237146614",
+      "category": "Governance & Schemes Desk",
+      "title": "Big Relief For Job Seekers: MP Govt To Fill Over 1.5 Lakh Vacant Posts From January 2027",
+      "tag": "CONFIRMED",
+      "sources": "The Daily Jagran",
+      "body": "Big Relief For Job Seekers: MP Govt To Fill Over 1.5 Lakh Vacant Posts From January 2027. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Daily Jagran",
+        "Update: 20 hours ago"
       ]
     }
   ]
