@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "18 Dec 2026 | 08:21 AM IST",
+    "timestamp": "18 Dec 2026 | 08:32 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,19 +61,19 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 98.98,
-            "change": "-0.07",
-            "percent": "-0.07%",
+            "rate": 99.04,
+            "change": "-0.01",
+            "percent": "-0.01%",
             "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 117.97,
-            "change": "-0.10",
-            "percent": "-0.09%",
-            "is_up": false
+            "rate": 118.11,
+            "change": "+0.03",
+            "percent": "+0.03%",
+            "is_up": true
         },
         {
             "name": "UAE Dirham (AED)",
@@ -88,27 +88,27 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 63.94,
-            "change": "+0.04",
-            "percent": "+0.06%",
+            "rate": 63.93,
+            "change": "+0.03",
+            "percent": "+0.04%",
             "is_up": true
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 59.6,
-            "change": "+0.07",
-            "percent": "+0.12%",
+            "rate": 59.66,
+            "change": "+0.13",
+            "percent": "+0.22%",
             "is_up": true
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 70.91,
-            "change": "-0.02",
-            "percent": "-0.03%",
+            "rate": 70.9,
+            "change": "-0.04",
+            "percent": "-0.05%",
             "is_up": false
         },
         {
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹125,480",
-            "raw_price": 125480.0,
-            "percent": "-0.98%",
+            "price": "₹125,440",
+            "raw_price": 125440.0,
+            "percent": "-0.84%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹114,940",
-            "raw_price": 114940.0,
-            "percent": "-0.98%",
+            "price": "₹114,900",
+            "raw_price": 114900.0,
+            "percent": "-0.84%",
             "is_up": false
         },
         {
@@ -152,7 +152,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-1.94%",
+            "percent": "-1.42%",
             "is_up": false
         },
         {
