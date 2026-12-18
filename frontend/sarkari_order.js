@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-epfo-apfc-august26"
   ],
   "results": [
+    "rrb-section-controller-03-2026",
     "ibps-rrb-15th-2026",
     "uptet-2027-feb-exam",
     "railway-rrb-alp-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-forester-2026",
     "rssb-jamadar-grade-ii-2026",
     "upsc-ies-iss-2026",
-    "bihar-stet-2026",
-    "skau-non-teaching-2026"
+    "bihar-stet-2026"
   ],
   "answer_keys": [
     "indian-coast-guard-cgept-01-2027-02",
