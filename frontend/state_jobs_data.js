@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 2
+        "count": 3
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-sdo-amalner-18-12-2618-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "18/12/2618/12/2026",
+        "title": "SDO Amalner",
+        "post_name": "SDO Amalner Vacancy 2026 - 47 Police Patil PostsSDO Amalner Police Patil Vacancy 2026",
+        "vacancies": "Police Patil – 47 Posts",
+        "qualification": "47 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976016218652.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976016218652.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-collector-office-chhatrapati-sambha-18-12-2618-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1252,23 +1269,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-aiims-nagpur-12-12-2612-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "12/12/2612/12/2026",
-        "title": "AIIMS Nagpur",
-        "post_name": "AIIMS Nagpur Vacancy 2026 - 72 Professor, Associate Professor and More PostsAIIMS Nagpur Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 72 Posts",
-        "qualification": "72 Posts",
-        "last_date": "MBBS, MS/MD, DM, M.Ch, M.Phil/Ph.D",
-        "notification_url": "https://aiimsnagpur.edu.in/upload/recruitment/Faculty_Advt_2026_02.pdf",
-        "apply_url": "https://aiimsnagpur.edu.in/recruitment",
-        "status": "Application Open"
-    },
-    {
         "id": "punjab-esic-16-12-2616-12-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -1334,6 +1334,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI",
         "notification_url": "https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27-FINAL(1)-30_11_2026_04_33_05.pdf",
         "apply_url": "https://www.apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "jharkhand-esic-18-12-2618-12-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "18/12/2618/12/2026",
+        "title": "ESIC",
+        "post_name": "ESIC Vacancy 2026 - 84 Professor, Assistant Professor and More PostsESIC Vacancy 2026",
+        "vacancies": "Professor, Assistant Professor and More – 84 Posts",
+        "qualification": "84 Posts",
+        "last_date": "MBBS, MS/MD",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_Professor_Associate_Professor_Assistant_Professor_Senior_Residents_on_a_contract_basis_at_ESIC_Medical_College_and_Hospital_Ranchi_Jharkhand_1797599173.pdf",
+        "apply_url": "https://esic.gov.in/recruitments",
         "status": "Application Open"
     },
     {
