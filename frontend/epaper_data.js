@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1448847260546437213",
+      "id": "art-top-8876486133938078680",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Fireman and Sub Fire Officer Recruitment 2026: Notification Out For 232 Posts, Check Eligibility Criteria & Direct Link To Apply Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5141792987301324946",
+      "id": "art-top-4883323897779817685",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIPA Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1639677219462035943",
+      "id": "art-top-3540739004803468561",
       "category": "Jobs & Recruitment Desk",
       "title": "GIMS Scientist 'C' Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3413804367537986675",
+      "id": "art-top-8490451706614182890",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -293,25 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIPA Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6396387937810546152",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IISER Kolkata Recruitment 2026: 2 Posts, Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IISER Kolkata Recruitment 2026: 2 Posts, Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4282705710482111551",
+      "id": "art-top-4835684612109462689",
       "category": "Jobs & Recruitment Desk",
       "title": "PRL Project Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5470789536128406697",
+      "id": "art-top-9196558817391006587",
       "category": "Jobs & Recruitment Desk",
       "title": "ANH Recruitment 2026 – Walk-in for 3 Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -337,151 +324,92 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4092576968117356736",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-4929613460459733757",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DLSA Para Legal Volunteers Recruitment 2026 – Apply Offline for 50 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DLSA Para Legal Volunteers Recruitment 2026 – Apply Offline for 50 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
-        "Published: 3 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3953483475820201772",
+      "id": "art-edt-4837523796773059987",
       "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly",
+      "title": "PW UPSC Prarambh 3.0 2029: Early Preparation Plan for Class 12 Students",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "PW UPSC Prarambh 3.0 2029: Early Preparation Plan for Class 12 Students. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: PW",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2443715115357077529",
+      "category": "Admit Cards & Exam Desk",
+      "title": "PW UPSC Prarambh 3.0 2029 for College Students: How to Start Alongside Graduation",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "PW UPSC Prarambh 3.0 2029 for College Students: How to Start Alongside Graduation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
         "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-3841866950350463288",
+      "id": "art-edt-3454465813485808148",
       "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
+      "title": "UPSC ESE Final Result 2026 OUT: 469 Candidates Shortlisted; Download Merit List PDF at upsc.gov.in",
       "tag": "REPORTED",
-      "sources": "College Mentor",
-      "body": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "UPSC ESE Final Result 2026 OUT: 469 Candidates Shortlisted; Download Merit List PDF at upsc.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: College Mentor",
-        "Published: 14 hours ago"
+        "Source: Jagran Josh",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-884821460418855684",
+      "id": "art-edt-4518908546670666274",
       "category": "Admit Cards & Exam Desk",
-      "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
+      "title": "UPSC ESE 2026 Civil Engineering Result, PW GATE Wallah Students Shine with Top Ranks",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC ESE 2026 Civil Engineering Result, PW GATE Wallah Students Shine with Top Ranks. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Business Standard",
-        "Published: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1497574790557791888",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
+        "Source: PW",
         "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-edt-7579930974613461337",
+      "id": "art-edt-6787852811657713743",
       "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams",
+      "title": "CBI DSP LDCE 2027 Recruitment Notification Out, Apply Online, Exam Date, Vacancy Details",
       "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "CBI DSP LDCE 2027 Recruitment Notification Out, Apply Online, Exam Date, Vacancy Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Hindustan Times",
-        "Published: 11 hours ago"
+        "Source: PW",
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-4641393530909694680",
-      "category": "Economy & Industry Hiring",
-      "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
+      "id": "art-edt-881475066227491819",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC ESE 2026 Top 10 Rankers: PW GATE Wallah Students' Performance",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "PW",
+      "body": "UPSC ESE 2026 Top 10 Rankers: PW GATE Wallah Students' Performance. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 10 hours ago"
+        "Source: PW",
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-7621203625068872525",
-      "category": "Economy & Industry Hiring",
-      "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3305579362573617082",
-      "category": "Economy & Industry Hiring",
-      "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
-      "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "Kroger lays off US staff, asks them to train their replacements in India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-989539075379336354",
-      "category": "Economy & Industry Hiring",
-      "title": "India leads major economies in energy job growth: IEA",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "India leads major economies in energy job growth: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6869218898364754623",
-      "category": "Economy & Industry Hiring",
-      "title": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions",
-      "tag": "REPORTED",
-      "sources": "The Statesman",
-      "body": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Statesman",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1721521568066495815",
-      "category": "Economy & Industry Hiring",
-      "title": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning",
-      "tag": "REPORTED",
-      "sources": "ThePrint",
-      "body": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ThePrint",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4847332227964325402",
+      "id": "art-gov-1828622527381383052",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -489,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 7 hours ago"
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-7446357367876392001",
+      "id": "art-gov-6249962739119852840",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
       "tag": "CONFIRMED",
@@ -505,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7280038442050010057",
+      "id": "art-gov-1236883782944849745",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -517,39 +445,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8973827772606748538",
+      "id": "art-gov-259587170026031202",
       "category": "Governance & Schemes Desk",
-      "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
+      "title": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
       "tag": "CONFIRMED",
-      "sources": "Kenyans.co.ke",
-      "body": "KRB Explains Reports of Officials Soliciting Money From Job Seekers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Kenyans.co.ke",
+        "Source: Adda247",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6054216295213044349",
+      "id": "art-gov-1958091694416538218",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
+      "title": "Punjab Master Cadre Syllabus 2026 Subject Wise PDF",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Punjab Master Cadre Syllabus 2026 Subject Wise PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-449831034228524968",
+      "id": "art-gov-3848604478547587935",
       "category": "Governance & Schemes Desk",
-      "title": "NeGD Application Security/ VAPT Engineer Recruitment 2026 – Apply Online",
+      "title": "Punjab Lecturer Cadre Admit Card 2026, Download PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NeGD Application Security/ VAPT Engineer Recruitment 2026 – Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Punjab Lecturer Cadre Admit Card 2026, Download PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 8 hours ago"
+        "Source: Adda247",
+        "Update: 4 hours ago"
       ]
     }
   ]
