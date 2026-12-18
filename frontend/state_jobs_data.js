@@ -1298,8 +1298,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Lineman (retired), Sub-Station Attendant (retired) – 1450 Posts",
         "qualification": "1450 Posts",
         "last_date": "Retired Staff",
-        "notification_url": "https://sssb.punjab.gov.in",
-        "apply_url": "https://sssb.punjab.gov.in",
+        "notification_url": "https://docs.pspcl.in/docs/dysecyrect20261215103223514.pdf",
+        "apply_url": "https://docs.pspcl.in/docs/dysecyrect20261215103223514.pdf",
         "status": "Application Open"
     },
     {
