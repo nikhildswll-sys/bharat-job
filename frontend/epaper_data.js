@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7898077957154303940",
+      "id": "art-top-698895958711707229",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HPRCA Fireman and Sub Fire Officer Recruitment 2026: Notification Out For 232 Posts, Check Eligibility Criteria & Direct Link To Apply Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "HPRCA Fireman and Sub Fire Officer Recruitment 2026: Notification Out For 232 Posts, Check Eligibility Criteria & Direct Link To Apply Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5548305816473430414",
       "category": "Jobs & Recruitment Desk",
       "title": "ANH Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -254,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ANH Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1354806770618488750",
+      "id": "art-top-4206309752697912157",
       "category": "Jobs & Recruitment Desk",
       "title": "NIPER Raebareli Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7318384268981571848",
+      "id": "art-top-843997804858503316",
       "category": "Jobs & Recruitment Desk",
       "title": "One Stop Centre Coimbatore Recruitment 2026: 3 Posts",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "One Stop Centre Coimbatore Recruitment 2026: 3 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 50 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-126289133189584177",
+      "id": "art-top-3235345924352170116",
       "category": "Jobs & Recruitment Desk",
       "title": "CSR&TI Project Assistant Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSR&TI Project Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 29 minutes ago",
+        "Reported: 39 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2728886684855575050",
+      "id": "art-top-2911717104552282062",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFE Young Professional I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7506707732461399671",
+      "id": "art-top-4311090021981043951",
       "category": "Jobs & Recruitment Desk",
       "title": "Bodoland University Recruitment 2026 – Apply Online for 2 Field Worker, Project Assistant Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3243678970586683029",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ROFPCL Chief Executive Officer (CEO) Recruitment 2026: Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ROFPCL Chief Executive Officer (CEO) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6667384891544829788",
+      "id": "art-edt-8920586887930381812",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7809494136625926532",
+      "id": "art-edt-450390479057726475",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5399015949441740366",
+      "id": "art-edt-9019542707570399946",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4332826327219216699",
+      "id": "art-edt-8207321109049981720",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5836446091349125228",
+      "id": "art-edt-1898499538527056608",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8046452530316160751",
+      "id": "art-edt-268571697374563443",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1452394848361404026",
+      "id": "art-eco-8935772669980365536",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-203037920363247075",
+      "id": "art-eco-1125014986963201910",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6860397002001189355",
+      "id": "art-eco-2735219601799273727",
       "category": "Economy & Industry Hiring",
       "title": "Qualcomm layoffs confirmed, workforce reduction may impact India teams",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Qualcomm layoffs confirmed, workforce reduction may impact India teams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-3912372400921402047",
+      "id": "art-eco-8796494171588662336",
       "category": "Economy & Industry Hiring",
       "title": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5128078316095735092",
+      "id": "art-eco-8553807867621790582",
       "category": "Economy & Industry Hiring",
       "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Livemint",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-5449583458454059473",
+      "id": "art-eco-5259830431300962437",
       "category": "Economy & Industry Hiring",
       "title": "India leads major economies in energy job growth: IEA",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4571103176122536491",
+      "id": "art-gov-2558491048805572364",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8374151144869361050",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3636190114301516533",
+      "id": "art-gov-3442217160217923206",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6842275738281552378",
+      "id": "art-gov-6669346110220865029",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1210400796664310318",
+      "id": "art-gov-4706051605453520276",
       "category": "Governance & Schemes Desk",
       "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-83639421297251158",
+      "id": "art-gov-4265311271533565611",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6186817853643465019",
+      "category": "Governance & Schemes Desk",
+      "title": "PAU Research Fellow Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PAU Research Fellow Recruitment 2026 – Apply Offline. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Update: 17 hours ago"
       ]
     }
   ]

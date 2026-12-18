@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-collector-office-chhatrapati-sambha-18-12-2618-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "18/12/2618/12/2026",
+        "title": "Collector Office Chhatrapati Sambhajinagar",
+        "post_name": "Collector Office Chhatrapati Sambhajinagar Vacancy 2026 - 282 Revenue Servant (Kotwal) PostsCollector Office Chhatrapati Sambhajinagar Revenue Servant (Kotwal) Vacancy 2026",
+        "vacancies": "Revenue Servant (Kotwal) – 282 Posts",
+        "qualification": "282 Posts",
+        "last_date": "4th",
+        "notification_url": "https://cdn.s3waas.gov.in/s318d8042386b79e2c279fd162df0205c8/uploads/2026/12/17975975186811.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s318d8042386b79e2c279fd162df0205c8/uploads/2026/12/17975975186811.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-hemrl-18-12-2618-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, MS/MD, DM, M.Ch, M.Phil/Ph.D",
         "notification_url": "https://aiimsnagpur.edu.in/upload/recruitment/Faculty_Advt_2026_02.pdf",
         "apply_url": "https://aiimsnagpur.edu.in/recruitment",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-arde-09-12-2609-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "09/12/2609/12/2026",
-        "title": "ARDE",
-        "post_name": "ARDE Vacancy 2026 - 67 Computer Operator & Programming Assistant, ITI Apprentice and More PostsARDE Vacancy 2026",
-        "vacancies": "Computer Operator & Programming Assistant, ITI Apprentice and More – 67 Posts",
-        "qualification": "67 Posts",
-        "last_date": "ITI",
-        "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NAPS09122026.pdf",
-        "apply_url": "https://www.drdo.gov.in",
         "status": "Application Open"
     },
     {
