@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-csir-nbri-18-12-2618-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "18/12/2618/12/2026",
+        "title": "CSIR NBRI",
+        "post_name": "CSIR NBRI Vacancy 2026 - 38 Project Associate, Project Assistant and More PostsCSIR NBRI Vacancy 2026",
+        "vacancies": "Project Associate, Project Assistant and More – 38 Posts",
+        "qualification": "38 Posts",
+        "last_date": "B.Sc, B.Tech/B.E, BAMS, Diploma, M.Pharma, M.Phil/Ph.D, M.Sc",
+        "notification_url": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
+        "apply_url": "https://nbri.res.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-asmc-bahraich-17-12-2617-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -467,23 +484,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, BPT, B.Sc, Diploma, DMLT, M.Ch, MLT, MS/MD, M.Sc, PG Diploma",
         "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2791",
         "apply_url": "https://tmc.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-csir-nbri-15-12-2615-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "15/12/2615/12/2026",
-        "title": "CSIR NBRI",
-        "post_name": "CSIR NBRI Vacancy 2026 - 38 Project Associate, Project Assistant and More PostsCSIR NBRI Vacancy 2026",
-        "vacancies": "Project Associate, Project Assistant and More – 38 Posts",
-        "qualification": "38 Posts",
-        "last_date": "B.Sc, B.Tech/B.E, BAMS, Diploma, M.Pharma, M.Phil/Ph.D, M.Sc",
-        "notification_url": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
-        "apply_url": "https://nbri.res.in",
         "status": "Application Open"
     },
     {
