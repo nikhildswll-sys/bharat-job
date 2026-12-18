@@ -28,31 +28,31 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-district-arts-culture-officer-2026"
   ],
   "admit_cards": [
+    "sci-senior-personal-assistant-oct26",
     "haryana-htet-2027",
+    "railway-rrb-station-master-2026",
+    "ssc-chsl-sep-2026",
+    "upessc-up-tgt-07-2026",
+    "ctet-december-2024",
+    "rrb-ntpc-graduate-cen-06-2026",
     "upsssc-livestock-17-exam-2026",
     "upsssc-veterinary-18-exam-2026",
     "isro-ursc-various-post-2026",
     "rpsc-apo-19-2024",
-    "railway-rrb-station-master-2026",
-    "upessc-up-tgt-07-2026",
     "rrb-isolated-categories-2026",
     "rssb-cet-graduate-level-july26",
     "upsssc-14-exam-2026",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "hssc-constable-01-2026",
-    "rrb-ntpc-graduate-cen-06-2026",
     "cisf-paramadical-june-2026",
     "rrvunl-je-junior-assistant-2026",
     "upcisb-cooperative-bank-2026",
     "gate-2027",
     "nicl-ao-2026",
-    "ctet-december-2024",
     "cwc-assistant-manager-junior-executive-2026",
     "upessc-up-pgt-teacher-sept26",
     "railway-rrb-ntpc-ug-level-07-2026",
-    "mpesb-mspstet-2026",
-    "ssc-chsl-sep-2026",
-    "upsc-epfo-apfc-august26"
+    "mpesb-mspstet-2026"
   ],
   "results": [
     "rrb-section-controller-03-2026",
@@ -99,8 +99,8 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-spa"
   ],
   "syllabus": [
-    "asrb-icar-technical-assistant",
     "ctet-september",
+    "asrb-icar-technical-assistant",
     "uppsc-various-posts",
     "rrb-je",
     "bpsc-school-teacher-tre-4-0",
