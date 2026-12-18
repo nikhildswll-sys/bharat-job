@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8904758243022104719",
+      "id": "art-top-4481550309870443039",
       "category": "Jobs & Recruitment Desk",
       "title": "HBL Recruitment 2026: 10 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5181649764893225598",
+      "id": "art-top-2144946779883655802",
       "category": "Jobs & Recruitment Desk",
       "title": "DU Project Scientist II Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-564464360458158965",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Department of Space Group A and Group B Recruitment 2026 – Apply Offline for 60 Personal Assistant, Deputy Secretary and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Department of Space Group A and Group B Recruitment 2026 – Apply Offline for 60 Personal Assistant, Deputy Secretary and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3072802322077556567",
+      "id": "art-top-889589902953607856",
       "category": "Jobs & Recruitment Desk",
       "title": "AIASL Chief Human Resources Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4918324972736927714",
+      "id": "art-top-55989102394842211",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Department of Space Group A and Group B Recruitment 2026 – Apply Offline for 60 Personal Assistant, Deputy Secretary and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Department of Space Group A and Group B Recruitment 2026 – Apply Offline for 60 Personal Assistant, Deputy Secretary and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5951972202480560997",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Indore Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1788600698081477011",
+      "id": "art-top-2967053612428990695",
       "category": "Jobs & Recruitment Desk",
       "title": "Bihar SCB Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +324,32 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7009122920925592992",
+      "id": "art-top-1737847838182965279",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIM Lucknow Recruitment 2026: 2 Vacancies, Apply Online",
+      "title": "IIT Kharagpur Project Assistant [PA] Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIM Lucknow Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Kharagpur Project Assistant [PA] Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3110857245520295880",
+      "id": "art-edt-8290490308210228022",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
+      "tag": "REPORTED",
+      "sources": "College Mentor",
+      "body": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: College Mentor",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-764479921889948639",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -349,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8516580799602683776",
+      "id": "art-edt-3940030200118930436",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5030779201395962611",
+      "id": "art-edt-5076416315209691262",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -369,23 +381,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Hindustan Times",
-        "Published: 14 minutes ago"
+        "Published: 25 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6350969598671595736",
+      "id": "art-edt-3427204940014921769",
       "category": "Admit Cards & Exam Desk",
-      "title": "OAVS TGT Admit Card 2026 OUT (Today) at oav.edu.in: Download PGT, Principal Call Letter Download Link",
+      "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT Posts Hall Ticket PDF Link soon",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "OAVS TGT Admit Card 2026 OUT (Today) at oav.edu.in: Download PGT, Principal Call Letter Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT Posts Hall Ticket PDF Link soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 5 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-2875963181618383440",
+      "id": "art-edt-286278270271545184",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5840733302702128200",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2942942898981551107",
+      "id": "art-eco-2696480403055050145",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1456915179698832147",
+      "id": "art-eco-8305797088140599093",
       "category": "Economy & Industry Hiring",
       "title": "India leads major economies in energy job growth: IEA",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3633381298702700454",
+      "id": "art-eco-4495148538423690815",
       "category": "Economy & Industry Hiring",
       "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
@@ -441,11 +441,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Livemint",
-        "Timeline: 51 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-7628283707553430468",
+      "id": "art-eco-8912775136903223025",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm layoffs confirmed, workforce reduction may impact India teams",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Qualcomm layoffs confirmed, workforce reduction may impact India teams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-4291106265674802795",
       "category": "Economy & Industry Hiring",
       "title": "Global firms are expanding in India, so why are GCC jobs disappearing?",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6096710601954441512",
+      "id": "art-eco-6617468875409564009",
       "category": "Economy & Industry Hiring",
       "title": "IBM Cuts 230 Jobs In Costa Rica, India In Focus",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1679354539025304143",
-      "category": "Economy & Industry Hiring",
-      "title": "Oracle is cutting jobs but hiring for AI roles. Its CEO explains why",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Oracle is cutting jobs but hiring for AI roles. Its CEO explains why. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7191476037715952360",
+      "id": "art-gov-6845599408553706277",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6074112155861766331",
+      "id": "art-gov-5697488993147726911",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1208777429993037846",
+      "id": "art-gov-4798819129607453164",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3075618670693542938",
+      "id": "art-gov-1015974142400652186",
       "category": "Governance & Schemes Desk",
       "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1459571048658229157",
+      "id": "art-gov-1566067094879864576",
       "category": "Governance & Schemes Desk",
       "title": "PJTAU Teaching Associate (Central Instrumentation Cell) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6979985129645480018",
+      "id": "art-gov-8192678244615785174",
       "category": "Governance & Schemes Desk",
       "title": "IIT Gandhinagar Project Associate I (Center for Creative Learning) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
