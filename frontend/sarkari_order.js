@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-district-arts-culture-officer-2026"
   ],
   "admit_cards": [
+    "upsssc-computer-operator-sept26",
     "sci-senior-personal-assistant-oct26",
     "haryana-htet-2027",
     "railway-rrb-station-master-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "nicl-ao-2026",
     "cwc-assistant-manager-junior-executive-2026",
     "upessc-up-pgt-teacher-sept26",
-    "railway-rrb-ntpc-ug-level-07-2026",
-    "mpesb-mspstet-2026"
+    "railway-rrb-ntpc-ug-level-07-2026"
   ],
   "results": [
     "rrb-ntpc-graduate-level-2026",
