@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4345849180366085220",
+      "id": "art-top-1190198604608588673",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Fireman and Sub Fire Officer Recruitment 2026: Notification Out For 232 Posts, Check Eligibility Criteria & Direct Link To Apply Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2282352683248140878",
+      "id": "art-top-3629608973599424286",
       "category": "Jobs & Recruitment Desk",
       "title": "NSC Delhi Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NSC Delhi Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4398320575967173899",
+      "id": "art-top-6729268177997526567",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Kolkata Recruitment 2026 – Walkin for 2 Software Engineer, Project Associate Posts",
       "tag": "CONFIRMED",
@@ -285,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5457622053752220505",
-      "category": "Jobs & Recruitment Desk",
-      "title": "College of Art Delhi Recruitment 2026 – Walkin for 13 Peon, Carpenter and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "College of Art Delhi Recruitment 2026 – Walkin for 13 Peon, Carpenter and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2170088841774746092",
+      "id": "art-top-2945281300023530351",
       "category": "Jobs & Recruitment Desk",
       "title": "PRL Project Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8993974495592838497",
+      "id": "art-top-410269001972431606",
       "category": "Jobs & Recruitment Desk",
       "title": "ANH Recruitment 2026 – Walk-in for 3 Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -319,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ANH Recruitment 2026 – Walk-in for 3 Senior Resident Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5525996370787744670",
+      "id": "art-top-5118935795973002336",
       "category": "Jobs & Recruitment Desk",
       "title": "DGFT Young Professionals Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,24 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DGFT Young Professionals Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-399282574078606667",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-2954149256240124165",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ZP Chandrapur Data Entry Operator Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ZP Chandrapur Data Entry Operator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
-        "Published: 2 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8636929175535656415",
+      "id": "art-edt-2001214691536971797",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly",
       "tag": "REPORTED",
@@ -361,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9115224633467073941",
+      "id": "art-edt-6302533981151607084",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
       "tag": "REPORTED",
@@ -373,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3933531488223922516",
+      "id": "art-edt-636908594428706890",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -385,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6183472665274583174",
+      "id": "art-edt-5925166785478363275",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7966698059924231884",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-193379543640100149",
+      "id": "art-edt-8975381880128759813",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Hindustan Times",
-        "Published: 9 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-1260256179831663771",
+      "id": "art-eco-5844155832409725333",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-671461530254868954",
+      "id": "art-eco-1424881279145867621",
       "category": "Economy & Industry Hiring",
       "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4563914479722265188",
+      "id": "art-eco-4254252383759668294",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4902989343330328402",
+      "id": "art-eco-2507116981501375608",
       "category": "Economy & Industry Hiring",
       "title": "India leads major economies in energy job growth: IEA",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2006068393556350218",
+      "id": "art-eco-7653201042798033575",
       "category": "Economy & Industry Hiring",
       "title": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-799183735310620250",
+      "id": "art-eco-1788359399936976346",
       "category": "Economy & Industry Hiring",
-      "title": "Qualcomm layoffs confirmed, workforce reduction may impact India teams",
+      "title": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Qualcomm layoffs confirmed, workforce reduction may impact India teams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "ThePrint",
+      "body": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 10 hours ago"
+        "Source: ThePrint",
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-356474309535786768",
+      "id": "art-gov-7915691580288692617",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6275633469776188718",
+      "id": "art-gov-6688468131945952129",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 6 hours ago"
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-6030014076210114377",
+      "id": "art-gov-7301814267732355990",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-564624230923354920",
+      "id": "art-gov-741564756380763124",
       "category": "Governance & Schemes Desk",
       "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8172679705264388237",
+      "id": "art-gov-469642910179380348",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5914297074840975942",
+      "id": "art-gov-2679128972738964196",
       "category": "Governance & Schemes Desk",
       "title": "HRI Consultant (UDC Accounts) Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
