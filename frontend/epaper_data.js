@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8530783656557652142",
+      "id": "art-top-1739068348022416539",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Fireman and Sub Fire Officer Recruitment 2026: Notification Out For 232 Posts, Check Eligibility Criteria & Direct Link To Apply Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-538177883096516655",
+      "id": "art-top-5631978403376704062",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8309412580040305101",
+      "id": "art-top-4466974937466940001",
       "category": "Jobs & Recruitment Desk",
       "title": "GIMS Scientist 'C' Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2234371125922743509",
+      "id": "art-top-1872426986207560774",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ICAR-IASRI Recruitment 2026: 4 IT Professional & Young Professional Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ICAR-IASRI Recruitment 2026: 4 IT Professional & Young Professional Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7590788429551778029",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4732830476124286794",
+      "id": "art-top-2135212294177119213",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Kolkata Recruitment 2026: 2 Posts, Walk-in",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4743455301410537829",
+      "id": "art-top-4285777986444097783",
       "category": "Jobs & Recruitment Desk",
       "title": "PRL Project Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4090959823461447476",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ANH Recruitment 2026 – Walk-in for 3 Senior Resident Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ANH Recruitment 2026 – Walk-in for 3 Senior Resident Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1439603379066732297",
+      "id": "art-edt-9181461677136234605",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7111459018427935066",
+      "id": "art-edt-8249975134168248127",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3576044023109961776",
+      "id": "art-edt-7232726154888183418",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1374939154695043234",
+      "id": "art-edt-55340646778051797",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 14 hours ago"
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-5002315995980513005",
+      "id": "art-edt-35504090923572271",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 13 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-3476519332581171409",
+      "id": "art-edt-8111355101674341675",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-634691711778064315",
+      "id": "art-eco-4167194827943767268",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7159154947659462962",
+      "id": "art-eco-4299872648860529483",
       "category": "Economy & Industry Hiring",
       "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2072121046719045581",
+      "id": "art-eco-2655727487986053656",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-870981416877142826",
+      "id": "art-eco-4443229671858150146",
       "category": "Economy & Industry Hiring",
       "title": "India leads major economies in energy job growth: IEA",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1117452505273264706",
+      "id": "art-eco-1684919554441135981",
       "category": "Economy & Industry Hiring",
       "title": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1825431407839097900",
+      "id": "art-eco-6211749728374671555",
       "category": "Economy & Industry Hiring",
       "title": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ThePrint",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-5795811164594804000",
+      "id": "art-gov-409777240019362006",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1537460677698918368",
+      "id": "art-gov-7052156776155398992",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-286419050940029951",
+      "id": "art-gov-8542174467528761358",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4068367130231086047",
+      "id": "art-gov-2631331874198891812",
       "category": "Governance & Schemes Desk",
       "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3325935494873713735",
+      "id": "art-gov-224651304834342002",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1992545887985517948",
+      "id": "art-gov-5388893417236940197",
       "category": "Governance & Schemes Desk",
       "title": "NeGD Application Security/ VAPT Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
