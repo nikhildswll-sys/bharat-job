@@ -55,9 +55,9 @@ window.SARKARI_SLUG_ORDER = {
     "mpesb-mspstet-2026"
   ],
   "results": [
+    "rrb-section-controller-03-2026",
     "airforce-group-y-medical-assistant-airmen-intake-02-2027",
     "indian-airforce-agniveer-vayu-intake-02-2027",
-    "rrb-section-controller-03-2026",
     "ibps-rrb-15th-2026",
     "uptet-2027-feb-exam",
     "railway-rrb-alp-2026",
