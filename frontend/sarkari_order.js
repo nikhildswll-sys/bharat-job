@@ -40,7 +40,6 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "hssc-constable-01-2026",
     "rrb-ntpc-graduate-cen-06-2026",
-    "ibps-rrb-15th-2026",
     "cisf-paramadical-june-2026",
     "rrvunl-je-junior-assistant-2026",
     "upcisb-cooperative-bank-2026",
@@ -52,9 +51,11 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-ntpc-ug-level-07-2026",
     "mpesb-mspstet-2026",
     "ssc-chsl-sep-2026",
-    "upsc-epfo-apfc-august26"
+    "upsc-epfo-apfc-august26",
+    "nta-csir-ugc-net-dec2026"
   ],
   "results": [
+    "ibps-rrb-15th-2026",
     "uptet-2027-feb-exam",
     "railway-rrb-alp-2026",
     "upsssc-lekhpal-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-jamadar-grade-ii-2026",
     "upsc-ies-iss-2026",
     "bihar-stet-2026",
-    "skau-non-teaching-2026",
-    "rpsc-ras-2026"
+    "skau-non-teaching-2026"
   ],
   "answer_keys": [
     "indian-coast-guard-cgept-01-2027-02",
