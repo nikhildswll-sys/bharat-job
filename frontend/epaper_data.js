@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-288861018244518989",
+      "id": "art-top-3893209621479767438",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Fireman and Sub Fire Officer Recruitment 2026: Notification Out For 232 Posts, Check Eligibility Criteria & Direct Link To Apply Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5364554748858949999",
+      "id": "art-top-7709311294356110270",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIPA Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5232895742501151158",
+      "id": "art-top-1471812863352166147",
       "category": "Jobs & Recruitment Desk",
       "title": "GIMS Scientist 'C' Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5074395186965599311",
+      "id": "art-top-5671000936683387863",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-IASRI Recruitment 2026: 4 IT Professional & Young Professional Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR-IASRI Recruitment 2026: 4 IT Professional & Young Professional Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1249060599226988606",
+      "id": "art-top-6573654080149227363",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3755336112888851084",
+      "id": "art-top-6317559223333370813",
       "category": "Jobs & Recruitment Desk",
       "title": "PRL Project Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-457319398143680671",
+      "id": "art-top-3362131030345649250",
       "category": "Jobs & Recruitment Desk",
       "title": "ANH Recruitment 2026 – Walk-in for 3 Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2600828274410534026",
+      "id": "art-edt-7031604171548339470",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Career Power",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-8473156885051134477",
+      "id": "art-edt-3309543479945856153",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6012739409853874332",
+      "id": "art-edt-1131274804935672376",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8294296134831846626",
+      "id": "art-edt-4908299589501534865",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3080522881873223528",
+      "id": "art-edt-3486061619304685744",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5960190027321032282",
+      "id": "art-edt-2123869873607675444",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-904575292965799626",
+      "id": "art-eco-4085676974067503692",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2052398067980206814",
+      "id": "art-eco-7239955448820086417",
       "category": "Economy & Industry Hiring",
       "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7821837457249335051",
+      "id": "art-eco-5614366891896210545",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kroger lays off US staff, asks them to train their replacements in India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-6704779111459403586",
+      "id": "art-eco-4005423124261482800",
       "category": "Economy & Industry Hiring",
       "title": "India leads major economies in energy job growth: IEA",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5648482715981531144",
+      "id": "art-eco-6161639717369899011",
       "category": "Economy & Industry Hiring",
       "title": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8316385076134480188",
+      "id": "art-eco-6152276342089203548",
       "category": "Economy & Industry Hiring",
       "title": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8832101174700195497",
+      "id": "art-gov-7801250143152482101",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 8 hours ago"
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-7599181649806535315",
+      "id": "art-gov-5138296221859410776",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4393354567183793674",
+      "id": "art-gov-4547181734165615154",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6451237311145150426",
+      "id": "art-gov-4081803506737712611",
       "category": "Governance & Schemes Desk",
       "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3938247837168801220",
+      "id": "art-gov-542379988334874542",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-43335745595002322",
+      "id": "art-gov-9188904276679457331",
       "category": "Governance & Schemes Desk",
       "title": "NeGD Application Security/ VAPT Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
