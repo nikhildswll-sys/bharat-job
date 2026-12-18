@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Bodoland University Recruitment 2026: 2 Field Worker & Project Assistant Posts",
+    "title": "HPRCA Fireman and Sub Fire Officer Recruitment 2026: Notification Out For 232 Posts, Check Eligibility Criteria & Direct Link To Apply Here",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 18 December 2026",
-    "content": "Bodoland University Recruitment 2026: 2 Field Worker & Project Assistant Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Jagran Josh • 18 December 2026",
+    "content": "HPRCA Fireman and Sub Fire Officer Recruitment 2026: Notification Out For 232 Posts, Check Eligibility Criteria & Direct Link To Apply Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6077082720678441912",
+      "id": "art-top-1454095470687735720",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Bodoland University Recruitment 2026: 2 Field Worker & Project Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Bodoland University Recruitment 2026: 2 Field Worker & Project Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 51 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7959691504310192655",
       "category": "Jobs & Recruitment Desk",
       "title": "SVNIT Assistant Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9138606227907549930",
+      "id": "art-top-1638925258046033162",
       "category": "Jobs & Recruitment Desk",
       "title": "SVNIT Manager (Career Development Cell) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +280,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SVNIT Manager (Career Development Cell) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3246059938624225008",
+      "id": "art-top-5148833885584356316",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RLAC Guest Faculty Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RLAC Guest Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2546925134329722176",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AAI Recruitment 2026: 4 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AAI Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1602265987802003656",
       "category": "Jobs & Recruitment Desk",
       "title": "NITRD Recruitment 2026: Walk-in for 9 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3233576549043552447",
+      "id": "art-top-2310391034786215832",
       "category": "Jobs & Recruitment Desk",
       "title": "MbPA Chief Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,123 +332,84 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MbPA Chief Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8030977874662576612",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HBL Recruitment 2026: 10 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HBL Recruitment 2026: 10 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-318790237900232999",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Delhi Project Scientist Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Delhi Project Scientist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8805907038267370596",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SVNIT Placement Executive Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SVNIT Placement Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-455031553243100213",
+      "id": "art-edt-5874478950955118690",
       "category": "Admit Cards & Exam Desk",
-      "title": "HTET 2026 Admit Card: Download Hall Ticket at bseh.org.in, Check Exam Schedule and Guidelines",
+      "title": "PW UPSC Prarambh 3.0 2029 for College Students: How to Start Alongside Graduation",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "PW UPSC Prarambh 3.0 2029 for College Students: How to Start Alongside Graduation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 42 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-3192687135105684523",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC ESE Final Result 2026 OUT: 469 Candidates Shortlisted; Download Merit List PDF at upsc.gov.in",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "HTET 2026 Admit Card: Download Hall Ticket at bseh.org.in, Check Exam Schedule and Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UPSC ESE Final Result 2026 OUT: 469 Candidates Shortlisted; Download Merit List PDF at upsc.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 48 minutes ago"
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-1930776301099986257",
+      "id": "art-edt-6900561012267196095",
       "category": "Admit Cards & Exam Desk",
-      "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
+      "title": "UPSC ESE 2026 Civil Engineering Result, PW GATE Wallah Students Shine with Top Ranks",
       "tag": "REPORTED",
-      "sources": "College Mentor",
-      "body": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC ESE 2026 Civil Engineering Result, PW GATE Wallah Students Shine with Top Ranks. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: College Mentor",
+        "Source: PW",
         "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-3551321721652031109",
+      "id": "art-edt-8994468847111426726",
       "category": "Admit Cards & Exam Desk",
-      "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
+      "title": "UPSC ESE Cutoff 2026: Check Course-Wise Expected Qualifying Score Analysis",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "UPSC ESE Cutoff 2026: Check Course-Wise Expected Qualifying Score Analysis. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Business Standard",
-        "Published: 6 hours ago"
+        "Source: Jagran Josh",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-3091604884640306154",
+      "id": "art-edt-3800264158206059906",
       "category": "Admit Cards & Exam Desk",
-      "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
+      "title": "UPSC ESE 2026 Top 10 Rankers: PW GATE Wallah Students' Performance",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC ESE 2026 Top 10 Rankers: PW GATE Wallah Students' Performance. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3072101940853963874",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams",
-      "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Hindustan Times",
+        "Source: PW",
         "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-7236862583943218055",
+      "id": "art-edt-8939314672316137653",
       "category": "Admit Cards & Exam Desk",
-      "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
+      "title": "UPSC ESE 2026 Toppers List: Meet PW GATE Wallah's Top Rankers",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC ESE 2026 Toppers List: Meet PW GATE Wallah's Top Rankers. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 6 hours ago"
+        "Source: PW",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-7347598697059056138",
+      "id": "art-eco-5053305305492656110",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4160027212765937412",
+      "id": "art-eco-2461286053722066663",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
       "tag": "REPORTED",
@@ -429,35 +429,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-624234257849646931",
+      "id": "art-eco-502216304063995146",
       "category": "Economy & Industry Hiring",
-      "title": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning",
+      "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
-      "sources": "ThePrint",
-      "body": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ThePrint",
-        "Timeline: 3 hours ago"
+        "Source: Livemint",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-7772786188396809091",
-      "category": "Economy & Industry Hiring",
-      "title": "Kroger’s India Expansion Comes Under Scrutiny Amid US Job Cuts And Labour Probe",
-      "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "Kroger’s India Expansion Comes Under Scrutiny Amid US Job Cuts And Labour Probe. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW People",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7849525969580460946",
+      "id": "art-eco-7421816471273141020",
       "category": "Economy & Industry Hiring",
       "title": "India leads major economies in energy job growth: IEA",
       "tag": "REPORTED",
@@ -469,87 +457,99 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8604489767581151522",
+      "id": "art-eco-4461367225842190198",
       "category": "Economy & Industry Hiring",
-      "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
+      "title": "Kroger’s India Expansion Comes Under Scrutiny Amid US Job Cuts And Labour Probe",
       "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "BW People",
+      "body": "Kroger’s India Expansion Comes Under Scrutiny Amid US Job Cuts And Labour Probe. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Livemint",
+        "Source: BW People",
         "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-7413698075259832242",
+      "id": "art-eco-5204155429090566263",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm layoffs confirmed, workforce reduction may impact India teams",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Qualcomm layoffs confirmed, workforce reduction may impact India teams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5905176537584501541",
       "category": "Governance & Schemes Desk",
-      "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
+      "title": "From a daily-wage labourer's family to 11 government job selections: Karnataka youth keeps IAS dream alive | Hindustan Times",
+      "tag": "CONFIRMED",
+      "sources": "Hindustan Times",
+      "body": "From a daily-wage labourer's family to 11 government job selections: Karnataka youth keeps IAS dream alive | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1464379998841392164",
+      "category": "Governance & Schemes Desk",
+      "title": "‘Goa’s Youth Are Paying The Price Of BJP Rule’: Kanhaiya Kumar Targets Government Ahead Of Rahul Gandhi’s Visit",
+      "tag": "CONFIRMED",
+      "sources": "Goemkarponn",
+      "body": "‘Goa’s Youth Are Paying The Price Of BJP Rule’: Kanhaiya Kumar Targets Government Ahead Of Rahul Gandhi’s Visit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Goemkarponn",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-712646580678133271",
+      "category": "Governance & Schemes Desk",
+      "title": "Ministry of Skill Development and Entrepreneurship celebrates India’s achievement in poverty reduction; acknowledges contribution of officers, staff, stakeholders and beneficiaries",
+      "tag": "CONFIRMED",
+      "sources": "Press Information Bureau",
+      "body": "Ministry of Skill Development and Entrepreneurship celebrates India’s achievement in poverty reduction; acknowledges contribution of officers, staff, stakeholders and beneficiaries. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Press Information Bureau",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1489061071091928551",
+      "category": "Governance & Schemes Desk",
+      "title": "Reclaiming childhood: Young people at heart of Government's Plan for Britain",
+      "tag": "CONFIRMED",
+      "sources": "GOV.UK",
+      "body": "Reclaiming childhood: Young people at heart of Government's Plan for Britain. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: GOV.UK",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6793321039829938929",
+      "category": "Governance & Schemes Desk",
+      "title": "Year Ender 2026: Uttar Pradesh's Biggest Government Schemes, Policies and Benefits Explained; Check All Major UP Yojanas",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3974577223716702666",
-      "category": "Governance & Schemes Desk",
-      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3933801282953218921",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Year Ender 2026: Uttar Pradesh's Biggest Government Schemes, Policies and Benefits Explained; Check All Major UP Yojanas. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2828676449318977104",
+      "id": "art-gov-4286485197199736190",
       "category": "Governance & Schemes Desk",
-      "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
+      "title": "Govt Should Accord Top Priority To Tribal Welfare: Telangana Governor",
       "tag": "CONFIRMED",
-      "sources": "Kenyans.co.ke",
-      "body": "KRB Explains Reports of Officials Soliciting Money From Job Seekers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Govt Should Accord Top Priority To Tribal Welfare: Telangana Governor. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Kenyans.co.ke",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-325350144089898997",
-      "category": "Governance & Schemes Desk",
-      "title": "Assam LP UP Teacher Recruitment 2027, 36000 Vacancies Expected, Check Details",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Assam LP UP Teacher Recruitment 2027, 36000 Vacancies Expected, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4749553256534413651",
-      "category": "Governance & Schemes Desk",
-      "title": "PAU Recruitment 2026: 2 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PAU Recruitment 2026: 2 Posts, Offline Form. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Update: 23 hours ago"
+        "Source: Deccan Chronicle",
+        "Update: 20 hours ago"
       ]
     }
   ]

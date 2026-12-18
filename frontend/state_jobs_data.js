@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 8
+        "count": 9
     }
 };
 
@@ -1368,6 +1368,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, MBA/PGDM",
         "notification_url": "https://rimsranchi.ac.in/",
         "apply_url": "https://rimsranchi.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-bis-18-12-2618-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "18/12/2618/12/2026",
+        "title": "BIS",
+        "post_name": "BIS Vacancy 2026 - 41 Intern PostsBIS Intern Vacancy 2026",
+        "vacancies": "Intern – 41 Posts",
+        "qualification": "41 Posts",
+        "last_date": "B.Sc, M.Sc",
+        "notification_url": "https://gbpuat.ac.in/BIS/BIS%20NOTICE%20for%20Internship%20Application%20for%20April-September%202027%20(18-12-2026)%20GBPUATBIS75.pdf",
+        "apply_url": "https://www.gbpuat.ac.in/",
         "status": "Application Open"
     },
     {
