@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1143086515811808051",
+      "id": "art-top-4265495142439188282",
       "category": "Jobs & Recruitment Desk",
       "title": "Doon University Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4754879077988301885",
+      "id": "art-top-7136347847849782290",
       "category": "Jobs & Recruitment Desk",
       "title": "Udupi Zilla Panchayat Recruitment 2026 – Apply Offline for 194 Clerk cum Data Entry Operator, Cleaner and More Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Udupi Zilla Panchayat Recruitment 2026 – Apply Offline for 194 Clerk cum Data Entry Operator, Cleaner and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 minutes ago",
+        "Reported: 18 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2290661912831939753",
+      "id": "art-top-7045872145949815659",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA AO AAO Recruitment 2026-27 – Apply Online for 1082",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KEA AO AAO Recruitment 2026-27 – Apply Online for 1082. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
+        "Reported: 42 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5384416000169893356",
+      "id": "art-top-5402900092951483177",
       "category": "Jobs & Recruitment Desk",
       "title": "Doon University Professor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6932334299218797083",
+      "id": "art-top-3485655514208889270",
       "category": "Jobs & Recruitment Desk",
       "title": "Office of the Child Development Project Officer, Khanyar Recruitment 2026 - Overview",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6062679328690169687",
+      "id": "art-top-890463805010624766",
       "category": "Jobs & Recruitment Desk",
       "title": "Doon University Associate Professor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7987831156780792404",
+      "id": "art-top-6187463458603820428",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Thiruvananthapuram Research Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5155593092493460871",
+      "id": "art-edt-3401283732754831672",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5282985750122199811",
+      "id": "art-edt-1853271015671036244",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link soon",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3914538010362984168",
+      "id": "art-edt-2784236995178005787",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-226982183193414690",
+      "id": "art-edt-7373874639812529945",
       "category": "Admit Cards & Exam Desk",
       "title": "Mumbai: Students facing admit card troubles advised to approach education inspectors",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7043905181518624046",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 38 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-8369339786838407612",
+      "id": "art-edt-8634015490034709138",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 Out, Download TGT, PGT and Principal Call Letter",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3379474381478042806",
+      "id": "art-edt-7329340655766974133",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 48 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-8951100531318479065",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8556211463472191695",
+      "id": "art-eco-1718541678001109902",
       "category": "Economy & Industry Hiring",
       "title": "IBM Cuts 230 Jobs In Costa Rica, India In Focus",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9011928147469051828",
+      "id": "art-eco-6022371221730566480",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-3647168114138450414",
+      "id": "art-eco-1888547933325952383",
       "category": "Economy & Industry Hiring",
       "title": "India Creates Energy Jobs Faster Than Any Big Market, Says IEA",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3857687485752242027",
+      "id": "art-eco-5176891186711260647",
       "category": "Economy & Industry Hiring",
       "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7450973794310708117",
+      "id": "art-eco-7130868479977458145",
       "category": "Economy & Industry Hiring",
       "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1346373634443350434",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-493937614685621710",
+      "id": "art-gov-3310908982287450837",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -501,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 15 hours ago"
+        "Update: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-2838059556885877266",
+      "id": "art-gov-3779747166044015794",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6132876049243297097",
+      "id": "art-gov-6784027698938537613",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3784902419121589140",
+      "id": "art-gov-3385904163348000749",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -541,15 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9130509839571084659",
+      "id": "art-gov-7133721277448349932",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Isolated Categories Exam Date 2026 Out, CBT on 11 and 12 January 2027, Download Notice",
+      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB Isolated Categories Exam Date 2026 Out, CBT on 11 and 12 January 2027, Download Notice. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
+        "Source: AglaSem News",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6235849689108230955",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 17 hours ago"
       ]
     }
   ]
