@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5321913457645016929",
+      "id": "art-top-4998730789837741033",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Fireman and Sub Fire Officer Recruitment 2026: Notification Out For 232 Posts, Check Eligibility Criteria & Direct Link To Apply Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5699943910105415443",
+      "id": "art-top-4957139539896307860",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-726822614732778690",
+      "id": "art-top-832972423687358148",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-IASRI Recruitment 2026 – Apply Online for 4 IT Professional, Young Professional Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-28249142502719364",
+      "id": "art-top-3266967831189523802",
       "category": "Jobs & Recruitment Desk",
       "title": "GIMS Scientist 'C' Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-760642494731091073",
+      "id": "art-top-411897909819848347",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2677824811308416205",
+      "id": "art-top-1696044046417557093",
       "category": "Jobs & Recruitment Desk",
       "title": "NSC Delhi Recruitment 2026 – Walk-in for 5 Trainee Craft Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-140862479305575106",
+      "id": "art-top-5929814933361617793",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Kolkata Recruitment 2026: 2 Posts, Walk-in",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-230893365703881077",
+      "id": "art-edt-5021800002402822109",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3933004527992296592",
+      "id": "art-edt-3180044684951830902",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1263042071801059107",
+      "id": "art-edt-3827220842383485804",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5841542002391923694",
+      "id": "art-edt-5128772786696757026",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 16 hours ago"
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-edt-1095708788796432193",
+      "id": "art-edt-7201871685016774195",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 15 hours ago"
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-edt-8020277396854048804",
+      "id": "art-edt-6943924636938359368",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4394357185615582693",
+      "id": "art-eco-3677887049182241668",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7293010401917450179",
+      "id": "art-eco-6627343602047656029",
       "category": "Economy & Industry Hiring",
       "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2341326066116439378",
+      "id": "art-eco-2498313190753884653",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4684674918781523215",
+      "id": "art-eco-1580463002283881723",
       "category": "Economy & Industry Hiring",
       "title": "India leads major economies in energy job growth: IEA",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3077430982519616342",
+      "id": "art-eco-2453465509607957979",
       "category": "Economy & Industry Hiring",
       "title": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8603083041330881595",
+      "id": "art-eco-4716041246143716238",
       "category": "Economy & Industry Hiring",
       "title": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning",
       "tag": "REPORTED",
@@ -477,76 +477,76 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ThePrint",
-        "Timeline: 13 hours ago"
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-3487007658129248986",
+      "id": "art-gov-5273792403096466553",
       "category": "Governance & Schemes Desk",
-      "title": "What education measures are included in the Government’s 10-year Plan: Hope for Britain?",
+      "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
-      "sources": "GOV.UK blogs",
-      "body": "What education measures are included in the Government’s 10-year Plan: Hope for Britain?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: GOV.UK blogs",
-        "Update: 5 hours ago"
+        "Source: Sakshi Education",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-1018172981620837495",
+      "id": "art-gov-8705514488315370285",
       "category": "Governance & Schemes Desk",
-      "title": "From a daily-wage labourer's family to 11 government job selections: Karnataka youth keeps IAS dream alive | Hindustan Times",
+      "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
       "tag": "CONFIRMED",
-      "sources": "Hindustan Times",
-      "body": "From a daily-wage labourer's family to 11 government job selections: Karnataka youth keeps IAS dream alive | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hindustan Times",
-        "Update: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4070525766451265288",
-      "category": "Governance & Schemes Desk",
-      "title": "‘Goa’s Youth Are Paying The Price Of BJP Rule’: Kanhaiya Kumar Targets Government Ahead Of Rahul Gandhi’s Visit",
-      "tag": "CONFIRMED",
-      "sources": "Goemkarponn",
-      "body": "‘Goa’s Youth Are Paying The Price Of BJP Rule’: Kanhaiya Kumar Targets Government Ahead Of Rahul Gandhi’s Visit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Goemkarponn",
+        "Source: Career Power",
         "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-7883651229017686276",
+      "id": "art-gov-4291655320091538580",
       "category": "Governance & Schemes Desk",
-      "title": "UP Govt ensuring minority communities receive equal access to education, employment, and economic progress: Dy CM",
+      "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
-      "sources": "Hindusthan Samachar English",
-      "body": "UP Govt ensuring minority communities receive equal access to education, employment, and economic progress: Dy CM. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hindusthan Samachar English",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3337356210650020045",
-      "category": "Governance & Schemes Desk",
-      "title": "Ministry of Skill Development and Entrepreneurship celebrates India’s achievement in poverty reduction; acknowledges contribution of officers, staff, stakeholders and beneficiaries",
-      "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Ministry of Skill Development and Entrepreneurship celebrates India’s achievement in poverty reduction; acknowledges contribution of officers, staff, stakeholders and beneficiaries. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Press Information Bureau",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7996632110904801813",
+      "id": "art-gov-7147246123187980665",
       "category": "Governance & Schemes Desk",
-      "title": "Year Ender 2026: Uttar Pradesh's Biggest Government Schemes, Policies and Benefits Explained; Check All Major UP Yojanas",
+      "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
+      "tag": "CONFIRMED",
+      "sources": "Kenyans.co.ke",
+      "body": "KRB Explains Reports of Officials Soliciting Money From Job Seekers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Kenyans.co.ke",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4718477955789540928",
+      "category": "Governance & Schemes Desk",
+      "title": "David Skaith launches York Central development zone and new delivery board",
+      "tag": "CONFIRMED",
+      "sources": "www.labourhome.co.uk",
+      "body": "David Skaith launches York Central development zone and new delivery board. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: www.labourhome.co.uk",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2153767997089109369",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "Year Ender 2026: Uttar Pradesh's Biggest Government Schemes, Policies and Benefits Explained; Check All Major UP Yojanas. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
         "Update: Yesterday"
