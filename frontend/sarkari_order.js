@@ -109,6 +109,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
+    "up-rte",
     "up-cm-kamal-yojana",
     "bseb-deled",
     "nta-cmat",
@@ -122,7 +123,6 @@ window.SARKARI_SLUG_ORDER = {
     "up-polytechnic-jeecup-online-counseling",
     "muit-diploma-admissions-online-form",
     "muit-noida-majmc-bajmc-bachelor-of-animation-online-form",
-    "central-sanskrit-university-csu-prak-shastri-online-form",
-    "muit-admissions-online-form"
+    "central-sanskrit-university-csu-prak-shastri-online-form"
   ]
 };
