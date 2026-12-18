@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-755920541946788216",
+      "id": "art-top-1066121628834213792",
       "category": "Jobs & Recruitment Desk",
       "title": "Doon University Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2326734691356115578",
+      "id": "art-top-2112298495590811288",
       "category": "Jobs & Recruitment Desk",
       "title": "Office of the Child Development Project Officer, Khanyar Recruitment 2026 - Overview",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7081942616456505095",
+      "id": "art-top-1687188306388330927",
       "category": "Jobs & Recruitment Desk",
       "title": "Doon University Professor (Urban Development Management) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6011344313383768112",
+      "id": "art-top-8658542678406937423",
       "category": "Jobs & Recruitment Desk",
       "title": "Raichur University Recruitment 2026 – Apply Offline for 76 Guest Lecturer Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2036398651217275958",
+      "id": "art-top-5154710275095198996",
       "category": "Jobs & Recruitment Desk",
       "title": "Doon University Associate Professor (Life Science) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5029766497881360976",
+      "id": "art-top-8102576990875246802",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Recruitment 2026 – Apply Online for 14 Junior Coach Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6756964681132058045",
+      "id": "art-top-4476895223175163832",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Thiruvananthapuram Research Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1589239590695532412",
+      "id": "art-edt-1046117777182005859",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6155192787214194010",
+      "id": "art-edt-29314994698160030",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 at oav.edu.in: Download PGT, TGT and Other Posts Hall Ticket PDF Link soon",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6203556569980992124",
+      "id": "art-edt-7543651201064930527",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT admit card 2027: Slot 2 hall ticket releasing tomorrow, how to check",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2174812531842225986",
+      "id": "art-edt-1227176144737319353",
       "category": "Admit Cards & Exam Desk",
       "title": "Mumbai: Students facing admit card troubles advised to approach education inspectors",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-362883129475964466",
+      "id": "art-edt-5755222732914418575",
       "category": "Admit Cards & Exam Desk",
       "title": "SLAT 1 Admit Card 2027 Released: Download Hall Ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7554873967429294204",
+      "id": "art-edt-1352348071421194719",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Admit Card 2027 released for Plus Two Exams; Check steps to download hall ticket",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6242206639552756631",
+      "id": "art-eco-4783979376112385300",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kroger lays off US staff, asks them to train their replacements in India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 47 minutes ago"
+        "Timeline: 57 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1179468170587089002",
+      "id": "art-eco-8724028012491777681",
       "category": "Economy & Industry Hiring",
       "title": "IBM Cuts 230 Jobs In Costa Rica, India In Focus",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7888671852524668516",
+      "id": "art-eco-2156025242666126961",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Trump’s new H-1B wage rule explained: The road to a US job gets steep for Indian techies. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 13 hours ago"
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-5472543205377653714",
+      "id": "art-eco-6773489853277840419",
       "category": "Economy & Industry Hiring",
       "title": "India Creates Energy Jobs Faster Than Any Big Market, Says IEA",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5329099454373169263",
+      "id": "art-eco-7563900631188621940",
       "category": "Economy & Industry Hiring",
       "title": "Over 20K panchayats in 6 drought-hit states see rural jobs decline: LibTech",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5079100146370930120",
+      "id": "art-eco-45696080724647570",
       "category": "Economy & Industry Hiring",
       "title": "The Long Wait by India’s Educated Youth for a Decent Job",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5835690127429399068",
+      "id": "art-gov-7809055577008851241",
       "category": "Governance & Schemes Desk",
-      "title": "Year Ender 2026: Uttar Pradesh's Biggest Government Schemes, Policies and Benefits Explained; Check All Major UP Yojanas",
+      "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "Year Ender 2026: Uttar Pradesh's Biggest Government Schemes, Policies and Benefits Explained; Check All Major UP Yojanas. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 18 hours ago"
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-5887714897545637743",
+      "id": "art-gov-7862518105223950864",
       "category": "Governance & Schemes Desk",
-      "title": "Ministry of Skill Development and Entrepreneurship celebrates India’s achievement in poverty reduction; acknowledges contribution of officers, staff, stakeholders and beneficiaries",
+      "title": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Ministry of Skill Development and Entrepreneurship celebrates India’s achievement in poverty reduction; acknowledges contribution of officers, staff, stakeholders and beneficiaries. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "CDB Recruitments 2026: Govt Job Applications Closing Soon | Selections & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: 14 hours ago"
+        "Source: Sakshi Education",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5199739176108001008",
+      "id": "art-gov-6819643635984086963",
       "category": "Governance & Schemes Desk",
-      "title": "Govt Should Accord Top Priority To Tribal Welfare: Telangana Governor",
+      "title": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Deccan Chronicle",
-      "body": "Govt Should Accord Top Priority To Tribal Welfare: Telangana Governor. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "CDB Recruitment 2026 Apply Online, Last Date 21 December for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Deccan Chronicle",
-        "Update: 11 hours ago"
+        "Source: Career Power",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1648296160954510849",
+      "id": "art-gov-6526181150575375382",
       "category": "Governance & Schemes Desk",
-      "title": "Over 50,000 state youth join workforce every year: Govt",
+      "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
-      "sources": "The Meghalayan Express",
-      "body": "Over 50,000 state youth join workforce every year: Govt. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Meghalayan Express",
-        "Update: 11 hours ago"
+        "Source: AglaSem News",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3626314556485185127",
+      "id": "art-gov-6095163322627631130",
       "category": "Governance & Schemes Desk",
-      "title": "Reclaiming childhood: Young people at heart of Government's Plan for Britain",
+      "title": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants",
       "tag": "CONFIRMED",
-      "sources": "GOV.UK",
-      "body": "Reclaiming childhood: Young people at heart of Government's Plan for Britain. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "CRPF Draft Rules Cut Direct Recruitment to 25% for Assistant Commandant and SI Posts: What It Means for Aspirants. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: GOV.UK",
-        "Update: 5 hours ago"
+        "Source: AglaSem News",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4020947902648053029",
+      "id": "art-gov-6521673963202845962",
       "category": "Governance & Schemes Desk",
-      "title": "Prime Minister’s 10-year plan – key measures for children and sector reaction",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
-      "sources": "CYP Now",
-      "body": "Prime Minister’s 10-year plan – key measures for children and sector reaction. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: CYP Now",
-        "Update: 9 hours ago"
+        "Source: Adda247",
+        "Update: 16 hours ago"
       ]
     }
   ]
