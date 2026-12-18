@@ -1,10 +1,10 @@
 window.ROZGAR_DAILY_DIGEST = {
-  "date_hi": "18 दिसंबर 2026",
-  "date_en": "18 December 2026",
-  "day_hi": "शुक्रवार",
-  "updated_at": "2026-12-18 23:51:34 IST",
-  "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (18 दिसंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
-  "headline_en": "Daily Sarkari Employment Digest (18 December 2026): Top 5 Vacancy & Result Alerts",
+  "date_hi": "19 दिसंबर 2026",
+  "date_en": "19 December 2026",
+  "day_hi": "शनिवार",
+  "updated_at": "2026-12-19 00:01:40 IST",
+  "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (19 दिसंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
+  "headline_en": "Daily Sarkari Employment Digest (19 December 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
     {
       "badge": "LATEST RECRUITMENT",
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/ssc-chsl-sep-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 18 दिसंबर 2026 (शुक्रवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP CM Kamal Yojana Online Form 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRB Group D Recruitment 2027 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *UP Police SI Confidential, ASI Clerk & ASI Accounts Online Form 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Indian Coast Guard AC 01/2027 Batch Result 2025 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/indian-coast-guard-01-2028-batch\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 19 दिसंबर 2026 (शनिवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP CM Kamal Yojana Online Form 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRB Group D Recruitment 2027 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *UP Police SI Confidential, ASI Clerk & ASI Accounts Online Form 2026 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Indian Coast Guard AC 01/2027 Batch Result 2025 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/indian-coast-guard-01-2028-batch\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };
