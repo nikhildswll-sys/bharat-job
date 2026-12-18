@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "One Stop Centre Coimbatore Recruitment 2026: 3 Posts",
+    "title": "NIPER Raebareli Recruitment 2026: 2 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 18 December 2026",
-    "content": "One Stop Centre Coimbatore Recruitment 2026: 3 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "NIPER Raebareli Recruitment 2026: 2 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1904747523095549927",
+      "id": "art-top-6109115576057116781",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIPER Raebareli Recruitment 2026: 2 Vacancies, Apply Online",
+      "title": "One Stop Centre Coimbatore Recruitment 2026: 3 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NIPER Raebareli Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "One Stop Centre Coimbatore Recruitment 2026: 3 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7027863337685983330",
+      "id": "art-top-8077119618991529552",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CSR&TI Project Assistant Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CSR&TI Project Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4011462692372398394",
       "category": "Jobs & Recruitment Desk",
       "title": "Bodoland University Recruitment 2026 – Apply Online for 2 Field Worker, Project Assistant Posts",
       "tag": "CONFIRMED",
@@ -272,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2979708824711840822",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Shree Sachcha Adhyatma Sanskrit Mahavidyalaya Recruitment 2026: 8 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Shree Sachcha Adhyatma Sanskrit Mahavidyalaya Recruitment 2026: 8 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8188405614537211194",
+      "id": "art-top-296631231382221509",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CIFE Young Professional I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,30 +293,43 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR-CIFE Young Professional I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7474476851002580928",
+      "id": "art-top-3615130988128540160",
       "category": "Jobs & Recruitment Desk",
-      "title": "IISER Mohali Project Associate II Recruitment 2026 – Apply Online",
+      "title": "NHB Recruitment 2026: 2 General Manager & Assistant General Manager Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IISER Mohali Project Associate II Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NHB Recruitment 2026: 2 General Manager & Assistant General Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 9 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6876611918883198534",
+      "id": "art-top-2678769736289196285",
       "category": "Jobs & Recruitment Desk",
-      "title": "RLAC Guest Faculty Recruitment 2026 – Apply Online",
+      "title": "IIM Kashipur Recruitment 2026: 2 Academic Assistant & Academic Associate Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "RLAC Guest Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIM Kashipur Recruitment 2026: 2 Academic Assistant & Academic Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5344988144770545523",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UoH Recruitment 2026 – Apply Online for 2 Research Associate, Project Associate Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UoH Recruitment 2026 – Apply Online for 2 Research Associate, Project Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -324,32 +337,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6745127766853883333",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AAI Recruitment 2026: 4 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AAI Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-4811465762515818087",
+      "id": "art-edt-4044646201756335489",
       "category": "Admit Cards & Exam Desk",
-      "title": "HTET 2026 Admit Card: Download Hall Ticket at bseh.org.in, Check Exam Schedule and Guidelines",
+      "title": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "HTET 2026 Admit Card: Download Hall Ticket at bseh.org.in, Check Exam Schedule and Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
         "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-6171084318426306495",
+      "id": "art-edt-1020796809679225876",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-390834478568621253",
+      "id": "art-edt-5500439868635541165",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3934367864507600406",
+      "id": "art-edt-2467224154529122475",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3967222526517311098",
+      "id": "art-edt-4654015977132450844",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 for CBT exam released at oav.edu.in, download link here | Competitive Exams",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7921300203426608970",
+      "id": "art-edt-6316906902781414190",
       "category": "Admit Cards & Exam Desk",
       "title": "NMMS Maharashtra 2026-27 - Admit Card Out, Exam Date, Answer Key, Result",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5651210908167961955",
+      "id": "art-eco-166112417264362565",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8739154017888238263",
+      "id": "art-eco-2595494057118213794",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1226789674480604348",
-      "category": "Economy & Industry Hiring",
-      "title": "Qualcomm layoffs confirmed, workforce reduction may impact India teams",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Qualcomm layoffs confirmed, workforce reduction may impact India teams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7058788045740254254",
+      "id": "art-eco-2492762049520222787",
       "category": "Economy & Industry Hiring",
       "title": "India lacks a roadmap for future jobs. Labour experts call for better workforce planning",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5175737564263839970",
+      "id": "art-eco-63577235076698443",
+      "category": "Economy & Industry Hiring",
+      "title": "Qualcomm layoffs confirmed, workforce reduction may impact India teams",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Qualcomm layoffs confirmed, workforce reduction may impact India teams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1553851945991616666",
       "category": "Economy & Industry Hiring",
       "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7875973988906471198",
+      "id": "art-eco-5426623043122443576",
       "category": "Economy & Industry Hiring",
       "title": "India leads major economies in energy job growth: IEA",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5538462298088668112",
+      "id": "art-gov-4220126142569509158",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 52 minutes ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-582388860369986936",
+      "id": "art-gov-6894048702057907946",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -505,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-734476184572313726",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-8919355835748236924",
+      "id": "art-gov-6933642670174852220",
       "category": "Governance & Schemes Desk",
       "title": "Goa GSSC Recruitment 2026: 507 MTS Posts, Apply by Jan 4",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8855227704037936283",
+      "id": "art-gov-4612193568437206960",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5356923416620029614",
+      "id": "art-gov-5751387065001760725",
       "category": "Governance & Schemes Desk",
       "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Kenyans.co.ke",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4293339537420147110",
+      "category": "Governance & Schemes Desk",
+      "title": "Assam LP UP Teacher Recruitment 2027, 36000 Vacancies Expected, Check Details",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Assam LP UP Teacher Recruitment 2027, 36000 Vacancies Expected, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 7 hours ago"
       ]
     }
   ]

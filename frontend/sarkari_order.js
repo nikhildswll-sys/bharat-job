@@ -55,6 +55,8 @@ window.SARKARI_SLUG_ORDER = {
     "mpesb-mspstet-2026"
   ],
   "results": [
+    "airforce-group-y-medical-assistant-airmen-intake-02-2027",
+    "indian-airforce-agniveer-vayu-intake-02-2027",
     "rrb-section-controller-03-2026",
     "ibps-rrb-15th-2026",
     "uptet-2027-feb-exam",
@@ -77,9 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "rpsc-assistant-agriculture-engineer-2025",
     "rssb-reet-mains-upper-teacher-2026",
     "rssb-forester-2026",
-    "rssb-jamadar-grade-ii-2026",
-    "upsc-ies-iss-2026",
-    "bihar-stet-2026"
+    "rssb-jamadar-grade-ii-2026"
   ],
   "answer_keys": [
     "rssb-cet-12th-level",
