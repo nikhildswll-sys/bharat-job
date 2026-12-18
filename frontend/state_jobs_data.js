@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 7
+        "count": 8
     }
 };
 
@@ -1368,6 +1368,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, MBA/PGDM",
         "notification_url": "https://rimsranchi.ac.in/",
         "apply_url": "https://rimsranchi.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-ukmssb-18-12-2618-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "18/12/2618/12/2026",
+        "title": "UKMSSB",
+        "post_name": "UKMSSB Vacancy 2026 - 30 Tutor (Nursing) PostsUKMSSB Tutor (Nursing) Vacancy 2026",
+        "vacancies": "Tutor (Nursing) – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://ukmssb.org/wp-content/uploads/2026/12/Tutor-Advertisment.pdf",
+        "apply_url": "https://ukmssb.org/wp-content/uploads/2026/12/Tutor-Advertisment.pdf",
         "status": "Application Open"
     },
     {
