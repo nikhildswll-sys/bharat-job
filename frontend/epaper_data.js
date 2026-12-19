@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5737998432722983573",
+      "id": "art-top-1906897119644355850",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Fireman and Sub Fire Officer Recruitment 2026: Notification Out For 232 Posts, Check Eligibility Criteria & Direct Link To Apply Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6559234616718693058",
+      "id": "art-top-7806850015124153754",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIPA Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6164769441207322325",
+      "id": "art-top-6950021283716054229",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-IASRI Recruitment 2026 – Apply Online for 4 IT Professional, Young Professional Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6579434938692768422",
+      "id": "art-top-7791144955409840395",
       "category": "Jobs & Recruitment Desk",
       "title": "GIMS Scientist 'C' Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6983481474476929057",
+      "id": "art-top-5977153656261401397",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7833826552693055291",
+      "id": "art-top-2398457068929925660",
       "category": "Jobs & Recruitment Desk",
       "title": "NSC Delhi Recruitment 2026 – Walk-in for 5 Trainee Craft Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4954062650409854664",
+      "id": "art-top-9013661807457779261",
       "category": "Jobs & Recruitment Desk",
       "title": "PRL Project Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,31 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1736209023173927420",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8857130746997469632",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Career Power",
-        "Published: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2666139145578773616",
+      "id": "art-edt-7161283262523937457",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
       "tag": "REPORTED",
@@ -373,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7473619089658833902",
+      "id": "art-edt-5884601192863270180",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -385,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3886813199156283146",
+      "id": "art-edt-8108611997468444203",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -397,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4073943279242723136",
+      "id": "art-edt-5986187673939970292",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 1 minute ago"
+      ]
+    },
+    {
+      "id": "art-edt-3243945408867598057",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -409,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-567382488866810500",
-      "category": "Economy & Industry Hiring",
-      "title": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t",
+      "id": "art-edt-4811035937119482093",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AISSEE 2027 on 31 January: Admit Card, Exam Pattern, Qualifying Marks",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "education21.in",
+      "body": "AISSEE 2027 on 31 January: Admit Card, Exam Pattern, Qualifying Marks. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 1 hour ago"
+        "Source: education21.in",
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-6835582959202644203",
+      "id": "art-eco-5339325588256549914",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9121173080270234083",
+      "id": "art-eco-594845279749506648",
+      "category": "Economy & Industry Hiring",
+      "title": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8089148655272695525",
       "category": "Economy & Industry Hiring",
       "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6509026456590023984",
+      "id": "art-eco-3359537421669502739",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kroger lays off US staff, asks them to train their replacements in India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 18 hours ago"
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-5444965695965291848",
+      "id": "art-eco-943964555867778710",
       "category": "Economy & Industry Hiring",
       "title": "India leads major economies in energy job growth: IEA",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5098453036413049682",
+      "id": "art-eco-3630904665745147650",
       "category": "Economy & Industry Hiring",
       "title": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1201299626767288068",
+      "id": "art-gov-6148211665237514877",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 12 hours ago"
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-7746471427190236595",
+      "id": "art-gov-8068530518792060927",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5176667733087109901",
+      "id": "art-gov-4829432887457408292",
       "category": "Governance & Schemes Desk",
       "title": "PSSSB JE Admit Card 2026: Download Link, Exam Date & Updates",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8179528292771943035",
+      "id": "art-gov-7906640268325201189",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8293238713089716973",
+      "id": "art-gov-5308756606619439610",
       "category": "Governance & Schemes Desk",
       "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-763466648529506737",
+      "id": "art-gov-5353750162574730659",
       "category": "Governance & Schemes Desk",
-      "title": "David Skaith launches York Central development zone and new delivery board",
+      "title": "Punjab Master Cadre Syllabus 2026 Subject Wise PDF",
       "tag": "CONFIRMED",
-      "sources": "www.labourhome.co.uk",
-      "body": "David Skaith launches York Central development zone and new delivery board. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Punjab Master Cadre Syllabus 2026 Subject Wise PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: www.labourhome.co.uk",
-        "Update: 16 hours ago"
+        "Source: Adda247",
+        "Update: 6 hours ago"
       ]
     }
   ]
