@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "19 Dec 2026 | 06:01 AM IST",
+    "timestamp": "19 Dec 2026 | 06:11 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -88,9 +88,9 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.0,
-            "change": "+0.10",
-            "percent": "+0.15%",
+            "rate": 63.98,
+            "change": "+0.07",
+            "percent": "+0.12%",
             "is_up": true
         },
         {
