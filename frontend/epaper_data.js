@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-276031808825299003",
+      "id": "art-top-6933177872235953148",
       "category": "Jobs & Recruitment Desk",
       "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1952730927299609242",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HPRCA Clerk Recruitment 2026 – Apply Online for 17 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HPRCA Clerk Recruitment 2026 – Apply Online for 17 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2545029416934197219",
+      "id": "art-top-4295695377622092489",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -280,12 +267,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KGMU Recruitment 2026: 5 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3720190681824764701",
+      "id": "art-top-1835277129639308503",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KV Konni Recruitment 2026: 2 TGT & Other Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KV Konni Recruitment 2026: 2 TGT & Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7900333638490486107",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DLSA Para Legal Volunteer Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DLSA Para Legal Volunteer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4498843448943603511",
       "category": "Jobs & Recruitment Desk",
       "title": "GGH Kakinada Cardiologist Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4809299726974075397",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DLSA Para Legal Volunteer Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DLSA Para Legal Volunteer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8789107774821286087",
+      "id": "art-top-6569728179035510375",
       "category": "Jobs & Recruitment Desk",
       "title": "UPESSC TGT Recruitment 2026 Reopened - Apply Online 17,735 Assistant Teacher Posts",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC TGT Recruitment 2026 Reopened - Apply Online 17,735 Assistant Teacher Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5423747860406981326",
+      "id": "art-top-3698025988980905323",
       "category": "Jobs & Recruitment Desk",
       "title": "HPNLU Field Investigator Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4337052233091429500",
+      "id": "art-edt-225750409980878785",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 OUT; Get Direct Download Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7517221563344056433",
+      "id": "art-edt-1253689160527913797",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Released: Download Haryana TET hall ticket at bseh.org.in, Check exam schedule",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5232911098978957736",
+      "id": "art-edt-1101596631157748935",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate City Slip 2026 link active; check December exam schedule and admit card",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5516952071289824467",
+      "id": "art-edt-3648268193236240412",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Out for 26-27 Dec Exam, Download Link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5972902882139398485",
+      "id": "art-edt-6046271246422686048",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Out, Check Download Link For Level 1, 2, and 3",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4200745240296682290",
+      "id": "art-edt-8821557117967016580",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET 2026 admit card out at bseh.org.in; exams from December 26",
       "tag": "REPORTED",
@@ -409,19 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4654468470043000754",
+      "id": "art-eco-8118115661778941291",
       "category": "Economy & Industry Hiring",
-      "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
+      "title": "'Jo Milta Hai Le Lo’: Basant Maheshwari Warns Job Seekers Against Hard Salary Negotiations Amid Weak Job Market",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV Profit",
+      "body": "'Jo Milta Hai Le Lo’: Basant Maheshwari Warns Job Seekers Against Hard Salary Negotiations Amid Weak Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 5 hours ago"
+        "Source: NDTV Profit",
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-8315751427881476491",
+      "id": "art-eco-2961957225663622181",
       "category": "Economy & Industry Hiring",
       "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7676095748174042876",
+      "id": "art-eco-4062217347549122808",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens the entry-level jobs that built India's IT middle class",
       "tag": "REPORTED",
@@ -441,115 +441,115 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI threatens the entry-level jobs that built India's IT middle class. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7518581214364401991",
-      "category": "Economy & Industry Hiring",
-      "title": "Dream of travelling while working? These 7 Government jobs in India can take you across the world",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Dream of travelling while working? These 7 Government jobs in India can take you across the world. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Education Times",
         "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-5703585954706041916",
+      "id": "art-eco-6984195379973530534",
       "category": "Economy & Industry Hiring",
-      "title": "Union Budget must prioritise jobs; 75% of jobs pay below Rs 25,000 monthly: Aarin Capital Chairman",
+      "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
-      "sources": "ANI News",
-      "body": "Union Budget must prioritise jobs; 75% of jobs pay below Rs 25,000 monthly: Aarin Capital Chairman. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ANI News",
-        "Timeline: 6 hours ago"
+        "Source: The Times of India",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-3688987552584549103",
+      "id": "art-eco-8889504503166335681",
       "category": "Economy & Industry Hiring",
-      "title": "India’s Employment Challenge: Can Economic Reforms Turn Rapid Growth into Meaningful Jobs?",
+      "title": "Companies are paying big money to stop AI from going rogue. Is this your next job?",
       "tag": "REPORTED",
-      "sources": "Devdiscourse",
-      "body": "India’s Employment Challenge: Can Economic Reforms Turn Rapid Growth into Meaningful Jobs?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Companies are paying big money to stop AI from going rogue. Is this your next job?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Devdiscourse",
-        "Timeline: 10 hours ago"
+        "Source: India Today",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-3645764220297798456",
+      "id": "art-eco-4711977095927993620",
+      "category": "Economy & Industry Hiring",
+      "title": "Fed’s Beth Hammack signals more rate hikes in 2027: What it could mean for job market",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "Fed’s Beth Hammack signals more rate hikes in 2027: What it could mean for job market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2440070421835931592",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News",
+      "title": "Goa targets secure jobs for every youth by next Liberation Day: CM",
       "tag": "CONFIRMED",
-      "sources": "jeevanutsahnews.in",
-      "body": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Goemkarponn",
+      "body": "Goa targets secure jobs for every youth by next Liberation Day: CM. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: jeevanutsahnews.in",
+        "Source: Goemkarponn",
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2189115850010868690",
+      "category": "Governance & Schemes Desk",
+      "title": "CM PROMISES SECURE EMPLOYMENT FOR EVERY GOAN YOUTH BY NEXT LIBERATION DAY",
+      "tag": "CONFIRMED",
+      "sources": "Goa News Hub",
+      "body": "CM PROMISES SECURE EMPLOYMENT FOR EVERY GOAN YOUTH BY NEXT LIBERATION DAY. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Goa News Hub",
         "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-2683320653684927161",
+      "id": "art-gov-6676893964729193610",
       "category": "Governance & Schemes Desk",
-      "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
+      "title": "Goa govt will ensure secure employment for every youth by next Liberation Day: CM Sawant | India News",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Hindustan Times",
+      "body": "Goa govt will ensure secure employment for every youth by next Liberation Day: CM Sawant | India News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
+        "Source: Hindustan Times",
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-7376168034329599763",
+      "id": "art-gov-1105268446464691147",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar Police SI Prelims Not Cancelled: BPSSC",
+      "title": "Prashasan Gaon Ki Ore: Public Consultations and Grievance Redressal Camps Held Across Baramulla to Shape Five-Year District Vision",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Bihar Police SI Prelims Not Cancelled: BPSSC. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "KNS – Kashmir News Service",
+      "body": "Prashasan Gaon Ki Ore: Public Consultations and Grievance Redressal Camps Held Across Baramulla to Shape Five-Year District Vision. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
+        "Source: KNS – Kashmir News Service",
         "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-2794245492952209010",
+      "id": "art-gov-6903383097427797152",
       "category": "Governance & Schemes Desk",
-      "title": "Private sector employees in Goa to get job security: CM Sawant",
+      "title": "State Government’s Aim Is To Ensure That Skills Acquired By Youth Are Converted Into Employment Opportunities : Chief Minister Of Tripura Dr. Manik Saha At Skill Festival.",
       "tag": "CONFIRMED",
-      "sources": "The Goan",
-      "body": "Private sector employees in Goa to get job security: CM Sawant. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TRIPURA STAR NEWS",
+      "body": "State Government’s Aim Is To Ensure That Skills Acquired By Youth Are Converted Into Employment Opportunities : Chief Minister Of Tripura Dr. Manik Saha At Skill Festival.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Goan",
-        "Update: 4 hours ago"
+        "Source: TRIPURA STAR NEWS",
+        "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-2604933643303307728",
+      "id": "art-gov-5455151516963047945",
       "category": "Governance & Schemes Desk",
-      "title": "Cong govt fabricating investment, jobs data: Harish",
+      "title": "Tripura Kaushal Mahotsav-2026 draws 20,000 job seekers; CM Manik Saha announces district-level fairs",
       "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Cong govt fabricating investment, jobs data: Harish. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ANI News",
+      "body": "Tripura Kaushal Mahotsav-2026 draws 20,000 job seekers; CM Manik Saha announces district-level fairs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Times of India",
-        "Update: 34 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-8902076551079001610",
-      "category": "Governance & Schemes Desk",
-      "title": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 9 hours ago"
+        "Source: ANI News",
+        "Update: 15 hours ago"
       ]
     }
   ]
