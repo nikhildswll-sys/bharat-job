@@ -1048,6 +1048,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-krcl-19-12-2619-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "19/12/2619/12/2026",
+        "title": "KRCL",
+        "post_name": "KRCL Vacancy 2026 - 30 Senior Technical Assistant (Signal & Telecommunication, Civil Engineering, Electrical Engineering), Junior Technical Assistant (Signal & Telecommunication) PostsKRCL Vacancy 2026",
+        "vacancies": "Senior Technical Assistant (Signal & Telecommunication, Civil Engineering, Electrical Engineering), Junior Technical Assistant (Signal & Telecommunication) – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "Diploma, B.Tech/B.E, M.Sc",
+        "notification_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20STA%20JTA%20Signal%20and%20Telecommunication.pdf",
+        "apply_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20STA%20JTA%20Signal%20and%20Telecommunication.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sub-divisional-magistrate-office-er-18-12-2618-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1283,23 +1300,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate",
         "notification_url": "https://webadmin.pmc.gov.in/sites/default/files/2026-12/bavmc-jahirat-vidyarthi%3Dpade-15-12-2026.pdf",
         "apply_url": "https://www.bavmcpune.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-sainik-bank-satara-14-12-2614-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "14/12/2614/12/2026",
-        "title": "Sainik Bank Satara",
-        "post_name": "Sainik Bank Satara Vacancy 2026 - 43 Junior Officer PostsSainik Bank Satara Junior Officer Vacancy 2026",
-        "vacancies": "Junior Officer – 43 Posts",
-        "qualification": "43 Posts",
-        "last_date": "Graduate",
-        "notification_url": "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer_Recruitment_Detalied__Website__Advertiesment.pdf",
-        "apply_url": "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer_Recruitment_Detalied__Website__Advertiesment.pdf",
         "status": "Application Open"
     },
     {
