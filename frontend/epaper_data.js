@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4675324019567347344",
+      "id": "art-top-1986195385162318879",
       "category": "Jobs & Recruitment Desk",
       "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7686788163957644616",
+      "id": "art-top-5600540123603813863",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6960692200793117230",
+      "id": "art-top-2838848500690170833",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8558078923367471494",
+      "id": "art-top-8275728628615604613",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8926906879915461440",
       "category": "Jobs & Recruitment Desk",
       "title": "Bhagalpur Collectorate Recruitment 2026: 10 Posts",
       "tag": "CONFIRMED",
@@ -298,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7789193183175242660",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIC STPINEXT Chief Operating Officer (COO) Recruitment 2026: Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIC STPINEXT Chief Operating Officer (COO) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5397816523284005712",
+      "id": "art-top-1457092325080788323",
       "category": "Jobs & Recruitment Desk",
       "title": "Gujarat University Recruitment 2026: 7 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3610708550116717501",
+      "id": "art-top-8106954513172627726",
       "category": "Jobs & Recruitment Desk",
       "title": "Visva-Bharati Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Visva-Bharati Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7496226877851531890",
+      "id": "art-edt-408995125503644618",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 OUT; Get Direct Download Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1121353686490819992",
+      "id": "art-edt-3501867237051382062",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Released: Download Haryana TET hall ticket at bseh.org.in, Check exam schedule",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5262942807893153",
+      "id": "art-edt-5103892840713289816",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Admit Card 2026 Releasing on 20 Dec, Hall Ticket Link @upessc.up.gov.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8291808271202998873",
+      "id": "art-edt-7212240405046148936",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 expected today; check download schedule and exam details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4718608020591160955",
+      "id": "art-edt-8431785840462133088",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Out, Check Download Link For Level 1, 2, and 3",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1884075721647707465",
+      "id": "art-edt-7131135105633095173",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Career Power",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-4922239312334025278",
+      "id": "art-eco-9196078364992203774",
       "category": "Economy & Industry Hiring",
       "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4210838182309658990",
+      "id": "art-eco-2860233447241137265",
       "category": "Economy & Industry Hiring",
       "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
       "tag": "REPORTED",
@@ -433,31 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3672401660932910483",
-      "category": "Economy & Industry Hiring",
-      "title": "AI threatens the entry-level jobs that built India's IT middle class",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "AI threatens the entry-level jobs that built India's IT middle class. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-315308250444160791",
-      "category": "Economy & Industry Hiring",
-      "title": "AI-Era Hiring Slowdown Leaves Indian Graduates Facing Fewer Jobs and Longer Contracts",
-      "tag": "REPORTED",
-      "sources": "The 420.in",
-      "body": "AI-Era Hiring Slowdown Leaves Indian Graduates Facing Fewer Jobs and Longer Contracts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The 420.in",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4100955310649166386",
+      "id": "art-eco-2044733510132260901",
       "category": "Economy & Industry Hiring",
       "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
       "tag": "REPORTED",
@@ -469,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4701158566666118631",
+      "id": "art-eco-6976995571542426192",
       "category": "Economy & Industry Hiring",
       "title": "Dream of travelling while working? These 7 Government jobs in India can take you across the world",
       "tag": "REPORTED",
@@ -481,7 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-838721685530656509",
+      "id": "art-eco-6855476372837804689",
+      "category": "Economy & Industry Hiring",
+      "title": "Union Budget must prioritise jobs; 75% of jobs pay below Rs 25,000 monthly: Aarin Capital Chairman",
+      "tag": "REPORTED",
+      "sources": "ANI News",
+      "body": "Union Budget must prioritise jobs; 75% of jobs pay below Rs 25,000 monthly: Aarin Capital Chairman. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ANI News",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2683982469673666828",
+      "category": "Economy & Industry Hiring",
+      "title": "Nike layoffs in India? Hiring freeze and global job cuts raise concerns as company restructures in 2027",
+      "tag": "REPORTED",
+      "sources": "IBTimes India",
+      "body": "Nike layoffs in India? Hiring freeze and global job cuts raise concerns as company restructures in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: IBTimes India",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4807252886966875539",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 12 hours ago"
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-3789743510714757122",
+      "id": "art-gov-7938936726067708980",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2678776065914184613",
+      "id": "art-gov-2552230077893590076",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Prelims Not Cancelled, Says BPSSC; Claim in News and YouTube Videos Is Baseless",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Police SI Prelims Not Cancelled, Says BPSSC; Claim in News and YouTube Videos Is Baseless. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 6 hours ago"
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-8499236544692522306",
+      "id": "art-gov-3435024815375075002",
       "category": "Governance & Schemes Desk",
       "title": "Private sector employees in Goa to get job security: CM Sawant",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2946146365017484569",
+      "id": "art-gov-729920785040697710",
       "category": "Governance & Schemes Desk",
       "title": "Cong govt fabricating investment, jobs data: Harish",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7667868167207120417",
+      "id": "art-gov-1183348856099144586",
       "category": "Governance & Schemes Desk",
       "title": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme",
       "tag": "CONFIRMED",
