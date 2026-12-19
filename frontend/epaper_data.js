@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1536258723835047448",
+      "id": "art-top-7709660228557646890",
       "category": "Jobs & Recruitment Desk",
       "title": "APEDA Recruitment 2026 – Apply Offline for 7 Director, Secretary & More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8795695475227745905",
+      "id": "art-top-337343459010546602",
       "category": "Jobs & Recruitment Desk",
       "title": "Maharashtra Cultural Affairs Department Recruitment 2026 at a Glance",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Maharashtra Cultural Affairs Department Recruitment 2026 at a Glance. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 9 minutes ago",
+        "Reported: 19 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6179102872748579953",
+      "id": "art-top-1998284892065385861",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Senior Project Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Kharagpur Senior Project Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 minutes ago",
+        "Reported: 18 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7378366019255701732",
+      "id": "art-top-8715112543666683795",
       "category": "Jobs & Recruitment Desk",
       "title": "NSB Secretary Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -293,12 +293,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NSB Secretary Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 minutes ago",
+        "Reported: 22 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7275805126202835062",
+      "id": "art-top-4289859564408158539",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Tehsil Office Chandur Railway Revenue Servant Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Tehsil Office Chandur Railway Revenue Servant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 16 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-20356792058812884",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JJB Tamil Nadu Social Worker Member Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JJB Tamil Nadu Social Worker Member Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 18 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2060445621036984287",
       "category": "Jobs & Recruitment Desk",
       "title": "AAU Recruitment 2026: Walk-in for 10 Vacancies",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5744712894289322039",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Tehsil Office Chandur Railway Revenue Servant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Tehsil Office Chandur Railway Revenue Servant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2951047946128700030",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JJB Tamil Nadu Social Worker Member Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JJB Tamil Nadu Social Worker Member Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1597039086955275527",
+      "id": "art-edt-3285741252600485827",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Admit Card Link Tomorrow; Expected Time & Download Steps",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT 2027 Admit Card Link Tomorrow; Expected Time & Download Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 6 minutes ago"
+        "Published: 16 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6274582828044055953",
+      "id": "art-edt-7300429821207706380",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 expected today; check download schedule and exam details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1702085162072867555",
+      "id": "art-edt-8769741980807274933",
       "category": "Admit Cards & Exam Desk",
       "title": "UKPSC Lower PCS Admit Card 2026 (OUT): Direct Link to Download Prelims Exam Hall Ticket PDF at psc.uk.gov.in",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UKPSC Lower PCS Admit Card 2026 (OUT): Direct Link to Download Prelims Exam Hall Ticket PDF at psc.uk.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 35 minutes ago"
+        "Published: 45 minutes ago"
       ]
     },
     {
-      "id": "art-edt-574545746993764051",
+      "id": "art-edt-5979449953851735595",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8908316525662647045",
+      "id": "art-edt-344808746987902268",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5640298869172616742",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released: Download December 23 exam hall ticket",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5630465877471515024",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-4721542444641783812",
+      "id": "art-eco-2841140527830258179",
       "category": "Economy & Industry Hiring",
       "title": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-4162000828115175800",
+      "id": "art-eco-6865936898262529990",
       "category": "Economy & Industry Hiring",
       "title": "India's trade trinity eyes $150 billion export boom, 40 lakh jobs",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-760959955871390655",
+      "id": "art-eco-1486062753519716718",
       "category": "Economy & Industry Hiring",
       "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3337731455623948553",
+      "id": "art-eco-652705983892171032",
       "category": "Economy & Industry Hiring",
       "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1994874407183676012",
-      "category": "Economy & Industry Hiring",
-      "title": "PPRC Recruitment 2026/2027: Policy Researcher Jobs in Delhi, India",
-      "tag": "REPORTED",
-      "sources": "Global South Opportunities",
-      "body": "PPRC Recruitment 2026/2027: Policy Researcher Jobs in Delhi, India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Global South Opportunities",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-2052631321307100805",
+      "id": "art-eco-6950466241023675147",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -477,11 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kroger lays off US staff, asks them to train their replacements in India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: People Matters - HR News",
-        "Timeline: 23 hours ago"
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7901365861469949686",
+      "id": "art-eco-4652646924417247678",
+      "category": "Economy & Industry Hiring",
+      "title": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions",
+      "tag": "REPORTED",
+      "sources": "The Statesman",
+      "body": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Statesman",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3897544936689282844",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 17 hours ago"
+        "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-168899107715982238",
+      "id": "art-gov-6790311301831792822",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8320802976525353250",
+      "id": "art-gov-1856346201153369911",
       "category": "Governance & Schemes Desk",
       "title": "PSSSB JE Admit Card 2026: Download Link, Exam Date & Updates",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2540048984705602504",
+      "id": "art-gov-1476704695598542134",
       "category": "Governance & Schemes Desk",
       "title": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-7879252800098102035",
+      "id": "art-gov-1110020822444505018",
       "category": "Governance & Schemes Desk",
       "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4897982827459381765",
+      "id": "art-gov-8407287586749340221",
       "category": "Governance & Schemes Desk",
       "title": "David Skaith launches York Central development zone and new delivery board",
       "tag": "CONFIRMED",

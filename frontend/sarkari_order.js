@@ -54,9 +54,9 @@ window.SARKARI_SLUG_ORDER = {
     "cwc-assistant-manager-junior-executive-2026"
   ],
   "results": [
+    "rrb-section-controller-03-2026",
     "rrb-ntpc-graduate-level-2026",
     "ssc-mts-havaldar-2026",
-    "rrb-section-controller-03-2026",
     "airforce-group-y-medical-assistant-airmen-intake-02-2027",
     "indian-airforce-agniveer-vayu-intake-02-2027",
     "ibps-rrb-15th-2026",

@@ -6018,7 +6018,22 @@
         }
       ],
       "download_answer_key": [],
-      "download_result": [],
+      "download_result": [
+        {
+          "label": "RRB Siliguri",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1797616365735Publishing_Report_DV_06_2025.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "RRB Chennai",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1797601045207publish_DV.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
       "download_syllabus": [],
       "official_website": [
         {
@@ -6074,6 +6089,34 @@
         "url": "https://sarkariresult.com.cm/wp-content/uploads/2025/10/RRB-NTPC-Graduate-Level-CEN-No-06-2025-RRB_Post-Wise-Vacancy.pdf",
         "is_pdf": true,
         "is_official_portal": false
+      },
+      {
+        "label": "RRB Siliguri",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1797616365735Publishing_Report_DV_06_2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Siliguri",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1797617747329Cut_off_Mark_for_DV_06_2025.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Chennai",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1797601045207publish_DV.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Chennai",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1797601045207publish_DV.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
       },
       {
         "label": "Check CBTST Admit Card",
