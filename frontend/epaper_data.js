@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-494132864585341067",
+      "id": "art-top-4192447391875049604",
       "category": "Jobs & Recruitment Desk",
       "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-859029381164745137",
+      "id": "art-top-2614825066376279551",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Clerk Recruitment 2026 – Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6497508338856621475",
+      "id": "art-top-6704320932337583798",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6634543226902361909",
+      "id": "art-top-1773600829135697147",
       "category": "Jobs & Recruitment Desk",
       "title": "GGH Kakinada Cardiologist Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6421933496518906077",
+      "id": "art-top-6675829176522082925",
       "category": "Jobs & Recruitment Desk",
       "title": "UPESSC TGT Recruitment 2026 Reopened - Apply Online 17,735 Assistant Teacher Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8087265083046014749",
+      "id": "art-top-171350109570084110",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HPNLU Field Investigator Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "HPNLU Field Investigator Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2777258345359076387",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Kashipur Project Associate Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5082737085796657244",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KRCL Recruitment 2026: Walk-in for 30 Senior Technical Assistant & Junior Technical Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KRCL Recruitment 2026: Walk-in for 30 Senior Technical Assistant & Junior Technical Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1636144443894918904",
+      "id": "art-edt-3781997440103219284",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 OUT; Get Direct Download Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-108099312890217757",
+      "id": "art-edt-3896062050929369759",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Released: Download Haryana TET hall ticket at bseh.org.in, Check exam schedule",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4461401699102437253",
+      "id": "art-edt-5374644690889533180",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate City Slip 2026 link active; check December exam schedule and admit card",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4211442729766707438",
+      "id": "art-edt-5812315279893012031",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Out for 26-27 Dec Exam, Download Link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2055609815067937880",
+      "id": "art-edt-3310660696924068836",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Out, Check Download Link For Level 1, 2, and 3",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4371440816774648119",
+      "id": "art-edt-1958543128796130863",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET 2026 admit card out at bseh.org.in; exams from December 26",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-758738088176995785",
+      "id": "art-eco-490750940448324629",
       "category": "Economy & Industry Hiring",
       "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5814032449815457551",
+      "id": "art-eco-7573723671099614771",
       "category": "Economy & Industry Hiring",
       "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Today",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-2200847780117889814",
+      "id": "art-eco-2937945902381544610",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens the entry-level jobs that built India's IT middle class",
       "tag": "REPORTED",
@@ -445,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7396940237155330176",
+      "id": "art-eco-3729910012654202723",
+      "category": "Economy & Industry Hiring",
+      "title": "Dream of travelling while working? These 7 Government jobs in India can take you across the world",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Dream of travelling while working? These 7 Government jobs in India can take you across the world. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6316019447378231503",
       "category": "Economy & Industry Hiring",
       "title": "Union Budget must prioritise jobs; 75% of jobs pay below Rs 25,000 monthly: Aarin Capital Chairman",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3062241945700322745",
+      "id": "art-eco-143493308761788844",
       "category": "Economy & Industry Hiring",
       "title": "Nike layoffs in India? Hiring freeze and global job cuts raise concerns as company restructures in 2027",
       "tag": "REPORTED",
@@ -469,87 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4123125673569360564",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s Employment Challenge: Can Economic Reforms Turn Rapid Growth into Meaningful Jobs?",
-      "tag": "REPORTED",
-      "sources": "Devdiscourse",
-      "body": "India’s Employment Challenge: Can Economic Reforms Turn Rapid Growth into Meaningful Jobs?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-gov-6048047235036912674",
+      "category": "Governance & Schemes Desk",
+      "title": "Goa targets secure jobs for every youth by next Liberation Day: CM",
+      "tag": "CONFIRMED",
+      "sources": "Goemkarponn",
+      "body": "Goa targets secure jobs for every youth by next Liberation Day: CM. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Devdiscourse",
-        "Timeline: 10 hours ago"
+        "Source: Goemkarponn",
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-2175891002579219833",
+      "id": "art-gov-1682255663321567320",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Recruitment 2026-27: 35,600 Railway jobs approved! Know post-wise vacancies and latest update",
+      "title": "CM PROMISES SECURE EMPLOYMENT FOR EVERY GOAN YOUTH BY NEXT LIBERATION DAY",
       "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "RRB Group D Recruitment 2026-27: 35,600 Railway jobs approved! Know post-wise vacancies and latest update. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Goa News Hub",
+      "body": "CM PROMISES SECURE EMPLOYMENT FOR EVERY GOAN YOUTH BY NEXT LIBERATION DAY. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Education Times",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2637273089834450366",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News",
-      "tag": "CONFIRMED",
-      "sources": "jeevanutsahnews.in",
-      "body": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: jeevanutsahnews.in",
+        "Source: Goa News Hub",
         "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-8522663239814357450",
+      "id": "art-gov-7265066152210360918",
       "category": "Governance & Schemes Desk",
-      "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
+      "title": "Prashasan Gaon Ki Ore: Public Consultations and Grievance Redressal Camps Held Across Baramulla to Shape Five-Year District Vision",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "KNS – Kashmir News Service",
+      "body": "Prashasan Gaon Ki Ore: Public Consultations and Grievance Redressal Camps Held Across Baramulla to Shape Five-Year District Vision. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
+        "Source: KNS – Kashmir News Service",
+        "Update: 44 minutes ago"
       ]
     },
     {
-      "id": "art-gov-8658997625180621443",
+      "id": "art-gov-6173399861543514195",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar Police SI Prelims Not Cancelled: BPSSC",
+      "title": "State Government’s Aim Is To Ensure That Skills Acquired By Youth Are Converted Into Employment Opportunities : Chief Minister Of Tripura Dr. Manik Saha At Skill Festival.",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Bihar Police SI Prelims Not Cancelled: BPSSC. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "TRIPURA STAR NEWS",
+      "body": "State Government’s Aim Is To Ensure That Skills Acquired By Youth Are Converted Into Employment Opportunities : Chief Minister Of Tripura Dr. Manik Saha At Skill Festival.. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 1 hour ago"
+        "Source: TRIPURA STAR NEWS",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-1298161445354689923",
+      "id": "art-gov-1329767434837477138",
       "category": "Governance & Schemes Desk",
-      "title": "Private sector employees in Goa to get job security: CM Sawant",
+      "title": "What education measures are included in the Government’s 10-year Plan: Hope for Britain?",
       "tag": "CONFIRMED",
-      "sources": "The Goan",
-      "body": "Private sector employees in Goa to get job security: CM Sawant. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "GOV.UK blogs",
+      "body": "What education measures are included in the Government’s 10-year Plan: Hope for Britain?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Goan",
-        "Update: 3 hours ago"
+        "Source: GOV.UK blogs",
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-7662738249650289225",
+      "id": "art-gov-3534987718756109154",
       "category": "Governance & Schemes Desk",
-      "title": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme",
+      "title": "Over 12,000 posts vacant in Haryana’s higher education institutions: Selja",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Tribune",
+      "body": "Over 12,000 posts vacant in Haryana’s higher education institutions: Selja. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: 9 hours ago"
+        "Source: The Tribune",
+        "Update: 18 hours ago"
       ]
     }
   ]
