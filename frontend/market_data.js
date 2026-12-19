@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "19 Dec 2026 | 09:31 AM IST",
+    "timestamp": "19 Dec 2026 | 09:41 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,22 +13,22 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "83,912.12",
-            "change": "+325.57",
-            "percent": "+0.39%",
+            "price": "83,654.40",
+            "change": "+67.90",
+            "percent": "+0.08%",
             "is_up": true
         },
         {
             "name": "NIFTY 50",
-            "price": "25,728.55",
-            "change": "+68.30",
+            "price": "25,728.60",
+            "change": "+68.40",
             "percent": "+0.27%",
             "is_up": true
         },
         {
             "name": "BANK NIFTY",
             "price": "63,909.60",
-            "change": "+329.85",
+            "change": "+329.80",
             "percent": "+0.52%",
             "is_up": true
         },
