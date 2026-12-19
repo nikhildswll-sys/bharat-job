@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB NTPC Graduate Admit Card 2026 Out, Download Link Active at rrb.digialm.com",
+    "title": "Sarkari Naukri Year Ender 2026: Top 10 Government Departments with the Highest Vacancies; Check Complete List Here",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 20 December 2026",
-    "content": "RRB NTPC Graduate Admit Card 2026 Out, Download Link Active at rrb.digialm.com. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Jagran Josh • 20 December 2026",
+    "content": "Sarkari Naukri Year Ender 2026: Top 10 Government Departments with the Highest Vacancies; Check Complete List Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-569603217803965404",
+      "id": "art-top-3185336151903239944",
       "category": "Jobs & Recruitment Desk",
-      "title": "Odisha Police Constable Apply Online 2026: OUSSSC Special Application Window Date Extended",
+      "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Odisha Police Constable Apply Online 2026: OUSSSC Special Application Window Date Extended. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1318403564341903493",
-      "category": "Jobs & Recruitment Desk",
-      "title": "J & K Bank Exam Date 2026, Official Schedule Soon for 1397 PO & Clerk Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "J & K Bank Exam Date 2026, Official Schedule Soon for 1397 PO & Clerk Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Career Power",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6900287923412979900",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC City Intimation Slip 2026 Out, Check Graduate Exam City and Dates",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB NTPC City Intimation Slip 2026 Out, Check Graduate Exam City and Dates. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: Jagran Josh",
         "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3221792350033526156",
+      "id": "art-top-1882878756690418065",
       "category": "Jobs & Recruitment Desk",
-      "title": "Uttarakhand Police Vacancy 2026 Out, Apply for 200 UKSSSC Police SI Posts at sssc.uk.gov.in",
+      "title": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Uttarakhand Police Vacancy 2026 Out, Apply for 200 UKSSSC Police SI Posts at sssc.uk.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3102792146897839634",
+      "id": "art-top-8423930886358745281",
       "category": "Jobs & Recruitment Desk",
-      "title": "IPPB Recruitment 2026 Notification Out For 285 Junior Associates and Assistant Managers Posts, Check Application Window",
+      "title": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "IPPB Recruitment 2026 Notification Out For 285 Junior Associates and Assistant Managers Posts, Check Application Window. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 12 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7057685528793253475",
+      "id": "art-top-7383576116887301040",
       "category": "Jobs & Recruitment Desk",
-      "title": "JSHPS Exam Date 2026, Check Expected Exam Schedule for 637 Assistant, DEO and Other Posts",
+      "title": "Vikram Dev University Ombudsperson Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "JSHPS Exam Date 2026, Check Expected Exam Schedule for 637 Assistant, DEO and Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Vikram Dev University Ombudsperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 16 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2404797228330108938",
+      "id": "art-top-1876170588536631495",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB ALP Result 2026 Out, Download Final Merit List PDF (Zone Wise) With Roll Number",
+      "title": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB ALP Result 2026 Out, Download Final Merit List PDF (Zone Wise) With Roll Number. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7236040851141696737",
+      "id": "art-top-2197032589222258344",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Bhagalpur Collectorate Recruitment 2026: 10 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Bhagalpur Collectorate Recruitment 2026: 10 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3078544968012554467",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Gujarat University Recruitment 2026: 7 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Gujarat University Recruitment 2026: 7 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-5957205982838907413",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Admit Card 2026 Releasing on 20 Dec, Hall Ticket Link @upessc.up.gov.in",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Admit Card 2026 Releasing on 20 Dec, Hall Ticket Link @upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Career Power",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-4601291048379171871",
+      "id": "art-edt-2602137698124159092",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Released: Download Haryana TET hall ticket at bseh.org.in, Check exam schedule",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5546596674068428230",
+      "id": "art-edt-1362492112261897595",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 expected today; check download schedule and exam details",
       "tag": "REPORTED",
@@ -373,19 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8145492189769430751",
+      "id": "art-edt-4619527353061753479",
       "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 3 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-1845885933224849994",
+      "id": "art-edt-9018750089084366824",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 OUT; Get Direct Download Link",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC Graduate Admit Card 2026 OUT; Get Direct Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-3019085842295192747",
+      "id": "art-edt-8124399544651682005",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6619414749441215290",
+      "id": "art-eco-8159372649902906305",
       "category": "Economy & Industry Hiring",
       "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 13 hours ago"
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-4878319533333756513",
+      "id": "art-eco-8200019727581013593",
       "category": "Economy & Industry Hiring",
       "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1187808311355600647",
+      "id": "art-eco-8157276596610672598",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens the entry-level jobs that built India's IT middle class",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-351365096995334017",
-      "category": "Economy & Industry Hiring",
-      "title": "Dream of travelling while working? These 7 Government jobs in India can take you across the world",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Dream of travelling while working? These 7 Government jobs in India can take you across the world. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Education Times",
-        "Timeline: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7681385113612632378",
+      "id": "art-eco-5974738310776395543",
       "category": "Economy & Industry Hiring",
       "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2475693874159364771",
+      "id": "art-eco-255962388364283274",
+      "category": "Economy & Industry Hiring",
+      "title": "Dream of travelling while working? These 7 Government jobs in India can take you across the world",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Dream of travelling while working? These 7 Government jobs in India can take you across the world. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2122339749481622692",
       "category": "Economy & Industry Hiring",
       "title": "Union Budget must prioritise jobs; 75% of jobs pay below Rs 25,000 monthly: Aarin Capital Chairman",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6243839490856727269",
-      "category": "Governance & Schemes Desk",
-      "title": "Sarkari Naukri Year Ender 2026: Top 10 Government Departments with the Highest Vacancies; Check Complete List Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Sarkari Naukri Year Ender 2026: Top 10 Government Departments with the Highest Vacancies; Check Complete List Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6764485583248080938",
+      "id": "art-gov-4194991119356522416",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1141533805328053634",
+      "id": "art-gov-5778318683916670425",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8676154731608502882",
+      "id": "art-gov-2724242279018444296",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Prelims Not Cancelled, Says BPSSC; Claim in News and YouTube Videos Is Baseless",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4734554315707797033",
+      "id": "art-gov-7447093388581494472",
       "category": "Governance & Schemes Desk",
       "title": "Private sector employees in Goa to get job security: CM Sawant",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7031225258982599595",
+      "id": "art-gov-3483768678319991292",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2230804009162920560",
+      "category": "Governance & Schemes Desk",
+      "title": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 18 hours ago"
       ]
     }
   ]
