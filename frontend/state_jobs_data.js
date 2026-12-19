@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ippb-19-12-2619-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "19/12/2619/12/2026",
+        "title": "IPPB",
+        "post_name": "IPPB Vacancy 2026 - 285 Junior Associate and Assistant Manager PostsIPPB Vacancy 2026",
+        "vacancies": "Junior Associate and Assistant Manager – 285 Posts",
+        "qualification": "285 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+        "apply_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-indian-navy-17-12-2617-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, Post Graduate, LLB, M.E/M.Tech",
         "notification_url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/important-news/rolling%27_0001.pdf",
         "apply_url": "http://dpcc.delhigovt.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ssc-08-12-2608-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "SSC",
-        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
-        "vacancies": "Stenographers Grade C – 320 Posts",
-        "qualification": "320 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
-        "apply_url": "https://ssc.gov.in/",
         "status": "Application Open"
     },
     {
