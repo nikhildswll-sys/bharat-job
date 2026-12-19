@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-exploration-excavation-officer-assistant-director-2026"
   ],
   "admit_cards": [
+    "ibps-clerk-16th-2026",
     "rrb-ntpc-graduate-level-2026",
     "bihar-board-2027",
     "haryana-htet-2027",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-paramadical-june-2026",
     "rrvunl-je-junior-assistant-2026",
     "upcisb-cooperative-bank-2026",
-    "gate-2027",
-    "nicl-ao-2026"
+    "gate-2027"
   ],
   "results": [
     "rrb-section-controller-03-2026",
@@ -64,7 +64,6 @@ window.SARKARI_SLUG_ORDER = {
     "uptet-2027-feb-exam",
     "railway-rrb-alp-2026",
     "upsssc-lekhpal-2026",
-    "ibps-clerk-16th-2026",
     "upsssc-junior-engineer-je-agriculture-2026",
     "upsc-engineering-services-2026",
     "sscjht",
@@ -79,7 +78,8 @@ window.SARKARI_SLUG_ORDER = {
     "allahabad-high-court-ro-aro-ca-2026",
     "uppsc-pre-2026",
     "rpsc-assistant-agriculture-engineer-2025",
-    "rssb-reet-mains-upper-teacher-2026"
+    "rssb-reet-mains-upper-teacher-2026",
+    "rssb-forester-2026"
   ],
   "answer_keys": [
     "up-pgt-teacher",
