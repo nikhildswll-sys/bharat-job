@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 9
+        "count": 10
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.Com, B.Sc, Diploma, ITI",
         "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
         "apply_url": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-bseidc-19-12-2619-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "19/12/2619/12/2026",
+        "title": "BSEIDC",
+        "post_name": "BSEIDC Vacancy 2026 - 264 Assistant Engineer, Junior Engineer PostsBSEIDC Vacancy 2026",
+        "vacancies": "Assistant Engineer, Junior Engineer – 264 Posts",
+        "qualification": "264 Posts",
+        "last_date": "B.Tech/B.E, Diploma",
+        "notification_url": "https://bseidc.bihar.gov.in/media/public_content/homepage_notices/Requirement_JE_AE_Advt_04_2026.pdf",
+        "apply_url": "https://bseidc.bihar.gov.in",
         "status": "Application Open"
     },
     {
