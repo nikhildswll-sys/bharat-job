@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-exploration-excavation-officer-assistant-director-2026"
   ],
   "admit_cards": [
+    "rrb-ntpc-graduate-level-2026",
     "bihar-board-2027",
     "haryana-htet-2027",
     "ukpsc-lower-pcs-2026",
