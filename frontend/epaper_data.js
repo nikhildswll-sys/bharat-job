@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7701851728511955809",
+      "id": "art-top-1581765632626990659",
       "category": "Jobs & Recruitment Desk",
       "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3947557775522041268",
+      "id": "art-top-7402935480752215176",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Clerk Recruitment 2026 – Apply Online for 17 Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HPRCA Clerk Recruitment 2026 – Apply Online for 17 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 55 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4535889978160621878",
+      "id": "art-top-8612849443635403468",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6801817842646677802",
+      "id": "art-top-245573948148988521",
       "category": "Jobs & Recruitment Desk",
       "title": "UPESSC TGT Recruitment 2026 Reopened - Apply Online 17,735 Assistant Teacher Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2513069404380022537",
+      "id": "art-top-5602459906113520892",
       "category": "Jobs & Recruitment Desk",
       "title": "GGH Kakinada Cardiologist Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GGH Kakinada Cardiologist Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1898798828624859631",
+      "id": "art-top-4882493366720929216",
       "category": "Jobs & Recruitment Desk",
       "title": "KRCL Recruitment 2026: Walk-in for 30 Senior Technical Assistant & Junior Technical Assistant Posts",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KRCL Recruitment 2026: Walk-in for 30 Senior Technical Assistant & Junior Technical Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4450226470709423038",
+      "id": "art-top-2246723099409806977",
       "category": "Jobs & Recruitment Desk",
       "title": "CMAML Chief Operating Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2214031046144208701",
+      "id": "art-edt-2315527073782566000",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 OUT; Get Direct Download Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8277434266367309322",
+      "id": "art-edt-4887360141780733533",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Released: Download Haryana TET hall ticket at bseh.org.in, Check exam schedule",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3560918709107166245",
+      "id": "art-edt-4233424738288184834",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate City Slip 2026 link active; check December exam schedule and admit card",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9064347729588160227",
+      "id": "art-edt-8340012453329508300",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Out for 26-27 Dec Exam, Download Link",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HTET Admit Card 2026 Out for 26-27 Dec Exam, Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Career Power",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-5593589983186141815",
+      "id": "art-edt-3862812256195135446",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Out, Check Download Link For Level 1, 2, and 3",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-101503274099927515",
+      "id": "art-edt-549075882593366734",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET 2026 admit card out at bseh.org.in; exams from December 26",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5861697347925459301",
+      "id": "art-eco-7003458367347188230",
       "category": "Economy & Industry Hiring",
       "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3348899742931784091",
+      "id": "art-eco-6537644112304935025",
       "category": "Economy & Industry Hiring",
       "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5407170402377474682",
+      "id": "art-eco-617251609551248216",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens the entry-level jobs that built India's IT middle class",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3662517747438067747",
+      "id": "art-eco-3647594093937543330",
       "category": "Economy & Industry Hiring",
       "title": "Dream of travelling while working? These 7 Government jobs in India can take you across the world",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-429900739167576855",
+      "id": "art-eco-7475999873796289065",
       "category": "Economy & Industry Hiring",
       "title": "Union Budget must prioritise jobs; 75% of jobs pay below Rs 25,000 monthly: Aarin Capital Chairman",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2271686875100149",
+      "id": "art-eco-1807988927255799475",
       "category": "Economy & Industry Hiring",
       "title": "India’s Employment Challenge: Can Economic Reforms Turn Rapid Growth into Meaningful Jobs?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6245538449486484093",
+      "id": "art-gov-5142585773898125729",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026-27: 35,600 Railway jobs approved! Know post-wise vacancies and latest update",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2729080272142207107",
+      "id": "art-gov-6418300019674508879",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 6 hours ago"
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-7144381940315284987",
+      "id": "art-gov-7708469179325603054",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7313643097147870843",
+      "id": "art-gov-7081325096291859959",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Prelims Not Cancelled: BPSSC",
       "tag": "CONFIRMED",
@@ -525,23 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Police SI Prelims Not Cancelled: BPSSC. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 53 minutes ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-1880840386106876905",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB ALP Result 2026 Out, Download Final Merit List PDF (Zone Wise) With Roll Number",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB ALP Result 2026 Out, Download Final Merit List PDF (Zone Wise) With Roll Number. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1705588212573310711",
+      "id": "art-gov-3767834073609247106",
       "category": "Governance & Schemes Desk",
       "title": "Private sector employees in Goa to get job security: CM Sawant",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: The Goan",
         "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-758899379829595064",
+      "category": "Governance & Schemes Desk",
+      "title": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 9 hours ago"
       ]
     }
   ]
