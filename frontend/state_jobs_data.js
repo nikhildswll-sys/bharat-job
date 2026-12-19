@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 3
+        "count": 2
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1283,23 +1283,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer_Recruitment_Detalied__Website__Advertiesment.pdf",
         "apply_url": "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer_Recruitment_Detalied__Website__Advertiesment.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-nit-jalandhar-19-12-2619-12-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "19/12/2619/12/2026",
-        "title": "NIT Jalandhar",
-        "post_name": "NIT Jalandhar Vacancy 2026 - 37 Faculty Posts PostsNIT Jalandhar Faculty Posts Vacancy 2026",
-        "vacancies": "Faculty Posts – 37 Posts",
-        "qualification": "37 Posts",
-        "last_date": "Post Graduate",
-        "notification_url": "https://www.nitj.ac.in/",
-        "apply_url": "https://www.nitj.ac.in/",
         "status": "Application Open"
     },
     {
