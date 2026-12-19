@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
+    "title": "RRB NTPC City Intimation Slip 2026 Out, Check Graduate Exam City and Dates",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 19 December 2026",
-    "content": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 19 December 2026",
+    "content": "RRB NTPC City Intimation Slip 2026 Out, Check Graduate Exam City and Dates. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4695056378586080388",
+      "id": "art-top-5690920533908567120",
       "category": "Jobs & Recruitment Desk",
-      "title": "ECIL Recruitment 2026: 20 Vacancies, Apply Online",
+      "title": "RRB NTPC Graduate CBT 1 Admit Card 2026 Out, Download Hall Ticket and Call Letter PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ECIL Recruitment 2026: 20 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC Graduate CBT 1 Admit Card 2026 Out, Download Hall Ticket and Call Letter PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1661727286295623160",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ECIL Recruitment 2026 – Apply Online for 7 General Manager Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ECIL Recruitment 2026 – Apply Online for 7 General Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6919065106454420498",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APEDA Recruitment 2026 – Apply Offline for 7 Director, Secretary & More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APEDA Recruitment 2026 – Apply Offline for 7 Director, Secretary & More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5619810987151088627",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Chikkaballapur District Court Recruitment 2026 – Apply Online for 45 Peon, Typist and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Chikkaballapur District Court Recruitment 2026 – Apply Online for 45 Peon, Typist and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2984283245914894414",
+      "id": "art-top-2952375111946694717",
       "category": "Jobs & Recruitment Desk",
-      "title": "Maharashtra Cultural Affairs Department Recruitment 2026 at a Glance",
+      "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Maharashtra Cultural Affairs Department Recruitment 2026 at a Glance. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Jagran Josh",
+        "Reported: 22 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3154648019385121380",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB ALP Result 2026 Out, Download Final Merit List PDF (Zone Wise) With Roll Number",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RRB ALP Result 2026 Out, Download Final Merit List PDF (Zone Wise) With Roll Number. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6375198700834362406",
+      "category": "Jobs & Recruitment Desk",
+      "title": "J & K Bank Exam Date 2026, Official Schedule Soon for 1397 PO & Clerk Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "J & K Bank Exam Date 2026, Official Schedule Soon for 1397 PO & Clerk Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Career Power",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-619592969524573983",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BOM Recruitment 2026 Notification Out, Apply Online Starts For 500 Generalist Officers",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "BOM Recruitment 2026 Notification Out, Apply Online Starts For 500 Generalist Officers. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3773602729101764109",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Odisha Police Constable Apply Online 2026: OUSSSC Special Application Window Closes Today",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Odisha Police Constable Apply Online 2026: OUSSSC Special Application Window Closes Today. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 45 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-883149536503878936",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JSHPS Exam Date 2026, Check Expected Exam Schedule for 637 Assistant, DEO and Other Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "JSHPS Exam Date 2026, Check Expected Exam Schedule for 637 Assistant, DEO and Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
         "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8141313971749188",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ALU Jaipur Vice-Chancellor Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ALU Jaipur Vice-Chancellor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3596604982588508904",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Sainik School Chhingchhip Recruitment 2026: 6 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Sainik School Chhingchhip Recruitment 2026: 6 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8025241493426294641",
+      "id": "art-edt-7083010049919253278",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 expected today; check download schedule and exam details",
       "tag": "REPORTED",
@@ -345,11 +345,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC Graduate Admit Card 2026 expected today; check download schedule and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-4257466568985908007",
+      "id": "art-edt-4469511579373292865",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 47 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-3712436518385973233",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4096710212668259975",
+      "id": "art-edt-1572203938580982176",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 (OUT) Today at bseh.org.in: Download Haryana TET Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -373,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6739524603500993971",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Haryana TET Admit Card 2026 Out at htet2026.org, HTET Hall Ticket & Shift Timing",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "Haryana TET Admit Card 2026 Out at htet2026.org, HTET Hall Ticket & Shift Timing. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Career Power",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2865465888049819549",
+      "id": "art-edt-1956631834766650800",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Out at htet2026.org, Haryana TET Hall Ticket Download Link Active",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-334078268466176556",
+      "id": "art-edt-1832370957372215758",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Admit Card Link Tomorrow; Expected Time & Download Steps",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT 2027 Admit Card Link Tomorrow; Expected Time & Download Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-7092066332652990362",
+      "id": "art-eco-2885306786538244176",
       "category": "Economy & Industry Hiring",
       "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6340825622550459107",
+      "id": "art-eco-4852122569542291847",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens the entry-level jobs that built India's IT middle class",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6217084185545812315",
+      "id": "art-eco-4975216967141277031",
       "category": "Economy & Industry Hiring",
       "title": "Dream of travelling while working? These 7 Government jobs in India can take you across the world",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9052192978296959292",
+      "id": "art-eco-584964154835178173",
       "category": "Economy & Industry Hiring",
       "title": "Nike layoffs in India? Hiring freeze and global job cuts raise concerns as company restructures in 2027",
       "tag": "REPORTED",
@@ -457,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7453826128165159961",
+      "id": "art-eco-6363071573440100635",
+      "category": "Economy & Industry Hiring",
+      "title": "How India's Trade Deals Hat-trick Will Create $150 Billion Export Boom and 40 Lakh Jobs? Who Benefits the Most?",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "How India's Trade Deals Hat-trick Will Create $150 Billion Export Boom and 40 Lakh Jobs? Who Benefits the Most?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6844098699926300582",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -469,19 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3728566014321548280",
-      "category": "Economy & Industry Hiring",
-      "title": "PPRC Recruitment 2026/2027: Policy Researcher Jobs in Delhi, India",
-      "tag": "REPORTED",
-      "sources": "Global South Opportunities",
-      "body": "PPRC Recruitment 2026/2027: Policy Researcher Jobs in Delhi, India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-gov-354867941591446674",
+      "category": "Governance & Schemes Desk",
+      "title": "Sarkari Naukri Year Ender 2026: Top 10 Government Departments with the Highest Vacancies; Check Complete List Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Sarkari Naukri Year Ender 2026: Top 10 Government Departments with the Highest Vacancies; Check Complete List Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Global South Opportunities",
-        "Timeline: 5 hours ago"
+        "Source: Jagran Josh",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-3779412075829911970",
+      "id": "art-gov-2029834430846045483",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026-27: 35,600 Railway jobs approved! Know post-wise vacancies and latest update",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6828813146472899838",
+      "id": "art-gov-1217288805775968219",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8874203886071645964",
+      "id": "art-gov-8493949993728020421",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -517,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4512893116823170940",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8897504362656952581",
+      "id": "art-gov-102248099869107027",
       "category": "Governance & Schemes Desk",
       "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2249313778323762464",
+      "id": "art-gov-1039585809290690797",
       "category": "Governance & Schemes Desk",
       "title": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme",
       "tag": "CONFIRMED",
