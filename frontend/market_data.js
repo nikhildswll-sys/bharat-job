@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "19 Dec 2026 | 01:51 PM IST",
+    "timestamp": "19 Dec 2026 | 02:01 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -20,8 +20,8 @@ window.ROZGAR_MARKET = {
         },
         {
             "name": "NIFTY 50",
-            "price": "25,728.60",
-            "change": "+68.40",
+            "price": "25,728.55",
+            "change": "+68.35",
             "percent": "+0.27%",
             "is_up": true
         },
