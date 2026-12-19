@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 4
+        "count": 3
     },
     "haryana": {
         "name": "Haryana",
@@ -161,23 +161,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "-",
         "notification_url": "https://eaindustry.nic.in/recruitment/Short_Advertisement_2026.pdf",
         "apply_url": "https://eaindustry.nic.in/recruitment",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-psb-16-12-2616-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "16/12/2616/12/2026",
-        "title": "PSB",
-        "post_name": "PSB Vacancy 2026 - 171 Manager, Senior Manager and More PostsPSB Vacancy 2026",
-        "vacancies": "Manager, Senior Manager and More – 171 Posts",
-        "qualification": "171 Posts",
-        "last_date": "B.Tech/B.E, LLB, Diploma, CA, CS, ICWA, LLM, M.Sc, M.E/M.Tech, MBA/PGDM, MCA, PGDBM, PGDBA, PGDM, ICSI",
-        "notification_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
-        "apply_url": "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
         "status": "Application Open"
     },
     {
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, Post Graduate, LLB, M.E/M.Tech",
         "notification_url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/important-news/rolling%27_0001.pdf",
         "apply_url": "http://dpcc.delhigovt.nic.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-ssc-08-12-2608-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "08/12/2608/12/2026",
+        "title": "SSC",
+        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
+        "vacancies": "Stenographers Grade C – 320 Posts",
+        "qualification": "320 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+        "apply_url": "https://ssc.gov.in/",
         "status": "Application Open"
     },
     {
@@ -841,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://portal.mpcz.in/upload_files/Advertisement_for_Graduate_and_Technical_Apprentice_Training.pdf",
         "apply_url": "https://portal.mpcz.in/upload_files/Advertisement_for_Graduate_and_Technical_Apprentice_Training.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-esic-medical-college-hospital-indor-10-12-2610-12-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "10/12/2610/12/2026",
-        "title": "ESIC Medical College & Hospital Indore",
-        "post_name": "ESIC Medical College & Hospital Indore Vacancy 2026 - 77 Professor, Associate Professor and More PostsESIC Medical College & Hospital Indore Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 77 Posts",
-        "qualification": "77 Posts",
-        "last_date": "DNB, MBBS, MS/MD",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_interview_for_Recruitment_of_Teaching_Faculty_and_Senior_Residents_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Indore_M_P_1796876552.pdf",
-        "apply_url": "https://esic.gov.in",
         "status": "Application Open"
     },
     {
