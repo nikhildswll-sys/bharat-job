@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3596659806304724016",
+      "id": "art-top-8141743822557644202",
       "category": "Jobs & Recruitment Desk",
       "title": "ECIL Recruitment 2026: 20 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ECIL Recruitment 2026: 20 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8916964918558586253",
+      "id": "art-top-7477722378896952197",
       "category": "Jobs & Recruitment Desk",
       "title": "APEDA Recruitment 2026 – Apply Offline for 7 Director, Secretary & More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5114531362363081857",
+      "id": "art-top-5159667505723928895",
       "category": "Jobs & Recruitment Desk",
       "title": "Chikkaballapur District Court Recruitment 2026 – Apply Online for 45 Peon, Typist and More Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7204775895947774542",
+      "id": "art-top-1701818262274928703",
       "category": "Jobs & Recruitment Desk",
       "title": "Maharashtra Cultural Affairs Department Recruitment 2026 at a Glance",
       "tag": "CONFIRMED",
@@ -293,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Maharashtra Cultural Affairs Department Recruitment 2026 at a Glance. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-302541243206456093",
+      "id": "art-top-3341304497280226354",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Sainik School Chhingchhip Recruitment 2026: 6 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Sainik School Chhingchhip Recruitment 2026: 6 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2438786818102637",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Bathinda Recruitment 2026: 5 Posts, Walk-in",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-636161649857363677",
+      "id": "art-top-1172189986541879647",
       "category": "Jobs & Recruitment Desk",
       "title": "Bihar BSEIDC AE, JE Recruitment 2026: 264 Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9012280748758250501",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SVNIT Teaching Assistant Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SVNIT Teaching Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6630993669013099311",
+      "id": "art-edt-1285729224331760569",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 expected today; check download schedule and exam details",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC Graduate Admit Card 2026 expected today; check download schedule and exam details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-5436904911368147133",
+      "id": "art-edt-5560391611881549504",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1516689742326892282",
+      "id": "art-edt-8569695112427580713",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 (OUT) Today at bseh.org.in: Download Haryana TET Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5844124138435114267",
+      "id": "art-edt-8211689160446472306",
       "category": "Admit Cards & Exam Desk",
       "title": "Haryana TET Admit Card 2026 Out at htet2026.org, HTET Hall Ticket & Shift Timing",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5623494429426029757",
+      "id": "art-edt-5723087206531350297",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Out at htet2026.org, Haryana TET Hall Ticket Download Link Active",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HTET Admit Card 2026 Out at htet2026.org, Haryana TET Hall Ticket Download Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 22 minutes ago"
+        "Published: 32 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4057686434237078004",
+      "id": "art-edt-931682012453617402",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Admit Card Link Tomorrow; Expected Time & Download Steps",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT 2027 Admit Card Link Tomorrow; Expected Time & Download Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-8517721946946217933",
+      "id": "art-eco-2188832034145941855",
       "category": "Economy & Industry Hiring",
       "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 6 minutes ago"
+        "Timeline: 16 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1149512645352369360",
+      "id": "art-eco-3803101717761658610",
       "category": "Economy & Industry Hiring",
       "title": "Insight: Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Insight: Young people fear AI is taking their jobs. Mounting evidence suggests they're right. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Reuters",
-        "Timeline: 47 minutes ago"
+        "Timeline: 57 minutes ago"
       ]
     },
     {
-      "id": "art-eco-348327737524098688",
+      "id": "art-eco-8286301073354621183",
       "category": "Economy & Industry Hiring",
       "title": "Dream of travelling while working? These 7 Government jobs in India can take you across the world",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2623679753186976037",
+      "id": "art-eco-2117838130318977874",
       "category": "Economy & Industry Hiring",
       "title": "Nike layoffs in India? Hiring freeze and global job cuts raise concerns as company restructures in 2027",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Nike layoffs in India? Hiring freeze and global job cuts raise concerns as company restructures in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: IBTimes India",
-        "Timeline: 45 minutes ago"
+        "Timeline: 55 minutes ago"
       ]
     },
     {
-      "id": "art-eco-5633131451015111634",
+      "id": "art-eco-6978086201119628286",
       "category": "Economy & Industry Hiring",
       "title": "India's trade trinity eyes $150 billion export boom, 40 lakh jobs",
       "tag": "REPORTED",
@@ -465,23 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's trade trinity eyes $150 billion export boom, 40 lakh jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2910638882999229792",
-      "category": "Economy & Industry Hiring",
-      "title": "PPRC Recruitment 2026/2027: Policy Researcher Jobs in Delhi, India",
-      "tag": "REPORTED",
-      "sources": "Global South Opportunities",
-      "body": "PPRC Recruitment 2026/2027: Policy Researcher Jobs in Delhi, India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Global South Opportunities",
         "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-7863737963303961390",
+      "id": "art-eco-1357829693762993703",
+      "category": "Economy & Industry Hiring",
+      "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "Kroger lays off US staff, asks them to train their replacements in India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2836315926725420484",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6358565691702394520",
+      "id": "art-gov-1617920793356621738",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7452389030627886489",
+      "id": "art-gov-5291156821000444041",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
       "tag": "CONFIRMED",
@@ -517,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7434651878970295149",
+      "id": "art-gov-6891087216157003231",
+      "category": "Governance & Schemes Desk",
+      "title": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "How to Identify Fake Government Notifications? 7 Ways to Fact-Check Exam Updates, Recruitment News and Government Schemes. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6208593761396862212",
       "category": "Governance & Schemes Desk",
       "title": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme",
       "tag": "CONFIRMED",
@@ -529,19 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-103004777950293188",
-      "category": "Governance & Schemes Desk",
-      "title": "David Skaith launches York Central development zone and new delivery board",
-      "tag": "CONFIRMED",
-      "sources": "www.labourhome.co.uk",
-      "body": "David Skaith launches York Central development zone and new delivery board. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: www.labourhome.co.uk",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5541148408442714441",
+      "id": "art-gov-4195365917364668642",
       "category": "Governance & Schemes Desk",
       "title": "UPSSSC Lekhpal Final Result 2026 (OUT): Download Merit List PDF at upsssc.gov.in",
       "tag": "CONFIRMED",
