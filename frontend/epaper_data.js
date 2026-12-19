@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1271747464895915628",
+      "id": "art-top-3822784603385846797",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Fireman and Sub Fire Officer Recruitment 2026: Notification Out For 232 Posts, Check Eligibility Criteria & Direct Link To Apply Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2569070402582181764",
+      "id": "art-top-5613615117386158331",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2122453846972194884",
+      "id": "art-top-1661463417508150599",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-IASRI Recruitment 2026 – Apply Online for 4 IT Professional, Young Professional Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8214632193281487833",
+      "id": "art-top-2739060058141678275",
       "category": "Jobs & Recruitment Desk",
       "title": "GIMS Scientist 'C' Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2180680249211633621",
+      "id": "art-top-5549188934908272238",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-859656327942242846",
+      "id": "art-top-2175645674805003664",
       "category": "Jobs & Recruitment Desk",
       "title": "NSC Delhi Recruitment 2026 – Walk-in for 5 Trainee Craft Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2599996710052173873",
+      "id": "art-top-7887504047643621535",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Kolkata Recruitment 2026: 2 Posts, Walk-in",
       "tag": "CONFIRMED",
@@ -337,19 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8492545427891254848",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3859103325348432980",
+      "id": "art-edt-4671941104595031397",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -357,11 +345,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Career Power",
-        "Published: 8 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-7360917215583484697",
+      "id": "art-edt-7175418222567623922",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1709238411866401667",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7195872519196930207",
+      "id": "art-edt-4210502635990174901",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7453948215502637960",
+      "id": "art-edt-1744813940522556716",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7803061223679451587",
+      "id": "art-edt-1334557295128443383",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -409,79 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3078807015282395487",
+      "id": "art-eco-2154760419759023134",
       "category": "Economy & Industry Hiring",
-      "title": "1,200 get jobs at placement drive in Jaipur, but students flag low pay",
+      "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8909818456832507155",
+      "category": "Economy & Industry Hiring",
+      "title": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "1,200 get jobs at placement drive in Jaipur, but students flag low pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-6689234836722394820",
+      "category": "Economy & Industry Hiring",
+      "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4184838225795225322",
+      "category": "Economy & Industry Hiring",
+      "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "Kroger lays off US staff, asks them to train their replacements in India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6605687176985325139",
+      "category": "Economy & Industry Hiring",
+      "title": "India leads major economies in energy job growth: IEA",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "India leads major economies in energy job growth: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7774868734088524675",
+      "category": "Economy & Industry Hiring",
+      "title": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions",
+      "tag": "REPORTED",
+      "sources": "The Statesman",
+      "body": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Statesman",
         "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-2290365408973266165",
-      "category": "Economy & Industry Hiring",
-      "title": "Big cities lead India's job market, but smaller hubs compete on pay",
-      "tag": "REPORTED",
-      "sources": "Industry Odisha",
-      "body": "Big cities lead India's job market, but smaller hubs compete on pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Industry Odisha",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-2201552293505932525",
-      "category": "Economy & Industry Hiring",
-      "title": "Minimum Salary Changes Announced",
-      "tag": "REPORTED",
-      "sources": "Fragomen",
-      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Fragomen",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-3209703242290782418",
-      "category": "Economy & Industry Hiring",
-      "title": "AI jobs up 81% in two years, but IT hiring flat: Naukri",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "AI jobs up 81% in two years, but IT hiring flat: Naukri. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-3694822867320942171",
-      "category": "Economy & Industry Hiring",
-      "title": "Cognizant to roll out salary hikes from April ’27",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "Cognizant to roll out salary hikes from April ’27. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-953115544942084822",
-      "category": "Economy & Industry Hiring",
-      "title": "Beyond TCS, Infosys And Wipro, GCCs Could Hire Up To 1.7 Lakh Freshers In FY27",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "Beyond TCS, Infosys And Wipro, GCCs Could Hire Up To 1.7 Lakh Freshers In FY27. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-5209960103512467579",
+      "id": "art-gov-6938566926758601606",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6867445273022449808",
-      "category": "Governance & Schemes Desk",
-      "title": "UPSC Recruitment 2026: Last chance to apply for 8 government vacancies today; Check medical qualifications and age limit",
-      "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "UPSC Recruitment 2026: Last chance to apply for 8 government vacancies today; Check medical qualifications and age limit. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Education Times",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5768574041396321974",
+      "id": "art-gov-1363608346034882207",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
       "tag": "CONFIRMED",
@@ -517,39 +505,51 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3738951486435454098",
+      "id": "art-gov-7775661085394518374",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates",
+      "title": "PSSSB JE Admit Card 2026: Download Link, Exam Date & Updates",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB Station Master Exam Date 2026 Out, Check Official Notice For Exam Schedule and Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "PSSSB JE Admit Card 2026: Download Link, Exam Date & Updates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
+        "Source: PW",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4887401995012801317",
+      "id": "art-gov-3744697036203302352",
       "category": "Governance & Schemes Desk",
-      "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
+      "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6499867893128388247",
+      "id": "art-gov-1743328462067272661",
       "category": "Governance & Schemes Desk",
-      "title": "RRB ALP Result 2026 Out, Download Final Merit List PDF (Zone Wise) With Roll Number",
+      "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB ALP Result 2026 Out, Download Final Merit List PDF (Zone Wise) With Roll Number. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Kenyans.co.ke",
+      "body": "KRB Explains Reports of Officials Soliciting Money From Job Seekers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 5 hours ago"
+        "Source: Kenyans.co.ke",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3484487771479411220",
+      "category": "Governance & Schemes Desk",
+      "title": "David Skaith launches York Central development zone and new delivery board",
+      "tag": "CONFIRMED",
+      "sources": "www.labourhome.co.uk",
+      "body": "David Skaith launches York Central development zone and new delivery board. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: www.labourhome.co.uk",
+        "Update: 16 hours ago"
       ]
     }
   ]
