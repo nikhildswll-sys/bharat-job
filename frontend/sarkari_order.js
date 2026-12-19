@@ -82,6 +82,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-reet-mains-upper-teacher-2026"
   ],
   "answer_keys": [
+    "up-pgt-teacher",
     "rssb-cet-12th-level",
     "indian-coast-guard-cgept-01-2027-02",
     "hppsc-hpas",
@@ -95,8 +96,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-je",
     "nfl-management-trainee",
     "supreme-court-sci-court-master",
-    "supreme-court-junior-court-assistant",
-    "supreme-court-spa"
+    "supreme-court-junior-court-assistant"
   ],
   "syllabus": [
     "ctet-september",
