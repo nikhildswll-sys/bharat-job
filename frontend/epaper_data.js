@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3531548976784797182",
+      "id": "art-top-5631642081913671726",
       "category": "Jobs & Recruitment Desk",
       "title": "APEDA Recruitment 2026 – Apply Offline for 7 Director, Secretary & More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3310007051589356674",
+      "id": "art-top-5297506516314659090",
       "category": "Jobs & Recruitment Desk",
       "title": "Maharashtra Cultural Affairs Department Recruitment 2026 at a Glance",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3339292890349428283",
+      "id": "art-top-1823010354009362342",
       "category": "Jobs & Recruitment Desk",
       "title": "NSB Secretary Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1842190101918545170",
+      "id": "art-top-7669740876199103193",
       "category": "Jobs & Recruitment Desk",
       "title": "Bihar BSEIDC AE, JE Recruitment 2026: 264 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar BSEIDC AE, JE Recruitment 2026: 264 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 minutes ago",
+        "Reported: 23 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5686973219062364704",
+      "id": "art-top-3252923323803079742",
       "category": "Jobs & Recruitment Desk",
       "title": "JJB Tamil Nadu Social Worker Member Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4374427606561719563",
+      "id": "art-top-5240317717969515777",
       "category": "Jobs & Recruitment Desk",
       "title": "NIFTEM Kundli Professional Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8011863799351391723",
+      "id": "art-top-6450210792295535705",
       "category": "Jobs & Recruitment Desk",
       "title": "Tehsil Office Chandur Railway Revenue Servant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4921260600830532244",
+      "id": "art-edt-5782316540663118092",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Admit Card Link Tomorrow; Expected Time & Download Steps",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8072833127128051589",
+      "id": "art-edt-5464404752210351745",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 expected today; check download schedule and exam details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5786434319864949623",
+      "id": "art-edt-608400038589667824",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 (OUT) Today at bseh.org.in: Download Haryana TET Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HTET Admit Card 2026 (OUT) Today at bseh.org.in: Download Haryana TET Hall Ticket PDF Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 30 minutes ago"
+        "Published: 40 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2112651322422201403",
+      "id": "art-edt-5163230041865778247",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -381,23 +381,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 24 minutes ago"
+        "Published: 34 minutes ago"
       ]
     },
     {
-      "id": "art-edt-599943725442746878",
+      "id": "art-edt-9106424240416392815",
       "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
+      "title": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in",
       "tag": "REPORTED",
       "sources": "Career Power",
-      "body": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Career Power",
-        "Published: 48 minutes ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-7593536025240170720",
+      "id": "art-edt-4912911333934459522",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released: Download December 23 exam hall ticket",
       "tag": "REPORTED",
@@ -409,79 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2471707994824910587",
+      "id": "art-eco-3301670392181498592",
       "category": "Economy & Industry Hiring",
-      "title": "Insight: Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+      "title": "'Jo Milta Hai Le Lo’: Basant Maheshwari Warns Job Seekers Against Hard Salary Negotiations Amid Weak Job Market",
       "tag": "REPORTED",
-      "sources": "Reuters",
-      "body": "Insight: Young people fear AI is taking their jobs. Mounting evidence suggests they're right. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV Profit",
+      "body": "'Jo Milta Hai Le Lo’: Basant Maheshwari Warns Job Seekers Against Hard Salary Negotiations Amid Weak Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Reuters",
-        "Timeline: 16 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-591743937602325780",
-      "category": "Economy & Industry Hiring",
-      "title": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3585087660439494312",
-      "category": "Economy & Industry Hiring",
-      "title": "India's trade trinity eyes $150 billion export boom, 40 lakh jobs",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India's trade trinity eyes $150 billion export boom, 40 lakh jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
+        "Source: NDTV Profit",
         "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-3536975914426428450",
+      "id": "art-eco-3186670035720220303",
       "category": "Economy & Industry Hiring",
-      "title": "“Formalisation of enterprises does not necessarily translate into formalisation of employment.” Substantiate the statement in the context of India’s industrial sector.",
+      "title": "Companies are paying big money to stop AI from going rogue. Is this your next job?",
       "tag": "REPORTED",
-      "sources": "INSIGHTS IAS",
-      "body": "“Formalisation of enterprises does not necessarily translate into formalisation of employment.” Substantiate the statement in the context of India’s industrial sector.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Companies are paying big money to stop AI from going rogue. Is this your next job?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: INSIGHTS IAS",
-        "Timeline: 3 hours ago"
+        "Source: India Today",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-7062173372751206387",
+      "id": "art-eco-8500827412531734838",
       "category": "Economy & Industry Hiring",
-      "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
+      "title": "1,200 get jobs at placement drive in Jaipur, but students flag low pay",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "1,200 get jobs at placement drive in Jaipur, but students flag low pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 21 hours ago"
+        "Source: The Times of India",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-2948853220648249993",
+      "id": "art-eco-3643312705548182523",
       "category": "Economy & Industry Hiring",
-      "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
+      "title": "Big cities lead India's job market, but smaller hubs compete on pay",
       "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Industry Odisha",
+      "body": "Big cities lead India's job market, but smaller hubs compete on pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Livemint",
-        "Timeline: 23 hours ago"
+        "Source: Industry Odisha",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7618826805071270153",
+      "id": "art-eco-8599764878881296897",
+      "category": "Economy & Industry Hiring",
+      "title": "Minimum Salary Changes Announced",
+      "tag": "REPORTED",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fragomen",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-3379224365083132377",
+      "category": "Economy & Industry Hiring",
+      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
+      "tag": "REPORTED",
+      "sources": "The Mighty 790 KFGO",
+      "body": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Mighty 790 KFGO",
+        "Timeline: 8 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-2240368582250210682",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 42 minutes ago"
+        "Update: 52 minutes ago"
       ]
     },
     {
-      "id": "art-gov-1502565791187119971",
+      "id": "art-gov-1881788965621226809",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 18 hours ago"
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-5919834083388987535",
+      "id": "art-gov-7729167747463803655",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4791882173611506655",
+      "id": "art-gov-8792813019084229070",
       "category": "Governance & Schemes Desk",
       "title": "PSSSB JE Admit Card 2026: Download Link, Exam Date & Updates",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8362012249938240629",
+      "id": "art-gov-69437146665156711",
       "category": "Governance & Schemes Desk",
       "title": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme",
       "tag": "CONFIRMED",
@@ -537,19 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Indian Navy Recruitment 2027 Notification Out: Apply for 60 Officer Posts Through 10+2 B.Tech Entry Scheme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-7303395873205846188",
+      "id": "art-gov-615556094439822516",
       "category": "Governance & Schemes Desk",
-      "title": "David Skaith launches York Central development zone and new delivery board",
+      "title": "UPSSSC Lekhpal Final Result 2026 (OUT): Download Merit List PDF at upsssc.gov.in",
       "tag": "CONFIRMED",
-      "sources": "www.labourhome.co.uk",
-      "body": "David Skaith launches York Central development zone and new delivery board. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "UPSSSC Lekhpal Final Result 2026 (OUT): Download Merit List PDF at upsssc.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: www.labourhome.co.uk",
-        "Update: 22 hours ago"
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     }
   ]
