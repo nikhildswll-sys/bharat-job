@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-lhmc-20-12-2620-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "20/12/2620/12/2026",
+        "title": "LHMC",
+        "post_name": "LHMC Vacancy 2026 - 183 Senior Resident PostsLHMC Senior Resident Vacancy 2026",
+        "vacancies": "Senior Resident – 183 Posts",
+        "qualification": "183 Posts",
+        "last_date": "MBBS, MS/MD, BDS, DNB",
+        "notification_url": "https://lhmc-hosp.gov.in/WriteReadData/l892s/519182966868181081226.pdf",
+        "apply_url": "http://lhmc-hosp.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ippb-19-12-2619-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, Post Graduate, LLB, M.E/M.Tech",
         "notification_url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/important-news/rolling%27_0001.pdf",
         "apply_url": "http://dpcc.delhigovt.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ssc-08-12-2608-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "SSC",
-        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
-        "vacancies": "Stenographers Grade C – 320 Posts",
-        "qualification": "320 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
-        "apply_url": "https://ssc.gov.in/",
         "status": "Application Open"
     },
     {
