@@ -28,11 +28,12 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-exploration-excavation-officer-assistant-director-2026"
   ],
   "admit_cards": [
-    "bpsc-71th-2026",
+    "ukpsc-lower-pcs-2026",
     "rrb-ntpc-graduate-cen-06-2026",
-    "haryana-htet-2027",
     "ssc-chsl-sep-2026",
     "upessc-up-tgt-07-2026",
+    "bpsc-71th-2026",
+    "haryana-htet-2027",
     "upsssc-computer-operator-sept26",
     "sci-senior-personal-assistant-oct26",
     "railway-rrb-station-master-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "upcisb-cooperative-bank-2026",
     "gate-2027",
     "nicl-ao-2026",
-    "cwc-assistant-manager-junior-executive-2026",
-    "upessc-up-pgt-teacher-sept26"
+    "cwc-assistant-manager-junior-executive-2026"
   ],
   "results": [
     "rrb-ntpc-graduate-level-2026",
