@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5980073461899985524",
+      "id": "art-top-1843746805764262892",
       "category": "Jobs & Recruitment Desk",
       "title": "HPRCA Fireman and Sub Fire Officer Recruitment 2026: Notification Out For 232 Posts, Check Eligibility Criteria & Direct Link To Apply Here",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-519197757189485508",
+      "id": "art-top-2652314125512129041",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7078734461302422916",
+      "id": "art-top-2419513331117565258",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-IASRI Recruitment 2026 – Apply Online for 4 IT Professional, Young Professional Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2995334150638799123",
+      "id": "art-top-2827738414713041206",
       "category": "Jobs & Recruitment Desk",
       "title": "GIMS Scientist 'C' Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3424584098073818435",
+      "id": "art-top-4303121166591460186",
       "category": "Jobs & Recruitment Desk",
       "title": "IIPA Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3573880147242724929",
+      "id": "art-top-6194551958558801761",
       "category": "Jobs & Recruitment Desk",
       "title": "NSC Delhi Recruitment 2026 – Walk-in for 5 Trainee Craft Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4612993890799487952",
+      "id": "art-top-4128324129507880945",
       "category": "Jobs & Recruitment Desk",
       "title": "IISER Kolkata Recruitment 2026: 2 Posts, Walk-in",
       "tag": "CONFIRMED",
@@ -337,7 +337,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7088568802493103919",
+      "id": "art-edt-8289088608584754051",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 55 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-8790258556093384115",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026: Download Hall Ticket PDF at erd.punjab.gov.in- Link Here Shortly",
       "tag": "REPORTED",
@@ -349,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1925808546396219124",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "Punjab Lecturer Admit Card 2026, Hall Ticket Download Link @erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Career Power",
-        "Published: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4101432185299438632",
+      "id": "art-edt-8515327261209553042",
       "category": "Admit Cards & Exam Desk",
       "title": "CHSE Odisha Class 12 Admit Card 2027 Released for Higher Secondary Exams",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6615511792574851360",
+      "id": "art-edt-6692883471030599046",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS Clerk Result 2026 released; Mains admit card expected by December 23. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 18 hours ago"
+        "Published: 19 hours ago"
       ]
     },
     {
-      "id": "art-edt-1751356627704754312",
+      "id": "art-edt-8926994877480211490",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS TGT 2026 admit card to be released; exam to be held for recruitment to 815 posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 17 hours ago"
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-5512943424045290545",
+      "id": "art-edt-8342526728902343553",
       "category": "Admit Cards & Exam Desk",
       "title": "Testing Agency Urges CSIR NET 2026 Candidates To Download Admit Card Before December 19 Exam",
       "tag": "REPORTED",
@@ -409,79 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3580578972203884784",
+      "id": "art-eco-5832042531140401759",
       "category": "Economy & Industry Hiring",
-      "title": "1,200 get jobs at placement drive in Jaipur, but students flag low pay",
+      "title": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India-EU FTA: Who can work in Europe, and what jobs does the deal open up?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3992535193313116316",
+      "category": "Economy & Industry Hiring",
+      "title": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "1,200 get jobs at placement drive in Jaipur, but students flag low pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Techie earning Rs 50 LPA in remote job regrets staying in India for family: 'I want to leave India, but t. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 6 hours ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-7189609956159246699",
+      "id": "art-eco-5492613790455496517",
       "category": "Economy & Industry Hiring",
-      "title": "Big cities lead India's job market, but smaller hubs compete on pay",
+      "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
       "tag": "REPORTED",
-      "sources": "Industry Odisha",
-      "body": "Big cities lead India's job market, but smaller hubs compete on pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Industry Odisha",
-        "Timeline: Yesterday"
+        "Source: Livemint",
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-6223941522349757275",
+      "id": "art-eco-3190371929413375294",
       "category": "Economy & Industry Hiring",
-      "title": "Minimum Salary Changes Announced",
+      "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
-      "sources": "Fragomen",
-      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "People Matters - HR News",
+      "body": "Kroger lays off US staff, asks them to train their replacements in India - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Fragomen",
-        "Timeline: Yesterday"
+        "Source: People Matters - HR News",
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-8358241472342893864",
+      "id": "art-eco-3720726438211873216",
       "category": "Economy & Industry Hiring",
-      "title": "AI jobs up 81% in two years, but IT hiring flat: Naukri",
+      "title": "India leads major economies in energy job growth: IEA",
       "tag": "REPORTED",
       "sources": "The Financial Express",
-      "body": "AI jobs up 81% in two years, but IT hiring flat: Naukri. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India leads major economies in energy job growth: IEA. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Financial Express",
-        "Timeline: 2 days ago"
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-6478563103446340422",
+      "id": "art-eco-1766595656071200179",
       "category": "Economy & Industry Hiring",
-      "title": "Cognizant to roll out salary hikes from April ’27",
+      "title": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions",
       "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "Cognizant to roll out salary hikes from April ’27. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Statesman",
+      "body": "Employment News launches new website ahead of its Golden Jubilee; offers online print, e-edition subscriptions. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 15 hours ago"
+        "Source: The Statesman",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-6142436648540519143",
-      "category": "Economy & Industry Hiring",
-      "title": "Beyond TCS, Infosys And Wipro, GCCs Could Hire Up To 1.7 Lakh Freshers In FY27",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "Beyond TCS, Infosys And Wipro, GCCs Could Hire Up To 1.7 Lakh Freshers In FY27. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-8318254962275161486",
+      "id": "art-gov-1765503757097987370",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7603783618862525116",
+      "id": "art-gov-8760153177270610473",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Recruitment 2026-27: 5051 Vacancy Announced, Notification Soon",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6403954498839970312",
+      "id": "art-gov-4467338314010312395",
       "category": "Governance & Schemes Desk",
       "title": "PSSSB JE Admit Card 2026: Download Link, Exam Date & Updates",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3101021513880835033",
+      "id": "art-gov-5908361118496004354",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Recruitment 2026: BPSSC Cancels Prelims Exams for 7.26 Lakh Candidates?",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6683857029681324554",
+      "id": "art-gov-6784782726564331759",
       "category": "Governance & Schemes Desk",
       "title": "KRB Explains Reports of Officials Soliciting Money From Job Seekers",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4845326185617065850",
+      "id": "art-gov-2770248580699894165",
       "category": "Governance & Schemes Desk",
       "title": "David Skaith launches York Central development zone and new delivery board",
       "tag": "CONFIRMED",
