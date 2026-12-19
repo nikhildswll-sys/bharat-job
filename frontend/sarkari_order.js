@@ -1,13 +1,12 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "rrb-group-d-2027",
     "up-cm-kamal-yojana",
-    "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
+    "rrb-group-d-2027",
     "up-police-constable",
-    "afcat-01-2027-nov26",
-    "haryana-htet-2027",
+    "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "uptet-2027-feb-exam",
+    "haryana-htet-2027",
     "indian-navy-102-b-tech-july-2027",
     "asrb-icar-technical-assistant-2026",
     "bseb-deled-2027",
@@ -25,17 +24,18 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-si-other-post-2026",
     "indian-coast-guard-01-2028-batch",
     "uksssc-police-constable-2026",
-    "bpsc-district-arts-culture-officer-2026"
+    "bpsc-district-arts-culture-officer-2026",
+    "bpsc-exploration-excavation-officer-assistant-director-2026"
   ],
   "admit_cards": [
-    "upsssc-computer-operator-sept26",
-    "sci-senior-personal-assistant-oct26",
     "haryana-htet-2027",
-    "railway-rrb-station-master-2026",
+    "rrb-ntpc-graduate-cen-06-2026",
     "ssc-chsl-sep-2026",
     "upessc-up-tgt-07-2026",
+    "upsssc-computer-operator-sept26",
+    "sci-senior-personal-assistant-oct26",
+    "railway-rrb-station-master-2026",
     "ctet-december-2024",
-    "rrb-ntpc-graduate-cen-06-2026",
     "upsssc-livestock-17-exam-2026",
     "upsssc-veterinary-18-exam-2026",
     "isro-ursc-various-post-2026",
