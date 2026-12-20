@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-12-20 07:42:25 UTC
+ * Last Updated: 2026-12-20 07:51:28 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3260,5 +3260,265 @@ window.ROZGAR_SCHEMES_DATA = [
         "status_url": "https://kmut.tn.gov.in/",
         "guidelines_pdf": "https://kmut.tn.gov.in/",
         "ministry_url": "https://tn.gov.in/"
+    },
+    {
+        "id": "clat-admission-jul26",
+        "title": "CLAT 2027 Admission Result",
+        "hindi_title": "CLAT 2027 Admission Result",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "CLAT 2027 Admission Result ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://consortiumofnlus.ac.in/clat-2027/",
+        "status_url": "https://consortiumofnlus.ac.in/clat-2027/",
+        "guidelines_pdf": "https://consortiumofnlus.ac.in/clat-2027/",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "clat admission jul26"
+        ]
+    },
+    {
+        "id": "fsm-pgdm-admission-2027",
+        "title": "FSM PGDM Admissions Online Form 2027",
+        "hindi_title": "FSM PGDM Admissions Online Form 2027",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "FSM PGDM Admissions Online Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://admissions.fsm.ac.in/",
+        "status_url": "https://admissions.fsm.ac.in/",
+        "guidelines_pdf": "https://admissions.fsm.ac.in/",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "fsm pgdm admission 2027"
+        ]
+    },
+    {
+        "id": "xim-university-admission-2027",
+        "title": "XIM University (XIMB) UG, PG & Ph.D. Admissions Online Form 2026-27",
+        "hindi_title": "XIM University (XIMB) UG, PG & Ph.D. Admissions Online Form 2026-27",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "XIM University (XIMB) UG, PG & Ph.D. Admissions Online Form 2026-27 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://xim.edu.in/admission/#",
+        "status_url": "https://xim.edu.in/admission/#",
+        "guidelines_pdf": "https://xim.edu.in/admission/#",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "xim university admission 2027"
+        ]
+    },
+    {
+        "id": "nta-cuet-pg-2027",
+        "title": "NTA CUET PG Admissions Online Form 2027",
+        "hindi_title": "NTA CUET PG Admissions Online Form 2027",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "NTA CUET PG Admissions Online Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
+        "status_url": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
+        "guidelines_pdf": "https://nta.ac.in/Download/Notice/Notice_20261216132607.pdf",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "nta cuet pg 2027"
+        ]
+    },
+    {
+        "id": "up-polytechnic-jeecup-2027",
+        "title": "UP Polytechnic JEECUP Admission Online Form 2027",
+        "hindi_title": "UP Polytechnic JEECUP Admission Online Form 2027",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "UP Polytechnic JEECUP Admission Online Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
+        "status_url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
+        "guidelines_pdf": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "up polytechnic jeecup 2027"
+        ]
+    },
+    {
+        "id": "up-rte-admission-2027",
+        "title": "UP RTE Admissions Online Form 2027",
+        "hindi_title": "UP RTE Admissions Online Form 2027",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "UP RTE Admissions Online Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://rte25.upsdc.gov.in/",
+        "status_url": "https://rte25.upsdc.gov.in/",
+        "guidelines_pdf": "https://rte25.upsdc.gov.in/",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "up rte admission 2027"
+        ]
+    },
+    {
+        "id": "bihar-bseb-deled-dec27",
+        "title": "BSEB Bihar DELED Admission Online Form 2027 | Date Extended",
+        "hindi_title": "BSEB Bihar DELED Admission Online Form 2027 | Date Extended",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "BSEB Bihar DELED Admission Online Form 2027 | Date Extended ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://deledregistration.cbrt.co.in./",
+        "status_url": "https://deledregistration.cbrt.co.in./",
+        "guidelines_pdf": "https://deledregistration.cbrt.co.in./",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "bihar bseb deled dec27"
+        ]
+    },
+    {
+        "id": "nta-acccee-admission-2027",
+        "title": "NTA Army Cadet College ACCCEE Admission Online Form 2027 | Date Extended",
+        "hindi_title": "NTA Army Cadet College ACCCEE Admission Online Form 2027 | Date Extended",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "NTA Army Cadet College ACCCEE Admission Online Form 2027 | Date Extended ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFfIReqOof7MN8tkaESfXyg/s7G78rXRxW2Yu2swQwi3h",
+        "status_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFfIReqOof7MN8tkaESfXyg/s7G78rXRxW2Yu2swQwi3h",
+        "guidelines_pdf": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFfIReqOof7MN8tkaESfXyg/s7G78rXRxW2Yu2swQwi3h",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "nta acccee admission 2027"
+        ]
+    },
+    {
+        "id": "nta-niftee-admission",
+        "title": "NTA NIFTEE Admission Correction / Edit Form 2027",
+        "hindi_title": "NTA NIFTEE Admission Correction / Edit Form 2027",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "NTA NIFTEE Admission Correction / Edit Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFeJo/GYzQNCJSjiL7nIGKIwiAxh45fzHSO4Rk3U/r1Gx",
+        "status_url": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFeJo/GYzQNCJSjiL7nIGKIwiAxh45fzHSO4Rk3U/r1Gx",
+        "guidelines_pdf": "https://examinationservices.nic.in/ExamSys27/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFeJo/GYzQNCJSjiL7nIGKIwiAxh45fzHSO4Rk3U/r1Gx",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "nta niftee admission"
+        ]
+    },
+    {
+        "id": "nta-jeemain-session1-jan27",
+        "title": "NTA JEEMAIN Session I Correction / Edit Form 2027",
+        "hindi_title": "NTA JEEMAIN Session I Correction / Edit Form 2027",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "NTA JEEMAIN Session I Correction / Edit Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://examinationservices.nic.in/JeeMaink2027/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
+        "status_url": "https://examinationservices.nic.in/JeeMaink2027/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
+        "guidelines_pdf": "https://examinationservices.nic.in/JeeMaink2027/root/CandidateLogin.aspx?enc=Ei4cajBkK1gZSfgr53ImFVj34FesvYg1WX45sPjGXBr/RK0fiT9U+NCx0+00pns5",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "nta jeemain session1 jan27"
+        ]
+    },
+    {
+        "id": "atal-samiti-prayagraj-nov-2026",
+        "title": "Atal Awasiya School Prayagraj Class 6th, 9th Admissions 2026",
+        "hindi_title": "Atal Awasiya School Prayagraj Class 6th, 9th Admissions 2026",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "Atal Awasiya School Prayagraj Class 6th, 9th Admissions 2026 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://avs.upbocw.in/",
+        "status_url": "https://avs.upbocw.in/",
+        "guidelines_pdf": "https://avs.upbocw.in/",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "atal samiti prayagraj nov 2026"
+        ]
+    },
+    {
+        "id": "nta-shrestha-nets-admission-nov26",
+        "title": "NTA SHRESTHA (NETS) Admission Online Form 2027",
+        "hindi_title": "NTA SHRESTHA (NETS) Admission Online Form 2027",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Direct Central / State Entrance & Admission Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "NTA SHRESTHA (NETS) Admission Online Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFbmsWIFp8cP+EcNin38f52oS3UsiWAPZA/Er8UiK3Jum",
+        "status_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFbmsWIFp8cP+EcNin38f52oS3UsiWAPZA/Er8UiK3Jum",
+        "guidelines_pdf": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFbmsWIFp8cP+EcNin38f52oS3UsiWAPZA/Er8UiK3Jum",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "nta shrestha nets admission nov26"
+        ]
+    },
+    {
+        "id": "up-scholarship-postmatric-jul26",
+        "title": "UP Scholarship Online Form 2026 (All Course)",
+        "hindi_title": "UP Scholarship Online Form 2026 (All Course)",
+        "category": "student",
+        "ministry": "Government of India / State Administration",
+        "badge": "Student Welfare",
+        "stipend": "Annual Financial Assistance & Tuition Fee Waiver",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "UP Scholarship Online Form 2026 (All Course) ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://scholarship.up.gov.in/Popup.aspx",
+        "status_url": "https://scholarship.up.gov.in/Popup.aspx",
+        "guidelines_pdf": "https://scholarship.up.gov.in/Popup.aspx",
+        "tags": [
+            "student",
+            "yojana",
+            "sarkari",
+            "up scholarship postmatric jul26"
+        ]
     }
 ];
