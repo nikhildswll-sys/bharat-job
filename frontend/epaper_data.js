@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2277352016236759428",
+      "id": "art-top-7122179573353269495",
       "category": "Jobs & Recruitment Desk",
       "title": "VSSUT-ASSIST Chief Executive Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "VSSUT-ASSIST Chief Executive Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4680252872177312859",
+      "id": "art-top-4489215142363731310",
       "category": "Jobs & Recruitment Desk",
       "title": "Sub-Divisional Magistrate Office, Pachora Police Patil Recruitment 2026 – Apply Online for 35 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9127471945992988429",
+      "id": "art-top-4100723470242008677",
       "category": "Jobs & Recruitment Desk",
       "title": "APS Mathura Cantt Recruitment 2026 – Apply Offline for 6 UDC, LDC and More Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "APS Mathura Cantt Recruitment 2026 – Apply Offline for 6 UDC, LDC and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8754003557171669812",
+      "id": "art-top-1298856023008320941",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Uttarakhand Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5707039529952574457",
+      "id": "art-top-6895154023444522392",
       "category": "Jobs & Recruitment Desk",
       "title": "Sainik School Nalanda Recruitment 2026 – Apply Offline for 2 UDC, Band Master Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1876765739718596051",
+      "id": "art-top-8603815846483046899",
       "category": "Jobs & Recruitment Desk",
       "title": "PU Project Associate I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PU Project Associate I Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
+        "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2267705840115933353",
+      "id": "art-top-1267070258569878832",
       "category": "Jobs & Recruitment Desk",
       "title": "NCPCR Recruitment 2026: 6 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1076340580539392957",
+      "id": "art-edt-9127887418903248141",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1702640880537846323",
+      "id": "art-edt-8839845080730684575",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Career Power",
-        "Published: 14 minutes ago"
+        "Published: 34 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2946161943635938735",
+      "id": "art-edt-5768877686807847154",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2068720561251098498",
+      "id": "art-edt-8001661755133173711",
       "category": "Admit Cards & Exam Desk",
       "title": "National Testing Agency Releases SHRESHTA City Intimation Slip 2027; Check Exam And Admit Card Details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5417682397840000921",
+      "id": "art-edt-7343098562143399911",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Mains 2026 admit card out at ibps.in; exam on December 27",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6984966253006156820",
+      "id": "art-edt-1430486678721904402",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT 2026 Admit Card out today @upessc.up.gov.in; Here's how to download hall ticket",
       "tag": "REPORTED",
@@ -405,95 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT 2026 Admit Card out today @upessc.up.gov.in; Here's how to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-8879076589582699354",
-      "category": "Economy & Industry Hiring",
-      "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5554805833250582624",
-      "category": "Economy & Industry Hiring",
-      "title": "FTAs could boost India’s exports by $162B, support 90M jobs: CII",
-      "tag": "REPORTED",
-      "sources": "YourStory.com",
-      "body": "FTAs could boost India’s exports by $162B, support 90M jobs: CII. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: YourStory.com",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8180161658668725240",
-      "category": "Economy & Industry Hiring",
-      "title": "A job offer with a catch: Inside India's work-from-home scams",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "A job offer with a catch: Inside India's work-from-home scams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6403827450144853690",
-      "category": "Economy & Industry Hiring",
-      "title": "Campus hiring for IT jobs in India falls up to 50% | 'The era of mass hiring is gradually giving way' | Inshorts",
-      "tag": "REPORTED",
-      "sources": "Inshorts",
-      "body": "Campus hiring for IT jobs in India falls up to 50% | 'The era of mass hiring is gradually giving way' | Inshorts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Inshorts",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8988987226652530477",
-      "category": "Economy & Industry Hiring",
-      "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
-      "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Today",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-8019578289611967383",
-      "category": "Economy & Industry Hiring",
-      "title": "Piyush Goyal Says Three Major Trade Pacts Will Boost Jobs, Investment and India's $30 Trillion Goal",
-      "tag": "REPORTED",
-      "sources": "Dynamite News",
-      "body": "Piyush Goyal Says Three Major Trade Pacts Will Boost Jobs, Investment and India's $30 Trillion Goal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Dynamite News",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1040732585030044939",
-      "category": "Governance & Schemes Desk",
-      "title": "CBSE Recruitment 2026: Applications open for senior-level posts, salary up to Rs 2.16 lakh; check eligibi",
-      "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "CBSE Recruitment 2026: Applications open for senior-level posts, salary up to Rs 2.16 lakh; check eligibi. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Times of India",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7775244338713292180",
+      "id": "art-gov-1503823788872353216",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here",
       "tag": "CONFIRMED",
@@ -501,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 9 hours ago"
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-4076691215684980927",
+      "id": "art-gov-372285562848165088",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -517,31 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1283458634497139600",
-      "category": "Governance & Schemes Desk",
-      "title": "CBSE invites applications for Director, Joint Secretary and other posts on deputation; eligibility, pay scale",
-      "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "CBSE invites applications for Director, Joint Secretary and other posts on deputation; eligibility, pay scale. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Careers360",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1013545352553483947",
-      "category": "Governance & Schemes Desk",
-      "title": "Private sector employees in Goa to get job security: CM Sawant",
-      "tag": "CONFIRMED",
-      "sources": "The Goan",
-      "body": "Private sector employees in Goa to get job security: CM Sawant. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Goan",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1854001380254939530",
+      "id": "art-gov-283773868860565189",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -549,6 +441,42 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-9010398093984552918",
+      "category": "Governance & Schemes Desk",
+      "title": "INI-CET January 2027 Round 1 Seat Allotment Out",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "INI-CET January 2027 Round 1 Seat Allotment Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6899987625514765502",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D New Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D New Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4227460913084659494",
+      "category": "Governance & Schemes Desk",
+      "title": "Private sector employees in Goa to get job security: CM Sawant",
+      "tag": "CONFIRMED",
+      "sources": "The Goan",
+      "body": "Private sector employees in Goa to get job security: CM Sawant. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Goan",
         "Update: Yesterday"
       ]
     }
