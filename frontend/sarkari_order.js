@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-police-constable-2026"
   ],
   "admit_cards": [
+    "upessc-up-tgt-07-2026",
     "ibps-clerk-16th-2026",
     "rrb-ntpc-graduate-level-2026",
     "bihar-board-2027",
@@ -35,7 +36,6 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-lower-pcs-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "ssc-chsl-sep-2026",
-    "upessc-up-tgt-07-2026",
     "bpsc-71th-2026",
     "upsssc-computer-operator-sept26",
     "sci-senior-personal-assistant-oct26",
