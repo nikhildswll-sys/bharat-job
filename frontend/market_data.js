@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "20 Dec 2026 | 11:41 PM IST",
+    "timestamp": "20 Dec 2026 | 11:51 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -200,9 +200,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹438.85",
-            "change": "+2.35",
-            "percent": "+0.54%",
+            "price": "₹437.85",
+            "change": "+1.35",
+            "percent": "+0.31%",
             "is_up": true
         }
     ],
