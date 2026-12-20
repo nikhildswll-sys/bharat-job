@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7513595217251005168",
-      "category": "Jobs & Recruitment Desk",
-      "title": "VSSUT-ASSIST Chief Executive Officer Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "VSSUT-ASSIST Chief Executive Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1585042099532001656",
+      "id": "art-top-653335224390646607",
       "category": "Jobs & Recruitment Desk",
       "title": "APS Mathura Cantt Recruitment 2026 – Apply Offline for 6 UDC, LDC and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-581424894486021648",
+      "id": "art-top-3028588009038707080",
       "category": "Jobs & Recruitment Desk",
       "title": "Sub-Divisional Magistrate Office, Pachora Police Patil Recruitment 2026 – Apply Online for 35 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3912805164587471607",
+      "id": "art-top-7500935215364944669",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Uttarakhand Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6580303809733306079",
+      "id": "art-top-659666116091976089",
       "category": "Jobs & Recruitment Desk",
       "title": "Sainik School Nalanda Recruitment 2026 – Apply Offline for 2 UDC, Band Master Posts",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8741523444791298007",
+      "id": "art-top-8780063336355991137",
       "category": "Jobs & Recruitment Desk",
       "title": "PU Project Associate I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2115415772233528334",
+      "id": "art-top-1072097031996235884",
       "category": "Jobs & Recruitment Desk",
       "title": "NCPCR Recruitment 2026: 6 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2958125994034451407",
+      "id": "art-top-3694369977012321763",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 22 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7500040406043198274",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2356847577436158826",
+      "id": "art-edt-6299460798023714323",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8467320881635830142",
+      "id": "art-edt-1642303557584406933",
       "category": "Admit Cards & Exam Desk",
       "title": "National Testing Agency Releases SHRESHTA City Intimation Slip 2027; Check Exam And Admit Card Details",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3657525020171475701",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Admit Card 2026 Out Today, Hall Ticket Download Link @upessc.up.gov.in",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "UP TGT Admit Card 2026 Out Today, Hall Ticket Download Link @upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Career Power",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4249724631972881533",
+      "id": "art-edt-4209107437125302477",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Mains 2026 admit card out at ibps.in; exam on December 27",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1299575779140333700",
+      "id": "art-edt-6203066049885062283",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT 2026 Admit Card out today @upessc.up.gov.in; Here's how to download hall ticket",
       "tag": "REPORTED",
@@ -409,79 +397,91 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4982153985478048176",
-      "category": "Economy & Industry Hiring",
-      "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7369663029877271233",
-      "category": "Economy & Industry Hiring",
-      "title": "FTAs could boost India’s exports by $162B, support 90M jobs: CII",
-      "tag": "REPORTED",
-      "sources": "YourStory.com",
-      "body": "FTAs could boost India’s exports by $162B, support 90M jobs: CII. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: YourStory.com",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4629434343439733696",
-      "category": "Economy & Industry Hiring",
-      "title": "A job offer with a catch: Inside India's work-from-home scams",
+      "id": "art-edt-1902590394092452843",
+      "category": "Admit Cards & Exam Desk",
+      "title": "IBPS Clerk Mains admit card 2026 released at ibps.in: Check direct download link, exam date and key detai",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "A job offer with a catch: Inside India's work-from-home scams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "IBPS Clerk Mains admit card 2026 released at ibps.in: Check direct download link, exam date and key detai. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 6 hours ago"
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-7085606283798075047",
+      "id": "art-eco-7199568427531796866",
       "category": "Economy & Industry Hiring",
-      "title": "Campus hiring for IT jobs in India falls up to 50% | 'The era of mass hiring is gradually giving way' | Inshorts",
+      "title": "Fewer offers, lower pay, longer bonds: Tech campus hiring falls up to 50% at Indian colleges amid AI shift",
       "tag": "REPORTED",
-      "sources": "Inshorts",
-      "body": "Campus hiring for IT jobs in India falls up to 50% | 'The era of mass hiring is gradually giving way' | Inshorts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "Fewer offers, lower pay, longer bonds: Tech campus hiring falls up to 50% at Indian colleges amid AI shift. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Inshorts",
-        "Timeline: 7 hours ago"
+        "Source: Livemint",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-654184240554238298",
+      "id": "art-eco-3886049761138855325",
       "category": "Economy & Industry Hiring",
-      "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
+      "title": "'Jo Milta Hai Le Lo’: Basant Maheshwari Warns Job Seekers Against Hard Salary Negotiations Amid Weak Job Market",
       "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV Profit",
+      "body": "'Jo Milta Hai Le Lo’: Basant Maheshwari Warns Job Seekers Against Hard Salary Negotiations Amid Weak Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Today",
+        "Source: NDTV Profit",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-3559444989693672489",
+      "id": "art-eco-5484740846743640567",
       "category": "Economy & Industry Hiring",
-      "title": "Piyush Goyal Says Three Major Trade Pacts Will Boost Jobs, Investment and India's $30 Trillion Goal",
+      "title": "India aerospace, defence firms ramp up senior hiring; CXO salaries touch Rs 1.8 crore",
       "tag": "REPORTED",
-      "sources": "Dynamite News",
-      "body": "Piyush Goyal Says Three Major Trade Pacts Will Boost Jobs, Investment and India's $30 Trillion Goal. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "India aerospace, defence firms ramp up senior hiring; CXO salaries touch Rs 1.8 crore. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Dynamite News",
+        "Source: The Economic Times",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-901782620193886725",
+      "category": "Economy & Industry Hiring",
+      "title": "AI engineers cash in on salary premiums as global hiring slows down",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "AI engineers cash in on salary premiums as global hiring slows down. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
         "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-985169973358419895",
+      "id": "art-eco-4823335651267653608",
+      "category": "Economy & Industry Hiring",
+      "title": "Thousands of Indian tech professionals returned from US in 2026 amid H-1B visa uncertainty",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Thousands of Indian tech professionals returned from US in 2026 amid H-1B visa uncertainty. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7914962657658057247",
+      "category": "Economy & Industry Hiring",
+      "title": "'Get Me A Job, Take My Salary': Hyderabad Fresher Offers Two Months’ Pay To Anyone Who Gets Him Hired",
+      "tag": "REPORTED",
+      "sources": "News18",
+      "body": "'Get Me A Job, Take My Salary': Hyderabad Fresher Offers Two Months’ Pay To Anyone Who Gets Him Hired. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: News18",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2321470264816105987",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7129453693874385466",
+      "id": "art-gov-2105994377748977110",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1008336273796727526",
+      "id": "art-gov-583359644459848300",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3826492031856344579",
+      "id": "art-gov-3936958330320688402",
       "category": "Governance & Schemes Desk",
       "title": "INI-CET January 2027 Round 1 Seat Allotment Out",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5669983849375257244",
+      "id": "art-gov-2999919710259999631",
       "category": "Governance & Schemes Desk",
       "title": "Private sector employees in Goa to get job security: CM Sawant",
       "tag": "CONFIRMED",
@@ -541,14 +541,14 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7137756579526723517",
+      "id": "art-gov-6737696494551115452",
       "category": "Governance & Schemes Desk",
-      "title": "Odisha Police SI Exam 2026 Out, Check Offical Schedule for 933 Sub-Inspector Vacancies",
+      "title": "Cong govt fabricating investment, jobs data: Harish",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Odisha Police SI Exam 2026 Out, Check Offical Schedule for 933 Sub-Inspector Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "Cong govt fabricating investment, jobs data: Harish. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
+        "Source: The Times of India",
         "Update: Yesterday"
       ]
     }
