@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7899621171908495730",
+      "id": "art-top-2027062817862183796",
       "category": "Jobs & Recruitment Desk",
       "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-575533140984146257",
+      "id": "art-top-6427631475496751981",
       "category": "Jobs & Recruitment Desk",
       "title": "PU Project Associate I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-21272780806998842",
+      "id": "art-top-7649790369513905394",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6897541644955692281",
+      "id": "art-top-1087245808124776288",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1253382265127019568",
+      "id": "art-top-4131833736486516944",
       "category": "Jobs & Recruitment Desk",
       "title": "Vikram Dev University Ombudsperson Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-797895167562851565",
+      "id": "art-top-6479248502335479937",
       "category": "Jobs & Recruitment Desk",
       "title": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8456062274930360014",
+      "id": "art-top-8302786813241357745",
       "category": "Jobs & Recruitment Desk",
       "title": "Bhagalpur Collectorate Recruitment 2026: 10 Posts",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bhagalpur Collectorate Recruitment 2026: 10 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 15 hours ago",
+        "Reported: 16 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-584422792355939285",
+      "id": "art-edt-8705262504929939423",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check Examination Scheme, Steps To Access",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5417320642037070220",
+      "id": "art-edt-8048209600191134334",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Out, Exam on 26 and 27 December, Download Hall Ticket at htet2026.org",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5886249846765019318",
+      "id": "art-edt-4965124327867136320",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Mains admit card 2026 released at ibps.in: Check direct download link, exam date and key detai",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3712923432678914656",
+      "id": "art-edt-4218934636605017657",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 Released! Download CBT 1 Hall Ticket at rrb.digialm.com",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-606746738332239101",
+      "id": "art-edt-9096224551946958290",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-8532224446740963374",
+      "id": "art-edt-6043224418421596244",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB Railway NTPC Graduate Admit Card 2026 OUT: Download CEN 06/2026 Hall Ticket PDF at rrbdigialm.com- Link Active",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1478784581181900371",
+      "id": "art-eco-3409297186036549913",
       "category": "Economy & Industry Hiring",
       "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 21 hours ago"
+        "Timeline: 22 hours ago"
       ]
     },
     {
-      "id": "art-eco-1132832152678234812",
+      "id": "art-eco-8199153792358009943",
       "category": "Economy & Industry Hiring",
       "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8201952366555543146",
+      "id": "art-eco-3255804141639352013",
       "category": "Economy & Industry Hiring",
       "title": "India's free trade deals could boost exports by $162 billion, support 9 crore jobs: CII",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4815357306902073939",
+      "id": "art-eco-4462037051783505131",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens the entry-level jobs that built India's IT middle class",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8647347947559830779",
+      "id": "art-eco-1155828415018248835",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3119507109682857295",
+      "id": "art-eco-7983565786503113086",
       "category": "Economy & Industry Hiring",
       "title": "AI-Era Hiring Slowdown Leaves Indian Graduates Facing Fewer Jobs and Longer Contracts",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI-Era Hiring Slowdown Leaves Indian Graduates Facing Fewer Jobs and Longer Contracts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The 420.in",
-        "Timeline: 15 hours ago"
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-3011720401464747469",
+      "id": "art-gov-5658350749633728274",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1997566559555911731",
+      "id": "art-gov-3843062049385905146",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8096570791815046893",
+      "id": "art-gov-4602521348479511917",
       "category": "Governance & Schemes Desk",
       "title": "Private sector employees in Goa to get job security: CM Sawant",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8543887874166220051",
+      "id": "art-gov-8708714393508899118",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Prelims Not Cancelled, Says BPSSC; Claim in News and YouTube Videos Is Baseless",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5953917695803375802",
+      "id": "art-gov-3045928891098032410",
       "category": "Governance & Schemes Desk",
       "title": "Railway RRB Group D 2027 Vacancy: 35,600 Posts Approved by Railway Board",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5261100579848912738",
+      "id": "art-gov-4047049412489332639",
       "category": "Governance & Schemes Desk",
       "title": "SSC Data Breach Claim: SSC Tightens Data Security After Claim on 2.5 Crore Candidates' Data",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SSC Data Breach Claim: SSC Tightens Data Security After Claim on 2.5 Crore Candidates' Data. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     }
   ]
