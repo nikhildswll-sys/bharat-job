@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 2
+        "count": 1
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1283,23 +1283,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "4th",
         "notification_url": "https://cdn.s3waas.gov.in/s3f0e52b27a7a5d6a1a87373dffa53dbe5/uploads/2026/12/17973373515646.pdf",
         "apply_url": "https://akola.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-esic-16-12-2616-12-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "16/12/2616/12/2026",
-        "title": "ESIC",
-        "post_name": "ESIC Vacancy 2026 - 85 Professor, Assistant Professor and More PostsESIC Vacancy 2026",
-        "vacancies": "Professor, Assistant Professor and More – 85 Posts",
-        "qualification": "85 Posts",
-        "last_date": "MBBS, M.Phil/Ph.D, MS/MD, DNB, DM, M.Sc, Diploma",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/ROLLING_ADVERTISEMENT_FOR_RECRUITMENT_OF_TEACHING_FACULTY_TUTORS_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1797407813.pdf",
-        "apply_url": "https://www.mcludhiana.esic.gov.in",
         "status": "Application Open"
     },
     {
