@@ -90,9 +90,9 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
-      "recruitment": "CM Kamal Yojana 2026",
+      "recruitment": "UP CM Kamal Yojana Online Form 2026",
       "posts": "Check Notice",
-      "key_date": "Application Open",
+      "key_date": "Result Declared",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
@@ -104,9 +104,9 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UP Police Constable Recruitment 2026",
+      "recruitment": "UP Police Constable Final Result 2020",
       "posts": "Check Notice",
-      "key_date": "Application Open",
+      "key_date": "Application Closed",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
@@ -181,7 +181,7 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UP Police SI Recruitment 2026",
+      "recruitment": "UP Police Sub Inspector SI & Various Post Recruitment 2026-27 Apply Online for 1668 Post",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -223,9 +223,9 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UP Polytechnic JEECUP Admission Form 2027",
+      "recruitment": "UP Polytechnic JEECUP Admission Exam Result 2022",
       "posts": "Check Notice",
-      "key_date": "Application Open",
+      "key_date": "Application Closed",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     }
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1322758915178367980",
+      "id": "art-top-7634603444871314299",
       "category": "Jobs & Recruitment Desk",
       "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3384502371152650104",
+      "id": "art-top-5781686177842049369",
       "category": "Jobs & Recruitment Desk",
       "title": "PU Project Associate I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4142655922803759151",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NCPCR Recruitment 2026: 6 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NCPCR Recruitment 2026: 6 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1950816039829828002",
+      "id": "art-top-2360672780681800469",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3643758371120885516",
+      "id": "art-top-1269753987995940158",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts",
       "tag": "CONFIRMED",
@@ -306,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3630347917880349573",
+      "id": "art-top-7760264690309544510",
       "category": "Jobs & Recruitment Desk",
       "title": "Vikram Dev University Ombudsperson Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1140206791445767566",
+      "id": "art-top-968354820632882172",
       "category": "Jobs & Recruitment Desk",
       "title": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2175187876221112185",
+      "id": "art-top-3031494431358466968",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Bhagalpur Collectorate Recruitment 2026: 10 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Bhagalpur Collectorate Recruitment 2026: 10 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 17 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-5229772591014243361",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check Examination Scheme, Steps To Access",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4308915157105126109",
+      "id": "art-edt-6348580578835791184",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Admit Card 2026 Releasing on 20 Dec, Hall Ticket Link @upessc.up.gov.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2961113454286882619",
+      "id": "art-edt-9081912770352700819",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 Released! Download CBT 1 Hall Ticket at rrb.digialm.com",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7472416731818682992",
+      "id": "art-edt-6141840548566784764",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT 2026 Admit Card out today @upessc.up.gov.in; Here's how to download hall ticket",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT 2026 Admit Card out today @upessc.up.gov.in; Here's how to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 50 minutes ago"
+        "Published: 59 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2257876034753394688",
+      "id": "art-edt-1800716262887374233",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Mains admit card 2026 released at ibps.in: Check direct download link, exam date and key detai",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8931032676088205648",
+      "id": "art-edt-6990394586386459578",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -405,23 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-1437817779664550725",
-      "category": "Economy & Industry Hiring",
-      "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3535977279931549847",
+      "id": "art-eco-6196110839365929035",
       "category": "Economy & Industry Hiring",
       "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
       "tag": "REPORTED",
@@ -433,7 +421,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2650384465703229065",
+      "id": "art-eco-313186898331907705",
+      "category": "Economy & Industry Hiring",
+      "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6626535437816157607",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Trade Deals Could Add $162 Billion in Exports and Support 90 Million Jobs: CII Analysis",
+      "tag": "REPORTED",
+      "sources": "Indian Masterminds",
+      "body": "India's Trade Deals Could Add $162 Billion in Exports and Support 90 Million Jobs: CII Analysis. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Indian Masterminds",
+        "Timeline: 11 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-2357790011529803092",
       "category": "Economy & Industry Hiring",
       "title": "India's free trade deals could boost exports by $162 billion, support 9 crore jobs: CII",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1126052360024723552",
+      "id": "art-eco-8585977348994014243",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens the entry-level jobs that built India's IT middle class",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2132872499593769516",
+      "id": "art-eco-8765795773179792434",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8051049326084827485",
-      "category": "Economy & Industry Hiring",
-      "title": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "IBM lays off 230 employees in Costa Rica during 10-minute online call; jobs reportedly moving to India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-4425100449070892170",
+      "id": "art-gov-3041075771727080490",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6269611518577343907",
+      "id": "art-gov-107254421917486346",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7193041025626970370",
+      "id": "art-gov-1734772750633815427",
       "category": "Governance & Schemes Desk",
       "title": "Private sector employees in Goa to get job security: CM Sawant",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8678628931684615144",
+      "id": "art-gov-598130631326683020",
       "category": "Governance & Schemes Desk",
       "title": "Bihar Police SI Prelims Not Cancelled, Says BPSSC; Claim in News and YouTube Videos Is Baseless",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3533750144135700882",
+      "id": "art-gov-6005413470994724362",
       "category": "Governance & Schemes Desk",
       "title": "Railway RRB Group D 2027 Vacancy: 35,600 Posts Approved by Railway Board",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-103190841666425884",
+      "id": "art-gov-8479175312653999950",
       "category": "Governance & Schemes Desk",
       "title": "SSC Data Breach Claim: SSC Tightens Data Security After Claim on 2.5 Crore Candidates' Data",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SSC Data Breach Claim: SSC Tightens Data Security After Claim on 2.5 Crore Candidates' Data. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     }
   ]
