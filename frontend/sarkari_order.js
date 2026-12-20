@@ -1,6 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "iocl-panipath-refinary-apprentice-2026",
+    "exim-bank-mt-manager-2026",
+    "sbi-sco-rajbhasha-adhikari-2026",
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
     "up-police-constable",
@@ -18,14 +21,11 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-graduate-level-recruitment-2026",
     "rbi-officer-grade-a-2026",
     "up-polytechnic-jeecup",
-    "exim-bank-mt-manager-2026",
     "up-anganwadi-bharti-2026",
     "nscl-national-seeds-2026",
     "uksssc-si-other-post-2026",
     "indian-coast-guard-01-2028-batch",
-    "uksssc-police-constable-2026",
-    "bpsc-district-arts-culture-officer-2026",
-    "bpsc-exploration-excavation-officer-assistant-director-2026"
+    "uksssc-police-constable-2026"
   ],
   "admit_cards": [
     "ibps-clerk-16th-2026",
