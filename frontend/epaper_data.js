@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-957724686777786106",
+      "id": "art-top-6912653708130220221",
       "category": "Jobs & Recruitment Desk",
       "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7758595950771626416",
+      "id": "art-top-4784033836774527067",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6886205888969558241",
+      "id": "art-top-7117547699595346887",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6528842745753230600",
+      "id": "art-top-7467218563268527004",
       "category": "Jobs & Recruitment Desk",
       "title": "Vikram Dev University Ombudsperson Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7122639854691143796",
+      "id": "art-top-2397637947416949119",
       "category": "Jobs & Recruitment Desk",
       "title": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
+        "Reported: 10 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-701953514631453623",
+      "id": "art-top-4689294194124505812",
       "category": "Jobs & Recruitment Desk",
       "title": "Bhagalpur Collectorate Recruitment 2026: 10 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6006475911208385925",
+      "id": "art-top-1157251177755985228",
       "category": "Jobs & Recruitment Desk",
       "title": "Visva-Bharati Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,24 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Visva-Bharati Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 15 hours ago",
+        "Reported: 16 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8721335451276179912",
+      "id": "art-edt-3677819272257393267",
+      "category": "Admit Cards & Exam Desk",
+      "title": "IBPS Clerk Main Admit Card 2026 Out: Check Examination Scheme, Steps To Access",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "IBPS Clerk Main Admit Card 2026 Out: Check Examination Scheme, Steps To Access. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 12 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-5798817246804830518",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Mains admit card 2026 released at ibps.in: Check direct download link, exam date and key detai",
       "tag": "REPORTED",
@@ -345,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS Clerk Mains admit card 2026 released at ibps.in: Check direct download link, exam date and key detai. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 38 minutes ago"
+        "Published: 48 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6422545133641866920",
+      "id": "art-edt-7524734665703305537",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Admit Card 2026 Releasing on 20 Dec, Hall Ticket Link @upessc.up.gov.in",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4027287259436991772",
+      "id": "art-edt-2578444191872189244",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Released: Download Haryana TET hall ticket at bseh.org.in, Check exam schedule",
       "tag": "REPORTED",
@@ -373,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3679333461023415010",
+      "id": "art-edt-7839112065957051517",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT & Principal Hall Ticket",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8744295743016140927",
+      "id": "art-edt-6627785793612344464",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 OUT; Get Direct Download Link",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1271866393732126609",
-      "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "AP DSC Hall Ticket Download 2026 Link Out, APTRT Admit Card for SA, SGT, TGT, PGT, Principal Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Career Power",
-        "Published: 46 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-5826001316493055526",
+      "id": "art-eco-8012300638097764932",
       "category": "Economy & Industry Hiring",
       "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1746635205538313602",
+      "id": "art-eco-3319472067836882117",
       "category": "Economy & Industry Hiring",
       "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7564742000807054408",
+      "id": "art-eco-690820391167773234",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens the entry-level jobs that built India's IT middle class",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6055164483773796125",
+      "id": "art-eco-4975116918765151711",
       "category": "Economy & Industry Hiring",
       "title": "AI-Era Hiring Slowdown Leaves Indian Graduates Facing Fewer Jobs and Longer Contracts",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5176620580480579465",
+      "id": "art-eco-5172937955675255749",
       "category": "Economy & Industry Hiring",
       "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3774493527057415156",
+      "id": "art-eco-3672964320517738479",
       "category": "Economy & Industry Hiring",
       "title": "Kroger lays off US staff, asks them to train their replacements in India - People Matters",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8602706405703733309",
+      "id": "art-gov-2208864808576042772",
       "category": "Governance & Schemes Desk",
-      "title": "MP startups rise from 3,200 to 8,000 in 3 years: Higher education budget grows 14.74%; CM says govt committ...",
+      "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved",
       "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "MP startups rise from 3,200 to 8,000 in 3 years: Higher education budget grows 14.74%; CM says govt committ.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "jeevanutsahnews.in",
+      "body": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Bhaskar English",
-        "Update: 5 hours ago"
+        "Source: jeevanutsahnews.in",
+        "Update: 22 hours ago"
       ]
     },
     {
-      "id": "art-gov-7872409649849787602",
+      "id": "art-gov-6208625020993626771",
       "category": "Governance & Schemes Desk",
-      "title": "Goa targets secure jobs for every youth by next Liberation Day: CM",
+      "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
-      "sources": "Goemkarponn",
-      "body": "Goa targets secure jobs for every youth by next Liberation Day: CM. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Goemkarponn",
-        "Update: 19 hours ago"
+        "Source: Sakshi Education",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3347269228798925053",
+      "id": "art-gov-4010831055422024478",
       "category": "Governance & Schemes Desk",
-      "title": "Prem Rawat Foundation Launches Four-Day Peace Education Programme in Bandipora",
+      "title": "RRB Group D Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here",
       "tag": "CONFIRMED",
-      "sources": "Kashmir Convener",
-      "body": "Prem Rawat Foundation Launches Four-Day Peace Education Programme in Bandipora. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Vacancy 2026-27 (OUT): 35,600 Posts Approved, Check Post-Wise Vacancy Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Kashmir Convener",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-354754420600054198",
-      "category": "Governance & Schemes Desk",
-      "title": "Rahul Gandhi Alleges Goa Jobs Sold For Rs 18 Lakh, Flags Unemployment",
-      "tag": "CONFIRMED",
-      "sources": "Pratidin Time",
-      "body": "Rahul Gandhi Alleges Goa Jobs Sold For Rs 18 Lakh, Flags Unemployment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Pratidin Time",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-984942391267748450",
-      "category": "Governance & Schemes Desk",
-      "title": "Victoire Tomégah-Dogbé",
-      "tag": "CONFIRMED",
-      "sources": "Britannica",
-      "body": "Victoire Tomégah-Dogbé. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Britannica",
+        "Source: Jagran Josh",
         "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-4399504585967783732",
+      "id": "art-gov-5407693943985260996",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "Bihar Police SI Prelims Not Cancelled, Says BPSSC; Claim in News and YouTube Videos Is Baseless",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "Bihar Police SI Prelims Not Cancelled, Says BPSSC; Claim in News and YouTube Videos Is Baseless. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: 9 hours ago"
+        "Source: AglaSem News",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6156492634644525232",
+      "category": "Governance & Schemes Desk",
+      "title": "Private sector employees in Goa to get job security: CM Sawant",
+      "tag": "CONFIRMED",
+      "sources": "The Goan",
+      "body": "Private sector employees in Goa to get job security: CM Sawant. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Goan",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4696694778383984210",
+      "category": "Governance & Schemes Desk",
+      "title": "Cong govt fabricating investment, jobs data: Harish",
+      "tag": "CONFIRMED",
+      "sources": "The Times of India",
+      "body": "Cong govt fabricating investment, jobs data: Harish. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Times of India",
+        "Update: 14 hours ago"
       ]
     }
   ]
