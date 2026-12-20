@@ -1,13 +1,13 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "iocl-panipath-refinary-apprentice-2026",
-    "exim-bank-mt-manager-2026",
-    "sbi-sco-rajbhasha-adhikari-2026",
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
     "up-police-constable",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
+    "iocl-panipath-refinary-apprentice-2026",
+    "exim-bank-mt-manager-2026",
+    "sbi-sco-rajbhasha-adhikari-2026",
     "uptet-2027-feb-exam",
     "haryana-htet-2027",
     "indian-navy-102-b-tech-july-2027",
