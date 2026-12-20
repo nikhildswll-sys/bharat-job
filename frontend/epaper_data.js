@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5203039426053114473",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APS Mathura Cantt Recruitment 2026 – Apply Offline for 6 UDC, LDC and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APS Mathura Cantt Recruitment 2026 – Apply Offline for 6 UDC, LDC and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2176844182653105958",
+      "id": "art-top-8348277013255879925",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Uttarakhand Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -272,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8933072826859193822",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SDO Ambajogai Revenue Servant Recruitment 2026 – Apply Online for 9 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SDO Ambajogai Revenue Servant Recruitment 2026 – Apply Online for 9 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3360299740786405725",
+      "id": "art-top-197946791933601187",
       "category": "Jobs & Recruitment Desk",
       "title": "PU Project Associate I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6910600084015251137",
+      "id": "art-top-4636489166645983010",
       "category": "Jobs & Recruitment Desk",
       "title": "NCPCR Recruitment 2026: 6 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -306,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NCPCR Recruitment 2026: 6 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6262669581995971422",
+      "id": "art-top-8831701090978826299",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1128631777751625264",
+      "id": "art-top-7306871668450804356",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4668254288371638318",
+      "id": "art-top-2437756164718618595",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Vikram Dev University Ombudsperson Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Vikram Dev University Ombudsperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 15 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1138915422102236296",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIC STPINEXT Chief Operating Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 18 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-5858041344979073576",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8058712580747523538",
+      "id": "art-edt-4670990397835222795",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS Clerk Main Admit Card 2026 Out: Check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-6515599071545729597",
+      "id": "art-edt-4510863257879153100",
       "category": "Admit Cards & Exam Desk",
       "title": "National Testing Agency Releases SHRESHTA City Intimation Slip 2027; Check Exam And Admit Card Details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4839438859400775906",
+      "id": "art-edt-2065673241132732321",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Mains 2026 admit card out at ibps.in; exam on December 27",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3930160041818929564",
+      "id": "art-edt-7519207689135398742",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 Out, Exam on 26 and 27 December, Download Hall Ticket at htet2026.org",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-614927794988158976",
+      "id": "art-edt-5219357570977790469",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT 2026 Admit Card out today @upessc.up.gov.in; Here's how to download hall ticket",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7276240680235713207",
+      "id": "art-eco-3888169604001776759",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8450129154083183248",
+      "id": "art-eco-2838303360504003903",
       "category": "Economy & Industry Hiring",
       "title": "Campus hiring for IT jobs in India falls up to 50% | 'The era of mass hiring is gradually giving way' | Inshorts",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8667306390150156195",
+      "id": "art-eco-467705253396329472",
+      "category": "Economy & Industry Hiring",
+      "title": "A job offer with a catch: Inside India's work-from-home scams",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "A job offer with a catch: Inside India's work-from-home scams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-6821058927588100004",
       "category": "Economy & Industry Hiring",
       "title": "FTAs could boost India’s exports by $162B, support 90M jobs: CII",
       "tag": "REPORTED",
@@ -445,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6387913515105821379",
-      "category": "Economy & Industry Hiring",
-      "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-2921110997055108660",
+      "id": "art-eco-2618599509024037960",
       "category": "Economy & Industry Hiring",
       "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4197334048270209823",
+      "id": "art-eco-756462152941565042",
       "category": "Economy & Industry Hiring",
       "title": "India's Trade Deals Could Add $162 Billion in Exports and Support 90 Million Jobs: CII Analysis",
       "tag": "REPORTED",
@@ -481,74 +481,74 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4170237311868118438",
+      "id": "art-gov-4208113340548330741",
       "category": "Governance & Schemes Desk",
-      "title": "UP's youth empowerment push: Yogi Adityanath cites 25,000 startups, tablet distribution and education expans..",
+      "title": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here",
       "tag": "CONFIRMED",
-      "sources": "ET Education",
-      "body": "UP's youth empowerment push: Yogi Adityanath cites 25,000 startups, tablet distribution and education expans... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ET Education",
-        "Update: 11 minutes ago"
+        "Source: Jagran Josh",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-1116613068185614572",
+      "id": "art-gov-2695967469771662120",
       "category": "Governance & Schemes Desk",
-      "title": "PM Internship Scheme Can Open New Career Opportunities for Bandipora Youth: Registrar of Companies",
+      "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
-      "sources": "Kashmir Convener",
-      "body": "PM Internship Scheme Can Open New Career Opportunities for Bandipora Youth: Registrar of Companies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "FlipItMoney",
+      "body": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Kashmir Convener",
+        "Source: FlipItMoney",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6103455097945339044",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved",
+      "tag": "CONFIRMED",
+      "sources": "jeevanutsahnews.in",
+      "body": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: jeevanutsahnews.in",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-9010299920054099121",
+      "category": "Governance & Schemes Desk",
+      "title": "SSC Data Breach Claim: SSC Tightens Data Security After Claim on 2.5 Crore Candidates' Data",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "SSC Data Breach Claim: SSC Tightens Data Security After Claim on 2.5 Crore Candidates' Data. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-2315252792752065758",
+      "id": "art-gov-350899606664283763",
       "category": "Governance & Schemes Desk",
-      "title": "MP startups rise from 3,200 to 8,000 in 3 years: Higher education budget grows 14.74%; CM says govt committ...",
+      "title": "Private sector employees in Goa to get job security: CM Sawant",
       "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "MP startups rise from 3,200 to 8,000 in 3 years: Higher education budget grows 14.74%; CM says govt committ.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Goan",
+      "body": "Private sector employees in Goa to get job security: CM Sawant. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Bhaskar English",
-        "Update: 13 hours ago"
+        "Source: The Goan",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-1978389527573691126",
+      "id": "art-gov-3863145718528353028",
       "category": "Governance & Schemes Desk",
-      "title": "DYFI demands Rs 4,000 unemployment allowance, annual job calendar in Telangana",
+      "title": "Bihar Police SI Prelims Not Cancelled, Says BPSSC; Claim in News and YouTube Videos Is Baseless",
       "tag": "CONFIRMED",
-      "sources": "Hyderabad Mail",
-      "body": "DYFI demands Rs 4,000 unemployment allowance, annual job calendar in Telangana. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "Bihar Police SI Prelims Not Cancelled, Says BPSSC; Claim in News and YouTube Videos Is Baseless. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hyderabad Mail",
-        "Update: 30 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-6794218595995676190",
-      "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
-      "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Press Information Bureau",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6819681434480715016",
-      "category": "Governance & Schemes Desk",
-      "title": "Goa targets secure jobs for every youth by next Liberation Day: CM",
-      "tag": "CONFIRMED",
-      "sources": "Goemkarponn",
-      "body": "Goa targets secure jobs for every youth by next Liberation Day: CM. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Goemkarponn",
+        "Source: AglaSem News",
         "Update: Yesterday"
       ]
     }
