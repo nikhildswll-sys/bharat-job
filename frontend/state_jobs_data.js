@@ -1031,6 +1031,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-sub-divisional-magistrate-office-pa-20-12-2620-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "20/12/2620/12/2026",
+        "title": "Sub-Divisional Magistrate Office, Pachora",
+        "post_name": "Sub-Divisional Magistrate Office, Pachora Vacancy 2026 - 35 Police Patil PostsSub-Divisional Magistrate Office, Pachora Police Patil Vacancy 2026",
+        "vacancies": "Police Patil – 35 Posts",
+        "qualification": "35 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-krcl-19-12-2619-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1266,23 +1283,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "4th",
         "notification_url": "https://cdn.s3waas.gov.in/s3f0e52b27a7a5d6a1a87373dffa53dbe5/uploads/2026/12/17973373515646.pdf",
         "apply_url": "https://akola.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bavmc-15-12-2615-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "15/12/2615/12/2026",
-        "title": "BAVMC",
-        "post_name": "BAVMC Vacancy 2026 - 45 Junior Resident, Senior Resident and More PostsBAVMC Vacancy 2026",
-        "vacancies": "Junior Resident, Senior Resident and More – 45 Posts",
-        "qualification": "45 Posts",
-        "last_date": "Post Graduate",
-        "notification_url": "https://webadmin.pmc.gov.in/sites/default/files/2026-12/bavmc-jahirat-vidyarthi%3Dpade-15-12-2026.pdf",
-        "apply_url": "https://www.bavmcpune.edu.in",
         "status": "Application Open"
     },
     {
