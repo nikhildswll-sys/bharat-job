@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5272668819581482357",
+      "id": "art-top-3230881259158088286",
       "category": "Jobs & Recruitment Desk",
       "title": "Sarkari Naukri Year Ender 2026: Total Vacancies in RRB, SSC, Banking, UPSC and State PSCs",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1953013065416954581",
+      "id": "art-top-2281705549170753129",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Uttarakhand Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -267,25 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NHM Uttarakhand Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1803280468587532224",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PU Project Associate I Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PU Project Associate I Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2100720070521355684",
+      "id": "art-top-6803721040859084604",
       "category": "Jobs & Recruitment Desk",
       "title": "Sainik School Nalanda Recruitment 2026: 2 UDC & Band Master Posts",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Sainik School Nalanda Recruitment 2026: 2 UDC & Band Master Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8357627614413020558",
+      "id": "art-top-1607325099422010070",
       "category": "Jobs & Recruitment Desk",
       "title": "NCPCR Recruitment 2026: 6 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6213735266612169592",
+      "id": "art-top-3660085149068782543",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
       "tag": "CONFIRMED",
@@ -319,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GMC Office Assistant Recruitment 2026 – Apply Online for 15 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
+        "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-276529922568227372",
+      "id": "art-top-7886256854473401919",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts",
       "tag": "CONFIRMED",
@@ -332,84 +319,97 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GMC Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
+        "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7448564428958916567",
-      "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC PRARAMBH 3.0 2029 Launch Soon, Check Expected Features and Course Details",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC PRARAMBH 3.0 2029 Launch Soon, Check Expected Features and Course Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-625499095459100944",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Vikram Dev University Ombudsperson Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Vikram Dev University Ombudsperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: PW",
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-8084649782746383901",
+      "category": "Admit Cards & Exam Desk",
+      "title": "IBPS Clerk Main Admit Card 2026 Out: Check Examination Scheme, Steps To Access",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "IBPS Clerk Main Admit Card 2026 Out: Check Examination Scheme, Steps To Access. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7844497208910003625",
+      "category": "Admit Cards & Exam Desk",
+      "title": "IBPS Clerk Mains 2026 admit card out at ibps.in; exam on December 27",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "IBPS Clerk Mains 2026 admit card out at ibps.in; exam on December 27. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
         "Published: 23 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6503853627164652075",
+      "id": "art-edt-1114940889648143118",
       "category": "Admit Cards & Exam Desk",
-      "title": "Goa Liberation Day 2026: History, Operation Vijay, Freedom Movement and Significance",
+      "title": "UP TGT 2026 Admit Card out today @upessc.up.gov.in; Here's how to download hall ticket",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Goa Liberation Day 2026: History, Operation Vijay, Freedom Movement and Significance. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "UP TGT 2026 Admit Card out today @upessc.up.gov.in; Here's how to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
+        "Source: Moneycontrol.com",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-1495515201217757764",
+      "id": "art-edt-8938204482766718728",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC ESE 2026 Electronics Engineering Toppers: PW GATE Wallah Students Make Their Mark",
+      "title": "UP TGT Admit Card 2026 Releasing on 20 Dec, Hall Ticket Link @upessc.up.gov.in",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC ESE 2026 Electronics Engineering Toppers: PW GATE Wallah Students Make Their Mark. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Career Power",
+      "body": "UP TGT Admit Card 2026 Releasing on 20 Dec, Hall Ticket Link @upessc.up.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 18 hours ago"
+        "Source: Career Power",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-7417116361403053008",
+      "id": "art-edt-5715377704872923115",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC ESE 2026 Electrical Engineering Result: Meet the PW GATE Wallah Achievers",
+      "title": "RRB NTPC Graduate Admit Card 2026 Released! Download CBT 1 Hall Ticket at rrb.digialm.com",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC ESE 2026 Electrical Engineering Result: Meet the PW GATE Wallah Achievers. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "RRB NTPC Graduate Admit Card 2026 Released! Download CBT 1 Hall Ticket at rrb.digialm.com. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 20 hours ago"
+        "Source: Education Times",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-8946626714289952845",
+      "id": "art-edt-6899042910638678411",
       "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC Prarambh 3.0 2029: Early Preparation Plan for Class 12 Students",
+      "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC Prarambh 3.0 2029: Early Preparation Plan for Class 12 Students. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
+        "Source: Adda247",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-7859157662464579543",
-      "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC Prarambh 3.0 2029 for College Students: How to Start Alongside Graduation",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC Prarambh 3.0 2029 for College Students: How to Start Alongside Graduation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-3871790259477003056",
+      "id": "art-eco-6014448559218719233",
       "category": "Economy & Industry Hiring",
       "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-857756230448523654",
+      "id": "art-eco-9059310865127008195",
       "category": "Economy & Industry Hiring",
       "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
@@ -429,23 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 23 hours ago"
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-449599483105672488",
-      "category": "Economy & Industry Hiring",
-      "title": "FTAs to Boost India's Exports by $162B, Create 90M Jobs: CII",
-      "tag": "REPORTED",
-      "sources": "Rediff Money",
-      "body": "FTAs to Boost India's Exports by $162B, Create 90M Jobs: CII. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff Money",
-        "Timeline: 31 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-5374913167367171137",
+      "id": "art-eco-155421756211729530",
       "category": "Economy & Industry Hiring",
       "title": "India's Trade Deals Could Add $162 Billion in Exports and Support 90 Million Jobs: CII Analysis",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7896999348960480895",
+      "id": "art-eco-4198341104106863599",
+      "category": "Economy & Industry Hiring",
+      "title": "FTAs could boost India's exports by USD 162 billion: CII",
+      "tag": "REPORTED",
+      "sources": "Mathrubhumi English",
+      "body": "FTAs could boost India's exports by USD 162 billion: CII. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Mathrubhumi English",
+        "Timeline: 37 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-8578536756939541438",
       "category": "Economy & Industry Hiring",
       "title": "India's free trade deals could boost exports by $162 billion, support 9 crore jobs: CII",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8241968530294160005",
+      "id": "art-eco-3947793677071380768",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens the entry-level jobs that built India's IT middle class",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5517074850351899879",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 41 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-6663991733484658822",
+      "id": "art-gov-6651121220442198456",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -501,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: FlipItMoney",
-        "Update: 11 minutes ago"
+        "Update: 21 minutes ago"
       ]
     },
     {
-      "id": "art-gov-4010887725751190939",
+      "id": "art-gov-6511337235889060326",
       "category": "Governance & Schemes Desk",
       "title": "ICAR Recruitment 2026: 1,393 Technical Assistant Vacancies, Application Deadline Extended to December 31",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8734898661322962628",
+      "id": "art-gov-2318484132087993099",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -529,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3918838846207783411",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Railway NTPC Graduate Admit Card 2026 OUT: Download CEN 06/2026 Hall Ticket PDF at rrbdigialm.com- Link Active",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Railway NTPC Graduate Admit Card 2026 OUT: Download CEN 06/2026 Hall Ticket PDF at rrbdigialm.com- Link Active. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3025562278823402393",
+      "id": "art-gov-3599286111399264000",
       "category": "Governance & Schemes Desk",
       "title": "Private sector employees in Goa to get job security: CM Sawant",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: The Goan",
         "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3916796985982021638",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar Police SI Prelims Not Cancelled, Says BPSSC; Claim in News and YouTube Videos Is Baseless",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Bihar Police SI Prelims Not Cancelled, Says BPSSC; Claim in News and YouTube Videos Is Baseless. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8419345439187103353",
+      "category": "Governance & Schemes Desk",
+      "title": "Railway RRB Group D 2027 Vacancy: 35,600 Posts Approved by Railway Board",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Railway RRB Group D 2027 Vacancy: 35,600 Posts Approved by Railway Board. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
       ]
     }
   ]
