@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 9
+        "count": 8
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -943,23 +943,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Com, B.Sc, B.Tech/B.E, Diploma, GNM, ITI, LLB, MBA/PGDM",
         "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797243920_8498.pdf",
         "apply_url": "https://nats.education.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-iocl-04-12-2604-12-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "04/12/2604/12/2026",
-        "title": "IOCL",
-        "post_name": "IOCL Vacancy 2026 - 324 Trade Apprentice, Technician Apprentice PostsIOCL Vacancy 2026",
-        "vacancies": "Trade Apprentice, Technician Apprentice – 324 Posts",
-        "qualification": "324 Posts",
-        "last_date": "12TH, B.A, B.Com, B.Sc, Diploma, ITI",
-        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
-        "apply_url": "https://apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {
