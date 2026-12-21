@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9099297114163308087",
+      "id": "art-top-5548612485077936355",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager - Architect Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1225144497487763051",
+      "id": "art-top-8054570442322767702",
       "category": "Jobs & Recruitment Desk",
       "title": "ACMS Recruitment 2026: 9 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4767260382171377927",
+      "id": "art-top-3099494973835538189",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Senior Manager/Manager-Design and Development Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1100426374576982419",
+      "id": "art-top-8576128138001996488",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM MP Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8573950430462347710",
+      "id": "art-top-988103551756360099",
       "category": "Jobs & Recruitment Desk",
       "title": "IGH Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-346140439092573566",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Mahavitaran Latur Apprentice Recruitment 2026 – Apply Online for 46 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Mahavitaran Latur Apprentice Recruitment 2026 – Apply Online for 46 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 56 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8681892442316449343",
+      "id": "art-top-6066160341864961758",
       "category": "Jobs & Recruitment Desk",
       "title": "CSR&TI Project Assistant Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -332,84 +319,97 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSR&TI Project Assistant Recruitment 2026 – Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 54 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2721059999432021707",
-      "category": "Admit Cards & Exam Desk",
-      "title": "How Can Class 12 Students Plan Their UPSC 2029 Journey with Prarambh 3.0?",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "How Can Class 12 Students Plan Their UPSC 2029 Journey with Prarambh 3.0?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-7942956405967092154",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Mahavitaran Latur Apprentice Recruitment 2026 – Apply Online for 46 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Mahavitaran Latur Apprentice Recruitment 2026 – Apply Online for 46 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: PW",
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4767940485045686436",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-2558362230491244690",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6089170746315330054",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP TGT Admit Card 2026 OUT at upessc.up.gov.in, know steps to download",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "UP TGT Admit Card 2026 OUT at upessc.up.gov.in, know steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
         "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-5371847771352155350",
+      "id": "art-edt-6577386132439381518",
       "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC PRARAMBH 3.0 2029 Launch Soon, Check Expected Features and Course Details",
+      "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC PRARAMBH 3.0 2029 Launch Soon, Check Expected Features and Course Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 3 hours ago"
+        "Source: Moneycontrol.com",
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-8391945546791354277",
+      "id": "art-edt-4614363141395956839",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC ESE 2026 Electrical Engineering Result: Meet the PW GATE Wallah Achievers",
+      "title": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC ESE 2026 Electrical Engineering Result: Meet the PW GATE Wallah Achievers. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
+        "Source: Education Times",
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-1925042854743156881",
+      "id": "art-edt-795982195442087742",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC ESE 2026 Electronics Engineering Toppers: PW GATE Wallah Students Make Their Mark",
+      "title": "UPESSC TGT Admit Card 2026 out, commission dismisses exam cancellation rumours ahead of December test",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC ESE 2026 Electronics Engineering Toppers: PW GATE Wallah Students Make Their Mark. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "India Today",
+      "body": "UPESSC TGT Admit Card 2026 out, commission dismisses exam cancellation rumours ahead of December test. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
+        "Source: India Today",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-7095751880906988437",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC EPFO APFC Answer Key 2026 Out (Unofficial) PDF, Response Sheet and Objection Status",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC EPFO APFC Answer Key 2026 Out (Unofficial) PDF, Response Sheet and Objection Status. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-8343502311655028619",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ESE Prelims 2027 Test Series by GATE Wallah",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "ESE Prelims 2027 Test Series by GATE Wallah. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-6867069207099317113",
+      "id": "art-eco-2135579565443289524",
       "category": "Economy & Industry Hiring",
       "title": "India leads global second-job trend as young workers seek extra income",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India leads global second-job trend as young workers seek extra income. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-3436971652268674018",
+      "id": "art-eco-1520222937945580645",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1286894490943468507",
+      "id": "art-eco-1977048128296780007",
       "category": "Economy & Industry Hiring",
       "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4194407236400158408",
+      "id": "art-eco-8485134108898322141",
       "category": "Economy & Industry Hiring",
       "title": "SpiceJet employees protest at Gurugram HQ over salary delays, PF dues and job security fears | India News",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2011786714292471202",
+      "id": "art-eco-8252000110963721966",
       "category": "Economy & Industry Hiring",
       "title": "India’s missing young women: neither learning nor earning",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9042017312924938205",
+      "id": "art-eco-1191047249812189521",
       "category": "Economy & Industry Hiring",
       "title": "India Inc’s KRA: Solve the great employment paradox",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4505972815934258620",
+      "id": "art-gov-1132306641847342025",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5801626844675415609",
+      "id": "art-gov-2153542702857395016",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -505,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8013072515529720911",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3624324197720159294",
+      "id": "art-gov-482386826122200386",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6663773261507210491",
+      "id": "art-gov-8572124508990679292",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here",
       "tag": "CONFIRMED",
@@ -537,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: India Today",
-        "Update: 5 hours ago"
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-3495141707822727615",
+      "id": "art-gov-1759256781775306770",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: FlipItMoney",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8568805556939745214",
+      "category": "Governance & Schemes Desk",
+      "title": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 13 hours ago"
       ]
     }
   ]
