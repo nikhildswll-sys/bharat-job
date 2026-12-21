@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Sarkari Naukri Year Ender 2026: Top 10 Government Departments with the Highest Vacancies; Check Complete List Here",
+    "title": "Nagaland Police Constable GD Recruitment 2026 Notification Out - Apply Online for 1,137 Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 21 December 2026",
-    "content": "Sarkari Naukri Year Ender 2026: Top 10 Government Departments with the Highest Vacancies; Check Complete List Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 21 December 2026",
+    "content": "Nagaland Police Constable GD Recruitment 2026 Notification Out - Apply Online for 1,137 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3582140127117087320",
+      "id": "art-top-8285854706005041296",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS Recruitment 2026: 3 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3546593920268960158",
       "category": "Jobs & Recruitment Desk",
       "title": "NITI Aayog Senior Lead/Lead Recruitment 2026-27 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NITI Aayog Senior Lead/Lead Recruitment 2026-27 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 46 minutes ago",
+        "Reported: 56 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8314334184080033602",
+      "id": "art-top-1691118042059331288",
       "category": "Jobs & Recruitment Desk",
       "title": "KPTCL Recruitment 2027 - Apply Online for 1375 Junior Station Attendant and Junior Powerman Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3172592182360100079",
+      "id": "art-top-8076368208697923920",
       "category": "Jobs & Recruitment Desk",
       "title": "NABARD Grade A Recruitment 2026 – Apply Online for 158 Assistant Manager Posts",
       "tag": "CONFIRMED",
@@ -285,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5428977016215637806",
+      "id": "art-top-4048619079619553962",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TEAM Yadadri Bhuvanagiri Recruitment 2026 – Apply Offline for 16 Art Teacher, Yoga Teacher and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TEAM Yadadri Bhuvanagiri Recruitment 2026 – Apply Offline for 16 Art Teacher, Yoga Teacher and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 20 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6179604336291543782",
       "category": "Jobs & Recruitment Desk",
       "title": "Guwahati Municipal Corporation Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts",
       "tag": "CONFIRMED",
@@ -298,38 +324,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-679801015573712610",
+      "id": "art-top-7866353029177876658",
       "category": "Jobs & Recruitment Desk",
-      "title": "TEAM Yadadri Bhuvanagiri Recruitment 2026 – Apply Offline for 16 Art Teacher, Yoga Teacher and More Posts",
+      "title": "AIC-IIIM Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "TEAM Yadadri Bhuvanagiri Recruitment 2026 – Apply Offline for 16 Art Teacher, Yoga Teacher and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7321859064522003773",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JIPMER Senior Project Assistant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JIPMER Senior Project Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 18 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-9150968594149046030",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIM Kozhikode Executive Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIM Kozhikode Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AIC-IIIM Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 3 hours ago",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7070979831540076215",
+      "id": "art-edt-7645530309885826067",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5482421057554041034",
+      "id": "art-edt-584945197171547600",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Admit Card 2026 OUT at upessc.up.gov.in, know steps to download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6694623431309198494",
+      "id": "art-edt-8208175176026505921",
       "category": "Admit Cards & Exam Desk",
       "title": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3744240520123810969",
+      "id": "art-edt-4999397673272511006",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3670100284401114602",
+      "id": "art-edt-1670516792223583230",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Career Power",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-6210605662303980167",
+      "id": "art-edt-9108364521879162786",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC TGT Admit Card 2026 out, commission dismisses exam cancellation rumours ahead of December test",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC TGT Admit Card 2026 out, commission dismisses exam cancellation rumours ahead of December test. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: India Today",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-2448296029003978380",
+      "id": "art-eco-5369861998354581227",
       "category": "Economy & Industry Hiring",
       "title": "India’s missing young women: neither learning nor earning",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8667286157377168221",
+      "id": "art-eco-213506165681930453",
       "category": "Economy & Industry Hiring",
       "title": "India leads global second-job trend as young workers seek extra income",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9081664162929546601",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc’s KRA: Solve the great employment paradox",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "India Inc’s KRA: Solve the great employment paradox. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4774206015446643948",
+      "id": "art-eco-8182093738564824398",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6632965763262772472",
+      "id": "art-eco-4323596342431514500",
       "category": "Economy & Industry Hiring",
       "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7169264504305911595",
+      "id": "art-eco-4240388973007785237",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc’s KRA: Solve the great employment paradox",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "India Inc’s KRA: Solve the great employment paradox. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8138399673374106573",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6066556285869810301",
+      "id": "art-gov-2204285447953512433",
       "category": "Governance & Schemes Desk",
-      "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
+      "title": "Empowered youth, stronger nation: How India’s Amrit Peedhi is shaping the road to Viksit Bharat 2047",
       "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DD News",
+      "body": "Empowered youth, stronger nation: How India’s Amrit Peedhi is shaping the road to Viksit Bharat 2047. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Education Times",
-        "Update: 20 minutes ago"
+        "Source: DD News",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-377298370237919965",
+      "id": "art-gov-2135315780110074576",
       "category": "Governance & Schemes Desk",
-      "title": "Private sector employees in Goa to get job security: CM Sawant",
+      "title": "Delhi government plans career centres, overseas job-market training for youth",
       "tag": "CONFIRMED",
-      "sources": "The Goan",
-      "body": "Private sector employees in Goa to get job security: CM Sawant. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Hindu",
+      "body": "Delhi government plans career centres, overseas job-market training for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Goan",
-        "Update: Yesterday"
+        "Source: The Hindu",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-2339527523379993948",
+      "id": "art-gov-6843907872052171993",
       "category": "Governance & Schemes Desk",
-      "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
-      "tag": "CONFIRMED",
-      "sources": "FlipItMoney",
-      "body": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FlipItMoney",
-        "Update: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2419090435580725733",
-      "category": "Governance & Schemes Desk",
-      "title": "Cong govt fabricating investment, jobs data: Harish",
-      "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Cong govt fabricating investment, jobs data: Harish. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Times of India",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2090330340523310240",
-      "category": "Governance & Schemes Desk",
-      "title": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here",
-      "tag": "CONFIRMED",
-      "sources": "India Today",
-      "body": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: India Today",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4052698531471913356",
-      "category": "Governance & Schemes Desk",
-      "title": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here",
+      "title": "Agniveer Recruitment 2027: New Vacancies May Be Paused or Reduced; Check Latest Update on Agnipath Scheme Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Agniveer Recruitment 2027: New Vacancies May Be Paused or Reduced; Check Latest Update on Agnipath Scheme Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 22 hours ago"
+        "Update: 57 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-8589173195661053061",
+      "category": "Governance & Schemes Desk",
+      "title": "UP's youth empowerment push: Yogi Adityanath cites 25,000 startups, tablet distribution and education expans..",
+      "tag": "CONFIRMED",
+      "sources": "ET Education",
+      "body": "UP's youth empowerment push: Yogi Adityanath cites 25,000 startups, tablet distribution and education expans... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ET Education",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2328640656820872792",
+      "category": "Governance & Schemes Desk",
+      "title": "Congress unveils five guarantees for Punjab: Rs 3,100 for SC women, 400 units of free power and 125 days of employment",
+      "tag": "CONFIRMED",
+      "sources": "The Statesman",
+      "body": "Congress unveils five guarantees for Punjab: Rs 3,100 for SC women, 400 units of free power and 125 days of employment. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Statesman",
+        "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3438433055521203277",
+      "category": "Governance & Schemes Desk",
+      "title": "From classrooms to international jobs: Delhi to set up career centres for youth",
+      "tag": "CONFIRMED",
+      "sources": "The Indian Express",
+      "body": "From classrooms to international jobs: Delhi to set up career centres for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Update: 5 hours ago"
       ]
     }
   ]
