@@ -29,6 +29,7 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admit_cards": [
     "upessc-up-tgt-07-2026",
+    "cbse-group-abc-2025",
     "ibps-clerk-16th-2026",
     "rrb-ntpc-graduate-level-2026",
     "sidbi-asst-manager-nov23",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "hssc-constable-01-2026",
     "cisf-paramadical-june-2026",
-    "rrvunl-je-junior-assistant-2026",
-    "upcisb-cooperative-bank-2026"
+    "rrvunl-je-junior-assistant-2026"
   ],
   "results": [
     "rrb-ntpc-graduate-level-2026",
