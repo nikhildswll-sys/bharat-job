@@ -28,10 +28,10 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-district-arts-culture-officer-2026"
   ],
   "admit_cards": [
-    "sidbi-asst-manager-nov23",
     "upessc-up-tgt-07-2026",
-    "rrb-ntpc-graduate-level-2026",
     "ibps-clerk-16th-2026",
+    "rrb-ntpc-graduate-level-2026",
+    "sidbi-asst-manager-nov23",
     "bihar-board-2027",
     "ssc-chsl-sep-2026",
     "haryana-htet-2027",
