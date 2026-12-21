@@ -6095,7 +6095,15 @@
         }
       ],
       "download_answer_key": [],
-      "download_result": [],
+      "download_result": [
+        {
+          "label": "RRB Ahmedabad",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
       "download_syllabus": [],
       "official_website": [
         {
@@ -6143,6 +6151,20 @@
         "text": "Click Here",
         "url": "https://indianrailways.gov.in/",
         "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Ahmedabad",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Ahmedabad",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1797853297604cut_off.pdf/examsDocuments",
+        "is_pdf": true,
         "is_official_portal": true
       },
       {
@@ -6254,6 +6276,248 @@
         "label": "Railway RRB Official Website",
         "text": "Click Here",
         "url": "https://indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
+  },
+  {
+    "id": "aiims-cre-5th-group-b-c-2026",
+    "slug": "aiims-cre-5th-group-b-c-2026",
+    "source_url": "https://sarkariresult.com.cm/aiims-cre-5th-group-b-c-2026/",
+    "category_id": "results",
+    "title": "AIIMS CRE 5th Group B, C Result 2026",
+    "short_title": "AIIMS CRE 5th Group B, C Result 2026 - Updated",
+    "organization": "AIIMS CRE 5th Group B, C Result 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "All India Institute of Medical Sciences (AIIMS),has released theResulton itsofficial websitefor the recruitment ofvarious Group B and Group C non-faculty Posts.TheExamwas conducted on31 August – 01 September 2026,TheAIIMSapplication process started on13 June 2026,and candidates were able to submit their applications until03 July 2026.Candidates can download theirResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. 93/2026)",
+    "total_vacancies": "1484 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "13 June 2026",
+      "Online Apply Last Date": "03 July 2026",
+      "Last Date For Fee Payment": "03 July 2026",
+      "NOC Submit Form": "08 July 2026",
+      "Application Status": "11 July 2026",
+      "Exam Date": "25-27 July 2026",
+      "Re-Exam Date": "31 August – 01 September 2026 (Group Code : 03, 20, 28, 32, 33, 48, 58)",
+      "Re-Exam City Details": "24 August 2026",
+      "Re-Exam Admit Card": "Available",
+      "Result Date": "29 September 2026",
+      "Group Code": "03 Result : 21 December 2026 Available Now",
+      "Skill test Date": "13 January 2027 Tentative"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "Rs. 3000/",
+      "SC, ST, PWD": "Rs. 2400/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "21 – 50 Years (Post Wise)",
+      "Age Rule": "AIIMS provides age relaxation for the CRE 5th Group B, C as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "AIIMS CRE 5th Group B, C",
+        "total": "1484 Posts",
+        "eligibility": "Candidates must have passed 10th / 12th, Graduation, or Post Graduation in any discipline from a recognized university or possess an equivalent qualification recognized by the Government. In addition, one year of relevant experience is mandatory. For more information, please check the post-wise eligibility criteria for complete details on Official Notification."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Skill Test (as per Post requirement) Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://www.aiimsexams.ac.in/advertisement/6a2cdd89be81945a8330d450",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Re-Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrpdocuments.aiimsexams.ac.in/1786098641903-816454103.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20260807%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260807T105836Z&X-Amz-Expires=604800&X-Amz-Signature=aec219c4ce2d764f182ffcc2793fe3ba50a6a47d8c7c388cfaa89373a86120ad&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Re-Exam Notice",
+          "text": "Download PDF",
+          "url": "https://rrpdocuments.aiimsexams.ac.in/1785490460691-637744709.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20260731%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260731T100438Z&X-Amz-Expires=18000&X-Amz-Signature=ede0985b9fa79d3fe7b1e32a5332cdf76ba18b097230131344dd19e6d468f6b9&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Application Status Notice",
+          "text": "Download PDF",
+          "url": "https://rrpdocuments.aiimsexams.ac.in/1783918559067-437308768.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20260713%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260713T073627Z&X-Amz-Expires=18000&X-Amz-Signature=229014492c9a2b9ff15d7c8ad2cfb41188deabdc30b87449fd53df3ba0f60929&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://www.aiimsexams.ac.in/advertisement/6a2cdd89be81945a8330d450",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Group Code-3 Result",
+          "text": "Download PDF",
+          "url": "https://rrpdocuments.aiimsexams.ac.in/1797853131157-841427207.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261221%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T120928Z&X-Amz-Expires=604800&X-Amz-Signature=975f3933d0e5ea6c40ee5d99bd67a7d194778318f7f08586e9e767c0d9208f98&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Result",
+          "text": "Click Here",
+          "url": "https://www.aiimsexams.ac.in/landingpage/result",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Result",
+          "text": "Click Here",
+          "url": "https://www.aiimsexams.ac.in/result/6a2cdd89be81945a8330d450",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "AIIMS Official Website",
+          "text": "Click Here",
+          "url": "https://aiimsexams.ac.in.",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "All India Institute of Medical Sciences (AIIMS),",
+        "text": "Click Here",
+        "url": "https://aiimsexams.ac.in/featuredAdvertisement/677cd052a3d0265727e3d10f",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Candidates List For Skill Test",
+        "text": "Download PDF",
+        "url": "https://rrpdocuments.aiimsexams.ac.in/1797853371569-463711265.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261221%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T120928Z&X-Amz-Expires=604800&X-Amz-Signature=24a5ba975a2db6b32ce4b42cc4317a53ad807aba0ff0f98bee2434509d52450f&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Group Code-3 Result",
+        "text": "Download PDF",
+        "url": "https://rrpdocuments.aiimsexams.ac.in/1797853131157-841427207.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261221%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261221T120928Z&X-Amz-Expires=604800&X-Amz-Signature=975f3933d0e5ea6c40ee5d99bd67a7d194778318f7f08586e9e767c0d9208f98&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Click Here",
+        "url": "https://www.aiimsexams.ac.in/landingpage/result",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Re-Exam City Details",
+        "text": "Click Here",
+        "url": "https://www.aiimsexams.ac.in/advertisement/6a2cdd89be81945a8330d450",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Click Here",
+        "url": "https://www.aiimsexams.ac.in/result/6a2cdd89be81945a8330d450",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Re-Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrpdocuments.aiimsexams.ac.in/1786098641903-816454103.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20260807%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260807T105836Z&X-Amz-Expires=604800&X-Amz-Signature=aec219c4ce2d764f182ffcc2793fe3ba50a6a47d8c7c388cfaa89373a86120ad&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Re-Exam Notice",
+        "text": "Download PDF",
+        "url": "https://rrpdocuments.aiimsexams.ac.in/1785490460691-637744709.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20260731%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260731T100438Z&X-Amz-Expires=18000&X-Amz-Signature=ede0985b9fa79d3fe7b1e32a5332cdf76ba18b097230131344dd19e6d468f6b9&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://www.aiimsexams.ac.in/advertisement/6a2cdd89be81945a8330d450",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Exam City Details",
+        "text": "Click Here",
+        "url": "https://www.aiimsexams.ac.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Post Wise Exam Schedule",
+        "text": "Download PDF",
+        "url": "https://rrpdocuments.aiimsexams.ac.in/1784265336757-399501708.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20260717%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260717T054759Z&X-Amz-Expires=18000&X-Amz-Signature=fd20df46ebaa470fad71d069a5279ebc4d3d75a73d53034ed4539fe2f53734cf&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Application Status",
+        "text": "Click Here",
+        "url": "https://www.aiimsexams.ac.in/advertisement/6a2cdd89be81945a8330d450",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Application Status Notice",
+        "text": "Download PDF",
+        "url": "https://rrpdocuments.aiimsexams.ac.in/1783918559067-437308768.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20260713%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20260713T073627Z&X-Amz-Expires=18000&X-Amz-Signature=229014492c9a2b9ff15d7c8ad2cfb41188deabdc30b87449fd53df3ba0f60929&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://www.aiimsexams.ac.in/advertisement/6a2cdd89be81945a8330d450",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "AIIMS Official Website",
+        "text": "Click Here",
+        "url": "https://aiimsexams.ac.in.",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -13596,246 +13860,6 @@
     "status": "Result Declared"
   },
   {
-    "id": "uppsc-pre-2026",
-    "slug": "uppsc-pre-2026",
-    "source_url": "https://sarkariresult.com.cm/uppsc-pre-2026/",
-    "category_id": "results",
-    "title": "UPPSC Pre Answer Key 2026",
-    "short_title": "UPPSC Pre Answer Key 2026 - Out",
-    "organization": "Uttar Pradesh Public Service Commission (UPPSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Uttar Pradesh Public Service Commission (UPPSC),has releasedthe Answer Keyfor the recruitment ofCombined Upper Subordinate Service UP PCS Postson itsofficial website.Theexamwas conducted on06 December 2026.and thelast dateto submit the application form was03 August 2026.Candidates can also check theirAnswer Keyby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : A-1/E-1/2026)",
-    "total_vacancies": "500 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "25 June 2026",
-      "Online Apply Last Date": "03 August 2026 Extended",
-      "Last Date For Fee Payment": "03 August 2026",
-      "Correction Last Date": "10 August 2026",
-      "Pre Exam Date": "06 December 2026",
-      "Exam City Details": "27 November 2026",
-      "Admit Card": "01 December 2026",
-      "Answer Key": "12 December 2026 Available Now",
-      "Result Date": "Will be Updated Here Soon"
-    },
-    "application_fee": {
-      "General / OBC / EWS": "₹ 125/",
-      "SC / ST": "₹ 65/",
-      "PH": "₹ 25/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "40 Years",
-      "Age Rule": "UPPSC provides age relaxation for the Pre Examination 2026 position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Combined Upper Subordinate Services UPPSC Pre",
-        "total": "500 Posts",
-        "eligibility": "Candidates must possess a Bachelor’s Degree in any stream from any recognized University in India. For more details candidates are advised to read the official notification carefully before applying."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Mains Exam Interview (Viva-Voce) Document Verification",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online",
-          "text": "Click Here",
-          "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Answer Key Notice",
-          "text": "Download PDF",
-          "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Date Extend Notice",
-          "text": "Download PDF",
-          "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBaglP18XMjN55aPiFarTmH6Gt",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Click Here",
-          "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=114&flag=H&FID=928",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Click Here",
-          "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=114&flag=E&FID=929",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard_New.aspx?/8bFzGHgwwQ8F/jHUXSoZ1h1dFXDe5nWjD/UxtJh9lT/BW0XsMJp/EnUrf0TvpZ3TERlWfgA9mWF66iPBCfxqpodD5kS5Cc2+UNSoiTotqoyGpVCKCjbOLjF2AoEk1VOpGv3uSb3j6Jxic2Mw8z0Ng==",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam City / Admit Card Date Notice",
-          "text": "Download PDF",
-          "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rm15eZOwztsU",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "UPPSC Official Website",
-          "text": "Click Here",
-          "url": "https://uppsc.up.nic.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Download Answer Key",
-          "text": "Click Here",
-          "url": "https://uppsc.up.nic.in/CandidatePages/Status/ViewAnswerKey.aspx?ID=5",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Syllabus & Exam Pattern",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/UPPSC-PCS-Pre-Syllabus-Exam-Pattern-Hindi-PDF-2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Syllabus & Exam Pattern",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/UPPSC-PCS-Pre-Syllabus-Exam-Pattern-English-PDF-2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Uttar Pradesh Public Service Commission (UPPSC),",
-        "text": "Click Here",
-        "url": "https://uppsc.up.nic.in/Default.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Answer Key",
-        "text": "Click Here",
-        "url": "https://uppsc.up.nic.in/CandidatePages/Status/ViewAnswerKey.aspx?ID=5",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Answer Key Notice",
-        "text": "Download PDF",
-        "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard_New.aspx?/8bFzGHgwwQ8F/jHUXSoZ1h1dFXDe5nWjD/UxtJh9lT/BW0XsMJp/EnUrf0TvpZ3TERlWfgA9mWF66iPBCfxqpodD5kS5Cc2+UNSoiTotqoyGpVCKCjbOLjF2AoEk1VOpGv3uSb3j6Jxic2Mw8z0Ng==",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Exam City Details",
-        "text": "Click Here",
-        "url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwQ8F/jHUXSoZ1h1dFXDe5nWjD/UxtJh9lT/BW0XsMJp/EnUrf0TvpZ3TERlWfgA9mWF66iPBCfxqpodD5kS5Cc2+UNSoiTotqpwzYf/pADI5qU/WHwUo87UyeCxVHzBsZm1/eeXO/hN44aGSgCnjkQmKB31OGa058YbYP9U4dRz2UdQaE5Dc27z8MODJHJRksQ=",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam City / Admit Card Date Notice",
-        "text": "Download PDF",
-        "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rm15eZOwztsU",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online",
-        "text": "Click Here",
-        "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Date Extend Notice",
-        "text": "Download PDF",
-        "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBaglP18XMjN55aPiFarTmH6Gt",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Click Here",
-        "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=114&flag=H&FID=928",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Click Here",
-        "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=114&flag=E&FID=929",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Syllabus & Exam Pattern",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/UPPSC-PCS-Pre-Syllabus-Exam-Pattern-Hindi-PDF-2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Syllabus & Exam Pattern",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/UPPSC-PCS-Pre-Syllabus-Exam-Pattern-English-PDF-2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "UPPSC Official Website",
-        "text": "Click Here",
-        "url": "https://uppsc.up.nic.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared"
-  },
-  {
     "id": "upsssc-junior-engineer-je-electrical-2026",
     "slug": "upsssc-junior-engineer-je-electrical-2026",
     "source_url": "https://sarkariresult.com.cm/upsssc-junior-engineer-je-electrical-2026/",
@@ -20009,6 +20033,246 @@
     "org": "Bank of Baroda",
     "vac": "Official Exam Scheme & Pattern PDF",
     "qualification": "Detailed Subject-Wise Syllabus, Exam Scheme, Marks Distribution & Negative Marking Rules Included."
+  },
+  {
+    "id": "uppsc-pre-2026",
+    "slug": "uppsc-pre-2026",
+    "source_url": "https://sarkariresult.com.cm/uppsc-pre-2026/",
+    "category_id": "results",
+    "title": "UPPSC Pre Answer Key 2026",
+    "short_title": "UPPSC Pre Answer Key 2026 - Out",
+    "organization": "Uttar Pradesh Public Service Commission (UPPSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttar Pradesh Public Service Commission (UPPSC),has releasedthe Answer Keyfor the recruitment ofCombined Upper Subordinate Service UP PCS Postson itsofficial website.Theexamwas conducted on06 December 2026.and thelast dateto submit the application form was03 August 2026.Candidates can also check theirAnswer Keyby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : A-1/E-1/2026)",
+    "total_vacancies": "500 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "25 June 2026",
+      "Online Apply Last Date": "03 August 2026 Extended",
+      "Last Date For Fee Payment": "03 August 2026",
+      "Correction Last Date": "10 August 2026",
+      "Pre Exam Date": "06 December 2026",
+      "Exam City Details": "27 November 2026",
+      "Admit Card": "01 December 2026",
+      "Answer Key": "12 December 2026 Available Now",
+      "Result Date": "Will be Updated Here Soon"
+    },
+    "application_fee": {
+      "General / OBC / EWS": "₹ 125/",
+      "SC / ST": "₹ 65/",
+      "PH": "₹ 25/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "40 Years",
+      "Age Rule": "UPPSC provides age relaxation for the Pre Examination 2026 position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Combined Upper Subordinate Services UPPSC Pre",
+        "total": "500 Posts",
+        "eligibility": "Candidates must possess a Bachelor’s Degree in any stream from any recognized University in India. For more details candidates are advised to read the official notification carefully before applying."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Mains Exam Interview (Viva-Voce) Document Verification",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Date Extend Notice",
+          "text": "Download PDF",
+          "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBaglP18XMjN55aPiFarTmH6Gt",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Click Here",
+          "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=114&flag=H&FID=928",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Click Here",
+          "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=114&flag=E&FID=929",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard_New.aspx?/8bFzGHgwwQ8F/jHUXSoZ1h1dFXDe5nWjD/UxtJh9lT/BW0XsMJp/EnUrf0TvpZ3TERlWfgA9mWF66iPBCfxqpodD5kS5Cc2+UNSoiTotqoyGpVCKCjbOLjF2AoEk1VOpGv3uSb3j6Jxic2Mw8z0Ng==",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam City / Admit Card Date Notice",
+          "text": "Download PDF",
+          "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rm15eZOwztsU",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "UPPSC Official Website",
+          "text": "Click Here",
+          "url": "https://uppsc.up.nic.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Download Answer Key",
+          "text": "Click Here",
+          "url": "https://uppsc.up.nic.in/CandidatePages/Status/ViewAnswerKey.aspx?ID=5",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/UPPSC-PCS-Pre-Syllabus-Exam-Pattern-Hindi-PDF-2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/UPPSC-PCS-Pre-Syllabus-Exam-Pattern-English-PDF-2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttar Pradesh Public Service Commission (UPPSC),",
+        "text": "Click Here",
+        "url": "https://uppsc.up.nic.in/Default.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://uppsc.up.nic.in/CandidatePages/Status/ViewAnswerKey.aspx?ID=5",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://uppsc.up.nic.in/CandidatePages/AdmitCard/AdmitCard_New.aspx?/8bFzGHgwwQ8F/jHUXSoZ1h1dFXDe5nWjD/UxtJh9lT/BW0XsMJp/EnUrf0TvpZ3TERlWfgA9mWF66iPBCfxqpodD5kS5Cc2+UNSoiTotqoyGpVCKCjbOLjF2AoEk1VOpGv3uSb3j6Jxic2Mw8z0Ng==",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Exam City Details",
+        "text": "Click Here",
+        "url": "https://uppsc.up.nic.in/CandidatePages/ExmCityDetails/ExamDistrict_InputPage.aspx?/8bFzGHgwwQ8F/jHUXSoZ1h1dFXDe5nWjD/UxtJh9lT/BW0XsMJp/EnUrf0TvpZ3TERlWfgA9mWF66iPBCfxqpodD5kS5Cc2+UNSoiTotqpwzYf/pADI5qU/WHwUo87UyeCxVHzBsZm1/eeXO/hN44aGSgCnjkQmKB31OGa058YbYP9U4dRz2UdQaE5Dc27z8MODJHJRksQ=",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam City / Admit Card Date Notice",
+        "text": "Download PDF",
+        "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagldjThZjoT+Rm15eZOwztsU",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Date Extend Notice",
+        "text": "Download PDF",
+        "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBaglP18XMjN55aPiFarTmH6Gt",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Click Here",
+        "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=114&flag=H&FID=928",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Click Here",
+        "url": "https://uppsc.up.nic.in/OuterPages/View_Enclosure.aspx?ID=114&flag=E&FID=929",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/UPPSC-PCS-Pre-Syllabus-Exam-Pattern-Hindi-PDF-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/UPPSC-PCS-Pre-Syllabus-Exam-Pattern-English-PDF-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "UPPSC Official Website",
+        "text": "Click Here",
+        "url": "https://uppsc.up.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
   },
   {
     "id": "rpsc-assistant-agriculture-engineer-2025",

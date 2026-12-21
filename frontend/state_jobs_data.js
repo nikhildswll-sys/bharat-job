@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 8
+        "count": 9
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -875,6 +875,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://www.mponline.gov.in/portal/",
         "apply_url": "https://www.mponline.gov.in/portal/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-dharamputra-college-of-law-21-12-2621-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "21/12/2621/12/2026",
+        "title": "Dharamputra College of Law",
+        "post_name": "Dharamputra College of Law Vacancy 2026 - 39 Clerk cum Typist, Assistant Professor and More PostsDharamputra College of Law Vacancy 2026",
+        "vacancies": "Clerk cum Typist, Assistant Professor and More – 39 Posts",
+        "qualification": "39 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Dec/4_12-21-2026_15-26-10_DCL,%20Advertisement%20For%20Staff%20Recruitment%202026.pdf",
+        "apply_url": "https://mdu.ac.in",
         "status": "Application Open"
     },
     {

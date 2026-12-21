@@ -246,7 +246,15 @@
       }
     ],
     "download_answer_key": [],
-    "download_result": [],
+    "download_result": [
+      {
+        "label": "RRB Ahmedabad",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
     "download_syllabus": [],
     "official_website": [
       {
@@ -294,6 +302,20 @@
       "text": "Click Here",
       "url": "https://indianrailways.gov.in/",
       "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Ahmedabad",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1797853203671CBT_1_publishing.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
+    },
+    {
+      "label": "RRB Ahmedabad",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1797853297604cut_off.pdf/examsDocuments",
+      "is_pdf": true,
       "is_official_portal": true
     },
     {
