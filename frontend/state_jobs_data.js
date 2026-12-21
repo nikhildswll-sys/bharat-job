@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 4
+        "count": 3
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -773,23 +773,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate, Diploma, MSW",
         "notification_url": "https://cdn.s3waas.gov.in/s3cbcb58ac2e496207586df2854b17995f/uploads/2026/11/17956062704826.pdf",
         "apply_url": "https://rohtas.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "rajasthan-esic-bhiwadi-17-12-2617-12-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "17/12/2617/12/2026",
-        "title": "ESIC Bhiwadi",
-        "post_name": "ESIC Bhiwadi Vacancy 2026 - 32 Full-Time / Part-Time Specialist, Senior Resident PostsESIC Bhiwadi Vacancy 2026",
-        "vacancies": "Full-Time / Part-Time Specialist, Senior Resident – 32 Posts",
-        "qualification": "32 Posts",
-        "last_date": "DNB, MS/MD, PG Diploma",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/_1797490748.pdf",
-        "apply_url": "https://www.esic.gov.in/recruitments",
         "status": "Application Open"
     },
     {
