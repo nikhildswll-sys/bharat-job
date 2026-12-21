@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7480756922288867349",
+      "id": "art-top-2116438554307100104",
       "category": "Jobs & Recruitment Desk",
       "title": "RPCAU Recruitment 2026: 42 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1628854418185215719",
+      "id": "art-top-5771518984010762999",
       "category": "Jobs & Recruitment Desk",
       "title": "Nagapattinam District Security II Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5016173516708837601",
+      "id": "art-top-5494771208755845523",
       "category": "Jobs & Recruitment Desk",
       "title": "Chief Medical Officer, Barabanki Recruitment 2026: Walk-in for 7 Vacancies",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Chief Medical Officer, Barabanki Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-464668318268330013",
+      "id": "art-top-5843475256539529376",
       "category": "Jobs & Recruitment Desk",
       "title": "DME Kerala EEG Technician Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-318723683711975264",
+      "id": "art-top-4312810238650362669",
       "category": "Jobs & Recruitment Desk",
       "title": "IUCTE Research Assistant (RA - 1) Recruitment 2026: 4 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-656021702683225976",
+      "id": "art-top-7679008296775471690",
       "category": "Jobs & Recruitment Desk",
       "title": "BSLC Doctor Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -319,97 +319,73 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BSLC Doctor Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2480320799095436090",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIM Ranchi Manager (Academics) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIM Ranchi Manager (Academics) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8460885807267285566",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-302623505177347205",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CUTN Guest Faculty (Physical Education and Sports) Recruitment 2026 – Apply Online for 7 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CUTN Guest Faculty (Physical Education and Sports) Recruitment 2026 – Apply Online for 7 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Business Standard",
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-6406444740726223619",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC 2029 Alongside Graduation with Prarambh 3.0?",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "UPSC 2029 Alongside Graduation with Prarambh 3.0?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
         "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-5224947162830879541",
+      "id": "art-edt-5294592896658578919",
       "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
+      "title": "UPSC EPFO APFC Answer Key 2026 Out (Unofficial) PDF, Response Sheet and Objection Status",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC EPFO APFC Answer Key 2026 Out (Unofficial) PDF, Response Sheet and Objection Status. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 5 hours ago"
+        "Source: PW",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-7898124554929921563",
+      "id": "art-edt-3542174845796317031",
       "category": "Admit Cards & Exam Desk",
-      "title": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24",
+      "title": "How Can Class 12 Students Plan Their UPSC 2029 Journey with Prarambh 3.0?",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "How Can Class 12 Students Plan Their UPSC 2029 Journey with Prarambh 3.0?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-130175359493506004",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7385082808319740533",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Simultala Awasiya Vidyalaya Class 6 Exam 2026: Check BSEB main test schedule and admit card download link",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Simultala Awasiya Vidyalaya Class 6 Exam 2026: Check BSEB main test schedule and admit card download link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-9201012878775550813",
-      "category": "Admit Cards & Exam Desk",
-      "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
+        "Source: PW",
         "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-6531623947386244605",
+      "id": "art-edt-7928521263032799123",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TNPSC Group 1 Result 2026 Out – Download Prelims Merit List PDF, 1025 Candidates Shortlisted",
+      "tag": "REPORTED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TNPSC Group 1 Result 2026 Out – Download Prelims Merit List PDF, 1025 Candidates Shortlisted. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2941330219910798177",
       "category": "Economy & Industry Hiring",
       "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
       "tag": "REPORTED",
@@ -421,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6621368995748122160",
+      "id": "art-eco-3760060424815965888",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -433,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7451397653048618065",
+      "id": "art-eco-2516289602807319771",
       "category": "Economy & Industry Hiring",
       "title": "Youth outside employment, education and training: India’s gender gap",
       "tag": "REPORTED",
@@ -445,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2915113450863461182",
+      "id": "art-eco-5946752739070129109",
       "category": "Economy & Industry Hiring",
       "title": "India’s Gen Z hustle for a second paycheck in booming economy",
       "tag": "REPORTED",
@@ -457,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7477132814131430893",
+      "id": "art-eco-6970088212712021913",
       "category": "Economy & Industry Hiring",
       "title": "India’s missing young women: neither learning nor earning",
       "tag": "REPORTED",
@@ -469,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7895628831858060311",
+      "id": "art-eco-7898118890365247173",
       "category": "Economy & Industry Hiring",
       "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
       "tag": "REPORTED",
@@ -481,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2106488560455608217",
+      "id": "art-gov-1766621575119447523",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -489,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 4 hours ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-4815588852210496213",
+      "id": "art-gov-307014583733375312",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
@@ -505,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-711113262173662512",
+      "id": "art-gov-303854853560849949",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -513,11 +489,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Education Times",
-        "Update: 7 hours ago"
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-3711601983848047015",
+      "id": "art-gov-3507867698850745290",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-3079891323892846957",
       "category": "Governance & Schemes Desk",
       "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8621114640540425772",
+      "id": "art-gov-3778716303745852427",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here",
       "tag": "CONFIRMED",
@@ -538,18 +526,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: India Today",
         "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-468139365730181930",
-      "category": "Governance & Schemes Desk",
-      "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
-      "tag": "CONFIRMED",
-      "sources": "FlipItMoney",
-      "body": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FlipItMoney",
-        "Update: Yesterday"
       ]
     }
   ]

@@ -1048,6 +1048,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-msetcl-21-12-2621-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "21/12/2621/12/2026",
+        "title": "MSETCL",
+        "post_name": "MSETCL Vacancy 2026 - 307 Assistant Engineer (Transmission), Assistant Engineer (Telecom) PostsMSETCL Vacancy 2026",
+        "vacancies": "Assistant Engineer (Transmission), Assistant Engineer (Telecom) – 307 Posts",
+        "qualification": "307 Posts",
+        "last_date": "B.Tech/B.E, Diploma",
+        "notification_url": "https://www.mahatransco.in/uploads/news/news_1797863574.pdf",
+        "apply_url": "https://www.mahatransco.in/uploads/news/news_1797863574.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-gmc-baramati-21-12-2621-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1283,23 +1300,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Tech/B.E, B.Com, B.A, B.B.A",
         "notification_url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
         "apply_url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-revenue-department-16-12-2616-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "16/12/2616/12/2026",
-        "title": "Revenue Department",
-        "post_name": "Revenue Department Vacancy 2026 - 109 Revenue Sevak (Kotwal) PostsRevenue Department Revenue Sevak (Kotwal) Vacancy 2026",
-        "vacancies": "Revenue Sevak (Kotwal) – 109 Posts",
-        "qualification": "109 Posts",
-        "last_date": "4th",
-        "notification_url": "https://cdn.s3waas.gov.in/s345fbc6d3e05ebd93369ce542e8f2322d/uploads/2026/12/17974174114207.pdf",
-        "apply_url": "https://ahilyanagar.maharashtra.gov.in",
         "status": "Application Open"
     },
     {
