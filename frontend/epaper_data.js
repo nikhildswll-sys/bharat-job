@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2493241902794948749",
+      "id": "art-top-3274561417444515267",
       "category": "Jobs & Recruitment Desk",
       "title": "BOB MD & CEO Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BOB MD & CEO Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5693391543730485031",
+      "id": "art-top-1558337834804846196",
       "category": "Jobs & Recruitment Desk",
       "title": "DHFWS Howrah Recruitment 2026 – Apply Online for 10 Ayush Doctor, Multipurpose Worker Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4934069797710338254",
+      "id": "art-top-6242971317476695067",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Krishna District ASHA Recruitment 2026 – Apply Offline for 28 Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NHM Krishna District ASHA Recruitment 2026 – Apply Offline for 28 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7648779757468572510",
+      "id": "art-top-3238563456348605334",
       "category": "Jobs & Recruitment Desk",
       "title": "District Commissioner Office, South Salmara Mankachar Recruitment 2026: 19 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6905126211944339019",
+      "id": "art-top-5191847977275697212",
       "category": "Jobs & Recruitment Desk",
       "title": "TGPSC Technical Recruitment 2026 – Apply Online for 235 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8311184007132870998",
+      "id": "art-top-2698352534511566252",
       "category": "Jobs & Recruitment Desk",
       "title": "RPCAU Recruitment 2026: 42 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8997405474074705844",
+      "id": "art-top-2597553357595397662",
       "category": "Jobs & Recruitment Desk",
       "title": "Kanniyakumari District Child Protection Unit Case Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5679477403570349133",
+      "id": "art-edt-1320831338263489831",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8248483571274156657",
+      "id": "art-edt-387503954834786552",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5386671275264608211",
+      "id": "art-edt-4816170747433792725",
       "category": "Admit Cards & Exam Desk",
       "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3148739672073772409",
+      "id": "art-edt-8635433345557380287",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6797982048844401601",
+      "id": "art-edt-8302100455431566308",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
@@ -393,95 +393,95 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4021470561257206057",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPESSC TGT Admit Card 2026 out, commission dismisses exam cancellation rumours ahead of December test",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "UPESSC TGT Admit Card 2026 out, commission dismisses exam cancellation rumours ahead of December test. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: India Today",
         "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-6214655363657460113",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24",
+      "id": "art-eco-5674263533188014971",
+      "category": "Economy & Industry Hiring",
+      "title": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The New Indian Express",
+      "body": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 12 hours ago"
+        "Source: The New Indian Express",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-7991535056068494855",
+      "id": "art-eco-1257823369937656877",
       "category": "Economy & Industry Hiring",
-      "title": "Indians' salary reality may tell a different story in this economy than the ₹9 crore job offer",
+      "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Indians' salary reality may tell a different story in this economy than the ₹9 crore job offer. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "CNBC TV18",
+      "body": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 15 hours ago"
+        "Source: CNBC TV18",
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-8796880766689027847",
+      "id": "art-eco-1788796241662818494",
       "category": "Economy & Industry Hiring",
-      "title": "'Jo Milta Hai Le Lo’: Basant Maheshwari Warns Job Seekers Against Hard Salary Negotiations Amid Weak Job Market",
+      "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
       "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "'Jo Milta Hai Le Lo’: Basant Maheshwari Warns Job Seekers Against Hard Salary Negotiations Amid Weak Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Quartz India",
+      "body": "AI is squeezing India's entry-level IT jobs as evidence mounts globally. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 2 days ago"
+        "Source: Quartz India",
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-7652566190422016328",
+      "id": "art-eco-6622461297381365507",
       "category": "Economy & Industry Hiring",
-      "title": "AI engineers cash in on salary premiums as global hiring slows down",
+      "title": "India needs a broader domestic feedstock strategy to cut fertiliser imports",
       "tag": "REPORTED",
       "sources": "Business Standard",
-      "body": "AI engineers cash in on salary premiums as global hiring slows down. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India needs a broader domestic feedstock strategy to cut fertiliser imports. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: Yesterday"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-2851665539606930523",
+      "id": "art-eco-8292495848071596152",
       "category": "Economy & Industry Hiring",
-      "title": "Could AI job cuts slow Bengaluru home sales? Here's how IT workforce layoffs could impact the housing market",
+      "title": "Youth outside employment, education and training: India’s gender gap",
       "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Could AI job cuts slow Bengaluru home sales? Here's how IT workforce layoffs could impact the housing market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Vision IAS",
+      "body": "Youth outside employment, education and training: India’s gender gap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Livemint",
-        "Timeline: Yesterday"
+        "Source: Vision IAS",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-7962925623868614016",
+      "id": "art-eco-3529004446191133436",
       "category": "Economy & Industry Hiring",
-      "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
+      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
       "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Indian Express",
+      "body": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Today",
-        "Timeline: 2 days ago"
+        "Source: The Indian Express",
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-5671407932030458037",
-      "category": "Economy & Industry Hiring",
-      "title": "Companies are paying big money to stop AI from going rogue. Is this your next job?",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Companies are paying big money to stop AI from going rogue. Is this your next job?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-8957997989712768113",
+      "id": "art-gov-7823891582929016814",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -489,23 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 4 hours ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-8473137338666178366",
-      "category": "Governance & Schemes Desk",
-      "title": "CGSSB Forest Guard Recruitment 2026, Apply for 260 Posts, Last Date Today",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "CGSSB Forest Guard Recruitment 2026, Apply for 260 Posts, Last Date Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-3642723509341649219",
+      "id": "art-gov-3074652100569220669",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7359646502847770908",
+      "id": "art-gov-4345814771976230398",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -529,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3625685407559155078",
-      "category": "Governance & Schemes Desk",
-      "title": "Top Upcoming Graduate Govt Jobs 2027, Top 10 Government Job For Graduates",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top Upcoming Graduate Govt Jobs 2027, Top 10 Government Job For Graduates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8962408887205428319",
+      "id": "art-gov-7711329280824269411",
       "category": "Governance & Schemes Desk",
       "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Sakshi Education",
         "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2132562250321126348",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
+      "tag": "CONFIRMED",
+      "sources": "FlipItMoney",
+      "body": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FlipItMoney",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5647664699713063390",
+      "category": "Governance & Schemes Desk",
+      "title": "RBI Grade A Officer Recruitment 2026 Out (40 Vacancies), Apply Before 24 December",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "RBI Grade A Officer Recruitment 2026 Out (40 Vacancies), Apply Before 24 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: Yesterday"
       ]
     }
   ]
