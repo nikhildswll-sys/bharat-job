@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-dbrau-21-12-2621-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "21/12/2621/12/2026",
+        "title": "DBRAU",
+        "post_name": "DBRAU Vacancy 2026 - 39 Faculty PostsDBRAU Faculty Vacancy 2026",
+        "vacancies": "Faculty – 39 Posts",
+        "qualification": "39 Posts",
+        "last_date": "B.Ed, M.Ed, M.Phil/Ph.D",
+        "notification_url": "https://dbrau.ac.in/wp-content/uploads/2026/12/B.Ed-general-notice.pdf",
+        "apply_url": "https://www.dbrau.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-aiims-raebareli-19-12-2619-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.Com, B.Sc, Diploma, ITI",
         "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
         "apply_url": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-iih-08-12-2608-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "08/12/2608/12/2026",
-        "title": "IIH",
-        "post_name": "IIH Vacancy 2026 - 37 Project Interns, Research Assistants and More PostsIIH Vacancy 2026",
-        "vacancies": "Project Interns, Research Assistants and More – 37 Posts",
-        "qualification": "37 Posts",
-        "last_date": "B.Tech/B.E, M.Phil/Ph.D, Post Graduate, B.Arch",
-        "notification_url": "https://nmi.gov.in/downloads/Vacancy_Notice_Project_Interns_NM.pdf",
-        "apply_url": "https://nmi.gov.in",
         "status": "Application Open"
     },
     {
