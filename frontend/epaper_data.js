@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2285817223887257712",
+      "id": "art-top-1551962578500397089",
       "category": "Jobs & Recruitment Desk",
       "title": "TGPSC Technical Recruitment 2026 – Apply Online for 235 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1937203855285850863",
+      "id": "art-top-8769275561155126587",
       "category": "Jobs & Recruitment Desk",
       "title": "RPCAU Recruitment 2026: 42 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1695334636021504433",
+      "id": "art-top-268730584567652918",
       "category": "Jobs & Recruitment Desk",
       "title": "District Commissioner Office, South Salmara Mankachar Recruitment 2026: 19 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8002522918600449637",
+      "id": "art-top-1235903598602344788",
       "category": "Jobs & Recruitment Desk",
       "title": "Kanniyakumari District Child Protection Unit Case Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4796424122268210653",
+      "id": "art-top-3735938571435449655",
       "category": "Jobs & Recruitment Desk",
       "title": "BMC Recruitment 2026 – Apply Offline for 5 Medical Officer, Specialist Medical Consultant Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7609538919194946567",
+      "id": "art-top-4734684934809944693",
       "category": "Jobs & Recruitment Desk",
       "title": "RGI Stenographer Grade I Recruitment 2026 – Apply Offline for 23 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4236100874107394183",
+      "id": "art-top-8228201396914096472",
       "category": "Jobs & Recruitment Desk",
       "title": "JMI Recruitment 2026 – Walkin for 3 Research Associate, Research Assistants Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-397127145014675733",
+      "id": "art-edt-7514325645804573924",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4211763916340612437",
+      "id": "art-edt-3462583703801702462",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -361,19 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-505453588102503486",
+      "id": "art-edt-1281027092562285630",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPESSC TGT admit card 2026 out: Check download link, exam dates, shift timings and important guidelines for candidates",
+      "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
       "tag": "REPORTED",
       "sources": "Education Times",
-      "body": "UPESSC TGT admit card 2026 out: Check download link, exam dates, shift timings and important guidelines for candidates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 11 hours ago"
+        "Published: 26 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3912318068125607904",
+      "id": "art-edt-7102768753364067451",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6598533591283603658",
+      "id": "art-edt-5954284266256992664",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
@@ -397,31 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8757725710473407609",
+      "id": "art-edt-6173630817174963944",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPESSC TGT Admit Card 2026 out, commission dismisses exam cancellation rumours ahead of December test",
+      "title": "UPESSC TGT admit card 2026 out: Check download link, exam dates, shift timings and important guidelines for candidates",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "UPESSC TGT Admit Card 2026 out, commission dismisses exam cancellation rumours ahead of December test. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "UPESSC TGT admit card 2026 out: Check download link, exam dates, shift timings and important guidelines for candidates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: India Today",
-        "Published: 12 hours ago"
+        "Source: Education Times",
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-8817022110885526175",
-      "category": "Economy & Industry Hiring",
-      "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
-      "tag": "REPORTED",
-      "sources": "CNBC TV18",
-      "body": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: CNBC TV18",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6390371794293095626",
+      "id": "art-eco-6585003727456521490",
       "category": "Economy & Industry Hiring",
       "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3554659899375814010",
+      "id": "art-eco-5907961636630212184",
+      "category": "Economy & Industry Hiring",
+      "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
+      "tag": "REPORTED",
+      "sources": "CNBC TV18",
+      "body": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: CNBC TV18",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8286547508885727632",
       "category": "Economy & Industry Hiring",
       "title": "India needs a broader domestic feedstock strategy to cut fertiliser imports",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3047213907924134599",
+      "id": "art-eco-8919549888258474652",
       "category": "Economy & Industry Hiring",
       "title": "India’s missing young women: neither learning nor earning",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1606524604078841268",
+      "id": "art-eco-4712936185409073604",
       "category": "Economy & Industry Hiring",
       "title": "Youth outside employment, education and training: India’s gender gap",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2031727764277696351",
+      "id": "art-eco-8272942361330624911",
       "category": "Economy & Industry Hiring",
       "title": "India’s Gen Z hustle for a second paycheck in booming economy",
       "tag": "REPORTED",
@@ -481,7 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5639917082166402958",
+      "id": "art-gov-8200984314912544565",
+      "category": "Governance & Schemes Desk",
+      "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-8404352132275952331",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7563099691137776644",
+      "id": "art-gov-3757678666757746409",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4605852333967588763",
+      "id": "art-gov-6188131164382216324",
       "category": "Governance & Schemes Desk",
       "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
       "tag": "CONFIRMED",
@@ -513,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 6 hours ago"
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-6102453678100779280",
+      "id": "art-gov-1853654120747856245",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts",
       "tag": "CONFIRMED",
@@ -529,19 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3404456607523350063",
-      "category": "Governance & Schemes Desk",
-      "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
-      "tag": "CONFIRMED",
-      "sources": "FlipItMoney",
-      "body": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: FlipItMoney",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-815006296305508770",
+      "id": "art-gov-4335637170424481988",
       "category": "Governance & Schemes Desk",
       "title": "RRB JE CBT 1 Cut Off 2026 OUT: Check Zone-Wise & Category-Wise Qualifying Marks Here",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB JE CBT 1 Cut Off 2026 OUT: Check Zone-Wise & Category-Wise Qualifying Marks Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
       ]
     }
   ]
