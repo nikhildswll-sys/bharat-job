@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "gate-2027"
   ],
   "results": [
+    "railwayicfapprentice",
     "rrb-section-controller-03-2026",
     "rrb-ntpc-graduate-level-2026",
     "ssc-mts-havaldar-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "allahabad-high-court-ro-aro-ca-2026",
     "uppsc-pre-2026",
     "rpsc-assistant-agriculture-engineer-2025",
-    "rssb-reet-mains-upper-teacher-2026",
-    "rssb-forester-2026"
+    "rssb-reet-mains-upper-teacher-2026"
   ],
   "answer_keys": [
     "up-pgt-teacher",
