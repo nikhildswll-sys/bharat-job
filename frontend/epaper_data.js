@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "One Stop Centre Nagapattinam Security II Recruitment 2026 – Apply Offline",
+    "title": "RRB NTPC City Intimation Slip 2026 Out For 31st December, Check Your Exam City and Location",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 21 December 2026",
-    "content": "One Stop Centre Nagapattinam Security II Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 21 December 2026",
+    "content": "RRB NTPC City Intimation Slip 2026 Out For 31st December, Check Your Exam City and Location. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4270473359379896697",
+      "id": "art-top-8240984380538440920",
       "category": "Jobs & Recruitment Desk",
-      "title": "IGH Recruitment 2026: Walk-in for 2 Vacancies",
+      "title": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IGH Recruitment 2026: Walk-in for 2 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Source: Adda247",
+        "Reported: 48 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5872629763149595728",
+      "id": "art-top-1493264209604564285",
       "category": "Jobs & Recruitment Desk",
-      "title": "OUAT Recruitment 2026: Walk-in for 7 Vacancies",
+      "title": "MPSC Group C Exam Date 2026, Check Notification, 16,797 Posts and Exam Schedule",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "OUAT Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "MPSC Group C Exam Date 2026, Check Notification, 16,797 Posts and Exam Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Source: Adda247",
+        "Reported: 14 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6488586670422564707",
+      "id": "art-top-477600737270173365",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Recruitment 2026: 3 Vacancies, Apply Online",
+      "title": "IPPB Recruitment 2026 Out For 285 Associates and Managers Posts, Apply Online Starts Now",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "IPPB Recruitment 2026 Out For 285 Associates and Managers Posts, Apply Online Starts Now. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Source: Adda247",
+        "Reported: 2 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7201697054795904951",
+      "id": "art-top-8259410420727265040",
       "category": "Jobs & Recruitment Desk",
-      "title": "TANUVAS Recruitment 2026: Walk-in for 3 Vacancies",
+      "title": "Odisha Police Constable Apply Online 2026: OUSSSC Special Application Window Date Extended",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TANUVAS Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Odisha Police Constable Apply Online 2026: OUSSSC Special Application Window Date Extended. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2427337530672939437",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NITI Aayog Senior Lead/Lead Recruitment 2026-27 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NITI Aayog Senior Lead/Lead Recruitment 2026-27 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8415520961385050213",
+      "id": "art-top-1452485620324948503",
       "category": "Jobs & Recruitment Desk",
-      "title": "KPTCL Recruitment 2027 - Apply Online for 1375 Junior Station Attendant and Junior Powerman Posts",
+      "title": "CGSSB Forest Guard Recruitment 2026, Apply for 260 Posts, Last Date Today",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KPTCL Recruitment 2027 - Apply Online for 1375 Junior Station Attendant and Junior Powerman Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "CGSSB Forest Guard Recruitment 2026, Apply for 260 Posts, Last Date Today. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Source: Adda247",
+        "Reported: 36 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-160936096194073250",
+      "id": "art-top-7867323464782095629",
       "category": "Jobs & Recruitment Desk",
-      "title": "NABARD Grade A Recruitment 2026 – Apply Online for 158 Assistant Manager Posts",
+      "title": "IBPS Clerk Mains Admit Card 2026 Out, Download Call Letter Link for 27 Dec Exam",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NABARD Grade A Recruitment 2026 – Apply Online for 158 Assistant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "IBPS Clerk Mains Admit Card 2026 Out, Download Call Letter Link for 27 Dec Exam. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Adda247",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7960468658716856566",
+      "id": "art-top-5187991436034609124",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Telangana Police Constable Answer Key 2026 Out, Download TSLPRB Prelims Key By Adda247",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Telangana Police Constable Answer Key 2026 Out, Download TSLPRB Prelims Key By Adda247. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-856637257422814045",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-216494518470005583",
+      "id": "art-edt-2740619698443494502",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Admit Card 2026 OUT at upessc.up.gov.in, know steps to download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8903832645224192240",
+      "id": "art-edt-7284463425367349561",
       "category": "Admit Cards & Exam Desk",
       "title": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-249545540408462800",
+      "id": "art-edt-7484092383624398243",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3495494048847021693",
+      "id": "art-edt-1030847934983846361",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5697695577398919375",
+      "id": "art-edt-5241518626971757496",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC TGT Admit Card 2026 out, commission dismisses exam cancellation rumours ahead of December test",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7191686417159329805",
+      "id": "art-eco-8430893263843660254",
       "category": "Economy & Industry Hiring",
       "title": "India’s missing young women: neither learning nor earning",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-105437468009919496",
+      "id": "art-eco-6158889109398804229",
       "category": "Economy & Industry Hiring",
       "title": "India leads global second-job trend as young workers seek extra income",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7066173194512358135",
+      "id": "art-eco-1724388117408406877",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3017734198226431435",
+      "id": "art-eco-6640514265473852092",
       "category": "Economy & Industry Hiring",
       "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8659981741348680183",
+      "id": "art-eco-6364082155085205898",
       "category": "Economy & Industry Hiring",
       "title": "India Inc’s KRA: Solve the great employment paradox",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1743531325672636657",
+      "id": "art-eco-7621394128719673581",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 21 hours ago"
+        "Timeline: 22 hours ago"
       ]
     },
     {
-      "id": "art-gov-6910880405116832542",
+      "id": "art-gov-7333930365351878912",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Education Times",
-        "Update: 50 minutes ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-5259730482922928019",
+      "id": "art-gov-8455300850415153860",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7910793261825837410",
+      "id": "art-gov-6023399892119400694",
       "category": "Governance & Schemes Desk",
       "title": "Private sector employees in Goa to get job security: CM Sawant",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8830122548689138359",
+      "id": "art-gov-836202679065690138",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1879900596728959935",
+      "id": "art-gov-4630773191717794260",
       "category": "Governance & Schemes Desk",
       "title": "Cong govt fabricating investment, jobs data: Harish",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4983158782841160189",
+      "id": "art-gov-6961075815869662922",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here",
       "tag": "CONFIRMED",
