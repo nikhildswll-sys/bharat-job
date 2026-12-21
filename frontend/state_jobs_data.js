@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-bank-of-maharashtra-21-12-2621-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "21/12/2621/12/2026",
+        "title": "Bank of Maharashtra",
+        "post_name": "Bank of Maharashtra Vacancy 2026 - 500 Generalist Officer PostsBank of Maharashtra Generalist Officer Vacancy 2026",
+        "vacancies": "Generalist Officer – 500 Posts",
+        "qualification": "500 Posts",
+        "last_date": "CA, ICWA",
+        "notification_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+        "apply_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-nabard-21-12-2621-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1130,23 +1147,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, M.E/M.Tech",
         "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtHEMRL17122026.pdf",
         "apply_url": "https://www.drdo.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-bank-of-maharashtra-17-12-2617-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "17/12/2617/12/2026",
-        "title": "Bank of Maharashtra",
-        "post_name": "Bank of Maharashtra Vacancy 2026 - 500 Generalist Officer PostsBank of Maharashtra Generalist Officer Vacancy 2026",
-        "vacancies": "Generalist Officer – 500 Posts",
-        "qualification": "500 Posts",
-        "last_date": "CA, ICWA",
-        "notification_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
-        "apply_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
         "status": "Application Open"
     },
     {
