@@ -6,6 +6,7 @@ window.SARKARI_SLUG_ORDER = {
     "haryana-htet-2027",
     "uppsc-civil-judge-pcs-j-2026",
     "up-police-constable",
+    "nabard-assistant-manager-2027",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "up-police-sub-inspector-dec26",
     "uptet-2027-feb-exam",
@@ -24,8 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "nscl-national-seeds-2026",
     "uksssc-si-other-post-2026",
     "indian-coast-guard-01-2028-batch",
-    "uksssc-police-constable-2026",
-    "bpsc-district-arts-culture-officer-2026"
+    "uksssc-police-constable-2026"
   ],
   "admit_cards": [
     "upessc-up-tgt-07-2026",
