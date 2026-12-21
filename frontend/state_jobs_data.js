@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 10
+        "count": 11
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-rpcau-21-12-2621-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "21/12/2621/12/2026",
+        "title": "RPCAU",
+        "post_name": "RPCAU Vacancy 2026 - 42 Subject Matter Specialist, SMS PostsRPCAU Vacancy 2026",
+        "vacancies": "Subject Matter Specialist, SMS – 42 Posts",
+        "qualification": "42 Posts",
+        "last_date": "Post Graduate, M.Phil/Ph.D",
+        "notification_url": "https://rpcau.ac.in/wp-content/uploads/2026/12/Detailed-advertisement-along-with-General-instructions-and-qualifications.pdf",
+        "apply_url": "https://www.rpcau.ac.in",
         "status": "Application Open"
     },
     {
