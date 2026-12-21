@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "upcisb-cooperative-bank-2026"
   ],
   "results": [
+    "ssc-delhi-police-constable-executive-2026",
     "railwayicfapprentice",
     "rrb-section-controller-03-2026",
     "rrb-ntpc-graduate-level-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-chte-2025",
     "allahabad-high-court-ro-aro-ca-2026",
     "uppsc-pre-2026",
-    "rpsc-assistant-agriculture-engineer-2025",
-    "rssb-reet-mains-upper-teacher-2026"
+    "rpsc-assistant-agriculture-engineer-2025"
   ],
   "answer_keys": [
     "up-pgt-teacher",
