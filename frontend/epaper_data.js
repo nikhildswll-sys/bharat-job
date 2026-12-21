@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4271875085208308368",
+      "id": "art-top-5503715961522909413",
       "category": "Jobs & Recruitment Desk",
       "title": "AIC-IIIM Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4304751712977910792",
+      "id": "art-top-8536933953279778584",
       "category": "Jobs & Recruitment Desk",
       "title": "NABARD Grade A Recruitment 2026 – Apply Online for 158 Assistant Manager Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NABARD Grade A Recruitment 2026 – Apply Online for 158 Assistant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3865420401617120772",
+      "id": "art-top-5754446801013934340",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Kozhikode Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8029133829959812890",
+      "id": "art-top-3558418748422125045",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NCPCR Recruitment 2026 – Apply Offline for 6 Young Professional, Junior Consultant and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NCPCR Recruitment 2026 – Apply Offline for 6 Young Professional, Junior Consultant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 34 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4743212005098994934",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PGIMER Deputy Director Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PGIMER Deputy Director Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4744804116243273166",
       "category": "Jobs & Recruitment Desk",
       "title": "508 Army Base Workshop Apprentice Recruitment 2026 – Apply Online for ITI Trade Apprentice",
       "tag": "CONFIRMED",
@@ -298,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1037100698860107405",
+      "id": "art-top-8411438115824671196",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CRRI Young Professional-II (YP-II) Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -311,33 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6351370322071175702",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NLC Apprentice Recruitment 2027 – Apply Online for 544 Graduate & Technician Apprentice Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NLC Apprentice Recruitment 2027 – Apply Online for 544 Graduate & Technician Apprentice Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "id": "art-edt-1956932185781108108",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Source: NDTV",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-top-5155764911042541233",
-      "category": "Jobs & Recruitment Desk",
-      "title": "LHMC Senior Resident Recruitment 2026 – Apply Offline for 183 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "LHMC Senior Resident Recruitment 2026 – Apply Offline for 183 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "id": "art-edt-109702481545998776",
+      "category": "Admit Cards & Exam Desk",
+      "title": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 39 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Source: Education Times",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-4483960067064074995",
+      "id": "art-edt-5941376454414215430",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2908570029338427573",
+      "category": "Admit Cards & Exam Desk",
+      "title": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Published: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8000729539020498034",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPESSC TGT Admit Card 2026 released, commission dismisses exam cancellation rumours ahead of December tes",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "UPESSC TGT Admit Card 2026 released, commission dismisses exam cancellation rumours ahead of December tes. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-833511259137504387",
+      "category": "Admit Cards & Exam Desk",
+      "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "IBPS Clerk Main Admit Card 2026 Out: Check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3478134314240012318",
       "category": "Economy & Industry Hiring",
       "title": "India leads global second-job trend as young workers seek extra income",
       "tag": "REPORTED",
@@ -349,31 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7243118163488368061",
-      "category": "Economy & Industry Hiring",
-      "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
-      "tag": "REPORTED",
-      "sources": "Exchange4Media",
-      "body": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Exchange4Media",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8812118279093660778",
-      "category": "Economy & Industry Hiring",
-      "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-758495819699623379",
+      "id": "art-eco-5929956507300786764",
       "category": "Economy & Industry Hiring",
       "title": "India Inc’s KRA: Solve the great employment paradox",
       "tag": "REPORTED",
@@ -385,7 +433,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-711836083447688436",
+      "id": "art-eco-6339034139040644594",
+      "category": "Economy & Industry Hiring",
+      "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
+      "tag": "REPORTED",
+      "sources": "Exchange4Media",
+      "body": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Exchange4Media",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7466299806146069507",
+      "category": "Economy & Industry Hiring",
+      "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9164726658763416588",
       "category": "Economy & Industry Hiring",
       "title": "Women's aid, free power, jobs in Congress's vows for Punjab | India News",
       "tag": "REPORTED",
@@ -397,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-571015592412899730",
+      "id": "art-eco-7403940509026413737",
       "category": "Economy & Industry Hiring",
       "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
@@ -409,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5410448991382681220",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 29 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-7888342651022463027",
+      "id": "art-gov-1946764582395746112",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here",
       "tag": "CONFIRMED",
@@ -433,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1280304663361154426",
+      "id": "art-gov-6651968197461691397",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved",
       "tag": "CONFIRMED",
@@ -445,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8306374838432884068",
+      "id": "art-gov-1782997545344229471",
       "category": "Governance & Schemes Desk",
       "title": "Private sector employees in Goa to get job security: CM Sawant",
       "tag": "CONFIRMED",
@@ -457,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3563622515018896497",
+      "id": "art-gov-3355103427755311739",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -469,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4201256757105931174",
+      "id": "art-gov-2746101211617932500",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here",
       "tag": "CONFIRMED",
@@ -477,7 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: India Today",
-        "Update: 48 minutes ago"
+        "Update: 58 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-1284160207134267010",
+      "category": "Governance & Schemes Desk",
+      "title": "INI-CET January 2027 Round 1 Seat Allotment Out",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "INI-CET January 2027 Round 1 Seat Allotment Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 17 hours ago"
       ]
     }
   ]

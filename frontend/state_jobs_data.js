@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 1
+        "count": 2
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1266,6 +1266,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E",
         "notification_url": "https://www.mahametro.org/pdf/Advt%2009_2026_OnM%20Proj.pdf",
         "apply_url": "https://www.mahametro.org/pdf/Advt%2009_2026_OnM%20Proj.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-pstcl-21-12-2621-12-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "21/12/2621/12/2026",
+        "title": "PSTCL",
+        "post_name": "PSTCL Vacancy 2026 - 40 Graduate and Technician Apprentices PostsPSTCL Vacancy 2026",
+        "vacancies": "Graduate and Technician Apprentices – 40 Posts",
+        "qualification": "40 Posts",
+        "last_date": "Diploma, B.Tech/B.E, B.Sc, B.Com, B.A",
+        "notification_url": "https://sssb.punjab.gov.in",
+        "apply_url": "https://sssb.punjab.gov.in",
         "status": "Application Open"
     },
     {
