@@ -55,10 +55,10 @@ window.SARKARI_SLUG_ORDER = {
     "upcisb-cooperative-bank-2026"
   ],
   "results": [
+    "rrb-ntpc-graduate-level-2026",
     "ssc-delhi-police-constable-executive-2026",
     "railwayicfapprentice",
     "rrb-section-controller-03-2026",
-    "rrb-ntpc-graduate-level-2026",
     "ssc-mts-havaldar-2026",
     "airforce-group-y-medical-assistant-airmen-intake-02-2027",
     "indian-airforce-agniveer-vayu-intake-02-2027",
