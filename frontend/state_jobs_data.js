@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-nabard-21-12-2621-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "21/12/2621/12/2026",
+        "title": "NABARD",
+        "post_name": "NABARD Vacancy 2026 - 158 Assistant Manager Grade A PostsNABARD Assistant Manager Grade A Vacancy 2026",
+        "vacancies": "Assistant Manager Grade A – 158 Posts",
+        "qualification": "158 Posts",
+        "last_date": "Any Bachelors Degree, Any Post Graduate, MBA/PGDM, M.Phil/Ph.D",
+        "notification_url": "https://mpsc.gov.in",
+        "apply_url": "https://mpsc.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sub-divisional-magistrate-office-pa-20-12-2620-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E",
         "notification_url": "https://www.mahametro.org/pdf/Advt%2009_2026_OnM%20Proj.pdf",
         "apply_url": "https://www.mahametro.org/pdf/Advt%2009_2026_OnM%20Proj.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-akola-district-administration-16-12-2616-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "16/12/2616/12/2026",
-        "title": "Akola District Administration",
-        "post_name": "Akola District Administration Vacancy 2026 - 80 Mahasul Sevak (Kotwal) PostsAkola District Administration Mahasul Sevak (Kotwal) Vacancy 2026",
-        "vacancies": "Mahasul Sevak (Kotwal) – 80 Posts",
-        "qualification": "80 Posts",
-        "last_date": "4th",
-        "notification_url": "https://cdn.s3waas.gov.in/s3f0e52b27a7a5d6a1a87373dffa53dbe5/uploads/2026/12/17973373515646.pdf",
-        "apply_url": "https://akola.gov.in",
         "status": "Application Open"
     },
     {
