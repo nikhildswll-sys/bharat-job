@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "22 Dec 2026 | 03:51 AM IST",
+    "timestamp": "22 Dec 2026 | 04:01 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,18 +61,18 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 98.88,
-            "change": "+0.42",
-            "percent": "+0.43%",
+            "rate": 98.9,
+            "change": "+0.44",
+            "percent": "+0.44%",
             "is_up": true
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 117.96,
+            "rate": 117.97,
             "change": "+0.12",
-            "percent": "+0.10%",
+            "percent": "+0.11%",
             "is_up": true
         },
         {
@@ -81,32 +81,32 @@ window.ROZGAR_MARKET = {
             "symbol": "د.إ",
             "rate": 25.1,
             "change": "+0.02",
-            "percent": "+0.08%",
+            "percent": "+0.07%",
             "is_up": true
         },
         {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.25,
-            "change": "+0.27",
-            "percent": "+0.42%",
+            "rate": 64.26,
+            "change": "+0.28",
+            "percent": "+0.44%",
             "is_up": true
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 59.94,
-            "change": "+0.29",
-            "percent": "+0.49%",
+            "rate": 59.95,
+            "change": "+0.30",
+            "percent": "+0.51%",
             "is_up": true
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 71.02,
+            "rate": 71.03,
             "change": "+0.17",
             "percent": "+0.24%",
             "is_up": true
