@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrvunl-je-junior-assistant-2026"
   ],
   "results": [
+    "rrb-je-2026",
     "rrb-ntpc-graduate-level-2026",
     "ssc-delhi-police-constable-executive-2026",
     "railwayicfapprentice",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "uptet-2026",
     "ssc-chte-2025",
     "allahabad-high-court-ro-aro-ca-2026",
-    "uppsc-pre-2026",
-    "rpsc-assistant-agriculture-engineer-2025"
+    "uppsc-pre-2026"
   ],
   "answer_keys": [
     "up-pgt-teacher",
@@ -102,7 +102,6 @@ window.SARKARI_SLUG_ORDER = {
     "ctet-september",
     "asrb-icar-technical-assistant",
     "uppsc-various-posts",
-    "rrb-je",
     "bpsc-school-teacher-tre-4-0",
     "aai-junior-executive-manager",
     "nielit-ccc-exam",

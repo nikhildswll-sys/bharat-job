@@ -1,6 +1,6 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "21 December 2026, 12:01 IST",
-  "total": 8,
+  "updated_at": "21 December 2026, 12:11 IST",
+  "total": 7,
   "syllabus": [
     {
       "title": "CTET Exam Admit Card 2026",
@@ -33,19 +33,6 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/uppsc-various-posts-2026/",
       "slug": "uppsc-various-posts",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "RRB Junior Engineer JE Answer Key 2026",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/rrb-je-2026/",
-      "slug": "rrb-je",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",
