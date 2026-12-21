@@ -1303,6 +1303,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-ccl-21-12-2621-12-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "21/12/2621/12/2026",
+        "title": "CCL",
+        "post_name": "CCL Vacancy 2026 - 1181 Apprentice PostsCCL Apprentice Vacancy 2026",
+        "vacancies": "Apprentice – 1181 Posts",
+        "qualification": "1181 Posts",
+        "last_date": "B.A, B.Com, B.Sc, LLB, Diploma, ITI, 12TH, 10TH",
+        "notification_url": "https://www.apprenticeshipindia.gov.in/",
+        "apply_url": "https://www.apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-csir-cimfr-18-12-2618-12-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, MS/MD",
         "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_Professor_Associate_Professor_Assistant_Professor_Senior_Residents_on_a_contract_basis_at_ESIC_Medical_College_and_Hospital_Ranchi_Jharkhand_1797599173.pdf",
         "apply_url": "https://esic.gov.in/recruitments",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-ccl-03-12-2603-12-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "03/12/2603/12/2026",
-        "title": "CCL",
-        "post_name": "CCL Vacancy 2026 - 1181 Apprentice PostsCCL Apprentice Vacancy 2026",
-        "vacancies": "Apprentice – 1181 Posts",
-        "qualification": "1181 Posts",
-        "last_date": "10TH, 12TH, B.A, B.Com, B.Sc, Diploma, ITI, LLB",
-        "notification_url": "https://www.apprenticeshipindia.gov.in/",
-        "apply_url": "https://www.apprenticeshipindia.gov.in/",
         "status": "Application Open"
     },
     {

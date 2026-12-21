@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-district-arts-culture-officer-2026"
   ],
   "admit_cards": [
+    "sidbi-asst-manager-nov23",
     "upessc-up-tgt-07-2026",
     "rrb-ntpc-graduate-level-2026",
     "ibps-clerk-16th-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "hssc-constable-01-2026",
     "cisf-paramadical-june-2026",
     "rrvunl-je-junior-assistant-2026",
-    "upcisb-cooperative-bank-2026",
-    "gate-2027"
+    "upcisb-cooperative-bank-2026"
   ],
   "results": [
     "railwayicfapprentice",
