@@ -5,9 +5,6 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-group-d-2027",
     "up-police-constable",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
-    "iocl-panipath-refinary-apprentice-2026",
-    "exim-bank-mt-manager-2026",
-    "sbi-sco-rajbhasha-adhikari-2026",
     "uptet-2027-feb-exam",
     "haryana-htet-2027",
     "indian-navy-102-b-tech-july-2027",
@@ -25,7 +22,10 @@ window.SARKARI_SLUG_ORDER = {
     "nscl-national-seeds-2026",
     "uksssc-si-other-post-2026",
     "indian-coast-guard-01-2028-batch",
-    "uksssc-police-constable-2026"
+    "uksssc-police-constable-2026",
+    "bpsc-district-arts-culture-officer-2026",
+    "bpsc-exploration-excavation-officer-assistant-director-2026",
+    "up-tablet-laptop-e-kyc-portal-2026"
   ],
   "admit_cards": [
     "upessc-up-tgt-07-2026",
