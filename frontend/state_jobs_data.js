@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-mahavitaran-latur-21-12-2621-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "21/12/2621/12/2026",
+        "title": "Mahavitaran Latur",
+        "post_name": "Mahavitaran Latur Vacancy 2026 - 46 Apprentice PostsMahavitaran Latur Apprentice Vacancy 2026",
+        "vacancies": "Apprentice – 46 Posts",
+        "qualification": "46 Posts",
+        "last_date": "ITI",
+        "notification_url": "https://www.apprenticeshipindia.gov.in",
+        "apply_url": "https://www.apprenticeshipindia.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-bank-of-maharashtra-21-12-2621-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 4th",
         "notification_url": "https://cdn.s3waas.gov.in/s3a9a1d5317a33ae8cef33961c34144f84/uploads/2026/12/17973981722855.pdf",
         "apply_url": "https://palghar.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-maha-metro-16-12-2616-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "16/12/2616/12/2026",
-        "title": "MAHA-Metro",
-        "post_name": "MAHA-Metro Vacancy 2026 - 41 Section Engineer, Assistant Manager and More PostsMAHA-Metro Vacancy 2026",
-        "vacancies": "Section Engineer, Assistant Manager and More – 41 Posts",
-        "qualification": "41 Posts",
-        "last_date": "B.Tech/B.E",
-        "notification_url": "https://www.mahametro.org/pdf/Advt%2009_2026_OnM%20Proj.pdf",
-        "apply_url": "https://www.mahametro.org/pdf/Advt%2009_2026_OnM%20Proj.pdf",
         "status": "Application Open"
     },
     {
