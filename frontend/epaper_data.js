@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3580587048879737011",
+      "id": "art-top-2888315519520973653",
       "category": "Jobs & Recruitment Desk",
       "title": "Nagapattinam District Security II Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5661380628634390017",
+      "id": "art-top-6653760082757761626",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RU Recruitment 2026 – Apply Online for 123 Graduate Apprenticeship Training Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RU Recruitment 2026 – Apply Online for 123 Graduate Apprenticeship Training Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5767544922557335731",
       "category": "Jobs & Recruitment Desk",
       "title": "IUCTE Research Assistant (RA - 1) Recruitment 2026: 4 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IUCTE Research Assistant (RA - 1) Recruitment 2026: 4 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 50 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4921198671179469783",
+      "id": "art-top-7796738610729223233",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Ranchi Manager (Academics) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,30 +293,17 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIM Ranchi Manager (Academics) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3077704694176506131",
+      "id": "art-top-4635976443025490317",
       "category": "Jobs & Recruitment Desk",
-      "title": "GSSTFDCL Multi Tasking Staff Recruitment 2026 – Apply Offline",
+      "title": "BSLC Doctor Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "GSSTFDCL Multi Tasking Staff Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-367646426165621198",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DME Kerala EEG Technician Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DME Kerala EEG Technician Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "BSLC Doctor Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 11 minutes ago",
@@ -311,12 +311,25 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7158713789739090209",
+      "id": "art-top-5651575703180325084",
       "category": "Jobs & Recruitment Desk",
-      "title": "IPGMER Recruitment 2026: Walk-in for 3 Vacancies",
+      "title": "DME Kerala EEG Technician Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IPGMER Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "DME Kerala EEG Technician Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2865496343826669014",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GSSTFDCL Multi Tasking Staff Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GSSTFDCL Multi Tasking Staff Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 3 hours ago",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6903354642539057020",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NeGD Technical Lead Recruitment 2026 – Apply Online for 3 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NeGD Technical Lead Recruitment 2026 – Apply Online for 3 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5452340113591602131",
+      "id": "art-edt-7629344431223029337",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3399155558477843605",
+      "id": "art-edt-1417421265502280176",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2280295026684828191",
+      "id": "art-edt-3311680658701909487",
       "category": "Admit Cards & Exam Desk",
       "title": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1221177042572894241",
+      "id": "art-edt-930254336158736512",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5047729359787860889",
+      "id": "art-edt-2151765768936638851",
       "category": "Admit Cards & Exam Desk",
       "title": "Simultala Awasiya Vidyalaya Class 6 Exam 2026: Check BSEB main test schedule and admit card download link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8093356897794886674",
+      "id": "art-edt-5092126184296716052",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-1026180298651107590",
+      "id": "art-eco-3277143235788352663",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6151177816066377802",
+      "id": "art-eco-8240828387604161322",
       "category": "Economy & Industry Hiring",
       "title": "Youth outside employment, education and training: India’s gender gap",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8250158686909243200",
+      "id": "art-eco-5335012659516874294",
       "category": "Economy & Industry Hiring",
       "title": "India’s missing young women: neither learning nor earning",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8437885599607214940",
+      "id": "art-eco-8398191951974191814",
       "category": "Economy & Industry Hiring",
       "title": "India’s Gen Z hustle for a second paycheck in booming economy",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s Gen Z hustle for a second paycheck in booming economy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-4926210608810142900",
+      "id": "art-eco-5687370793807389168",
       "category": "Economy & Industry Hiring",
       "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8846459869336612818",
+      "id": "art-eco-5906758133351628752",
       "category": "Economy & Industry Hiring",
       "title": "SpiceJet employees protest at Gurugram HQ over salary delays, PF dues and job security fears | India News",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SpiceJet employees protest at Gurugram HQ over salary delays, PF dues and job security fears | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Hindustan Times",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-1628501591550819886",
+      "id": "art-gov-7023055684639473302",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 3 hours ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-6342979161796438721",
+      "id": "art-gov-2687384910230785926",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 26 minutes ago"
+        "Update: 36 minutes ago"
       ]
     },
     {
-      "id": "art-gov-7717746873784394419",
+      "id": "art-gov-8054347829362948172",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8394819056161651352",
+      "id": "art-gov-7849721615981640253",
       "category": "Governance & Schemes Desk",
       "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8748391847711919008",
+      "id": "art-gov-7409915796810514016",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5269082273535824948",
+      "id": "art-gov-9013509421563125745",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",

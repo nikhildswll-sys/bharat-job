@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 4
+        "count": 5
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -1334,6 +1334,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI",
         "notification_url": "https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27-FINAL(1)-30_11_2026_04_33_05.pdf",
         "apply_url": "https://www.apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "jharkhand-ru-21-12-2621-12-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "21/12/2621/12/2026",
+        "title": "RU",
+        "post_name": "RU Vacancy 2026 - 123 Graduate Apprenticeship Training PostsRU Graduate Apprenticeship Training Vacancy 2026",
+        "vacancies": "Graduate Apprenticeship Training – 123 Posts",
+        "qualification": "123 Posts",
+        "last_date": "B.Sc, B.Com, B.A, B.B.A, BCA",
+        "notification_url": "https://ranchiuniversity.ac.in/assets/notification/advertisement-online-applications-graduate-apprenticeship-training-ranchi-university.pdf",
+        "apply_url": "https://dhteapprenticeship.jharkhand.gov.in",
         "status": "Application Open"
     },
     {
