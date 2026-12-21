@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "DHFWS Howrah Recruitment 2026: 10 Ayush Doctor & Multipurpose Worker Posts",
+    "title": "DHFWS Recruitment 2026: 8 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 22 December 2026",
-    "content": "DHFWS Howrah Recruitment 2026: 10 Ayush Doctor & Multipurpose Worker Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "DHFWS Recruitment 2026: 8 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3755437026734337562",
+      "id": "art-top-2968452616491160865",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DHFWS Howrah Recruitment 2026 – Apply Online for 10 Ayush Doctor, Multipurpose Worker Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DHFWS Howrah Recruitment 2026 – Apply Online for 10 Ayush Doctor, Multipurpose Worker Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-9085551124410403135",
       "category": "Jobs & Recruitment Desk",
       "title": "TGPSC Technical Recruitment 2026 – Apply Online for 235 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3524060492439163832",
+      "id": "art-top-6921618260533054039",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Krishna District ASHA Recruitment 2026 – Apply Offline for 28 Posts",
       "tag": "CONFIRMED",
@@ -272,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7049027508796053434",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RPCAU Recruitment 2026: 42 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RPCAU Recruitment 2026: 42 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2154532361191278849",
+      "id": "art-top-1976883880948730747",
       "category": "Jobs & Recruitment Desk",
       "title": "District Commissioner Office, South Salmara Mankachar Recruitment 2026: 19 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -298,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8445569322173449031",
+      "id": "art-top-5642338847935419785",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RPCAU Recruitment 2026: 42 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RPCAU Recruitment 2026: 42 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5093663954824647080",
       "category": "Jobs & Recruitment Desk",
       "title": "Kanniyakumari District Child Protection Unit Case Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5445880195583180745",
+      "id": "art-top-1574581676479609113",
       "category": "Jobs & Recruitment Desk",
       "title": "BMC Recruitment 2026 – Apply Offline for 5 Medical Officer, Specialist Medical Consultant Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4054705247031169050",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RGI Stenographer Grade I Recruitment 2026 – Apply Offline for 23 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RGI Stenographer Grade I Recruitment 2026 – Apply Offline for 23 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1286678728997111620",
+      "id": "art-edt-8938227940413561341",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-7217874535639512829",
+      "id": "art-edt-1000922500701637508",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8106051306597332626",
+      "id": "art-edt-4572364727513908874",
       "category": "Admit Cards & Exam Desk",
       "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-2032320324308134889",
+      "id": "art-edt-1991043374537639971",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6012348753303277329",
+      "id": "art-edt-2121099495183433275",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8338633071964609932",
+      "id": "art-edt-1469757563986003942",
       "category": "Admit Cards & Exam Desk",
-      "title": "Simultala Awasiya Vidyalaya Class 6 Exam 2026: Check BSEB main test schedule and admit card download link",
+      "title": "UPESSC TGT admit card 2026 out: Check download link, exam dates, shift timings and important guidelines for candidates",
       "tag": "REPORTED",
       "sources": "Education Times",
-      "body": "Simultala Awasiya Vidyalaya Class 6 Exam 2026: Check BSEB main test schedule and admit card download link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UPESSC TGT admit card 2026 out: Check download link, exam dates, shift timings and important guidelines for candidates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 7 hours ago"
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-1985966125022226291",
+      "id": "art-eco-6589531055606830849",
       "category": "Economy & Industry Hiring",
       "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI is squeezing India's entry-level IT jobs as evidence mounts globally. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Quartz India",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-9212332411422661171",
+      "id": "art-eco-1835620840054318370",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-432055708027560433",
+      "id": "art-eco-6353449482881292032",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3812454634624907788",
+      "id": "art-eco-5438121689920404965",
       "category": "Economy & Industry Hiring",
       "title": "India needs a broader domestic feedstock strategy to cut fertiliser imports",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India needs a broader domestic feedstock strategy to cut fertiliser imports. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-1899758059408915477",
+      "id": "art-eco-6715237022408230183",
       "category": "Economy & Industry Hiring",
       "title": "Youth outside employment, education and training: India’s gender gap",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3665804268089980054",
+      "id": "art-eco-5065714252607070205",
       "category": "Economy & Industry Hiring",
       "title": "India’s missing young women: neither learning nor earning",
       "tag": "REPORTED",
@@ -477,79 +477,79 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s missing young women: neither learning nor earning. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hindu",
-        "Timeline: 18 hours ago"
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-2550404486906653015",
+      "id": "art-gov-4624087733307675414",
       "category": "Governance & Schemes Desk",
-      "title": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported",
+      "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
-      "sources": "The Policy Edge",
-      "body": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Policy Edge",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-342165958008479909",
-      "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
-      "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Press Information Bureau",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7782644294089164353",
-      "category": "Governance & Schemes Desk",
-      "title": "PM Modi distributes over 51,000 appointment letters at 20th Rozgar Mela",
-      "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "PM Modi distributes over 51,000 appointment letters at 20th Rozgar Mela. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: DD News",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-838851940858832724",
-      "category": "Governance & Schemes Desk",
-      "title": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts-",
-      "tag": "CONFIRMED",
-      "sources": "KNS – Kashmir News Service",
-      "body": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts-. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: KNS – Kashmir News Service",
+        "Source: Career Power",
         "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-8163870843012034163",
+      "id": "art-gov-1849853934074994678",
       "category": "Governance & Schemes Desk",
-      "title": "Delhi government plans career centres, overseas job-market training for youth",
+      "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "Delhi government plans career centres, overseas job-market training for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Hindu",
-        "Update: 20 hours ago"
+        "Source: Sakshi Education",
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-3589201537539275468",
+      "id": "art-gov-2580014221021870467",
       "category": "Governance & Schemes Desk",
-      "title": "Over 1.47 Lakh Youth Trained Under PMKVY in Jammu Kashmir in Five Years, Only 4,943 Apprentices Engaged",
+      "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
-      "sources": "Kashmir Life",
-      "body": "Over 1.47 Lakh Youth Trained Under PMKVY in Jammu Kashmir in Five Years, Only 4,943 Apprentices Engaged. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Education Times",
+      "body": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Kashmir Life",
-        "Update: 10 hours ago"
+        "Source: Education Times",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4809386922896266791",
+      "category": "Governance & Schemes Desk",
+      "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7827678563442530376",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
+      "tag": "CONFIRMED",
+      "sources": "FlipItMoney",
+      "body": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FlipItMoney",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2292442583639911919",
+      "category": "Governance & Schemes Desk",
+      "title": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 22 hours ago"
       ]
     }
   ]
