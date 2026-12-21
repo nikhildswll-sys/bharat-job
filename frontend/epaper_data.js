@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-760814904583004246",
+      "id": "art-top-3938642026793452380",
       "category": "Jobs & Recruitment Desk",
       "title": "RPCAU Recruitment 2026: 42 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8851559711100474906",
+      "id": "art-top-5643428874074974474",
       "category": "Jobs & Recruitment Desk",
       "title": "District Commissioner Office, South Salmara Mankachar Recruitment 2026: 19 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7293559746068978826",
+      "id": "art-top-3130768598690984099",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NHM Krishna District ASHA Recruitment 2026 – Apply Offline for 28 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHM Krishna District ASHA Recruitment 2026 – Apply Offline for 28 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 30 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3266539508470636035",
       "category": "Jobs & Recruitment Desk",
       "title": "Kanniyakumari District Child Protection Unit Case Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2004454889528909583",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NHM Krishna District ASHA Recruitment 2026 – Apply Offline for 28 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NHM Krishna District ASHA Recruitment 2026 – Apply Offline for 28 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4917623202770006166",
+      "id": "art-top-4796909933967293357",
       "category": "Jobs & Recruitment Desk",
       "title": "BMC Recruitment 2026: 5 Medical Officer & Specialist Medical Consultant Posts",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BMC Recruitment 2026: 5 Medical Officer & Specialist Medical Consultant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5196899733673228442",
+      "id": "art-top-1868011082380644051",
       "category": "Jobs & Recruitment Desk",
       "title": "RGI Stenographer Grade I Recruitment 2026 – Apply Offline for 23 Posts",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RGI Stenographer Grade I Recruitment 2026 – Apply Offline for 23 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2370504755713562391",
+      "id": "art-top-7176421545526113523",
       "category": "Jobs & Recruitment Desk",
       "title": "Nagapattinam District Security II Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,91 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5845540878566024613",
+      "id": "art-edt-7440133443025469437",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC 2029 Alongside Graduation with Prarambh 3.0?",
+      "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC 2029 Alongside Graduation with Prarambh 3.0?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
+        "Source: Jagran Josh",
+        "Published: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8005604086512244123",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
         "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-7621983575612892857",
+      "id": "art-edt-3517871306467096864",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Prelims Geography Strategy 2027",
+      "title": "UPESSC TGT admit card 2026 out: Check download link, exam dates, shift timings and important guidelines for candidates",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC Prelims Geography Strategy 2027. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "UPESSC TGT admit card 2026 out: Check download link, exam dates, shift timings and important guidelines for candidates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 3 hours ago"
+        "Source: Education Times",
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-3408148140075841758",
+      "id": "art-edt-2133370271682396919",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC EPFO APFC Answer Key 2026 Out (Unofficial) PDF, Response Sheet and Objection Status",
+      "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC EPFO APFC Answer Key 2026 Out (Unofficial) PDF, Response Sheet and Objection Status. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 2 hours ago"
+        "Source: NDTV",
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-5522730275889963287",
+      "id": "art-edt-8244216501241568849",
       "category": "Admit Cards & Exam Desk",
-      "title": "How Can Class 12 Students Plan Their UPSC 2029 Journey with Prarambh 3.0?",
+      "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "How Can Class 12 Students Plan Their UPSC 2029 Journey with Prarambh 3.0?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
+        "Source: Moneycontrol.com",
         "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-5080015286361612245",
+      "id": "art-edt-9012989820808497279",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC EPFO APFC Expected Cut Off 2026 Out, Check Category-Wise Marks",
+      "title": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC EPFO APFC Expected Cut Off 2026 Out, Check Category-Wise Marks. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Career Power",
+      "body": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 16 minutes ago"
+        "Source: Career Power",
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-9197542076319248243",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 1 Result 2026 Out – Download Prelims Merit List PDF, 1025 Candidates Shortlisted",
-      "tag": "REPORTED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNPSC Group 1 Result 2026 Out – Download Prelims Merit List PDF, 1025 Candidates Shortlisted. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3649712867498657710",
-      "category": "Economy & Industry Hiring",
-      "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
-      "tag": "REPORTED",
-      "sources": "Quartz India",
-      "body": "AI is squeezing India's entry-level IT jobs as evidence mounts globally. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Quartz India",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7873783773319350189",
+      "id": "art-eco-3260300898038373625",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5578022997876922270",
+      "id": "art-eco-9029824189157363395",
+      "category": "Economy & Industry Hiring",
+      "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
+      "tag": "REPORTED",
+      "sources": "Quartz India",
+      "body": "AI is squeezing India's entry-level IT jobs as evidence mounts globally. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Quartz India",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8675555428179394476",
       "category": "Economy & Industry Hiring",
       "title": "India needs a broader domestic feedstock strategy to cut fertiliser imports",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6934606591748250396",
+      "id": "art-eco-1338042743429469148",
       "category": "Economy & Industry Hiring",
       "title": "India’s missing young women: neither learning nor earning",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1589707288663805272",
+      "id": "art-eco-6792827983571185903",
       "category": "Economy & Industry Hiring",
       "title": "Youth outside employment, education and training: India’s gender gap",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Youth outside employment, education and training: India’s gender gap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Vision IAS",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-256513677163766479",
+      "id": "art-eco-5129232210664136083",
       "category": "Economy & Industry Hiring",
       "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
       "tag": "REPORTED",
@@ -478,6 +478,78 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Exchange4Media",
         "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-938972943215538918",
+      "category": "Governance & Schemes Desk",
+      "title": "Telangana explores job opportunities for youth in Japan",
+      "tag": "CONFIRMED",
+      "sources": "The Hindu",
+      "body": "Telangana explores job opportunities for youth in Japan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Hindu",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1607085822553478282",
+      "category": "Governance & Schemes Desk",
+      "title": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported",
+      "tag": "CONFIRMED",
+      "sources": "The Policy Edge",
+      "body": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Policy Edge",
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7187464617253456922",
+      "category": "Governance & Schemes Desk",
+      "title": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts-",
+      "tag": "CONFIRMED",
+      "sources": "KNS – Kashmir News Service",
+      "body": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts-. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: KNS – Kashmir News Service",
+        "Update: 40 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-6522849007226773494",
+      "category": "Governance & Schemes Desk",
+      "title": "Empowering Youth, Transforming India",
+      "tag": "CONFIRMED",
+      "sources": "Press Information Bureau",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Press Information Bureau",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5583117077078486809",
+      "category": "Governance & Schemes Desk",
+      "title": "Over 1.47 Lakh Youth Trained Under PMKVY in Jammu Kashmir in Five Years, Only 4,943 Apprentices Engaged",
+      "tag": "CONFIRMED",
+      "sources": "Kashmir Life",
+      "body": "Over 1.47 Lakh Youth Trained Under PMKVY in Jammu Kashmir in Five Years, Only 4,943 Apprentices Engaged. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Kashmir Life",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5896333773893275839",
+      "category": "Governance & Schemes Desk",
+      "title": "Empowered youth, stronger nation: How India’s Amrit Peedhi is shaping the road to Viksit Bharat 2047",
+      "tag": "CONFIRMED",
+      "sources": "DD News",
+      "body": "Empowered youth, stronger nation: How India’s Amrit Peedhi is shaping the road to Viksit Bharat 2047. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: DD News",
+        "Update: 14 hours ago"
       ]
     }
   ]
