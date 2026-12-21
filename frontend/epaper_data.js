@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4122251358339643846",
+      "id": "art-top-6395826787784212199",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager - Architect Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GeM Manager - Architect Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6933564413543344563",
+      "id": "art-top-8120063650406503886",
       "category": "Jobs & Recruitment Desk",
       "title": "IGH Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3083847415293538142",
+      "id": "art-top-4998443531012700736",
       "category": "Jobs & Recruitment Desk",
       "title": "ACMS Recruitment 2026: 9 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ACMS Recruitment 2026: 9 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1426205851145562656",
+      "id": "art-top-5680000424163702860",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GeM Senior Manager/ Chief Manager - Cloud & Automation Lead Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GeM Senior Manager/ Chief Manager - Cloud & Automation Lead Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1323790544590900047",
       "category": "Jobs & Recruitment Desk",
       "title": "OUAT Recruitment 2026: Walk-in for 7 Vacancies",
       "tag": "CONFIRMED",
@@ -298,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5665749963047505411",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GeM Senior Manager/ Chief Manager - Cloud & Automation Lead Recruitment 2026: Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GeM Senior Manager/ Chief Manager - Cloud & Automation Lead Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1090517699361361372",
+      "id": "art-top-1621395221110478728",
       "category": "Jobs & Recruitment Desk",
       "title": "Nagaland Police Constable GD Recruitment 2026 Notification Out - Apply Online for 1,137 Posts",
       "tag": "CONFIRMED",
@@ -324,20 +324,32 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4492496942404504277",
+      "id": "art-top-2118508733678948869",
       "category": "Jobs & Recruitment Desk",
-      "title": "Guwahati Municipal Corporation Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
+      "title": "TANUVAS Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Guwahati Municipal Corporation Office Assistant Recruitment 2026 – Apply Online for 15 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "TANUVAS Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1985856826457568823",
+      "id": "art-edt-8469857586108227862",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 24 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-2026735447231424984",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -349,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7307052533197640307",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 14 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-7685467497979964942",
+      "id": "art-edt-8337040550731073628",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Admit Card 2026 OUT at upessc.up.gov.in, know steps to download",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Admit Card 2026 OUT at upessc.up.gov.in, know steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-6814814498038812042",
+      "id": "art-edt-9170985090811990209",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-2705561486370302250",
+      "id": "art-edt-9081327031039158275",
       "category": "Admit Cards & Exam Desk",
       "title": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9090346706556891290",
+      "id": "art-edt-3558647557181725596",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6566427811526478461",
+      "id": "art-eco-7326950046620674484",
       "category": "Economy & Industry Hiring",
       "title": "India’s missing young women: neither learning nor earning",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s missing young women: neither learning nor earning. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hindu",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-6647346574259545122",
+      "id": "art-eco-1481261242559732393",
       "category": "Economy & Industry Hiring",
       "title": "India leads global second-job trend as young workers seek extra income",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6296494311255234990",
+      "id": "art-eco-1263115214282702595",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5330934224118549275",
+      "id": "art-eco-2741889936523438232",
       "category": "Economy & Industry Hiring",
       "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5666476994176375417",
+      "id": "art-eco-6999719003294647204",
       "category": "Economy & Industry Hiring",
       "title": "India Inc’s KRA: Solve the great employment paradox",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4729860819410456180",
+      "id": "art-eco-3396724564052213325",
       "category": "Economy & Industry Hiring",
       "title": "SpiceJet employees protest at Gurugram HQ over salary delays, PF dues and job security fears | India News",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SpiceJet employees protest at Gurugram HQ over salary delays, PF dues and job security fears | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Hindustan Times",
-        "Timeline: 58 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-7227509880895550097",
+      "id": "art-gov-1253623888132591720",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-755624508734382482",
+      "id": "art-gov-2955087112584358259",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1198808904565621832",
+      "id": "art-gov-4846976281181210515",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6058549659145086549",
-      "category": "Governance & Schemes Desk",
-      "title": "Private sector employees in Goa to get job security: CM Sawant",
-      "tag": "CONFIRMED",
-      "sources": "The Goan",
-      "body": "Private sector employees in Goa to get job security: CM Sawant. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Goan",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1351592134752151984",
+      "id": "art-gov-564140285179308440",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here",
       "tag": "CONFIRMED",
@@ -541,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7238820373489762847",
+      "id": "art-gov-5356756013942796518",
+      "category": "Governance & Schemes Desk",
+      "title": "Private sector employees in Goa to get job security: CM Sawant",
+      "tag": "CONFIRMED",
+      "sources": "The Goan",
+      "body": "Private sector employees in Goa to get job security: CM Sawant. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Goan",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2512701118979745537",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
