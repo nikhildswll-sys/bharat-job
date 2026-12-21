@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "One Stop Centre Nagapattinam Security II Recruitment 2026 – Apply Offline",
+    "title": "GeM Senior Manager/Manager-Design and Development Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 21 December 2026",
-    "content": "One Stop Centre Nagapattinam Security II Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "GeM Senior Manager/Manager-Design and Development Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,46 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3913022667469803102",
+      "id": "art-top-6185873629099195116",
+      "category": "Jobs & Recruitment Desk",
+      "title": "One Stop Centre Nagapattinam Security II Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "One Stop Centre Nagapattinam Security II Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3624996029220433659",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GeM Manager - Architect Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GeM Manager - Architect Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4768843273569083964",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ACMS Recruitment 2026: 9 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ACMS Recruitment 2026: 9 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4433161099946801128",
       "category": "Jobs & Recruitment Desk",
       "title": "IGH Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
@@ -254,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IGH Recruitment 2026: Walk-in for 2 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-559603341318947610",
+      "id": "art-top-7030269085484040804",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OUAT Recruitment 2026: Walk-in for 7 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "OUAT Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2316361896494556271",
       "category": "Jobs & Recruitment Desk",
       "title": "Nagaland Police Constable GD Recruitment 2026 Notification Out - Apply Online for 1,137 Posts",
       "tag": "CONFIRMED",
@@ -272,144 +324,92 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7756685510954407521",
+      "id": "art-top-5246485646400049356",
       "category": "Jobs & Recruitment Desk",
-      "title": "OUAT Recruitment 2026: Walk-in for 7 Vacancies",
+      "title": "Guwahati Municipal Corporation Office Assistant Recruitment 2026 – Apply Online for 15 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "OUAT Recruitment 2026: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Guwahati Municipal Corporation Office Assistant Recruitment 2026 – Apply Online for 15 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1156970542549228476",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Nagapattinam District Social Welfare Department District Mission Coordinator Recruitment 2026: Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Nagapattinam District Social Welfare Department District Mission Coordinator Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-357885049536162123",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Recruitment 2026: 3 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8510941039619586272",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TANUVAS Recruitment 2026: Walk-in for 3 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TANUVAS Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3173048819054910873",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NITI Aayog Senior Lead/Lead Recruitment 2026-27 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NITI Aayog Senior Lead/Lead Recruitment 2026-27 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-184243072171111676",
+      "id": "art-edt-7813900741553422724",
       "category": "Admit Cards & Exam Desk",
-      "title": "How Can Class 12 Students Plan Their UPSC 2029 Journey with Prarambh 3.0?",
+      "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "How Can Class 12 Students Plan Their UPSC 2029 Journey with Prarambh 3.0?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
+        "Source: NDTV",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-962177310168629360",
+      "category": "Admit Cards & Exam Desk",
+      "title": "IBPS Clerk Main 2026 Admit Card OUT @ibps.in; Exam on December 27",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "IBPS Clerk Main 2026 Admit Card OUT @ibps.in; Exam on December 27. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 25 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-3077846953259790395",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP TGT Admit Card 2026 OUT at upessc.up.gov.in, know steps to download",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "UP TGT Admit Card 2026 OUT at upessc.up.gov.in, know steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
         "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-155106872830181344",
+      "id": "art-edt-8563330922136150761",
       "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC PRARAMBH 3.0 2029 Launch Soon, Check Expected Features and Course Details",
+      "title": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC PRARAMBH 3.0 2029 Launch Soon, Check Expected Features and Course Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
+        "Source: Education Times",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4811425181574770685",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB NTPC Graduate Admit Card 2026 released; check direct link, exam dates and download steps",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "RRB NTPC Graduate Admit Card 2026 released; check direct link, exam dates and download steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
         "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-144150562823515003",
+      "id": "art-edt-9144468990286995519",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC ESE 2026 Electrical Engineering Result: Meet the PW GATE Wallah Achievers",
+      "title": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC ESE 2026 Electrical Engineering Result: Meet the PW GATE Wallah Achievers. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Career Power",
+      "body": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
+        "Source: Career Power",
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-2890947931483889409",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC ESE 2026 Electronics Engineering Toppers: PW GATE Wallah Students Make Their Mark",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC ESE 2026 Electronics Engineering Toppers: PW GATE Wallah Students Make Their Mark. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-2850053543865121476",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC EPFO APFC Answer Key 2026 Out (Unofficial) PDF, Response Sheet and Objection Status",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC EPFO APFC Answer Key 2026 Out (Unofficial) PDF, Response Sheet and Objection Status. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-421576170556428414",
-      "category": "Admit Cards & Exam Desk",
-      "title": "ESE Prelims 2027 Test Series by GATE Wallah",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "ESE Prelims 2027 Test Series by GATE Wallah. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-7809990746141649119",
+      "id": "art-eco-3442331389323947485",
       "category": "Economy & Industry Hiring",
       "title": "India’s missing young women: neither learning nor earning",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4522102545559115723",
+      "id": "art-eco-909972152446492831",
       "category": "Economy & Industry Hiring",
       "title": "India leads global second-job trend as young workers seek extra income",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2409334673143741367",
+      "id": "art-eco-2527699951648591716",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2252073891296933910",
+      "id": "art-eco-7420417961741764423",
       "category": "Economy & Industry Hiring",
       "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4253125586186788543",
+      "id": "art-eco-3648464034116848117",
       "category": "Economy & Industry Hiring",
       "title": "India Inc’s KRA: Solve the great employment paradox",
       "tag": "REPORTED",
@@ -469,31 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2685887285227129283",
+      "id": "art-eco-5126112535234775799",
       "category": "Economy & Industry Hiring",
-      "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
+      "title": "SpiceJet employees protest at Gurugram HQ over salary delays, PF dues and job security fears | India News",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Hindustan Times",
+      "body": "SpiceJet employees protest at Gurugram HQ over salary delays, PF dues and job security fears | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 22 hours ago"
+        "Source: Hindustan Times",
+        "Timeline: 37 minutes ago"
       ]
     },
     {
-      "id": "art-gov-9130011260550316031",
-      "category": "Governance & Schemes Desk",
-      "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-4553803033615174779",
+      "id": "art-gov-4000012278605619938",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -505,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7090871453021901309",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 56 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-8583249375805099047",
+      "id": "art-gov-5500855632004890920",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here",
       "tag": "CONFIRMED",
@@ -529,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3430465319683713317",
+      "id": "art-gov-8913643109784117399",
       "category": "Governance & Schemes Desk",
       "title": "Private sector employees in Goa to get job security: CM Sawant",
       "tag": "CONFIRMED",
@@ -541,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4944439596962477198",
+      "id": "art-gov-3494437595217886557",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here",
       "tag": "CONFIRMED",
@@ -550,6 +526,30 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: India Today",
         "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8970562441871457836",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
+      "tag": "CONFIRMED",
+      "sources": "FlipItMoney",
+      "body": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FlipItMoney",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1576207780344597452",
+      "category": "Governance & Schemes Desk",
+      "title": "Cong govt fabricating investment, jobs data: Harish",
+      "tag": "CONFIRMED",
+      "sources": "The Times of India",
+      "body": "Cong govt fabricating investment, jobs data: Harish. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Times of India",
+        "Update: Yesterday"
       ]
     }
   ]
