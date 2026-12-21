@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1986647141971342599",
+      "id": "art-top-187610041497656149",
       "category": "Jobs & Recruitment Desk",
       "title": "NABARD Grade A Recruitment 2026 – Apply Online for 158 Assistant Manager Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NABARD Grade A Recruitment 2026 – Apply Online for 158 Assistant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 44 minutes ago",
+        "Reported: 54 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4576209206277224803",
+      "id": "art-top-1878235727607919085",
       "category": "Jobs & Recruitment Desk",
       "title": "AIC-IIIM Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIC-IIIM Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2275104914801164138",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIM Kozhikode Executive (C.A.R.E) Recruitment 2026: 3 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIM Kozhikode Executive (C.A.R.E) Recruitment 2026: 3 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6189329396499588493",
+      "id": "art-top-7923255348522699124",
       "category": "Jobs & Recruitment Desk",
       "title": "PGIMER Deputy Director (Administration) Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PGIMER Deputy Director (Administration) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2976507028601415428",
+      "id": "art-top-7271063506837386208",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CRRI Young Professional-II (YP-II) Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR-CRRI Young Professional-II (YP-II) Recruitment 2026 – Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5932691488153179586",
+      "id": "art-top-7492376420459362986",
       "category": "Jobs & Recruitment Desk",
       "title": "NLC Apprentice Recruitment 2026 – Apply Online for 544 Graduate & Technician Apprentice Posts",
       "tag": "CONFIRMED",
@@ -306,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NLC Apprentice Recruitment 2026 – Apply Online for 544 Graduate & Technician Apprentice Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 19 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6482350321253880975",
+      "id": "art-top-1249139400524629011",
       "category": "Jobs & Recruitment Desk",
       "title": "VSSUT-ASSIST Chief Executive Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4571444830476949574",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Sub-Divisional Magistrate Office, Pachora Police Patil Recruitment 2026 – Apply Online for 35 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Sub-Divisional Magistrate Office, Pachora Police Patil Recruitment 2026 – Apply Online for 35 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-4528322497195389310",
+      "id": "art-edt-9220651526749670918",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC TGT Admit Card 2026 (OUT): Download UP TGT Exam Hall Ticket PDF at upessc.up.gov.in- Link Active",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4282810877878847396",
+      "id": "art-edt-1687487024455598633",
       "category": "Admit Cards & Exam Desk",
       "title": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 34 minutes ago"
+        "Published: 44 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4793392571690234287",
+      "id": "art-edt-3316457173088607751",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2266598850448848677",
+      "id": "art-edt-4015903236086551865",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC TGT Admit Card 2026 released, commission dismisses exam cancellation rumours ahead of December tes",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8977566173211665922",
+      "id": "art-edt-9081369163207942685",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4451693582379564906",
+      "id": "art-edt-4671906511971058677",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8481530468286798126",
+      "id": "art-eco-1794173234031267438",
       "category": "Economy & Industry Hiring",
       "title": "India leads global second-job trend as young workers seek extra income",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5853791243669764464",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc’s KRA: Solve the great employment paradox",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "India Inc’s KRA: Solve the great employment paradox. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3239219518319811117",
+      "id": "art-eco-7339398366369620406",
       "category": "Economy & Industry Hiring",
       "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
       "tag": "REPORTED",
@@ -445,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1670446146031336305",
+      "id": "art-eco-6808024268107254449",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
       "tag": "REPORTED",
@@ -453,11 +441,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 17 hours ago"
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-4484192509194230094",
+      "id": "art-eco-4319994170938687355",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc’s KRA: Solve the great employment paradox",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "India Inc’s KRA: Solve the great employment paradox. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7182750853312600100",
       "category": "Economy & Industry Hiring",
       "title": "Women's aid, free power, jobs in Congress's vows for Punjab | India News",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4356535465994375245",
+      "id": "art-eco-2853054631155271857",
       "category": "Economy & Industry Hiring",
       "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
@@ -478,6 +478,78 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: The Times of India",
         "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5698869601637301051",
+      "category": "Governance & Schemes Desk",
+      "title": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2549532397010940448",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved",
+      "tag": "CONFIRMED",
+      "sources": "jeevanutsahnews.in",
+      "body": "RRB Group D Recruitment 2026: 35,600 Vacancies Approved. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: jeevanutsahnews.in",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1072202435955656482",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
+      "tag": "CONFIRMED",
+      "sources": "FlipItMoney",
+      "body": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FlipItMoney",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8742978090115808945",
+      "category": "Governance & Schemes Desk",
+      "title": "Private sector employees in Goa to get job security: CM Sawant",
+      "tag": "CONFIRMED",
+      "sources": "The Goan",
+      "body": "Private sector employees in Goa to get job security: CM Sawant. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Goan",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3741140059901337484",
+      "category": "Governance & Schemes Desk",
+      "title": "INI-CET January 2027 Round 1 Seat Allotment Out",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "INI-CET January 2027 Round 1 Seat Allotment Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6938733184918028708",
+      "category": "Governance & Schemes Desk",
+      "title": "Cong govt fabricating investment, jobs data: Harish",
+      "tag": "CONFIRMED",
+      "sources": "The Times of India",
+      "body": "Cong govt fabricating investment, jobs data: Harish. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Times of India",
+        "Update: Yesterday"
       ]
     }
   ]
