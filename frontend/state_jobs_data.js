@@ -79,18 +79,18 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
-        "id": "delhi-lhmc-20-12-2620-12-2026",
+        "id": "delhi-lhmc-21-12-2621-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
         "state_color": "sky",
         "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "20/12/2620/12/2026",
+        "post_date": "21/12/2621/12/2026",
         "title": "LHMC",
         "post_name": "LHMC Vacancy 2026 - 183 Senior Resident PostsLHMC Senior Resident Vacancy 2026",
         "vacancies": "Senior Resident – 183 Posts",
         "qualification": "183 Posts",
-        "last_date": "MBBS, MS/MD, BDS, DNB",
+        "last_date": "BDS, DNB, Master of Dental Surgery, MS/MD",
         "notification_url": "https://lhmc-hosp.gov.in/WriteReadData/l892s/519182966868181081226.pdf",
         "apply_url": "http://lhmc-hosp.gov.in",
         "status": "Application Open"
