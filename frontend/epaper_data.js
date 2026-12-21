@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments",
+    "title": "GSSTFDCL Multi Tasking Staff Recruitment 2026: 2 Posts, Apply Offline",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "RozgarOne Daily Bureau • 21 December 2026",
-    "content": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 21 December 2026",
+    "content": "GSSTFDCL Multi Tasking Staff Recruitment 2026: 2 Posts, Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -244,5 +244,313 @@ window.ROZGAR_EPAPER_DATA = {
       "finding": "CAUTION. Official exam fees must ONLY be deposited directly through authorized government payment gateways."
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "id": "art-top-5213827082667600082",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IPGMER Recruitment 2026: Walk-in for 3 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IPGMER Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 40 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4096415531139481943",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Sangareddy District Recruitment 2026 – Apply Offline for 48 Junior Assistant, Cook and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Sangareddy District Recruitment 2026 – Apply Offline for 48 Junior Assistant, Cook and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 17 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5083379953700879253",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Indore Recruitment 2026: 3 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Indore Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4313001392398866339",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ILBS Project Technical Support III Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ILBS Project Technical Support III Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 20 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1601103474290884082",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NHM-TN Recruitment 2026: 15 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHM-TN Recruitment 2026: 15 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-996941990090396297",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPSC Informatics Officer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPSC Informatics Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2336923367081560179",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CWC Member Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CWC Member Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 20 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4002872714340444021",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2597806650179815161",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6428160475469531078",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8603650051347403160",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP TGT Admit Card 2026 OUT at upessc.up.gov.in, know steps to download",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "UP TGT Admit Card 2026 OUT at upessc.up.gov.in, know steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7867518466285677428",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4698576212884668088",
+      "category": "Admit Cards & Exam Desk",
+      "title": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7295633420719350334",
+      "category": "Economy & Industry Hiring",
+      "title": "India leads global second-job trend as young workers seek extra income",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India leads global second-job trend as young workers seek extra income. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5339949500087015976",
+      "category": "Economy & Industry Hiring",
+      "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
+      "tag": "REPORTED",
+      "sources": "CNBC TV18",
+      "body": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: CNBC TV18",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8439224321067934580",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s missing young women: neither learning nor earning",
+      "tag": "REPORTED",
+      "sources": "The Hindu",
+      "body": "India’s missing young women: neither learning nor earning. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Hindu",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-695374420431285714",
+      "category": "Economy & Industry Hiring",
+      "title": "SpiceJet employees protest at Gurugram HQ over salary delays, PF dues and job security fears | India News",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "SpiceJet employees protest at Gurugram HQ over salary delays, PF dues and job security fears | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2551745579328547425",
+      "category": "Economy & Industry Hiring",
+      "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
+      "tag": "REPORTED",
+      "sources": "Exchange4Media",
+      "body": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Exchange4Media",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5171237192106118293",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc’s KRA: Solve the great employment paradox",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "India Inc’s KRA: Solve the great employment paradox. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7943890698920103086",
+      "category": "Governance & Schemes Desk",
+      "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-1954508165159568911",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8496258122205771426",
+      "category": "Governance & Schemes Desk",
+      "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 42 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-7746371667378502689",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here",
+      "tag": "CONFIRMED",
+      "sources": "India Today",
+      "body": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: India Today",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4777639957095406187",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
+      "tag": "CONFIRMED",
+      "sources": "FlipItMoney",
+      "body": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FlipItMoney",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-2750642024712954250",
+      "category": "Governance & Schemes Desk",
+      "title": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 14 hours ago"
+      ]
+    }
+  ]
 };
