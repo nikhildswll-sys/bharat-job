@@ -1298,8 +1298,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Graduate and Technician Apprentices – 40 Posts",
         "qualification": "40 Posts",
         "last_date": "Diploma, B.Tech/B.E, B.Sc, B.Com, B.A",
-        "notification_url": "https://sssb.punjab.gov.in",
-        "apply_url": "https://sssb.punjab.gov.in",
+        "notification_url": "https://nats.education.gov.in/register.php",
+        "apply_url": "https://nats.education.gov.in/register.php",
         "status": "Application Open"
     },
     {
