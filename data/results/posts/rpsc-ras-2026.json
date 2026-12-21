@@ -3,12 +3,12 @@
   "slug": "rpsc-ras-2026",
   "source_url": "https://sarkariresult.com.cm/rpsc-ras-2026/",
   "category_id": "results",
-  "title": "RPSC RAS Pre Answer Key 2026",
-  "short_title": "RPSC RAS Pre Answer Key 2026",
-  "organization": "RPSC RAS Pre Answer Key 2026",
+  "title": "RPSC RAS Pre Result 2026",
+  "short_title": "RPSC RAS Pre Result 2026 - Out",
+  "organization": "RPSC RAS Pre Result 2026",
   "post_date": "",
   "update_date": "",
-  "short_info": "Rajasthan Public Service Commission (RPSC)has releasedthe Answer Keyon itsofficial websitefor the recruitment ofState Service and State Subordinate Service Posts.Theexamwill be conducted on06 December 2026,and thelast dateto submit the application form was03 July 2026.Candidates can also check theirAnswer Keyusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. 02/Exam/RAS&RTS/RPSC/EP-I/2026-27)",
+  "short_info": "Rajasthan Public Service Commission (RPSC)has releasedthe Resulton itsofficial websitefor the recruitment ofState Service and State Subordinate Service Posts.Theexamwill be conducted on06 December 2026,and thelast dateto submit the application form was03 July 2026.Candidates can also check theirResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. 02/Exam/RAS&RTS/RPSC/EP-I/2026-27)",
   "total_vacancies": "607 Posts",
   "important_dates": {
     "Online Apply Start Date": "04 June 2026",
@@ -19,7 +19,7 @@
     "Admit Card": "03 December 2026",
     "Pre Answer Key": "06 December 2026",
     "Mains Exam Date": "01 – 02 May 2027",
-    "Result Date": "Will Be Updated Here Soon"
+    "Result Date": "21 December 2026 Available Now"
   },
   "application_fee": {
     "General, (BC, EBC Creamy Layer) & Other State": "₹ 600/",
@@ -100,7 +100,15 @@
       }
     ],
     "download_answer_key": [],
-    "download_result": [],
+    "download_result": [
+      {
+        "label": "Download Pre Result",
+        "text": "Download PDF",
+        "url": "https://rpsc.rajasthan.gov.in/Static/Result/A17B4A5C196C4398B7AF55B72032616D.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
     "download_syllabus": [],
     "official_website": [
       {
@@ -134,6 +142,13 @@
       "text": "Click Here",
       "url": "https://rpsc.rajasthan.gov.in/home",
       "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Download Pre Result",
+      "text": "Download PDF",
+      "url": "https://rpsc.rajasthan.gov.in/Static/Result/A17B4A5C196C4398B7AF55B72032616D.pdf",
+      "is_pdf": true,
       "is_official_portal": true
     },
     {

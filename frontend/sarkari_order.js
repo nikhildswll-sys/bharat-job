@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrvunl-je-junior-assistant-2026"
   ],
   "results": [
+    "rpsc-ras-2026",
     "rrb-je-2026",
     "aiims-cre-5th-group-b-c-2026",
     "rrb-ntpc-graduate-level-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-coast-guard-ac-01-2027-batch-result-2025",
     "ibps-so-xvi-2026",
     "uptet-2026",
-    "ssc-chte-2025",
-    "allahabad-high-court-ro-aro-ca-2026"
+    "ssc-chte-2025"
   ],
   "answer_keys": [
     "up-pgt-teacher",
