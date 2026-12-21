@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2903056514633552763",
+      "id": "art-top-6253168746863414384",
       "category": "Jobs & Recruitment Desk",
       "title": "IPGMER Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4200714188523318220",
+      "id": "art-top-8837407398192085297",
       "category": "Jobs & Recruitment Desk",
       "title": "Sangareddy District Recruitment 2026 – Apply Offline for 48 Junior Assistant, Cook and More Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Sangareddy District Recruitment 2026 – Apply Offline for 48 Junior Assistant, Cook and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 37 minutes ago",
+        "Reported: 47 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2244892588679962071",
+      "id": "art-top-2411699088632343747",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Indore Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5637365060378667446",
+      "id": "art-top-2984552136320124826",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM-TN Recruitment 2026 – Apply Offline for 15 Ayush Medical Officer Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2968237348742331550",
+      "id": "art-top-4487590351596407931",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CWC Member Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CWC Member Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 50 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2235740010710138788",
       "category": "Jobs & Recruitment Desk",
       "title": "MPSC Informatics Officer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,20 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3477080393637534641",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CWC Member Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CWC Member Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4131979645041536480",
+      "id": "art-top-2938341280965624410",
       "category": "Jobs & Recruitment Desk",
       "title": "ILBS Project Technical Support III Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ILBS Project Technical Support III Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1217231292061289677",
+      "id": "art-edt-7881734404458311004",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 22 minutes ago"
+        "Published: 33 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5791885055216460505",
+      "id": "art-edt-2323695085192631592",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5212234031775124866",
+      "id": "art-edt-5595818814577826106",
       "category": "Admit Cards & Exam Desk",
       "title": "RBSE Class 12 Practical Exam 2027 Admit Card Available @rajeduboard.rajasthan.gov.in; Exam from Dec 24",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2367019707238139322",
+      "id": "art-edt-19569873282556364",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -381,11 +381,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-7585403965815681039",
+      "id": "art-edt-8027114480268087488",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Simultala Awasiya Vidyalaya Class 6 Exam 2026: Check BSEB main test schedule and admit card download link",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Simultala Awasiya Vidyalaya Class 6 Exam 2026: Check BSEB main test schedule and admit card download link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 17 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-8476775652128430514",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
@@ -397,91 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7483378869007949343",
-      "category": "Admit Cards & Exam Desk",
-      "title": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts",
+      "id": "art-eco-3158846953445239411",
+      "category": "Economy & Industry Hiring",
+      "title": "Indians' salary reality may tell a different story in this economy than the ₹9 crore job offer",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Economic Times",
+      "body": "Indians' salary reality may tell a different story in this economy than the ₹9 crore job offer. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 8 hours ago"
+        "Source: The Economic Times",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-1410657492306616369",
+      "id": "art-eco-2783381984773144097",
       "category": "Economy & Industry Hiring",
-      "title": "India leads global second-job trend as young workers seek extra income",
+      "title": "AI engineers cash in on salary premiums as global hiring slows down",
       "tag": "REPORTED",
       "sources": "Business Standard",
-      "body": "India leads global second-job trend as young workers seek extra income. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "AI engineers cash in on salary premiums as global hiring slows down. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 9 hours ago"
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-6704955951307357664",
+      "id": "art-eco-8487559411359849519",
       "category": "Economy & Industry Hiring",
-      "title": "Youth outside employment, education and training: India’s gender gap",
+      "title": "'Jo Milta Hai Le Lo’: Basant Maheshwari Warns Job Seekers Against Hard Salary Negotiations Amid Weak Job Market",
       "tag": "REPORTED",
-      "sources": "Vision IAS",
-      "body": "Youth outside employment, education and training: India’s gender gap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV Profit",
+      "body": "'Jo Milta Hai Le Lo’: Basant Maheshwari Warns Job Seekers Against Hard Salary Negotiations Amid Weak Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Vision IAS",
-        "Timeline: 3 hours ago"
+        "Source: NDTV Profit",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-3165128454609762102",
+      "id": "art-eco-6590319079646901469",
       "category": "Economy & Industry Hiring",
-      "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
+      "title": "15,100 Indian tech professionals returned from US in 2025, up 56%; what is prompting them to move back home?",
       "tag": "REPORTED",
-      "sources": "CNBC TV18",
-      "body": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "15,100 Indian tech professionals returned from US in 2025, up 56%; what is prompting them to move back home?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: CNBC TV18",
-        "Timeline: 7 hours ago"
+        "Source: Livemint",
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-2176080454009700339",
+      "id": "art-eco-2553872140231637781",
       "category": "Economy & Industry Hiring",
-      "title": "India’s missing young women: neither learning nor earning",
+      "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
       "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "India’s missing young women: neither learning nor earning. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Today",
+      "body": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hindu",
-        "Timeline: 11 hours ago"
+        "Source: Business Today",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-6747533968763145657",
+      "id": "art-eco-2220713919987318937",
       "category": "Economy & Industry Hiring",
-      "title": "SpiceJet employees protest at Gurugram HQ over salary delays, PF dues and job security fears | India News",
+      "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "SpiceJet employees protest at Gurugram HQ over salary delays, PF dues and job security fears | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Hindustan Times",
-        "Timeline: 3 hours ago"
+        "Source: The Times of India",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-9216152104597585334",
-      "category": "Economy & Industry Hiring",
-      "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
-      "tag": "REPORTED",
-      "sources": "Exchange4Media",
-      "body": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Exchange4Media",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3594331716810022188",
+      "id": "art-gov-5765071825029869081",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6560651954662544743",
+      "id": "art-gov-720257044240326401",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Education Times",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-3042474612416394530",
+      "id": "art-gov-5831646606485078307",
       "category": "Governance & Schemes Desk",
       "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8742157626207044476",
+      "id": "art-gov-5062208859398674724",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6572269988151764621",
+      "id": "art-gov-6405519310341496583",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5064589904031821344",
+      "id": "art-gov-4693860058085452471",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 14 hours ago"
+        "Update: 15 hours ago"
       ]
     }
   ]
