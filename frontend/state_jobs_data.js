@@ -1014,6 +1014,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-beed-district-21-12-2621-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "21/12/2621/12/2026",
+        "title": "Beed District",
+        "post_name": "Beed District Vacancy 2026 - 33 Revenue Sevak (Kotwal) PostsBeed District Revenue Sevak (Kotwal) Vacancy 2026",
+        "vacancies": "Revenue Sevak (Kotwal) – 33 Posts",
+        "qualification": "33 Posts",
+        "last_date": "4th",
+        "notification_url": "https://cdn.s3waas.gov.in/s353c3bce66e43be4f209556518c2fcb54/uploads/2026/12/17978340649651.pdf",
+        "apply_url": "https://beed.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mahavitaran-latur-21-12-2621-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "-",
         "notification_url": "https://cdn.s3waas.gov.in/s3b3967a0e938dc2a6340e258630febd5a/uploads/2026/12/17972517274421.pdf",
         "apply_url": "https://nashik.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-collector-office-palghar-16-12-2616-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "16/12/2616/12/2026",
-        "title": "Collector Office Palghar",
-        "post_name": "Collector Office Palghar Vacancy 2026 - 122 Revenue Servant (Kotwal) PostsCollector Office Palghar Revenue Servant (Kotwal) Vacancy 2026",
-        "vacancies": "Revenue Servant (Kotwal) – 122 Posts",
-        "qualification": "122 Posts",
-        "last_date": "10TH, 4th",
-        "notification_url": "https://cdn.s3waas.gov.in/s3a9a1d5317a33ae8cef33961c34144f84/uploads/2026/12/17973981722855.pdf",
-        "apply_url": "https://palghar.gov.in/",
         "status": "Application Open"
     },
     {
