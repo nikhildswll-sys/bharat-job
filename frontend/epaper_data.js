@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6299442461762301694",
+      "id": "art-top-6458557113318481902",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Nagaland Police Constable GD Recruitment 2026 Notification Out - Apply Online for 1,137 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Nagaland Police Constable GD Recruitment 2026 Notification Out - Apply Online for 1,137 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-9057893275049175197",
       "category": "Jobs & Recruitment Desk",
       "title": "NITI Aayog Senior Lead/Lead Recruitment 2026-27 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NITI Aayog Senior Lead/Lead Recruitment 2026-27 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 26 minutes ago",
+        "Reported: 35 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6479503131599045239",
+      "id": "art-top-4603979359305034490",
       "category": "Jobs & Recruitment Desk",
       "title": "KPTCL Recruitment 2027 - Apply Online for 1375 Junior Station Attendant and Junior Powerman Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-621427489740541490",
+      "id": "art-top-2938148023844156979",
       "category": "Jobs & Recruitment Desk",
       "title": "NABARD Grade A Recruitment 2026 – Apply Online for 158 Assistant Manager Posts",
       "tag": "CONFIRMED",
@@ -280,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NABARD Grade A Recruitment 2026 – Apply Online for 158 Assistant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2448224867454840744",
+      "id": "art-top-8058976468987481003",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Guwahati Municipal Corporation Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Guwahati Municipal Corporation Multi Purpose Assistant Recruitment 2026 – Apply Online for 12 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6740340381035056521",
       "category": "Jobs & Recruitment Desk",
       "title": "AIC-IIIM Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,46 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3431077356044651086",
+      "id": "art-top-5838521314128192963",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIM Kozhikode Executive Recruitment 2026 – Apply Online",
+      "title": "JIPMER Senior Project Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIM Kozhikode Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "JIPMER Senior Project Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 8 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8009249074255142492",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NCPCR Recruitment 2026 – Apply Offline for 6 Young Professional, Junior Consultant and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NCPCR Recruitment 2026 – Apply Offline for 6 Young Professional, Junior Consultant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5985966495164545498",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HP Veterinary Pharmacist Recruitment 2026-27 – Apply Offline for 12 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HP Veterinary Pharmacist Recruitment 2026-27 – Apply Offline for 12 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 33 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-4415587568572337781",
+      "id": "art-edt-2294704113847306673",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4553127906732946361",
+      "id": "art-edt-8343038760884349033",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Admit Card 2026 OUT at upessc.up.gov.in, know steps to download",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Admit Card 2026 OUT at upessc.up.gov.in, know steps to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-5518586709222206461",
+      "id": "art-edt-6029003672409016091",
       "category": "Admit Cards & Exam Desk",
       "title": "SARKARI JOBS: UP TGT Admit Card 2026 released; exam to be held for 17,735 posts",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9052265956956273278",
+      "id": "art-edt-7118077477261079820",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-4739854872531899793",
+      "id": "art-edt-2351515205817616598",
       "category": "Admit Cards & Exam Desk",
       "title": "Uttar Pradesh (UPESSC) TGT Exam Admit Card 2026 Out, Direct Download Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1832716425404091258",
+      "id": "art-edt-6006287398183608214",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC TGT Admit Card 2026 out, commission dismisses exam cancellation rumours ahead of December test",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4508051654205301976",
+      "id": "art-eco-8839453827931564586",
       "category": "Economy & Industry Hiring",
       "title": "India’s missing young women: neither learning nor earning",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s missing young women: neither learning nor earning. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hindu",
-        "Timeline: 50 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-4324843461341515001",
+      "id": "art-eco-7118074479583895594",
       "category": "Economy & Industry Hiring",
       "title": "India leads global second-job trend as young workers seek extra income",
       "tag": "REPORTED",
@@ -433,31 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8435995346456805749",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc’s KRA: Solve the great employment paradox",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "India Inc’s KRA: Solve the great employment paradox. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4409869175190152147",
-      "category": "Economy & Industry Hiring",
-      "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
-      "tag": "REPORTED",
-      "sources": "Exchange4Media",
-      "body": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Exchange4Media",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5335040394759587892",
+      "id": "art-eco-3742368506229590647",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -469,7 +445,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3644686015841678899",
+      "id": "art-eco-8737579407358420557",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc’s KRA: Solve the great employment paradox",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "India Inc’s KRA: Solve the great employment paradox. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4210848561517410368",
+      "category": "Economy & Industry Hiring",
+      "title": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising",
+      "tag": "REPORTED",
+      "sources": "Exchange4Media",
+      "body": "#e4mExclusive: Cheil to cut 45 jobs in India as agency looks beyond advertising. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Exchange4Media",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-121589061568502075",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2297815740241855347",
+      "id": "art-gov-968547682616581105",
       "category": "Governance & Schemes Desk",
       "title": "Private sector employees in Goa to get job security: CM Sawant",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4270205627355385850",
+      "id": "art-gov-3441446934349688865",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8467630224371236689",
+      "id": "art-gov-7150683271369121435",
       "category": "Governance & Schemes Desk",
       "title": "Cong govt fabricating investment, jobs data: Harish",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2396453353635874833",
+      "id": "art-gov-5408011744242147381",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Applications start for senior-level position, check last date and other details here",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1931961152300480150",
+      "id": "art-gov-7838248045391023343",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: Notification Out for 285 Vacancies, Check Eligibility and Apply Online Here",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3436768439706579334",
+      "id": "art-gov-4131329974310035664",
       "category": "Governance & Schemes Desk",
       "title": "INI-CET January 2027 Round 1 Seat Allotment Out",
       "tag": "CONFIRMED",
