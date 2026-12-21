@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ssc-21-12-2621-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "21/12/2621/12/2026",
+        "title": "SSC",
+        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
+        "vacancies": "Stenographers Grade C – 320 Posts",
+        "qualification": "320 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+        "apply_url": "https://ssc.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-lhmc-21-12-2621-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, M.Phil/Ph.D, MBBS, B.Sc, M.Sc, M.A, B.Ed, PG Diploma, BPT, BASLP, MOT, B.Optom, BOT",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d3b1fb02964aa64e257f9f26a31f72cf/uploads/2026/12/20261210385500233.pdf",
         "apply_url": "https://pdunippd.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dpcc-10-12-2610-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "10/12/2610/12/2026",
-        "title": "DPCC",
-        "post_name": "DPCC Vacancy 2026 - 60 Legal Assistant, Scientific Assistant and More PostsDPCC Vacancy 2026",
-        "vacancies": "Legal Assistant, Scientific Assistant and More – 60 Posts",
-        "qualification": "60 Posts",
-        "last_date": "Graduate, Post Graduate, LLB, M.E/M.Tech",
-        "notification_url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/important-news/rolling%27_0001.pdf",
-        "apply_url": "http://dpcc.delhigovt.nic.in",
         "status": "Application Open"
     },
     {
