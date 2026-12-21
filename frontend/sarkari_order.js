@@ -83,6 +83,7 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "answer_keys": [
     "up-pgt-teacher",
+    "iim-cat",
     "rssb-cet-12th-level",
     "indian-coast-guard-cgept-01-2027-02",
     "hppsc-hpas",
@@ -95,8 +96,7 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-pre",
     "ssc-je",
     "nfl-management-trainee",
-    "supreme-court-sci-court-master",
-    "supreme-court-junior-court-assistant"
+    "supreme-court-sci-court-master"
   ],
   "syllabus": [
     "ctet-september",
