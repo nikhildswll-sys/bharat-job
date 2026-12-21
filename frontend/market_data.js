@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "21 Dec 2026 | 08:11 AM IST",
+    "timestamp": "21 Dec 2026 | 08:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹124,560",
-            "raw_price": 124560.0,
-            "percent": "-0.17%",
+            "price": "₹124,500",
+            "raw_price": 124500.0,
+            "percent": "-0.26%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹114,100",
-            "raw_price": 114100.0,
-            "percent": "-0.17%",
+            "price": "₹114,040",
+            "raw_price": 114040.0,
+            "percent": "-0.26%",
             "is_up": false
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+0.14%",
-            "is_up": true
+            "percent": "-0.14%",
+            "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$88.40 (₹8,159)",
-            "raw_price": 88.4,
-            "percent": "+0.68%",
+            "price": "$88.30 (₹8,150)",
+            "raw_price": 88.3,
+            "percent": "+0.57%",
             "is_up": true
         }
     ],
