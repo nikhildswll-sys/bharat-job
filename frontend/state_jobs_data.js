@@ -1337,18 +1337,18 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-ru-22-12-2622-12-2026",
+        "id": "jharkhand-ranchi-university-22-12-2622-12-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
         "state_badge": "Jharkhand",
         "state_color": "teal",
         "official_portal": "https://jssc.nic.in",
         "post_date": "22/12/2622/12/2026",
-        "title": "RU",
-        "post_name": "RU Vacancy 2026 - 123 Graduate Apprenticeship Training PostsRU Graduate Apprenticeship Training Vacancy 2026",
-        "vacancies": "Graduate Apprenticeship Training – 123 Posts",
+        "title": "Ranchi University",
+        "post_name": "Ranchi University Vacancy 2026 - 123 Graduate Apprentices PostsRanchi University Graduate Apprentices Vacancy 2026",
+        "vacancies": "Graduate Apprentices – 123 Posts",
         "qualification": "123 Posts",
-        "last_date": "B.A, BCA, B.B.A, B.Com, B.Sc",
+        "last_date": "B.A, B.B.A, BCA, B.Com, B.Sc",
         "notification_url": "https://ranchiuniversity.ac.in/assets/notification/advertisement-online-applications-graduate-apprenticeship-training-ranchi-university.pdf",
         "apply_url": "https://ranchiuniversity.ac.in/",
         "status": "Application Open"
