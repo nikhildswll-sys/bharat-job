@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "MNNIT Allahabad Field Investigator Recruitment 2026 – Apply Online",
+    "title": "KEA Recruitment 2026: 13 Vacancies, Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 22 December 2026",
-    "content": "MNNIT Allahabad Field Investigator Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "KEA Recruitment 2026: 13 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,33 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4183337868878353161",
+      "id": "art-top-2879446523148445367",
       "category": "Jobs & Recruitment Desk",
-      "title": "BOB MD & CEO Recruitment 2026 – Apply Online",
+      "title": "MNNIT Allahabad Field Investigator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "BOB MD & CEO Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "MNNIT Allahabad Field Investigator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7809873301839631667",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DHFWS Recruitment 2026: 8 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DHFWS Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5626258192171677387",
+      "id": "art-top-2790100287362651666",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Recruitment 2026 – Walkin for 2 Junior Research Fellow, Research Associate Posts",
       "tag": "CONFIRMED",
@@ -280,12 +267,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MNNIT Allahabad Recruitment 2026 – Walkin for 2 Junior Research Fellow, Research Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8357086441541159773",
+      "id": "art-top-1442637555124448664",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DHFWS Recruitment 2026: 8 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DHFWS Recruitment 2026: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3241676945987161540",
       "category": "Jobs & Recruitment Desk",
       "title": "DHFWS Howrah Recruitment 2026 – Apply Online for 10 Ayush Doctor, Multipurpose Worker Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DHFWS Howrah Recruitment 2026 – Apply Online for 10 Ayush Doctor, Multipurpose Worker Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2668313979247898833",
+      "id": "art-top-5288416577264446528",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Krishna District ASHA Recruitment 2026 – Apply Offline for 28 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-512232609463717223",
+      "id": "art-top-3809057492453094026",
       "category": "Jobs & Recruitment Desk",
       "title": "RPCAU Recruitment 2026: 42 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4754854107803396143",
+      "id": "art-top-4510042445715359996",
       "category": "Jobs & Recruitment Desk",
-      "title": "District Commissioner Office, South Salmara Mankachar Recruitment 2026: 19 Posts, Offline Form",
+      "title": "TGPSC Technical Recruitment 2026 – Apply Online for 235 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "District Commissioner Office, South Salmara Mankachar Recruitment 2026: 19 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "TGPSC Technical Recruitment 2026 – Apply Online for 235 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4583464615115103513",
+      "id": "art-edt-375526098284434181",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-4209794917574968117",
+      "id": "art-edt-897529247924464901",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2195739609668757694",
+      "id": "art-edt-7292226274797917669",
       "category": "Admit Cards & Exam Desk",
       "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-5449113843659603707",
+      "id": "art-edt-4744104813404851162",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3966369580991228102",
+      "id": "art-edt-333718719717753441",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3557925733802162728",
+      "id": "art-edt-6769015695258091243",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4845936812239992605",
+      "id": "art-eco-8250077927408496641",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4602089039126653341",
+      "id": "art-eco-5688865676256261351",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5876670534591585991",
+      "id": "art-eco-2230700245593767449",
       "category": "Economy & Industry Hiring",
       "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
       "tag": "REPORTED",
@@ -441,23 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI is squeezing India's entry-level IT jobs as evidence mounts globally. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Quartz India",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-1733748529005236019",
-      "category": "Economy & Industry Hiring",
-      "title": "India needs a broader domestic feedstock strategy to cut fertiliser imports",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India needs a broader domestic feedstock strategy to cut fertiliser imports. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4113468605944841528",
+      "id": "art-eco-532778281994480324",
       "category": "Economy & Industry Hiring",
       "title": "Youth outside employment, education and training: India’s gender gap",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1672681931487269463",
+      "id": "art-eco-2665952220123941458",
+      "category": "Economy & Industry Hiring",
+      "title": "India needs a broader domestic feedstock strategy to cut fertiliser imports",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India needs a broader domestic feedstock strategy to cut fertiliser imports. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1927925768891049934",
       "category": "Economy & Industry Hiring",
       "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8874970036128028937",
+      "id": "art-gov-6668935172575828267",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4074332744810426750",
+      "id": "art-gov-1404612362284435286",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7988102687335110787",
+      "id": "art-gov-3999427300161087408",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8155056059099340479",
+      "id": "art-gov-3789333142935934428",
       "category": "Governance & Schemes Desk",
       "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6043729697225519174",
+      "id": "art-gov-8359597733313744580",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8330918179977742479",
+      "id": "art-gov-6399945715463534540",
       "category": "Governance & Schemes Desk",
       "title": "RBI Grade A Officer Recruitment 2026 Out (40 Vacancies), Apply Before 24 December",
       "tag": "CONFIRMED",
