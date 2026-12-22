@@ -9,8 +9,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
     "sbi-sco-rajbhasha-adhikari-2026",
-    "rrc-er-apprentice-2026",
     "indian-coast-guard-01-2028-batch",
+    "rrc-er-apprentice-2026",
     "ccl-apprentice-2026",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
@@ -28,6 +28,8 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-si-other-post-2026"
   ],
   "admit_cards": [
+    "bpsc-72nd-pre-2026",
+    "isro-sdsc-shar-various-post-2026",
     "nta-ugc-net-december-2026-2",
     "upessc-up-tgt-07-2026",
     "cbse-group-abc-2025",
@@ -50,9 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026",
     "rssb-cet-graduate-level-july26",
     "upsssc-14-exam-2026",
-    "upsssc-vidhan-bhawan-guard-fire-guard-2026",
-    "hssc-constable-01-2026",
-    "cisf-paramadical-june-2026"
+    "upsssc-vidhan-bhawan-guard-fire-guard-2026"
   ],
   "results": [
     "rrb-je-2026",
