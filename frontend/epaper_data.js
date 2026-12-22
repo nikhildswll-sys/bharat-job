@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4828488626881449133",
+      "id": "art-top-3444299450052303223",
       "category": "Jobs & Recruitment Desk",
       "title": "Lucknow University Subject Expert (Business Administration) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Lucknow University Subject Expert (Business Administration) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1148149915608149082",
+      "id": "art-top-2882890593951908243",
       "category": "Jobs & Recruitment Desk",
       "title": "Department of Revenue Competent Authority and Administrator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8960659202388916631",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4664501051890540081",
+      "id": "art-top-3069377447982498275",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Deputy Project Manager (Electrical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8056643148903457019",
+      "id": "art-top-2303825725618791250",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1633401819968021069",
       "category": "Jobs & Recruitment Desk",
       "title": "UPMSCL Account Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7547527454536073055",
+      "id": "art-top-396704761511384476",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Sindhudurg Recruitment 2026: 21 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7349454971760930392",
+      "id": "art-top-3570570657500222319",
       "category": "Jobs & Recruitment Desk",
       "title": "AU Jodhpur Recruitment 2026 – Walkin for 2 Senior Research Fellow, Field Assistant Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4368037723958183204",
+      "id": "art-edt-5146924763840646511",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4171043562140647202",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7729532495795799742",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7310084563759076792",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-543135050996056680",
+      "category": "Admit Cards & Exam Desk",
+      "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "IBPS Clerk Main Admit Card 2026 Out: Check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5093583638956590819",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-6887087777791408521",
       "category": "Economy & Industry Hiring",
       "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
       "tag": "REPORTED",
@@ -349,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5279930205086357833",
+      "id": "art-eco-1726617922649219745",
       "category": "Economy & Industry Hiring",
       "title": "Cheil India To Cut 45 Jobs Amid Business Restructuring",
       "tag": "REPORTED",
@@ -361,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3825522793257331468",
+      "id": "art-eco-1558975977217256433",
       "category": "Economy & Industry Hiring",
       "title": "Is Moonlighting Or Freelancing Legal In India? | Employee Rights Explained (Video)",
       "tag": "REPORTED",
@@ -373,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2481714438844062150",
-      "category": "Economy & Industry Hiring",
-      "title": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3595025280383750786",
+      "id": "art-eco-5122161636621875091",
       "category": "Economy & Industry Hiring",
       "title": "Families Of 6 Asansol Mine Blast Victims Accept Bodies After Job Assurance",
       "tag": "REPORTED",
@@ -397,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6895258534610092782",
+      "id": "art-eco-4275700180580057824",
+      "category": "Economy & Industry Hiring",
+      "title": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6979350848007038767",
       "category": "Economy & Industry Hiring",
       "title": "2.6 lakh startups, 25 lakh jobs: How India's entrepreneurial ecosystem expanded in 2026",
       "tag": "REPORTED",
@@ -409,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7756465406336893036",
+      "id": "art-gov-6843048860661016851",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Careers360",
+      "body": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: Yesterday"
+        "Source: Careers360",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-8154248083921997337",
+      "id": "art-gov-8669651736952922007",
       "category": "Governance & Schemes Desk",
-      "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
+      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
-      "sources": "BBC",
-      "body": "Inside the benefits hotspot where young people are fighting to escape joblessness. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: BBC",
-        "Update: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4869177046790569207",
-      "category": "Governance & Schemes Desk",
-      "title": "West Bengal BHARSHA scheme from January 1, 2027: Rs 1,500 or Rs 2,000 a month for unemployed youth; eligibility, documents and verification",
-      "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "West Bengal BHARSHA scheme from January 1, 2027: Rs 1,500 or Rs 2,000 a month for unemployed youth; eligibility, documents and verification. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Education Times",
+        "Source: Jagran Josh",
         "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-6605390284770631471",
+      "id": "art-gov-2024882837845753208",
       "category": "Governance & Schemes Desk",
-      "title": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave",
+      "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
-      "sources": "조선일보",
-      "body": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Education Times",
+      "body": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: 조선일보",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7425096743355911334",
-      "category": "Governance & Schemes Desk",
-      "title": "Delhi government plans career centres, overseas job-market training for youth",
-      "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "Delhi government plans career centres, overseas job-market training for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Hindu",
+        "Source: Education Times",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8274584390676429373",
+      "id": "art-gov-491485835012878111",
       "category": "Governance & Schemes Desk",
-      "title": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported",
+      "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
       "tag": "CONFIRMED",
-      "sources": "The Policy Edge",
-      "body": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Policy Edge",
-        "Update: Yesterday"
+        "Source: AglaSem News",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1258093424919959636",
+      "category": "Governance & Schemes Desk",
+      "title": "CAPF Vacancy 2026: Over 93,000 Posts Vacant in CAPFs and Assam Rifles, CISF Tops List; Check Force-Wise Details",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CAPF Vacancy 2026: Over 93,000 Posts Vacant in CAPFs and Assam Rifles, CISF Tops List; Check Force-Wise Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8059648011027240332",
+      "category": "Governance & Schemes Desk",
+      "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
+      "tag": "CONFIRMED",
+      "sources": "Kashmir Independent Media Service",
+      "body": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Kashmir Independent Media Service",
+        "Update: 8 hours ago"
       ]
     }
   ]
