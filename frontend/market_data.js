@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "23 Dec 2026 | 03:11 AM IST",
+    "timestamp": "23 Dec 2026 | 03:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -88,16 +88,16 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.67,
-            "change": "+0.40",
-            "percent": "+0.63%",
+            "rate": 64.66,
+            "change": "+0.39",
+            "percent": "+0.61%",
             "is_up": true
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.34,
+            "rate": 60.35,
             "change": "+0.37",
             "percent": "+0.61%",
             "is_up": true
@@ -108,7 +108,7 @@ window.ROZGAR_MARKET = {
             "symbol": "S$",
             "rate": 71.33,
             "change": "+0.31",
-            "percent": "+0.43%",
+            "percent": "+0.44%",
             "is_up": true
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-1.60%",
+            "percent": "-1.53%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$91.42 (₹8,482)",
-            "raw_price": 91.42,
-            "percent": "+3.19%",
+            "price": "$91.43 (₹8,483)",
+            "raw_price": 91.43,
+            "percent": "+3.21%",
             "is_up": true
         }
     ],
