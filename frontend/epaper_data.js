@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Lucknow University Subject Expert of History Recruitment 2026 – Walkin",
+    "title": "PNGRB Recruitment 2026: 4 Posts, Offline Form",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 23 December 2026",
-    "content": "Lucknow University Subject Expert of History Recruitment 2026 – Walkin. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "PNGRB Recruitment 2026: 4 Posts, Offline Form. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5179843366577831876",
+      "id": "art-top-2917677152574362234",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Lucknow University Subject Expert of History Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Lucknow University Subject Expert of History Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7041431918276263443",
       "category": "Jobs & Recruitment Desk",
       "title": "Lucknow University Subject Expert (Business Administration) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-722155897786053131",
+      "id": "art-top-8459961523179429189",
       "category": "Jobs & Recruitment Desk",
       "title": "Department of Revenue Competent Authority and Administrator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Department of Revenue Competent Authority and Administrator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6858630579905689145",
+      "id": "art-top-9034427440864655835",
       "category": "Jobs & Recruitment Desk",
       "title": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts",
       "tag": "CONFIRMED",
@@ -285,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6753488489361440746",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UPMSCL Account Officer Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UPMSCL Account Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7950844252774226378",
+      "id": "art-top-6744381965846274953",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Deputy Project Manager (Electrical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Kanpur Deputy Project Manager (Electrical Engineering) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5707588485048345667",
+      "id": "art-top-8634719426720265543",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UPMSCL Account Officer Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UPMSCL Account Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4213290668319515719",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM Sindhudurg Recruitment 2026: 21 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NHM Sindhudurg Recruitment 2026: 21 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5035857812881002451",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AU Jodhpur Recruitment 2026 – Walkin for 2 Senior Research Fellow, Field Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AU Jodhpur Recruitment 2026 – Walkin for 2 Senior Research Fellow, Field Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5109649040366906777",
+      "id": "art-edt-4441251478197477024",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7929751434060580262",
+      "id": "art-edt-800503061406501970",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3925995751318540958",
+      "id": "art-edt-1373876679214739457",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8656676848455744583",
+      "id": "art-edt-1296605663491159310",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7887403614854660144",
+      "id": "art-edt-8928400159075835330",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5993951544175779875",
+      "id": "art-edt-7461543262798594310",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -409,79 +409,91 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6249232631714478345",
+      "id": "art-eco-887497569278256987",
       "category": "Economy & Industry Hiring",
-      "title": "One salary is no longer enough: Why India’s Gen Z is taking up second jobs, from Rapido rides to freelancing, just to make ends meet",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "One salary is no longer enough: Why India’s Gen Z is taking up second jobs, from Rapido rides to freelancing, just to make ends meet. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Education Times",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-914068509201915226",
-      "category": "Economy & Industry Hiring",
-      "title": "Salary hike 2027: Indian employees may get 9% increments; which sectors could pay more?",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "Salary hike 2027: Indian employees may get 9% increments; which sectors could pay more?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5756975946598423791",
-      "category": "Economy & Industry Hiring",
-      "title": "AI engineers cash in on salary premiums as global hiring slows down",
+      "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
       "tag": "REPORTED",
       "sources": "Business Standard",
-      "body": "AI engineers cash in on salary premiums as global hiring slows down. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "India's hiring trends in 2026: AI, manufacturing and services lead the way. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 2 days ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-1692549895766168074",
+      "id": "art-eco-6983725680570226880",
       "category": "Economy & Industry Hiring",
-      "title": "Indians' salary reality may tell a different story in this economy than the ₹9 crore job offer",
+      "title": "Is Moonlighting Or Freelancing Legal In India? | Employee Rights Explained (Video)",
+      "tag": "REPORTED",
+      "sources": "Legal 500",
+      "body": "Is Moonlighting Or Freelancing Legal In India? | Employee Rights Explained (Video). Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Legal 500",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3461680365078853202",
+      "category": "Economy & Industry Hiring",
+      "title": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope",
       "tag": "REPORTED",
       "sources": "The Economic Times",
-      "body": "Indians' salary reality may tell a different story in this economy than the ₹9 crore job offer. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: Yesterday"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-2772271034873954624",
+      "id": "art-eco-2208013050539445469",
       "category": "Economy & Industry Hiring",
-      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right.",
-      "tag": "REPORTED",
-      "sources": "The Japan Times",
-      "body": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Japan Times",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-eco-6468583689002004015",
-      "category": "Economy & Industry Hiring",
-      "title": "Hyderabad Fresher Offers First 2 Months' Salary To Anyone Who Gets Him A Tech Job",
+      "title": "Families Of 6 Asansol Mine Blast Victims Accept Bodies After Job Assurance",
       "tag": "REPORTED",
       "sources": "NDTV",
-      "body": "Hyderabad Fresher Offers First 2 Months' Salary To Anyone Who Gets Him A Tech Job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Families Of 6 Asansol Mine Blast Victims Accept Bodies After Job Assurance. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: Yesterday"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-7487384446926172092",
+      "id": "art-eco-4723734782631850831",
+      "category": "Economy & Industry Hiring",
+      "title": "Cheil India To Cut 45 Jobs Amid Business Restructuring",
+      "tag": "REPORTED",
+      "sources": "BW People",
+      "body": "Cheil India To Cut 45 Jobs Amid Business Restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW People",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3570483388369226405",
+      "category": "Economy & Industry Hiring",
+      "title": "2.6 lakh startups, 25 lakh jobs: How India's entrepreneurial ecosystem expanded in 2026",
+      "tag": "REPORTED",
+      "sources": "Business Today",
+      "body": "2.6 lakh startups, 25 lakh jobs: How India's entrepreneurial ecosystem expanded in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Today",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2733707549955582356",
+      "category": "Governance & Schemes Desk",
+      "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Careers360",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-8090562099704321023",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1195539710188172150",
+      "id": "art-gov-5579261789352461230",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7271122998211874158",
+      "id": "art-gov-5708073100591373417",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
       "tag": "CONFIRMED",
@@ -513,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 9 hours ago"
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-3627336275213689574",
+      "id": "art-gov-961968820835006177",
       "category": "Governance & Schemes Desk",
       "title": "CAPF Vacancy 2026: Over 93,000 Posts Vacant in CAPFs and Assam Rifles, CISF Tops List; Check Force-Wise Details",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1133174512884655328",
+      "id": "art-gov-5961940137182895334",
       "category": "Governance & Schemes Desk",
       "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Kashmir Independent Media Service",
         "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3084000136513759030",
-      "category": "Governance & Schemes Desk",
-      "title": "Indian Navy Recruitment 2027: 60 BTech Cadet Entry Vacancies for 12th Pass Candidates, Apply by January 11",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "Indian Navy Recruitment 2027: 60 BTech Cadet Entry Vacancies for 12th Pass Candidates, Apply by January 11. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: 6 hours ago"
       ]
     }
   ]
