@@ -482,8 +482,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Professor, Associate Professor and More – 74 Posts",
         "qualification": "74 Posts",
         "last_date": "DM, DNB, M.Ch, MS/MD",
-        "notification_url": "https://pgich.edu.in/upload/recruitment/adv/9212_Advt.no._35_to_56_for_Regular_Faculty_2026.pdf",
-        "apply_url": "https://www.pgich.edu.in",
+        "notification_url": "https://uppsc.up.nic.in",
+        "apply_url": "https://uppsc.up.nic.in",
         "status": "Application Open"
     },
     {
@@ -1468,8 +1468,8 @@ window.ROZGAR_STATE_JOBS = [
         "vacancies": "Constable, Fireman and More – 1684 Posts",
         "qualification": "1684 Posts",
         "last_date": "12TH",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
-        "apply_url": "https://sssc.uk.gov.in/",
+        "notification_url": "https://sssc.uk.gov.in",
+        "apply_url": "https://sssc.uk.gov.in",
         "status": "Application Open"
     },
     {
