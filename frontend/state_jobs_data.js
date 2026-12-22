@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 9
+        "count": 10
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -892,6 +892,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://www.mponline.gov.in/portal/",
         "apply_url": "https://www.mponline.gov.in/portal/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-haryana-pwd-22-12-2622-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "22/12/2622/12/2026",
+        "title": "Haryana PWD",
+        "post_name": "Haryana PWD Vacancy 2026 - 130 Assistant Engineer / Sub Divisional Engineer PostsHaryana PWD Assistant Engineer / Sub Divisional Engineer Vacancy 2026",
+        "vacancies": "Assistant Engineer / Sub Divisional Engineer – 130 Posts",
+        "qualification": "130 Posts",
+        "last_date": "B.Tech/B.E",
+        "notification_url": "https://haryanapwd.gov.in/Recruitment/login",
+        "apply_url": "https://haryanapwd.gov.in/Recruitment/login",
         "status": "Application Open"
     },
     {
