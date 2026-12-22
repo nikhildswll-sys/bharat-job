@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-sfio-22-12-2622-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "22/12/2622/12/2026",
+        "title": "SFIO",
+        "post_name": "SFIO Vacancy 2026 - 42 Deputy Director, Senior Assistant Director and More PostsSFIO Vacancy 2026",
+        "vacancies": "Deputy Director, Senior Assistant Director and More – 42 Posts",
+        "qualification": "42 Posts",
+        "last_date": "MBA/PGDM, LLB, CA, CS, ICWA, PGDM, ICSI",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202612221437363532.pdf",
+        "apply_url": "https://sfio.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ssc-21-12-2621-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "M.Phil/Ph.D, MS/MD, DM, M.Ch",
         "notification_url": "https://ihbas.delhi.gov.in/sites/default/files/ihbas/circulars-orders/faculty_26.pdf",
         "apply_url": "https://ihbas.delhi.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-pdunippd-11-12-2611-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "11/12/2611/12/2026",
-        "title": "PDUNIPPD",
-        "post_name": "PDUNIPPD Vacancy 2026 - 100 DEO, Nurse and More PostsPDUNIPPD Vacancy 2026",
-        "vacancies": "DEO, Nurse and More – 100 Posts",
-        "qualification": "100 Posts",
-        "last_date": "Diploma, M.Phil/Ph.D, MBBS, B.Sc, M.Sc, M.A, B.Ed, PG Diploma, BPT, BASLP, MOT, B.Optom, BOT",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d3b1fb02964aa64e257f9f26a31f72cf/uploads/2026/12/20261210385500233.pdf",
-        "apply_url": "https://pdunippd.nic.in",
         "status": "Application Open"
     },
     {
