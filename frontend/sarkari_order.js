@@ -1,8 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "up-cm-kamal-yojana",
     "crpf-paramedical-staff-2027",
+    "up-cm-kamal-yojana",
     "rrb-group-d-2027",
     "up-police-constable",
     "up-police-sub-inspector-dec26",
