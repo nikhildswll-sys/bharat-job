@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 13
+        "count": 14
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Graduate, Post Graduate, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-dlsa-banka-22-12-2622-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "22/12/2622/12/2026",
+        "title": "DLSA Banka",
+        "post_name": "DLSA Banka Vacancy 2026 - 100 Para Legal Volunteer PostsDLSA Banka Para Legal Volunteer Vacancy 2026",
+        "vacancies": "Para Legal Volunteer – 100 Posts",
+        "qualification": "100 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec059627c45df543c816a3ddf2d8ea68/uploads/2026/12/2026122214.pdf",
+        "apply_url": "https://banka.dcourts.gov.in",
         "status": "Application Open"
     },
     {
