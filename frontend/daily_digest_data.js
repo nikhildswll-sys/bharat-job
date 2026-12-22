@@ -1,10 +1,10 @@
 window.ROZGAR_DAILY_DIGEST = {
-  "date_hi": "22 दिसंबर 2026",
-  "date_en": "22 December 2026",
-  "day_hi": "मंगलवार",
-  "updated_at": "2026-12-22 23:51:33 IST",
-  "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (22 दिसंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
-  "headline_en": "Daily Sarkari Employment Digest (22 December 2026): Top 5 Vacancy & Result Alerts",
+  "date_hi": "23 दिसंबर 2026",
+  "date_en": "23 December 2026",
+  "day_hi": "बुधवार",
+  "updated_at": "2026-12-23 00:01:51 IST",
+  "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (23 दिसंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
+  "headline_en": "Daily Sarkari Employment Digest (23 December 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
     {
       "badge": "LATEST RECRUITMENT",
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/ssc-chsl-sep-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 22 दिसंबर 2026 (मंगलवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP CM Kamal Yojana Online Form 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRB Group D Recruitment 2027 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *CRPF Paramedical Staff Recruitment 2027 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *UPSC CDS-I Final Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/upsc-cds-i-2027\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 23 दिसंबर 2026 (बुधवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP CM Kamal Yojana Online Form 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRB Group D Recruitment 2027 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *CRPF Paramedical Staff Recruitment 2027 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *UPSC CDS-I Final Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/upsc-cds-i-2027\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };

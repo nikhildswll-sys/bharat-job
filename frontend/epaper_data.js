@@ -1,13 +1,13 @@
 /**
- * RozgarOne Daily — Digital Interactive Edition: Tuesday, 22 December 2026
+ * RozgarOne Daily — Digital Interactive Edition: Wednesday, 23 December 2026
  * Auto-Generated Daily at 6:00 AM IST
  */
 
 window.ROZGAR_EPAPER_DATA = {
   "edition": {
     "title": "ROZGARONE DAILY",
-    "edition_date": "Tuesday, 22 December 2026",
-    "edition_of_record": "22 December 2026",
+    "edition_date": "Wednesday, 23 December 2026",
+    "edition_of_record": "23 December 2026",
     "tagline": "Every story carries its source and publication date. Unverified items are labelled, never presented as fact.",
     "meta": "JOBS • RESULTS • NEWS — VERIFIED | DAILY DIGITAL EDITION • ENGLISH | 100% FREE INTERACTIVE ACCESS",
     "market_bar": [
@@ -49,7 +49,7 @@ window.ROZGAR_EPAPER_DATA = {
     "title": "PNGRB Recruitment 2026: 4 Posts, Offline Form",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 22 December 2026",
+    "sources": "FreeJobAlert.Com • 23 December 2026",
     "content": "PNGRB Recruitment 2026: 4 Posts, Offline Form. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
@@ -71,11 +71,11 @@ window.ROZGAR_EPAPER_DATA = {
     "title": "Indian Markets & Employment Trends: Key Indicators and Industry Hiring Focus",
     "tag": "REPORTED",
     "tag_color": "blue",
-    "sources": "Market Data Desk • 22 December 2026",
+    "sources": "Market Data Desk • 23 December 2026",
     "summary": "Economic and employment indicators continue steady momentum across manufacturing, public sector undertakings, and service sectors. Central institutions maintain recruitment drives for technical, non-technical, and executive cadres.",
     "data": [
       {
-        "date": "22 Dec",
+        "date": "23 Dec",
         "sensex": "79,800+",
         "nifty": "24,200+",
         "chg": "Steady"
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1039802791478934485",
+      "id": "art-top-3270959667488567883",
       "category": "Jobs & Recruitment Desk",
       "title": "Lucknow University Subject Expert of History Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7536314949353792291",
+      "id": "art-top-7817668534204573803",
       "category": "Jobs & Recruitment Desk",
       "title": "Lucknow University Subject Expert (Business Administration) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6920633705568607788",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Janpad Panchayat Narayanpur Employment Assistant Recruitment 2026: 37 Posts, Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Janpad Panchayat Narayanpur Employment Assistant Recruitment 2026: 37 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2925170271973642484",
+      "id": "art-top-5370793791310406991",
       "category": "Jobs & Recruitment Desk",
       "title": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3121060353757472306",
+      "id": "art-top-9139512721941635083",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Deputy Project Manager (Electrical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2644396785597962091",
+      "id": "art-top-2433702658415100485",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6391825114294617159",
+      "id": "art-top-814373051075985751",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Janpad Panchayat Narayanpur Employment Assistant Recruitment 2026: 37 Posts, Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Janpad Panchayat Narayanpur Employment Assistant Recruitment 2026: 37 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6865847947612534322",
       "category": "Jobs & Recruitment Desk",
       "title": "UPMSCL Account Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2564153555993230985",
+      "id": "art-edt-307075382728983473",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7123090179415978979",
+      "id": "art-edt-7777247887298815701",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 Admit Card Expected in Early January; Check JOAPS Login Details",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT JAM 2027 Admit Card Expected in Early January; Check JOAPS Login Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 35 minutes ago"
+        "Published: 46 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5593678570644270139",
+      "id": "art-edt-7017244684303002970",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5185589306602337857",
+      "id": "art-edt-1066072507997465078",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7549858852349510042",
+      "id": "art-edt-3190666773289785282",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6963463203468044937",
+      "id": "art-edt-7671377289166192162",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6307689504358803885",
+      "id": "art-eco-109513239293680780",
       "category": "Economy & Industry Hiring",
       "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2690066529146905004",
+      "id": "art-eco-4835070296160877661",
       "category": "Economy & Industry Hiring",
       "title": "Cheil India To Cut 45 Jobs Amid Business Restructuring",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1259138467954045701",
+      "id": "art-eco-5979632728051283608",
       "category": "Economy & Industry Hiring",
       "title": "Is Moonlighting Or Freelancing Legal In India? | Employee Rights Explained (Video)",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4643276881385438801",
+      "id": "art-eco-5267079898075964733",
       "category": "Economy & Industry Hiring",
       "title": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3082800605633935414",
+      "id": "art-eco-4602529293681556577",
       "category": "Economy & Industry Hiring",
       "title": "2.6 lakh startups, 25 lakh jobs: How India's entrepreneurial ecosystem expanded in 2026",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3622028748263945993",
+      "id": "art-eco-3293667741561327696",
       "category": "Economy & Industry Hiring",
       "title": "Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police",
       "tag": "REPORTED",
@@ -481,74 +481,74 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-18420781761515794",
+      "id": "art-gov-2833625506605214566",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "CDB Exam Date 2026, Official Schedule Soon For 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "CDB Exam Date 2026, Official Schedule Soon For 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
+        "Source: Career Power",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-5271406891387475452",
+      "category": "Governance & Schemes Desk",
+      "title": "Yearender 2026: Over 1.63 Lakh Jobs Through Rozgar Melas, DoPT In Reform Overdrive",
+      "tag": "CONFIRMED",
+      "sources": "ETV Bharat",
+      "body": "Yearender 2026: Over 1.63 Lakh Jobs Through Rozgar Melas, DoPT In Reform Overdrive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ETV Bharat",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8409387315454422811",
+      "category": "Governance & Schemes Desk",
+      "title": "CAPF Vacancy 2026: Over 93,000 Posts Vacant in CAPFs and Assam Rifles, CISF Tops List; Check Force-Wise Details",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CAPF Vacancy 2026: Over 93,000 Posts Vacant in CAPFs and Assam Rifles, CISF Tops List; Check Force-Wise Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-243585444767500041",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2732883949130172217",
+      "id": "art-gov-6539652320306950210",
       "category": "Governance & Schemes Desk",
-      "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
+      "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
       "tag": "CONFIRMED",
-      "sources": "BBC",
-      "body": "Inside the benefits hotspot where young people are fighting to escape joblessness. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: BBC",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3298288103866020720",
-      "category": "Governance & Schemes Desk",
-      "title": "West Bengal BHARSHA scheme from January 1, 2027: Rs 1,500 or Rs 2,000 a month for unemployed youth; eligibility, documents and verification",
-      "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "West Bengal BHARSHA scheme from January 1, 2027: Rs 1,500 or Rs 2,000 a month for unemployed youth; eligibility, documents and verification. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Education Times",
+        "Source: AglaSem News",
         "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-3202972541560834709",
+      "id": "art-gov-950070203567261717",
       "category": "Governance & Schemes Desk",
-      "title": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave",
+      "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
       "tag": "CONFIRMED",
-      "sources": "조선일보",
-      "body": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: 조선일보",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8054581723592784451",
-      "category": "Governance & Schemes Desk",
-      "title": "Delhi government plans career centres, overseas job-market training for youth",
-      "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "Delhi government plans career centres, overseas job-market training for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Hindu",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6169629793886038149",
-      "category": "Governance & Schemes Desk",
-      "title": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported",
-      "tag": "CONFIRMED",
-      "sources": "The Policy Edge",
-      "body": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Policy Edge",
+        "Source: Sakshi Education",
         "Update: Yesterday"
       ]
     }
