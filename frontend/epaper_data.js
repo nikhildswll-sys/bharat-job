@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "AIIMS New Delhi Project Technical Support - I Recruitment 2026: Apply Online",
+    "title": "One Stop Centre Nagapattinam Security- II Recruitment 2026 – Apply Offline",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 22 December 2026",
-    "content": "AIIMS New Delhi Project Technical Support - I Recruitment 2026: Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "One Stop Centre Nagapattinam Security- II Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -146,14 +146,14 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Indian Coast Guard AC 01/2027 Batch Result 2025",
+      "recruitment": "RRC ER Apprentice Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "RRC ER Apprentice Recruitment 2026",
+      "recruitment": "Indian Coast Guard AC 01/2027 Batch Result 2025",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -246,7 +246,46 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3883440728832522528",
+      "id": "art-top-5015522209900388447",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PAU Young Professional Recruitment 2026 – Apply Offline for 2 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PAU Young Professional Recruitment 2026 – Apply Offline for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 43 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-413744307259331087",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Haryana PWD Assistant Engineer Recruitment 2027 – Apply Offline for 130 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Haryana PWD Assistant Engineer Recruitment 2027 – Apply Offline for 130 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-859823505804410810",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS New Delhi Project Technical Support - I Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS New Delhi Project Technical Support - I Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3407825278387315461",
       "category": "Jobs & Recruitment Desk",
       "title": "CMSS Assistant General Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,20 +298,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7373190778100643745",
+      "id": "art-top-898058390978011451",
       "category": "Jobs & Recruitment Desk",
-      "title": "VVGNLI Young Professional Recruitment 2026 – Apply Online",
+      "title": "Sabarkantha District Recruitment 2026 – Apply Offline for 9 Additional Public Prosecutor, Additional Public Prosecutor Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "VVGNLI Young Professional Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Sabarkantha District Recruitment 2026 – Apply Offline for 9 Additional Public Prosecutor, Additional Public Prosecutor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 12 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3617327127417330207",
+      "id": "art-top-5329040941381748764",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS New Delhi Project Technical Support Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS New Delhi Project Technical Support Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 39 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-376981984333043827",
       "category": "Jobs & Recruitment Desk",
       "title": "ED Legal Consultant Recruitment 2026 – Apply Online for 124 Posts",
       "tag": "CONFIRMED",
@@ -280,136 +332,84 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ED Legal Consultant Recruitment 2026 – Apply Online for 124 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1707192115726336345",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Punjabi University Recruitment 2026 – Apply Online for 4 Research Fellow, Daily Wager Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Punjabi University Recruitment 2026 – Apply Online for 4 Research Fellow, Daily Wager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4616416590462009764",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TANFINET Recruitment 2026 – Apply Offline for 2 Deputy Manager, Chief Operating Officer Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TANFINET Recruitment 2026 – Apply Offline for 2 Deputy Manager, Chief Operating Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4468837215221801442",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPUDC Engineer-in-Chief Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPUDC Engineer-in-Chief Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1737464051085210237",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PAU Young Professional Recruitment 2026 – Apply Offline for 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PAU Young Professional Recruitment 2026 – Apply Offline for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 33 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8177836931466850607",
+      "id": "art-edt-1354208957348060714",
       "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
+      "title": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow, Check What Aspirants Can Expect",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow, Check What Aspirants Can Expect. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 58 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-1576923180401714700",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Top Government Exams to Take in 2027 After Graduation: Check Dates, Eligibility, Vacancies and Career Opportunities",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Top Government Exams to Take in 2027 After Graduation: Check Dates, Eligibility, Vacancies and Career Opportunities. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 2 hours ago"
+        "Published: 23 hours ago"
       ]
     },
     {
-      "id": "art-edt-2460197852657176695",
+      "id": "art-edt-5577945836616788770",
       "category": "Admit Cards & Exam Desk",
-      "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-4330443517507708377",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3653140195591705763",
-      "category": "Admit Cards & Exam Desk",
-      "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "IBPS Clerk Main Admit Card 2026 Out: Check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Published: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6904103381551192055",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
+      "title": "TNPSC Group 1 Exam 2027: Notification, Application Form, Exam Date, Eligibility",
       "tag": "REPORTED",
       "sources": "Careers360",
-      "body": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "TNPSC Group 1 Exam 2027: Notification, Application Form, Exam Date, Eligibility. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-623839047210806118",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TNPSC Group 1 Result 2026 Out at tnpsc.gov.in, Download Combined Civil Service Exam PDF",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "TNPSC Group 1 Result 2026 Out at tnpsc.gov.in, Download Combined Civil Service Exam PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 30 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-3346218314221812356",
+      "category": "Admit Cards & Exam Desk",
+      "title": "How to Balance College Studies and UPSC Preparation for CSE 2029 with UPSC Prarambh 3.0? Study Plan and Daily Routine",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "How to Balance College Studies and UPSC Preparation for CSE 2029 with UPSC Prarambh 3.0? Study Plan and Daily Routine. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6642021913723829761",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MPSC Group C Exam Date 2026, Check Notification, 16,797 Posts and Exam Schedule",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "MPSC Group C Exam Date 2026, Check Notification, 16,797 Posts and Exam Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
         "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-8916244712821992478",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Career Power",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4639039807466076912",
+      "id": "art-eco-7630452634401191306",
       "category": "Economy & Industry Hiring",
       "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's hiring trends in 2026: AI, manufacturing and services lead the way. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-8554631726418277109",
+      "id": "art-eco-3840183216857152643",
       "category": "Economy & Industry Hiring",
       "title": "Bengal mine blast: ECL offers permanent jobs to kin of victims",
       "tag": "REPORTED",
@@ -433,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4312932474450452500",
-      "category": "Economy & Industry Hiring",
-      "title": "100-Hour Workweeks, Job Cuts: Inside Oracle's $263 Billion AI Gamble",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "100-Hour Workweeks, Job Cuts: Inside Oracle's $263 Billion AI Gamble. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1675465081651432089",
+      "id": "art-eco-1637604123918073247",
       "category": "Economy & Industry Hiring",
       "title": "Eastern Coalfields offers permanent jobs to kin of 6 killed in Bengal mine blast",
       "tag": "REPORTED",
@@ -457,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6834076461844718001",
+      "id": "art-eco-1002893347193649453",
+      "category": "Economy & Industry Hiring",
+      "title": "Tourism Ministry year-end review 2026: India rises to 31st in Travel & Tourism Development Index; sector supports 9.9 crore jobs in 2025",
+      "tag": "REPORTED",
+      "sources": "DD India",
+      "body": "Tourism Ministry year-end review 2026: India rises to 31st in Travel & Tourism Development Index; sector supports 9.9 crore jobs in 2025. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD India",
+        "Timeline: 42 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-5155533236742086493",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine blast: ECL agrees to offer permanent jobs to kin of 6 deceased workers",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4257978377748193137",
+      "id": "art-eco-7517679167082434333",
       "category": "Economy & Industry Hiring",
       "title": "Women and Men in India 2025 Report Released! Key findings on female education, employment, health and gender equality",
       "tag": "REPORTED",
@@ -477,79 +477,79 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Women and Men in India 2025 Report Released! Key findings on female education, employment, health and gender equality. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Education Times",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-1395069128569002720",
+      "id": "art-gov-7158605685934117400",
       "category": "Governance & Schemes Desk",
-      "title": "Yearender 2026: Over 1.63 Lakh Jobs Through Rozgar Melas, DoPT In Reform Overdrive",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "ETV Bharat",
-      "body": "Yearender 2026: Over 1.63 Lakh Jobs Through Rozgar Melas, DoPT In Reform Overdrive. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Press Information Bureau",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ETV Bharat",
-        "Update: 9 hours ago"
+        "Source: Press Information Bureau",
+        "Update: 22 hours ago"
       ]
     },
     {
-      "id": "art-gov-4184638229840859239",
+      "id": "art-gov-8211643274866741680",
       "category": "Governance & Schemes Desk",
-      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
+      "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "BBC",
+      "body": "Inside the benefits hotspot where young people are fighting to escape joblessness. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 26 minutes ago"
+        "Source: BBC",
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-7425587643493762261",
+      "id": "art-gov-2610658953558117165",
       "category": "Governance & Schemes Desk",
-      "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
+      "title": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave",
       "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "조선일보",
+      "body": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Education Times",
+        "Source: 조선일보",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5902569040665839537",
+      "category": "Governance & Schemes Desk",
+      "title": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported",
+      "tag": "CONFIRMED",
+      "sources": "The Policy Edge",
+      "body": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Policy Edge",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5661454518022889837",
+      "category": "Governance & Schemes Desk",
+      "title": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts-",
+      "tag": "CONFIRMED",
+      "sources": "KNS – Kashmir News Service",
+      "body": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts-. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: KNS – Kashmir News Service",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-626350091181338175",
+      "category": "Governance & Schemes Desk",
+      "title": "Delhi government plans career centres, overseas job-market training for youth",
+      "tag": "CONFIRMED",
+      "sources": "The Hindu",
+      "body": "Delhi government plans career centres, overseas job-market training for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Hindu",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8854952535887704775",
-      "category": "Governance & Schemes Desk",
-      "title": "CBSE Recruitment 2026: Applications open for 5 senior-level posts, salary up to Rs 2.16 lakh; check...",
-      "tag": "CONFIRMED",
-      "sources": "Moneycontrol.com",
-      "body": "CBSE Recruitment 2026: Applications open for 5 senior-level posts, salary up to Rs 2.16 lakh; check.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7559542196184521943",
-      "category": "Governance & Schemes Desk",
-      "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-366512841291525623",
-      "category": "Governance & Schemes Desk",
-      "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 1 hour ago"
       ]
     }
   ]

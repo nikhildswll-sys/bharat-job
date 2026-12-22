@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 12
+        "count": 13
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-court-barabanki-22-12-2622-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "22/12/2622/12/2026",
+        "title": "District Court Barabanki",
+        "post_name": "District Court Barabanki Vacancy 2026 - 95 Junior Assistant, Senior Assistant and More PostsDistrict Court Barabanki Vacancy 2026",
+        "vacancies": "Junior Assistant, Senior Assistant and More – 95 Posts",
+        "qualification": "95 Posts",
+        "last_date": "Retired Staff",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec05228b25587479f2fc7570428e8bcb/uploads/2026/12/2026122298.pdf",
+        "apply_url": "https://barabanki.dcourts.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "up-siddharthnagar-district-court-21-12-2621-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -572,24 +589,24 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-district-programme-officer-muzaffar-09-12-2609-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "09/12/2609/12/2026",
-        "title": "District Programme Officer Muzaffarnagar",
-        "post_name": "District Programme Officer Muzaffarnagar Vacancy 2026 - 250 Anganwadi Sahayika PostsDistrict Programme Officer Muzaffarnagar Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 250 Posts",
-        "qualification": "250 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
+        "id": "bihar-aiims-patna-22-12-2622-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "22/12/2622/12/2026",
+        "title": "AIIMS Patna",
+        "post_name": "AIIMS Patna Vacancy 2026 - 42 Professor, Associate Professor and More PostsAIIMS Patna Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 42 Posts",
+        "qualification": "42 Posts",
+        "last_date": "DM, M.Ch, MS/MD",
+        "notification_url": "https://api.aiimspatna.edu.in/advertisement/Medical%20Faculty%20Recruitment%20Advertisement%20Dated%2022122026.pdf",
+        "apply_url": "https://aiimspatna.edu.in/",
         "status": "Application Open"
     },
     {
-        "id": "bihar-aiims-patna-22-12-2622-12-2026",
+        "id": "bihar-aiims-patna-22-12-2622-12-2026-2",
         "state_id": "bihar",
         "state_name": "Bihar",
         "state_badge": "Bihar",
