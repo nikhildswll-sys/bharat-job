@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "23 Dec 2026 | 01:51 AM IST",
+    "timestamp": "23 Dec 2026 | 02:01 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -20,23 +20,23 @@ window.ROZGAR_MARKET = {
         },
         {
             "name": "NIFTY 50",
-            "price": "25,562.60",
-            "change": "-166.00",
-            "percent": "-0.65%",
+            "price": "25,465.20",
+            "change": "-263.40",
+            "percent": "-1.02%",
             "is_up": false
         },
         {
             "name": "BANK NIFTY",
-            "price": "62,906.90",
-            "change": "-1,002.70",
-            "percent": "-1.57%",
+            "price": "62,739.00",
+            "change": "-1,170.60",
+            "percent": "-1.83%",
             "is_up": false
         },
         {
             "name": "NIFTY IT",
-            "price": "32,741.80",
-            "change": "+49.10",
-            "percent": "+0.15%",
+            "price": "32,772.10",
+            "change": "+79.40",
+            "percent": "+0.24%",
             "is_up": true
         },
         {
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹123,140",
-            "raw_price": 123140.0,
-            "percent": "-0.76%",
+            "price": "₹123,240",
+            "raw_price": 123240.0,
+            "percent": "-0.81%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹112,800",
-            "raw_price": 112800.0,
-            "percent": "-0.76%",
+            "price": "₹112,890",
+            "raw_price": 112890.0,
+            "percent": "-0.81%",
             "is_up": false
         },
         {
@@ -152,7 +152,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-2.04%",
+            "percent": "-2.13%",
             "is_up": false
         },
         {
