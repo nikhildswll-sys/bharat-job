@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "AIIMS New Delhi Project Technical Support - I Recruitment 2026: Apply Online",
+    "title": "RRB NTPC City Intimation Slip 2026 Out For 31st December, Check Your Exam City and Location",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 22 December 2026",
-    "content": "AIIMS New Delhi Project Technical Support - I Recruitment 2026: Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 22 December 2026",
+    "content": "RRB NTPC City Intimation Slip 2026 Out For 31st December, Check Your Exam City and Location. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,110 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7934065056333212425",
+      "id": "art-top-5123773897363456488",
       "category": "Jobs & Recruitment Desk",
-      "title": "CMSS Assistant General Manager Recruitment 2026 – Apply Online",
+      "title": "RRB NTPC Graduate Final Result 2026 Out, Download CEN 06/2025 Merit List PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CMSS Assistant General Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC Graduate Final Result 2026 Out, Download CEN 06/2025 Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Career Power",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6462684173154418883",
+      "id": "art-top-2086045243025204373",
       "category": "Jobs & Recruitment Desk",
-      "title": "District Health Society, Thiruvarur Recruitment 2026: 10 Posts, Offline Form",
+      "title": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Health Society, Thiruvarur Recruitment 2026: 10 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Source: Adda247",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4377337428359245069",
+      "id": "art-top-2029524172677426036",
       "category": "Jobs & Recruitment Desk",
-      "title": "Punjabi University Recruitment 2026: 4 Research Fellow & Daily Wager Posts",
+      "title": "Christmas Sale 2026: Grab Flat 25% OFF on Online Courses, Study Materials & Mock Tests!",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Punjabi University Recruitment 2026: 4 Research Fellow & Daily Wager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Sakshi Education",
+      "body": "Christmas Sale 2026: Grab Flat 25% OFF on Online Courses, Study Materials & Mock Tests!. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4501181715944620069",
-      "category": "Jobs & Recruitment Desk",
-      "title": "C-MET Project Associate - I Recruitment 2026: Walk-in for 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "C-MET Project Associate - I Recruitment 2026: Walk-in for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Sakshi Education",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-622433860272822106",
+      "id": "art-top-2261602666024791957",
       "category": "Jobs & Recruitment Desk",
-      "title": "SHA Kerala Recruitment 2026 – Apply Online for 17 Office Assistant, Executive and More Posts",
+      "title": "Top Government Exams to Take in 2027 After Graduation: Check Dates, Eligibility, Vacancies and Career Opportunities",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SHA Kerala Recruitment 2026 – Apply Online for 17 Office Assistant, Executive and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "Top Government Exams to Take in 2027 After Graduation: Check Dates, Eligibility, Vacancies and Career Opportunities. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Source: Jagran Josh",
+        "Reported: 21 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-602221937738074636",
+      "id": "art-top-5356100847421878447",
       "category": "Jobs & Recruitment Desk",
-      "title": "GSHEC Programmer Recruitment 2026 – Apply Online",
+      "title": "Top Upcoming Graduate Govt Jobs 2027, Top 10 Government Job For Graduates",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GSHEC Programmer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "PW",
+      "body": "Top Upcoming Graduate Govt Jobs 2027, Top 10 Government Job For Graduates. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Source: PW",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1205221668840417644",
+      "id": "art-top-6251693712492740770",
       "category": "Jobs & Recruitment Desk",
-      "title": "SPU Recruitment 2026: Walk-in for 3 Vacancies",
+      "title": "RRB Group D New Vacancy 2026 Out, 35600 Level 1 Vacancies Approved",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SPU Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB Group D New Vacancy 2026 Out, 35600 Level 1 Vacancies Approved. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Source: Career Power",
+        "Reported: 17 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8952132029559722120",
+      "id": "art-top-541492165478124370",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 36 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-271466760818708289",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 33 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-1830802486835166715",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
       "tag": "REPORTED",
@@ -349,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2712904170310850213",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 23 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-4817305857968124798",
+      "id": "art-edt-5918315718137412590",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2098107693202747944",
+      "id": "art-edt-7345413143720027894",
       "category": "Admit Cards & Exam Desk",
       "title": "CG State Power Company Admit Card 2026 For 1501 Posts: Download Hall Ticket PDF Link at cspc.co.in shortly",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2365420727865401133",
+      "id": "art-edt-7824642385843319989",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2942645138754509188",
+      "id": "art-edt-4289831245556463355",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2766514302961201701",
+      "id": "art-eco-4327083254338622500",
       "category": "Economy & Industry Hiring",
       "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
       "tag": "REPORTED",
@@ -417,11 +417,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's hiring trends in 2026: AI, manufacturing and services lead the way. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 42 minutes ago"
+        "Timeline: 52 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1271795692916325469",
+      "id": "art-eco-1735290685486819968",
+      "category": "Economy & Industry Hiring",
+      "title": "Bengal mine blast: ECL offers permanent jobs to kin of victims",
+      "tag": "REPORTED",
+      "sources": "Mathrubhumi English",
+      "body": "Bengal mine blast: ECL offers permanent jobs to kin of victims. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Mathrubhumi English",
+        "Timeline: 9 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-8123212912463697098",
       "category": "Economy & Industry Hiring",
       "title": "Eastern Coalfields offers permanent jobs to kin of 6 killed in Bengal mine blast",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1500616294419679919",
+      "id": "art-eco-5743329294047846550",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine blast: ECL agrees to offer permanent jobs to kin of 6 deceased workers",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3075494516482036820",
+      "id": "art-eco-2858687276966053219",
       "category": "Economy & Industry Hiring",
       "title": "Women and Men in India 2025 Report Released! Key findings on female education, employment, health and gender equality",
       "tag": "REPORTED",
@@ -453,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Women and Men in India 2025 Report Released! Key findings on female education, employment, health and gender equality. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Education Times",
-        "Timeline: 44 minutes ago"
+        "Timeline: 54 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8055626711159675100",
+      "id": "art-eco-1866944451726023895",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3921767618562967743",
-      "category": "Economy & Industry Hiring",
-      "title": "Chinakuri mine blast: Families reject bodies over Coal India job dispute",
-      "tag": "REPORTED",
-      "sources": "CNBC TV18",
-      "body": "Chinakuri mine blast: Families reject bodies over Coal India job dispute. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: CNBC TV18",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-9222189597702840184",
+      "id": "art-gov-2197353285112090815",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -489,11 +489,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 1 hour ago"
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-7074298886577200532",
+      "id": "art-gov-4637717123477323715",
+      "category": "Governance & Schemes Desk",
+      "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-775404754464849170",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -505,19 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3222580999637561931",
+      "id": "art-gov-8890193382683586962",
       "category": "Governance & Schemes Desk",
-      "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
+      "title": "CA May 2027 Exam Dates Out: Final From May 3, Inter From May 4, Foundation From May 15; Forms Open March 3",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "CA May 2027 Exam Dates Out: Final From May 3, Inter From May 4, Foundation From May 15; Forms Open March 3. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: 20 hours ago"
+        "Source: AglaSem News",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-3524446010788526637",
+      "id": "art-gov-8478435020672365885",
       "category": "Governance & Schemes Desk",
       "title": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave",
       "tag": "CONFIRMED",
@@ -529,19 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-398661981081812299",
-      "category": "Governance & Schemes Desk",
-      "title": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-554012125005448778",
+      "id": "art-gov-1754498033017716526",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D New Vacancy 2026, 35,600 Posts Approved",
       "tag": "CONFIRMED",
