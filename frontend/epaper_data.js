@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB NTPC City Intimation Slip 2026 Out For 31st December, Check Your Exam City and Location",
+    "title": "GCA Muktainagar Medical Officer (Clock Hour Basis) Recruitment 2026 – Apply Offline",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 22 December 2026",
-    "content": "RRB NTPC City Intimation Slip 2026 Out For 31st December, Check Your Exam City and Location. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 22 December 2026",
+    "content": "GCA Muktainagar Medical Officer (Clock Hour Basis) Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -89,6 +89,13 @@ window.ROZGAR_EPAPER_DATA = {
     ]
   },
   "jobs_table": [
+    {
+      "recruitment": "SBI Specialist Officer SCO Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
     {
       "recruitment": "UPSC NDA / NA-I Recruitment 2027",
       "posts": "Check Notice",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UP Polytechnic JEECUP Admission Exam Result 2022",
-      "posts": "Check Notice",
-      "key_date": "Application Closed",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,110 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8763011265723152586",
+      "id": "art-top-1123551333567558076",
       "category": "Jobs & Recruitment Desk",
-      "title": "Top Upcoming Graduate Govt Jobs 2027, Top 10 Government Job For Graduates",
+      "title": "IIM Lucknow Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top Upcoming Graduate Govt Jobs 2027, Top 10 Government Job For Graduates. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIM Lucknow Research Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: PW",
-        "Reported: 20 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3406381196779945586",
+      "id": "art-top-1133471086401798503",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket",
+      "title": "AIIMS Patna Senior Resident (Non-Academic) Recruitment 2026: 128 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Patna Senior Resident (Non-Academic) Recruitment 2026: 128 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 52 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7941378062129894130",
+      "id": "art-top-2273808732023233886",
       "category": "Jobs & Recruitment Desk",
-      "title": "Top Government Exams to Take in 2027 After Graduation: Check Dates, Eligibility, Vacancies and Career Opportunities",
+      "title": "PAU Senior Research Fellow (Soil Science) Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Top Government Exams to Take in 2027 After Graduation: Check Dates, Eligibility, Vacancies and Career Opportunities. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "PAU Senior Research Fellow (Soil Science) Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 17 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8294559328984793300",
+      "id": "art-top-3514655794566789334",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+      "title": "MAHATRANSCO Recruitment 2026-27 – Apply Online for 19 Deputy Manager HR, Manager HR and More Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "MAHATRANSCO Recruitment 2026-27 – Apply Online for 19 Deputy Manager HR, Manager HR and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
+        "Reported: 16 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4214157717857118458",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KEA Recruitment 2026: 13 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KEA Recruitment 2026: 13 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4654428101476155376",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MAHATRANSCO Executive Engineer Recruitment 2027 – Apply Online for 16 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MAHATRANSCO Executive Engineer Recruitment 2027 – Apply Online for 16 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5498956865122779921",
+      "id": "art-top-7433114582240224362",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB JE Bhubaneshwar Result 2026 (Out)- Merit List, Cut Off Marks & Result PDF",
+      "title": "MNNIT Allahabad Field Investigator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "RRB JE Bhubaneshwar Result 2026 (Out)- Merit List, Cut Off Marks & Result PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "MNNIT Allahabad Field Investigator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Careers360",
-        "Reported: 16 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5885541976710584256",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Railway NTPC Graduate Admit Card 2026 OUT: Download CEN 06/2026 Hall Ticket PDF at rrbdigialm.com- Link Active",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Railway NTPC Graduate Admit Card 2026 OUT: Download CEN 06/2026 Hall Ticket PDF at rrbdigialm.com- Link Active. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7419955133922375679",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IPPB Recruitment 2026 Out For 285 Associates and Managers Posts, Apply Online Starts Now",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "IPPB Recruitment 2026 Out For 285 Associates and Managers Posts, Apply Online Starts Now. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 55 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7591327198868170692",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5395938900811560754",
+      "id": "art-edt-3544669466587942901",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -361,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2796222918022748648",
+      "id": "art-edt-2949330180004871970",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -373,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4577328136141244491",
+      "id": "art-edt-691824880165380668",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6048123246914390493",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5892886001564713796",
+      "id": "art-edt-7867511282852135087",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-782598476738067722",
+      "id": "art-edt-6477876777135355220",
       "category": "Admit Cards & Exam Desk",
       "title": "CG State Power Company Admit Card 2026 For 1501 Posts: Download Hall Ticket PDF Link at cspc.co.in shortly",
       "tag": "REPORTED",
@@ -405,107 +405,143 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CG State Power Company Admit Card 2026 For 1501 Posts: Download Hall Ticket PDF Link at cspc.co.in shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 34 minutes ago"
+        "Published: 44 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1478141928778184983",
+      "id": "art-eco-6226169103096600810",
       "category": "Economy & Industry Hiring",
-      "title": "Salary hike 2027: Indian employees may get 9% increments; which sectors could pay more?",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "Salary hike 2027: Indian employees may get 9% increments; which sectors could pay more?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1765307604661477988",
-      "category": "Economy & Industry Hiring",
-      "title": "Indians' salary reality may tell a different story in this economy than the ₹9 crore job offer",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Indians' salary reality may tell a different story in this economy than the ₹9 crore job offer. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-868042226815633694",
-      "category": "Economy & Industry Hiring",
-      "title": "AI engineers cash in on salary premiums as global hiring slows down",
+      "title": "Trade deals can help India build manufacturing and create productive jobs",
       "tag": "REPORTED",
       "sources": "Business Standard",
-      "body": "AI engineers cash in on salary premiums as global hiring slows down. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Trade deals can help India build manufacturing and create productive jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5577147393253454556",
+      "category": "Economy & Industry Hiring",
+      "title": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped",
+      "tag": "REPORTED",
+      "sources": "The New Indian Express",
+      "body": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The New Indian Express",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8836294386505983677",
+      "category": "Economy & Industry Hiring",
+      "title": "Chinakuri mine blast: ECL to give permanent jobs to kin",
+      "tag": "REPORTED",
+      "sources": "Mathrubhumi English",
+      "body": "Chinakuri mine blast: ECL to give permanent jobs to kin. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Mathrubhumi English",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-3901357463674058925",
+      "category": "Economy & Industry Hiring",
+      "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
+      "tag": "REPORTED",
+      "sources": "Quartz India",
+      "body": "AI is squeezing India's entry-level IT jobs as evidence mounts globally. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Quartz India",
+        "Timeline: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8452132289003542926",
+      "category": "Economy & Industry Hiring",
+      "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-4155345347534543441",
+      "id": "art-eco-2654404449551792515",
       "category": "Economy & Industry Hiring",
-      "title": "Hyderabad Fresher Offers First 2 Months' Salary To Anyone Who Gets Him A Tech Job",
+      "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Hyderabad Fresher Offers First 2 Months' Salary To Anyone Who Gets Him A Tech Job. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
-        "Timeline: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-930850602201206256",
-      "category": "Economy & Industry Hiring",
-      "title": "Could AI job cuts slow Bengaluru home sales? Here's how IT workforce layoffs could impact the housing market",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Could AI job cuts slow Bengaluru home sales? Here's how IT workforce layoffs could impact the housing market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
+        "Source: The Times of India",
         "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-951356389075542119",
-      "category": "Economy & Industry Hiring",
-      "title": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?",
-      "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "Jobs and hiring: Is AI threatening India's IT-led middle-class wealth creation story?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Today",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-6139444224305948413",
+      "id": "art-gov-8035999856682246595",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: 16 hours ago"
+        "Source: Career Power",
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-4274015402327474223",
+      "id": "art-gov-2894516678487496600",
       "category": "Governance & Schemes Desk",
-      "title": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported",
+      "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
-      "sources": "The Policy Edge",
-      "body": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Policy Edge",
-        "Update: 15 hours ago"
+        "Source: Sakshi Education",
+        "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-2971470996133053438",
+      "id": "art-gov-328747841486992262",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3227174375398486087",
+      "category": "Governance & Schemes Desk",
+      "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5114897724305116243",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
+      "tag": "CONFIRMED",
+      "sources": "FlipItMoney",
+      "body": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FlipItMoney",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4465549273097581331",
       "category": "Governance & Schemes Desk",
       "title": "Government Creates 1.3 Million Elderly Jobs Amid Employment Cold Wave",
       "tag": "CONFIRMED",
@@ -514,42 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: 조선일보",
         "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6443016754035694729",
-      "category": "Governance & Schemes Desk",
-      "title": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts-",
-      "tag": "CONFIRMED",
-      "sources": "KNS – Kashmir News Service",
-      "body": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts-. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: KNS – Kashmir News Service",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5912953037604945663",
-      "category": "Governance & Schemes Desk",
-      "title": "Delhi government plans career centres, overseas job-market training for youth",
-      "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "Delhi government plans career centres, overseas job-market training for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Hindu",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2736344843358948976",
-      "category": "Governance & Schemes Desk",
-      "title": "Over 1.47 Lakh Youth Trained Under PMKVY in Jammu Kashmir in Five Years, Only 4,943 Apprentices Engaged",
-      "tag": "CONFIRMED",
-      "sources": "Kashmir Life",
-      "body": "Over 1.47 Lakh Youth Trained Under PMKVY in Jammu Kashmir in Five Years, Only 4,943 Apprentices Engaged. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Kashmir Life",
-        "Update: 19 hours ago"
       ]
     }
   ]

@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "sbi-sco-rajbhasha-adhikari-2026",
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
     "ccl-apprentice-2026",
@@ -24,8 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026",
     "nscl-national-seeds-2026",
     "uksssc-si-other-post-2026",
-    "indian-coast-guard-01-2028-batch",
-    "uksssc-police-constable-2026"
+    "indian-coast-guard-01-2028-batch"
   ],
   "admit_cards": [
     "upessc-up-tgt-07-2026",
