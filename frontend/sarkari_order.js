@@ -55,11 +55,11 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-paramadical-june-2026"
   ],
   "results": [
+    "rrb-je-2026",
     "rrb-ntpc-graduate-level-2026",
     "delhi-high-court-jja-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "rpsc-apo-19-2024",
-    "rrb-je-2026",
     "aiims-cre-5th-group-b-c-2026",
     "ssc-delhi-police-constable-executive-2026",
     "railwayicfapprentice",
