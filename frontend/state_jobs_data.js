@@ -368,23 +368,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-dbrau-21-12-2621-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "21/12/2621/12/2026",
-        "title": "DBRAU",
-        "post_name": "DBRAU Vacancy 2026 - 39 Faculty PostsDBRAU Faculty Vacancy 2026",
-        "vacancies": "Faculty – 39 Posts",
-        "qualification": "39 Posts",
-        "last_date": "B.Ed, M.Ed, M.Phil/Ph.D",
-        "notification_url": "https://dbrau.ac.in/wp-content/uploads/2026/12/B.Ed-general-notice.pdf",
-        "apply_url": "https://www.dbrau.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "up-aiims-raebareli-19-12-2619-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -538,23 +521,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-pdunippd-11-12-2611-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "11/12/2611/12/2026",
-        "title": "PDUNIPPD",
-        "post_name": "PDUNIPPD Vacancy 2026 - 100 DEO, Nurse and More PostsPDUNIPPD Vacancy 2026",
-        "vacancies": "DEO, Nurse and More – 100 Posts",
-        "qualification": "100 Posts",
-        "last_date": "Diploma, M.Phil/Ph.D, MBBS, B.Sc, M.Sc, M.A, B.Ed, PG Diploma, BPT, BASLP, MOT, B.Optom, BOT",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d3b1fb02964aa64e257f9f26a31f72cf/uploads/2026/12/20261210385500233.pdf",
-        "apply_url": "https://pdunippd.nic.in",
-        "status": "Application Open"
-    },
-    {
         "id": "up-upprpb-10-12-2610-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -586,6 +552,40 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Graduate, Post Graduate, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-district-programme-officer-muzaffar-09-12-2609-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "09/12/2609/12/2026",
+        "title": "District Programme Officer Muzaffarnagar",
+        "post_name": "District Programme Officer Muzaffarnagar Vacancy 2026 - 250 Anganwadi Sahayika PostsDistrict Programme Officer Muzaffarnagar Anganwadi Sahayika Vacancy 2026",
+        "vacancies": "Anganwadi Sahayika – 250 Posts",
+        "qualification": "250 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
+        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-iocl-09-12-2609-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "09/12/2609/12/2026",
+        "title": "IOCL",
+        "post_name": "IOCL Vacancy 2026 - 59 Trade Apprentice, Technician Apprentice PostsIOCL Vacancy 2026",
+        "vacancies": "Trade Apprentice, Technician Apprentice – 59 Posts",
+        "qualification": "59 Posts",
+        "last_date": "B.A, B.Com, B.Sc, Diploma, ITI",
+        "notification_url": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
+        "apply_url": "https://iocl.com/admin/img/Apprenticeships/Files/bcf78db881564b4dab66419f79a9a5e1.pdf",
         "status": "Application Open"
     },
     {
