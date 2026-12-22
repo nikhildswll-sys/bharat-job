@@ -1065,6 +1065,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-nabard-22-12-2622-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "22/12/2622/12/2026",
+        "title": "NABARD",
+        "post_name": "NABARD Vacancy 2026 - 158 Assistant Manager Grade A PostsNABARD Assistant Manager Grade A Vacancy 2026",
+        "vacancies": "Assistant Manager Grade A – 158 Posts",
+        "qualification": "158 Posts",
+        "last_date": "Any Bachelors Degree, Any Post Graduate, MBA/PGDM, M.Phil/Ph.D",
+        "notification_url": "https://mpsc.gov.in",
+        "apply_url": "https://mpsc.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-msetcl-22-12-2622-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1147,23 +1164,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "CA, ICWA",
         "notification_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
         "apply_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-nabard-21-12-2621-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "21/12/2621/12/2026",
-        "title": "NABARD",
-        "post_name": "NABARD Vacancy 2026 - 158 Assistant Manager Grade A PostsNABARD Assistant Manager Grade A Vacancy 2026",
-        "vacancies": "Assistant Manager Grade A – 158 Posts",
-        "qualification": "158 Posts",
-        "last_date": "Any Bachelors Degree, Any Post Graduate, MBA/PGDM, M.Phil/Ph.D",
-        "notification_url": "https://mpsc.gov.in",
-        "apply_url": "https://mpsc.gov.in",
         "status": "Application Open"
     },
     {
