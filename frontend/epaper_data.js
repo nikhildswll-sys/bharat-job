@@ -246,25 +246,38 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8444130957008062602",
+      "id": "art-top-6876210340886077537",
       "category": "Jobs & Recruitment Desk",
-      "title": "One Stop Centre Nagapattinam Security- II Recruitment 2026 – Apply Offline",
+      "title": "IIT Indore Attendant (Hostel Coordination Unit) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "One Stop Centre Nagapattinam Security- II Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Indore Attendant (Hostel Coordination Unit) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 58 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2460339593937087946",
+      "id": "art-top-5497552177207367096",
       "category": "Jobs & Recruitment Desk",
-      "title": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts",
+      "title": "DDUMHSAU Public Health Specialist Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "DDUMHSAU Public Health Specialist Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4957623526984936612",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPUDC Engineer-in-Chief Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPUDC Engineer-in-Chief Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -272,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6324838487310185828",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Indore Attendant (Hostel Coordination Unit) Recruitment 2026: 4 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Indore Attendant (Hostel Coordination Unit) Recruitment 2026: 4 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1387723977806857327",
+      "id": "art-top-8208176811062605990",
       "category": "Jobs & Recruitment Desk",
       "title": "Sabarkantha District Recruitment 2026 – Apply Offline for 9 Additional Public Prosecutor, Additional Public Prosecutor Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3759449844979086663",
+      "id": "art-top-5965333195245673315",
       "category": "Jobs & Recruitment Desk",
       "title": "PAU Young Professional Recruitment 2026 – Apply Offline for 2 Posts",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8857571129549105363",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District Health Society, Thiruvarur Recruitment 2026 – Apply Offline for 10 Doctor, Therapeutic Assistant and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Health Society, Thiruvarur Recruitment 2026 – Apply Offline for 10 Doctor, Therapeutic Assistant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4177759906819742363",
+      "id": "art-top-2936344282189092415",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS New Delhi Project Technical Support - I Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-432939449141752300",
+      "id": "art-top-4647041809830293303",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CMSS Assistant General Manager Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CMSS Assistant General Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-5760538236015082855",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-6621202825803135360",
+      "id": "art-edt-8603657254951307183",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-873477522005416553",
+      "id": "art-edt-5740578457507912348",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1657487903291574056",
+      "id": "art-edt-2776006396302611429",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6065697915790578836",
+      "id": "art-edt-8440501605956166843",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-643863974728849541",
+      "id": "art-edt-114311177494619912",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2713450702899200803",
+      "id": "art-eco-5098859271002857990",
       "category": "Economy & Industry Hiring",
       "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
       "tag": "REPORTED",
@@ -417,11 +417,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's hiring trends in 2026: AI, manufacturing and services lead the way. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-7617452296193786644",
+      "id": "art-eco-3156132890610818017",
+      "category": "Economy & Industry Hiring",
+      "title": "One salary is no longer enough: Why India’s Gen Z is taking up second jobs, from Rapido rides to freelancing, just to make ends meet",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "One salary is no longer enough: Why India’s Gen Z is taking up second jobs, from Rapido rides to freelancing, just to make ends meet. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-2276183799420264586",
       "category": "Economy & Industry Hiring",
       "title": "Bengal mine blast: ECL offers permanent jobs to kin of victims",
       "tag": "REPORTED",
@@ -433,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-714841083190767103",
-      "category": "Economy & Industry Hiring",
-      "title": "Eastern Coalfields offers permanent jobs to kin of 6 killed in Bengal mine blast",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Eastern Coalfields offers permanent jobs to kin of 6 killed in Bengal mine blast. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-281166174136767748",
+      "id": "art-eco-3299818243921115746",
       "category": "Economy & Industry Hiring",
       "title": "Tourism Ministry year-end review 2026: India rises to 31st in Travel & Tourism Development Index; sector supports 9.9 crore jobs in 2025",
       "tag": "REPORTED",
@@ -457,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6727018998838840776",
+      "id": "art-eco-2044840609347873485",
+      "category": "Economy & Industry Hiring",
+      "title": "Eastern Coalfields offers permanent jobs to kin of 6 killed in Bengal mine blast",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Eastern Coalfields offers permanent jobs to kin of 6 killed in Bengal mine blast. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9191726578714283504",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine blast: ECL agrees to offer permanent jobs to kin of 6 deceased workers",
       "tag": "REPORTED",
@@ -469,19 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8811763130193552058",
-      "category": "Economy & Industry Hiring",
-      "title": "Women and Men in India 2025 Report Released! Key findings on female education, employment, health and gender equality",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Women and Men in India 2025 Report Released! Key findings on female education, employment, health and gender equality. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-gov-6112893620894757297",
+      "category": "Governance & Schemes Desk",
+      "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Education Times",
-        "Timeline: 2 hours ago"
+        "Source: Career Power",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-6781580504393470797",
+      "id": "art-gov-2613169330531706080",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4006277080018382226",
+      "id": "art-gov-7263532358750920127",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3104021389564656760",
+      "id": "art-gov-5373439489498934967",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1840348299494742203",
+      "id": "art-gov-954666838499140233",
       "category": "Governance & Schemes Desk",
       "title": "Kirinyaga County Government Jobs 2026: 33 Vacancies Announced – Apply Before 27 December",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8628570753882796307",
+      "id": "art-gov-1066969779408926849",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Sakshi Education",
         "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3487374450213879909",
-      "category": "Governance & Schemes Desk",
-      "title": "CA May 2027 Exam Dates Out: Final From May 3, Inter From May 4, Foundation From May 15; Forms Open March 3",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CA May 2027 Exam Dates Out: Final From May 3, Inter From May 4, Foundation From May 15; Forms Open March 3. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 6 hours ago"
       ]
     }
   ]
