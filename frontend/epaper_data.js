@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1225532442319208483",
+      "id": "art-top-6022896295710524791",
       "category": "Jobs & Recruitment Desk",
       "title": "MAHATRANSCO Executive Engineer Recruitment 2027 – Apply Online for 16 Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MAHATRANSCO Executive Engineer Recruitment 2027 – Apply Online for 16 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5254829960309605036",
+      "id": "art-top-7141486250446094389",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Field Investigator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1889860867342437417",
+      "id": "art-top-3336954589371761445",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Recruitment 2026 – Walkin for 2 Junior Research Fellow, Research Associate Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5600471883104010670",
+      "id": "art-top-6526672023801720988",
       "category": "Jobs & Recruitment Desk",
       "title": "BOB MD & CEO Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1038919141326554075",
+      "id": "art-top-2985436880632939252",
       "category": "Jobs & Recruitment Desk",
       "title": "DHFWS Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6705699501009735335",
+      "id": "art-top-7665826997892848275",
       "category": "Jobs & Recruitment Desk",
       "title": "SIDBI Grade A & B Admit Card 2026 Out - Download Phase 1 and 2 Call Letter",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SIDBI Grade A & B Admit Card 2026 Out - Download Phase 1 and 2 Call Letter. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5266402439862093034",
+      "id": "art-top-8995549740632935947",
       "category": "Jobs & Recruitment Desk",
       "title": "TGPSC Technical Recruitment 2026 – Apply Online for 235 Posts",
       "tag": "CONFIRMED",
@@ -332,24 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TGPSC Technical Recruitment 2026 – Apply Online for 235 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6181694131446485134",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8646327420643892666",
+      "id": "art-edt-7299086262029895393",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -361,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6668622981407155404",
+      "id": "art-edt-5776995397440929455",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -369,11 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 17 hours ago"
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-1062709396534416561",
+      "id": "art-edt-2840914604449616118",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-280417940341747343",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2169503395623691755",
+      "id": "art-edt-6549146637849488412",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3495488426017345981",
+      "id": "art-edt-2572694859239073316",
       "category": "Admit Cards & Exam Desk",
       "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
@@ -409,7 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2581678154464267834",
+      "id": "art-eco-7117832392493317939",
+      "category": "Economy & Industry Hiring",
+      "title": "Trade deals can help India build manufacturing and create productive jobs",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Trade deals can help India build manufacturing and create productive jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6537960912092174688",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7097492887565851322",
+      "id": "art-eco-8305879614460437737",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine blast: ECL to give permanent jobs to kin",
       "tag": "REPORTED",
@@ -429,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Chinakuri mine blast: ECL to give permanent jobs to kin. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Mathrubhumi English",
-        "Timeline: 59 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-4027200406126233003",
+      "id": "art-eco-8596740804945400026",
       "category": "Economy & Industry Hiring",
       "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7201036426211051606",
+      "id": "art-eco-8204625475700896128",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
       "tag": "REPORTED",
@@ -457,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3534415609319277698",
-      "category": "Economy & Industry Hiring",
-      "title": "India needs a broader domestic feedstock strategy to cut fertiliser imports",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India needs a broader domestic feedstock strategy to cut fertiliser imports. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8447080590063486398",
+      "id": "art-eco-1824199114762693601",
       "category": "Economy & Industry Hiring",
       "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9022563598481855302",
+      "id": "art-gov-5583334204516434442",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2934323830884111876",
+      "id": "art-gov-6613221007829749293",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2340207818739326965",
+      "id": "art-gov-2226363443050113799",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8817852870546074510",
+      "id": "art-gov-417167847676239442",
       "category": "Governance & Schemes Desk",
       "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1422228633323267391",
+      "id": "art-gov-1849202667504467718",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8323502953776904908",
+      "id": "art-gov-8946319351238536558",
       "category": "Governance & Schemes Desk",
       "title": "Government Creates 1.3 Million Elderly Jobs Amid Employment Cold Wave",
       "tag": "CONFIRMED",

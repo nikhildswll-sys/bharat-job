@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 11
+        "count": 12
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -586,6 +586,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-aiims-patna-22-12-2622-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "22/12/2622/12/2026",
+        "title": "AIIMS Patna",
+        "post_name": "AIIMS Patna Vacancy 2026 - 128 Senior Resident (Non-Academic) PostsAIIMS Patna Senior Resident (Non-Academic) Vacancy 2026",
+        "vacancies": "Senior Resident (Non-Academic) – 128 Posts",
+        "qualification": "128 Posts",
+        "last_date": "DM, DNB, M.Ch, MS/MD",
+        "notification_url": "https://api.aiimspatna.edu.in/advertisement/SR-Non-Acad-Advt-2026_AIIMS%20Patna_11zon-21122026.pdf",
+        "apply_url": "https://www.aiimspatna.edu.in/",
         "status": "Application Open"
     },
     {
