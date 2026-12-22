@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 2
+        "count": 3
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1317,6 +1317,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Tech/B.E, B.Com, B.A, B.B.A",
         "notification_url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
         "apply_url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-nit-jalandhar-22-12-2622-12-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "22/12/2622/12/2026",
+        "title": "NIT Jalandhar",
+        "post_name": "NIT Jalandhar Vacancy 2026 - 86 Professor, Associate Professor and Assistant Professor PostsNIT Jalandhar Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and Assistant Professor – 86 Posts",
+        "qualification": "86 Posts",
+        "last_date": "M.Phil/Ph.D",
+        "notification_url": "https://nitj.ac.in/files/1797665495233-Faculty_Advt_Final_December_2026.pdf",
+        "apply_url": "https://www.nitj.ac.in/",
         "status": "Application Open"
     },
     {
