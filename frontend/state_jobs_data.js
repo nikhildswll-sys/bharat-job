@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ed-22-12-2622-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "22/12/2622/12/2026",
+        "title": "ED",
+        "post_name": "ED Vacancy 2026 - 124 Legal Consultant PostsED Legal Consultant Vacancy 2026",
+        "vacancies": "Legal Consultant – 124 Posts",
+        "qualification": "124 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://enforcementdirectorate.gov.in/media/vacancy-documents/da8b065c-15af-4e79-9b7e-2ea33787cdbd_Notice%20for%20hiring%20the%20additional%20124%20LCs.pdf",
+        "apply_url": "http://enforcementdirectorate.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-sfio-22-12-2622-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "-",
         "notification_url": "https://www.nielit.gov.in/form?formName=Recruitments&center=DEL",
         "apply_url": "https://www.nielit.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ihbas-11-12-2611-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "11/12/2611/12/2026",
-        "title": "IHBAS",
-        "post_name": "IHBAS Vacancy 2026 - 38 Professor, Associate Professor and More PostsIHBAS Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 38 Posts",
-        "qualification": "38 Posts",
-        "last_date": "M.Phil/Ph.D, MS/MD, DM, M.Ch",
-        "notification_url": "https://ihbas.delhi.gov.in/sites/default/files/ihbas/circulars-orders/faculty_26.pdf",
-        "apply_url": "https://ihbas.delhi.gov.in",
         "status": "Application Open"
     },
     {
