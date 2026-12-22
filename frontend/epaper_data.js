@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "TANFINET Recruitment 2026 – Apply Offline for 2 Deputy Manager, Chief Operating Officer Posts",
+    "title": "AIIMS New Delhi Project Technical Support - I Recruitment 2026: Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 22 December 2026",
-    "content": "TANFINET Recruitment 2026 – Apply Offline for 2 Deputy Manager, Chief Operating Officer Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "AIIMS New Delhi Project Technical Support - I Recruitment 2026: Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7470551466700262063",
+      "id": "art-top-1395640657876812869",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CMSS Assistant General Manager Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CMSS Assistant General Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6268626792874308068",
+      "category": "Jobs & Recruitment Desk",
+      "title": "VVGNLI Young Professional Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "VVGNLI Young Professional Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 40 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7855463783867212885",
       "category": "Jobs & Recruitment Desk",
       "title": "Punjabi University Recruitment 2026 – Apply Online for 4 Research Fellow, Daily Wager Posts",
       "tag": "CONFIRMED",
@@ -259,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2389236025770592834",
+      "id": "art-top-5960360835276562132",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TANFINET Recruitment 2026 – Apply Offline for 2 Deputy Manager, Chief Operating Officer Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TANFINET Recruitment 2026 – Apply Offline for 2 Deputy Manager, Chief Operating Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6752157430983959236",
       "category": "Jobs & Recruitment Desk",
       "title": "SPU Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -272,12 +311,25 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3281020031361539214",
+      "id": "art-top-6446676765493221610",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS New Delhi Project Technical Support - I Recruitment 2026: Apply Online",
+      "title": "C-MET Project Associate - I Recruitment 2026: Walk-in for 2 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "AIIMS New Delhi Project Technical Support - I Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "C-MET Project Associate - I Recruitment 2026: Walk-in for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-38010435262923777",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SHA Kerala Recruitment 2026 – Apply Online for 17 Office Assistant, Executive and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SHA Kerala Recruitment 2026 – Apply Online for 17 Office Assistant, Executive and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
@@ -285,59 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8401898326915393282",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CMSS Assistant General Manager Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CMSS Assistant General Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-682206274187960077",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KEA Recruitment 2026: 12 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KEA Recruitment 2026: 12 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1490407602482746232",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DDU Gorakhpur University Project Staff Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DDU Gorakhpur University Project Staff Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4800228336618831218",
-      "category": "Jobs & Recruitment Desk",
-      "title": "VVGNLI Young Professional Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "VVGNLI Young Professional Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1134393200765469298",
+      "id": "art-edt-7491801309893752224",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 53 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-1395126146088654201",
+      "id": "art-edt-3447472006355230585",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-2432520653595825644",
+      "id": "art-edt-7906349653791812641",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS Clerk Main Admit Card 2026 Out: Check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Indian Express",
-        "Published: 12 hours ago"
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-edt-7848678167651524061",
+      "id": "art-edt-2417341771442021221",
       "category": "Admit Cards & Exam Desk",
       "title": "CG State Power Company Admit Card 2026 For 1501 Posts: Download Hall Ticket PDF Link at cspc.co.in shortly",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4918539218949894432",
+      "id": "art-edt-5219603551235972490",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4985832393933038786",
+      "id": "art-edt-8649612259142155856",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5456766337795196363",
+      "id": "art-eco-7867670600235102207",
       "category": "Economy & Industry Hiring",
       "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6675247387187531335",
+      "id": "art-eco-2727801481689485208",
       "category": "Economy & Industry Hiring",
       "title": "Bengal mine blast: ECL offers permanent jobs to kin of victims",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bengal mine blast: ECL offers permanent jobs to kin of victims. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Mathrubhumi English",
-        "Timeline: 30 minutes ago"
+        "Timeline: 40 minutes ago"
       ]
     },
     {
-      "id": "art-eco-3274975165340244733",
+      "id": "art-eco-7465880193343014194",
       "category": "Economy & Industry Hiring",
       "title": "Eastern Coalfields offers permanent jobs to kin of 6 killed in Bengal mine blast",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8792338328198636520",
+      "id": "art-eco-5911354515677398017",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine blast: ECL agrees to offer permanent jobs to kin of 6 deceased workers",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7451723462911286398",
+      "id": "art-eco-6766490383157449105",
       "category": "Economy & Industry Hiring",
       "title": "Women and Men in India 2025 Report Released! Key findings on female education, employment, health and gender equality",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7090400803971664585",
+      "id": "art-eco-3695746868880359519",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1025757348563591429",
+      "id": "art-gov-8579762903512462724",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6262269453460852013",
+      "id": "art-gov-8652873645779250486",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 21 minutes ago"
+        "Update: 30 minutes ago"
       ]
     },
     {
-      "id": "art-gov-5350349635997045620",
+      "id": "art-gov-1006002366950418491",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2254405792767754988",
+      "id": "art-gov-9125725829350154804",
       "category": "Governance & Schemes Desk",
       "title": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5744461925881544620",
+      "id": "art-gov-9173380328028149258",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D New Vacancy 2026, 35,600 Posts Approved",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4623526877994205058",
+      "id": "art-gov-1252339226739078968",
       "category": "Governance & Schemes Desk",
       "title": "RRB JE CBT 1 Cut Off 2026 OUT: Check Zone-Wise & Category-Wise Qualifying Marks Here",
       "tag": "CONFIRMED",
