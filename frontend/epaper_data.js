@@ -146,6 +146,13 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
+      "recruitment": "Indian Coast Guard AC 01/2027 Batch Result 2025",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "CCL Central Coalfields Apprentice Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "RBI Bank Officer Grade-A Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3380113294635606412",
+      "id": "art-top-5987056056735442202",
+      "category": "Jobs & Recruitment Desk",
+      "title": "YASHADA Recruitment 2026: 2 Public Policy Researcher & Governance Consultant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "YASHADA Recruitment 2026: 2 Public Policy Researcher & Governance Consultant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7689348095555579908",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Lucknow Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-811769099732669727",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NCDC Recruitment 2026: 4 Consultant & Assistant Director Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NCDC Recruitment 2026: 4 Consultant & Assistant Director Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-355495660561918886",
+      "id": "art-top-6106995451692751490",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Guwahati Junior Research Fellow (Physics) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Guwahati Junior Research Fellow (Physics) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8375283159081877189",
+      "id": "art-top-7652593505245177966",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Patna Senior Resident (Non-Academic) Recruitment 2026: 128 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8623060525094387498",
+      "id": "art-top-7708898214102160672",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CAU (Imphal) Part time Medical Officer Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CAU (Imphal) Part time Medical Officer Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7439610048801248449",
       "category": "Jobs & Recruitment Desk",
       "title": "PAU Senior Research Fellow (Soil Science) Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -306,38 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PAU Senior Research Fellow (Soil Science) Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3059849806465810841",
+      "id": "art-top-1331196079600794655",
       "category": "Jobs & Recruitment Desk",
-      "title": "MAHATRANSCO Recruitment 2026-27 – Apply Online for 19 Deputy Manager HR, Manager HR and More Posts",
+      "title": "RVNL Health & Safety Expert Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "MAHATRANSCO Recruitment 2026-27 – Apply Online for 19 Deputy Manager HR, Manager HR and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "RVNL Health & Safety Expert Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 36 minutes ago",
+        "Reported: 10 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2461765893364114666",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KEA Recruitment 2026: 13 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KEA Recruitment 2026: 13 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8034591092799165911",
+      "id": "art-edt-1175463220083614713",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9021080669231938918",
+      "id": "art-edt-6653925950397066118",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2603946890048234004",
+      "id": "art-edt-7196290732385557775",
       "category": "Admit Cards & Exam Desk",
       "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
       "tag": "REPORTED",
@@ -373,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7204799361885837834",
+      "id": "art-edt-2618998431820087552",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-1308528942980989001",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-225805134476656688",
+      "id": "art-edt-3002220565189539711",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4515634406519937348",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CG State Power Company Admit Card 2026 For 1501 Posts: Download Hall Ticket PDF Link at cspc.co.in shortly",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "CG State Power Company Admit Card 2026 For 1501 Posts: Download Hall Ticket PDF Link at cspc.co.in shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-2139002631341125473",
+      "id": "art-eco-6282326846883789331",
       "category": "Economy & Industry Hiring",
       "title": "Trade deals can help India build manufacturing and create productive jobs",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6074858318576996117",
+      "id": "art-eco-8691430580903133272",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The New Indian Express",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-7182217869042224540",
+      "id": "art-eco-2740012416203847012",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine blast: ECL to give permanent jobs to kin",
       "tag": "REPORTED",
@@ -445,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6460786919401974377",
+      "id": "art-eco-2350719907570607159",
       "category": "Economy & Industry Hiring",
-      "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
+      "title": "Govt releases ‘Women and Men in India 2025’ report’, highlights progress in education, jobs and health",
       "tag": "REPORTED",
-      "sources": "Quartz India",
-      "body": "AI is squeezing India's entry-level IT jobs as evidence mounts globally. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "DD News",
+      "body": "Govt releases ‘Women and Men in India 2025’ report’, highlights progress in education, jobs and health. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Quartz India",
-        "Timeline: 16 hours ago"
+        "Source: DD News",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-178659581579007577",
+      "id": "art-eco-5653651228067080984",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5619345146355058857",
+      "id": "art-eco-1713181208206159450",
       "category": "Economy & Industry Hiring",
-      "title": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare",
+      "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "No jobs after engineering? AI turns India's IT hiring dream into a nightmare. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Quartz India",
+      "body": "AI is squeezing India's entry-level IT jobs as evidence mounts globally. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 days ago"
+        "Source: Quartz India",
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-6942098265563044535",
+      "id": "art-gov-5717033234026188845",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 9 hours ago"
+        "Update: 55 minutes ago"
       ]
     },
     {
-      "id": "art-gov-7755329003677078807",
+      "id": "art-gov-5826189881047123756",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 14 hours ago"
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-3957401999078585794",
+      "id": "art-gov-7693302687219503400",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-359146466994792366",
+      "id": "art-gov-8709472610061767490",
       "category": "Governance & Schemes Desk",
       "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8580836526006964742",
+      "id": "art-gov-1634302094351031652",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3592085464738322939",
+      "id": "art-gov-156337652759078202",
       "category": "Governance & Schemes Desk",
       "title": "Government Creates 1.3 Million Elderly Jobs Amid Employment Cold Wave",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government Creates 1.3 Million Elderly Jobs Amid Employment Cold Wave. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: 조선일보",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     }
   ]

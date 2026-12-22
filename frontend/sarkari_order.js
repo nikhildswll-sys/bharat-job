@@ -9,6 +9,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
     "sbi-sco-rajbhasha-adhikari-2026",
+    "indian-coast-guard-01-2028-batch",
     "ccl-apprentice-2026",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
@@ -24,8 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-polytechnic-jeecup",
     "up-anganwadi-bharti-2026",
     "nscl-national-seeds-2026",
-    "uksssc-si-other-post-2026",
-    "indian-coast-guard-01-2028-batch"
+    "uksssc-si-other-post-2026"
   ],
   "admit_cards": [
     "upessc-up-tgt-07-2026",
