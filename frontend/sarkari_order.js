@@ -1,8 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "crpf-paramedical-staff-2027",
     "up-cm-kamal-yojana",
+    "crpf-paramedical-staff-2027",
     "rrb-group-d-2027",
     "up-police-constable",
     "up-police-sub-inspector-dec26",
@@ -108,9 +108,9 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
+    "up-cm-kamal-yojana",
     "nta-jee-mains-session-i",
     "cuet-pg",
-    "up-cm-kamal-yojana",
     "bseb-deled",
     "up-rte",
     "nta-cmat",

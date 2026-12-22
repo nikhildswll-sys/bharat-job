@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "22 Dec 2026 | 07:01 PM IST",
+    "timestamp": "22 Dec 2026 | 07:11 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -52,9 +52,9 @@ window.ROZGAR_MARKET = {
             "name": "US Dollar (USD)",
             "code": "USD",
             "symbol": "$",
-            "rate": 92.79,
-            "change": "+0.43",
-            "percent": "+0.47%",
+            "rate": 92.78,
+            "change": "+0.42",
+            "percent": "+0.45%",
             "is_up": true
         },
         {
@@ -62,7 +62,7 @@ window.ROZGAR_MARKET = {
             "code": "EUR",
             "symbol": "€",
             "rate": 99.33,
-            "change": "+0.44",
+            "change": "+0.45",
             "percent": "+0.45%",
             "is_up": true
         },
@@ -70,45 +70,45 @@ window.ROZGAR_MARKET = {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 118.58,
-            "change": "+0.60",
-            "percent": "+0.51%",
+            "rate": 118.79,
+            "change": "+0.81",
+            "percent": "+0.68%",
             "is_up": true
         },
         {
             "name": "UAE Dirham (AED)",
             "code": "AED",
             "symbol": "د.إ",
-            "rate": 25.21,
+            "rate": 25.22,
             "change": "+0.11",
-            "percent": "+0.43%",
+            "percent": "+0.45%",
             "is_up": true
         },
         {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.59,
-            "change": "+0.33",
-            "percent": "+0.51%",
+            "rate": 64.66,
+            "change": "+0.39",
+            "percent": "+0.60%",
             "is_up": true
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.33,
+            "rate": 60.34,
             "change": "+0.36",
-            "percent": "+0.59%",
+            "percent": "+0.60%",
             "is_up": true
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 71.34,
-            "change": "+0.32",
-            "percent": "+0.45%",
+            "rate": 71.36,
+            "change": "+0.33",
+            "percent": "+0.47%",
             "is_up": true
         },
         {
@@ -124,7 +124,7 @@ window.ROZGAR_MARKET = {
             "name": "Kuwaiti Dinar (KWD)",
             "code": "KWD",
             "symbol": "KD",
-            "rate": 301.57,
+            "rate": 301.54,
             "change": "-1.05",
             "percent": "-0.34%",
             "is_up": false
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹122,870",
-            "raw_price": 122870.0,
-            "percent": "-1.14%",
+            "price": "₹122,730",
+            "raw_price": 122730.0,
+            "percent": "-1.15%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹112,550",
-            "raw_price": 112550.0,
-            "percent": "-1.14%",
+            "price": "₹112,420",
+            "raw_price": 112420.0,
+            "percent": "-1.15%",
             "is_up": false
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-2.83%",
+            "percent": "-2.87%",
             "is_up": false
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$91.35 (₹8,476)",
-            "raw_price": 91.35,
-            "percent": "+3.12%",
+            "price": "$91.36 (₹8,476)",
+            "raw_price": 91.36,
+            "percent": "+3.13%",
             "is_up": true
         }
     ],
