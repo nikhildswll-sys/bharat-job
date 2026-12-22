@@ -1382,7 +1382,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "UCIL Vacancy 2026 - 146 Supervising Intern, HR Intern and More PostsUCIL Vacancy 2026",
         "vacancies": "Supervising Intern, HR Intern and More – 146 Posts",
         "qualification": "146 Posts",
-        "last_date": "Diploma, B.Sc, B.Com, BCA",
+        "last_date": "Graduate, B.Com, B.Sc, BCA, Diploma",
         "notification_url": "https://uraniumcorp.in/public/uploads/recruitment_notifications/recruitment_2026-12-22-12-18-55.pdf",
         "apply_url": "https://uraniumcorp.in/public/uploads/recruitment_notifications/recruitment_2026-12-22-12-18-55.pdf",
         "status": "Application Open"
