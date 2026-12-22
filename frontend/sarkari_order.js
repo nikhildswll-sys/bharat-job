@@ -1,17 +1,17 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "crpf-paramedical-staff-2027",
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
+    "crpf-paramedical-staff-2027",
     "up-police-constable",
     "up-police-sub-inspector-dec26",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
     "sbi-sco-rajbhasha-adhikari-2026",
-    "rrc-er-apprentice-2026",
     "indian-coast-guard-01-2028-batch",
+    "rrc-er-apprentice-2026",
     "ccl-apprentice-2026",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-cet-graduate-level-july26"
   ],
   "results": [
+    "upsssc-pharmacist-2026",
     "rrb-ntpc-graduate-level-2026",
     "rrb-je-2026",
     "delhi-high-court-jja-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-engineering-services-2026",
     "sscjht",
     "kvs-nvs-teaching-non-teaching-2026",
-    "upsssc-pet-2026",
-    "up-co-operative-bank-various-post-2026"
+    "upsssc-pet-2026"
   ],
   "answer_keys": [
     "up-pgt-teacher",
