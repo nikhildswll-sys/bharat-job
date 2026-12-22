@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "YASHADA Recruitment 2026 – Apply Online for 2 Public Policy Researcher, Governance Consultant Posts",
+    "title": "DHFWS Recruitment 2026 – Apply Online for 8 Pharmacist, Laboratory Technician and More Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 22 December 2026",
-    "content": "YASHADA Recruitment 2026 – Apply Online for 2 Public Policy Researcher, Governance Consultant Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "DHFWS Recruitment 2026 – Apply Online for 8 Pharmacist, Laboratory Technician and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5196824423243399775",
+      "id": "art-top-4934405771819746770",
+      "category": "Jobs & Recruitment Desk",
+      "title": "YASHADA Recruitment 2026 – Apply Online for 2 Public Policy Researcher, Governance Consultant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "YASHADA Recruitment 2026 – Apply Online for 2 Public Policy Researcher, Governance Consultant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7129939782353113880",
       "category": "Jobs & Recruitment Desk",
       "title": "GCA Muktainagar Medical Officer (Clock Hour Basis) Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4328856768496298639",
+      "id": "art-top-6727993526783105332",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Lucknow Research Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6591335875906292457",
+      "id": "art-top-4158801993649288869",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Guwahati Junior Research Fellow (Physics) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9003077591232617376",
+      "id": "art-top-2038262515726960682",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Bibinagar Project Technical Support I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8048816454584916884",
+      "id": "art-top-2822830265492051592",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Patna Senior Resident Recruitment 2026 – Apply Online for 128 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5550777708232952870",
+      "id": "art-top-491504302020696418",
       "category": "Jobs & Recruitment Desk",
       "title": "HPPSC Allied Services Recruitment 2026 – Apply Online for 52 Election Kanungo and Excise Officer Posts",
       "tag": "CONFIRMED",
@@ -319,37 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HPPSC Allied Services Recruitment 2026 – Apply Online for 52 Election Kanungo and Excise Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 37 minutes ago",
+        "Reported: 47 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6228941061827503059",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Sikkim High Court Recruitment 2026 – Apply Offline for 6 IT Assistant, Developer and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Sikkim High Court Recruitment 2026 – Apply Offline for 6 IT Assistant, Developer and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6623330377652642288",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5450126171760205608",
+      "id": "art-edt-2990216136956743168",
       "category": "Admit Cards & Exam Desk",
       "title": "CG State Power Company Admit Card 2026 For 1501 Posts: Download Hall Ticket PDF Link at cspc.co.in shortly",
       "tag": "REPORTED",
@@ -361,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1603450401565537254",
+      "id": "art-edt-7584668679501798803",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -373,7 +361,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7765837140464058931",
+      "id": "art-edt-8248539418586141780",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 35 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-8031549909498064483",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8253521095359474329",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8099051887337172266",
+      "id": "art-edt-5450790499898169213",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8974785460749596462",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Odisha Police SI Admit Card 2026 OUT: CPSE Sub Inspector Hall Ticket PDF Download Link Active",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Odisha Police SI Admit Card 2026 OUT: CPSE Sub Inspector Hall Ticket PDF Download Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-7794615551165635852",
+      "id": "art-eco-7975466926382038163",
       "category": "Economy & Industry Hiring",
       "title": "Trade deals can help India build manufacturing and create productive jobs",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2891889325526600270",
+      "id": "art-eco-7124835852238476347",
+      "category": "Economy & Industry Hiring",
+      "title": "Eastern Coalfields offers permanent jobs to kin of 6 killed in Bengal mine blast",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Eastern Coalfields offers permanent jobs to kin of 6 killed in Bengal mine blast. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-1715284164781067172",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7164481960163661075",
+      "id": "art-eco-2995191235753752012",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine blast: ECL to give permanent jobs to kin",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5600042095320628904",
+      "id": "art-eco-2959957988143933421",
       "category": "Economy & Industry Hiring",
       "title": "Govt releases ‘Women and Men in India 2025’ report’, highlights progress in education, jobs and health",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6122623022556320461",
+      "id": "art-eco-5606848386055220847",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine blast: Families reject bodies over Coal India job dispute",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7023932121144400894",
-      "category": "Economy & Industry Hiring",
-      "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3094353770818904266",
+      "id": "art-gov-8044003661116981820",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-1110131937381362202",
+      "id": "art-gov-4165874964008312262",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7395861379663253022",
+      "id": "art-gov-8012447463386173925",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5460996796588758884",
+      "id": "art-gov-5083891276436439514",
       "category": "Governance & Schemes Desk",
       "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 18 hours ago"
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-9074396092490971202",
+      "id": "art-gov-6857835431391333286",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3270671596192506561",
+      "id": "art-gov-4298325633348029704",
       "category": "Governance & Schemes Desk",
       "title": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave",
       "tag": "CONFIRMED",
