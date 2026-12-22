@@ -62,6 +62,7 @@ window.SARKARI_SLUG_ORDER = {
     "mppsc-pre-2026",
     "mppsc-adpo-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
+    "canara-bank-apprentice-2026",
     "aiims-cre-5th-group-b-c-2026",
     "ssc-delhi-police-constable-executive-2026",
     "railwayicfapprentice",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "sscjht",
     "kvs-nvs-teaching-non-teaching-2026",
     "upsssc-pet-2026",
-    "up-co-operative-bank-various-post-2026",
-    "2026-ssc-cpo-si-sep26"
+    "up-co-operative-bank-various-post-2026"
   ],
   "answer_keys": [
     "up-pgt-teacher",
