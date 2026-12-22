@@ -1,15 +1,18 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upsc-nda-na-i-2027",
+    "upsc-cds-i-2027",
+    "ccl-apprentice-2026",
+    "uptet-2027-feb-exam",
+    "bseb-deled-2027",
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
     "up-police-constable",
     "nabard-assistant-manager-2027",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "up-police-sub-inspector-dec26",
-    "uptet-2027-feb-exam",
     "indian-navy-102-b-tech-july-2027",
-    "bseb-deled-2027",
     "asrb-icar-technical-assistant-2026",
     "bank-of-maharashtra-generalist-officer-2026",
     "rrc-er-apprentice-2026",
@@ -22,10 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "nscl-national-seeds-2026",
     "uksssc-si-other-post-2026",
     "indian-coast-guard-01-2028-batch",
-    "uksssc-police-constable-2026",
-    "bpsc-district-arts-culture-officer-2026",
-    "bpsc-exploration-excavation-officer-assistant-director-2026",
-    "up-tablet-laptop-e-kyc-portal-2026"
+    "uksssc-police-constable-2026"
   ],
   "admit_cards": [
     "upessc-up-tgt-07-2026",
@@ -108,8 +108,8 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
-    "up-cm-kamal-yojana",
     "bseb-deled",
+    "up-cm-kamal-yojana",
     "up-rte",
     "nta-cmat",
     "up-polytechnic-jeecup",
