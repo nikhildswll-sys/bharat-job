@@ -9,8 +9,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
     "sbi-sco-rajbhasha-adhikari-2026",
-    "indian-coast-guard-01-2028-batch",
     "rrc-er-apprentice-2026",
+    "indian-coast-guard-01-2028-batch",
     "ccl-apprentice-2026",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-si-other-post-2026"
   ],
   "admit_cards": [
+    "hssc-constable-01-2026",
     "bpsc-72nd-pre-2026",
     "isro-sdsc-shar-various-post-2026",
     "nta-ugc-net-december-2026-2",
@@ -51,12 +52,11 @@ window.SARKARI_SLUG_ORDER = {
     "rpsc-apo-19-2024",
     "rrb-isolated-categories-2026",
     "rssb-cet-graduate-level-july26",
-    "upsssc-14-exam-2026",
-    "upsssc-vidhan-bhawan-guard-fire-guard-2026"
+    "upsssc-14-exam-2026"
   ],
   "results": [
-    "rrb-je-2026",
     "rrb-ntpc-graduate-level-2026",
+    "rrb-je-2026",
     "delhi-high-court-jja-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "rpsc-apo-19-2024",
@@ -108,6 +108,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
+    "nta-jee-mains-session-i",
     "cuet-pg",
     "up-cm-kamal-yojana",
     "bseb-deled",
@@ -121,7 +122,6 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
     "up-polytechnic-jeecup-online-counseling",
     "muit-diploma-admissions-online-form",
-    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form",
-    "central-sanskrit-university-csu-prak-shastri-online-form"
+    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form"
   ]
 };
