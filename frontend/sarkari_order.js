@@ -9,8 +9,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
     "sbi-sco-rajbhasha-adhikari-2026",
-    "indian-coast-guard-01-2028-batch",
     "rrc-er-apprentice-2026",
+    "indian-coast-guard-01-2028-batch",
     "ccl-apprentice-2026",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
@@ -55,12 +55,12 @@ window.SARKARI_SLUG_ORDER = {
     "cisf-paramadical-june-2026"
   ],
   "results": [
+    "rrb-ntpc-graduate-level-2026",
     "delhi-high-court-jja-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "rpsc-apo-19-2024",
     "rrb-je-2026",
     "aiims-cre-5th-group-b-c-2026",
-    "rrb-ntpc-graduate-level-2026",
     "ssc-delhi-police-constable-executive-2026",
     "railwayicfapprentice",
     "rrb-section-controller-03-2026",
