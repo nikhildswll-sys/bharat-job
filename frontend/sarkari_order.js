@@ -9,8 +9,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
     "sbi-sco-rajbhasha-adhikari-2026",
-    "indian-coast-guard-01-2028-batch",
     "rrc-er-apprentice-2026",
+    "indian-coast-guard-01-2028-batch",
     "ccl-apprentice-2026",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-si-other-post-2026"
   ],
   "admit_cards": [
+    "nta-ugc-net-december-2026-2",
     "upessc-up-tgt-07-2026",
     "cbse-group-abc-2025",
     "ibps-clerk-16th-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-14-exam-2026",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "hssc-constable-01-2026",
-    "cisf-paramadical-june-2026",
-    "rrvunl-je-junior-assistant-2026"
+    "cisf-paramadical-june-2026"
   ],
   "results": [
     "rrb-je-2026",
@@ -116,12 +116,12 @@ window.SARKARI_SLUG_ORDER = {
     "up-polytechnic-jeecup",
     "up-tablet-laptop-e-kyc-portal",
     "nta-aissee",
-    "nta-niftee",
     "bihar-bseb-deled-spot-admission-2025",
     "bcece-online-mop-up-counselling",
     "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
     "up-polytechnic-jeecup-online-counseling",
     "muit-diploma-admissions-online-form",
-    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form"
+    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form",
+    "central-sanskrit-university-csu-prak-shastri-online-form"
   ]
 };
