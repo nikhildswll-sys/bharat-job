@@ -9,8 +9,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
     "sbi-sco-rajbhasha-adhikari-2026",
-    "rrc-er-apprentice-2026",
     "indian-coast-guard-01-2028-batch",
+    "rrc-er-apprentice-2026",
     "ccl-apprentice-2026",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-14-exam-2026"
   ],
   "results": [
+    "mppsc-adpo-2026",
     "rrb-ntpc-graduate-level-2026",
     "rrb-je-2026",
     "delhi-high-court-jja-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-pet-2026",
     "up-co-operative-bank-various-post-2026",
     "2026-ssc-cpo-si-sep26",
-    "indian-coast-guard-ac-01-2027-batch-result-2025",
-    "ibps-so-xvi-2026"
+    "indian-coast-guard-ac-01-2027-batch-result-2025"
   ],
   "answer_keys": [
     "up-pgt-teacher",
