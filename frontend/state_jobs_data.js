@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 6
+        "count": 4
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -1456,23 +1456,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "jharkhand-ccl-21-12-2621-12-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "21/12/2621/12/2026",
-        "title": "CCL",
-        "post_name": "CCL Vacancy 2026 - 1181 Apprentice PostsCCL Apprentice Vacancy 2026",
-        "vacancies": "Apprentice – 1181 Posts",
-        "qualification": "1181 Posts",
-        "last_date": "B.A, B.Com, B.Sc, LLB, Diploma, ITI, 12TH, 10TH",
-        "notification_url": "https://www.apprenticeshipindia.gov.in/",
-        "apply_url": "https://www.apprenticeshipindia.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "jharkhand-csir-cimfr-18-12-2618-12-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -1487,23 +1470,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Tech/B.E, M.Phil/Ph.D, B.Sc, M.Sc",
         "notification_url": "https://cimfr.res.in/upload_files/current_opportunity/1797595614_Adv.%20PS-07-2026-BC-RA.pdf",
         "apply_url": "https://www.cimfr.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-esic-18-12-2618-12-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "18/12/2618/12/2026",
-        "title": "ESIC",
-        "post_name": "ESIC Vacancy 2026 - 84 Professor, Assistant Professor and More PostsESIC Vacancy 2026",
-        "vacancies": "Professor, Assistant Professor and More – 84 Posts",
-        "qualification": "84 Posts",
-        "last_date": "MBBS, MS/MD",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_of_Teaching_Faculty_Professor_Associate_Professor_Assistant_Professor_Senior_Residents_on_a_contract_basis_at_ESIC_Medical_College_and_Hospital_Ranchi_Jharkhand_1797599173.pdf",
-        "apply_url": "https://esic.gov.in/recruitments",
         "status": "Application Open"
     },
     {
