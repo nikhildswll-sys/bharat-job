@@ -28,17 +28,17 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-si-other-post-2026"
   ],
   "admit_cards": [
-    "hssc-constable-01-2026",
     "bpsc-72nd-pre-2026",
+    "upessc-up-tgt-07-2026",
+    "ibps-clerk-16th-2026",
+    "ssc-chsl-sep-2026",
+    "hssc-constable-01-2026",
     "isro-sdsc-shar-various-post-2026",
     "nta-ugc-net-december-2026-2",
-    "upessc-up-tgt-07-2026",
     "cbse-group-abc-2025",
-    "ibps-clerk-16th-2026",
     "rrb-ntpc-graduate-level-2026",
     "sidbi-asst-manager-nov23",
     "bihar-board-2027",
-    "ssc-chsl-sep-2026",
     "haryana-htet-2027",
     "ukpsc-lower-pcs-2026",
     "rrb-ntpc-graduate-cen-06-2026",
@@ -55,12 +55,13 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-14-exam-2026"
   ],
   "results": [
-    "mppsc-adpo-2026",
     "rrb-ntpc-graduate-level-2026",
     "rrb-je-2026",
     "delhi-high-court-jja-2026",
-    "allahabad-hc-private-secretary-gr-i-2026",
     "rpsc-apo-19-2024",
+    "mppsc-pre-2026",
+    "mppsc-adpo-2026",
+    "allahabad-hc-private-secretary-gr-i-2026",
     "aiims-cre-5th-group-b-c-2026",
     "ssc-delhi-police-constable-executive-2026",
     "railwayicfapprentice",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "kvs-nvs-teaching-non-teaching-2026",
     "upsssc-pet-2026",
     "up-co-operative-bank-various-post-2026",
-    "2026-ssc-cpo-si-sep26",
-    "indian-coast-guard-ac-01-2027-batch-result-2025"
+    "2026-ssc-cpo-si-sep26"
   ],
   "answer_keys": [
     "up-pgt-teacher",
