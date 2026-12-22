@@ -8,7 +8,7 @@
   "organization": "RRC ER Apprentice",
   "post_date": "",
   "update_date": "",
-  "short_info": "Railway Recruitment Cell (RRC Eastern Railway),has released anotificationon itsofficial websitefor the recruitment ofRRC ER Apprentice Posts.This recruitment is for3304positions.RRC Application Formwill start on22 December 2026& the candidates can apply until21 January 2027. Candidates must check the complete details forRRC ER Apprentice Recruitment 2026.which has given below.",
+  "short_info": "Railway Recruitment Cell (RRC Eastern Railway),has released anotificationon itsofficial websitefor the recruitment ofRRC ER Apprentice Posts.This recruitment is for3304positions.RRC Application Formhas started on22 December 2026& the candidates can apply until21 January 2027. Candidates must check the complete details forRRC ER Apprentice Recruitment 2026.which has given below.",
   "total_vacancies": "3304 Posts",
   "important_dates": {
     "Online Apply Start Date": "22 December 2026",
@@ -40,7 +40,15 @@
   "how_to_apply": [],
   "selection_procedure": "Based On Merit List",
   "important_links": {
-    "apply_online": [],
+    "apply_online": [
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://rrcrecruit.co.in/ActAprt2627Lv01/",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
     "download_notification": [
       {
         "label": "Check Official Notification",
@@ -93,6 +101,13 @@
       "url": "https://er.indianrailways.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Apply Online Link",
+      "text": "Click Here",
+      "url": "https://rrcrecruit.co.in/ActAprt2627Lv01/",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Check Official Notification",
