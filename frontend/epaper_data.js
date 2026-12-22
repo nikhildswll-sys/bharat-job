@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3205642952600019530",
+      "id": "art-top-5610943022098972308",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Field Investigator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MNNIT Allahabad Field Investigator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5535826370292908521",
+      "id": "art-top-7426743130008571891",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Recruitment 2026 – Walkin for 2 Junior Research Fellow, Research Associate Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MNNIT Allahabad Recruitment 2026 – Walkin for 2 Junior Research Fellow, Research Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1462004090141538387",
+      "id": "art-top-1126813649559674832",
       "category": "Jobs & Recruitment Desk",
       "title": "BOB MD & CEO Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7845221412332703944",
+      "id": "art-top-1592287452115426598",
       "category": "Jobs & Recruitment Desk",
       "title": "DHFWS Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8076711200543009188",
+      "id": "art-top-4428114903159265181",
       "category": "Jobs & Recruitment Desk",
       "title": "DHFWS Howrah Recruitment 2026 – Apply Online for 10 Ayush Doctor, Multipurpose Worker Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7891022965516774232",
+      "id": "art-top-5544230841281825889",
       "category": "Jobs & Recruitment Desk",
       "title": "TGPSC Technical Recruitment 2026 – Apply Online for 235 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6974920162624591534",
+      "id": "art-top-1918795799869545399",
       "category": "Jobs & Recruitment Desk",
       "title": "RPCAU Recruitment 2026: 42 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7899298537655992549",
+      "id": "art-edt-4170534066320130928",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3352713090250898919",
+      "id": "art-edt-3840565189766571441",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1031141346977522288",
+      "id": "art-edt-5866198023132270114",
       "category": "Admit Cards & Exam Desk",
       "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-627983064244062522",
+      "id": "art-edt-2142276831143753944",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-620533223491009607",
-      "category": "Admit Cards & Exam Desk",
-      "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1600475416654037536",
+      "id": "art-edt-2093460347619319958",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6303766252896088184",
+      "id": "art-edt-7647947629140613390",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6182039015574439860",
       "category": "Economy & Industry Hiring",
       "title": "Govt releases ‘Women and Men in India 2025’ report’, highlights progress in education, jobs and health",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1825251255092189304",
+      "id": "art-eco-7251737564163066949",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5651330688639486289",
+      "id": "art-eco-3463504772419052965",
       "category": "Economy & Industry Hiring",
       "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1210747020373451098",
+      "id": "art-eco-5322728252042943414",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: CNBC TV18",
-        "Timeline: 20 hours ago"
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-3091922341451762356",
+      "id": "art-eco-3425217279443165794",
       "category": "Economy & Industry Hiring",
       "title": "India needs a broader domestic feedstock strategy to cut fertiliser imports",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1993402680767812037",
+      "id": "art-eco-2339204966418454157",
       "category": "Economy & Industry Hiring",
       "title": "Youth outside employment, education and training: India’s gender gap",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8850953016061737263",
+      "id": "art-gov-8478254913307431980",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2331535173031560205",
+      "id": "art-gov-3249949470456462703",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-366106039031668607",
+      "id": "art-gov-6886064090984533152",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7061327450640305970",
+      "id": "art-gov-9008086604339965659",
       "category": "Governance & Schemes Desk",
       "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 14 hours ago"
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-8800603995605067665",
+      "id": "art-gov-5532471550983255360",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8541010752916883572",
+      "id": "art-gov-2732681421447394343",
       "category": "Governance & Schemes Desk",
       "title": "Government Unveils 11 Trillion Won National Jobs Project",
       "tag": "CONFIRMED",
