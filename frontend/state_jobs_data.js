@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 5
+        "count": 6
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -1368,6 +1368,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "ITI",
         "notification_url": "https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27-FINAL(1)-30_11_2026_04_33_05.pdf",
         "apply_url": "https://www.apprenticeshipindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "jharkhand-ucil-22-12-2622-12-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "22/12/2622/12/2026",
+        "title": "UCIL",
+        "post_name": "UCIL Vacancy 2026 - 146 Supervising Intern, HR Intern and More PostsUCIL Vacancy 2026",
+        "vacancies": "Supervising Intern, HR Intern and More – 146 Posts",
+        "qualification": "146 Posts",
+        "last_date": "Diploma, B.Sc, B.Com, BCA",
+        "notification_url": "https://uraniumcorp.in/public/uploads/recruitment_notifications/recruitment_2026-12-22-12-18-55.pdf",
+        "apply_url": "https://uraniumcorp.in/public/uploads/recruitment_notifications/recruitment_2026-12-22-12-18-55.pdf",
         "status": "Application Open"
     },
     {
