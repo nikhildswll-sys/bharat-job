@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "crpf-paramedical-staff-2027",
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
     "up-police-constable",
@@ -9,8 +10,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
     "sbi-sco-rajbhasha-adhikari-2026",
-    "indian-coast-guard-01-2028-batch",
     "rrc-er-apprentice-2026",
+    "indian-coast-guard-01-2028-batch",
     "ccl-apprentice-2026",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
@@ -24,8 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "rbi-officer-grade-a-2026",
     "up-polytechnic-jeecup",
     "up-anganwadi-bharti-2026",
-    "nscl-national-seeds-2026",
-    "uksssc-si-other-post-2026"
+    "nscl-national-seeds-2026"
   ],
   "admit_cards": [
     "supreme-court-junior-court-attendant-2026",

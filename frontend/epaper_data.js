@@ -90,6 +90,13 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "CRPF Paramedical Staff Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "UP CM Kamal Yojana Online Form 2026",
       "posts": "Check Notice",
       "key_date": "Result Declared",
@@ -146,14 +153,14 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Indian Coast Guard AC 01/2027 Batch Result 2025",
+      "recruitment": "RRC ER Apprentice Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "RRC ER Apprentice Recruitment 2026",
+      "recruitment": "Indian Coast Guard AC 01/2027 Batch Result 2025",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UKSSSC Graduate Level Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7602657901814977004",
+      "id": "art-top-3551192245501965630",
       "category": "Jobs & Recruitment Desk",
       "title": "SIT West Bengal Recruitment 2026 – Apply Online for 9 Team Lead, Sector Expert Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8659763670035160276",
+      "id": "art-top-9214119825972372549",
       "category": "Jobs & Recruitment Desk",
       "title": "SI-MET Assistant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,20 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8246944195440949233",
+      "id": "art-top-3337339146552175766",
       "category": "Jobs & Recruitment Desk",
-      "title": "ICAR-CIFT Young Professional-I Recruitment 2026: Walk-in",
+      "title": "ICAR-CIFT Young Professional I (PME Cell) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "ICAR-CIFT Young Professional-I Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "ICAR-CIFT Young Professional I (PME Cell) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5991074293231176831",
+      "id": "art-top-496597048424444382",
       "category": "Jobs & Recruitment Desk",
       "title": "ICMR Recruitment 2026: 10 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3939716790180548752",
+      "id": "art-top-531336768293158332",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager/Senior Manager – Analytics Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GeM Manager/Senior Manager – Analytics Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 50 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-86135955266984690",
+      "id": "art-top-3890633297550717461",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NABARD Grade A Recruitment 2026 Notification Out for 158 Assistant Manager Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NABARD Grade A Recruitment 2026 Notification Out for 158 Assistant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5001451645790130346",
       "category": "Jobs & Recruitment Desk",
       "title": "THSTI Recruitment 2026 – Walkin for 3 Research Assistant, Technician Posts",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "THSTI Recruitment 2026 – Walkin for 3 Research Assistant, Technician Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 59 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4157751072250267664",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PJTAU Young Professional (I) Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PJTAU Young Professional (I) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7355784190830148505",
+      "id": "art-edt-573974427431455206",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1248046616387036160",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6644525254586280127",
+      "id": "art-edt-6370029152833601162",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
       "tag": "REPORTED",
@@ -373,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4049163792242675819",
+      "id": "art-edt-2915609176095121824",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3828745191498756258",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1510346701611676193",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8626737172334410438",
+      "id": "art-edt-7521450328893520862",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9141166186003428869",
+      "id": "art-edt-4609131523308799886",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-64077295069448762",
       "category": "Economy & Industry Hiring",
       "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2085485989797568972",
+      "id": "art-eco-3560513180954871509",
       "category": "Economy & Industry Hiring",
       "title": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5897817235468128861",
+      "id": "art-eco-2930726044030611180",
       "category": "Economy & Industry Hiring",
       "title": "One salary is no longer enough: Why India’s Gen Z is taking up second jobs, from Rapido rides to freelancing, just to make ends meet",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2033243347235167433",
+      "id": "art-eco-5826312025896104400",
       "category": "Economy & Industry Hiring",
       "title": "Cheil India To Cut 45 Jobs Amid Business Restructuring",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7581480392391212302",
-      "category": "Economy & Industry Hiring",
-      "title": "Bengal mine blast: ECL offers permanent jobs to kin of victims",
-      "tag": "REPORTED",
-      "sources": "Mathrubhumi English",
-      "body": "Bengal mine blast: ECL offers permanent jobs to kin of victims. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Mathrubhumi English",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3053611228673073648",
+      "id": "art-eco-8351194298493677572",
       "category": "Economy & Industry Hiring",
       "title": "Tourism Ministry year-end review 2026: India rises to 31st in Travel & Tourism Development Index; sector supports 9.9 crore jobs in 2025",
       "tag": "REPORTED",
@@ -481,74 +469,86 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8863380008842870678",
-      "category": "Governance & Schemes Desk",
-      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-643486398440652418",
+      "category": "Economy & Industry Hiring",
+      "title": "Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 2 hours ago"
+        "Source: NDTV",
+        "Timeline: 19 minutes ago"
       ]
     },
     {
-      "id": "art-gov-286926629729915394",
+      "id": "art-gov-5817193589198096774",
       "category": "Governance & Schemes Desk",
-      "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Press Information Bureau",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Education Times",
+        "Source: Press Information Bureau",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-875861510770685878",
+      "id": "art-gov-1781849699791357090",
       "category": "Governance & Schemes Desk",
-      "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
+      "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "BBC",
+      "body": "Inside the benefits hotspot where young people are fighting to escape joblessness. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
+        "Source: BBC",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-203374878465635036",
+      "category": "Governance & Schemes Desk",
+      "title": "West Bengal BHARSHA scheme from January 1, 2027: Rs 1,500 or Rs 2,000 a month for unemployed youth; eligibility, documents and verification",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "West Bengal BHARSHA scheme from January 1, 2027: Rs 1,500 or Rs 2,000 a month for unemployed youth; eligibility, documents and verification. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
         "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-1772380128447065510",
+      "id": "art-gov-8338500566428986663",
       "category": "Governance & Schemes Desk",
-      "title": "Kirinyaga County Government Jobs 2026: 33 Vacancies Announced – Apply Before 27 December",
+      "title": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave",
       "tag": "CONFIRMED",
-      "sources": "Global South Opportunities",
-      "body": "Kirinyaga County Government Jobs 2026: 33 Vacancies Announced – Apply Before 27 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "조선일보",
+      "body": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Global South Opportunities",
-        "Update: 2 hours ago"
+        "Source: 조선일보",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-8868595786975004645",
+      "id": "art-gov-7877048660136706173",
       "category": "Governance & Schemes Desk",
-      "title": "CA May 2027 Exam Dates Out: Final From May 3, Inter From May 4, Foundation From May 15; Forms Open March 3",
+      "title": "Goa Launches First AI Skilling Programme in Sanquelim, Targets 50,000 Youth by 2030",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CA May 2027 Exam Dates Out: Final From May 3, Inter From May 4, Foundation From May 15; Forms Open March 3. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Goemkarponn",
+      "body": "Goa Launches First AI Skilling Programme in Sanquelim, Targets 50,000 Youth by 2030. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 8 hours ago"
+        "Source: Goemkarponn",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-18118740250856115",
+      "id": "art-gov-3324287967716969770",
       "category": "Governance & Schemes Desk",
-      "title": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts",
+      "title": "Delhi government plans career centres, overseas job-market training for youth",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "IPPB Recruitment 2026 Notification Out for 285 Junior Associate and Assistant Manager Posts, Apply Online Starts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Hindu",
+      "body": "Delhi government plans career centres, overseas job-market training for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
+        "Source: The Hindu",
         "Update: Yesterday"
       ]
     }
