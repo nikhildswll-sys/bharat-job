@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 3
+        "count": 4
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1317,6 +1317,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Tech/B.E, B.Com, B.A, B.B.A",
         "notification_url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
         "apply_url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-gndu-22-12-2622-12-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "22/12/2622/12/2026",
+        "title": "GNDU",
+        "post_name": "GNDU Vacancy 2026 - 66 Clerk cum Junior Data Entry Operator, Assistant Professor and More PostsGNDU Vacancy 2026",
+        "vacancies": "Clerk cum Junior Data Entry Operator, Assistant Professor and More – 66 Posts",
+        "qualification": "66 Posts",
+        "last_date": "M.Phil/Ph.D, B.Tech/B.E, Post Graduate, B.Sc, BCA, 10TH, Diploma, PGDCA",
+        "notification_url": "https://digital.gndu.ac.in/pdf/news/Advt._No._15(2026)_Final_20261222141640526.pdf",
+        "apply_url": "https://digital.gndu.ac.in",
         "status": "Application Open"
     },
     {
