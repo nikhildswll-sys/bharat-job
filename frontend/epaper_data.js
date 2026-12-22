@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score",
+    "title": "Lucknow University Subject Expert of History Recruitment 2026 – Walkin",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Career Power • 23 December 2026",
-    "content": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 23 December 2026",
+    "content": "Lucknow University Subject Expert of History Recruitment 2026 – Walkin. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,170 +246,170 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2778420686957594662",
+      "id": "art-top-2699341227726467748",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC City Intimation Slip 2026 Out For 31st December, Check Your Exam City and Location",
+      "title": "Lucknow University Subject Expert (Business Administration) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB NTPC City Intimation Slip 2026 Out For 31st December, Check Your Exam City and Location. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Lucknow University Subject Expert (Business Administration) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 10 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1330923514846733718",
+      "id": "art-top-1512973093827938962",
       "category": "Jobs & Recruitment Desk",
-      "title": "Top Upcoming Graduate Govt Jobs 2027, Top 10 Government Job For Graduates",
+      "title": "Department of Revenue Competent Authority and Administrator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top Upcoming Graduate Govt Jobs 2027, Top 10 Government Job For Graduates. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "Department of Revenue Competent Authority and Administrator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: PW",
-        "Reported: Yesterday",
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2939312882405124883",
+      "id": "art-top-359693524734676540",
       "category": "Jobs & Recruitment Desk",
-      "title": "Top Government Exams 2027: Check Dates, Eligibility, Vacancies",
+      "title": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts",
       "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2916429794461094003",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Kanpur Deputy Project Manager (Electrical Engineering) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Kanpur Deputy Project Manager (Electrical Engineering) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3380845319733528241",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UPMSCL Account Officer Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UPMSCL Account Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5019722559151206185",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AU Jodhpur Recruitment 2026 – Walkin for 2 Senior Research Fellow, Field Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AU Jodhpur Recruitment 2026 – Walkin for 2 Senior Research Fellow, Field Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-306877752031737036",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NHM Sindhudurg Recruitment 2026: 21 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHM Sindhudurg Recruitment 2026: 21 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2962792487554566622",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
+      "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "Top Government Exams 2027: Check Dates, Eligibility, Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-top-974177157197865167",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF",
-      "tag": "CONFIRMED",
+      "id": "art-edt-6738184840964362286",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1113272504133681477",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5208730474659717848",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
+      "tag": "REPORTED",
       "sources": "Career Power",
-      "body": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Career Power",
-        "Reported: 18 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-top-5984904457103316145",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Delhi Police Constable Final Result 2026 Out, Download Merit List PDF and Check Cut Off",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Delhi Police Constable Final Result 2026 Out, Download Merit List PDF and Check Cut Off. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4642910304949936550",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate Question Paper 2026 (CEN 06/2026), CBT 1 Memory Based Paper PDF from 23 December",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB NTPC Graduate Question Paper 2026 (CEN 06/2026), CBT 1 Memory Based Paper PDF from 23 December. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Career Power",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4865890183580842805",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CGSSB Forest Guard Recruitment 2026, Apply for 260 Posts, Last Date Today",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "CGSSB Forest Guard Recruitment 2026, Apply for 260 Posts, Last Date Today. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1655617639818820642",
+      "id": "art-edt-4879948648073783028",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC CSE 2029 Preparation: PW Prarambh 3.0 Batch to Launch on December 23, Check Who Can Join",
+      "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC CSE 2029 Preparation: PW Prarambh 3.0 Batch to Launch on December 23, Check Who Can Join. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Indian Express",
+      "body": "IBPS Clerk Main Admit Card 2026 Out: Check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 7 hours ago"
+        "Source: The Indian Express",
+        "Published: 23 hours ago"
       ]
     },
     {
-      "id": "art-edt-4590431558637378843",
+      "id": "art-edt-1547709028134952553",
       "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 1 Result 2026 Out at tnpsc.gov.in, Download Combined Civil Service Exam PDF",
+      "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "TNPSC Group 1 Result 2026 Out at tnpsc.gov.in, Download Combined Civil Service Exam PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Business Standard",
+      "body": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-3472684353425316480",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 1 Exam 2027: Notification, Application Form, Exam Date, Eligibility",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "TNPSC Group 1 Exam 2027: Notification, Application Form, Exam Date, Eligibility. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1255073108608507604",
-      "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow: Latest Updates",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow: Latest Updates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4414593925129391560",
-      "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow, Check What Aspirants Can Expect",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow, Check What Aspirants Can Expect. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8467438579151391022",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC 2029 Alongside Graduation with Prarambh 3.0?",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC 2029 Alongside Graduation with Prarambh 3.0?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
+        "Source: Business Standard",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-2076911872962381537",
+      "id": "art-eco-7564109599607916382",
       "category": "Economy & Industry Hiring",
       "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2480734349926339784",
+      "id": "art-eco-1564900620041223154",
       "category": "Economy & Industry Hiring",
       "title": "Is Moonlighting Or Freelancing Legal In India? | Employee Rights Explained (Video)",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8777783652025702881",
+      "id": "art-eco-3080998095442444166",
       "category": "Economy & Industry Hiring",
       "title": "Cheil India To Cut 45 Jobs Amid Business Restructuring",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3112247797188315348",
+      "id": "art-eco-1895427341558531582",
       "category": "Economy & Industry Hiring",
       "title": "Families Of 6 Asansol Mine Blast Victims Accept Bodies After Job Assurance",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4531278652856375279",
+      "id": "art-eco-1529835438518835038",
       "category": "Economy & Industry Hiring",
       "title": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2338911610453976520",
+      "id": "art-eco-4901423396200111454",
       "category": "Economy & Industry Hiring",
       "title": "2.6 lakh startups, 25 lakh jobs: How India's entrepreneurial ecosystem expanded in 2026",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-414026281752947976",
+      "id": "art-gov-9000992040855260660",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Careers360",
+      "body": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
+        "Source: Careers360",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5329183491978499126",
+      "category": "Governance & Schemes Desk",
+      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3918834438053688603",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4455998411067936985",
+      "id": "art-gov-3206786086146673436",
       "category": "Governance & Schemes Desk",
-      "title": "Inside the benefits hotspot where young people are fighting to escape joblessness",
+      "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
       "tag": "CONFIRMED",
-      "sources": "BBC",
-      "body": "Inside the benefits hotspot where young people are fighting to escape joblessness. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: BBC",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5666191849499146734",
-      "category": "Governance & Schemes Desk",
-      "title": "West Bengal BHARSHA scheme from January 1, 2027: Rs 1,500 or Rs 2,000 a month for unemployed youth; eligibility, documents and verification",
-      "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "West Bengal BHARSHA scheme from January 1, 2027: Rs 1,500 or Rs 2,000 a month for unemployed youth; eligibility, documents and verification. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Education Times",
+        "Source: AglaSem News",
         "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-1914615035090663785",
+      "id": "art-gov-7041126109684856700",
       "category": "Governance & Schemes Desk",
-      "title": "Delhi government plans career centres, overseas job-market training for youth",
+      "title": "CAPF Vacancy 2026: Over 93,000 Posts Vacant in CAPFs and Assam Rifles, CISF Tops List; Check Force-Wise Details",
       "tag": "CONFIRMED",
-      "sources": "The Hindu",
-      "body": "Delhi government plans career centres, overseas job-market training for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CAPF Vacancy 2026: Over 93,000 Posts Vacant in CAPFs and Assam Rifles, CISF Tops List; Check Force-Wise Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Hindu",
-        "Update: Yesterday"
+        "Source: Jagran Josh",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-5850697027153376064",
+      "id": "art-gov-1348374410970293483",
       "category": "Governance & Schemes Desk",
-      "title": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave",
+      "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
       "tag": "CONFIRMED",
-      "sources": "조선일보",
-      "body": "Government Unveils 11 Trillion Won National Job Project Amid Employment Cold Wave. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Kashmir Independent Media Service",
+      "body": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: 조선일보",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5284228607411411705",
-      "category": "Governance & Schemes Desk",
-      "title": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported",
-      "tag": "CONFIRMED",
-      "sources": "The Policy Edge",
-      "body": "Government’s AI Readiness Programme Records 7.67 Lakh Enrolments; Job Outcomes Remain Unreported. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Policy Edge",
-        "Update: Yesterday"
+        "Source: Kashmir Independent Media Service",
+        "Update: 9 hours ago"
       ]
     }
   ]
