@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 3
+        "count": 2
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -841,23 +841,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate",
         "notification_url": "https://www.iiitkota.ac.in",
         "apply_url": "https://www.iiitkota.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "rajasthan-pdunippd-11-12-2611-12-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "11/12/2611/12/2026",
-        "title": "PDUNIPPD",
-        "post_name": "PDUNIPPD Vacancy 2026 - 100 DEO, Nurse and More PostsPDUNIPPD Vacancy 2026",
-        "vacancies": "DEO, Nurse and More – 100 Posts",
-        "qualification": "100 Posts",
-        "last_date": "Diploma, M.Phil/Ph.D, MBBS, B.Sc, M.Sc, M.A, B.Ed, PG Diploma, BPT, BASLP, MOT, B.Optom, BOT",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d3b1fb02964aa64e257f9f26a31f72cf/uploads/2026/12/20261210385500233.pdf",
-        "apply_url": "https://pdunippd.nic.in",
         "status": "Application Open"
     },
     {
