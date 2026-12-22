@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-si-other-post-2026"
   ],
   "admit_cards": [
+    "supreme-court-junior-court-attendant-2026",
     "bpsc-72nd-pre-2026",
     "upessc-up-tgt-07-2026",
     "ibps-clerk-16th-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-veterinary-18-exam-2026",
     "rpsc-apo-19-2024",
     "rrb-isolated-categories-2026",
-    "rssb-cet-graduate-level-july26",
-    "upsssc-14-exam-2026"
+    "rssb-cet-graduate-level-july26"
   ],
   "results": [
     "rrb-ntpc-graduate-level-2026",
