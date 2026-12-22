@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8785816802356795028",
+      "id": "art-top-3119700169261103655",
       "category": "Jobs & Recruitment Desk",
       "title": "Lucknow University Subject Expert (Business Administration) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3964572997459077383",
+      "id": "art-top-40543883409997249",
       "category": "Jobs & Recruitment Desk",
       "title": "Department of Revenue Competent Authority and Administrator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3511890206761648021",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3635576846024888008",
+      "id": "art-top-2908741303649398707",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Deputy Project Manager (Electrical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,33 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7034801887301633629",
+      "id": "art-top-552957697628370306",
       "category": "Jobs & Recruitment Desk",
-      "title": "NHM Sindhudurg Recruitment 2026: 21 Posts, Offline Form",
+      "title": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NHM Sindhudurg Recruitment 2026: 21 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Directorate of Health Services Tripura Recruitment 2026 – Apply Offline for 2 Accountant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5178276905350136649",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DLSA Baghpat Para-Legal Volunteer Recruitment 2026 – Apply Offline for 25 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DLSA Baghpat Para-Legal Volunteer Recruitment 2026 – Apply Offline for 25 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3614156120234535507",
+      "id": "art-top-8098962466365749303",
       "category": "Jobs & Recruitment Desk",
       "title": "UPMSCL Account Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5577634507618042219",
+      "id": "art-top-1168037520982261805",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NHM Sindhudurg Recruitment 2026: 21 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHM Sindhudurg Recruitment 2026: 21 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2834403865564848656",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SIT West Bengal Recruitment 2026 – Apply Online for 9 Team Lead, Sector Expert Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SIT West Bengal Recruitment 2026 – Apply Online for 9 Team Lead, Sector Expert Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-1692479886729100410",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6374387111866886606",
+      "id": "art-edt-2050795323740527192",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 12 hours ago"
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-edt-1496336837308361072",
+      "id": "art-edt-1930468200743720406",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 15 hours ago"
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-edt-2471756778827231924",
+      "id": "art-edt-6971164171704981649",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1580027057574122924",
+      "id": "art-edt-3208063416726368308",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6787912445546803242",
+      "id": "art-edt-5487584902673571167",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4330391240985847375",
+      "id": "art-eco-1224983817649180686",
       "category": "Economy & Industry Hiring",
       "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6083570579946154359",
+      "id": "art-eco-7114009879703997912",
       "category": "Economy & Industry Hiring",
       "title": "Is Moonlighting Or Freelancing Legal In India? | Employee Rights Explained (Video)",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-130960513703534087",
+      "id": "art-eco-870428669182760473",
       "category": "Economy & Industry Hiring",
       "title": "Cheil India To Cut 45 Jobs Amid Business Restructuring",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4423694202917102123",
+      "id": "art-eco-7256361066184776900",
       "category": "Economy & Industry Hiring",
       "title": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-2202318000216277439",
+      "id": "art-eco-6308329619857273365",
       "category": "Economy & Industry Hiring",
       "title": "Families Of 6 Asansol Mine Blast Victims Accept Bodies After Job Assurance",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1012660096085417567",
+      "id": "art-eco-8534876871069821237",
       "category": "Economy & Industry Hiring",
       "title": "India On The Move: Why Millions Are Leaving Home For Jobs, Better Pay And Bigger Dreams",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India On The Move: Why Millions Are Leaving Home For Jobs, Better Pay And Bigger Dreams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: News18",
-        "Timeline: 44 minutes ago"
+        "Timeline: 54 minutes ago"
       ]
     },
     {
-      "id": "art-gov-883039859270704842",
+      "id": "art-gov-558713978884433957",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-198948229551343847",
+      "id": "art-gov-2728799575866989573",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4412686063321494271",
+      "id": "art-gov-3495337767994608194",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4329301623219680782",
+      "id": "art-gov-6838668585147873179",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8213996570918207464",
+      "id": "art-gov-2245094257405486977",
       "category": "Governance & Schemes Desk",
       "title": "CAPF Vacancy 2026: Over 93,000 Posts Vacant in CAPFs and Assam Rifles, CISF Tops List; Check Force-Wise Details",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CAPF Vacancy 2026: Over 93,000 Posts Vacant in CAPFs and Assam Rifles, CISF Tops List; Check Force-Wise Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 10 hours ago"
+        "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-5031366051951275642",
+      "id": "art-gov-1209024086865134438",
       "category": "Governance & Schemes Desk",
       "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
       "tag": "CONFIRMED",
