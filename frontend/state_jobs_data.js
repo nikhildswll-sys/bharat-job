@@ -79,18 +79,18 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
-        "id": "delhi-ed-22-12-2622-12-2026",
+        "id": "delhi-directorate-of-enforcement-22-12-2622-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
         "state_color": "sky",
         "official_portal": "https://dsssb.delhi.gov.in",
         "post_date": "22/12/2622/12/2026",
-        "title": "ED",
-        "post_name": "ED Vacancy 2026 - 124 Legal Consultant PostsED Legal Consultant Vacancy 2026",
+        "title": "Directorate of Enforcement",
+        "post_name": "Directorate of Enforcement Vacancy 2026 - 124 Legal Consultant PostsDirectorate of Enforcement Legal Consultant Vacancy 2026",
         "vacancies": "Legal Consultant – 124 Posts",
         "qualification": "124 Posts",
-        "last_date": "Graduate",
+        "last_date": "LLB",
         "notification_url": "https://enforcementdirectorate.gov.in/media/vacancy-documents/da8b065c-15af-4e79-9b7e-2ea33787cdbd_Notice%20for%20hiring%20the%20additional%20124%20LCs.pdf",
         "apply_url": "http://enforcementdirectorate.gov.in",
         "status": "Application Open"
