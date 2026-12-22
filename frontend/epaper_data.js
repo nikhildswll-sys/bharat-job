@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4402778515462984346",
+      "id": "art-top-4727189859553195978",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Field Investigator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6234452397285007526",
+      "id": "art-top-8049412571447102184",
       "category": "Jobs & Recruitment Desk",
       "title": "MNNIT Allahabad Recruitment 2026 – Walkin for 2 Junior Research Fellow, Research Associate Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7357888174615137809",
+      "id": "art-top-4368848038805944391",
       "category": "Jobs & Recruitment Desk",
       "title": "BOB MD & CEO Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5728805035364682133",
+      "id": "art-top-8463519833253415155",
       "category": "Jobs & Recruitment Desk",
       "title": "DHFWS Recruitment 2026: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8035101822555039724",
+      "id": "art-top-4407156191495155049",
       "category": "Jobs & Recruitment Desk",
       "title": "TGPSC Technical Recruitment 2026 – Apply Online for 235 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-429032974502175945",
+      "id": "art-top-3422704172814657191",
       "category": "Jobs & Recruitment Desk",
       "title": "DHFWS Howrah Recruitment 2026 – Apply Online for 10 Ayush Doctor, Multipurpose Worker Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5622970638336797528",
+      "id": "art-top-8711110618298212338",
       "category": "Jobs & Recruitment Desk",
       "title": "RPCAU Recruitment 2026: 42 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,79 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3041477685758849385",
+      "id": "art-edt-2933221955047019649",
       "category": "Admit Cards & Exam Desk",
-      "title": "Top Government Exams to Take in 2027 After Graduation: Check Dates, Eligibility, Vacancies and Career Opportunities",
+      "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Business Standard",
+        "Published: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6533019293845863155",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "Top Government Exams to Take in 2027 After Graduation: Check Dates, Eligibility, Vacancies and Career Opportunities. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Punjab Lecturer Admit Card 2026 OUT Soon: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 15 hours ago"
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-edt-7164040923678093146",
+      "id": "art-edt-761334732536715510",
       "category": "Admit Cards & Exam Desk",
-      "title": "How to Balance College Studies and UPSC Preparation for CSE 2029 with UPSC Prarambh 3.0? Study Plan and Daily Routine",
+      "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "How to Balance College Studies and UPSC Preparation for CSE 2029 with UPSC Prarambh 3.0? Study Plan and Daily Routine. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 13 hours ago"
+        "Source: Education Times",
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-1804292260494537047",
+      "id": "art-edt-447743968480336152",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPPSC PCS Recruitment 2026, Apply Online for 365 Civil Judge Posts, Last Date Today",
+      "title": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UPPSC PCS Recruitment 2026, Apply Online for 365 Civil Judge Posts, Last Date Today. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "UP Trained Graduate Teacher Admit Card 2026 Out: Commission Dismisses Exam Cancellation Rumours. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 14 hours ago"
+        "Source: NDTV",
+        "Published: 22 hours ago"
       ]
     },
     {
-      "id": "art-edt-3547129030314372604",
+      "id": "art-edt-4222038246709410866",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC 2029 Alongside Graduation with Prarambh 3.0?",
+      "title": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC 2029 Alongside Graduation with Prarambh 3.0?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV Profit",
+      "body": "IBPS Clerk Main Admit Card 2026 Released, Exam To Be Held On December 27; Check How To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 14 hours ago"
+        "Source: NDTV Profit",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-222897169478318840",
+      "id": "art-edt-2541508877880497782",
       "category": "Admit Cards & Exam Desk",
-      "title": "MPSC Group C Exam Date 2026, Check Notification, 16,797 Posts and Exam Schedule",
+      "title": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "MPSC Group C Exam Date 2026, Check Notification, 16,797 Posts and Exam Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "HTET Admit Card 2026 released at bseh.org.in; check download steps, exam dates and direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 9 hours ago"
+        "Source: Moneycontrol.com",
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-edt-5330218723601054048",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Prelims Geography Strategy 2027",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC Prelims Geography Strategy 2027. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5352771612523530398",
+      "id": "art-eco-1749390192572058124",
       "category": "Economy & Industry Hiring",
       "title": "Chinakuri mine tragedy: Six families reject bodies over Coal India jobs row; 20 feared trapped",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1642918163571470159",
+      "id": "art-eco-4533903072096891922",
       "category": "Economy & Industry Hiring",
       "title": "AI is squeezing India's entry-level IT jobs as evidence mounts globally",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3722417546418319462",
+      "id": "art-eco-1659723823855872322",
       "category": "Economy & Industry Hiring",
       "title": "One salary isn't enough: India's Gen Z turns to second jobs to make ends meet",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4487516969875082230",
+      "id": "art-eco-1660978724152288775",
       "category": "Economy & Industry Hiring",
       "title": "India needs a broader domestic feedstock strategy to cut fertiliser imports",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-780119772034666838",
+      "id": "art-eco-4951221093849374850",
       "category": "Economy & Industry Hiring",
       "title": "Youth outside employment, education and training: India’s gender gap",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7872044351011437116",
+      "id": "art-eco-2799310260229706391",
       "category": "Economy & Industry Hiring",
       "title": "AI threatens India's traditional IT career ladder as entry-level jobs dwindle",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-575861810941076476",
+      "id": "art-gov-6460826764161212506",
       "category": "Governance & Schemes Desk",
       "title": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -489,23 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDB Recruitment 2026- Apply Online Ends Today for 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 6 hours ago"
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-1696232722092670784",
-      "category": "Governance & Schemes Desk",
-      "title": "CGSSB Forest Guard Recruitment 2026, Apply for 260 Posts, Last Date Today",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "CGSSB Forest Guard Recruitment 2026, Apply for 260 Posts, Last Date Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6494070302614985328",
+      "id": "art-gov-605404378221302012",
       "category": "Governance & Schemes Desk",
       "title": "IPPB Recruitment 2026: 285 Junior Associate and Assistant Manager Vacancies, Apply Online by January 10",
       "tag": "CONFIRMED",
@@ -517,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6573743227031980274",
-      "category": "Governance & Schemes Desk",
-      "title": "Top Upcoming Graduate Govt Jobs 2027, Top 10 Government Job For Graduates",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top Upcoming Graduate Govt Jobs 2027, Top 10 Government Job For Graduates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6406533828937537947",
+      "id": "art-gov-9019230340619988055",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -541,15 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8584451663256549364",
+      "id": "art-gov-1053228101263184613",
       "category": "Governance & Schemes Desk",
-      "title": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
+      "title": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "LHMC Recruitment 2027: 183 Senior Resident Vacancies, Apply by Jan 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 9 hours ago"
+        "Source: Sakshi Education",
+        "Update: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1910213958570113075",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh",
+      "tag": "CONFIRMED",
+      "sources": "FlipItMoney",
+      "body": "CBSE Recruitment 2026: Apply for senior posts with salary up to Rs 2.16 lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: FlipItMoney",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8559842487797752200",
+      "category": "Governance & Schemes Desk",
+      "title": "Government Unveils 11 Trillion Won National Jobs Project",
+      "tag": "CONFIRMED",
+      "sources": "조선일보",
+      "body": "Government Unveils 11 Trillion Won National Jobs Project. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: 조선일보",
+        "Update: 1 hour ago"
       ]
     }
   ]
