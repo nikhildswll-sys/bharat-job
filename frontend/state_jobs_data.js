@@ -90,9 +90,9 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "IIT Delhi Vacancy 2026 - 200 Assistant, Technical Assistant and More PostsIIT Delhi Vacancy 2026",
         "vacancies": "Assistant, Technical Assistant and More – 200 Posts",
         "qualification": "200 Posts",
-        "last_date": "B.Tech/B.E, MBBS, Diploma, M.E/M.Tech, M.Sc, B.Com, M.Com, MBA/PGDM, MCA, CA, B.Lib, M.Lib, BPEd",
-        "notification_url": "https://g03.tcsion.com/per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/5101581061.pdf",
-        "apply_url": "https://home.iitd.ac.in/jobs-iitd/index.php",
+        "last_date": "B.Com, B.Tech/B.E, MBBS, Diploma, B.Lib, BPEd, CA, M.Com, M.Sc, M.E/M.Tech, MBA/PGDM, MCA, M.Lib",
+        "notification_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/5401340488.pdf",
+        "apply_url": "https://home.iitd.ac.in/",
         "status": "Application Open"
     },
     {
