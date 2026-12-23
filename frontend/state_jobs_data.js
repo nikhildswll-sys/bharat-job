@@ -1082,6 +1082,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-nit-kolhapur-23-12-2623-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "23/12/2623/12/2026",
+        "title": "NIT Kolhapur",
+        "post_name": "NIT Kolhapur Vacancy 2026 - 50 Assistant Professor, Associate Professor and More PostsNIT Kolhapur Vacancy 2026",
+        "vacancies": "Assistant Professor, Associate Professor and More – 50 Posts",
+        "qualification": "50 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://dbatu.ac.in/wp-content/uploads/2026/12/6402_Shri-Prince-Shivaji-Maratha-Boarding-Houses-New-Institute-of-Technology-Kolhapur.pdf",
+        "apply_url": "https://dbatu.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-rcfl-23-12-2623-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1317,23 +1334,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "4th",
         "notification_url": "https://cdn.s3waas.gov.in/s346922a0880a8f11f8f69cbb52b1396be/uploads/2026/12/17974248074767.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s346922a0880a8f11f8f69cbb52b1396be/uploads/2026/12/17974248074767.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-mazagon-dock-16-12-2616-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "16/12/2616/12/2026",
-        "title": "Mazagon Dock",
-        "post_name": "Mazagon Dock Vacancy 2026 - 200 Apprentice Trainee PostsMazagon Dock Apprentice Trainee Vacancy 2026",
-        "vacancies": "Apprentice Trainee – 200 Posts",
-        "qualification": "200 Posts",
-        "last_date": "B.Tech/B.E, Diploma",
-        "notification_url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
-        "apply_url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
         "status": "Application Open"
     },
     {
