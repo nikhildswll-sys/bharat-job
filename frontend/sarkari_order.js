@@ -1,6 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "uptet-2027-feb-exam",
+    "bseb-deled-2027",
     "bpsc-district-arts-culture-officer-2026",
     "bpsc-exploration-excavation-officer-assistant-director-2026",
     "nabard-assistant-manager-2027",
@@ -13,10 +15,8 @@ window.SARKARI_SLUG_ORDER = {
     "up-police-sub-inspector-dec26",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "sbi-sco-rajbhasha-adhikari-2026",
-    "indian-coast-guard-01-2028-batch",
     "rrc-er-apprentice-2026",
-    "uptet-2027-feb-exam",
-    "bseb-deled-2027",
+    "indian-coast-guard-01-2028-batch",
     "indian-navy-102-b-tech-july-2027",
     "asrb-icar-technical-assistant-2026",
     "bank-of-maharashtra-generalist-officer-2026",
@@ -108,10 +108,10 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
+    "bseb-deled",
     "up-cm-kamal-yojana",
     "nta-jee-mains-session-i",
     "cuet-pg",
-    "bseb-deled",
     "up-rte",
     "nta-cmat",
     "up-polytechnic-jeecup",

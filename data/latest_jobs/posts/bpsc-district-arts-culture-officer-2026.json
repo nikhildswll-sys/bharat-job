@@ -8,7 +8,7 @@
   "organization": "Bihar Public Service Commission (BPSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Bihar Public Service Commission (BPSC)has releaseda Notificationon itsofficial websitefor the recruitment ofDistrict Arts & Culture Officerposts.This recruitment is for04 positions.TheBPSC application processwill start on23 December 2026, and the candidates can apply until22 January 2027. The minimum age is21 Years & the maximum age is 37 – 42 years as on 01 August 2026.Candidates must check the complete details for theBPSC District Arts & Culture Officer Recruitment 2026provided below.(Advt. No. 26/2026)",
+  "short_info": "Bihar Public Service Commission (BPSC)has releaseda Notificationon itsofficial websitefor the recruitment ofDistrict Arts & Culture Officerposts.This recruitment is for04 positions.TheBPSC application processhas started on23 December 2026, and the candidates can apply until22 January 2027. The minimum age is21 Years & the maximum age is 37 – 42 years as on 01 August 2026.Candidates must check the complete details for theBPSC District Arts & Culture Officer Recruitment 2026provided below.(Advt. No. 26/2026)",
   "total_vacancies": "04 Posts",
   "important_dates": {
     "Online Apply Start Date": "23 December 2026",
@@ -39,7 +39,15 @@
   "how_to_apply": [],
   "selection_procedure": "Pre Exam Mains Exam Interview",
   "important_links": {
-    "apply_online": [],
+    "apply_online": [
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://bpsconline.bihar.gov.in/candidate/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
     "download_notification": [
       {
         "label": "Check Short Notice",
@@ -83,6 +91,13 @@
       "label": "Bihar Public Service Commission (BPSC)",
       "text": "Click Here",
       "url": "http://www.bpsc.bih.nic.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Apply Online",
+      "text": "Click Here",
+      "url": "https://bpsconline.bihar.gov.in/candidate/login",
       "is_pdf": false,
       "is_official_portal": true
     },
