@@ -2,11 +2,11 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "up-cm-kamal-yojana",
+    "uptet-2027-feb-exam",
+    "bseb-deled-2027",
     "rrb-group-d-2027",
     "crpf-paramedical-staff-2027",
-    "uptet-2027-feb-exam",
     "up-police-constable",
-    "bseb-deled-2027",
     "up-police-sub-inspector-dec26",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "rrc-er-apprentice-2026",
