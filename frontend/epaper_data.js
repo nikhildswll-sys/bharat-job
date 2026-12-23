@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2233948722220667461",
+      "id": "art-top-1771033059806053255",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA JE Recruitment 2026 – Apply Online for 14 Junior Engineer Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-690461539418403794",
+      "id": "art-top-6821186581032487999",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Govt ITI Leh Guest Faculty (Electronic Mechanic) Recruitment 2026: Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Govt ITI Leh Guest Faculty (Electronic Mechanic) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-476851813131574348",
       "category": "Jobs & Recruitment Desk",
       "title": "DOAM Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5896864442788715328",
+      "id": "art-top-6096031244202887355",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala High Court Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kerala High Court Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-302783325513291691",
+      "id": "art-top-4561591465471492240",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIMS Project Technical Support III Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIMS Project Technical Support III Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 29 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5010870757161446234",
       "category": "Jobs & Recruitment Desk",
       "title": "AVFU Un-skilled Worker Recruitment 2026: Walk-in for 4 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6198619145497825346",
+      "id": "art-top-5286454372158180233",
       "category": "Jobs & Recruitment Desk",
       "title": "RCB Research Associate-I Recruitment 2026 – Apply Online for 2 Posts",
       "tag": "CONFIRMED",
@@ -311,33 +337,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3406937944003036025",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RCB Project Technical Support III Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RCB Project Technical Support III Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "id": "art-edt-7559731075155090111",
+      "category": "Admit Cards & Exam Desk",
+      "title": "VMOU Admit Card December 2026 (OUT): Download TEE Permission Letter PDF at vmou.ac.in",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "VMOU Admit Card December 2026 (OUT): Download TEE Permission Letter PDF at vmou.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Source: Jagran Josh",
+        "Published: 53 minutes ago"
       ]
     },
     {
-      "id": "art-top-2047795611039755952",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SBI Rajbhasha Adhikari Recruitment 2026 Notification Out – Apply Online for 21 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SBI Rajbhasha Adhikari Recruitment 2026 Notification Out – Apply Online for 21 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7372261591762011757",
+      "id": "art-edt-3800870945035345779",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -349,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1452448125128244727",
-      "category": "Admit Cards & Exam Desk",
-      "title": "VMOU Admit Card December 2026 (OUT): Download TEE Permission Letter PDF at vmou.ac.in",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "VMOU Admit Card December 2026 (OUT): Download TEE Permission Letter PDF at vmou.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 43 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-2948004492621012827",
+      "id": "art-edt-1152659816069874441",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5321171656661053123",
+      "id": "art-edt-557469201026435249",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 51 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-1013130088938407329",
+      "id": "art-edt-5227270257232598375",
       "category": "Admit Cards & Exam Desk",
       "title": "Delhi CM Shri School Admission Form 2027 Out: Apply Online, Last Date, Eligibility",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6577550038257052591",
+      "id": "art-edt-7913637078164906573",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 10 Exam 2027: Full timetable released, Check subject-wise dates, entry deadline and exam hall rules",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board Class 10 Exam 2027: Full timetable released, Check subject-wise dates, entry deadline and exam hall rules. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-5340080597772621774",
+      "id": "art-eco-746041049488031041",
       "category": "Economy & Industry Hiring",
       "title": "India’s M&E sector eyes 29.5 lakh direct jobs in FY27: MIB",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5767029576679885417",
+      "id": "art-eco-8264955258487228061",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: India's Gen Z economy is waiting for its talent factory to fire up",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-781740916265254510",
+      "id": "art-eco-6567163524731685467",
       "category": "Economy & Industry Hiring",
       "title": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Today",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-3873034047783341676",
+      "id": "art-eco-4633314137930992847",
       "category": "Economy & Industry Hiring",
       "title": "Review rural jobs funds under VB-G RAM G every quarter: Parliamentary panel | India News",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8227278951927550203",
+      "id": "art-eco-1547717956739782435",
       "category": "Economy & Industry Hiring",
       "title": "Digital Boom Powers India’s Rs 2,785-Billion Media Sector Toward 29.5 Lakh Jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4786977055018492653",
+      "id": "art-eco-4488708614874602797",
       "category": "Economy & Industry Hiring",
       "title": "India leads Asia-Pacific in hiring plans as voluntary attrition rises to 11.7%",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India leads Asia-Pacific in hiring plans as voluntary attrition rises to 11.7%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: HR Katha",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-4562271038909133433",
+      "id": "art-gov-8325540125836263457",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4134064195707857387",
+      "id": "art-gov-888883624245609973",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4861642903467181371",
+      "id": "art-gov-5983516543894312814",
+      "category": "Governance & Schemes Desk",
+      "title": "CRPF Paramedical Staff Recruitment 2027: Notification OUT for 502 Group B & C Posts; Check Eligibility & Other Details",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CRPF Paramedical Staff Recruitment 2027: Notification OUT for 502 Group B & C Posts; Check Eligibility & Other Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6772788432079726985",
       "category": "Governance & Schemes Desk",
       "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
       "tag": "CONFIRMED",
@@ -517,31 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2089856567736487049",
+      "id": "art-gov-2445055428161590092",
       "category": "Governance & Schemes Desk",
-      "title": "CRPF Paramedical Staff Recruitment 2027: Notification OUT for 502 Group B & C Posts; Check Eligibility & Other Details",
+      "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CRPF Paramedical Staff Recruitment 2027: Notification OUT for 502 Group B & C Posts; Check Eligibility & Other Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 20 hours ago"
+        "Source: AglaSem News",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7121447272418814064",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6544156566769806196",
+      "id": "art-gov-5598610086825784782",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",

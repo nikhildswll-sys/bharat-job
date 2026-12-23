@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026"
   ],
   "results": [
+    "ssc-stenographer-2026",
     "iim-cat-2026",
     "upsssc-pharmacist-2026",
     "rrb-ntpc-graduate-level-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-lekhpal-2026",
     "upsssc-junior-engineer-je-agriculture-2026",
     "upsc-engineering-services-2026",
-    "sscjht",
-    "kvs-nvs-teaching-non-teaching-2026"
+    "sscjht"
   ],
   "answer_keys": [
     "up-pgt-teacher",
