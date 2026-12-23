@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7391706468353541835",
+      "id": "art-top-651888005144774120",
       "category": "Jobs & Recruitment Desk",
       "title": "JSOU Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-802934008098402794",
+      "id": "art-top-904822266395437801",
       "category": "Jobs & Recruitment Desk",
       "title": "DWCD Member Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4817029045958257856",
+      "id": "art-top-6429102493701701583",
       "category": "Jobs & Recruitment Desk",
       "title": "Collector Office Vadodara Recruitment 2026: 20 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4397107457137310017",
+      "id": "art-top-1238956144392443845",
       "category": "Jobs & Recruitment Desk",
       "title": "Governor's Secretariat MP Recruitment 2026: 6 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Governor's Secretariat MP Recruitment 2026: 6 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7764099611526755229",
+      "id": "art-top-3464218915203208729",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Amritsar Recruitment 2026: 7 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIM Amritsar Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 49 minutes ago",
+        "Reported: 59 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7703838643958813393",
+      "id": "art-top-1438294131859160111",
       "category": "Jobs & Recruitment Desk",
       "title": "Dhanlaxmi Bank Managing Director & CEO Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Dhanlaxmi Bank Managing Director & CEO Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-625020982652864313",
+      "id": "art-top-5818172430502437314",
       "category": "Jobs & Recruitment Desk",
       "title": "MoHFW Deputy Director (Administration) Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MoHFW Deputy Director (Administration) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-9120498203821626515",
+      "id": "art-edt-6340201107735738866",
       "category": "Admit Cards & Exam Desk",
       "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8033444765632497285",
+      "id": "art-edt-6298786122139988866",
       "category": "Admit Cards & Exam Desk",
       "title": "VMOU Admit Card December 2026 (OUT): Download TEE Permission Letter PDF at vmou.ac.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5108731953209383468",
+      "id": "art-edt-1847602204409646237",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5627086457962351338",
+      "id": "art-edt-2545519854333517048",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1930107715445543564",
+      "id": "art-edt-3097506652906109348",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-833037017937055447",
+      "id": "art-edt-8443497732361171136",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 10 Exam 2027: Full timetable released, Check subject-wise dates, entry deadline and exam hall rules",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board Class 10 Exam 2027: Full timetable released, Check subject-wise dates, entry deadline and exam hall rules. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-803210516609203445",
+      "id": "art-eco-3347554771283620176",
       "category": "Economy & Industry Hiring",
       "title": "India’s M&E sector eyes 29.5 lakh direct jobs in FY27: MIB",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-276643628585527538",
+      "id": "art-eco-4703622837077717260",
+      "category": "Economy & Industry Hiring",
+      "title": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4801818276414019483",
       "category": "Economy & Industry Hiring",
       "title": "India's entertainment sector projected to generate 29.5 lakh jobs | Tap to know more | Inshorts",
       "tag": "REPORTED",
@@ -433,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5342944794621120792",
-      "category": "Economy & Industry Hiring",
-      "title": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5240351062513748062",
+      "id": "art-eco-5007191077580780864",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: India's Gen Z economy is waiting for its talent factory to fire up",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9203758600436788857",
-      "category": "Economy & Industry Hiring",
-      "title": "India's media and entertainment sector to generate 29.5 lakh direct jobs in FY27: Govt",
-      "tag": "REPORTED",
-      "sources": "Zee Business",
-      "body": "India's media and entertainment sector to generate 29.5 lakh direct jobs in FY27: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Zee Business",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6432724146724040469",
+      "id": "art-eco-3108935412190928744",
       "category": "Economy & Industry Hiring",
       "title": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive",
       "tag": "REPORTED",
@@ -477,11 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Today",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-6213092392431637419",
+      "id": "art-eco-3943761292467877180",
+      "category": "Economy & Industry Hiring",
+      "title": "How India’s clean energy manufacturing push has created nearly 20,700 jobs so far",
+      "tag": "REPORTED",
+      "sources": "EdexLive",
+      "body": "How India’s clean energy manufacturing push has created nearly 20,700 jobs so far. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: EdexLive",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-2621531910942231713",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8250062869676724005",
+      "id": "art-gov-2768517056671469920",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6077099933589673355",
+      "id": "art-gov-2031462346423417530",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 5 hours ago"
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-8315385306266808005",
+      "id": "art-gov-135379522281493867",
       "category": "Governance & Schemes Desk",
       "title": "CG Board 12th Time Table 2027 Revised: New Dates",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CG Board 12th Time Table 2027 Revised: New Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 50 minutes ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-6919669127598845394",
+      "id": "art-gov-4325767013927569579",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5306517407454874577",
+      "id": "art-gov-6399534871926127592",
       "category": "Governance & Schemes Desk",
       "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
       "tag": "CONFIRMED",
