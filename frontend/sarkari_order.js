@@ -50,16 +50,19 @@ window.SARKARI_SLUG_ORDER = {
     "sci-senior-personal-assistant-oct26",
     "railway-rrb-station-master-2026",
     "ctet-december-2024",
-    "upsssc-veterinary-18-exam-2026",
     "rpsc-apo-19-2024",
-    "rrb-isolated-categories-2026"
+    "rrb-isolated-categories-2026",
+    "rssb-cet-graduate-level-july26"
   ],
   "results": [
+    "upsssc-vidhan-bhawan-guard-fire-guard-2026",
+    "upsssc-aa-auditor-03-exam-2024",
+    "upsssc-pharmacist-01-2026",
     "upsssc-leo-2026",
     "patna-hc-computer-operator-2026",
     "ssc-stenographer-2026",
     "iim-cat-2026",
-    "upsssc-pharmacist-2026",
+    "upsssc-veterinary-pharmacist-2026",
     "rrb-ntpc-graduate-level-2026",
     "rrb-je-2026",
     "delhi-high-court-jja-2026",
@@ -76,12 +79,12 @@ window.SARKARI_SLUG_ORDER = {
     "indian-airforce-agniveer-vayu-intake-02-2027",
     "ibps-rrb-15th-2026",
     "uptet-2027-feb-exam",
-    "railway-rrb-alp-2026",
-    "upsssc-lekhpal-2026",
-    "upsssc-junior-engineer-je-agriculture-2026",
-    "upsc-engineering-services-2026"
+    "railway-rrb-alp-2026"
   ],
   "answer_keys": [
+    "upsssc-vidhan-bhawan-guard-fire-guard",
+    "upsssc-auditor-assistant-accountant",
+    "upsssc-veterinary-pharmacist",
     "upsssc-leo",
     "upsssc-computer-operator",
     "up-pgt-teacher",
@@ -93,10 +96,7 @@ window.SARKARI_SLUG_ORDER = {
     "ncl-foreman",
     "bhel-artisan-various-trade-post",
     "bihar-bssc-stenographer-recruitment-2025-chk",
-    "allahabad-high-court-ro-aro-ca",
-    "uppsc-pre",
-    "ssc-je",
-    "nfl-management-trainee"
+    "allahabad-high-court-ro-aro-ca"
   ],
   "syllabus": [
     "ctet-september",
