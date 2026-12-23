@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 5
+        "count": 6
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1338,6 +1338,23 @@ window.ROZGAR_STATE_JOBS = [
     },
     {
         "id": "punjab-pspcl-23-12-2623-12-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "23/12/2623/12/2026",
+        "title": "PSPCL",
+        "post_name": "PSPCL Vacancy 2026 - 1450 Lineman (retired), Sub-Station Attendant (retired) PostsPSPCL Vacancy 2026",
+        "vacancies": "Lineman (retired), Sub-Station Attendant (retired) – 1450 Posts",
+        "qualification": "1450 Posts",
+        "last_date": "Retired Staff",
+        "notification_url": "https://www.pspcl.in/Otherlinks/Walkin%20for%20lineman%20and%20ssa/Notice%202%20Website.pdf",
+        "apply_url": "https://www.pspcl.in/Otherlinks/Walkin%20for%20lineman%20and%20ssa/Notice%202%20Website.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-pspcl-23-12-2623-12-2026-2",
         "state_id": "punjab",
         "state_name": "Punjab",
         "state_badge": "Punjab",
