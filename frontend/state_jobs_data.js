@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-oicl-23-12-2623-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "23/12/2623/12/2026",
+        "title": "OICL",
+        "post_name": "OICL Vacancy 2026 - 596 Administrative Officer PostsOICL Administrative Officer Vacancy 2026",
+        "vacancies": "Administrative Officer – 596 Posts",
+        "qualification": "596 Posts",
+        "last_date": "Graduate, Post Graduate",
+        "notification_url": "https://www.orientalinsurance.org.in/careers",
+        "apply_url": "https://www.orientalinsurance.org.in/careers",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-directorate-of-enforcement-22-12-2622-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS",
         "notification_url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/document%20(21)_removed71d8ac89-f740-4319-aadd-a1ecaee89cd9.pdf",
         "apply_url": "https://rmlh.mohfw.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-nielit-delhi-12-12-2612-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "12/12/2612/12/2026",
-        "title": "NIELIT Delhi",
-        "post_name": "NIELIT Delhi Vacancy 2026 - 45 System Analyst, Programmer and More PostsNIELIT Delhi Vacancy 2026",
-        "vacancies": "System Analyst, Programmer and More – 45 Posts",
-        "qualification": "45 Posts",
-        "last_date": "-",
-        "notification_url": "https://www.nielit.gov.in/form?formName=Recruitments&center=DEL",
-        "apply_url": "https://www.nielit.gov.in/",
         "status": "Application Open"
     },
     {
