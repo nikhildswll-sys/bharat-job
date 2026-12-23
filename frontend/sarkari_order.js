@@ -47,14 +47,16 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-lower-pcs-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "bpsc-71th-2026",
-    "upsssc-computer-operator-sept26",
     "sci-senior-personal-assistant-oct26",
     "railway-rrb-station-master-2026",
     "ctet-december-2024",
-    "upsssc-livestock-17-exam-2026",
-    "upsssc-veterinary-18-exam-2026"
+    "upsssc-veterinary-18-exam-2026",
+    "rpsc-apo-19-2024",
+    "rrb-isolated-categories-2026"
   ],
   "results": [
+    "upsssc-leo-2026",
+    "patna-hc-computer-operator-2026",
     "ssc-stenographer-2026",
     "iim-cat-2026",
     "upsssc-pharmacist-2026",
@@ -77,11 +79,11 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-alp-2026",
     "upsssc-lekhpal-2026",
     "upsssc-junior-engineer-je-agriculture-2026",
-    "upsc-engineering-services-2026",
-    "sscjht",
-    "kvs-nvs-teaching-non-teaching-2026"
+    "upsc-engineering-services-2026"
   ],
   "answer_keys": [
+    "upsssc-leo",
+    "upsssc-computer-operator",
     "up-pgt-teacher",
     "rssb-cet-12th-level",
     "indian-coast-guard-cgept-01-2027-02",
@@ -94,9 +96,7 @@ window.SARKARI_SLUG_ORDER = {
     "allahabad-high-court-ro-aro-ca",
     "uppsc-pre",
     "ssc-je",
-    "nfl-management-trainee",
-    "supreme-court-sci-court-master",
-    "supreme-court-junior-court-assistant"
+    "nfl-management-trainee"
   ],
   "syllabus": [
     "ctet-september",
