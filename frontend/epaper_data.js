@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4604783116564869999",
+      "id": "art-top-8568888476283546060",
       "category": "Jobs & Recruitment Desk",
       "title": "RITES Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2805634094652163137",
+      "id": "art-top-5393656349584596616",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Gandhinagar Senior Project Associate Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Gandhinagar Senior Project Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2391146740537865614",
       "category": "Jobs & Recruitment Desk",
       "title": "IACS Internship Recruitment 2026: Walk-in for 2 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4793085369869895976",
+      "id": "art-top-2429901512802634164",
       "category": "Jobs & Recruitment Desk",
       "title": "MAMC MRU Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5200094770197399953",
+      "id": "art-top-5369121126986719721",
       "category": "Jobs & Recruitment Desk",
       "title": "Lokpal Media Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2245648245295633185",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Collector Office Vadodara Recruitment 2026: 20 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Collector Office Vadodara Recruitment 2026: 20 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2637628338852442896",
+      "id": "art-top-5549203088279473440",
       "category": "Jobs & Recruitment Desk",
       "title": "IIM Amritsar Recruitment 2026: 7 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8686141064638557769",
+      "id": "art-top-2181290769314984615",
       "category": "Jobs & Recruitment Desk",
-      "title": "MoHFW Deputy Director (PMSSY) Recruitment 2026 – Apply Offline",
+      "title": "Collector Office Vadodara Recruitment 2026: 20 Posts, Offline Form",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "MoHFW Deputy Director (PMSSY) Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Collector Office Vadodara Recruitment 2026: 20 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5173282590774379885",
+      "id": "art-edt-4655577885334765996",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT Admit Card 2027 OUT Soon: Check Hall Ticket Download Link, Release Date & Other Details Here",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7604980033092229766",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7758278888192404665",
+      "id": "art-edt-8873771150639808566",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -373,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4236626596765066836",
+      "id": "art-edt-5428000689878831725",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7768471904907871770",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Cadre Admit Card 2026 Out, Download PDF",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3974529006521350810",
+      "id": "art-edt-3013787336637466048",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2540941240825929721",
+      "id": "art-edt-738157723325199174",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5468527082822486572",
+      "id": "art-eco-2351422799121246079",
       "category": "Economy & Industry Hiring",
       "title": "Growth, Greed, and the Great Indian Economy: Frontline's Best 2026 Economic Stories",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Growth, Greed, and the Great Indian Economy: Frontline's Best 2026 Economic Stories. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Frontline Magazine",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-5259379742596706169",
+      "id": "art-eco-4399815406970479793",
       "category": "Economy & Industry Hiring",
       "title": "India’s M&E sector eyes 29.5 lakh direct jobs in FY27: MIB",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-849223111595694428",
+      "id": "art-eco-6670029948995671662",
       "category": "Economy & Industry Hiring",
       "title": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8422963343538736895",
+      "id": "art-eco-4620747753687483346",
       "category": "Economy & Industry Hiring",
       "title": "India's entertainment sector projected to generate 29.5 lakh jobs | Tap to know more | Inshorts",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's entertainment sector projected to generate 29.5 lakh jobs | Tap to know more | Inshorts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Inshorts",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-1071802672490450094",
+      "id": "art-eco-517882931180209593",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: India's Gen Z economy is waiting for its talent factory to fire up",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9012056819524122815",
+      "id": "art-eco-3835194713240498432",
       "category": "Economy & Industry Hiring",
       "title": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5229934399010035344",
+      "id": "art-gov-4081575404939077005",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1389394392653498008",
+      "id": "art-gov-4392799992070676824",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5341379410195247266",
+      "id": "art-gov-1818259565815485216",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7014568887202934410",
+      "id": "art-gov-5583639289595022807",
       "category": "Governance & Schemes Desk",
       "title": "CG Board Class 12 Time Table 2027 Revised Over JEE Main Clash: Physics Now on March 24, Not April 5",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-974105926562693177",
+      "id": "art-gov-4646348140110099953",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3345846721155172125",
+      "id": "art-gov-5249797645713896780",
       "category": "Governance & Schemes Desk",
       "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
       "tag": "CONFIRMED",
