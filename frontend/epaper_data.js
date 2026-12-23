@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket",
+    "title": "Krishnagar Govt. P.T.T.I. Recruitment 2026: 4 Posts, Offline Form",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 24 December 2026",
-    "content": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 24 December 2026",
+    "content": "Krishnagar Govt. P.T.T.I. Recruitment 2026: 4 Posts, Offline Form. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8871445631784614729",
+      "id": "art-top-2259164773175826362",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score",
+      "title": "RITES Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "RITES Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
-        "Reported: 4 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4692435740466325128",
+      "id": "art-top-3290510760997590874",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate 2026 CBT 1 Exam Analysis (Dec 23)",
+      "title": "IIM Amritsar Recruitment 2026: 7 Vacancies, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Shiksha.com",
-      "body": "RRB NTPC Graduate 2026 CBT 1 Exam Analysis (Dec 23). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIM Amritsar Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7175842838436186091",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 Starts, Check Exam Difficulty Level and Good Attempts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 Starts, Check Exam Difficulty Level and Good Attempts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-187726878206266598",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC)",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 12 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-9027440297142488951",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-513481916325725604",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Career Power",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8673658788793482574",
-      "category": "Jobs & Recruitment Desk",
-      "title": "OSSC Junior Stenographer Recruitment 2026 Notification Out For 20 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "OSSC Junior Stenographer Recruitment 2026 Notification Out For 20 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8415915864708003071",
+      "id": "art-top-2122885417223338649",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Lokpal Media Consultant Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Lokpal Media Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4267494066548159712",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Dhanlaxmi Bank Managing Director & CEO Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Dhanlaxmi Bank Managing Director & CEO Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6824979468343815934",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Collector Office Vadodara Recruitment 2026: 20 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Collector Office Vadodara Recruitment 2026: 20 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6739791526783010591",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MoHFW Deputy Director (PMSSY) Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MoHFW Deputy Director (PMSSY) Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3648717397366506917",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Governor's Secretariat MP Recruitment 2026: 6 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Governor's Secretariat MP Recruitment 2026: 6 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4335399087941392634",
       "category": "Admit Cards & Exam Desk",
       "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 1 hour ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-1641510949082343699",
+      "id": "art-edt-4596532666780191824",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT Admit Card 2027 OUT Soon: Check Hall Ticket Download Link, Release Date & Other Details Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8877460764057419413",
+      "id": "art-edt-3379985191991513517",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7677118748550158453",
+      "id": "art-edt-4960638010219515798",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5660494266552718715",
+      "id": "art-edt-7365214618197887036",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-9193163853525777790",
+      "id": "art-edt-5571180779153829367",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 10 Exam 2027: Full timetable released, Check subject-wise dates, entry deadline and exam hall rules",
       "tag": "REPORTED",
@@ -405,11 +405,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board Class 10 Exam 2027: Full timetable released, Check subject-wise dates, entry deadline and exam hall rules. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 9 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-6654571589565833161",
+      "id": "art-eco-8346882099923478882",
+      "category": "Economy & Industry Hiring",
+      "title": "Growth, Greed, and the Great Indian Economy: Frontline's Best 2026 Economic Stories",
+      "tag": "REPORTED",
+      "sources": "Frontline Magazine",
+      "body": "Growth, Greed, and the Great Indian Economy: Frontline's Best 2026 Economic Stories. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Frontline Magazine",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8472480696387711340",
+      "category": "Economy & Industry Hiring",
+      "title": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8070793952171346607",
       "category": "Economy & Industry Hiring",
       "title": "India's entertainment sector projected to generate 29.5 lakh jobs | Tap to know more | Inshorts",
       "tag": "REPORTED",
@@ -421,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1805776078653750098",
-      "category": "Economy & Industry Hiring",
-      "title": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6673817187565970416",
+      "id": "art-eco-2971804440851632647",
       "category": "Economy & Industry Hiring",
       "title": "India’s M&E sector eyes 29.5 lakh direct jobs in FY27: MIB",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1231932592190588260",
+      "id": "art-eco-6374578588033766016",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: India's Gen Z economy is waiting for its talent factory to fire up",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4377679259953788898",
+      "id": "art-eco-8591636417931803411",
       "category": "Economy & Industry Hiring",
       "title": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive",
       "tag": "REPORTED",
@@ -465,23 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Today",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-5166138562903339222",
-      "category": "Economy & Industry Hiring",
-      "title": "How India’s clean energy manufacturing push has created nearly 20,700 jobs so far",
-      "tag": "REPORTED",
-      "sources": "EdexLive",
-      "body": "How India’s clean energy manufacturing push has created nearly 20,700 jobs so far. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: EdexLive",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6394642849003914815",
+      "id": "art-gov-2899685343572860525",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4376213283822445463",
+      "id": "art-gov-3979160772743351205",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3291651058723022038",
+      "id": "art-gov-1671618705526828643",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 7 hours ago"
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-5065884421941481070",
+      "id": "art-gov-3618309874217647172",
       "category": "Governance & Schemes Desk",
       "title": "CG Board 12th Time Table 2027 Revised: New Dates",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CG Board 12th Time Table 2027 Revised: New Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-5444317803182089635",
+      "id": "art-gov-5688265795373944429",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1762469894097554213",
+      "id": "art-gov-4640240157899585596",
       "category": "Governance & Schemes Desk",
       "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
       "tag": "CONFIRMED",
