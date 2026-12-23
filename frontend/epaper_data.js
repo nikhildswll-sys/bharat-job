@@ -246,20 +246,46 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3268444859660751313",
+      "id": "art-top-2188560301283510279",
       "category": "Jobs & Recruitment Desk",
-      "title": "CSIR-NEIST Part-time Doctor Recruitment 2026: Walk-in",
+      "title": "CSIR-NEIST Part-time Doctor Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CSIR-NEIST Part-time Doctor Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "CSIR-NEIST Part-time Doctor Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8671978666972365553",
+      "id": "art-top-2922156721881628945",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IGIMS Patna Senior Resident Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IGIMS Patna Senior Resident Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7996828541759440759",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ANGRAU Part-Time Physical Director Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ANGRAU Part-Time Physical Director Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6142427335561343453",
       "category": "Jobs & Recruitment Desk",
       "title": "Rampur Raza Library Director Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8854746649969173806",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CSIR IMTECH Project Associate-I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSIR IMTECH Project Associate-I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1294144434611423722",
+      "id": "art-top-7890961549952834364",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Andhra Pradesh Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4474117615238213283",
+      "id": "art-top-5004005147414770306",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CSIR IMTECH Project Associate-I Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CSIR IMTECH Project Associate-I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6923885469229215658",
       "category": "Jobs & Recruitment Desk",
       "title": "NTPC Assistant Officer Recruitment 2026 - Short Notification Out for 20 Posts, Apply from 29 December 2026",
       "tag": "CONFIRMED",
@@ -311,189 +337,151 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-958616970247703934",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BEL Trainee Engineer I Recruitment 2026 – Apply Online for 25 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BEL Trainee Engineer I Recruitment 2026 – Apply Online for 25 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4882683809961827078",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MFL Recruitment 2027 Short Notice Out – Apply Online for DGM, Chief Manager and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MFL Recruitment 2027 Short Notice Out – Apply Online for DGM, Chief Manager and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1200271147042283009",
+      "id": "art-edt-4987087038199219296",
       "category": "Admit Cards & Exam Desk",
-      "title": "TRTI CET Result 2026 OUT at cpetp.trti-maha.in, Download UPSC/MPSC CET Merit List PDF - Link Here",
+      "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
+      "tag": "REPORTED",
+      "sources": "Career Power",
+      "body": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Career Power",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-1945351468687944847",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "TRTI CET Result 2026 OUT at cpetp.trti-maha.in, Download UPSC/MPSC CET Merit List PDF - Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 59 minutes ago"
+        "Published: 22 hours ago"
       ]
     },
     {
-      "id": "art-edt-3144308874308135817",
+      "id": "art-edt-4455875830480093529",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC CSE 2029 Preparation: PW Prarambh 3.0 Batch to Launch on December 23, Check Who Can Join",
+      "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC CSE 2029 Preparation: PW Prarambh 3.0 Batch to Launch on December 23, Check Who Can Join. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 16 hours ago"
+        "Source: The Times of India",
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-edt-8649522747465861939",
+      "id": "art-edt-1793057708109507414",
       "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 1 Exam 2027: Notification, Application Form, Exam Date, Eligibility",
+      "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "TNPSC Group 1 Exam 2027: Notification, Application Form, Exam Date, Eligibility. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Indian Express",
+      "body": "IBPS Clerk Main Admit Card 2026 Out: Check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
+        "Source: The Indian Express",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-6597780063911555366",
+      "id": "art-edt-5256750502456473667",
       "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow: Latest Updates",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow: Latest Updates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4890660928008313379",
-      "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow, Check What Aspirants Can Expect",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow, Check What Aspirants Can Expect. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8278616796421635323",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC 2029 Alongside Graduation with Prarambh 3.0?",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC 2029 Alongside Graduation with Prarambh 3.0?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-8591765026298853427",
-      "category": "Economy & Industry Hiring",
-      "title": "Minimum Salary Changes Announced",
-      "tag": "REPORTED",
-      "sources": "Fragomen",
-      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Fragomen",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2617217927668696403",
-      "category": "Economy & Industry Hiring",
-      "title": "One salary is no longer enough: Why India’s Gen Z is taking up second jobs, from Rapido rides to freelancing, just to make ends meet",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "One salary is no longer enough: Why India’s Gen Z is taking up second jobs, from Rapido rides to freelancing, just to make ends meet. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Education Times",
-        "Timeline: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8754114784671482617",
-      "category": "Economy & Industry Hiring",
-      "title": "AI engineers cash in on salary premiums as global hiring slows down",
+      "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
       "sources": "Business Standard",
-      "body": "AI engineers cash in on salary premiums as global hiring slows down. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 2 days ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-1324987459470945326",
-      "category": "Economy & Industry Hiring",
-      "title": "Salary hike 2027: Indian employees may get 9% increments; which sectors could pay more?",
+      "id": "art-edt-229779986593657411",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
       "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "Salary hike 2027: Indian employees may get 9% increments; which sectors could pay more?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Education Times",
+      "body": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Financial Express",
-        "Timeline: Yesterday"
+        "Source: Education Times",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-3874553337031900412",
+      "id": "art-eco-552308464087441388",
       "category": "Economy & Industry Hiring",
-      "title": "Indians' salary reality may tell a different story in this economy than the ₹9 crore job offer",
+      "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "India's hiring trends in 2026: AI, manufacturing and services lead the way. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5670936818465235776",
+      "category": "Economy & Industry Hiring",
+      "title": "Cheil India To Cut 45 Jobs Amid Business Restructuring",
+      "tag": "REPORTED",
+      "sources": "BW Marketing World",
+      "body": "Cheil India To Cut 45 Jobs Amid Business Restructuring. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW Marketing World",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7652234507425906159",
+      "category": "Economy & Industry Hiring",
+      "title": "A former Facebook Canada employee was dismissed after selling his consulting business to a technology com",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "A former Facebook Canada employee was dismissed after selling his consulting business to a technology com. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4619079772450265301",
+      "category": "Economy & Industry Hiring",
+      "title": "Is Moonlighting Or Freelancing Legal In India? | Employee Rights Explained (Video)",
+      "tag": "REPORTED",
+      "sources": "Legal 500",
+      "body": "Is Moonlighting Or Freelancing Legal In India? | Employee Rights Explained (Video). Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Legal 500",
+        "Timeline: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1741846695400292719",
+      "category": "Economy & Industry Hiring",
+      "title": "Caste, Jobs Focus, Priyanka Gandhi In Lead: Inside Congress' UP Masterplan",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Caste, Jobs Focus, Priyanka Gandhi In Lead: Inside Congress' UP Masterplan. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-8061460507979345766",
+      "category": "Economy & Industry Hiring",
+      "title": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope",
       "tag": "REPORTED",
       "sources": "The Economic Times",
-      "body": "Indians' salary reality may tell a different story in this economy than the ₹9 crore job offer. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: Yesterday"
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-7474994196244279213",
-      "category": "Economy & Industry Hiring",
-      "title": "Budget 2027: Mohandas Pai says 75% of Indian jobs pay below ₹25,000; urges FM to focus on employment",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Budget 2027: Mohandas Pai says 75% of Indian jobs pay below ₹25,000; urges FM to focus on employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-7182758245847034786",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-6760758437000457549",
+      "id": "art-gov-5308304913042525971",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3812491379049079914",
+      "id": "art-gov-7742437615921559873",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2443065655462900919",
+      "id": "art-gov-7310777230648575700",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Paramedical Staff Recruitment 2027: Notification OUT for 502 Group B & C Posts; Check Eligibility & Other Details",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-206579039632923682",
+      "id": "art-gov-7324609656914118079",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1951091591804104496",
+      "id": "art-gov-2222779523976183980",
       "category": "Governance & Schemes Desk",
       "title": "Indian Navy Recruitment 2027: 60 BTech Cadet Entry Vacancies for 12th Pass Candidates, Apply by January 11",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Sakshi Education",
         "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4711252118188785521",
+      "category": "Governance & Schemes Desk",
+      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 20 hours ago"
       ]
     }
   ]
