@@ -1,14 +1,14 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upsc-nda-na-i-2027",
+    "upsc-cds-i-2027",
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
     "crpf-paramedical-staff-2027",
     "up-police-constable",
     "up-police-sub-inspector-dec26",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
-    "upsc-nda-na-i-2027",
-    "upsc-cds-i-2027",
     "sbi-sco-rajbhasha-adhikari-2026",
     "indian-coast-guard-01-2028-batch",
     "rrc-er-apprentice-2026",

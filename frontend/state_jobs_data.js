@@ -1093,7 +1093,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "RCFL Vacancy 2026 - 50 Operator (Chemical) Trainee PostsRCFL Operator (Chemical) Trainee Vacancy 2026",
         "vacancies": "Operator (Chemical) Trainee – 50 Posts",
         "qualification": "50 Posts",
-        "last_date": "Diploma, B.Sc, 12TH",
+        "last_date": "B.Sc, Diploma, 12TH",
         "notification_url": "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20Operator%20BACKLOG%2018_12_2026.pdf",
         "apply_url": "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20Operator%20BACKLOG%2018_12_2026.pdf",
         "status": "Application Open"
