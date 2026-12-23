@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8525270126510190012",
+      "id": "art-top-4234651841800887396",
       "category": "Jobs & Recruitment Desk",
       "title": "KRIBHCO Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8468035988531015607",
+      "id": "art-top-7121792557018540261",
       "category": "Jobs & Recruitment Desk",
       "title": "OICL AO Recruitment 2026-27 – Apply Online for 596 Administrative Officer Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OICL AO Recruitment 2026-27 – Apply Online for 596 Administrative Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 minutes ago",
+        "Reported: 23 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2052048694617884021",
+      "id": "art-top-4990577392489108073",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RCFL Operator Trainee Recruitment 2026-27 – Apply Online for 50 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RCFL Operator Trainee Recruitment 2026-27 – Apply Online for 50 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4711522716730271659",
       "category": "Jobs & Recruitment Desk",
       "title": "BRIC-NABI Recruitment 2026 – Walkin for 2 Junior Research Fellow, Project Associate Posts",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5555896647179854338",
+      "id": "art-top-5315563775274727260",
       "category": "Jobs & Recruitment Desk",
       "title": "University of Lucknow Subject Experts of Computer Recruitment 2026: Walk-in for 4 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2241286861259960756",
+      "id": "art-top-103637740369684141",
       "category": "Jobs & Recruitment Desk",
       "title": "Department of Revenue Competent Authority and Administrator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4533263631248811729",
+      "id": "art-top-4083110401701486650",
       "category": "Jobs & Recruitment Desk",
       "title": "Lucknow University Subject Expert of History Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8269947811944176144",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Lucknow University Subject Expert (Business Administration) Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Lucknow University Subject Expert (Business Administration) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-680205262101299109",
+      "id": "art-edt-6063715646704508467",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1195540738505675795",
+      "id": "art-edt-506597481358855980",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2285033636058701982",
+      "id": "art-edt-6170174897980403640",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3393855100983800339",
+      "id": "art-edt-3549167510246898156",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7828901595728703165",
+      "id": "art-edt-859452743943909327",
       "category": "Admit Cards & Exam Desk",
       "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6273761287929068324",
+      "id": "art-edt-4907290797404370312",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5071014910676525451",
+      "id": "art-eco-7968220238933871656",
       "category": "Economy & Industry Hiring",
       "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3870183239483008995",
+      "id": "art-eco-7029186597985505579",
       "category": "Economy & Industry Hiring",
       "title": "Cheil India To Cut 45 Jobs Amid Business Restructuring",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2200855976457338312",
+      "id": "art-eco-3610878131972344205",
       "category": "Economy & Industry Hiring",
       "title": "Is Moonlighting Or Freelancing Legal In India? | Employee Rights Explained (Video)",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1608834254508599778",
-      "category": "Economy & Industry Hiring",
-      "title": "India On The Move: Why Millions Are Leaving Home For Jobs, Better Pay And Bigger Dreams",
-      "tag": "REPORTED",
-      "sources": "News18",
-      "body": "India On The Move: Why Millions Are Leaving Home For Jobs, Better Pay And Bigger Dreams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: News18",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2500992462266439775",
+      "id": "art-eco-6909653224418228033",
       "category": "Economy & Industry Hiring",
       "title": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7869099274112662811",
+      "id": "art-eco-7586668047943560436",
+      "category": "Economy & Industry Hiring",
+      "title": "India On The Move: Why Millions Are Leaving Home For Jobs, Better Pay And Bigger Dreams",
+      "tag": "REPORTED",
+      "sources": "News18",
+      "body": "India On The Move: Why Millions Are Leaving Home For Jobs, Better Pay And Bigger Dreams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: News18",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3145141197841443591",
       "category": "Economy & Industry Hiring",
       "title": "Families Of 6 Asansol Mine Blast Victims Accept Bodies After Job Assurance",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4762008506953635794",
+      "id": "art-gov-7327504544556662507",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7829451050683237219",
+      "id": "art-gov-9018294032051076833",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Paramedical Staff Recruitment 2027: Notification OUT for 502 Group B & C Posts; Check Eligibility & Other Details",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-802646171047097068",
+      "id": "art-gov-811095777901057072",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6446331728768494453",
+      "id": "art-gov-767463541963690151",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8979874214387926762",
+      "id": "art-gov-6605915587701367671",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5976433679134451661",
+      "id": "art-gov-5938672124263182140",
       "category": "Governance & Schemes Desk",
       "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Kashmir Independent Media Service",
-        "Update: 15 hours ago"
+        "Update: 16 hours ago"
       ]
     }
   ]
