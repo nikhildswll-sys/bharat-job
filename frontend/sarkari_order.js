@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-cet-graduate-level-july26"
   ],
   "results": [
+    "iim-cat-2026",
     "upsssc-pharmacist-2026",
     "rrb-ntpc-graduate-level-2026",
     "rrb-je-2026",
@@ -78,12 +79,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-junior-engineer-je-agriculture-2026",
     "upsc-engineering-services-2026",
     "sscjht",
-    "kvs-nvs-teaching-non-teaching-2026",
-    "upsssc-pet-2026"
+    "kvs-nvs-teaching-non-teaching-2026"
   ],
   "answer_keys": [
     "up-pgt-teacher",
-    "iim-cat",
     "rssb-cet-12th-level",
     "indian-coast-guard-cgept-01-2027-02",
     "hppsc-hpas",
@@ -96,7 +95,8 @@ window.SARKARI_SLUG_ORDER = {
     "uppsc-pre",
     "ssc-je",
     "nfl-management-trainee",
-    "supreme-court-sci-court-master"
+    "supreme-court-sci-court-master",
+    "supreme-court-junior-court-assistant"
   ],
   "syllabus": [
     "ctet-september",

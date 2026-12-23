@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 4
+        "count": 5
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1334,6 +1334,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "4th",
         "notification_url": "https://cdn.s3waas.gov.in/s346922a0880a8f11f8f69cbb52b1396be/uploads/2026/12/17974248074767.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s346922a0880a8f11f8f69cbb52b1396be/uploads/2026/12/17974248074767.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-pspcl-23-12-2623-12-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "23/12/2623/12/2026",
+        "title": "PSPCL",
+        "post_name": "PSPCL Vacancy 2026 - 450 Clerk PostsPSPCL Clerk Vacancy 2026",
+        "vacancies": "Clerk – 450 Posts",
+        "qualification": "450 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf",
+        "apply_url": "https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf",
         "status": "Application Open"
     },
     {
