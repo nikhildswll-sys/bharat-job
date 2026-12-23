@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026"
   ],
   "admit_cards": [
+    "upsc-principal-2026",
     "cisf-paramadical-june-2026",
     "ibps-clerk-16th-2026",
     "supreme-court-junior-court-attendant-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "ctet-december-2024",
     "upsssc-livestock-17-exam-2026",
     "upsssc-veterinary-18-exam-2026",
-    "rpsc-apo-19-2024",
-    "rrb-isolated-categories-2026"
+    "rpsc-apo-19-2024"
   ],
   "results": [
     "ssc-stenographer-2026",
