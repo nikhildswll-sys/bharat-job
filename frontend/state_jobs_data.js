@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ippb-23-12-2623-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "23/12/2623/12/2026",
+        "title": "IPPB",
+        "post_name": "IPPB Vacancy 2026 - 285 Junior Associate and Assistant Manager PostsIPPB Vacancy 2026",
+        "vacancies": "Junior Associate and Assistant Manager – 285 Posts",
+        "qualification": "285 Posts",
+        "last_date": "-",
+        "notification_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+        "apply_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-upsc-23-12-2623-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -195,23 +212,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "BDS, DNB, Master of Dental Surgery, MS/MD",
         "notification_url": "https://lhmc-hosp.gov.in/WriteReadData/l892s/519182966868181081226.pdf",
         "apply_url": "http://lhmc-hosp.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ippb-19-12-2619-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "19/12/2619/12/2026",
-        "title": "IPPB",
-        "post_name": "IPPB Vacancy 2026 - 285 Junior Associate and Assistant Manager PostsIPPB Vacancy 2026",
-        "vacancies": "Junior Associate and Assistant Manager – 285 Posts",
-        "qualification": "285 Posts",
-        "last_date": "Graduate",
-        "notification_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
-        "apply_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
         "status": "Application Open"
     },
     {
