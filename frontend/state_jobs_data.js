@@ -1082,6 +1082,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-maharashtra-mvd-23-12-2623-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "23/12/2623/12/2026",
+        "title": "Maharashtra MVD",
+        "post_name": "Maharashtra MVD Vacancy 2026 - 117 Driver PostsMaharashtra MVD Driver Vacancy 2026",
+        "vacancies": "Driver – 117 Posts",
+        "qualification": "117 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://transport.maharashtra.gov.in/Site/Upload/GR/Vehicle-Driver-Recruitment-Advertisement-2026.pdf",
+        "apply_url": "https://transport.maharashtra.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-nit-kolhapur-23-12-2623-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1317,23 +1334,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, M.E/M.Tech",
         "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtHEMRL17122026.pdf",
         "apply_url": "https://www.drdo.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-collector-office-gondia-16-12-2616-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "16/12/2616/12/2026",
-        "title": "Collector Office Gondia",
-        "post_name": "Collector Office Gondia Vacancy 2026 - 42 Kotwal PostsCollector Office Gondia Kotwal Vacancy 2026",
-        "vacancies": "Kotwal – 42 Posts",
-        "qualification": "42 Posts",
-        "last_date": "4th",
-        "notification_url": "https://cdn.s3waas.gov.in/s346922a0880a8f11f8f69cbb52b1396be/uploads/2026/12/17974248074767.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s346922a0880a8f11f8f69cbb52b1396be/uploads/2026/12/17974248074767.pdf",
         "status": "Application Open"
     },
     {
