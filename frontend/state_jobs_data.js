@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-iit-delhi-23-12-2623-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "23/12/2623/12/2026",
+        "title": "IIT Delhi",
+        "post_name": "IIT Delhi Vacancy 2026 - 200 Assistant, Technical Assistant and More PostsIIT Delhi Vacancy 2026",
+        "vacancies": "Assistant, Technical Assistant and More – 200 Posts",
+        "qualification": "200 Posts",
+        "last_date": "B.Tech/B.E, MBBS, Diploma, M.E/M.Tech, M.Sc, B.Com, M.Com, MBA/PGDM, MCA, CA, B.Lib, M.Lib, BPEd",
+        "notification_url": "https://g03.tcsion.com/per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/5101581061.pdf",
+        "apply_url": "https://home.iitd.ac.in/jobs-iitd/index.php",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-ippb-23-12-2623-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate, Diploma",
         "notification_url": "https://ircon.org/sites/default/files/2026-10/Final_advt_of_apprentice_a01_2026.pdf",
         "apply_url": "https://ircon.org/sites/default/files/2026-10/Final_advt_of_apprentice_a01_2026.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-grid-india-14-12-2614-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "14/12/2614/12/2026",
-        "title": "GRID India",
-        "post_name": "GRID India Vacancy 2026 - 52 Graduate Apprentice PostsGRID India Graduate Apprentice Vacancy 2026",
-        "vacancies": "Graduate Apprentice – 52 Posts",
-        "qualification": "52 Posts",
-        "last_date": "B.Tech/B.E, B.Sc, B.Com, B.A, B.B.A",
-        "notification_url": "https://webcdn.grid-india.in/files/grdw/2026/12/Advt%20Apprentice%202026-27%20-%20FINAL_196.pdf",
-        "apply_url": "https://webcdn.grid-india.in/files/grdw/2026/12/Advt%20Apprentice%202026-27%20-%20FINAL_196.pdf",
         "status": "Application Open"
     },
     {
