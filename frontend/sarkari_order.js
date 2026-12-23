@@ -28,10 +28,10 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026"
   ],
   "admit_cards": [
+    "ibps-clerk-16th-2026",
     "supreme-court-junior-court-attendant-2026",
     "bpsc-72nd-pre-2026",
     "upessc-up-tgt-07-2026",
-    "ibps-clerk-16th-2026",
     "ssc-chsl-sep-2026",
     "hssc-constable-01-2026",
     "isro-sdsc-shar-various-post-2026",
