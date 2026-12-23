@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7125231021738139066",
+      "id": "art-top-2551720123390938118",
       "category": "Jobs & Recruitment Desk",
       "title": "Department of Revenue Competent Authority and Administrator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3496160271273303753",
+      "id": "art-top-588977957634911191",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA JE Recruitment 2026 – Apply Online for 14 Junior Engineer Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2525412914474290429",
+      "id": "art-top-7450620659357817523",
       "category": "Jobs & Recruitment Desk",
       "title": "Govt ITI Leh Guest Faculty (Electronic Mechanic) Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -285,12 +285,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-750934693939346055",
+      "id": "art-top-6401323273010950600",
       "category": "Jobs & Recruitment Desk",
-      "title": "DA&FW Assistant Soil Conservation Officer (NRM/RFS) Recruitment 2026: Apply Offline",
+      "title": "PJMCH Recruitment 2026: Walk-in for 11 Vacancies",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "DA&FW Assistant Soil Conservation Officer (NRM/RFS) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "PJMCH Recruitment 2026: Walk-in for 11 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 10 minutes ago",
@@ -298,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5785884565183533184",
+      "id": "art-top-4818747087314224994",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DA&FW Assistant Soil Conservation Officer (NRM/RFS) Recruitment 2026: Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DA&FW Assistant Soil Conservation Officer (NRM/RFS) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 20 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7098599252293349351",
       "category": "Jobs & Recruitment Desk",
       "title": "DOAM Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1656775995324507575",
+      "id": "art-top-5426074766530823699",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala High Court Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2395479556719343202",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIMS Project Technical Support III Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIMS Project Technical Support III Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7409009567508461946",
+      "id": "art-edt-4427998609051446902",
       "category": "Admit Cards & Exam Desk",
       "title": "VMOU Admit Card December 2026 (OUT): Download TEE Permission Letter PDF at vmou.ac.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-878297009948570871",
+      "id": "art-edt-3944846169353317485",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1639052530088794641",
+      "id": "art-edt-7227095137060010589",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1998846122888745584",
+      "id": "art-edt-2855021831040279804",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-1417939868050772557",
+      "id": "art-edt-4676481359520092044",
       "category": "Admit Cards & Exam Desk",
       "title": "Delhi CM Shri School Admission Form 2027 Out: Apply Online, Last Date, Eligibility",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-376817759643724301",
+      "id": "art-edt-4357316843754989437",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 10 Exam 2027: Full timetable released, Check subject-wise dates, entry deadline and exam hall rules",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board Class 10 Exam 2027: Full timetable released, Check subject-wise dates, entry deadline and exam hall rules. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-8420072548619945999",
+      "id": "art-eco-4285170569218664227",
       "category": "Economy & Industry Hiring",
       "title": "India’s M&E sector eyes 29.5 lakh direct jobs in FY27: MIB",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-960786447418278530",
+      "id": "art-eco-3830486852346930069",
+      "category": "Economy & Industry Hiring",
+      "title": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive",
+      "tag": "REPORTED",
+      "sources": "Business Today",
+      "body": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Today",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4177889610168840031",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: India's Gen Z economy is waiting for its talent factory to fire up",
       "tag": "REPORTED",
@@ -433,19 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2429337861921663989",
+      "id": "art-eco-4312362687627272439",
       "category": "Economy & Industry Hiring",
-      "title": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive",
+      "title": "India's M&E sector to create 29.5 lakh jobs by FY27 | Tap to know more | Inshorts",
       "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Inshorts",
+      "body": "India's M&E sector to create 29.5 lakh jobs by FY27 | Tap to know more | Inshorts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Today",
-        "Timeline: 3 hours ago"
+        "Source: Inshorts",
+        "Timeline: 16 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8216314909427631313",
+      "id": "art-eco-442190208008530723",
       "category": "Economy & Industry Hiring",
       "title": "Review rural jobs funds under VB-G RAM G every quarter: Parliamentary panel | India News",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4723116344794810099",
+      "id": "art-eco-5776386090571436765",
       "category": "Economy & Industry Hiring",
       "title": "India’s Media & Entertainment Sector projected to generate 29.5 lakh direct employment opportunities in FY 2027: Ministry of I&B",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2648698401607940415",
-      "category": "Economy & Industry Hiring",
-      "title": "Digital Boom Powers India’s Rs 2,785-Billion Media Sector Toward 29.5 Lakh Jobs",
-      "tag": "REPORTED",
-      "sources": "Pragativadi",
-      "body": "Digital Boom Powers India’s Rs 2,785-Billion Media Sector Toward 29.5 Lakh Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Pragativadi",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-30955018529313900",
+      "id": "art-gov-7796018110911506926",
       "category": "Governance & Schemes Desk",
       "title": "CDB Exam Date 2026, Official Schedule Soon For 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7222064740037504570",
+      "id": "art-gov-1465571754766103151",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1004066998018439210",
+      "id": "art-gov-2881073074335925999",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1510455186335206730",
+      "id": "art-gov-4906776244905560402",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-8467918304748431823",
+      "id": "art-gov-7871103508026970590",
       "category": "Governance & Schemes Desk",
       "title": "CPRI Exam Date 2026 Out, Check Offical Schedule for 110 Vacancies",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3491000726891558362",
+      "id": "art-gov-2423988326030744776",
       "category": "Governance & Schemes Desk",
       "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
       "tag": "CONFIRMED",
