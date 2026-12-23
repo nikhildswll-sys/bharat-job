@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Krishnagar Govt. P.T.T.I. Recruitment 2026: 4 Posts, Offline Form",
+    "title": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 23 December 2026",
-    "content": "Krishnagar Govt. P.T.T.I. Recruitment 2026: 4 Posts, Offline Form. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 23 December 2026",
+    "content": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1475414742640151059",
+      "id": "art-top-2111102160901156600",
       "category": "Jobs & Recruitment Desk",
-      "title": "JSOU Recruitment 2026: 4 Posts, Offline Form",
+      "title": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JSOU Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Career Power",
         "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1706934398609018742",
+      "id": "art-top-43527062828426629",
       "category": "Jobs & Recruitment Desk",
-      "title": "MAMC MRU Recruitment 2026: Walk-in for 5 Vacancies",
+      "title": "RRB NTPC Graduate 2026 CBT 1 Exam Analysis (Dec 23)",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MAMC MRU Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate 2026 CBT 1 Exam Analysis (Dec 23). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Source: Shiksha.com",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6753583821768424153",
+      "id": "art-top-4066027392622289174",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIM Amritsar Recruitment 2026: 7 Vacancies, Apply Online",
+      "title": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 Starts, Check Exam Difficulty Level and Good Attempts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIM Amritsar Recruitment 2026: 7 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 Starts, Check Exam Difficulty Level and Good Attempts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3451068505560115665",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC)",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3462399186421116731",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1873650907329279592",
+      "id": "art-top-8738322085705472467",
       "category": "Jobs & Recruitment Desk",
-      "title": "Collector Office Vadodara Recruitment 2026: 20 Posts, Offline Form",
+      "title": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Collector Office Vadodara Recruitment 2026: 20 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Source: Career Power",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6770139516090889121",
+      "id": "art-top-2438425129448557208",
       "category": "Jobs & Recruitment Desk",
-      "title": "Lokpal Media Consultant Recruitment 2026 – Apply Offline",
+      "title": "OSSC Nursing Tutor Recruitment 2026 Notification Out For 197 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Lokpal Media Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "OSSC Nursing Tutor Recruitment 2026 Notification Out For 197 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8539935357958791441",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MoHFW Deputy Director (PMSSY) Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MoHFW Deputy Director (PMSSY) Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4828991175333622725",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DWCD Member Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DWCD Member Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6496565782152036031",
+      "id": "art-edt-1809175143412033241",
       "category": "Admit Cards & Exam Desk",
       "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4351800020118269731",
+      "id": "art-edt-1659646702780584962",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT Admit Card 2027 OUT Soon: Check Hall Ticket Download Link, Release Date & Other Details Here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT Admit Card 2027 OUT Soon: Check Hall Ticket Download Link, Release Date & Other Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-546374374049545220",
+      "id": "art-edt-4909415253375617235",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8502741840515772000",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
-      "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Career Power",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6818703891037339526",
+      "id": "art-edt-4698962597656919205",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon",
       "tag": "REPORTED",
@@ -397,159 +385,171 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-215594154419434007",
+      "id": "art-edt-7306883051410711571",
       "category": "Admit Cards & Exam Desk",
-      "title": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24",
+      "title": "Bihar Board Class 10 Exam 2027: Full timetable released, Check subject-wise dates, entry deadline and exam hall rules",
       "tag": "REPORTED",
       "sources": "Education Times",
-      "body": "RBSE class 12 practical exam 2027 admit card Released @rajeduboard.rajasthan.gov.in; Exams from Dec 24. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Bihar Board Class 10 Exam 2027: Full timetable released, Check subject-wise dates, entry deadline and exam hall rules. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: Yesterday"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-837350461116616253",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s M&E sector eyes 29.5 lakh direct jobs in FY27: MIB",
+      "id": "art-edt-5379850246350296648",
+      "category": "Admit Cards & Exam Desk",
+      "title": "VMOU Admit Card December 2026 (OUT): Download TEE Permission Letter PDF at vmou.ac.in",
       "tag": "REPORTED",
-      "sources": "ET BrandEquity",
-      "body": "India’s M&E sector eyes 29.5 lakh direct jobs in FY27: MIB. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Jagran Josh",
+      "body": "VMOU Admit Card December 2026 (OUT): Download TEE Permission Letter PDF at vmou.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: ET BrandEquity",
-        "Timeline: 7 hours ago"
+        "Source: Jagran Josh",
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-7768796960624817338",
+      "id": "art-eco-6065461151598124296",
       "category": "Economy & Industry Hiring",
-      "title": "India's entertainment sector projected to generate 29.5 lakh jobs | Tap to know more | Inshorts",
+      "title": "Minimum Salary Changes Announced",
       "tag": "REPORTED",
-      "sources": "Inshorts",
-      "body": "India's entertainment sector projected to generate 29.5 lakh jobs | Tap to know more | Inshorts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Inshorts",
-        "Timeline: 5 hours ago"
+        "Source: Fragomen",
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-7697194685361715254",
+      "id": "art-eco-9030525449725161004",
       "category": "Economy & Industry Hiring",
-      "title": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth",
+      "title": "H-1B visa: US firms face $55,000 hiring cost per worker, before salary",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "H-1B visa: US firms face $55,000 hiring cost per worker, before salary. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 5 hours ago"
+        "Source: Business Standard",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-5151218091890998171",
+      "id": "art-eco-8748180771615717443",
       "category": "Economy & Industry Hiring",
-      "title": "Budget 2027: India's Gen Z economy is waiting for its talent factory to fire up",
+      "title": "India leads Asia-Pacific in hiring plans as voluntary attrition rises to 11.7%",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Budget 2027: India's Gen Z economy is waiting for its talent factory to fire up. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "HR Katha",
+      "body": "India leads Asia-Pacific in hiring plans as voluntary attrition rises to 11.7%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 11 hours ago"
+        "Source: HR Katha",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-6225155914823310",
+      "id": "art-eco-4898398954399038831",
       "category": "Economy & Industry Hiring",
-      "title": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive",
+      "title": "H-1B uncertainty drives up to 14,000 Indian techies back home in 2026—here’s the pay cut they are taking",
       "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "H-1B uncertainty drives up to 14,000 Indian techies back home in 2026—here’s the pay cut they are taking. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Today",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-9003275837435080763",
-      "category": "Economy & Industry Hiring",
-      "title": "How India’s clean energy manufacturing push has created nearly 20,700 jobs so far",
-      "tag": "REPORTED",
-      "sources": "EdexLive",
-      "body": "How India’s clean energy manufacturing push has created nearly 20,700 jobs so far. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: EdexLive",
+        "Source: Livemint",
         "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-8469830665963539238",
-      "category": "Governance & Schemes Desk",
-      "title": "Peterborough's young job hunters given new hope in conservation",
-      "tag": "CONFIRMED",
-      "sources": "BBC",
-      "body": "Peterborough's young job hunters given new hope in conservation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-724726028411119146",
+      "category": "Economy & Industry Hiring",
+      "title": "IIT Madras Placement: Andhra village student Vedmanvit Reddy bags ₹2.25 crore package from IMC Quant",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "IIT Madras Placement: Andhra village student Vedmanvit Reddy bags ₹2.25 crore package from IMC Quant. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BBC",
+        "Source: Education Times",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2193950550353666100",
+      "category": "Economy & Industry Hiring",
+      "title": "Salary hike 2027: Indian employees may get 9% increments; which sectors could pay more?",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "Salary hike 2027: Indian employees may get 9% increments; which sectors could pay more?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3537993441197840296",
+      "category": "Governance & Schemes Desk",
+      "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
         "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-8697766254675124317",
+      "id": "art-gov-1336168620164928940",
       "category": "Governance & Schemes Desk",
-      "title": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts",
+      "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
-      "sources": "Early Times",
-      "body": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Careers360",
+      "body": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Early Times",
-        "Update: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5587538759498135825",
-      "category": "Governance & Schemes Desk",
-      "title": "Medhavi Skills University Celebrates Graduates, Reinforces Skills-First India Mission at Third Convocation",
-      "tag": "CONFIRMED",
-      "sources": "Business Standard",
-      "body": "Medhavi Skills University Celebrates Graduates, Reinforces Skills-First India Mission at Third Convocation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Business Standard",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7553352037015722559",
-      "category": "Governance & Schemes Desk",
-      "title": "Constitution keeps us human amid technological advances: Haryana CM",
-      "tag": "CONFIRMED",
-      "sources": "ET Government",
-      "body": "Constitution keeps us human amid technological advances: Haryana CM. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ET Government",
+        "Source: Careers360",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-9174630483533560014",
+      "id": "art-gov-2856921666015874052",
       "category": "Governance & Schemes Desk",
-      "title": "NEWS RECEIVED FROM HARYANA STATE UNDER THE LEADERSHIP OF C.M.SH.NAYAB SINGH SAINI AND OTHER NEWS",
+      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
-      "sources": ":: India News Calling ::",
-      "body": "NEWS RECEIVED FROM HARYANA STATE UNDER THE LEADERSHIP OF C.M.SH.NAYAB SINGH SAINI AND OTHER NEWS. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: :: India News Calling ::",
-        "Update: Yesterday"
+        "Source: Jagran Josh",
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-5783112358812304356",
+      "id": "art-gov-6194119255155404656",
       "category": "Governance & Schemes Desk",
-      "title": "Minister ties education to irrigation to keep youth home",
+      "title": "CG Board 12th Time Table 2027 Revised: New Dates",
       "tag": "CONFIRMED",
-      "sources": "The Hans India",
-      "body": "Minister ties education to irrigation to keep youth home. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "CG Board 12th Time Table 2027 Revised: New Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Hans India",
-        "Update: 18 hours ago"
+        "Source: AglaSem News",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8871151659489385538",
+      "category": "Governance & Schemes Desk",
+      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
+      "tag": "CONFIRMED",
+      "sources": "Indian Masterminds",
+      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Indian Masterminds",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1355175023762376464",
+      "category": "Governance & Schemes Desk",
+      "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
+      "tag": "CONFIRMED",
+      "sources": "Kashmir Independent Media Service",
+      "body": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Kashmir Independent Media Service",
+        "Update: Yesterday"
       ]
     }
   ]
