@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2017086472288712098",
+      "id": "art-top-7125231021738139066",
       "category": "Jobs & Recruitment Desk",
       "title": "Department of Revenue Competent Authority and Administrator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Department of Revenue Competent Authority and Administrator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-872494653071414553",
+      "id": "art-top-3496160271273303753",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA JE Recruitment 2026 – Apply Online for 14 Junior Engineer Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8738528844616784950",
+      "id": "art-top-2525412914474290429",
       "category": "Jobs & Recruitment Desk",
       "title": "Govt ITI Leh Guest Faculty (Electronic Mechanic) Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Govt ITI Leh Guest Faculty (Electronic Mechanic) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3342320090251536814",
+      "id": "art-top-750934693939346055",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DA&FW Assistant Soil Conservation Officer (NRM/RFS) Recruitment 2026: Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DA&FW Assistant Soil Conservation Officer (NRM/RFS) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5785884565183533184",
       "category": "Jobs & Recruitment Desk",
       "title": "DOAM Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DOAM Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4165596263758088072",
+      "id": "art-top-1656775995324507575",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala High Court Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4925738662093078540",
+      "id": "art-top-2395479556719343202",
       "category": "Jobs & Recruitment Desk",
       "title": "NIMS Project Technical Support III Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1017367797050298197",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RCB Research Associate-I Recruitment 2026 – Apply Online for 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RCB Research Associate-I Recruitment 2026 – Apply Online for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2456891099656412507",
+      "id": "art-edt-7409009567508461946",
       "category": "Admit Cards & Exam Desk",
       "title": "VMOU Admit Card December 2026 (OUT): Download TEE Permission Letter PDF at vmou.ac.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-470668802461416413",
+      "id": "art-edt-878297009948570871",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5801511102392172383",
+      "id": "art-edt-1639052530088794641",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 4 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-9093252183688089817",
+      "id": "art-edt-1998846122888745584",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9146917873634340760",
+      "id": "art-edt-1417939868050772557",
       "category": "Admit Cards & Exam Desk",
       "title": "Delhi CM Shri School Admission Form 2027 Out: Apply Online, Last Date, Eligibility",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8264232539273383569",
+      "id": "art-edt-376817759643724301",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 10 Exam 2027: Full timetable released, Check subject-wise dates, entry deadline and exam hall rules",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4245669511265537204",
+      "id": "art-eco-8420072548619945999",
       "category": "Economy & Industry Hiring",
       "title": "India’s M&E sector eyes 29.5 lakh direct jobs in FY27: MIB",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8441710412550857770",
-      "category": "Economy & Industry Hiring",
-      "title": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive",
-      "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Today",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3940393434946616956",
+      "id": "art-eco-960786447418278530",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: India's Gen Z economy is waiting for its talent factory to fire up",
       "tag": "REPORTED",
@@ -445,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3508612756075258582",
+      "id": "art-eco-2429337861921663989",
+      "category": "Economy & Industry Hiring",
+      "title": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive",
+      "tag": "REPORTED",
+      "sources": "Business Today",
+      "body": "'China is investing in AI': Harsh Goenka's dig at India's Kundali-based job recruitment drive. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Today",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8216314909427631313",
       "category": "Economy & Industry Hiring",
       "title": "Review rural jobs funds under VB-G RAM G every quarter: Parliamentary panel | India News",
       "tag": "REPORTED",
@@ -457,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3192856352989884857",
+      "id": "art-eco-4723116344794810099",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s Media & Entertainment Sector projected to generate 29.5 lakh direct employment opportunities in FY 2027: Ministry of I&B",
+      "tag": "REPORTED",
+      "sources": "ANI News",
+      "body": "India’s Media & Entertainment Sector projected to generate 29.5 lakh direct employment opportunities in FY 2027: Ministry of I&B. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ANI News",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-2648698401607940415",
       "category": "Economy & Industry Hiring",
       "title": "Digital Boom Powers India’s Rs 2,785-Billion Media Sector Toward 29.5 Lakh Jobs",
       "tag": "REPORTED",
@@ -465,35 +477,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Digital Boom Powers India’s Rs 2,785-Billion Media Sector Toward 29.5 Lakh Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Pragativadi",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-1958065878071870018",
-      "category": "Economy & Industry Hiring",
-      "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "India's hiring trends in 2026: AI, manufacturing and services lead the way. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3226417339002833877",
+      "id": "art-gov-30955018529313900",
       "category": "Governance & Schemes Desk",
-      "title": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC)",
+      "title": "CDB Exam Date 2026, Official Schedule Soon For 35 Coconut Development Board Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC). Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "CDB Exam Date 2026, Official Schedule Soon For 35 Coconut Development Board Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 6 hours ago"
+        "Source: Career Power",
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-663464381226083856",
+      "id": "art-gov-7222064740037504570",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7351639361008738775",
+      "id": "art-gov-1004066998018439210",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-441157756850461108",
+      "id": "art-gov-1510455186335206730",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -529,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5226010104476185371",
+      "id": "art-gov-8467918304748431823",
+      "category": "Governance & Schemes Desk",
+      "title": "CPRI Exam Date 2026 Out, Check Offical Schedule for 110 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "CPRI Exam Date 2026 Out, Check Offical Schedule for 110 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3491000726891558362",
       "category": "Governance & Schemes Desk",
       "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
       "tag": "CONFIRMED",
@@ -537,18 +549,6 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Kashmir Independent Media Service",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6705027584390285481",
-      "category": "Governance & Schemes Desk",
-      "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
         "Update: Yesterday"
       ]
     }

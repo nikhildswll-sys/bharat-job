@@ -1082,6 +1082,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-sebi-23-12-2623-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "23/12/2623/12/2026",
+        "title": "SEBI",
+        "post_name": "SEBI Vacancy 2026 - 184 Officer Grade A (Assistant Manager) PostsSEBI Officer Grade A (Assistant Manager) Vacancy 2026",
+        "vacancies": "Officer Grade A (Assistant Manager) – 184 Posts",
+        "qualification": "184 Posts",
+        "last_date": "Graduate, Post Graduate, B.Tech/B.E, CA, CS, LLB, MBA/PGDM, PG Diploma",
+        "notification_url": "https://www.sebi.gov.in/",
+        "apply_url": "https://www.sebi.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-maharashtra-mvd-23-12-2623-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1317,23 +1334,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "4th",
         "notification_url": "https://cdn.s3waas.gov.in/s318d8042386b79e2c279fd162df0205c8/uploads/2026/12/17975975186811.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s318d8042386b79e2c279fd162df0205c8/uploads/2026/12/17975975186811.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-hemrl-18-12-2618-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "18/12/2618/12/2026",
-        "title": "HEMRL",
-        "post_name": "HEMRL Vacancy 2026 - 40 Paid Intern PostsHEMRL Paid Intern Vacancy 2026",
-        "vacancies": "Paid Intern – 40 Posts",
-        "qualification": "40 Posts",
-        "last_date": "B.Tech/B.E, M.E/M.Tech",
-        "notification_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtHEMRL17122026.pdf",
-        "apply_url": "https://www.drdo.gov.in",
         "status": "Application Open"
     },
     {
