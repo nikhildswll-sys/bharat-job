@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026"
   ],
   "admit_cards": [
+    "rrb-section-controller-04-2025",
     "upsc-principal-2026",
     "cisf-paramadical-june-2026",
     "ibps-clerk-16th-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-station-master-2026",
     "ctet-december-2024",
     "upsssc-livestock-17-exam-2026",
-    "upsssc-veterinary-18-exam-2026",
-    "rpsc-apo-19-2024"
+    "upsssc-veterinary-18-exam-2026"
   ],
   "results": [
     "ssc-stenographer-2026",
@@ -69,7 +69,6 @@ window.SARKARI_SLUG_ORDER = {
     "aiims-cre-5th-group-b-c-2026",
     "ssc-delhi-police-constable-executive-2026",
     "railwayicfapprentice",
-    "rrb-section-controller-03-2026",
     "ssc-mts-havaldar-2026",
     "airforce-group-y-medical-assistant-airmen-intake-02-2027",
     "indian-airforce-agniveer-vayu-intake-02-2027",
@@ -79,7 +78,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-lekhpal-2026",
     "upsssc-junior-engineer-je-agriculture-2026",
     "upsc-engineering-services-2026",
-    "sscjht"
+    "sscjht",
+    "kvs-nvs-teaching-non-teaching-2026"
   ],
   "answer_keys": [
     "up-pgt-teacher",
