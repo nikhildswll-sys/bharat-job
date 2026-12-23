@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-asrb-23-12-2623-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "23/12/2623/12/2026",
+        "title": "ASRB",
+        "post_name": "ASRB Vacancy 2026 - 1393 Technical Assistant and Senior Technical Assistant PostsASRB Vacancy 2026",
+        "vacancies": "Technical Assistant and Senior Technical Assistant – 1393 Posts",
+        "qualification": "1393 Posts",
+        "last_date": "B.Tech/B.E, Diploma, BVSC, BFSc",
+        "notification_url": "https://asrb.gov.in/UserDocs/__/__a8e35380-822a-4a20-bd98-26c948adc721_ASRB%20Addendum%20Notice%2023%2012%202026_.pdf",
+        "apply_url": "https://asrb.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-iit-delhi-23-12-2623-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794383748.pdf",
         "apply_url": "https://bsf.mha.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ircon-15-12-2615-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "15/12/2615/12/2026",
-        "title": "IRCON",
-        "post_name": "IRCON Vacancy 2026 - 54 Apprentices PostsIRCON Apprentices Vacancy 2026",
-        "vacancies": "Apprentices – 54 Posts",
-        "qualification": "54 Posts",
-        "last_date": "Any Graduate, Diploma",
-        "notification_url": "https://ircon.org/sites/default/files/2026-10/Final_advt_of_apprentice_a01_2026.pdf",
-        "apply_url": "https://ircon.org/sites/default/files/2026-10/Final_advt_of_apprentice_a01_2026.pdf",
         "status": "Application Open"
     },
     {
