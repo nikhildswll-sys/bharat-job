@@ -12,7 +12,6 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-sco-rajbhasha-adhikari-2026",
     "indian-coast-guard-01-2028-batch",
     "rrc-er-apprentice-2026",
-    "ccl-apprentice-2026",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
     "nabard-assistant-manager-2027",
@@ -25,7 +24,8 @@ window.SARKARI_SLUG_ORDER = {
     "rbi-officer-grade-a-2026",
     "up-polytechnic-jeecup",
     "up-anganwadi-bharti-2026",
-    "nscl-national-seeds-2026"
+    "nscl-national-seeds-2026",
+    "uksssc-si-other-post-2026"
   ],
   "admit_cards": [
     "supreme-court-junior-court-attendant-2026",
