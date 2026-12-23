@@ -90,6 +90,27 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "BPSC District Arts & Culture Officer Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "BPSC Exploration & Excavation Officer/Assistant Director Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "NABARD Assistant Manager Grade-A Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "UPSC NDA / NA-I Recruitment 2027",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -181,13 +202,6 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "NABARD Assistant Manager Grade-A Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Recruitment",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -214,20 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "BPSC AGEQD Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UKSSSC Graduate Level Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-249896617843303523",
+      "id": "art-top-6899394383308907109",
       "category": "Jobs & Recruitment Desk",
       "title": "NTPC Assistant Officer Recruitment 2026 - Short Notification Out for 20 Posts, Apply from 29 December 2026",
       "tag": "CONFIRMED",
@@ -254,12 +254,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NTPC Assistant Officer Recruitment 2026 - Short Notification Out for 20 Posts, Apply from 29 December 2026. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3370107793889881803",
+      "id": "art-top-8306390970699853072",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DPIIT Junior Consultant (Consumer Industry Section) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DPIIT Junior Consultant (Consumer Industry Section) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5307832935683963987",
       "category": "Jobs & Recruitment Desk",
       "title": "OICL AO Recruitment 2026-27 – Apply Online for 596 Administrative Officer Posts",
       "tag": "CONFIRMED",
@@ -272,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4194101671207732813",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KRIBHCO Recruitment 2026: 3 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KRIBHCO Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3774187754063737557",
+      "id": "art-top-4539096616568400391",
       "category": "Jobs & Recruitment Desk",
       "title": "KRIBHCO Security Naik Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5989671112045554821",
+      "id": "art-top-7777572284886528015",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KRIBHCO Recruitment 2026: 3 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KRIBHCO Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8975235881683169043",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BRIC-NIPGR Project Associate-II Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BRIC-NIPGR Project Associate-II Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8792406988323514307",
       "category": "Jobs & Recruitment Desk",
       "title": "RCFL Operator Trainee Recruitment 2026-27 – Apply Online for 50 Posts",
       "tag": "CONFIRMED",
@@ -311,105 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-536592842082526557",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BEL Recruitment 2026: Walk-in for 15 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BEL Recruitment 2026: Walk-in for 15 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-709343935740870598",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BEL Recruitment 2026: Walk-in for 84 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BEL Recruitment 2026: Walk-in for 84 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-9145731906548218040",
+      "id": "art-edt-7011214253044588971",
       "category": "Admit Cards & Exam Desk",
-      "title": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in",
+      "title": "UPSC CSE 2029 Preparation: PW Prarambh 3.0 Batch to Launch on December 23, Check Who Can Join",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Punjab Lecturer Admit Card 2026 OUT: Check Steps To Download Hall Ticket & More Details at erd.punjab.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC CSE 2029 Preparation: PW Prarambh 3.0 Batch to Launch on December 23, Check Who Can Join. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 21 hours ago"
+        "Source: PW",
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-487754945786445929",
+      "id": "art-edt-1227706409919445381",
       "category": "Admit Cards & Exam Desk",
-      "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
+      "title": "TNPSC Group 1 Exam 2027: Notification, Application Form, Exam Date, Eligibility",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "TNPSC Group 1 Exam 2027: Notification, Application Form, Exam Date, Eligibility. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
+        "Source: Careers360",
+        "Published: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7272975703237355144",
+      "category": "Admit Cards & Exam Desk",
+      "title": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow: Latest Updates",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow: Latest Updates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6352642755841519067",
+      "category": "Admit Cards & Exam Desk",
+      "title": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow, Check What Aspirants Can Expect",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow, Check What Aspirants Can Expect. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
         "Published: 19 hours ago"
       ]
     },
     {
-      "id": "art-edt-6037987609332128374",
+      "id": "art-edt-6452724197799955685",
       "category": "Admit Cards & Exam Desk",
-      "title": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions",
+      "title": "UPSC 2029 Alongside Graduation with Prarambh 3.0?",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Odisha Police SI Admit Card 2026 OUT Today: Download link, exam dates, paper timings and important instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC 2029 Alongside Graduation with Prarambh 3.0?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8099324486966171299",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "RRB NTPC Graduate Admit Card 2026 released at rrb.digialm.com; know more. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
+        "Source: PW",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-5388619873667090359",
+      "id": "art-edt-2578194662158486060",
       "category": "Admit Cards & Exam Desk",
-      "title": "IBPS Clerk Main Admit Card 2026 Out: Check how to download",
+      "title": "How to Balance College Studies and UPSC Preparation for CSE 2029 with UPSC Prarambh 3.0? Study Plan and Daily Routine",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "IBPS Clerk Main Admit Card 2026 Out: Check how to download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "How to Balance College Studies and UPSC Preparation for CSE 2029 with UPSC Prarambh 3.0? Study Plan and Daily Routine. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Indian Express",
+        "Source: PW",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-7691976754928518222",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6950621436584057530",
+      "id": "art-eco-503169691874631440",
       "category": "Economy & Industry Hiring",
       "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7315173775167805423",
+      "id": "art-eco-8983049845354583989",
       "category": "Economy & Industry Hiring",
       "title": "Cheil India To Cut 45 Jobs Amid Business Restructuring",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1695073368099889496",
+      "id": "art-eco-4271954211737757663",
       "category": "Economy & Industry Hiring",
       "title": "A former Facebook Canada employee was dismissed after selling his consulting business to a technology com",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8097681302888197500",
+      "id": "art-eco-495274083162332258",
       "category": "Economy & Industry Hiring",
       "title": "Is Moonlighting Or Freelancing Legal In India? | Employee Rights Explained (Video)",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5298394099092686523",
+      "id": "art-eco-2856282161372002619",
       "category": "Economy & Industry Hiring",
       "title": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope",
       "tag": "REPORTED",
@@ -465,23 +465,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kundali to decide jobs in tech and finance? Harsh Goenka shares video of candidates queuing with horoscope. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 16 hours ago"
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-2893748690527288805",
+      "id": "art-eco-4386070080953779933",
       "category": "Economy & Industry Hiring",
-      "title": "India On The Move: Why Millions Are Leaving Home For Jobs, Better Pay And Bigger Dreams",
+      "title": "Families Of 6 Asansol Mine Blast Victims Accept Bodies After Job Assurance",
       "tag": "REPORTED",
-      "sources": "News18",
-      "body": "India On The Move: Why Millions Are Leaving Home For Jobs, Better Pay And Bigger Dreams. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "Families Of 6 Asansol Mine Blast Victims Accept Bodies After Job Assurance. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: News18",
-        "Timeline: 7 hours ago"
+        "Source: NDTV",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-9107251416934924983",
+      "id": "art-gov-3659455362183475413",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 14 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-517061130990368820",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-21799828848132759",
+      "id": "art-gov-2855987690304053863",
       "category": "Governance & Schemes Desk",
       "title": "CRPF Paramedical Staff Recruitment 2027: Notification OUT for 502 Group B & C Posts; Check Eligibility & Other Details",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5795812092410607749",
+      "id": "art-gov-2910861148996624604",
       "category": "Governance & Schemes Desk",
       "title": "CBSE recruitment 2026: Applications open for director, joint secretary and financial advisor posts on deputation; salary up to Rs 2.16 lakh",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7801169486473472093",
+      "id": "art-gov-330393185437929083",
       "category": "Governance & Schemes Desk",
       "title": "TNPSC Group 1 Result 2026: 1,025 Qualify for Mains",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2269638262371626427",
+      "id": "art-gov-413886466098188347",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4203367093122705717",
-      "category": "Governance & Schemes Desk",
-      "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
-      "tag": "CONFIRMED",
-      "sources": "Kashmir Independent Media Service",
-      "body": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Kashmir Independent Media Service",
-        "Update: 17 hours ago"
       ]
     }
   ]

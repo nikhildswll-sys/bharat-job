@@ -1,6 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "bpsc-district-arts-culture-officer-2026",
+    "bpsc-exploration-excavation-officer-assistant-director-2026",
+    "nabard-assistant-manager-2027",
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
     "up-cm-kamal-yojana",
@@ -14,7 +17,6 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-er-apprentice-2026",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
-    "nabard-assistant-manager-2027",
     "indian-navy-102-b-tech-july-2027",
     "asrb-icar-technical-assistant-2026",
     "bank-of-maharashtra-generalist-officer-2026",
@@ -23,9 +25,7 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-graduate-level-recruitment-2026",
     "rbi-officer-grade-a-2026",
     "up-polytechnic-jeecup",
-    "up-anganwadi-bharti-2026",
-    "nscl-national-seeds-2026",
-    "uksssc-si-other-post-2026"
+    "up-anganwadi-bharti-2026"
   ],
   "admit_cards": [
     "supreme-court-junior-court-attendant-2026",

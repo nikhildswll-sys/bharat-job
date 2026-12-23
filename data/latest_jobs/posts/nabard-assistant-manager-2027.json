@@ -8,7 +8,7 @@
   "organization": "NABARD Assistant Manager Grade-A",
   "post_date": "",
   "update_date": "",
-  "short_info": "National Bank For Agriculture and Rural Development (NABARD),has released ashort noticeon theofficial websitefor the recruitment ofAssistant Manager Grade-A Posts.This recruitmentis being conducted for158 vacancies.TheNABARDApplication Form will start on23 December 2026& the candidates can apply until11 January 2027. The Minimum age required is20 Years &The Maximum Age Is30 Years as on 01 November 2026.Candidates must check the complete details forNABARD Assistant Manager Grade-A Recruitment 2026which are given below.",
+  "short_info": "National Bank For Agriculture and Rural Development (NABARD),has released aNotificationon theofficial websitefor the recruitment ofAssistant Manager Grade-A Posts.This recruitmentis being conducted for158 vacancies.TheNABARDApplication Form has started on23 December 2026& the candidates can apply until11 January 2027. The Minimum age required is20 Years &The Maximum Age Is30 Years as on 01 November 2026.Candidates must check the complete details forNABARD Assistant Manager Grade-A Recruitment 2026which are given below.",
   "total_vacancies": "158 Posts",
   "important_dates": {
     "Online Apply Start Date": "23 December 2026",
@@ -41,8 +41,24 @@
   "how_to_apply": [],
   "selection_procedure": "Pre Exam Mains Exam Personal Interview",
   "important_links": {
-    "apply_online": [],
-    "download_notification": [],
+    "apply_online": [
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "download_notification": [
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf?csrt=2040544073243033902",
+        "is_pdf": true,
+        "is_official_portal": false
+      }
+    ],
     "download_admit_card": [],
     "download_answer_key": [],
     "download_result": [],
@@ -70,6 +86,13 @@
         "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/NABARD-AM-Gr-A-2026-Short-Notice.png",
         "is_pdf": false,
         "is_official_portal": false
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "https://www.nabard.org/auth/writereaddata/CareerNotices/1994612817Syllabus%20for%20Assistant%20Manager%20(Protocol%20&%20Security)%20-%20Grade%20A%20-%202026%20-%20Online%20Examination.pdf?csrt=2040544073243033902",
+        "is_pdf": true,
+        "is_official_portal": false
       }
     ]
   },
@@ -96,10 +119,31 @@
       "is_official_portal": false
     },
     {
+      "label": "Apply Online",
+      "text": "Click Here",
+      "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
       "label": "Check Short Notice",
       "text": "Click Here",
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/NABARD-AM-Gr-A-2026-Short-Notice.png",
       "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Check Official Notification",
+      "text": "Download PDF",
+      "url": "https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf?csrt=2040544073243033902",
+      "is_pdf": true,
+      "is_official_portal": false
+    },
+    {
+      "label": "Check Syllabus & Exam Pattern",
+      "text": "Download PDF",
+      "url": "https://www.nabard.org/auth/writereaddata/CareerNotices/1994612817Syllabus%20for%20Assistant%20Manager%20(Protocol%20&%20Security)%20-%20Grade%20A%20-%202026%20-%20Online%20Examination.pdf?csrt=2040544073243033902",
+      "is_pdf": true,
       "is_official_portal": false
     },
     {
