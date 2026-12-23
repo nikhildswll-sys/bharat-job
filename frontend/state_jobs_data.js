@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 9
+        "count": 8
     }
 };
 
@@ -1538,23 +1538,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, M.Sc",
         "notification_url": "https://ukmssb.org/wp-content/uploads/2026/12/Detail-Advertisment-Tutor.pdf",
         "apply_url": "https://ukmssb.org/wp-content/uploads/2026/12/Detail-Advertisment-Tutor.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-csir-cbri-17-12-2617-12-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "17/12/2617/12/2026",
-        "title": "CSIR CBRI",
-        "post_name": "CSIR CBRI Vacancy 2026 - 83 PAT, Senior PAT and More PostsCSIR CBRI Vacancy 2026",
-        "vacancies": "PAT, Senior PAT and More – 83 Posts",
-        "qualification": "83 Posts",
-        "last_date": "B.Arch, B.Sc, B.Tech/B.E, Diploma, ITI, M.Arch, M.Sc, M.E/M.Tech, MCA, M.Phil/Ph.D",
-        "notification_url": "https://cbri.res.in/wp-content/uploads/2026/12/Advt-07-2026.pdf",
-        "apply_url": "https://cbri.res.in/advt-no-csir-cbri-project-staff-07-2026/",
         "status": "Application Open"
     },
     {
