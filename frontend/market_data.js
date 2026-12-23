@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "24 Dec 2026 | 03:11 AM IST",
+    "timestamp": "24 Dec 2026 | 03:21 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,18 +61,18 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 99.14,
-            "change": "-0.17",
-            "percent": "-0.17%",
+            "rate": 99.12,
+            "change": "-0.18",
+            "percent": "-0.19%",
             "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 118.36,
-            "change": "-0.30",
-            "percent": "-0.25%",
+            "rate": 118.38,
+            "change": "-0.29",
+            "percent": "-0.24%",
             "is_up": false
         },
         {
@@ -88,16 +88,16 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.61,
+            "rate": 64.6,
             "change": "-0.08",
-            "percent": "-0.12%",
+            "percent": "-0.13%",
             "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.41,
+            "rate": 60.4,
             "change": "+0.07",
             "percent": "+0.12%",
             "is_up": true
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+2.08%",
+            "percent": "+2.12%",
             "is_up": true
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$88.27 (₹8,195)",
-            "raw_price": 88.27,
-            "percent": "-3.36%",
+            "price": "$88.32 (₹8,199)",
+            "raw_price": 88.32,
+            "percent": "-3.31%",
             "is_up": false
         }
     ],
