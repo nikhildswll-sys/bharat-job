@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "23 Dec 2026 | 08:11 PM IST",
+    "timestamp": "23 Dec 2026 | 08:21 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,18 +61,18 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 99.08,
-            "change": "-0.23",
-            "percent": "-0.23%",
+            "rate": 99.06,
+            "change": "-0.25",
+            "percent": "-0.25%",
             "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 118.31,
-            "change": "-0.36",
-            "percent": "-0.30%",
+            "rate": 118.23,
+            "change": "-0.43",
+            "percent": "-0.36%",
             "is_up": false
         },
         {
@@ -88,27 +88,27 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.53,
-            "change": "-0.16",
-            "percent": "-0.24%",
+            "rate": 64.46,
+            "change": "-0.22",
+            "percent": "-0.34%",
             "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.2,
-            "change": "-0.13",
-            "percent": "-0.22%",
+            "rate": 60.22,
+            "change": "-0.11",
+            "percent": "-0.19%",
             "is_up": false
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 71.33,
-            "change": "-0.00",
-            "percent": "-0.01%",
+            "rate": 71.32,
+            "change": "-0.02",
+            "percent": "-0.02%",
             "is_up": false
         },
         {
@@ -136,7 +136,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹123,130",
             "raw_price": 123130.0,
-            "percent": "-0.26%",
+            "percent": "-0.20%",
             "is_up": false
         },
         {
@@ -144,7 +144,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹112,790",
             "raw_price": 112790.0,
-            "percent": "-0.26%",
+            "percent": "-0.20%",
             "is_up": false
         },
         {
@@ -152,7 +152,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "-0.82%",
+            "percent": "-0.45%",
             "is_up": false
         },
         {
