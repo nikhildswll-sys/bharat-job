@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rrc-wr-apprentice-2027",
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
     "upsc-nda-na-i-2027",
@@ -12,7 +13,6 @@ window.SARKARI_SLUG_ORDER = {
     "bseb-deled-2027",
     "up-police-sub-inspector-dec26",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
-    "rrc-er-apprentice-2026",
     "bpsc-district-arts-culture-officer-2026",
     "bpsc-exploration-excavation-officer-assistant-director-2026",
     "nabard-assistant-manager-2027",
@@ -24,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-agriculture-various-post-2026",
     "bpsc-ageqd-2026",
     "uksssc-graduate-level-recruitment-2026",
-    "up-polytechnic-jeecup",
-    "up-anganwadi-bharti-2026"
+    "up-polytechnic-jeecup"
   ],
   "admit_cards": [
     "upsssc-inter-12th-level-2026",

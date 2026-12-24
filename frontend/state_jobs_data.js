@@ -1456,6 +1456,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "jharkhand-csir-cimfr-24-12-2624-12-2026",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "24/12/2624/12/2026",
+        "title": "CSIR-CIMFR",
+        "post_name": "CSIR-CIMFR Vacancy 2026 - 47 Project Associate, Project Assistant and More PostsCSIR-CIMFR Vacancy 2026",
+        "vacancies": "Project Associate, Project Assistant and More – 47 Posts",
+        "qualification": "47 Posts",
+        "last_date": "Diploma, B.Tech/B.E, M.Phil/Ph.D, B.Sc, M.Sc",
+        "notification_url": "https://cimfr.res.in/upload_files/current_opportunity/1797595614_Adv.%20PS-07-2026-BC-RA.pdf",
+        "apply_url": "https://www.cimfr.res.in",
+        "status": "Application Open"
+    },
+    {
         "id": "jharkhand-ucil-22-12-2622-12-2026",
         "state_id": "jharkhand",
         "state_name": "Jharkhand",
@@ -1487,23 +1504,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.B.A, BCA, B.Com, B.Sc",
         "notification_url": "https://ranchiuniversity.ac.in/assets/notification/advertisement-online-applications-graduate-apprenticeship-training-ranchi-university.pdf",
         "apply_url": "https://ranchiuniversity.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-csir-cimfr-18-12-2618-12-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "18/12/2618/12/2026",
-        "title": "CSIR-CIMFR",
-        "post_name": "CSIR-CIMFR Vacancy 2026 - 47 Project Associate, Project Assistant and More PostsCSIR-CIMFR Vacancy 2026",
-        "vacancies": "Project Associate, Project Assistant and More – 47 Posts",
-        "qualification": "47 Posts",
-        "last_date": "Diploma, B.Tech/B.E, M.Phil/Ph.D, B.Sc, M.Sc",
-        "notification_url": "https://cimfr.res.in/upload_files/current_opportunity/1797595614_Adv.%20PS-07-2026-BC-RA.pdf",
-        "apply_url": "https://www.cimfr.res.in",
         "status": "Application Open"
     },
     {
