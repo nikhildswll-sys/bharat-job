@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 10
+        "count": 11
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -909,6 +909,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://www.mponline.gov.in/portal/",
         "apply_url": "https://www.mponline.gov.in/portal/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-pgims-rohtak-24-12-2624-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "24/12/2624/12/2026",
+        "title": "PGIMS Rohtak",
+        "post_name": "PGIMS Rohtak Vacancy 2026 - 154 Senior Professor and Teachers (Assistant Professors) PostsPGIMS Rohtak Vacancy 2026",
+        "vacancies": "Senior Professor and Teachers (Assistant Professors) – 154 Posts",
+        "qualification": "154 Posts",
+        "last_date": "DM, DNB, M.Ch, M.Phil/Ph.D, Master of Dental Surgery, MS/MD",
+        "notification_url": "https://www.uhsr.ac.in/sites/default/files/2026-12/advt-pgimspgids.pdf",
+        "apply_url": "https://www.uhsr.ac.in/",
         "status": "Application Open"
     },
     {
