@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-allahabad-high-court-24-12-2624-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "24/12/2624/12/2026",
+        "title": "Allahabad High Court",
+        "post_name": "Allahabad High Court Vacancy 2026 - 105 Uttar Pradesh Higher Judicial Service PostsAllahabad High Court Uttar Pradesh Higher Judicial Service Vacancy 2026",
+        "vacancies": "Uttar Pradesh Higher Judicial Service – 105 Posts",
+        "qualification": "105 Posts",
+        "last_date": "LLB",
+        "notification_url": "https://www.allahabadhighcourt.in/event/event_28021_24-12-2026.pdf",
+        "apply_url": "https://www.allahabadhighcourt.in/event/event_28021_24-12-2026.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-iocl-23-12-2623-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,23 +586,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Graduate, Post Graduate, Intermediate",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
         "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-district-programme-officer-muzaffar-09-12-2609-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "09/12/2609/12/2026",
-        "title": "District Programme Officer Muzaffarnagar",
-        "post_name": "District Programme Officer Muzaffarnagar Vacancy 2026 - 250 Anganwadi Sahayika PostsDistrict Programme Officer Muzaffarnagar Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 250 Posts",
-        "qualification": "250 Posts",
-        "last_date": "12TH, Intermediate",
-        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
-        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796817624.pdf",
         "status": "Application Open"
     },
     {
