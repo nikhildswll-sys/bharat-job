@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3020845123209957254",
+      "id": "art-top-7980259293132864399",
       "category": "Jobs & Recruitment Desk",
       "title": "NPC Project Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,25 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NPC Project Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4020216654197970119",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NPCIL Kalpakkam Recruitment 2026 Notification Out for 68 Trainee, Assistant and Nurse Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NPCIL Kalpakkam Recruitment 2026 Notification Out for 68 Trainee, Assistant and Nurse Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4371018348168805124",
+      "id": "art-top-5991521560153681154",
       "category": "Jobs & Recruitment Desk",
       "title": "Hindu College Assistant Professor (Botany) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2571232309189980645",
+      "id": "art-top-5411906799215540662",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NPCIL Kalpakkam Recruitment 2026 Notification Out for 68 Trainee, Assistant and Nurse Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NPCIL Kalpakkam Recruitment 2026 Notification Out for 68 Trainee, Assistant and Nurse Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1746897719158969287",
       "category": "Jobs & Recruitment Desk",
       "title": "AUS Project Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AUS Project Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5846032812786529908",
+      "id": "art-top-8685450365554474904",
       "category": "Jobs & Recruitment Desk",
       "title": "NHSRC Senior Graphic Designer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5345600110033335415",
+      "id": "art-top-7982125500413959748",
       "category": "Jobs & Recruitment Desk",
       "title": "IUL Site Engineer/Site Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,92 +324,92 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6712980678885594068",
+      "id": "art-top-959997718463159676",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Gandhinagar Project Manager (Center for Creative Learning) Recruitment 2026: Apply Online",
+      "title": "IISER Pune Project Associate-II Recruitment 2026 – Apply Online for 2 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIT Gandhinagar Project Manager (Center for Creative Learning) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IISER Pune Project Associate-II Recruitment 2026 – Apply Online for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 50 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6960593594355476140",
+      "id": "art-edt-3516615418951688610",
       "category": "Admit Cards & Exam Desk",
-      "title": "XAT 2027 admit card likely to be out today: How to check and download",
+      "title": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow, Check What Aspirants Can Expect",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "XAT 2027 admit card likely to be out today: How to check and download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow, Check What Aspirants Can Expect. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Business Standard",
-        "Published: 1 hour ago"
+        "Source: PW",
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-7260847577122471147",
+      "id": "art-edt-2510912168537903563",
       "category": "Admit Cards & Exam Desk",
-      "title": "NIFT Admit Card 2027 to Be Released on January 4 at exams.nta.nic.in; How Early Is It Compared to Last Year?",
+      "title": "BPSC 72nd Prelims Exam Date 2027: Revised Schedule, Vacancy, Exam Pattern and Admit Card",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "NIFT Admit Card 2027 to Be Released on January 4 at exams.nta.nic.in; How Early Is It Compared to Last Year?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "BPSC 72nd Prelims Exam Date 2027: Revised Schedule, Vacancy, Exam Pattern and Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 1 hour ago"
+        "Source: StudyIQ",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-570542807411067326",
+      "id": "art-edt-1138707434862444827",
       "category": "Admit Cards & Exam Desk",
-      "title": "CSPTCL Admit Card 2026 Released at cspc.co.in, Download Exam Hall Ticket PDF Here",
+      "title": "TNPSC Group 1 DV Schedule 2026 Out at tnpsc.gov.in: Download Details Schedule Notice PDF- Link Here",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "CSPTCL Admit Card 2026 Released at cspc.co.in, Download Exam Hall Ticket PDF Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "TNPSC Group 1 DV Schedule 2026 Out at tnpsc.gov.in: Download Details Schedule Notice PDF- Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 2 hours ago"
+        "Published: 23 hours ago"
       ]
     },
     {
-      "id": "art-edt-6958467048356959007",
+      "id": "art-edt-1803450359674948772",
       "category": "Admit Cards & Exam Desk",
-      "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
+      "title": "TRTI CET Result 2026 OUT at cpetp.trti-maha.in, Download UPSC/MPSC/SSC/TET CET Merit List PDF - Link Here",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "TRTI CET Result 2026 OUT at cpetp.trti-maha.in, Download UPSC/MPSC/SSC/TET CET Merit List PDF - Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 1 hour ago"
+        "Source: Jagran Josh",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-5853995278830501145",
+      "id": "art-edt-2425768831931330834",
       "category": "Admit Cards & Exam Desk",
-      "title": "CG State Power Company admit card 2026 out: Download hall ticket for CBT from December 28; check shift timings and exam day rules",
+      "title": "UPSC CSE 2029 Preparation: PW Prarambh 3.0 Batch to Launch on December 23, Check Who Can Join",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CG State Power Company admit card 2026 out: Download hall ticket for CBT from December 28; check shift timings and exam day rules. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC CSE 2029 Preparation: PW Prarambh 3.0 Batch to Launch on December 23, Check Who Can Join. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 4 hours ago"
+        "Source: PW",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-108149687487794170",
+      "id": "art-edt-5010635286739973754",
       "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
+      "title": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow: Latest Updates",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow: Latest Updates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
+        "Source: PW",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-3587655465420680206",
+      "id": "art-eco-8976396627380297198",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5174882476518783830",
+      "id": "art-eco-6388156716462366115",
       "category": "Economy & Industry Hiring",
       "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2218429261556356090",
+      "id": "art-eco-5918791473276983405",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: Moving India’s Employment Agenda From Job Creation To Job Readiness",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Budget 2027: Moving India’s Employment Agenda From Job Creation To Job Readiness. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: BW Businessworld",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-8968783344534952485",
+      "id": "art-eco-7496192406945417192",
       "category": "Economy & Industry Hiring",
       "title": "Growth, Greed, and the Great Indian Economy: Frontline's Best 2026 Economic Stories",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-528916738031609293",
-      "category": "Economy & Industry Hiring",
-      "title": "Return to India or leave IBM? The real cost of the company's H-1B decision",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Return to India or leave IBM? The real cost of the company's H-1B decision. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 50 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-7725153303246346385",
+      "id": "art-eco-7850638780642097348",
       "category": "Economy & Industry Hiring",
       "title": "India startups cut nearly 6,400 jobs in 2026 as AI adoption reshapes the workforce",
       "tag": "REPORTED",
@@ -477,11 +465,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India startups cut nearly 6,400 jobs in 2026 as AI adoption reshapes the workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ETHRWorld",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-6427416992530417669",
+      "id": "art-eco-2585390972393939462",
+      "category": "Economy & Industry Hiring",
+      "title": "IBM gives visa-holding employees one week to relocate or resign: Why India is in focus",
+      "tag": "REPORTED",
+      "sources": "CNBC TV18",
+      "body": "IBM gives visa-holding employees one week to relocate or resign: Why India is in focus. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: CNBC TV18",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-4653268114671825049",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5780059915251072825",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6828833230944374411",
+      "id": "art-gov-2945799302909786570",
       "category": "Governance & Schemes Desk",
       "title": "UIIC Assistant Recruitment 2026: 400 Posts, Dates",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5434909917003605438",
+      "id": "art-gov-5271017134748036910",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6106856003315596563",
+      "id": "art-gov-759878193656588652",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4609565764316935960",
+      "id": "art-gov-1228906940205206236",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Indian Masterminds",
         "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3708179387663480476",
-      "category": "Governance & Schemes Desk",
-      "title": "CG Board Class 12 Time Table 2027 Revised Over JEE Main Clash: Physics Now on March 24, Not April 5",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CG Board Class 12 Time Table 2027 Revised Over JEE Main Clash: Physics Now on March 24, Not April 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 15 hours ago"
       ]
     }
   ]
