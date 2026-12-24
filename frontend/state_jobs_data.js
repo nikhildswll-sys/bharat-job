@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 3
+        "count": 4
     },
     "haryana": {
         "name": "Haryana",
@@ -858,6 +858,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, GNM, M.Sc",
         "notification_url": "https://rajswasthya.rajasthan.gov.in/admin/upload/cho_file/2026/12/DETAILED%20ADVT.pdf",
         "apply_url": "https://rajswasthya.rajasthan.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-icmr-nithr-24-12-2624-12-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "24/12/2624/12/2026",
+        "title": "ICMR NITHR",
+        "post_name": "ICMR NITHR Vacancy 2026 - 31 Medical Consultant, Project Multi-Tasking Staff and More PostsICMR NITHR Vacancy 2026",
+        "vacancies": "Medical Consultant, Project Multi-Tasking Staff and More – 31 Posts",
+        "qualification": "31 Posts",
+        "last_date": "10TH, 12TH, Post Graduate, BDS, Diploma, DMLT, ITI, MBBS, MLT",
+        "notification_url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798087745_advt07hindi.PDF",
+        "apply_url": "https://www.nirth.res.in/",
         "status": "Application Open"
     },
     {

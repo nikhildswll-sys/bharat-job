@@ -3,6 +3,7 @@ window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
+    "allahabad-high-court-uphjs-2027",
     "rrc-wr-apprentice-2027",
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "bank-of-maharashtra-generalist-officer-2026",
     "bpsc-agriculture-various-post-2026",
     "bpsc-ageqd-2026",
-    "uksssc-graduate-level-recruitment-2026",
-    "up-polytechnic-jeecup"
+    "uksssc-graduate-level-recruitment-2026"
   ],
   "admit_cards": [
     "railway-rrb-je-03-2018",
