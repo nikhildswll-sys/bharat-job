@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5901912556036978600",
+      "id": "art-top-8213041885595854585",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS New Delhi Attendant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS New Delhi Attendant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5581676041152100819",
+      "id": "art-top-7384596288754814068",
       "category": "Jobs & Recruitment Desk",
       "title": "IIFT Recruitment 2026 – Apply Online for 4 Computer Programmer, Network Manager Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3173600501491494963",
+      "id": "art-top-2503156661180189066",
       "category": "Jobs & Recruitment Desk",
       "title": "Coimbatore Medical College Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-232373956125047625",
+      "id": "art-top-3619203187785287105",
       "category": "Jobs & Recruitment Desk",
       "title": "NEIGRIHMS Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2600832231302824482",
+      "id": "art-top-2447862541272748995",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Senior Consultant (Medical) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Senior Consultant (Medical) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3065251034811469692",
+      "id": "art-top-8209825174974372347",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Silchar Project Associate I (Mechanical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIT Silchar Project Associate I (Mechanical Engineering) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-571773751475013561",
+      "id": "art-top-4110837366004835816",
       "category": "Jobs & Recruitment Desk",
       "title": "PU Guest Faculty (Health and Wellness) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6866969196636857179",
+      "id": "art-edt-8240237017155932953",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT 2027 admit card likely to be out today: How to check and download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-1558738998909420769",
+      "id": "art-edt-7101687300834298636",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO Admit Card 2026 OUT: Check Hall Ticket Download Link and More Details Here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "J&K Bank PO Admit Card 2026 OUT: Check Hall Ticket Download Link and More Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-3493899657802385009",
+      "id": "art-edt-6218492132333359529",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: Here's how to check and download",
       "tag": "REPORTED",
@@ -373,19 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1613487280298076292",
+      "id": "art-edt-8864013844183905099",
       "category": "Admit Cards & Exam Desk",
-      "title": "XAT 2027 test city slip out at xatonline.in; admit card shortly, check exam pattern",
+      "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
       "tag": "REPORTED",
       "sources": "Careers360",
-      "body": "XAT 2027 test city slip out at xatonline.in; admit card shortly, check exam pattern. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 3 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-7074701253221318790",
+      "id": "art-edt-6178164481992159133",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2026 Out, Direct Download Link Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-604976096127709064",
+      "id": "art-edt-8595208675209461877",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -405,23 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-458410118302776333",
-      "category": "Economy & Industry Hiring",
-      "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "The first-job crisis is bigger than layoffs: Why young grads are losing out today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2134856957897735454",
+      "id": "art-eco-9002480806272654426",
       "category": "Economy & Industry Hiring",
       "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4568059449858785322",
+      "id": "art-eco-1205634902778028238",
+      "category": "Economy & Industry Hiring",
+      "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "The first-job crisis is bigger than layoffs: Why young grads are losing out today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5109829945853653573",
       "category": "Economy & Industry Hiring",
       "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2742265296169146110",
+      "id": "art-eco-2889217644000022421",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1494347381203356408",
+      "id": "art-eco-989112908987760568",
       "category": "Economy & Industry Hiring",
       "title": "India's First Telecom Manufacturing Zone In Gwalior To Create 18,000 Jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2693184082714437688",
+      "id": "art-eco-5083593281768706571",
       "category": "Economy & Industry Hiring",
       "title": "Gadkari Rules Out Driverless Cars In India, Flags Job Loss Concerns",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8657341155371486799",
+      "id": "art-gov-1393616907221794712",
       "category": "Governance & Schemes Desk",
-      "title": "PIB Backgrounder",
-      "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "PIB Backgrounder. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Press Information Bureau",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5662954643820449519",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Lekhpal Recruitment 2026: CM Yogi Adityanath To Hand Over Appointment Letters To 7,890 Candidates Today",
+      "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "UP Lekhpal Recruitment 2026: CM Yogi Adityanath To Hand Over Appointment Letters To 7,890 Candidates Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3711380563616574477",
-      "category": "Governance & Schemes Desk",
-      "title": "Unemployment, recruitment delays among pressing concerns of J&K youth: Maroof Khan",
-      "tag": "CONFIRMED",
-      "sources": "KNS – Kashmir News Service",
-      "body": "Unemployment, recruitment delays among pressing concerns of J&K youth: Maroof Khan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: KNS – Kashmir News Service",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6630346217356061851",
-      "category": "Governance & Schemes Desk",
-      "title": "Meghalaya Releases Rs 2,280.9 Crore Ahead of Christmas, Employees Get Advance Salaries and Pensions - The Sentinel",
-      "tag": "CONFIRMED",
-      "sources": "The Sentinel - of this Land, for its People",
-      "body": "Meghalaya Releases Rs 2,280.9 Crore Ahead of Christmas, Employees Get Advance Salaries and Pensions - The Sentinel. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Sentinel - of this Land, for its People",
         "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-3165960237124039683",
+      "id": "art-gov-2694908775192485748",
       "category": "Governance & Schemes Desk",
-      "title": "Foundry expands supports for Kamloops youth",
+      "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
       "tag": "CONFIRMED",
-      "sources": "BC Gov News",
-      "body": "Foundry expands supports for Kamloops youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "SEBI Grade A 2026: 184 Posts, Apply From January 29. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: BC Gov News",
+        "Source: AglaSem News",
         "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-2863236079249644845",
+      "id": "art-gov-2518448618402372885",
       "category": "Governance & Schemes Desk",
-      "title": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts",
+      "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
-      "sources": "Early Times",
-      "body": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Sakshi Education",
+      "body": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Early Times",
+        "Source: Sakshi Education",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4637163817433323389",
+      "category": "Governance & Schemes Desk",
+      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
+      "tag": "CONFIRMED",
+      "sources": "Indian Masterminds",
+      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Indian Masterminds",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5901617063061596122",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Teacher Recruitment: Aspirants Protest in Lucknow, Demand Hiring Against 60,958 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP Teacher Recruitment: Aspirants Protest in Lucknow, Demand Hiring Against 60,958 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7922572314986705544",
+      "category": "Governance & Schemes Desk",
+      "title": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 9 hours ago"
       ]
     }
   ]
