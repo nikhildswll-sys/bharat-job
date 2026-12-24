@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2031605490331986007",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PBTI Recruitment 2026: 7 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PBTI Recruitment 2026: 7 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1490563665506900643",
+      "id": "art-top-3471695797961558054",
       "category": "Jobs & Recruitment Desk",
       "title": "NHM-TN Recruitment 2026: 15 Therapeutic Assistant & Multipurpose Worker Posts",
       "tag": "CONFIRMED",
@@ -267,12 +254,64 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NHM-TN Recruitment 2026: 15 Therapeutic Assistant & Multipurpose Worker Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4679804939539323708",
+      "id": "art-top-728183322505592850",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SPA Visiting Faculty Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SPA Visiting Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7450685407182171390",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RITES Assistant Manager Recruitment 2026 – Apply Online for 9 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RITES Assistant Manager Recruitment 2026 – Apply Online for 9 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-925151420537501668",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GTTC Assistant Manager Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GTTC Assistant Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 40 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7317822772722347894",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GTTC Recruitment 2026: 3 Principal & Assistant Manager Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GTTC Recruitment 2026: 3 Principal & Assistant Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 30 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3979794627474978380",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Guwahati Field Investigator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,46 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7163890304940824409",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BSCB Recruitment 2026: 4 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BSCB Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8113396346226241981",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NMDC-CMDC Recruitment 2026: 55 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NMDC-CMDC Recruitment 2026: 55 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7824066369734096157",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Belagavi District Court Recruitment 2026 - Apply Online for 95 Peon, Typist and Other Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Belagavi District Court Recruitment 2026 - Apply Online for 95 Peon, Typist and Other Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2569000386506482863",
+      "id": "art-top-190208817330042654",
       "category": "Jobs & Recruitment Desk",
       "title": "SPPU Resident Superintendent Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SPPU Resident Superintendent Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 53 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5985266094028552260",
+      "id": "art-edt-8015186396521211351",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -345,35 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT 2027 admit card likely to be out today: How to check and download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7650972750313971896",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NIFT Admit Card 2027 to Be Released on January 4 at exams.nta.nic.in; How Early Is It Compared to Last Year?",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "NIFT Admit Card 2027 to Be Released on January 4 at exams.nta.nic.in; How Early Is It Compared to Last Year?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2744585033929995440",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
         "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-2946562914954578953",
+      "id": "art-edt-9059708074152614829",
       "category": "Admit Cards & Exam Desk",
       "title": "CSPTCL Admit Card 2026 Released at cspc.co.in, Download Exam Hall Ticket PDF Here",
       "tag": "REPORTED",
@@ -385,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4118844524345288084",
+      "id": "art-edt-8008812165620560076",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5928828245186956525",
       "category": "Admit Cards & Exam Desk",
       "title": "CG State Power Company admit card 2026 out: Download hall ticket for CBT from December 28; check shift timings and exam day rules",
       "tag": "REPORTED",
@@ -393,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CG State Power Company admit card 2026 out: Download hall ticket for CBT from December 28; check shift timings and exam day rules. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-5253479516741586935",
+      "id": "art-edt-8830851489928297584",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -409,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7497638429920515444",
-      "category": "Economy & Industry Hiring",
-      "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
+      "id": "art-edt-1914742060644833778",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MAT CBT Dec 2026 Admit Card Out at mat.aima.in: Direct Link, Steps to Download AIMA MAT Hall Ticket",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "The first-job crisis is bigger than layoffs: Why young grads are losing out today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Shiksha.com",
+      "body": "MAT CBT Dec 2026 Admit Card Out at mat.aima.in: Direct Link, Steps to Download AIMA MAT Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 46 minutes ago"
+        "Source: Shiksha.com",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-63871773259897840",
+      "id": "art-eco-8849248538581241839",
       "category": "Economy & Industry Hiring",
       "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2794443434184047021",
+      "id": "art-eco-7769500880303727219",
+      "category": "Economy & Industry Hiring",
+      "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "The first-job crisis is bigger than layoffs: Why young grads are losing out today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 55 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-2040899975388820584",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4392184359404520740",
+      "id": "art-eco-2166256239218371345",
       "category": "Economy & Industry Hiring",
       "title": "Gadkari Rules Out Driverless Cars In India, Flags Job Loss Concerns",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8084800850149650352",
-      "category": "Economy & Industry Hiring",
-      "title": "As reports of 40,000-plus Oracle layoffs go viral, here’s what co-CEO said on job cuts days ago: First qu",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "As reports of 40,000-plus Oracle layoffs go viral, here’s what co-CEO said on job cuts days ago: First qu. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3987766838109752200",
+      "id": "art-eco-3852070946089596321",
       "category": "Economy & Industry Hiring",
       "title": "State can’t exploit workers for decades under ‘temporary employment’ label: Supreme Court | India News",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-380241673404573034",
+      "id": "art-eco-2834312026136343239",
+      "category": "Economy & Industry Hiring",
+      "title": "Budget 2027: Moving India’s Employment Agenda From Job Creation To Job Readiness",
+      "tag": "REPORTED",
+      "sources": "BW Businessworld",
+      "body": "Budget 2027: Moving India’s Employment Agenda From Job Creation To Job Readiness. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: BW Businessworld",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2086715438828554312",
       "category": "Governance & Schemes Desk",
       "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9067570347785321872",
+      "id": "art-gov-8506254998248151453",
       "category": "Governance & Schemes Desk",
       "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SEBI Grade A 2026: 184 Posts, Apply From January 29. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 59 minutes ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-3016534128732145948",
+      "id": "art-gov-7090361039839988541",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3723525733046361452",
+      "id": "art-gov-6191817546729296651",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5031670744852010805",
+      "id": "art-gov-2843025134888993964",
       "category": "Governance & Schemes Desk",
       "title": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7484175947541458785",
+      "id": "art-gov-2155723160390055851",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved",
       "tag": "CONFIRMED",
