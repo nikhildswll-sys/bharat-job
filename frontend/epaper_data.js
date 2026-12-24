@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-929768927349442778",
+      "id": "art-top-3488558292606384938",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Delhi Project Technical Support III (Radiology) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-68079015702858899",
+      "id": "art-top-7036075189194633659",
       "category": "Jobs & Recruitment Desk",
       "title": "Krishnagar Govt. P.T.T.I. Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5639372225513880226",
+      "id": "art-top-2729918177459810509",
       "category": "Jobs & Recruitment Desk",
       "title": "RITES Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4962263574169226887",
+      "id": "art-top-3940490159241762835",
       "category": "Jobs & Recruitment Desk",
       "title": "IACS Internship Recruitment 2026: Walk-in for 2 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2613893333678403722",
+      "id": "art-top-7115139808038555868",
       "category": "Jobs & Recruitment Desk",
       "title": "MAMC MRU Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2952184474495185378",
+      "id": "art-top-4267688891853605966",
       "category": "Jobs & Recruitment Desk",
       "title": "Lokpal Media Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8709503290511077897",
+      "id": "art-top-1080878866694045890",
       "category": "Jobs & Recruitment Desk",
       "title": "Collector Office Vadodara Recruitment 2026: 20 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Collector Office Vadodara Recruitment 2026: 20 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6000666469066565767",
+      "id": "art-edt-8273244803366558827",
       "category": "Admit Cards & Exam Desk",
       "title": "CG State Power Company admit card 2026 out: Download hall ticket for CBT from December 28; check shift timings and exam day rules",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CG State Power Company admit card 2026 out: Download hall ticket for CBT from December 28; check shift timings and exam day rules. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 13 minutes ago"
+        "Published: 23 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8664403905282012063",
+      "id": "art-edt-6800248388989943763",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT Admit Card 2027 OUT Soon: Check Hall Ticket Download Link, Release Date & Other Details Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2642810034503691645",
+      "id": "art-edt-6656437792599801365",
       "category": "Admit Cards & Exam Desk",
       "title": "GATE 2027 Admit Card, Exam City Date and Paper Schedule",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8685678361067193183",
+      "id": "art-edt-2227765975948375866",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -385,19 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6205030155643619533",
+      "id": "art-edt-913770861568350764",
       "category": "Admit Cards & Exam Desk",
-      "title": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon",
+      "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "BPSC 72nd CCE prelims 2027 to be held on January 17; admit card expected to be released soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 16 hours ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-3503614934702924057",
+      "id": "art-edt-8644296178561372841",
       "category": "Admit Cards & Exam Desk",
       "title": "Punjab Lecturer Cadre Admit Card 2026 Out, Download PDF",
       "tag": "REPORTED",
@@ -409,79 +409,91 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7106964539786783379",
+      "id": "art-eco-1347733657726448988",
       "category": "Economy & Industry Hiring",
-      "title": "Growth, Greed, and the Great Indian Economy: Frontline's Best 2026 Economic Stories",
+      "title": "Minimum Salary Changes Announced",
       "tag": "REPORTED",
-      "sources": "Frontline Magazine",
-      "body": "Growth, Greed, and the Great Indian Economy: Frontline's Best 2026 Economic Stories. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Frontline Magazine",
-        "Timeline: 14 hours ago"
+        "Source: Fragomen",
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-856616471885822254",
+      "id": "art-eco-5926162673662679904",
       "category": "Economy & Industry Hiring",
-      "title": "India’s M&E sector eyes 29.5 lakh direct jobs in FY27: MIB",
+      "title": "H-1B uncertainty drives up to 14,000 Indian techies back home in 2026—here’s the pay cut they are taking",
       "tag": "REPORTED",
-      "sources": "ET BrandEquity",
-      "body": "India’s M&E sector eyes 29.5 lakh direct jobs in FY27: MIB. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "H-1B uncertainty drives up to 14,000 Indian techies back home in 2026—here’s the pay cut they are taking. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ET BrandEquity",
-        "Timeline: 16 hours ago"
+        "Source: Livemint",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-2035059155429661276",
+      "id": "art-eco-7409175545290600598",
       "category": "Economy & Industry Hiring",
-      "title": "India's entertainment sector projected to generate 29.5 lakh jobs | Tap to know more | Inshorts",
+      "title": "India leads Asia-Pacific in hiring plans as voluntary attrition rises to 11.7%",
       "tag": "REPORTED",
-      "sources": "Inshorts",
-      "body": "India's entertainment sector projected to generate 29.5 lakh jobs | Tap to know more | Inshorts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "HR Katha",
+      "body": "India leads Asia-Pacific in hiring plans as voluntary attrition rises to 11.7%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Inshorts",
-        "Timeline: 14 hours ago"
+        "Source: HR Katha",
+        "Timeline: 22 hours ago"
       ]
     },
     {
-      "id": "art-eco-6132746163955297128",
+      "id": "art-eco-559458162021192156",
       "category": "Economy & Industry Hiring",
-      "title": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-10859678829670679",
-      "category": "Economy & Industry Hiring",
-      "title": "Digital Boom Powers India’s Rs 2,785-Billion Media Sector Toward 29.5 Lakh Jobs",
-      "tag": "REPORTED",
-      "sources": "Pragativadi",
-      "body": "Digital Boom Powers India’s Rs 2,785-Billion Media Sector Toward 29.5 Lakh Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Pragativadi",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3889931670396281565",
-      "category": "Economy & Industry Hiring",
-      "title": "India's hiring trends in 2026: AI, manufacturing and services lead the way",
+      "title": "H-1B visa: US firms face $55,000 hiring cost per worker, before salary",
       "tag": "REPORTED",
       "sources": "Business Standard",
-      "body": "India's hiring trends in 2026: AI, manufacturing and services lead the way. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "H-1B visa: US firms face $55,000 hiring cost per worker, before salary. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
+        "Timeline: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8822842038638092022",
+      "category": "Economy & Industry Hiring",
+      "title": "One salary is no longer enough: Why India’s Gen Z is taking up second jobs, from Rapido rides to freelancing, just to make ends meet",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "One salary is no longer enough: Why India’s Gen Z is taking up second jobs, from Rapido rides to freelancing, just to make ends meet. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-9189207750536579600",
+      "id": "art-eco-7134396323567594326",
+      "category": "Economy & Industry Hiring",
+      "title": "Salary hike 2027: Indian employees may get 9% increments; which sectors could pay more?",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "Salary hike 2027: Indian employees may get 9% increments; which sectors could pay more?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-gov-3227121029960115844",
+      "category": "Governance & Schemes Desk",
+      "title": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC)",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC). Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-292834092500817363",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -489,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: 20 hours ago"
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-5338386098940074937",
+      "id": "art-gov-2774381272638999636",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2540429162967165386",
+      "id": "art-gov-8449302106105470137",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3541883060066373954",
+      "id": "art-gov-3877876990791159765",
       "category": "Governance & Schemes Desk",
       "title": "CG Board Class 12 Time Table 2027 Revised Over JEE Main Clash: Physics Now on March 24, Not April 5",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5646714711739961972",
+      "id": "art-gov-3002948609849869454",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -537,19 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Indian Masterminds",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-197774829250158289",
-      "category": "Governance & Schemes Desk",
-      "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
-      "tag": "CONFIRMED",
-      "sources": "Kashmir Independent Media Service",
-      "body": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Kashmir Independent Media Service",
-        "Update: Yesterday"
+        "Update: 13 hours ago"
       ]
     }
   ]
