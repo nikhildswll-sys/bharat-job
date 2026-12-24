@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket",
+    "title": "NPC Project Executive Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 24 December 2026",
-    "content": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 24 December 2026",
+    "content": "NPC Project Executive Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6062072651024756573",
+      "id": "art-top-4373566160345343718",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score",
+      "title": "AIIMS Jodhpur Project Research Scientist I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Jodhpur Project Research Scientist I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3563306761518871654",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IISER Pune Project Associate-II Recruitment 2026 – Apply Online for 2 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IISER Pune Project Associate-II Recruitment 2026 – Apply Online for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3317128524789485144",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NMDC-CMDC Recruitment 2026: 55 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NMDC-CMDC Recruitment 2026: 55 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8999202866676168084",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Hindu College Assistant Professor (Botany) Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Hindu College Assistant Professor (Botany) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4270989865582110170",
+      "id": "art-top-8376670401429466839",
       "category": "Jobs & Recruitment Desk",
-      "title": "Delhi Police Constable Final Result 2026 Out, Download Merit List PDF and Check Cut off, Important Clarification Released",
+      "title": "ICAR-CRRI Agricultural Field Operator Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Delhi Police Constable Final Result 2026 Out, Download Merit List PDF and Check Cut off, Important Clarification Released. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "ICAR-CRRI Agricultural Field Operator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6766455333340216017",
+      "id": "art-top-4914420839720520695",
       "category": "Jobs & Recruitment Desk",
-      "title": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC)",
+      "title": "KUDSIT Technical Assistant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "KUDSIT Technical Assistant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-123194105821391497",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UP Higher Judicial Service Recruitment 2026 Out, Allahabad High Court Announces 105 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Higher Judicial Service Recruitment 2026 Out, Allahabad High Court Announces 105 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5601912954259197908",
+      "id": "art-top-6292710339747916650",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF",
+      "title": "NHSRC Senior Graphic Designer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHSRC Senior Graphic Designer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
+        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7352158380756855484",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 Starts, Check Exam Difficulty Level and Good Attempts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 Starts, Check Exam Difficulty Level and Good Attempts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6271709175264481381",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SEBI Grade A Notification 2026 Out for 184 Posts, Check Application Date and Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SEBI Grade A Notification 2026 Out for 184 Posts, Check Application Date and Eligibility. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1430861884791871997",
+      "id": "art-edt-1584254894455727060",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -349,7 +349,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1822173473961220718",
+      "id": "art-edt-4455731006752833080",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NIFT Admit Card 2027 to Be Released on January 4 at exams.nta.nic.in; How Early Is It Compared to Last Year?",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "NIFT Admit Card 2027 to Be Released on January 4 at exams.nta.nic.in; How Early Is It Compared to Last Year?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-340349876765050338",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RPSC APO Mains Admit Card 2026 OUT: Download Assistant Prosecution Officer Hall Ticket PDF Link Here",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "RPSC APO Mains Admit Card 2026 OUT: Download Assistant Prosecution Officer Hall Ticket PDF Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 43 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-1082586970376454762",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
       "tag": "REPORTED",
@@ -361,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5437654966731891489",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RPSC APO Mains Admit Card 2026 OUT: Download Assistant Prosecution Officer Hall Ticket PDF Link Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RPSC APO Mains Admit Card 2026 OUT: Download Assistant Prosecution Officer Hall Ticket PDF Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 36 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-2769871653173960926",
+      "id": "art-edt-6312555031883691233",
       "category": "Admit Cards & Exam Desk",
       "title": "CG State Power Company admit card 2026 out: Download hall ticket for CBT from December 28; check shift timings and exam day rules",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8342609230995612999",
+      "id": "art-edt-4845086667545001078",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -393,23 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-138780530572593828",
-      "category": "Admit Cards & Exam Desk",
-      "title": "GATE 2027 Admit Card, Exam City Date and Paper Schedule",
-      "tag": "REPORTED",
-      "sources": "Education21",
-      "body": "GATE 2027 Admit Card, Exam City Date and Paper Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education21",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6366867205861112489",
+      "id": "art-eco-793630663227260928",
       "category": "Economy & Industry Hiring",
       "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1556064972296535890",
+      "id": "art-eco-840668801760614553",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7801473792062993205",
+      "id": "art-eco-1062296160507448530",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: Moving India’s Employment Agenda From Job Creation To Job Readiness",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3934518424970124555",
+      "id": "art-eco-2308624019875820579",
       "category": "Economy & Industry Hiring",
       "title": "Growth, Greed, and the Great Indian Economy: Frontline's Best 2026 Economic Stories",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6287370523559305215",
-      "category": "Economy & Industry Hiring",
-      "title": "India startups cut nearly 6,400 jobs in 2026 as AI adoption reshapes the workforce",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "India startups cut nearly 6,400 jobs in 2026 as AI adoption reshapes the workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6375022489250860225",
+      "id": "art-eco-3552193703735732314",
       "category": "Economy & Industry Hiring",
       "title": "Return to India or leave IBM? The real cost of the company's H-1B decision",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7614363169128004182",
+      "id": "art-eco-6318086459079132747",
+      "category": "Economy & Industry Hiring",
+      "title": "India startups cut nearly 6,400 jobs in 2026 as AI adoption reshapes the workforce",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld",
+      "body": "India startups cut nearly 6,400 jobs in 2026 as AI adoption reshapes the workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3318260604435107576",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-185581220422534371",
+      "id": "art-gov-1791269568862180664",
       "category": "Governance & Schemes Desk",
       "title": "UIIC Assistant Recruitment 2026: 400 Posts, Dates",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UIIC Assistant Recruitment 2026: 400 Posts, Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-6121027817132870851",
+      "id": "art-gov-6008272879262152491",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2912956149295402236",
-      "category": "Governance & Schemes Desk",
-      "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
-      "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Careers360",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5014235734824377520",
+      "id": "art-gov-3209035325335163030",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -537,19 +525,31 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Indian Masterminds",
-        "Update: 17 hours ago"
+        "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-4045164349272425808",
+      "id": "art-gov-7901210581488061016",
       "category": "Governance & Schemes Desk",
-      "title": "CG Board Class 12 Time Table 2027 Revised Over JEE Main Clash: Physics Now on March 24, Not April 5",
+      "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CG Board Class 12 Time Table 2027 Revised Over JEE Main Clash: Physics Now on March 24, Not April 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Kashmir Independent Media Service",
+      "body": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 16 hours ago"
+        "Source: Kashmir Independent Media Service",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6540153079998686581",
+      "category": "Governance & Schemes Desk",
+      "title": "Indian Navy Recruitment 2027: 60 BTech Cadet Entry Vacancies for 12th Pass Candidates, Apply by January 11",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "Indian Navy Recruitment 2027: 60 BTech Cadet Entry Vacancies for 12th Pass Candidates, Apply by January 11. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
       ]
     }
   ]
