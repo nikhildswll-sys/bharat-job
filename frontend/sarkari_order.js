@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-polytechnic-jeecup"
   ],
   "admit_cards": [
+    "railway-rrb-je-03-2018",
     "upsssc-inter-12th-level-2026",
     "rrb-section-controller-04-2025",
     "upsc-principal-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-station-master-2026",
     "ctet-december-2024",
     "rpsc-apo-19-2024",
-    "rrb-isolated-categories-2026",
-    "rssb-cet-graduate-level-july26"
+    "rrb-isolated-categories-2026"
   ],
   "results": [
     "upsssc-regional-youth-welfare-officer-2026",
@@ -71,14 +71,14 @@ window.SARKARI_SLUG_ORDER = {
     "rpsc-apo-19-2024",
     "mppsc-pre-2026",
     "mppsc-adpo-2026",
-    "allahabad-hc-private-secretary-gr-i-2026",
     "canara-bank-apprentice-2026",
     "aiims-cre-5th-group-b-c-2026",
     "ssc-delhi-police-constable-executive-2026",
     "railwayicfapprentice",
     "ssc-mts-havaldar-2026",
     "airforce-group-y-medical-assistant-airmen-intake-02-2027",
-    "indian-airforce-agniveer-vayu-intake-02-2027"
+    "indian-airforce-agniveer-vayu-intake-02-2027",
+    "ibps-rrb-15th-2026"
   ],
   "answer_keys": [
     "jhtet-online-form",
