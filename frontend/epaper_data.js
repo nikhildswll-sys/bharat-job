@@ -90,6 +90,41 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "CRPF Paramedical Staff Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UP Police Constable Final Result 2020",
+      "posts": "Check Notice",
+      "key_date": "Application Closed",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPSC NDA / NA-I Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPSC CDS-I Final Result 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "RBI Bank Officer Grade-A Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "UP CM Kamal Yojana Online Form 2026",
       "posts": "Check Notice",
       "key_date": "Result Declared",
@@ -114,20 +149,6 @@ window.ROZGAR_EPAPER_DATA = {
       "recruitment": "Railway RRB Group D Recruitment 2027",
       "posts": "Check Notice",
       "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "CRPF Paramedical Staff Recruitment 2027",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UP Police Constable Final Result 2020",
-      "posts": "Check Notice",
-      "key_date": "Application Closed",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
@@ -174,20 +195,6 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UPSC NDA / NA-I Recruitment 2027",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UPSC CDS-I Final Result 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "SBI Specialist Officer SCO Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "BPSC Agriculture Various Post Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2095948052639694259",
+      "id": "art-top-3685326804297169491",
       "category": "Jobs & Recruitment Desk",
       "title": "ni-msme Faculty Associate Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ni-msme Faculty Associate Recruitment 2026 – Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1145741894328525753",
+      "id": "art-top-188049718957301582",
       "category": "Jobs & Recruitment Desk",
       "title": "RCFL Officer E1 Grade Recruitment 2026 – Apply Online for 10 Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RCFL Officer E1 Grade Recruitment 2026 – Apply Online for 10 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1349267807416433358",
+      "id": "art-top-9203060908740246048",
       "category": "Jobs & Recruitment Desk",
       "title": "OSSC Assistant Lecturer and Instructor Recruitment 2026 - Apply Online for 18 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3424622751037814899",
+      "id": "art-top-4703273600360383818",
       "category": "Jobs & Recruitment Desk",
       "title": "OSSC Nursing Tutor Recruitment 2026 - Apply Online for 197 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2844676098628446705",
+      "id": "art-top-6186011826185907644",
       "category": "Jobs & Recruitment Desk",
       "title": "PGIMS Rohtak Faculty Recruitment 2026 - Apply Offline for 154 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6462314223767639558",
+      "id": "art-top-4637648379895642751",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NLC Junior Engineer Trainee Recruitment 2027 Notification Out – Apply Online for 74 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NLC Junior Engineer Trainee Recruitment 2027 Notification Out – Apply Online for 74 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3217831468174113438",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Project Research Scientist III (Obstetrics and Gynaecology) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4788997288787079844",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MSACS Lab Technician Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MSACS Lab Technician Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "id": "art-edt-9196154259998756838",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UCEED 2027 Admit Card Next Week; Check What Candidates Can Do If Application Details Are Incorrect",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "UCEED 2027 Admit Card Next Week; Check What Candidates Can Do If Application Details Are Incorrect. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Source: Shiksha.com",
+        "Published: 30 minutes ago"
       ]
     },
     {
-      "id": "art-edt-964988258960254208",
+      "id": "art-edt-5821745781655038275",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CSPTCL Admit Card 2026 Released at cspc.co.in, Download Exam Hall Ticket PDF Here",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "CSPTCL Admit Card 2026 Released at cspc.co.in, Download Exam Hall Ticket PDF Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 12 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-7147998487009648465",
       "category": "Admit Cards & Exam Desk",
       "title": "CG State Power Company admit card 2026 out: Download hall ticket for CBT from December 28; check shift timings and exam day rules",
       "tag": "REPORTED",
@@ -349,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9148038801961729684",
-      "category": "Admit Cards & Exam Desk",
-      "title": "XAT 2027 Admit Card Expected Today: Steps To Download, Direct Link",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "XAT 2027 Admit Card Expected Today: Steps To Download, Direct Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-3224192228871632465",
+      "id": "art-edt-5602988910094080585",
       "category": "Admit Cards & Exam Desk",
       "title": "GATE 2027 Admit Card, Exam City Date and Paper Schedule",
       "tag": "REPORTED",
@@ -373,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8207159866721094484",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UCEED 2027 Admit Card Next Week; Check What Candidates Can Do If Application Details Are Incorrect",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "UCEED 2027 Admit Card Next Week; Check What Candidates Can Do If Application Details Are Incorrect. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 20 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-8075910928976226561",
+      "id": "art-edt-301063027090297715",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
       "tag": "REPORTED",
@@ -397,19 +397,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3099462637404013335",
+      "id": "art-edt-926567706949142641",
       "category": "Admit Cards & Exam Desk",
-      "title": "Delhi CM Shri School Admission Form 2027 Out: Apply Online, Last Date, Eligibility",
+      "title": "Punjab Lecturer Cadre Admit Card 2026 Out, Download PDF",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "Delhi CM Shri School Admission Form 2027 Out: Apply Online, Last Date, Eligibility. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "Punjab Lecturer Cadre Admit Card 2026 Out, Download PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 16 hours ago"
+        "Source: Adda247",
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-8745607643864640813",
+      "id": "art-eco-3458175111276197591",
+      "category": "Economy & Industry Hiring",
+      "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
+      "tag": "REPORTED",
+      "sources": "Firstpost",
+      "body": "Trump moves to curb US job offshoring: What it means for India's GCC boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Firstpost",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-7480982336830731721",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: Moving India’s Employment Agenda From Job Creation To Job Readiness",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3114958929329526174",
+      "id": "art-eco-9019466554071449516",
       "category": "Economy & Industry Hiring",
       "title": "Growth, Greed, and the Great Indian Economy: Frontline's Best 2026 Economic Stories",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5082709243874104136",
+      "id": "art-eco-7734803507415129954",
       "category": "Economy & Industry Hiring",
       "title": "India startups cut nearly 6,400 jobs in 2026 as AI adoption reshapes the workforce",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3118580028756914328",
+      "id": "art-eco-8547541070522972594",
       "category": "Economy & Industry Hiring",
       "title": "India's entertainment sector projected to generate 29.5 lakh jobs | Tap to know more | Inshorts",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7343288650012422599",
+      "id": "art-eco-5626167565070323432",
       "category": "Economy & Industry Hiring",
       "title": "India behind China, but hasn’t missed the train: Vikas Divyakirti on jobs, AI and growth",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8585478539861381760",
-      "category": "Economy & Industry Hiring",
-      "title": "Over 2.6 lakh startups, 25 lakh jobs: India's startup story in government data",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Over 2.6 lakh startups, 25 lakh jobs: India's startup story in government data. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-772399275640281835",
+      "id": "art-gov-6759944195265421074",
       "category": "Governance & Schemes Desk",
       "title": "UIIC Assistant Recruitment 2026: 400 Posts, Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4674046169340331365",
+      "id": "art-gov-4278988723150051058",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-424398056797554320",
+      "id": "art-gov-1755958730007938617",
       "category": "Governance & Schemes Desk",
       "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3129656519967059907",
+      "id": "art-gov-3091764715034179576",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4992474449691691437",
+      "id": "art-gov-1941449677874031563",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4377381907483556168",
+      "id": "art-gov-8616890091008429165",
       "category": "Governance & Schemes Desk",
       "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
       "tag": "CONFIRMED",

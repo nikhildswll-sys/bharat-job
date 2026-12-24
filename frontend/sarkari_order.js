@@ -1,20 +1,21 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "crpf-paramedical-staff-2027",
+    "up-police-constable",
+    "upsc-nda-na-i-2027",
+    "upsc-cds-i-2027",
+    "rbi-officer-grade-a-2026",
     "up-cm-kamal-yojana",
     "uptet-2027-feb-exam",
     "bseb-deled-2027",
     "rrb-group-d-2027",
-    "crpf-paramedical-staff-2027",
-    "up-police-constable",
     "up-police-sub-inspector-dec26",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "rrc-er-apprentice-2026",
     "bpsc-district-arts-culture-officer-2026",
     "bpsc-exploration-excavation-officer-assistant-director-2026",
     "nabard-assistant-manager-2027",
-    "upsc-nda-na-i-2027",
-    "upsc-cds-i-2027",
     "sbi-sco-rajbhasha-adhikari-2026",
     "indian-coast-guard-01-2028-batch",
     "indian-navy-102-b-tech-july-2027",
@@ -23,7 +24,6 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-agriculture-various-post-2026",
     "bpsc-ageqd-2026",
     "uksssc-graduate-level-recruitment-2026",
-    "rbi-officer-grade-a-2026",
     "up-polytechnic-jeecup",
     "up-anganwadi-bharti-2026"
   ],
