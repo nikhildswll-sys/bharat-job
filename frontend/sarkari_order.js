@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-anganwadi-bharti-2026"
   ],
   "admit_cards": [
+    "upsssc-inter-12th-level-2026",
     "rrb-section-controller-04-2025",
     "upsc-principal-2026",
     "cisf-paramadical-june-2026",
@@ -51,8 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-station-master-2026",
     "ctet-december-2024",
     "rpsc-apo-19-2024",
-    "rrb-isolated-categories-2026",
-    "rssb-cet-graduate-level-july26"
+    "rrb-isolated-categories-2026"
   ],
   "results": [
     "ssc-junior-engineer-je-2025",
