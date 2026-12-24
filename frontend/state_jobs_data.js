@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 4
+        "count": 6
     },
     "haryana": {
         "name": "Haryana",
@@ -841,6 +841,40 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, GNM, M.Sc",
         "notification_url": "https://rajswasthya.rajasthan.gov.in/admin/upload/cho_file/2026/12/DETAILED%20ADVT.pdf",
         "apply_url": "https://rajswasthya.rajasthan.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-mppsc-25-12-2625-12-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "25/12/2625/12/2026",
+        "title": "MPPSC",
+        "post_name": "MPPSC Vacancy 2026 - 361 State Service Examination 2027 PostsMPPSC State Service Examination 2027 Vacancy 2026",
+        "vacancies": "State Service Examination 2027 – 361 Posts",
+        "qualification": "361 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
+        "apply_url": "https://www.mppsc.mp.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-mppsc-25-12-2625-12-2026-2",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "25/12/2625/12/2026",
+        "title": "MPPSC",
+        "post_name": "MPPSC Vacancy 2026 - 36 Assistant Conservator of Forest, Forest Ranger PostsMPPSC Vacancy 2026",
+        "vacancies": "Assistant Conservator of Forest, Forest Ranger – 36 Posts",
+        "qualification": "36 Posts",
+        "last_date": "B.Tech/B.E",
+        "notification_url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Forest_Service_Examination_2027_Dated_24_12_2026.pdf",
+        "apply_url": "https://www.mppsc.mp.gov.in",
         "status": "Application Open"
     },
     {
