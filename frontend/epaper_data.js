@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Coimbatore Medical College Recruitment 2026: 5 Vacancies, Apply Online",
+    "title": "OPTCL Chief General Manager (IT) (E-10 Grade) Recruitment 2026: Apply Offline",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 24 December 2026",
-    "content": "Coimbatore Medical College Recruitment 2026: 5 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "OPTCL Chief General Manager (IT) (E-10 Grade) Recruitment 2026: Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,59 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7827647211863858278",
+      "id": "art-top-4139439525650417884",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIELIT Delhi Recruitment 2026: 27 Vacancies, Apply Online",
+      "title": "IIFT Recruitment 2026 – Apply Online for 4 Computer Programmer, Network Manager Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NIELIT Delhi Recruitment 2026: 27 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIFT Recruitment 2026 – Apply Online for 4 Computer Programmer, Network Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7113216491228833131",
+      "id": "art-top-7529214696118371799",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIFT Recruitment 2026: 4 Computer Programmer & Network Manager Posts",
+      "title": "Coimbatore Medical College Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "IIFT Recruitment 2026: 4 Computer Programmer & Network Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Coimbatore Medical College Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1791148751331395029",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NHM-TN Recruitment 2026 – Apply Offline for 15 Therapeutic Assistant, Multipurpose Worker Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NHM-TN Recruitment 2026 – Apply Offline for 15 Therapeutic Assistant, Multipurpose Worker Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7947066148077294817",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KGMU Junior Research Assistant (Centre for Advanced Research) Recruitment 2026: Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KGMU Junior Research Assistant (Centre for Advanced Research) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1300458335531070672",
+      "id": "art-top-2609806418371643007",
       "category": "Jobs & Recruitment Desk",
       "title": "NEIGRIHMS Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -311,33 +285,59 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9100019306705739547",
+      "id": "art-top-5713816078038503499",
       "category": "Jobs & Recruitment Desk",
-      "title": "University of Allahabad Research Assistant (RA) Recruitment 2026: Apply Offline",
+      "title": "NHM-TN Recruitment 2026 – Apply Offline for 15 Therapeutic Assistant, Multipurpose Worker Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "University of Allahabad Research Assistant (RA) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NHM-TN Recruitment 2026 – Apply Offline for 15 Therapeutic Assistant, Multipurpose Worker Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8963544641814337823",
+      "id": "art-top-8504335747956766592",
       "category": "Jobs & Recruitment Desk",
-      "title": "Department of Fisheries Deputy Director (Civil Engineering) Recruitment 2026: Apply Offline",
+      "title": "AIIMS Rajkot Recruitment 2026: 34 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Department of Fisheries Deputy Director (Civil Engineering) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AIIMS Rajkot Recruitment 2026: 34 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6976586572334526916",
+      "id": "art-top-5471227849220076702",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PU Guest Faculty (Health and Wellness) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PU Guest Faculty (Health and Wellness) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4337077912214589646",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NAU Teaching Assistant (Fixed Pay) Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NAU Teaching Assistant (Fixed Pay) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4170136996189999484",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1431017498324815119",
+      "id": "art-edt-8654788527845925728",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO Admit Card 2026 OUT: Check Hall Ticket Download Link and More Details Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3513900589852712532",
+      "id": "art-edt-8169179389612814097",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: Here's how to check and download",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT 2027 admit card likely to be out today: Here's how to check and download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-2840817219676270483",
+      "id": "art-edt-6432152470605283361",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2779253673342941062",
+      "id": "art-edt-1190494031653142694",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2026 Out, Direct Download Link Here",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSC Principal and Vice Principal Admit Card 2026 Out, Direct Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Career Power",
-        "Published: 59 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-7067004993528466927",
+      "id": "art-edt-8424257409869366266",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -405,151 +405,151 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-1511491074297452841",
+      "id": "art-eco-6634386962729396270",
       "category": "Economy & Industry Hiring",
-      "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
+      "title": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "The first-job crisis is bigger than layoffs: Why young grads are losing out today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Core",
+      "body": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 3 hours ago"
+        "Source: The Core",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-4451014230333500872",
+      "id": "art-eco-8160212235715742142",
       "category": "Economy & Industry Hiring",
-      "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
+      "title": "Minimum Salary Changes Announced",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 37 minutes ago"
+        "Source: Fragomen",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-8842657518843890069",
+      "id": "art-eco-1568741854511259851",
       "category": "Economy & Industry Hiring",
-      "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
-      "tag": "REPORTED",
-      "sources": "Firstpost",
-      "body": "Trump moves to curb US job offshoring: What it means for India's GCC boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Firstpost",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7420877861558482176",
-      "category": "Economy & Industry Hiring",
-      "title": "India's First Telecom Manufacturing Zone In Gwalior To Create 18,000 Jobs",
+      "title": "IBM US Visa Shake-Up: Indian Employees Face Job Loss, Huge Pay Cuts",
       "tag": "REPORTED",
       "sources": "NDTV",
-      "body": "India's First Telecom Manufacturing Zone In Gwalior To Create 18,000 Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "IBM US Visa Shake-Up: Indian Employees Face Job Loss, Huge Pay Cuts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 28 minutes ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-2835915530210052662",
+      "id": "art-eco-3792578855502125771",
       "category": "Economy & Industry Hiring",
-      "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
+      "title": "IBM gives December 31 deadline to H-1B workers: Relocate to India or leave job; Why Indian techies are worried",
       "tag": "REPORTED",
-      "sources": "Open Magazine",
-      "body": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Education Times",
+      "body": "IBM gives December 31 deadline to H-1B workers: Relocate to India or leave job; Why Indian techies are worried. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Open Magazine",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-374722142765258414",
-      "category": "Economy & Industry Hiring",
-      "title": "Gadkari Rules Out Driverless Cars In India, Flags Job Loss Concerns",
-      "tag": "REPORTED",
-      "sources": "BW Auto World",
-      "body": "Gadkari Rules Out Driverless Cars In India, Flags Job Loss Concerns. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW Auto World",
+        "Source: Education Times",
         "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-1967646551286572285",
+      "id": "art-eco-144342893530545529",
+      "category": "Economy & Industry Hiring",
+      "title": "Young People Fear AI Is Taking Their Jobs. Mounting Evidence Suggests They’re Right.",
+      "tag": "REPORTED",
+      "sources": "Insurance Journal",
+      "body": "Young People Fear AI Is Taking Their Jobs. Mounting Evidence Suggests They’re Right.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Insurance Journal",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-4696178379733960706",
+      "category": "Economy & Industry Hiring",
+      "title": "H-1B visa uncertainty: Up to 14,000 Indian tech professionals return home in 2026, face significant salary cuts",
+      "tag": "REPORTED",
+      "sources": "IBTimes India",
+      "body": "H-1B visa uncertainty: Up to 14,000 Indian tech professionals return home in 2026, face significant salary cuts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: IBTimes India",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5182618031452397405",
       "category": "Governance & Schemes Desk",
-      "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
+      "title": "PIB Backgrounder",
+      "tag": "CONFIRMED",
+      "sources": "Press Information Bureau",
+      "body": "PIB Backgrounder. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Press Information Bureau",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3375019903205466862",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Lekhpal Recruitment 2026: CM Yogi Adityanath To Hand Over Appointment Letters To 7,890 Candidates Today",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UP Lekhpal Recruitment 2026: CM Yogi Adityanath To Hand Over Appointment Letters To 7,890 Candidates Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 3 hours ago"
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-4826035892634510416",
+      "id": "art-gov-3286487451596830049",
       "category": "Governance & Schemes Desk",
-      "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
+      "title": "Unemployment, recruitment delays among pressing concerns of J&K youth: Maroof Khan",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "SEBI Grade A 2026: 184 Posts, Apply From January 29. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "KNS – Kashmir News Service",
+      "body": "Unemployment, recruitment delays among pressing concerns of J&K youth: Maroof Khan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7409398849658113198",
-      "category": "Governance & Schemes Desk",
-      "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2822367186678537670",
-      "category": "Governance & Schemes Desk",
-      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
-      "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Indian Masterminds",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6631634629696124748",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Teacher Recruitment: Aspirants Protest in Lucknow, Demand Hiring Against 60,958 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Teacher Recruitment: Aspirants Protest in Lucknow, Demand Hiring Against 60,958 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3837091795659734261",
-      "category": "Governance & Schemes Desk",
-      "title": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
+        "Source: KNS – Kashmir News Service",
         "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1300006430691704649",
+      "category": "Governance & Schemes Desk",
+      "title": "Meghalaya Releases Rs 2,280.9 Crore Ahead of Christmas, Employees Get Advance Salaries and Pensions - The Sentinel",
+      "tag": "CONFIRMED",
+      "sources": "The Sentinel - of this Land, for its People",
+      "body": "Meghalaya Releases Rs 2,280.9 Crore Ahead of Christmas, Employees Get Advance Salaries and Pensions - The Sentinel. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Sentinel - of this Land, for its People",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3760158027885869515",
+      "category": "Governance & Schemes Desk",
+      "title": "Foundry expands supports for Kamloops youth",
+      "tag": "CONFIRMED",
+      "sources": "BC Gov News",
+      "body": "Foundry expands supports for Kamloops youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: BC Gov News",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6642509933680603367",
+      "category": "Governance & Schemes Desk",
+      "title": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts",
+      "tag": "CONFIRMED",
+      "sources": "Early Times",
+      "body": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Early Times",
+        "Update: Yesterday"
       ]
     }
   ]
