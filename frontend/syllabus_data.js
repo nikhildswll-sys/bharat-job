@@ -1,5 +1,5 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "24 December 2026, 20:31 IST",
+  "updated_at": "24 December 2026, 20:40 IST",
   "total": 7,
   "syllabus": [
     {
