@@ -345,7 +345,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "UPSRTC Vacancy 2026 - 4087 Conductor PostsUPSRTC Conductor Vacancy 2026",
         "vacancies": "Conductor – 4087 Posts",
         "qualification": "4087 Posts",
-        "last_date": "12TH, Intermediate",
+        "last_date": "12TH",
         "notification_url": "https://sugamyatra.up.in/assets/img/advertisement_notification.pdf",
         "apply_url": "https://upsrtc.up.gov.in",
         "status": "Application Open"
