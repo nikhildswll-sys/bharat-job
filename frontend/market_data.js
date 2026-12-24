@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "25 Dec 2026 | 03:32 AM IST",
+    "timestamp": "25 Dec 2026 | 03:41 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
