@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "UOK Recruitment 2026: Walk-in for 6 Vacancies",
+    "title": "SSC Mega Giveaway Event, Claim Free SSC & Railway Resources + Flat 50% Off",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 25 December 2026",
-    "content": "UOK Recruitment 2026: Walk-in for 6 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "PW • 25 December 2026",
+    "content": "SSC Mega Giveaway Event, Claim Free SSC & Railway Resources + Flat 50% Off. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,110 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7496249954970904999",
+      "id": "art-top-4250875982257329489",
       "category": "Jobs & Recruitment Desk",
-      "title": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts",
+      "title": "SSC GD Physical Result 2026 Out, Download Merit List PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SSC GD Physical Result 2026 Out, Download Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1920856513850250233",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BRAUSS Recruitment 2026 – Apply Offline for 2 Field Workers, Computer Operator Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BRAUSS Recruitment 2026 – Apply Offline for 2 Field Workers, Computer Operator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5693981105182388645",
+      "id": "art-top-4498884598252034109",
       "category": "Jobs & Recruitment Desk",
-      "title": "Triveni Bakri Mahila Producer Company Recruitment 2026 – Apply Offline for 2 Accountant, CEO Posts",
+      "title": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 (Dec 24)",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Triveni Bakri Mahila Producer Company Recruitment 2026 – Apply Offline for 2 Accountant, CEO Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 (Dec 24). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Source: Shiksha.com",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6158937619205817005",
+      "id": "art-top-6337832223144397370",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Kanpur Senior Project Manager (Physics) Recruitment 2026 – Apply Online",
+      "title": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Kanpur Senior Project Manager (Physics) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Source: Career Power",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1244350489445673022",
+      "id": "art-top-7780094612058545925",
       "category": "Jobs & Recruitment Desk",
-      "title": "TNJFU Farm Manager Recruitment 2026 – Apply Online",
+      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNJFU Farm Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4663574883427874349",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ICSIL Recruitment 2026 – Apply Online for 36 Photographer, Assistant Information Officer Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICSIL Recruitment 2026 – Apply Online for 36 Photographer, Assistant Information Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1674379576677931189",
+      "id": "art-top-9188889428932315830",
       "category": "Jobs & Recruitment Desk",
-      "title": "MPA Hindi Translator Recruitment 2026 – Apply Online",
+      "title": "RRB NTPC Graduate 2026 CBT 1 Exam Analysis (Dec 23) OUT: Check All Shift Review & Difficulty Level",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPA Hindi Translator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate 2026 CBT 1 Exam Analysis (Dec 23) OUT: Check All Shift Review & Difficulty Level. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Source: Shiksha.com",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6384149652502875069",
-      "category": "Admit Cards & Exam Desk",
-      "title": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-6670557477748937411",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Indian Navy SSC Officer Recruitment 2026 Out, Apply Online for 270 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Indian Navy SSC Officer Recruitment 2026 Out, Apply Online for 270 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 5 hours ago"
+        "Source: Adda247",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1822132105054451809",
+      "id": "art-top-5649701468609371273",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Career Power",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-1784320283125725822",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -361,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9168372002214590370",
+      "id": "art-edt-3642749866606358567",
+      "category": "Admit Cards & Exam Desk",
+      "title": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8507535813976510722",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6989970052199343494",
+      "id": "art-edt-47340118561834887",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO admit card 2026 released at jkb.bank.in: Check direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8690155559718936948",
+      "id": "art-edt-563511925434999402",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO admit card 2026 out at jkb.bank.in; prelims from Dec 31",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2592075284011139484",
+      "id": "art-edt-3277705712047598998",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,79 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4453564367805531614",
+      "id": "art-eco-4376494234744627731",
       "category": "Economy & Industry Hiring",
-      "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
+      "title": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Core",
+      "body": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 8 hours ago"
+        "Source: The Core",
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-3898736617709562757",
+      "id": "art-eco-8910075481578973213",
       "category": "Economy & Industry Hiring",
-      "title": "AI poses job risks for junior IT engineers, customer support staff: Govt",
+      "title": "Minimum Salary Changes Announced",
       "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "AI poses job risks for junior IT engineers, customer support staff: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 4 hours ago"
+        "Source: Fragomen",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-2284358799117884502",
+      "id": "art-eco-2205711475861054237",
       "category": "Economy & Industry Hiring",
-      "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
+      "title": "Budget 2027: Freelancing On The Side Of Your Job? What's Allowed, And How It's Taxed",
       "tag": "REPORTED",
-      "sources": "Open Magazine",
-      "body": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV Profit",
+      "body": "Budget 2027: Freelancing On The Side Of Your Job? What's Allowed, And How It's Taxed. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Open Magazine",
-        "Timeline: 15 hours ago"
+        "Source: NDTV Profit",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-1819794262443764356",
+      "id": "art-eco-3320734573128910418",
       "category": "Economy & Industry Hiring",
-      "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
+      "title": "AI job cuts looked cheap on paper — Until companies went looking to rehire staff",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "The first-job crisis is bigger than layoffs: Why young grads are losing out today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Financial Express",
+      "body": "AI job cuts looked cheap on paper — Until companies went looking to rehire staff. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
+        "Source: The Financial Express",
         "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-9122762305541247418",
+      "id": "art-eco-1613980114296662862",
       "category": "Economy & Industry Hiring",
-      "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
+      "title": "IBM US Visa Shake-Up: Indian Employees Face Job Loss, Huge Pay Cuts",
       "tag": "REPORTED",
-      "sources": "Firstpost",
-      "body": "Trump moves to curb US job offshoring: What it means for India's GCC boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "IBM US Visa Shake-Up: Indian Employees Face Job Loss, Huge Pay Cuts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Firstpost",
+        "Source: NDTV",
         "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-3871583916042827764",
+      "id": "art-eco-8970764260016668861",
       "category": "Economy & Industry Hiring",
-      "title": "PepsiCo India’s business ecosystem supports over 1.58 lakh jobs, says study",
+      "title": "IIT Madras Placement: Andhra village student Vedmanvit Reddy bags ₹2.25 crore package from IMC Quant",
       "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "PepsiCo India’s business ecosystem supports over 1.58 lakh jobs, says study. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Education Times",
+      "body": "IIT Madras Placement: Andhra village student Vedmanvit Reddy bags ₹2.25 crore package from IMC Quant. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: HR Katha",
-        "Timeline: 5 hours ago"
+        "Source: Education Times",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-7001630849227875092",
+      "id": "art-gov-4563883666283156525",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8794221119190197247",
+      "id": "art-gov-2399113539453405834",
       "category": "Governance & Schemes Desk",
       "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5600135116703968397",
+      "id": "art-gov-2913553433653041120",
       "category": "Governance & Schemes Desk",
       "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7718184373188462174",
+      "id": "art-gov-5835724761541408791",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4260184467029210023",
+      "id": "art-gov-6030684107554959461",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5461219101230495295",
+      "id": "art-gov-8735641963194246999",
       "category": "Governance & Schemes Desk",
       "title": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts",
       "tag": "CONFIRMED",
