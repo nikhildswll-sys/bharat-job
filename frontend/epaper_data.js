@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Dhanlaxmi Bank Recruitment 2026: 3 Vacancies, Apply Online",
+    "title": "District Commissioner Kamrup Recruitment 2026: 18 Posts, Offline Form",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 25 December 2026",
-    "content": "Dhanlaxmi Bank Recruitment 2026: 3 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "District Commissioner Kamrup Recruitment 2026: 18 Posts, Offline Form. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-502816222348764836",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District Commissioner Kamrup Recruitment 2026: 18 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Commissioner Kamrup Recruitment 2026: 18 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7810738047981872623",
+      "id": "art-top-2276604316836065728",
       "category": "Jobs & Recruitment Desk",
       "title": "BRAUSS Recruitment 2026 – Apply Offline for 2 Field Workers, Computer Operator Posts",
       "tag": "CONFIRMED",
@@ -272,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7339388186431230292",
+      "id": "art-top-5099326919081464833",
       "category": "Jobs & Recruitment Desk",
       "title": "AMC Recruitment 2026: 7 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -280,25 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AMC Recruitment 2026: 7 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-557557587286669927",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Kanpur Senior Project Manager (Physics) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Kanpur Senior Project Manager (Physics) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6688877987547270252",
+      "id": "art-top-4812359298155328851",
       "category": "Jobs & Recruitment Desk",
       "title": "ICSIL Recruitment 2026 – Apply Online for 36 Photographer, Assistant Information Officer Posts",
       "tag": "CONFIRMED",
@@ -311,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2348865320581215229",
+      "id": "art-top-4348347496201312519",
       "category": "Jobs & Recruitment Desk",
       "title": "TNJFU Farm Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +298,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4425877064096663809",
+      "id": "art-top-1572117327866159894",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIT Rourkela Recruitment 2026: 3 Vacancies, Apply Online",
+      "title": "IIT Kanpur Senior Project Manager (Physics) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NIT Rourkela Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Kanpur Senior Project Manager (Physics) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6024352577467708086",
+      "id": "art-top-7911835351209511592",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SDDMASC Recruitment 2026: Walk-in for 19 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SDDMASC Recruitment 2026: Walk-in for 19 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5972906323313011847",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NLSIU Student Welfare Officer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NLSIU Student Welfare Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-3824379754317218465",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4682870394803974985",
+      "id": "art-edt-4274480340462263677",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -361,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5657580952061618882",
-      "category": "Admit Cards & Exam Desk",
-      "title": "J&K Bank PO admit card 2026 released at jkb.bank.in: Check direct link to download hall ticket here",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "J&K Bank PO admit card 2026 released at jkb.bank.in: Check direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5262699543925793147",
+      "id": "art-edt-5536116573133243244",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in",
       "tag": "REPORTED",
@@ -385,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8801826329048476322",
+      "id": "art-edt-4680006181447229644",
+      "category": "Admit Cards & Exam Desk",
+      "title": "J&K Bank PO admit card 2026 released at jkb.bank.in: Check direct link to download hall ticket here",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "J&K Bank PO admit card 2026 released at jkb.bank.in: Check direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8368463384761897320",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO admit card 2026 out at jkb.bank.in; prelims from Dec 31",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2363155111957152817",
+      "id": "art-edt-5711569312621336226",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,79 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6954106636034670511",
-      "category": "Economy & Industry Hiring",
-      "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4728732429803415977",
-      "category": "Economy & Industry Hiring",
-      "title": "AI poses job risks for junior IT engineers, customer support staff: Govt",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "AI poses job risks for junior IT engineers, customer support staff: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8808095318527935685",
-      "category": "Economy & Industry Hiring",
-      "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
-      "tag": "REPORTED",
-      "sources": "Open Magazine",
-      "body": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Open Magazine",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6468118947677184569",
-      "category": "Economy & Industry Hiring",
-      "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "The first-job crisis is bigger than layoffs: Why young grads are losing out today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8134093042216965005",
-      "category": "Economy & Industry Hiring",
-      "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
-      "tag": "REPORTED",
-      "sources": "Firstpost",
-      "body": "Trump moves to curb US job offshoring: What it means for India's GCC boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Firstpost",
-        "Timeline: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-9025314358721578879",
-      "category": "Economy & Industry Hiring",
-      "title": "PepsiCo India’s business ecosystem supports over 1.58 lakh jobs, says study",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "PepsiCo India’s business ecosystem supports over 1.58 lakh jobs, says study. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5054017668891122159",
+      "id": "art-gov-9141097444464573881",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
@@ -493,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8688448811148003180",
+      "id": "art-gov-5773811830193282561",
       "category": "Governance & Schemes Desk",
       "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
       "tag": "CONFIRMED",
@@ -505,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3057839478700829426",
+      "id": "art-gov-7986942143934059628",
       "category": "Governance & Schemes Desk",
       "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
       "tag": "CONFIRMED",
@@ -517,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3345984893262150534",
+      "id": "art-gov-6245548375878957115",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -529,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9192209989165803685",
+      "id": "art-gov-3419354363083598235",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -541,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8598791971032136614",
+      "id": "art-gov-2328196002842994214",
       "category": "Governance & Schemes Desk",
       "title": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts",
       "tag": "CONFIRMED",
@@ -549,7 +477,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 15 hours ago"
+        "Update: 16 hours ago"
       ]
     }
   ]

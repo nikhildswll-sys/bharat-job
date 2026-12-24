@@ -555,23 +555,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-rlbcau-14-12-2614-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "14/12/2614/12/2026",
-        "title": "RLBCAU",
-        "post_name": "RLBCAU Vacancy 2026 - 82 Professor, Associate Professor and More PostsRLBCAU Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 82 Posts",
-        "qualification": "82 Posts",
-        "last_date": "M.Phil/Ph.D",
-        "notification_url": "https://rlbcau.ac.in/wp-content/uploads/2026/11/Advt_09_26.pdf",
-        "apply_url": "https://rlbcau.ac.in",
-        "status": "Application Open"
-    },
-    {
         "id": "up-upprpb-10-12-2610-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -586,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH",
         "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
         "apply_url": "https://uppbpb.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-district-programme-officer-saharanp-09-12-2609-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "09/12/2609/12/2026",
+        "title": "District Programme Officer Saharanpur",
+        "post_name": "District Programme Officer Saharanpur Vacancy 2026 - 472 Anganwadi Sahayika PostsDistrict Programme Officer Saharanpur Anganwadi Sahayika Vacancy 2026",
+        "vacancies": "Anganwadi Sahayika – 472 Posts",
+        "qualification": "472 Posts",
+        "last_date": "12TH, Graduate, Post Graduate, Intermediate",
+        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
+        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796730606.pdf",
         "status": "Application Open"
     },
     {
