@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-western-railway-24-12-2624-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "24/12/2624/12/2026",
+        "title": "Western Railway",
+        "post_name": "Western Railway Vacancy 2026 - 6473 Act Apprentice PostsWestern Railway Act Apprentice Vacancy 2026",
+        "vacancies": "Act Apprentice – 6473 Posts",
+        "qualification": "6473 Posts",
+        "last_date": "10TH, ITI, 12TH",
+        "notification_url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+        "apply_url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-sebi-23-12-2623-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1334,23 +1351,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976016218652.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976016218652.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-collector-office-chhatrapati-sambha-18-12-2618-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "18/12/2618/12/2026",
-        "title": "Collector Office Chhatrapati Sambhajinagar",
-        "post_name": "Collector Office Chhatrapati Sambhajinagar Vacancy 2026 - 282 Revenue Servant (Kotwal) PostsCollector Office Chhatrapati Sambhajinagar Revenue Servant (Kotwal) Vacancy 2026",
-        "vacancies": "Revenue Servant (Kotwal) – 282 Posts",
-        "qualification": "282 Posts",
-        "last_date": "4th",
-        "notification_url": "https://cdn.s3waas.gov.in/s318d8042386b79e2c279fd162df0205c8/uploads/2026/12/17975975186811.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s318d8042386b79e2c279fd162df0205c8/uploads/2026/12/17975975186811.pdf",
         "status": "Application Open"
     },
     {
