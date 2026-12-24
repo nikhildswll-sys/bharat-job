@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5005412766872634779",
+      "id": "art-top-5946591870570029980",
       "category": "Jobs & Recruitment Desk",
       "title": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9207243972683126019",
+      "id": "art-top-1820237498379743482",
       "category": "Jobs & Recruitment Desk",
       "title": "WMD Uttarakhand Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WMD Uttarakhand Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2893240818773644740",
+      "id": "art-top-5891169817183593951",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AMC Recruitment 2026: 7 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AMC Recruitment 2026: 7 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6176363448721435713",
       "category": "Jobs & Recruitment Desk",
       "title": "BRAUSS Recruitment 2026 – Apply Offline for 2 Field Workers, Computer Operator Posts",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4876715691499288452",
+      "id": "art-top-9221627189271024484",
       "category": "Jobs & Recruitment Desk",
       "title": "Triveni Bakri Mahila Producer Company Recruitment 2026 – Apply Offline for 2 Accountant, CEO Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7679246649869887598",
+      "id": "art-top-6502316744851313363",
       "category": "Jobs & Recruitment Desk",
       "title": "TNJFU Farm Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8521863481689128611",
+      "id": "art-top-6974792712169012173",
       "category": "Jobs & Recruitment Desk",
       "title": "ICSIL Recruitment 2026 – Apply Online for 36 Photographer, Assistant Information Officer Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6002907146208591805",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPA Hindi Translator Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPA Hindi Translator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5797409942792988200",
+      "id": "art-edt-2054619309551115115",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7241253067252617529",
+      "id": "art-edt-720150779327555823",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-108763218940142327",
+      "id": "art-edt-3872638811277180624",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5723499705576214668",
+      "id": "art-edt-2731277631836377648",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO admit card 2026 released at jkb.bank.in: Check direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8735995141657499713",
-      "category": "Admit Cards & Exam Desk",
-      "title": "J&K Bank PO admit card 2026 out at jkb.bank.in; prelims from Dec 31",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "J&K Bank PO admit card 2026 out at jkb.bank.in; prelims from Dec 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Published: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-915850057847880920",
+      "id": "art-edt-7408481405580974710",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6373929774287643439",
+      "id": "art-edt-1153057944114553744",
+      "category": "Admit Cards & Exam Desk",
+      "title": "J&K Bank PO admit card 2026 out at jkb.bank.in; prelims from Dec 31",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "J&K Bank PO admit card 2026 out at jkb.bank.in; prelims from Dec 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9067758993702557998",
       "category": "Economy & Industry Hiring",
       "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4650568324225398895",
+      "id": "art-eco-4437899118188946055",
       "category": "Economy & Industry Hiring",
       "title": "Trump Orders Review Of US White-Collar Jobs Moving Overseas: Why India Could Feel The Impact | World News",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Trump Orders Review Of US White-Collar Jobs Moving Overseas: Why India Could Feel The Impact | World News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: News18",
-        "Timeline: 29 minutes ago"
+        "Timeline: 40 minutes ago"
       ]
     },
     {
-      "id": "art-eco-3423760684586424512",
+      "id": "art-eco-2871375688208683458",
       "category": "Economy & Industry Hiring",
       "title": "AI poses job risks for junior IT engineers, customer support staff: Govt",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4602601521989097671",
+      "id": "art-eco-8280593749781145234",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3336069393317738543",
+      "id": "art-eco-1729853072934422737",
       "category": "Economy & Industry Hiring",
       "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8400638137733053357",
+      "id": "art-eco-7625400781652884555",
       "category": "Economy & Industry Hiring",
       "title": "PepsiCo India’s business ecosystem supports over 1.58 lakh jobs, says study",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4093082594157871764",
+      "id": "art-gov-1001531450115303872",
       "category": "Governance & Schemes Desk",
-      "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
+      "title": "PIB Backgrounder",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Press Information Bureau",
+      "body": "PIB Backgrounder. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: Press Information Bureau",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8905309622635728991",
+      "category": "Governance & Schemes Desk",
+      "title": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra",
+      "tag": "CONFIRMED",
+      "sources": "DD News",
+      "body": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: DD News",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1624936508190569458",
+      "category": "Governance & Schemes Desk",
+      "title": "Mission YUVA Has Potential to Empower Youth, Establish Viable Enterprises: CM Omar Abdullah",
+      "tag": "CONFIRMED",
+      "sources": "Kashmir Life",
+      "body": "Mission YUVA Has Potential to Empower Youth, Establish Viable Enterprises: CM Omar Abdullah. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Kashmir Life",
         "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-4306024138941857841",
+      "id": "art-gov-1365409763491839391",
       "category": "Governance & Schemes Desk",
-      "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
+      "title": "Deputy President Kithure Kindiki has said the government was focused on creating opportunities for young people to access business capital, employment and sustainable livelihoods.\n\nSpeaking during a Christmas lunch with neighbours at Irunduni in Tharaka Nithi County, DP said, “We in government are planning how to ensure young people get jobs and money to sustain themselves through NYOTA Phase Two and AGPO grants to build their lives and build our economy.”",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "SEBI Grade A 2026: 184 Posts, Apply From January 29. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Facebook",
+      "body": "Deputy President Kithure Kindiki has said the government was focused on creating opportunities for young people to access business capital, employment and sustainable livelihoods.\n\nSpeaking during a Christmas lunch with neighbours at Irunduni in Tharaka Nithi County, DP said, “We in government are planning how to ensure young people get jobs and money to sustain themselves through NYOTA Phase Two and AGPO grants to build their lives and build our economy.”. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 12 hours ago"
+        "Source: Facebook",
+        "Update: 42 minutes ago"
       ]
     },
     {
-      "id": "art-gov-3009743271572176243",
+      "id": "art-gov-4503780270624509036",
       "category": "Governance & Schemes Desk",
-      "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
+      "title": "Over 3.25 crore women have applied for CM Kamal: UP government",
+      "tag": "CONFIRMED",
+      "sources": "ET Government",
+      "body": "Over 3.25 crore women have applied for CM Kamal: UP government. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ET Government",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9067063012876572086",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Lekhpal Recruitment 2026: CM Yogi Adityanath To Hand Over Appointment Letters To 7,890 Candidates Today",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UP Lekhpal Recruitment 2026: CM Yogi Adityanath To Hand Over Appointment Letters To 7,890 Candidates Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7242116112724795712",
-      "category": "Governance & Schemes Desk",
-      "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4092711461660604484",
-      "category": "Governance & Schemes Desk",
-      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
-      "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Indian Masterminds",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1493697990283540463",
-      "category": "Governance & Schemes Desk",
-      "title": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 17 hours ago"
+        "Update: 14 hours ago"
       ]
     }
   ]
