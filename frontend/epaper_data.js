@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8213041885595854585",
+      "id": "art-top-8911686499298574917",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS New Delhi Attendant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS New Delhi Attendant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7384596288754814068",
+      "id": "art-top-1868669464109015038",
       "category": "Jobs & Recruitment Desk",
       "title": "IIFT Recruitment 2026 – Apply Online for 4 Computer Programmer, Network Manager Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2503156661180189066",
+      "id": "art-top-6118516807576616525",
       "category": "Jobs & Recruitment Desk",
       "title": "Coimbatore Medical College Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Coimbatore Medical College Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3619203187785287105",
+      "id": "art-top-5754855272472610898",
       "category": "Jobs & Recruitment Desk",
       "title": "NEIGRIHMS Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEIGRIHMS Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2447862541272748995",
+      "id": "art-top-2885003726282027892",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Senior Consultant (Medical) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Senior Consultant (Medical) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 50 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8209825174974372347",
+      "id": "art-top-8769953651652376477",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Silchar Project Associate I (Mechanical Engineering) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIT Silchar Project Associate I (Mechanical Engineering) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4110837366004835816",
+      "id": "art-top-8521580911467059609",
       "category": "Jobs & Recruitment Desk",
       "title": "PU Guest Faculty (Health and Wellness) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8240237017155932953",
+      "id": "art-edt-8943076114807501727",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7101687300834298636",
+      "id": "art-edt-8236456623670947845",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO Admit Card 2026 OUT: Check Hall Ticket Download Link and More Details Here",
       "tag": "REPORTED",
@@ -361,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6218492132333359529",
-      "category": "Admit Cards & Exam Desk",
-      "title": "XAT 2027 admit card likely to be out today: Here's how to check and download",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "XAT 2027 admit card likely to be out today: Here's how to check and download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8864013844183905099",
+      "id": "art-edt-5385658618538836065",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
       "tag": "REPORTED",
@@ -385,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6178164481992159133",
+      "id": "art-edt-937103200023206882",
+      "category": "Admit Cards & Exam Desk",
+      "title": "XAT 2027 admit card likely to be out today: Here's how to check and download",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "XAT 2027 admit card likely to be out today: Here's how to check and download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3702235885267703766",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2026 Out, Direct Download Link Here",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8595208675209461877",
+      "id": "art-edt-1114725861805124293",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
+      "title": "NIFT Admit Card 2027 to Be Released on January 4 at exams.nta.nic.in; How Early Is It Compared to Last Year?",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Shiksha.com",
+      "body": "NIFT Admit Card 2027 to Be Released on January 4 at exams.nta.nic.in; How Early Is It Compared to Last Year?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
+        "Source: Shiksha.com",
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-9002480806272654426",
+      "id": "art-eco-3523935328368717809",
       "category": "Economy & Industry Hiring",
       "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1205634902778028238",
+      "id": "art-eco-725450116051845835",
       "category": "Economy & Industry Hiring",
       "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "The first-job crisis is bigger than layoffs: Why young grads are losing out today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-5109829945853653573",
+      "id": "art-eco-4376392608636285888",
       "category": "Economy & Industry Hiring",
       "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2889217644000022421",
+      "id": "art-eco-2385712719922468356",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-989112908987760568",
+      "id": "art-eco-6161195436162002582",
       "category": "Economy & Industry Hiring",
       "title": "India's First Telecom Manufacturing Zone In Gwalior To Create 18,000 Jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5083593281768706571",
+      "id": "art-eco-3788709941029938784",
       "category": "Economy & Industry Hiring",
       "title": "Gadkari Rules Out Driverless Cars In India, Flags Job Loss Concerns",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1393616907221794712",
+      "id": "art-gov-4809700234233683030",
       "category": "Governance & Schemes Desk",
       "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2694908775192485748",
+      "id": "art-gov-5382968702467024820",
       "category": "Governance & Schemes Desk",
       "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2518448618402372885",
+      "id": "art-gov-4179317881638654115",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4637163817433323389",
+      "id": "art-gov-4700103006209379226",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5901617063061596122",
+      "id": "art-gov-7432814757234290383",
       "category": "Governance & Schemes Desk",
       "title": "UP Teacher Recruitment: Aspirants Protest in Lucknow, Demand Hiring Against 60,958 Vacancies",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7922572314986705544",
+      "id": "art-gov-1228526662874140217",
       "category": "Governance & Schemes Desk",
       "title": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts",
       "tag": "CONFIRMED",
