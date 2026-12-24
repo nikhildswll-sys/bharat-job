@@ -2,6 +2,7 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "up-cm-kamal-yojana",
+    "indian-navy-ssc-officer-january-2028-batch",
     "haryana-htet-2027",
     "rrb-group-d-2027",
     "rrc-wr-apprentice-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-coast-guard-01-2028-batch",
     "indian-navy-102-b-tech-july-2027",
     "asrb-icar-technical-assistant-2026",
-    "bank-of-maharashtra-generalist-officer-2026",
-    "bpsc-agriculture-various-post-2026"
+    "bank-of-maharashtra-generalist-officer-2026"
   ],
   "admit_cards": [
     "upsc-principal-2026",
@@ -107,8 +107,8 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
-    "kvs-class-1",
     "up-cm-kamal-yojana",
+    "kvs-class-1",
     "bseb-deled",
     "nta-cmat",
     "nta-jee-mains-session-i",
