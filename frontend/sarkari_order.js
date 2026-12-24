@@ -48,11 +48,11 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-lower-pcs-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "bpsc-71th-2026",
-    "sci-senior-personal-assistant-oct26",
     "railway-rrb-station-master-2026",
     "ctet-december-2024",
     "rpsc-apo-19-2024",
-    "rrb-isolated-categories-2026"
+    "rrb-isolated-categories-2026",
+    "rssb-cet-graduate-level-july26"
   ],
   "results": [
     "upsssc-regional-youth-welfare-officer-2026",
@@ -82,6 +82,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-airforce-agniveer-vayu-intake-02-2027"
   ],
   "answer_keys": [
+    "supreme-court-assistant",
     "upsssc-vidhan-bhawan-guard-fire-guard",
     "upsssc-auditor-assistant-accountant",
     "upsssc-veterinary-pharmacist",
@@ -95,8 +96,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-ssc-cpo-si-sep26",
     "ncl-foreman",
     "bhel-artisan-various-trade-post",
-    "bihar-bssc-stenographer-recruitment-2025-chk",
-    "allahabad-high-court-ro-aro-ca"
+    "bihar-bssc-stenographer-recruitment-2025-chk"
   ],
   "syllabus": [
     "ctet-september",
