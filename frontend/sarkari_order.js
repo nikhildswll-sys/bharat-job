@@ -55,6 +55,8 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026"
   ],
   "results": [
+    "upsssc-regional-youth-welfare-officer-2026",
+    "upsssc-sports-directorate-2026",
     "ssc-junior-engineer-je-2025",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "upsssc-aa-auditor-03-exam-2024",
@@ -77,9 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "railwayicfapprentice",
     "ssc-mts-havaldar-2026",
     "airforce-group-y-medical-assistant-airmen-intake-02-2027",
-    "indian-airforce-agniveer-vayu-intake-02-2027",
-    "ibps-rrb-15th-2026",
-    "uptet-2027-feb-exam"
+    "indian-airforce-agniveer-vayu-intake-02-2027"
   ],
   "answer_keys": [
     "upsssc-vidhan-bhawan-guard-fire-guard",
