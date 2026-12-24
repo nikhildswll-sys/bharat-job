@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Coimbatore Medical College Recruitment 2026: 5 Vacancies, Apply Online",
+    "title": "OSSC CGL Vacancy 2027 Announced for 1144 Posts, Indicative Notification Out, Check Details",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 24 December 2026",
-    "content": "Coimbatore Medical College Recruitment 2026: 5 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 24 December 2026",
+    "content": "OSSC CGL Vacancy 2027 Announced for 1144 Posts, Indicative Notification Out, Check Details. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4684216284134663233",
+      "id": "art-top-2150438192747883636",
       "category": "Jobs & Recruitment Desk",
-      "title": "NHM-TN Recruitment 2026 – Apply Offline for 15 Therapeutic Assistant, Multipurpose Worker Posts",
+      "title": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NHM-TN Recruitment 2026 – Apply Offline for 15 Therapeutic Assistant, Multipurpose Worker Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Career Power",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7738355392795842650",
+      "id": "art-top-5897517359096948673",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIFT Recruitment 2026: 4 Computer Programmer & Network Manager Posts",
+      "title": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIFT Recruitment 2026: 4 Computer Programmer & Network Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Source: Adda247",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5023775930845242818",
+      "id": "art-top-6547142558558917048",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Rajkot Recruitment 2026: 34 Vacancies, Apply Online",
+      "title": "RRB NTPC Graduate 2026 CBT 1 Exam Analysis (Dec 23) OUT: Check All Shift Review & Difficulty Level",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Rajkot Recruitment 2026: 34 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate 2026 CBT 1 Exam Analysis (Dec 23) OUT: Check All Shift Review & Difficulty Level. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Source: Shiksha.com",
+        "Reported: 23 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1263087328156582323",
+      "id": "art-top-3649284030067110190",
       "category": "Jobs & Recruitment Desk",
-      "title": "NEIGRIHMS Recruitment 2026: Walk-in for 3 Vacancies",
+      "title": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC)",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NEIGRIHMS Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2570721508741979669",
+      "id": "art-top-1895050932465248111",
       "category": "Jobs & Recruitment Desk",
-      "title": "University of Allahabad Research Assistant (RA) Recruitment 2026: Apply Offline",
+      "title": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "University of Allahabad Research Assistant (RA) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC Graduate Final Result 2026 Out, CEN 06/2025 Score Card & Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Source: Career Power",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1438138716270601600",
+      "id": "art-top-5933142748745677298",
       "category": "Jobs & Recruitment Desk",
-      "title": "Department of Fisheries Deputy Director (Civil Engineering) Recruitment 2026: Apply Offline",
+      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Department of Fisheries Deputy Director (Civil Engineering) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Source: Adda247",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2577207500721459408",
+      "id": "art-top-5754861810141485519",
       "category": "Jobs & Recruitment Desk",
-      "title": "ACIC-PUSH Recruitment 2026: 6 Vacancies, Apply Online",
+      "title": "UIIC Assistant Cut Off 2026, Check Previous Year Cut Off and Prelims and Mains Exam",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ACIC-PUSH Recruitment 2026: 6 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "UIIC Assistant Cut Off 2026, Check Previous Year Cut Off and Prelims and Mains Exam. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 29 minutes ago",
+        "Source: Adda247",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-20161571953538833",
+      "id": "art-edt-445438042480782730",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2950803594919090273",
+      "id": "art-edt-5908046199017925571",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO Admit Card 2026 OUT: Check Hall Ticket Download Link and More Details Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7827754252201211473",
+      "id": "art-edt-8000234441098564095",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: Here's how to check and download",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7030186636060106114",
+      "id": "art-edt-6544224777240599633",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8838490539540588343",
+      "id": "art-edt-1163079118910267528",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2026 Out, Direct Download Link Here",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSC Principal and Vice Principal Admit Card 2026 Out, Direct Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Career Power",
-        "Published: 29 minutes ago"
+        "Published: 39 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5384163741788175809",
+      "id": "art-edt-5531259929797406469",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-504160000645549671",
+      "id": "art-eco-1889789532362943431",
       "category": "Economy & Industry Hiring",
       "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6446842508485355",
+      "id": "art-eco-7652068647136269403",
+      "category": "Economy & Industry Hiring",
+      "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 17 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-4794516157670894965",
       "category": "Economy & Industry Hiring",
       "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5401575734308740027",
+      "id": "art-eco-4122321680715088648",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6418466592884224462",
+      "id": "art-eco-1877699713504098359",
       "category": "Economy & Industry Hiring",
       "title": "Gadkari Rules Out Driverless Cars In India, Flags Job Loss Concerns",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5424215816269627034",
+      "id": "art-eco-1688066553389179810",
       "category": "Economy & Industry Hiring",
       "title": "State can’t exploit workers for decades under ‘temporary employment’ label: Supreme Court | India News",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2552449850156382373",
-      "category": "Economy & Industry Hiring",
-      "title": "Year Ender 2026: From Remote Work To AI Hiring, How Careers In India Changed In Five Years",
-      "tag": "REPORTED",
-      "sources": "News18",
-      "body": "Year Ender 2026: From Remote Work To AI Hiring, How Careers In India Changed In Five Years. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: News18",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-8886887660414399453",
+      "id": "art-gov-5307384928355215513",
       "category": "Governance & Schemes Desk",
       "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6599009860022072863",
+      "id": "art-gov-5272982835085859838",
       "category": "Governance & Schemes Desk",
       "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1698244957186686203",
+      "id": "art-gov-7155527100299096499",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5668309792960355512",
+      "id": "art-gov-5482295730741046027",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8643176847201945306",
+      "id": "art-gov-8220071328809994051",
       "category": "Governance & Schemes Desk",
       "title": "UP Teacher Recruitment: Aspirants Protest in Lucknow, Demand Hiring Against 60,958 Vacancies",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7308001246479249779",
+      "id": "art-gov-3878555933736186251",
       "category": "Governance & Schemes Desk",
       "title": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts",
       "tag": "CONFIRMED",
