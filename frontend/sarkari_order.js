@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026"
   ],
   "results": [
+    "delhi-high-court-spa-pa-2026",
     "upsssc-regional-youth-welfare-officer-2026",
     "upsssc-sports-directorate-2026",
     "ssc-junior-engineer-je-2025",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "railwayicfapprentice",
     "ssc-mts-havaldar-2026",
     "airforce-group-y-medical-assistant-airmen-intake-02-2027",
-    "indian-airforce-agniveer-vayu-intake-02-2027",
-    "ibps-rrb-15th-2026"
+    "indian-airforce-agniveer-vayu-intake-02-2027"
   ],
   "answer_keys": [
     "jhtet-online-form",
