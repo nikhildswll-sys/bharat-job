@@ -1,9 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "rrc-wr-apprentice-2027",
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
+    "rrc-wr-apprentice-2027",
     "upsc-nda-na-i-2027",
     "upsc-cds-i-2027",
     "rbi-officer-grade-a-2026",
@@ -81,6 +81,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-airforce-agniveer-vayu-intake-02-2027"
   ],
   "answer_keys": [
+    "jhtet-online-form",
     "supreme-court-assistant",
     "upsssc-vidhan-bhawan-guard-fire-guard",
     "upsssc-auditor-assistant-accountant",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-pet",
     "2026-ssc-cpo-si-sep26",
     "ncl-foreman",
-    "bhel-artisan-various-trade-post",
-    "bihar-bssc-stenographer-recruitment-2025-chk"
+    "bhel-artisan-various-trade-post"
   ],
   "syllabus": [
     "ctet-september",
