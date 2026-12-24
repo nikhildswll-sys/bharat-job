@@ -107,6 +107,7 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
+    "kvs-class-1",
     "up-cm-kamal-yojana",
     "bseb-deled",
     "nta-cmat",
@@ -120,7 +121,6 @@ window.SARKARI_SLUG_ORDER = {
     "bcece-online-mop-up-counselling",
     "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
     "up-polytechnic-jeecup-online-counseling",
-    "muit-diploma-admissions-online-form",
-    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form"
+    "muit-diploma-admissions-online-form"
   ]
 };
