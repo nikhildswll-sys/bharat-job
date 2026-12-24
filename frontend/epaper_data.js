@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "NMDC-CMDC Recruitment 2026: 55 Vacancies, Apply Online",
+    "title": "Karnataka PU Lecturer Recruitment 2026: Last Date to Apply for 814 Vacancies Tomorrow, Check Eligibility & Direct Link Here",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 24 December 2026",
-    "content": "NMDC-CMDC Recruitment 2026: 55 Vacancies, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Jagran Josh • 24 December 2026",
+    "content": "Karnataka PU Lecturer Recruitment 2026: Last Date to Apply for 814 Vacancies Tomorrow, Check Eligibility & Direct Link Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,170 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2632428405581786004",
+      "id": "art-top-3756206414772819229",
       "category": "Jobs & Recruitment Desk",
-      "title": "NPC Project Executive Recruitment 2026 – Apply Online",
+      "title": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC)",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NPC Project Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5154419257510443933",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Jodhpur Project Research Scientist I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Jodhpur Project Research Scientist I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4617384728878822196",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AUS Project Associate Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AUS Project Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-427614252376602545",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IISER Pune Project Associate-II Recruitment 2026 – Apply Online for 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IISER Pune Project Associate-II Recruitment 2026 – Apply Online for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7035850325882639440",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Hindu College Assistant Professor (Botany) Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Hindu College Assistant Professor (Botany) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4770474633509705260",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ICAR-CRRI Agricultural Field Operator Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICAR-CRRI Agricultural Field Operator Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-700466220134166401",
-      "category": "Jobs & Recruitment Desk",
-      "title": "OSSC CGL Recruitment 2026 - 1,133 Group B and C Posts Notification Out",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "OSSC CGL Recruitment 2026 - 1,133 Group B and C Posts Notification Out. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 44 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5168569767492290112",
-      "category": "Admit Cards & Exam Desk",
-      "title": "XAT 2027 admit card likely to be out today: How to check and download",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "XAT 2027 admit card likely to be out today: How to check and download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2526314924120314535",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NIFT Admit Card 2027 to Be Released on January 4 at exams.nta.nic.in; How Early Is It Compared to Last Year?",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "NIFT Admit Card 2027 to Be Released on January 4 at exams.nta.nic.in; How Early Is It Compared to Last Year?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8833636489120286097",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RPSC APO Mains Admit Card 2026 OUT: Download Assistant Prosecution Officer Hall Ticket PDF Link Here",
-      "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "RPSC APO Mains Admit Card 2026 OUT: Download Assistant Prosecution Officer Hall Ticket PDF Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 52 minutes ago"
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7097792731945622031",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-5576038361450522813",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ICAR Technical Assistant Recruitment 2026: Last Date To Apply Online For 1,393 Posts Extended Till 6 January, Check More Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "ICAR Technical Assistant Recruitment 2026: Last Date To Apply Online For 1,393 Posts Extended Till 6 January, Check More Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 2 hours ago"
+        "Source: Jagran Josh",
+        "Reported: 18 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7176366384872864260",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CG State Power Company admit card 2026 out: Download hall ticket for CBT from December 28; check shift timings and exam day rules",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "CG State Power Company admit card 2026 out: Download hall ticket for CBT from December 28; check shift timings and exam day rules. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-3016806122739882421",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SEBI Grade A Recruitment 2026: Notification Out for 184 Assistant Manager Posts, Check Apply Online And All Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "SEBI Grade A Recruitment 2026: Notification Out for 184 Assistant Manager Posts, Check Apply Online And All Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 5 hours ago"
+        "Source: Jagran Josh",
+        "Reported: 20 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1491031639153229910",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-2487426264495906495",
+      "category": "Jobs & Recruitment Desk",
+      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
+        "Source: Jagran Josh",
+        "Reported: 21 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-eco-6470772590294656114",
+      "id": "art-top-1703240608798624253",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OICL AO Recruitment 2026: Short Notice Out for 596 Posts; Check Eligibility, Vacancy & Other Details",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "OICL AO Recruitment 2026: Short Notice Out for 596 Posts; Check Eligibility, Vacancy & Other Details. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5970192349151107227",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CRPF Paramedical Staff Recruitment 2027: Notification OUT for 502 Group B & C Posts; Check Eligibility & Other Details",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CRPF Paramedical Staff Recruitment 2027: Notification OUT for 502 Group B & C Posts; Check Eligibility & Other Details. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4439425631130103451",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NMDC-CMDC Recruitment 2026: 55 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NMDC-CMDC Recruitment 2026: 55 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-eco-3003730765148735874",
       "category": "Economy & Industry Hiring",
       "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
       "tag": "REPORTED",
@@ -421,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5238521486031342652",
+      "id": "art-eco-4781256975788481627",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
       "tag": "REPORTED",
@@ -429,11 +357,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Open Magazine",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-4353774760218928538",
+      "id": "art-eco-1930379047683127963",
+      "category": "Economy & Industry Hiring",
+      "title": "State can’t exploit workers for decades under ‘temporary employment’ label: Supreme Court | India News",
+      "tag": "REPORTED",
+      "sources": "Hindustan Times",
+      "body": "State can’t exploit workers for decades under ‘temporary employment’ label: Supreme Court | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Hindustan Times",
+        "Timeline: 24 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-9179435093979018712",
       "category": "Economy & Industry Hiring",
       "title": "Budget 2027: Moving India’s Employment Agenda From Job Creation To Job Readiness",
       "tag": "REPORTED",
@@ -445,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7268960573266429241",
-      "category": "Economy & Industry Hiring",
-      "title": "State can’t exploit workers for decades under ‘temporary employment’ label: Supreme Court | India News",
-      "tag": "REPORTED",
-      "sources": "Hindustan Times",
-      "body": "State can’t exploit workers for decades under ‘temporary employment’ label: Supreme Court | India News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Hindustan Times",
-        "Timeline: 14 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-8855280651933178294",
+      "id": "art-eco-496850235857446982",
       "category": "Economy & Industry Hiring",
       "title": "Return to India or leave IBM? The real cost of the company's H-1B decision",
       "tag": "REPORTED",
@@ -469,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4597836665128905901",
+      "id": "art-eco-940291347814950402",
       "category": "Economy & Industry Hiring",
       "title": "India startups cut nearly 6,400 jobs in 2026 as AI adoption reshapes the workforce",
       "tag": "REPORTED",
@@ -481,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2218098200604472412",
+      "id": "art-gov-5116901663030758663",
       "category": "Governance & Schemes Desk",
       "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
       "tag": "CONFIRMED",
@@ -489,11 +417,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 5 minutes ago"
+        "Update: 15 minutes ago"
       ]
     },
     {
-      "id": "art-gov-8276952128040212213",
+      "id": "art-gov-5529650414955988997",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8186099293631895911",
       "category": "Governance & Schemes Desk",
       "title": "UIIC Assistant Recruitment 2026: 400 Posts, Dates",
       "tag": "CONFIRMED",
@@ -505,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3728976572300340864",
+      "id": "art-gov-1483406998823779145",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -517,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2434160104678349746",
-      "category": "Governance & Schemes Desk",
-      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7939437098004008928",
+      "id": "art-gov-5225566278201670872",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -541,15 +469,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1304189211713839755",
+      "id": "art-gov-5379594403234657103",
       "category": "Governance & Schemes Desk",
-      "title": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate",
+      "title": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Kashmir Independent Media Service",
-      "body": "Crime Branch Jammu files chargesheet against former SI over forged EWS certificate. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Kashmir Independent Media Service",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 17 hours ago"
       ]
     }
   ]
