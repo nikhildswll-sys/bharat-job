@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "uiic-assistant-dec23",
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
     "allahabad-high-court-uphjs-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant-2026",
     "bank-of-maharashtra-generalist-officer-2026",
     "bpsc-agriculture-various-post-2026",
-    "bpsc-ageqd-2026",
-    "uksssc-graduate-level-recruitment-2026"
+    "bpsc-ageqd-2026"
   ],
   "admit_cards": [
     "upsc-principal-2026",
