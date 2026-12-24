@@ -55,6 +55,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-cet-graduate-level-july26"
   ],
   "results": [
+    "ssc-junior-engineer-je-2025",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "upsssc-aa-auditor-03-exam-2024",
     "upsssc-pharmacist-01-2026",
@@ -78,8 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "airforce-group-y-medical-assistant-airmen-intake-02-2027",
     "indian-airforce-agniveer-vayu-intake-02-2027",
     "ibps-rrb-15th-2026",
-    "uptet-2027-feb-exam",
-    "railway-rrb-alp-2026"
+    "uptet-2027-feb-exam"
   ],
   "answer_keys": [
     "upsssc-vidhan-bhawan-guard-fire-guard",
