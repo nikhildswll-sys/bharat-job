@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "SSC Mega Giveaway Event, Claim Free SSC & Railway Resources + Flat 50% Off",
+    "title": "SDDMASC Recruitment 2026: Walk-in for 19 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "PW • 24 December 2026",
-    "content": "SSC Mega Giveaway Event, Claim Free SSC & Railway Resources + Flat 50% Off. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 24 December 2026",
+    "content": "SDDMASC Recruitment 2026: Walk-in for 19 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7068321919772408142",
+      "id": "art-top-5516573196938036221",
       "category": "Jobs & Recruitment Desk",
-      "title": "OSSC CGL Vacancy 2027 Announced for 1144 Posts, Indicative Notification Out, Check Details",
+      "title": "NIT Rourkela Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "OSSC CGL Vacancy 2027 Announced for 1144 Posts, Indicative Notification Out, Check Details. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIT Rourkela Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-915127256558181307",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SMILE Council Recruitment 2026: 2 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SMILE Council Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8247585683228504354",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OPTCL Chief General Manager Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "OPTCL Chief General Manager Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7941979739876054963",
+      "id": "art-top-1505312410450237215",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 (Dec 24)",
+      "title": "CUJ Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Shiksha.com",
-      "body": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 (Dec 24). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "CUJ Recruitment 2026: Walk-in for 6 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Shiksha.com",
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8222384941951207685",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BRIC-IBSD Recruitment 2026: Walk-in for 3 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BRIC-IBSD Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5894089315085807864",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Calicut University Driver cum Office Attendant (Light Motor Vehicle) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Calicut University Driver cum Office Attendant (Light Motor Vehicle) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6068201139841257936",
+      "id": "art-top-4451028661134855566",
       "category": "Jobs & Recruitment Desk",
-      "title": "Indian Navy SSC Officer Recruitment 2026 Out, Apply Online for 270 Posts",
+      "title": "ICSIL Recruitment 2026: 36 Photographer & Assistant Information Officer Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Indian Navy SSC Officer Recruitment 2026 Out, Apply Online for 270 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "ICSIL Recruitment 2026: 36 Photographer & Assistant Information Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2475735601823977016",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Career Power",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1590751296474028907",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate 2026 CBT 1 Exam Analysis (Dec 23) OUT: Check All Shift Review & Difficulty Level",
-      "tag": "CONFIRMED",
-      "sources": "Shiksha.com",
-      "body": "RRB NTPC Graduate 2026 CBT 1 Exam Analysis (Dec 23) OUT: Check All Shift Review & Difficulty Level. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5489610202042568373",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6282634515218879222",
-      "category": "Jobs & Recruitment Desk",
-      "title": "OSSC CTSRE Notification 2026 Out for 294 JE Civil and Architectural Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "OSSC CTSRE Notification 2026 Out for 294 JE Civil and Architectural Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Career Power",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5817708870621962816",
+      "id": "art-edt-169342570225199801",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Added 6 New Exam Centres in 2026 to Ease Rush Ahead of 2027 Notification",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSC Added 6 New Exam Centres in 2026 to Ease Rush Ahead of 2027 Notification. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-4873592985447925986",
+      "id": "art-edt-3534623682611505724",
       "category": "Admit Cards & Exam Desk",
       "title": "Global Drone Summit 2027: Dates, Venue, Theme, Organisers and Key Highlights",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7959629644374088700",
+      "id": "art-edt-5189338028474988746",
       "category": "Admit Cards & Exam Desk",
       "title": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow, Check What Aspirants Can Expect",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PW UPSC Prarambh 3.0 2029 Launch Tomorrow, Check What Aspirants Can Expect. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 21 hours ago"
+        "Published: 22 hours ago"
       ]
     },
     {
-      "id": "art-edt-154933357483516301",
+      "id": "art-edt-602001041316950652",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC 72nd Prelims Exam Date 2027: Revised Schedule, Vacancy, Exam Pattern and Admit Card",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-771414777508509975",
+      "id": "art-edt-3318582961435966323",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 1 DV Schedule 2026 Out at tnpsc.gov.in: Download Details Schedule Notice PDF- Link Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7994463467339400066",
+      "id": "art-edt-7382984073983743784",
       "category": "Admit Cards & Exam Desk",
       "title": "TRTI CET Result 2026 OUT at cpetp.trti-maha.in, Download UPSC/MPSC/SSC/TET CET Merit List PDF - Link Here",
       "tag": "REPORTED",
@@ -409,147 +409,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5403862608500661868",
-      "category": "Economy & Industry Hiring",
-      "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7567216514834388035",
-      "category": "Economy & Industry Hiring",
-      "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "The first-job crisis is bigger than layoffs: Why young grads are losing out today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7310133497134066209",
-      "category": "Economy & Industry Hiring",
-      "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
-      "tag": "REPORTED",
-      "sources": "Firstpost",
-      "body": "Trump moves to curb US job offshoring: What it means for India's GCC boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Firstpost",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8591861673059765331",
-      "category": "Economy & Industry Hiring",
-      "title": "PepsiCo India’s business ecosystem supports over 1.58 lakh jobs, says study",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "PepsiCo India’s business ecosystem supports over 1.58 lakh jobs, says study. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: 55 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-2056303775524048409",
-      "category": "Economy & Industry Hiring",
-      "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
-      "tag": "REPORTED",
-      "sources": "Open Magazine",
-      "body": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Open Magazine",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4620857255368729012",
-      "category": "Economy & Industry Hiring",
-      "title": "Gadkari Rules Out Driverless Cars In India, Flags Job Loss Concerns",
-      "tag": "REPORTED",
-      "sources": "BW Auto World",
-      "body": "Gadkari Rules Out Driverless Cars In India, Flags Job Loss Concerns. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW Auto World",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4262424057200772960",
+      "id": "art-gov-9132893019932377919",
       "category": "Governance & Schemes Desk",
-      "title": "PIB Backgrounder",
-      "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "PIB Backgrounder. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Press Information Bureau",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2165481373929636529",
-      "category": "Governance & Schemes Desk",
-      "title": "Over 3.25 crore women have applied for CM Kamal: UP government",
-      "tag": "CONFIRMED",
-      "sources": "ET Government",
-      "body": "Over 3.25 crore women have applied for CM Kamal: UP government. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ET Government",
-        "Update: 14 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-6834311806137868846",
-      "category": "Governance & Schemes Desk",
-      "title": "2027 Assembly Elections: Congress to focus on youth, women, and farmers; organizational preparations in all 403 seats",
-      "tag": "CONFIRMED",
-      "sources": "The Statesman",
-      "body": "2027 Assembly Elections: Congress to focus on youth, women, and farmers; organizational preparations in all 403 seats. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Statesman",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2045387626944236909",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Lekhpal Recruitment 2026: CM Yogi Adityanath To Hand Over Appointment Letters To 7,890 Candidates Today",
+      "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "UP Lekhpal Recruitment 2026: CM Yogi Adityanath To Hand Over Appointment Letters To 7,890 Candidates Today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 8 hours ago"
+        "Update: 8 minutes ago"
       ]
     },
     {
-      "id": "art-gov-2843557044001206191",
+      "id": "art-gov-5557866770263944678",
       "category": "Governance & Schemes Desk",
-      "title": "Arunachal Governor calls for outcome-oriented governance",
+      "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
       "tag": "CONFIRMED",
-      "sources": "ET Government",
-      "body": "Arunachal Governor calls for outcome-oriented governance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "SEBI Grade A 2026: 184 Posts, Apply From January 29. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ET Government",
-        "Update: 5 hours ago"
+        "Source: AglaSem News",
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-2748894776266791518",
+      "id": "art-gov-2121963759675749686",
       "category": "Governance & Schemes Desk",
-      "title": "NPP Outlines Five-Year Development Agenda After Electoral Victory",
+      "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
       "tag": "CONFIRMED",
-      "sources": "Voice Gambia",
-      "body": "NPP Outlines Five-Year Development Agenda After Electoral Victory. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Voice Gambia",
-        "Update: 3 hours ago"
+        "Source: Jagran Josh",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-33255312344277745",
+      "category": "Governance & Schemes Desk",
+      "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7118000243776483787",
+      "category": "Governance & Schemes Desk",
+      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
+      "tag": "CONFIRMED",
+      "sources": "Indian Masterminds",
+      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Indian Masterminds",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3414563491108996098",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB JE CBT 2 Exam Date 2027: Test on January 19; Check CBT 1 Score Card by January 5, Keep Aadhaar Unlocked",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "RRB JE CBT 2 Exam Date 2027: Test on January 19; Check CBT 1 Score Card by January 5, Keep Aadhaar Unlocked. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 2 hours ago"
       ]
     }
   ]
