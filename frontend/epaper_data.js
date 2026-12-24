@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-76443455154397680",
+      "id": "art-top-2597429748827906937",
       "category": "Jobs & Recruitment Desk",
       "title": "NHSRC Sr. Graphic Designer Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NHSRC Sr. Graphic Designer Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1745803041365949869",
+      "id": "art-top-1210294045256071001",
       "category": "Jobs & Recruitment Desk",
       "title": "Hindu College Assistant Professor Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Hindu College Assistant Professor Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3314130554974396374",
+      "id": "art-top-7721167889919417724",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Jodhpur Project Research Scientist I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Jodhpur Project Research Scientist I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8628721001806352970",
+      "id": "art-top-6426091416826490013",
       "category": "Jobs & Recruitment Desk",
       "title": "Sikkim University Recruitment 2026: 71 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Sikkim University Recruitment 2026: 71 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3523552011348221170",
+      "id": "art-top-476371578121806956",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DUK Junior AI Developer Recruitment 2026: Walk-in for 2 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DUK Junior AI Developer Recruitment 2026: Walk-in for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3673409182581625945",
       "category": "Jobs & Recruitment Desk",
       "title": "ni-msme Faculty Associate Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -311,20 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3653544952295978716",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DUK Junior AI Developer Recruitment 2026: Walk-in for 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DUK Junior AI Developer Recruitment 2026: Walk-in for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7932449535135408458",
+      "id": "art-top-2557253940947220801",
       "category": "Jobs & Recruitment Desk",
       "title": "District Women and Child Development Office, Dharashiv Recruitment 2026: 6 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4020286107762112198",
+      "id": "art-edt-4334533943706623472",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT 2027 admit card likely to be out today: How to check and download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Business Standard",
-        "Published: 45 minutes ago"
+        "Published: 56 minutes ago"
       ]
     },
     {
-      "id": "art-edt-625034147480744409",
+      "id": "art-edt-7623185505532342800",
       "category": "Admit Cards & Exam Desk",
       "title": "NIFT Admit Card 2027 to Be Released on January 4 at exams.nta.nic.in; How Early Is It Compared to Last Year?",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIFT Admit Card 2027 to Be Released on January 4 at exams.nta.nic.in; How Early Is It Compared to Last Year?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 24 minutes ago"
+        "Published: 34 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5143396248611160179",
+      "id": "art-edt-668464674853668858",
       "category": "Admit Cards & Exam Desk",
       "title": "CSPTCL Admit Card 2026 Released at cspc.co.in, Download Exam Hall Ticket PDF Here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2693290859818110491",
+      "id": "art-edt-5433268583758268670",
       "category": "Admit Cards & Exam Desk",
       "title": "CG State Power Company admit card 2026 out: Download hall ticket for CBT from December 28; check shift timings and exam day rules",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-784203173433361777",
+      "id": "art-edt-2443323782103936794",
       "category": "Admit Cards & Exam Desk",
       "title": "GATE 2027 Admit Card, Exam City Date and Paper Schedule",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GATE 2027 Admit Card, Exam City Date and Paper Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education21",
-        "Published: 10 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-8330875212212434875",
+      "id": "art-edt-1199210835012018500",
       "category": "Admit Cards & Exam Desk",
       "title": "Odisha Police SI Admit Card 2026 out: Exam on December 26 and 27, check hall ticket download steps; direc",
       "tag": "REPORTED",
@@ -409,147 +409,147 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1974641253440388277",
+      "id": "art-eco-3162078173520105535",
       "category": "Economy & Industry Hiring",
-      "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
+      "title": "Minimum Salary Changes Announced",
       "tag": "REPORTED",
-      "sources": "Open Magazine",
-      "body": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Open Magazine",
-        "Timeline: 2 hours ago"
+        "Source: Fragomen",
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-8320721670688787891",
+      "id": "art-eco-4972600773615722235",
       "category": "Economy & Industry Hiring",
-      "title": "Trump moves to curb US job offshoring: What it means for India's GCC boom",
+      "title": "H-1B uncertainty drives up to 14,000 Indian techies back home in 2026—here’s the pay cut they are taking",
       "tag": "REPORTED",
-      "sources": "Firstpost",
-      "body": "Trump moves to curb US job offshoring: What it means for India's GCC boom. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "H-1B uncertainty drives up to 14,000 Indian techies back home in 2026—here’s the pay cut they are taking. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Firstpost",
-        "Timeline: 2 hours ago"
+        "Source: Livemint",
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-1359480251224470805",
+      "id": "art-eco-8837120566196081267",
       "category": "Economy & Industry Hiring",
-      "title": "Budget 2027: Moving India’s Employment Agenda From Job Creation To Job Readiness",
+      "title": "Young People Fear AI Is Taking Their Jobs. Mounting Evidence Suggests They’re Right.",
       "tag": "REPORTED",
-      "sources": "BW Businessworld",
-      "body": "Budget 2027: Moving India’s Employment Agenda From Job Creation To Job Readiness. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Insurance Journal",
+      "body": "Young People Fear AI Is Taking Their Jobs. Mounting Evidence Suggests They’re Right.. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BW Businessworld",
-        "Timeline: 3 hours ago"
+        "Source: Insurance Journal",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-2564619244204755977",
+      "id": "art-eco-4423412029256668856",
       "category": "Economy & Industry Hiring",
-      "title": "Growth, Greed, and the Great Indian Economy: Frontline's Best 2026 Economic Stories",
+      "title": "H-1B visa uncertainty: Up to 14,000 Indian tech professionals return home in 2026, face significant salary cuts",
       "tag": "REPORTED",
-      "sources": "Frontline Magazine",
-      "body": "Growth, Greed, and the Great Indian Economy: Frontline's Best 2026 Economic Stories. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "IBTimes India",
+      "body": "H-1B visa uncertainty: Up to 14,000 Indian tech professionals return home in 2026, face significant salary cuts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Frontline Magazine",
-        "Timeline: 17 hours ago"
+        "Source: IBTimes India",
+        "Timeline: 24 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1209386455674954072",
+      "id": "art-eco-5792792429271972959",
       "category": "Economy & Industry Hiring",
-      "title": "India startups cut nearly 6,400 jobs in 2026 as AI adoption reshapes the workforce",
+      "title": "India leads Asia-Pacific in hiring plans as voluntary attrition rises to 11.7%",
       "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "India startups cut nearly 6,400 jobs in 2026 as AI adoption reshapes the workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "HR Katha",
+      "body": "India leads Asia-Pacific in hiring plans as voluntary attrition rises to 11.7%. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 3 hours ago"
+        "Source: HR Katha",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-973460193295743376",
+      "id": "art-eco-4959702513347725522",
       "category": "Economy & Industry Hiring",
-      "title": "India's entertainment sector projected to generate 29.5 lakh jobs | Tap to know more | Inshorts",
+      "title": "One salary is no longer enough: Why India’s Gen Z is taking up second jobs, from Rapido rides to freelancing, just to make ends meet",
       "tag": "REPORTED",
-      "sources": "Inshorts",
-      "body": "India's entertainment sector projected to generate 29.5 lakh jobs | Tap to know more | Inshorts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Education Times",
+      "body": "One salary is no longer enough: Why India’s Gen Z is taking up second jobs, from Rapido rides to freelancing, just to make ends meet. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Inshorts",
-        "Timeline: 17 hours ago"
+        "Source: Education Times",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4454350286371140805",
+      "id": "art-gov-8600345675668265043",
       "category": "Governance & Schemes Desk",
-      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
+      "title": "Haryana involves students in budget-making; Rs 5,000-crore environmental initiative: Saini",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Daily Excelsior",
+      "body": "Haryana involves students in budget-making; Rs 5,000-crore environmental initiative: Saini. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 19 hours ago"
+        "Source: Daily Excelsior",
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-8751333578754243214",
+      "id": "art-gov-6495017406787887029",
       "category": "Governance & Schemes Desk",
-      "title": "UIIC Assistant Recruitment 2026: 400 Posts, Dates",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "UIIC Assistant Recruitment 2026: 400 Posts, Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Press Information Bureau",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-159337818887225290",
-      "category": "Governance & Schemes Desk",
-      "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
+        "Source: Press Information Bureau",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2098362040364427651",
+      "id": "art-gov-6170700193817988032",
       "category": "Governance & Schemes Desk",
-      "title": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates",
+      "title": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts",
       "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "Join Indian Army, Railways Through JEE Main 2027: 10+2 TES Registration, Eligibility, Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Early Times",
+      "body": "Youth in Precarious Work: Earnings and Realities in Jammu and Kashmir’s Smaller Towns and Hilly Districts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Careers360",
+        "Source: Early Times",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-6824457515729951485",
+      "id": "art-gov-3246818113973234433",
       "category": "Governance & Schemes Desk",
-      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
+      "title": "OSCE helps expand young people’s access to services and opportunities in Ukraine - Organization for Security and Co-operation in Europe",
       "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Organization for Security and Co-operation in Europe",
+      "body": "OSCE helps expand young people’s access to services and opportunities in Ukraine - Organization for Security and Co-operation in Europe. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Indian Masterminds",
-        "Update: 16 hours ago"
+        "Source: Organization for Security and Co-operation in Europe",
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-2671837318598188715",
+      "id": "art-gov-723538718250662028",
       "category": "Governance & Schemes Desk",
-      "title": "CG Board Class 12 Time Table 2027 Revised Over JEE Main Clash: Physics Now on March 24, Not April 5",
+      "title": "Peterborough's young job hunters given new hope in conservation",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "CG Board Class 12 Time Table 2027 Revised Over JEE Main Clash: Physics Now on March 24, Not April 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "BBC",
+      "body": "Peterborough's young job hunters given new hope in conservation. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 14 hours ago"
+        "Source: BBC",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3720071605543930671",
+      "category": "Governance & Schemes Desk",
+      "title": "Govt Must Give People of India Better Future, Not Just 5kg of Ration: Sanjay Singh",
+      "tag": "CONFIRMED",
+      "sources": "aamaadmiparty.org",
+      "body": "Govt Must Give People of India Better Future, Not Just 5kg of Ration: Sanjay Singh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: aamaadmiparty.org",
+        "Update: 15 hours ago"
       ]
     }
   ]
