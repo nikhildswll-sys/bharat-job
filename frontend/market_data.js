@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "25 Dec 2026 | 09:21 AM IST",
+    "timestamp": "25 Dec 2026 | 09:32 AM IST",
     "market_status": {
         "status": "OPEN",
         "badge_color": "emerald",
@@ -14,29 +14,29 @@ window.ROZGAR_MARKET = {
         {
             "name": "BSE SENSEX",
             "price": "82,141.19",
-            "change": "-1,136.61",
-            "percent": "-1.36%",
+            "change": "-824.14",
+            "percent": "-0.99%",
             "is_up": false
         },
         {
             "name": "NIFTY 50",
             "price": "25,280.40",
-            "change": "-282.20",
-            "percent": "-1.10%",
+            "change": "-245.60",
+            "percent": "-0.96%",
             "is_up": false
         },
         {
             "name": "BANK NIFTY",
             "price": "62,977.10",
-            "change": "+70.20",
-            "percent": "+0.11%",
-            "is_up": true
+            "change": "-13.40",
+            "percent": "-0.02%",
+            "is_up": false
         },
         {
             "name": "NIFTY IT",
             "price": "31,582.50",
-            "change": "-1,159.30",
-            "percent": "-3.54%",
+            "change": "-770.60",
+            "percent": "-2.38%",
             "is_up": false
         },
         {
@@ -88,9 +88,9 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.79,
-            "change": "+0.06",
-            "percent": "+0.09%",
+            "rate": 64.78,
+            "change": "+0.05",
+            "percent": "+0.07%",
             "is_up": true
         },
         {
@@ -98,8 +98,8 @@ window.ROZGAR_MARKET = {
             "code": "AUD",
             "symbol": "A$",
             "rate": 60.56,
-            "change": "-0.01",
-            "percent": "-0.01%",
+            "change": "-0.00",
+            "percent": "-0.00%",
             "is_up": false
         },
         {
@@ -108,7 +108,7 @@ window.ROZGAR_MARKET = {
             "symbol": "S$",
             "rate": 71.51,
             "change": "+0.01",
-            "percent": "+0.02%",
+            "percent": "+0.01%",
             "is_up": true
         },
         {
