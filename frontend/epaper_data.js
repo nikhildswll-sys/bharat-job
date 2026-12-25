@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-292362287581282925",
+      "id": "art-top-8370386069719270782",
       "category": "Jobs & Recruitment Desk",
       "title": "NUSRL Ranchi Recruitment 2026: 7 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5084073579645403583",
+      "id": "art-top-7199354900245557840",
       "category": "Jobs & Recruitment Desk",
       "title": "HYV Assistant Librarian Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HYV Assistant Librarian Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7853441188677983256",
+      "id": "art-top-4098750262257176332",
       "category": "Jobs & Recruitment Desk",
       "title": "HYU Secretary to the Vice-Chancellor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HYU Secretary to the Vice-Chancellor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1776571285534058792",
+      "id": "art-top-813174852909282702",
       "category": "Jobs & Recruitment Desk",
       "title": "East Godavari District Court Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "East Godavari District Court Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4096126231603502866",
+      "id": "art-top-5830372283596558693",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-IIIM Recruitment 2026 – Apply Online for 2 Project Associate, Project Assistant Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2947668165324059429",
+      "id": "art-top-8064665988992745096",
       "category": "Jobs & Recruitment Desk",
       "title": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8681496085278668560",
+      "id": "art-top-3445240543728843076",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Naya Raipur Project Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5364426491948068834",
+      "id": "art-edt-7744398998745479707",
       "category": "Admit Cards & Exam Desk",
       "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4032913892910422554",
+      "id": "art-edt-468288806517950267",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Admit Card OUT: Download Hall Ticket PDF at xatonline.in- Direct Link Here",
       "tag": "REPORTED",
@@ -361,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8045572031195370246",
+      "id": "art-edt-8055040416834386406",
+      "category": "Admit Cards & Exam Desk",
+      "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-7367206448073426263",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG City Slip 2026 OUT; Download CBT 1 Exam City Details",
       "tag": "REPORTED",
@@ -373,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6695018384791763704",
-      "category": "Admit Cards & Exam Desk",
-      "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 55 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-2287649412749541003",
+      "id": "art-edt-1687282730988268488",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4612991809409586332",
+      "id": "art-edt-2239265192743562966",
       "category": "Admit Cards & Exam Desk",
       "title": "ERD Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Download Link",
       "tag": "REPORTED",
@@ -409,147 +409,147 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2840802135467871918",
+      "id": "art-eco-2758131808385161559",
       "category": "Economy & Industry Hiring",
-      "title": "Up to $405K Salary & Equity: OpenAI’s new ‘academy’ hiring push after ‘AI wedding’",
+      "title": "Trump targets white-collar job offshoring: What does it mean for India?",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Trump targets white-collar job offshoring: What does it mean for India?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7310819941694016968",
+      "category": "Economy & Industry Hiring",
+      "title": "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6084182527238000287",
+      "category": "Economy & Industry Hiring",
+      "title": "How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals",
       "tag": "REPORTED",
       "sources": "The Financial Express",
-      "body": "Up to $405K Salary & Equity: OpenAI’s new ‘academy’ hiring push after ‘AI wedding’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Financial Express",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5928148363971797696",
+      "category": "Economy & Industry Hiring",
+      "title": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Telegraph India",
         "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-5066939093797956924",
+      "id": "art-eco-1261585881934286224",
       "category": "Economy & Industry Hiring",
-      "title": "Sebi Job Alert! Market Regulator Invites Applications For 184 Assistant Manager Posts",
+      "title": "EXPLAINED | India May Give Employees 45 Days of Paid Leave to Care for Ageing Parents. Who Will Qualify?",
       "tag": "REPORTED",
-      "sources": "ETV Bharat",
-      "body": "Sebi Job Alert! Market Regulator Invites Applications For 184 Assistant Manager Posts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Open Magazine",
+      "body": "EXPLAINED | India May Give Employees 45 Days of Paid Leave to Care for Ageing Parents. Who Will Qualify?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ETV Bharat",
-        "Timeline: 2 hours ago"
+        "Source: Open Magazine",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-8605110705818245161",
+      "id": "art-eco-7296749494062269626",
       "category": "Economy & Industry Hiring",
-      "title": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility",
+      "title": "Government has no data on AI-linked job losses, says IT sector remains net hirer",
       "tag": "REPORTED",
-      "sources": "The Core",
-      "body": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "Government has no data on AI-linked job losses, says IT sector remains net hirer. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Core",
-        "Timeline: 23 hours ago"
+        "Source: The Economic Times",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-1950709140157272547",
-      "category": "Economy & Industry Hiring",
-      "title": "Minimum Salary Changes Announced",
-      "tag": "REPORTED",
-      "sources": "Fragomen",
-      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Fragomen",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-1648079674893020955",
-      "category": "Economy & Industry Hiring",
-      "title": "5 red flags to watch out for in work-from-home job offers",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "5 red flags to watch out for in work-from-home job offers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2297815712990336804",
-      "category": "Economy & Industry Hiring",
-      "title": "Budget 2027: Freelancing On The Side Of Your Job? What's Allowed, And How It's Taxed",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "Budget 2027: Freelancing On The Side Of Your Job? What's Allowed, And How It's Taxed. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6371184768486729268",
+      "id": "art-gov-8957920020691287481",
       "category": "Governance & Schemes Desk",
-      "title": "PIB Backgrounder",
+      "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "PIB Backgrounder. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: Yesterday"
+        "Source: Career Power",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-3962416452745307461",
+      "id": "art-gov-796863526461538574",
       "category": "Governance & Schemes Desk",
-      "title": "Mission YUVA has the potential to empower youth, establish viable enterprises: CM Omar Abdullah",
+      "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
-      "sources": "Greater Kashmir",
-      "body": "Mission YUVA has the potential to empower youth, establish viable enterprises: CM Omar Abdullah. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Greater Kashmir",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8589450283954953903",
-      "category": "Governance & Schemes Desk",
-      "title": "Mission YUVA Has Potential to Empower Youth, Establish Viable Enterprises: CM Omar Abdullah",
-      "tag": "CONFIRMED",
-      "sources": "Kashmir Life",
-      "body": "Mission YUVA Has Potential to Empower Youth, Establish Viable Enterprises: CM Omar Abdullah. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Kashmir Life",
+        "Source: Jagran Josh",
         "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-3009710646043540749",
+      "id": "art-gov-9156889775756610935",
       "category": "Governance & Schemes Desk",
-      "title": "Parliament reveals major findings on NEET youth in MP: Bhind has highest number of young people outside edu...",
+      "title": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out",
       "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "Parliament reveals major findings on NEET youth in MP: Bhind has highest number of young people outside edu.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Bhaskar English",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3053586985050067835",
-      "category": "Governance & Schemes Desk",
-      "title": "Rajasthan Budget 2026-27: Diya Kumari announces Rs 10 lakh interest-free loans; 42,000 km road development",
-      "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "Rajasthan Budget 2026-27: Diya Kumari announces Rs 10 lakh interest-free loans; 42,000 km road development. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: DD News",
+        "Source: AglaSem News",
         "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-7073081119428874948",
+      "id": "art-gov-8506516378017771970",
       "category": "Governance & Schemes Desk",
-      "title": "Educated Youth, It’s Time To Build Businesses In Kashmir",
+      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
-      "sources": "Kashmir Reader",
-      "body": "Educated Youth, It’s Time To Build Businesses In Kashmir. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Indian Masterminds",
+      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Kashmir Reader",
-        "Update: 14 hours ago"
+        "Source: Indian Masterminds",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6565087788272883217",
+      "category": "Governance & Schemes Desk",
+      "title": "Karnataka PU Lecturer Recruitment 2026: Last Date Extended Till December 31, Apply Online for 814 Vacancies at cetonline.karnataka.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Karnataka PU Lecturer Recruitment 2026: Last Date Extended Till December 31, Apply Online for 814 Vacancies at cetonline.karnataka.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4374385347136855396",
+      "category": "Governance & Schemes Desk",
+      "title": "CBSE Class 12 Maths Formula Sheet: Check Chapter-Wise Formulas to Prepare for Board Exams",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "CBSE Class 12 Maths Formula Sheet: Check Chapter-Wise Formulas to Prepare for Board Exams. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 15 hours ago"
       ]
     }
   ]
