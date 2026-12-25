@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "rpsc-apo-19-2024"
   ],
   "results": [
+    "ssc-dp-head-constable-min-2025",
     "ncl-various-post-2026",
     "delhi-high-court-spa-pa-2026",
     "upsssc-regional-youth-welfare-officer-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "aiims-cre-5th-group-b-c-2026",
     "ssc-delhi-police-constable-executive-2026",
     "railwayicfapprentice",
-    "ssc-mts-havaldar-2026",
-    "airforce-group-y-medical-assistant-airmen-intake-02-2027"
+    "ssc-mts-havaldar-2026"
   ],
   "answer_keys": [
     "jhtet-online-form",
