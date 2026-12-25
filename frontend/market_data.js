@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "25 Dec 2026 | 05:41 AM IST",
+    "timestamp": "25 Dec 2026 | 05:51 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -53,63 +53,63 @@ window.ROZGAR_MARKET = {
             "code": "USD",
             "symbol": "$",
             "rate": 92.83,
-            "change": "-0.01",
-            "percent": "-0.01%",
-            "is_up": false
+            "change": "+0.00",
+            "percent": "+0.00%",
+            "is_up": true
         },
         {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 99.43,
-            "change": "+0.32",
-            "percent": "+0.32%",
-            "is_up": true
+            "rate": 99.4,
+            "change": "-0.03",
+            "percent": "-0.03%",
+            "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 118.79,
-            "change": "+0.40",
-            "percent": "+0.34%",
-            "is_up": true
+            "rate": 118.61,
+            "change": "-0.18",
+            "percent": "-0.15%",
+            "is_up": false
         },
         {
             "name": "UAE Dirham (AED)",
             "code": "AED",
             "symbol": "د.إ",
             "rate": 25.23,
-            "change": "-0.00",
-            "percent": "-0.02%",
-            "is_up": false
+            "change": "+0.00",
+            "percent": "+0.00%",
+            "is_up": true
         },
         {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.73,
-            "change": "+0.12",
-            "percent": "+0.19%",
-            "is_up": true
+            "rate": 64.71,
+            "change": "-0.01",
+            "percent": "-0.02%",
+            "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.57,
-            "change": "+0.24",
-            "percent": "+0.39%",
-            "is_up": true
+            "rate": 60.52,
+            "change": "-0.05",
+            "percent": "-0.08%",
+            "is_up": false
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 71.5,
-            "change": "+0.14",
-            "percent": "+0.20%",
-            "is_up": true
+            "rate": 71.45,
+            "change": "-0.05",
+            "percent": "-0.08%",
+            "is_up": false
         },
         {
             "name": "Saudi Riyal (SAR)",
