@@ -1,5 +1,5 @@
 {
-  "timestamp": "25 Dec 2026 | 06:11 AM IST",
+  "timestamp": "25 Dec 2026 | 06:14 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -56,18 +56,18 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 99.41,
-      "change": "-0.02",
-      "percent": "-0.02%",
+      "rate": 99.4,
+      "change": "-0.04",
+      "percent": "-0.04%",
       "is_up": false
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 118.64,
-      "change": "-0.15",
-      "percent": "-0.13%",
+      "rate": 118.63,
+      "change": "-0.17",
+      "percent": "-0.14%",
       "is_up": false
     },
     {
@@ -92,7 +92,7 @@
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 60.54,
+      "rate": 60.53,
       "change": "-0.03",
       "percent": "-0.05%",
       "is_up": false
