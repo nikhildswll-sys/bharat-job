@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "25 Dec 2026 | 06:01 AM IST",
+    "timestamp": "25 Dec 2026 | 06:11 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,9 +61,9 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 99.4,
-            "change": "-0.03",
-            "percent": "-0.03%",
+            "rate": 99.41,
+            "change": "-0.02",
+            "percent": "-0.02%",
             "is_up": false
         },
         {
@@ -98,8 +98,8 @@ window.ROZGAR_MARKET = {
             "code": "AUD",
             "symbol": "A$",
             "rate": 60.54,
-            "change": "-0.02",
-            "percent": "-0.04%",
+            "change": "-0.03",
+            "percent": "-0.05%",
             "is_up": false
         },
         {
