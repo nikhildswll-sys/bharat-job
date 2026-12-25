@@ -37,7 +37,6 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-section-controller-04-2025",
     "supreme-court-junior-court-attendant-2026",
     "bpsc-72nd-pre-2026",
-    "upessc-up-tgt-07-2026",
     "hssc-constable-01-2026",
     "isro-sdsc-shar-various-post-2026",
     "nta-ugc-net-december-2026-2",
@@ -50,9 +49,11 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-71th-2026",
     "railway-rrb-station-master-2026",
     "ctet-december-2024",
-    "rpsc-apo-19-2024"
+    "rpsc-apo-19-2024",
+    "rrb-isolated-categories-2026"
   ],
   "results": [
+    "upessc-up-tgt-2026",
     "ssc-dp-head-constable-min-2025",
     "ncl-various-post-2026",
     "delhi-high-court-spa-pa-2026",
@@ -76,10 +77,10 @@ window.SARKARI_SLUG_ORDER = {
     "canara-bank-apprentice-2026",
     "aiims-cre-5th-group-b-c-2026",
     "ssc-delhi-police-constable-executive-2026",
-    "railwayicfapprentice",
-    "ssc-mts-havaldar-2026"
+    "railwayicfapprentice"
   ],
   "answer_keys": [
+    "upessc-up-tgt",
     "jhtet-online-form",
     "supreme-court-assistant",
     "upsssc-vidhan-bhawan-guard-fire-guard",
@@ -93,8 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "hppsc-hpas",
     "upsssc-pet",
     "2026-ssc-cpo-si-sep26",
-    "ncl-foreman",
-    "bhel-artisan-various-trade-post"
+    "ncl-foreman"
   ],
   "syllabus": [
     "ctet-september",
