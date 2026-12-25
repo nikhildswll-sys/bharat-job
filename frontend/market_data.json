@@ -1,5 +1,5 @@
 {
-  "timestamp": "25 Dec 2026 | 09:01 AM IST",
+  "timestamp": "25 Dec 2026 | 09:11 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -56,16 +56,16 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 99.42,
-      "change": "-0.02",
-      "percent": "-0.02%",
-      "is_up": false
+      "rate": 99.45,
+      "change": "+0.02",
+      "percent": "+0.02%",
+      "is_up": true
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 118.75,
+      "rate": 118.74,
       "change": "-0.05",
       "percent": "-0.04%",
       "is_up": false
@@ -74,37 +74,37 @@
       "name": "UAE Dirham (AED)",
       "code": "AED",
       "symbol": "د.إ",
-      "rate": 25.23,
-      "change": "+0.00",
-      "percent": "+0.00%",
+      "rate": 25.25,
+      "change": "+0.02",
+      "percent": "+0.10%",
       "is_up": true
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 64.71,
-      "change": "-0.01",
-      "percent": "-0.02%",
-      "is_up": false
+      "rate": 64.78,
+      "change": "+0.05",
+      "percent": "+0.07%",
+      "is_up": true
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 60.53,
-      "change": "-0.04",
-      "percent": "-0.07%",
+      "rate": 60.56,
+      "change": "-0.01",
+      "percent": "-0.02%",
       "is_up": false
     },
     {
       "name": "Singapore Dollar (SGD)",
       "code": "SGD",
       "symbol": "S$",
-      "rate": 71.43,
-      "change": "-0.07",
-      "percent": "-0.10%",
-      "is_up": false
+      "rate": 71.51,
+      "change": "+0.01",
+      "percent": "+0.01%",
+      "is_up": true
     },
     {
       "name": "Saudi Riyal (SAR)",
