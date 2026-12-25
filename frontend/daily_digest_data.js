@@ -2,14 +2,14 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "26 दिसंबर 2026",
   "date_en": "26 December 2026",
   "day_hi": "शनिवार",
-  "updated_at": "2026-12-26 00:11:48 IST",
+  "updated_at": "2026-12-26 00:22:41 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (26 दिसंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (26 December 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
     {
       "badge": "LATEST RECRUITMENT",
       "badge_color": "blue",
-      "title_hi": "UP CM Kamal Yojana Online Form 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय",
+      "title_hi": "CM Kamal Yojana 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय",
       "desc_hi": "विभाग द्वारा आधिकारिक विज्ञापन जारी। इच्छुक उम्मीदवार पात्रता व अंतिम तिथि की जांच कर RozgarOne पर सीधे ऑनलाइन आवेदन कर सकते हैं।",
       "url": "https://rozgarone.online/latest-jobs"
     },
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/ssc-chsl-sep-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 26 दिसंबर 2026 (शनिवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP CM Kamal Yojana Online Form 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *UPSRTC Bus Conductor Recruitment 2027 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Railway RRB Group D Recruitment 2027 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Indian Coast Guard AC 01/2027 Batch Result 2025 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/indian-coast-guard-01-2028-batch\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 26 दिसंबर 2026 (शनिवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *CM Kamal Yojana 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *UPSRTC Bus Conductor Recruitment 2027 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *Railway RRB Group D Recruitment 2027 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Indian Coast Guard AC 01/2027 Batch Result 2025 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/indian-coast-guard-01-2028-batch\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };
