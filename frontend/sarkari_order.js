@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "rpsc-apo-19-2024"
   ],
   "results": [
+    "ncl-various-post-2026",
     "delhi-high-court-spa-pa-2026",
     "upsssc-regional-youth-welfare-officer-2026",
     "upsssc-sports-directorate-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-delhi-police-constable-executive-2026",
     "railwayicfapprentice",
     "ssc-mts-havaldar-2026",
-    "airforce-group-y-medical-assistant-airmen-intake-02-2027",
-    "indian-airforce-agniveer-vayu-intake-02-2027"
+    "airforce-group-y-medical-assistant-airmen-intake-02-2027"
   ],
   "answer_keys": [
     "jhtet-online-form",
