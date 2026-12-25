@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3160335310782639752",
+      "id": "art-top-3503062461382026360",
       "category": "Jobs & Recruitment Desk",
       "title": "NUSRL Ranchi Recruitment 2026: 7 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-176965079087784468",
+      "id": "art-top-2756993746500519498",
       "category": "Jobs & Recruitment Desk",
       "title": "HYV Assistant Librarian Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HYV Assistant Librarian Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3593660299110454429",
+      "id": "art-top-2237153834911644887",
       "category": "Jobs & Recruitment Desk",
       "title": "HYU Secretary to the Vice-Chancellor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,25 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HYU Secretary to the Vice-Chancellor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4162203640686258123",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Deputy Commissioner Office Mandi Recruitment 2026 – Apply Offline for 4 Tehsildar, Naib Tehsildar Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Deputy Commissioner Office Mandi Recruitment 2026 – Apply Offline for 4 Tehsildar, Naib Tehsildar Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3299920459550324644",
+      "id": "art-top-6151071093006883692",
       "category": "Jobs & Recruitment Desk",
       "title": "East Godavari District Court Recruitment 2026: 2 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -306,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "East Godavari District Court Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7563515164506210288",
+      "id": "art-top-6578033189958900094",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-IIIM Recruitment 2026 – Apply Online for 2 Project Associate, Project Assistant Posts",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7147639494260253399",
+      "id": "art-top-3486231017319870246",
       "category": "Jobs & Recruitment Desk",
       "title": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4682544762014512907",
+      "id": "art-top-8702687355666729408",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIIT Naya Raipur Project Assistant Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIIT Naya Raipur Project Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 13 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2831615387349909409",
       "category": "Admit Cards & Exam Desk",
       "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6718213524256539808",
+      "id": "art-edt-4131769313377988863",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Admit Card OUT: Download Hall Ticket PDF at xatonline.in- Direct Link Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4010593810698207085",
+      "id": "art-edt-6475095778354165270",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG City Slip 2026 OUT; Download CBT 1 Exam City Details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5628432929663194413",
+      "id": "art-edt-1502694504558989780",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 35 minutes ago"
+        "Published: 45 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3609249932464386428",
+      "id": "art-edt-578479021462272315",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8063007041577531126",
+      "id": "art-edt-3357651613075158013",
       "category": "Admit Cards & Exam Desk",
       "title": "ERD Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Download Link",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ERD Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Career Power",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-1929600199025096024",
+      "id": "art-eco-3173768889906248666",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6384327747926369018",
+      "id": "art-eco-585556663323768405",
       "category": "Economy & Industry Hiring",
       "title": "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-4170110825345218690",
+      "id": "art-eco-8748268819588886372",
       "category": "Economy & Industry Hiring",
       "title": "How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6025547229581837290",
+      "id": "art-eco-4547131524118957885",
       "category": "Economy & Industry Hiring",
       "title": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7265713039633712050",
+      "id": "art-eco-8457753718014431108",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | India May Give Employees 45 Days of Paid Leave to Care for Ageing Parents. Who Will Qualify?",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8810661339445945931",
+      "id": "art-eco-8285106773610265448",
       "category": "Economy & Industry Hiring",
       "title": "Trump's new crackdown on white-collar jobs puts India's $100 billion GCC boom in crosshairs: What it means",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Trump's new crackdown on white-collar jobs puts India's $100 billion GCC boom in crosshairs: What it means. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Today",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-8402466194752156662",
+      "id": "art-gov-2586237571714108441",
       "category": "Governance & Schemes Desk",
       "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-5293245632556446603",
+      "id": "art-gov-3352304132412519069",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2759386827818870748",
+      "id": "art-gov-7724643317577620823",
       "category": "Governance & Schemes Desk",
       "title": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5921860491212072775",
+      "id": "art-gov-3896955807777304779",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4197349645134733409",
+      "id": "art-gov-117614075625173615",
       "category": "Governance & Schemes Desk",
       "title": "Karnataka PU Lecturer Recruitment 2026: Last Date Extended Till December 31, Apply Online for 814 Vacancies at cetonline.karnataka.gov.in",
       "tag": "CONFIRMED",
@@ -541,14 +541,14 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1503989064297116341",
+      "id": "art-gov-2728813101392673753",
       "category": "Governance & Schemes Desk",
-      "title": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts",
+      "title": "RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "IBPS Clerk Vacancy 2026 Raised to 14,353 From 11,663 Before Mains; Prelims Scores Out, See State-Wise Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     }
