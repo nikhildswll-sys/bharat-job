@@ -160,6 +160,13 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
+      "recruitment": "IPPB Junior Associate / Assistant Manager Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "United Insurance UIIC Assistant Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Indian Coast Guard AC 01/2027 Batch Result 2025",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2238032089417630882",
+      "id": "art-top-1970771523678453894",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Deoghar Recruitment 2026 – Walkin for 4 Research Associate, Field Investigator Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5054264983506015155",
+      "id": "art-top-323480298426791634",
       "category": "Jobs & Recruitment Desk",
       "title": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7685750247824730663",
+      "id": "art-top-5708811441013535212",
       "category": "Jobs & Recruitment Desk",
       "title": "UOK Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7354938878944268519",
+      "id": "art-top-3959172628484429217",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Naya Raipur Project Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1366974070093726523",
+      "id": "art-top-7460236161536771233",
       "category": "Jobs & Recruitment Desk",
       "title": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2065092471716642835",
+      "id": "art-top-3593623530961144435",
       "category": "Jobs & Recruitment Desk",
       "title": "WMD Uttarakhand Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2359013243343885606",
+      "id": "art-top-9125426663581171308",
       "category": "Jobs & Recruitment Desk",
       "title": "BRAUSS Recruitment 2026 – Apply Offline for 2 Field Workers, Computer Operator Posts",
       "tag": "CONFIRMED",
@@ -332,84 +332,84 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BRAUSS Recruitment 2026 – Apply Offline for 2 Field Workers, Computer Operator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
+        "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1958756030681984853",
+      "id": "art-edt-953995393148239630",
       "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC New Year Offer 2027: Get Foundation & Optional Batches at Discounted Prices",
+      "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC New Year Offer 2027: Get Foundation & Optional Batches at Discounted Prices. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 31 minutes ago"
+        "Source: NDTV",
+        "Published: 51 minutes ago"
       ]
     },
     {
-      "id": "art-edt-7372347421493332035",
+      "id": "art-edt-5581968275211749927",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Added 6 New Exam Centres in 2026 to Ease Rush Ahead of 2027 Notification",
+      "title": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UPSC Added 6 New Exam Centres in 2026 to Ease Rush Ahead of 2027 Notification. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 21 hours ago"
+        "Source: The Times of India",
+        "Published: 23 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3555145339295785219",
+      "id": "art-edt-7394181235506094578",
       "category": "Admit Cards & Exam Desk",
-      "title": "HC dissolves panel probing Punjab PSC exam irregularities, signals possible CBI inquiry",
+      "title": "ERD Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Download Link",
       "tag": "REPORTED",
-      "sources": "The Tribune",
-      "body": "HC dissolves panel probing Punjab PSC exam irregularities, signals possible CBI inquiry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Career Power",
+      "body": "ERD Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Tribune",
-        "Published: 15 hours ago"
+        "Source: Career Power",
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-6314716361950043846",
+      "id": "art-edt-9189526616466834324",
       "category": "Admit Cards & Exam Desk",
-      "title": "Global Drone Summit 2027: Dates, Venue, Theme, Organisers and Key Highlights",
+      "title": "RRB NTPC UG City Intimation Slip 2026-27 Released! Check CBT 1 exam city link and more details here",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Global Drone Summit 2027: Dates, Venue, Theme, Organisers and Key Highlights. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "RRB NTPC UG City Intimation Slip 2026-27 Released! Check CBT 1 exam city link and more details here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: 22 hours ago"
+        "Source: Education Times",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-7461551389179747796",
+      "id": "art-edt-2401895768582441869",
       "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC Prarambh 3.0 2029 Launched for Class 12 Pass-outs and College Students: Check Three-Year Roadmap",
+      "title": "GATE 2027 Admit Card Date: IIT Madras To Release Hall Tickets Soon, Check Exam Dates",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC Prarambh 3.0 2029 Launched for Class 12 Pass-outs and College Students: Check Three-Year Roadmap. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "News18",
+      "body": "GATE 2027 Admit Card Date: IIT Madras To Release Hall Tickets Soon, Check Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 13 hours ago"
+        "Source: News18",
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-8481953775739793753",
+      "id": "art-edt-978959520714463578",
       "category": "Admit Cards & Exam Desk",
-      "title": "HC scraps probe panel in PCS row, hints at CBI role",
+      "title": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket",
       "tag": "REPORTED",
-      "sources": "The Tribune",
-      "body": "HC scraps probe panel in PCS row, hints at CBI role. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Shiksha.com",
+      "body": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Tribune",
-        "Published: 11 hours ago"
+        "Source: Shiksha.com",
+        "Published: 16 hours ago"
       ]
     },
     {
-      "id": "art-eco-6084083389062146374",
+      "id": "art-eco-8280175053520592689",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5934936776355560078",
+      "id": "art-eco-7694638673674504156",
       "category": "Economy & Industry Hiring",
       "title": "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-799459188135823359",
+      "id": "art-eco-1036774715884258956",
       "category": "Economy & Industry Hiring",
       "title": "How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Financial Express",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-8528430534379572551",
+      "id": "art-eco-2533705034753814981",
       "category": "Economy & Industry Hiring",
       "title": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight",
       "tag": "REPORTED",
@@ -453,23 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Telegraph India",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-7751984236132102399",
-      "category": "Economy & Industry Hiring",
-      "title": "Trump's new crackdown on white-collar jobs puts India's $100 billion GCC boom in crosshairs: What it means",
-      "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "Trump's new crackdown on white-collar jobs puts India's $100 billion GCC boom in crosshairs: What it means. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Today",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-7075662533816049537",
+      "id": "art-eco-2631027900392306385",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | India May Give Employees 45 Days of Paid Leave to Care for Ageing Parents. Who Will Qualify?",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4776692009026491376",
+      "id": "art-eco-5920428994178065118",
+      "category": "Economy & Industry Hiring",
+      "title": "Government Job Promise, Fake IDs: How A Couple Looted Rs 4 Crore In Andhra",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Government Job Promise, Fake IDs: How A Couple Looted Rs 4 Crore In Andhra. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-7241918454139028073",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3789941760853316541",
+      "id": "art-gov-3881975844544632904",
       "category": "Governance & Schemes Desk",
       "title": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5285287830734904881",
+      "id": "art-gov-8839939359374047098",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -517,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2503299310942932811",
+      "id": "art-gov-246682146062595654",
+      "category": "Governance & Schemes Desk",
+      "title": "Education Minister Ranoj Pegu Clarifies PhD Is Not Mandatory for Assam Assistant Professor Jobs - The Sentinel",
+      "tag": "CONFIRMED",
+      "sources": "The Sentinel - of this Land, for its People",
+      "body": "Education Minister Ranoj Pegu Clarifies PhD Is Not Mandatory for Assam Assistant Professor Jobs - The Sentinel. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Sentinel - of this Land, for its People",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8661441551073508155",
       "category": "Governance & Schemes Desk",
       "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
       "tag": "CONFIRMED",
@@ -529,27 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4952836427905900301",
+      "id": "art-gov-4246820355971844994",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1482876833444243604",
-      "category": "Governance & Schemes Desk",
-      "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
+      "title": "RRB JE CBT 2 Exam Date 2027: Test on January 19; Check CBT 1 Score Card by January 5, Keep Aadhaar Unlocked",
       "tag": "CONFIRMED",
       "sources": "AglaSem News",
-      "body": "SEBI Grade A 2026: 184 Posts, Apply From January 29. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "RRB JE CBT 2 Exam Date 2027: Test on January 19; Check CBT 1 Score Card by January 5, Keep Aadhaar Unlocked. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 22 hours ago"
+        "Update: 18 hours ago"
       ]
     }
   ]

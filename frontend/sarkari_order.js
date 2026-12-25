@@ -11,6 +11,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-wr-apprentice-2027",
     "uptet-2027-feb-exam",
     "up-police-sub-inspector-dec26",
+    "ippb-ja-am-2027",
     "uiic-assistant-2027",
     "allahabad-high-court-uphjs-2027",
     "crpf-paramedical-staff-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-coast-guard-01-2028-batch",
     "indian-navy-102-b-tech-july-2027",
     "asrb-icar-technical-assistant-2026",
-    "bank-of-maharashtra-generalist-officer-2026",
-    "bpsc-agriculture-various-post-2026"
+    "bank-of-maharashtra-generalist-officer-2026"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-cen-06-2026",
