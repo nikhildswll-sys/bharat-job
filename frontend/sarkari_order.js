@@ -6,9 +6,6 @@ window.SARKARI_SLUG_ORDER = {
     "haryana-htet-2027",
     "rrb-group-d-2027",
     "rrc-wr-apprentice-2027",
-    "upsc-nda-na-i-2027",
-    "upsc-cds-i-2027",
-    "rbi-officer-grade-a-2026",
     "uptet-2027-feb-exam",
     "up-police-constable",
     "up-police-sub-inspector-dec26",
@@ -24,7 +21,10 @@ window.SARKARI_SLUG_ORDER = {
     "indian-coast-guard-01-2028-batch",
     "indian-navy-102-b-tech-july-2027",
     "asrb-icar-technical-assistant-2026",
-    "bank-of-maharashtra-generalist-officer-2026"
+    "bank-of-maharashtra-generalist-officer-2026",
+    "bpsc-agriculture-various-post-2026",
+    "bpsc-ageqd-2026",
+    "uksssc-graduate-level-recruitment-2026"
   ],
   "admit_cards": [
     "upsc-principal-2026",
