@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7049878798972202157",
+      "id": "art-top-6936420403935324590",
       "category": "Jobs & Recruitment Desk",
       "title": "Dr. RML Hospital Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1003903831556526322",
+      "id": "art-top-2593283168712108540",
       "category": "Jobs & Recruitment Desk",
       "title": "CSU Jaipur Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3063312168425259134",
+      "id": "art-top-4645554841056416114",
       "category": "Jobs & Recruitment Desk",
       "title": "CLUJ Registrar Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4735672006914021431",
+      "id": "art-top-4500014002698726525",
       "category": "Jobs & Recruitment Desk",
       "title": "ZP Amravati Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-412917302950561814",
+      "id": "art-top-4274196492014995347",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Bilaspur Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3873383559989776339",
+      "id": "art-top-1530278020186333440",
       "category": "Jobs & Recruitment Desk",
       "title": "HYV Assistant Librarian Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-288619293687458477",
+      "id": "art-top-6859715202158500456",
       "category": "Jobs & Recruitment Desk",
       "title": "HLL Assistant Pharmacist & Pharmacist Recruitment 2026 – Walk-in for 5 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4691072942364771456",
+      "id": "art-edt-2626420298056185349",
       "category": "Admit Cards & Exam Desk",
       "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8020250155541167284",
+      "id": "art-edt-9067887371427643713",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT Admit Card 2027 OUT: Check Hall Ticket Download Link, Release Date & Other Details Here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT Admit Card 2027 OUT: Check Hall Ticket Download Link, Release Date & Other Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 10 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-3726467122680066407",
+      "id": "art-edt-332704541618369242",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 57 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-4147958050503325441",
+      "id": "art-edt-5286197915378482341",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 admit card date announced: NTA to release Session 1 hall tickets at jeemain.nta.nic.in on J",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7700182138822541050",
+      "id": "art-edt-6788876135447814544",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-106399816801629273",
+      "id": "art-edt-8430192080757356388",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG City Slip 2026 OUT; Download CBT 1 Exam City Details",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC UG City Slip 2026 OUT; Download CBT 1 Exam City Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 14 hours ago"
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-6842991195815189704",
+      "id": "art-eco-3302923560468125744",
       "category": "Economy & Industry Hiring",
       "title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4194493674923718350",
+      "id": "art-eco-1819468447015299059",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Trump targets white-collar job offshoring: What does it mean for India?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 18 hours ago"
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-5543795641298436716",
+      "id": "art-eco-5525734778040257657",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Indian Express",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-4230751059066161731",
+      "id": "art-eco-701810632082577814",
       "category": "Economy & Industry Hiring",
       "title": "2,500 Offices, $100 Billion: Trump's Crackdown Could Hit 30 Lakh Indian Jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6117495593674530999",
+      "id": "art-eco-3852610574241591438",
       "category": "Economy & Industry Hiring",
       "title": "Why a think tank wants India to stay silent on Trump’s job offshoring review",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6625069700073323088",
+      "id": "art-eco-8211870519849454101",
       "category": "Economy & Industry Hiring",
       "title": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Telegraph India",
-        "Timeline: 17 hours ago"
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-220026765087318397",
+      "id": "art-gov-8138852493042196028",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7478964616075501863",
+      "id": "art-gov-1345396332494412845",
       "category": "Governance & Schemes Desk",
       "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7141892564121619857",
+      "id": "art-gov-6035154841669530631",
       "category": "Governance & Schemes Desk",
       "title": "Assam cuts a PhD’s worth in college hiring from 13 marks to 3, citing uneven university standards",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5836478672832025363",
+      "id": "art-gov-7803464368032138903",
       "category": "Governance & Schemes Desk",
       "title": "Karnataka PU Lecturer Recruitment 2026: Last Date Extended Till December 31, Apply Online for 814 Vacancies at cetonline.karnataka.gov.in",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1510007507666121535",
+      "id": "art-gov-9131893216219646901",
       "category": "Governance & Schemes Desk",
       "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-353392369454650240",
+      "id": "art-gov-5097008516500972964",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2",
       "tag": "CONFIRMED",
