@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "UOK Recruitment 2026: Walk-in for 6 Vacancies",
+    "title": "AIIMS Deoghar Recruitment 2026 – Walkin for 4 Research Associate, Field Investigator Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 25 December 2026",
-    "content": "UOK Recruitment 2026: Walk-in for 6 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "AIIMS Deoghar Recruitment 2026 – Walkin for 4 Research Associate, Field Investigator Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3758884647809500579",
+      "id": "art-top-2305262074688592908",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UOK Recruitment 2026: Walk-in for 6 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UOK Recruitment 2026: Walk-in for 6 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8897212723468507856",
       "category": "Jobs & Recruitment Desk",
       "title": "WMD Uttarakhand Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WMD Uttarakhand Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8395513737552967513",
+      "id": "art-top-9062657756572373440",
       "category": "Jobs & Recruitment Desk",
       "title": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9072422078728468356",
+      "id": "art-top-5706799604066778363",
       "category": "Jobs & Recruitment Desk",
       "title": "MPPSC State Service Examination 2027 Recruitment 2026 – Apply Online for 361 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9213229402074425942",
+      "id": "art-top-3399853250030671734",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Jammu Junior Research Fellow (JRF) (Electrical Engineering) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-563109811482793005",
+      "id": "art-top-7041307525061753438",
       "category": "Jobs & Recruitment Desk",
       "title": "ICSIL Recruitment 2026 – Apply Online for 36 Photographer, Assistant Information Officer Posts",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3322542935610225775",
+      "id": "art-top-9216492120182127411",
       "category": "Jobs & Recruitment Desk",
       "title": "Triveni Bakri Mahila Producer Company Recruitment 2026 – Apply Offline for 2 Accountant, CEO Posts",
       "tag": "CONFIRMED",
@@ -324,92 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4120765157165987374",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Kanpur Senior Project Manager (Physics) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Kanpur Senior Project Manager (Physics) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2298280302696903311",
+      "id": "art-edt-423144125747343794",
       "category": "Admit Cards & Exam Desk",
-      "title": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8086251704327009290",
-      "category": "Admit Cards & Exam Desk",
-      "title": "XAT 2027 admit card likely to be out today: How to check and download",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "XAT 2027 admit card likely to be out today: How to check and download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-791796737598815508",
-      "category": "Admit Cards & Exam Desk",
-      "title": "J&K Bank PO admit card 2026 released at jkb.bank.in: Check direct link to download hall ticket here",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "J&K Bank PO admit card 2026 released at jkb.bank.in: Check direct link to download hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5621203900914055832",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-8829102293686744263",
-      "category": "Admit Cards & Exam Desk",
-      "title": "J&K Bank PO admit card 2026 out at jkb.bank.in; prelims from Dec 31",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "J&K Bank PO admit card 2026 out at jkb.bank.in; prelims from Dec 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Published: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4250076408987933478",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in",
+      "title": "UPSC Added 6 New Exam Centres in 2026 to Ease Rush Ahead of 2027 Notification",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UPSC Added 6 New Exam Centres in 2026 to Ease Rush Ahead of 2027 Notification. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 13 hours ago"
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-5798905575420115515",
+      "id": "art-edt-5792605378102766115",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HC dissolves panel probing Punjab PSC exam irregularities, signals possible CBI inquiry",
+      "tag": "REPORTED",
+      "sources": "The Tribune",
+      "body": "HC dissolves panel probing Punjab PSC exam irregularities, signals possible CBI inquiry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Tribune",
+        "Published: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4877430156413801336",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Global Drone Summit 2027: Dates, Venue, Theme, Organisers and Key Highlights",
+      "tag": "REPORTED",
+      "sources": "StudyIQ",
+      "body": "Global Drone Summit 2027: Dates, Venue, Theme, Organisers and Key Highlights. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: StudyIQ",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1614527224298649896",
+      "category": "Admit Cards & Exam Desk",
+      "title": "PW UPSC Prarambh 3.0 2029 Launched for Class 12 Pass-outs and College Students: Check Three-Year Roadmap",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "PW UPSC Prarambh 3.0 2029 Launched for Class 12 Pass-outs and College Students: Check Three-Year Roadmap. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1677486504173247615",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HC scraps probe panel in PCS row, hints at CBI role",
+      "tag": "REPORTED",
+      "sources": "The Tribune",
+      "body": "HC scraps probe panel in PCS row, hints at CBI role. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Tribune",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5291304004680536366",
+      "category": "Admit Cards & Exam Desk",
+      "title": "BPSC 72nd Prelims Exam Date 2027: Revised Schedule, Vacancy, Exam Pattern and Admit Card",
+      "tag": "REPORTED",
+      "sources": "StudyIQ",
+      "body": "BPSC 72nd Prelims Exam Date 2027: Revised Schedule, Vacancy, Exam Pattern and Admit Card. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: StudyIQ",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-3987463391642384136",
       "category": "Economy & Industry Hiring",
       "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2860160775065651602",
+      "id": "art-eco-4471772014019209223",
       "category": "Economy & Industry Hiring",
       "title": "Trump Orders Review Of US White-Collar Jobs Moving Overseas: Why India Could Feel The Impact",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Trump Orders Review Of US White-Collar Jobs Moving Overseas: Why India Could Feel The Impact. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: News18",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-14115280594760684",
+      "id": "art-eco-64159259031166975",
       "category": "Economy & Industry Hiring",
       "title": "AI poses job risks for junior IT engineers, customer support staff: Govt",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7246846030755587442",
+      "id": "art-eco-2656708267312230768",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets US firms moving white collar jobs overseas; India’s GCC sector could be hit | Hindustan Times",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1797040306238949360",
+      "id": "art-eco-2196938719959698755",
       "category": "Economy & Industry Hiring",
       "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5366174779343597706",
+      "id": "art-eco-2871920585035308669",
       "category": "Economy & Industry Hiring",
       "title": "PepsiCo India’s business ecosystem supports over 1.58 lakh jobs, says study",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PepsiCo India’s business ecosystem supports over 1.58 lakh jobs, says study. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: HR Katha",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-7987607737108572667",
+      "id": "art-gov-4061053434527934831",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 10 hours ago"
+        "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-5036120492669721841",
+      "id": "art-gov-3699884671961724250",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Indian Masterminds",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-6944992790294974062",
+      "id": "art-gov-5586693519366390603",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2475223919830435941",
+      "id": "art-gov-4210353146391657012",
       "category": "Governance & Schemes Desk",
       "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6802284305851219057",
+      "id": "art-gov-380999388034961147",
       "category": "Governance & Schemes Desk",
       "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8744362598170239159",
+      "id": "art-gov-77915723245935162",
       "category": "Governance & Schemes Desk",
-      "title": "RRB JE CBT 2 Exam Date 2027: Test on January 19; Check CBT 1 Score Card by January 5, Keep Aadhaar Unlocked",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "RRB JE CBT 2 Exam Date 2027: Test on January 19; Check CBT 1 Score Card by January 5, Keep Aadhaar Unlocked. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 13 hours ago"
+        "Source: Adda247",
+        "Update: 5 hours ago"
       ]
     }
   ]
