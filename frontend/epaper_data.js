@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3619939137088327253",
+      "id": "art-top-1914428738526281489",
       "category": "Jobs & Recruitment Desk",
       "title": "Deputy Commissioner Office Mandi Recruitment 2026 – Apply Offline for 4 Tehsildar, Naib Tehsildar Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Deputy Commissioner Office Mandi Recruitment 2026 – Apply Offline for 4 Tehsildar, Naib Tehsildar Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5860669120338209960",
+      "id": "art-top-2979141698853717089",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-IIIM Recruitment 2026 – Apply Online for 2 Project Associate, Project Assistant Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-580687996952380908",
+      "id": "art-top-7583231565282421589",
       "category": "Jobs & Recruitment Desk",
       "title": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
+        "Reported: 11 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3569487658924324138",
+      "id": "art-top-3468574920073367990",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Deoghar Recruitment 2026 – Walkin for 4 Research Associate, Field Investigator Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2206596039994267806",
+      "id": "art-top-3132939930509482688",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Naya Raipur Project Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5654099335583001998",
+      "id": "art-top-6208869593776288574",
       "category": "Jobs & Recruitment Desk",
       "title": "UOK Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UOK Recruitment 2026: Walk-in for 6 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
+        "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4793636042979781121",
+      "id": "art-top-733428135511788008",
       "category": "Jobs & Recruitment Desk",
       "title": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
+        "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-30809229248684488",
+      "id": "art-edt-9211327164718349112",
       "category": "Admit Cards & Exam Desk",
       "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4583183008377963924",
+      "id": "art-edt-996314267230607547",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Admit Card OUT: Download Hall Ticket PDF at xatonline.in- Direct Link Here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT 2027 Admit Card OUT: Download Hall Ticket PDF at xatonline.in- Direct Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 36 minutes ago"
+        "Published: 46 minutes ago"
       ]
     },
     {
-      "id": "art-edt-8475196493922409527",
+      "id": "art-edt-5672077744297610935",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-7490123819191436768",
+      "id": "art-edt-2731379754260703110",
       "category": "Admit Cards & Exam Desk",
       "title": "ERD Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Download Link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1012131917687672396",
+      "id": "art-edt-2923040163653254801",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG City Intimation Slip 2026-27 Released! Check CBT 1 exam city link and more details here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5075156872886328299",
+      "id": "art-edt-5603490158491184067",
       "category": "Admit Cards & Exam Desk",
       "title": "GATE 2027 Admit Card Date: IIT Madras To Release Hall Tickets Soon, Check Exam Dates",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2033228405972287466",
+      "id": "art-eco-7050936556897308688",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5015204900639059829",
+      "id": "art-eco-2260756652283424395",
       "category": "Economy & Industry Hiring",
       "title": "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4193241957896050321",
+      "id": "art-eco-2243250128847066796",
       "category": "Economy & Industry Hiring",
       "title": "How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5280566260814939310",
+      "id": "art-eco-6694906938969087234",
       "category": "Economy & Industry Hiring",
       "title": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5041632779228693320",
+      "id": "art-eco-879167310576008581",
       "category": "Economy & Industry Hiring",
       "title": "Trump's new crackdown on white-collar jobs puts India's $100 billion GCC boom in crosshairs: What it means",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8131709513919650230",
+      "id": "art-eco-1910383475166747068",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | India May Give Employees 45 Days of Paid Leave to Care for Ageing Parents. Who Will Qualify?",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "EXPLAINED | India May Give Employees 45 Days of Paid Leave to Care for Ageing Parents. Who Will Qualify?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Open Magazine",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-7497849882845247904",
+      "id": "art-gov-7373439263611140271",
       "category": "Governance & Schemes Desk",
       "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-936726304386048294",
+      "id": "art-gov-8942757334413219276",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9219445737677779950",
+      "id": "art-gov-7279499516157081426",
       "category": "Governance & Schemes Desk",
       "title": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3038801586430886864",
+      "id": "art-gov-4613591452010325802",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7752766038175736439",
+      "id": "art-gov-7673402247245540870",
       "category": "Governance & Schemes Desk",
       "title": "Education Minister Ranoj Pegu Clarifies PhD Is Not Mandatory for Assam Assistant Professor Jobs - The Sentinel",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Education Minister Ranoj Pegu Clarifies PhD Is Not Mandatory for Assam Assistant Professor Jobs - The Sentinel. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The Sentinel - of this Land, for its People",
-        "Update: 19 hours ago"
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-4199946075449293623",
+      "id": "art-gov-4103049277566073569",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved",
       "tag": "CONFIRMED",
