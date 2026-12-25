@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "CLUJ Registrar Recruitment 2026 – Apply Online",
+    "title": "OSSC CGL Syllabus 2026 and Exam Pattern, Syllabus Topics",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 25 December 2026",
-    "content": "CLUJ Registrar Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Career Power • 25 December 2026",
+    "content": "OSSC CGL Syllabus 2026 and Exam Pattern, Syllabus Topics. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4436198489445140990",
+      "id": "art-top-5357426121083825514",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Bilaspur Recruitment 2026: 2 Vacancies, Apply Online",
+      "title": "RRB NTPC UG City Intimation Slip 2026 Out, Check CBT 1 Exam City and Exam Location",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Bilaspur Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC UG City Intimation Slip 2026 Out, Check CBT 1 Exam City and Exam Location. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Adda247",
+        "Reported: 11 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4403644592600665905",
+      "id": "art-top-791437400938343040",
       "category": "Jobs & Recruitment Desk",
-      "title": "HLL Assistant Pharmacist & Pharmacist Recruitment 2026 – Walk-in for 5 Posts",
+      "title": "SSC Mega Giveaway Event, Claim Free SSC & Railway Resources + Flat 50% Off",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HLL Assistant Pharmacist & Pharmacist Recruitment 2026 – Walk-in for 5 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "PW",
+      "body": "SSC Mega Giveaway Event, Claim Free SSC & Railway Resources + Flat 50% Off. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: PW",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1715014745126763999",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BBMB Recruitment 2026, 2,458 Posts Approved, 1,318 Vacancies to Be Advertised Soon",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "BBMB Recruitment 2026, 2,458 Posts Approved, 1,318 Vacancies to Be Advertised Soon. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4039519326899848348",
+      "id": "art-top-3289439405321661290",
       "category": "Jobs & Recruitment Desk",
-      "title": "NUSRL Ranchi Recruitment 2026: 7 Posts, Offline Form",
+      "title": "SSC CHSL 2026 Notification, Exam Date Out (Tier 1), 2536 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NUSRL Ranchi Recruitment 2026: 7 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "SSC CHSL 2026 Notification, Exam Date Out (Tier 1), 2536 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Source: Career Power",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5729081552708022133",
+      "id": "art-top-6493015014597032334",
       "category": "Jobs & Recruitment Desk",
-      "title": "East Godavari District Court Recruitment 2026: 2 Posts, Offline Form",
+      "title": "JKSSB Junior Assistant Recruitment 2026 Out for 409 Vacancies, Apply Online at jkssb.nic.in",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "East Godavari District Court Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "JKSSB Junior Assistant Recruitment 2026 Out for 409 Vacancies, Apply Online at jkssb.nic.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Adda247",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-780956163473220237",
+      "id": "art-top-31101167476582751",
       "category": "Jobs & Recruitment Desk",
-      "title": "HYV Assistant Librarian Recruitment 2026 – Apply Offline",
+      "title": "Indian Navy SSC Officer Recruitment 2026 Out, Apply Online for 270 Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HYV Assistant Librarian Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "Indian Navy SSC Officer Recruitment 2026 Out, Apply Online for 270 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4435933288335260786",
+      "id": "art-top-1396012329314321812",
       "category": "Jobs & Recruitment Desk",
-      "title": "CSIR-IIIM Recruitment 2026 – Apply Online for 2 Project Associate, Project Assistant Posts",
+      "title": "UIIC AO Mains Result 2026 Out, Download Interview Shortlist PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSIR-IIIM Recruitment 2026 – Apply Online for 2 Project Associate, Project Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "UIIC AO Mains Result 2026 Out, Download Interview Shortlist PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
+        "Source: Adda247",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7649749044645463379",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 15 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-4545423949519668841",
+      "id": "art-edt-7774361245789407307",
       "category": "Admit Cards & Exam Desk",
       "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3674268717575039029",
+      "id": "art-edt-53395228195915088",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT Admit Card 2027 OUT: Check Hall Ticket Download Link, Release Date & Other Details Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7895577852641983587",
+      "id": "art-edt-65487000175098806",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7581588066380093940",
+      "id": "art-edt-1961250115095294329",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG City Slip 2026 OUT; Download CBT 1 Exam City Details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3997965355076163523",
+      "id": "art-edt-447338462629628768",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-4849242453583357856",
+      "id": "art-edt-4770176559302360305",
       "category": "Admit Cards & Exam Desk",
       "title": "ERD Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Download Link",
       "tag": "REPORTED",
@@ -409,79 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7387464719300335033",
+      "id": "art-eco-4588481847515358207",
       "category": "Economy & Industry Hiring",
-      "title": "Trump targets white-collar job offshoring: What does it mean for India?",
+      "title": "Multiple interview rounds, then AI-generated recruiters: How India’s job scam works",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Trump targets white-collar job offshoring: What does it mean for India?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Financial Express",
+      "body": "Multiple interview rounds, then AI-generated recruiters: How India’s job scam works. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-458646858662263850",
-      "category": "Economy & Industry Hiring",
-      "title": "2,500 Offices, $100 Billion: Trump's Crackdown Could Hit 30 Lakh Indian Jobs",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "2,500 Offices, $100 Billion: Trump's Crackdown Could Hit 30 Lakh Indian Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5075273088384102230",
-      "category": "Economy & Industry Hiring",
-      "title": "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6147351869206089319",
-      "category": "Economy & Industry Hiring",
-      "title": "Government Has No Data On AI-Linked Job Losses In India",
-      "tag": "REPORTED",
-      "sources": "BW People",
-      "body": "Government Has No Data On AI-Linked Job Losses In India. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: BW People",
+        "Source: The Financial Express",
         "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-242644057390881164",
+      "id": "art-eco-1416385339940697089",
       "category": "Economy & Industry Hiring",
-      "title": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus",
+      "title": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Core",
+      "body": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 36 minutes ago"
+        "Source: The Core",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-237225996826409525",
+      "id": "art-eco-205939749292996687",
       "category": "Economy & Industry Hiring",
-      "title": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight",
+      "title": "Minimum Salary Changes Announced",
       "tag": "REPORTED",
-      "sources": "Telegraph India",
-      "body": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Telegraph India",
-        "Timeline: 8 hours ago"
+        "Source: Fragomen",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-896892665160374581",
+      "id": "art-eco-5601890033327712678",
+      "category": "Economy & Industry Hiring",
+      "title": "SEBI Grade A recruitment: 184 vacancies, monthly salary up to Rs 1.93 lakh. Who can apply?",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "SEBI Grade A recruitment: 184 vacancies, monthly salary up to Rs 1.93 lakh. Who can apply?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7853451209976375008",
+      "category": "Economy & Industry Hiring",
+      "title": "5 red flags to watch out for in work-from-home job offers",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "5 red flags to watch out for in work-from-home job offers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4686622561435255788",
+      "category": "Economy & Industry Hiring",
+      "title": "Budget 2027: Freelancing On The Side Of Your Job? What's Allowed, And How It's Taxed",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "Budget 2027: Freelancing On The Side Of Your Job? What's Allowed, And How It's Taxed. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-607325265812239418",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1775035125530112670",
+      "id": "art-gov-7034573573170937446",
       "category": "Governance & Schemes Desk",
       "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6831667042065145063",
+      "id": "art-gov-3171203132389174139",
       "category": "Governance & Schemes Desk",
       "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
@@ -517,19 +517,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9122935422229568771",
+      "id": "art-gov-7453574731656675999",
       "category": "Governance & Schemes Desk",
-      "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
+      "title": "Assam cuts a PhD’s worth in college hiring from 13 marks to 3, citing uneven university standards",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "CASRAI",
+      "body": "Assam cuts a PhD’s worth in college hiring from 13 marks to 3, citing uneven university standards. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 22 hours ago"
+        "Source: CASRAI",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-8706565149511343072",
+      "id": "art-gov-987789898120650415",
+      "category": "Governance & Schemes Desk",
+      "title": "Karnataka PU Lecturer Recruitment 2026: Last Date Extended Till December 31, Apply Online for 814 Vacancies at cetonline.karnataka.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Karnataka PU Lecturer Recruitment 2026: Last Date Extended Till December 31, Apply Online for 814 Vacancies at cetonline.karnataka.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3809522286874778933",
       "category": "Governance & Schemes Desk",
       "title": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: AglaSem News",
         "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4167655946786851346",
-      "category": "Governance & Schemes Desk",
-      "title": "HK Labour Dept job fair offers over 2,800 vacancies for middle-aged workers",
-      "tag": "CONFIRMED",
-      "sources": "clb.org.hk",
-      "body": "HK Labour Dept job fair offers over 2,800 vacancies for middle-aged workers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: clb.org.hk",
-        "Update: 17 hours ago"
       ]
     }
   ]
