@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB NTPC UG City Intimation Slip 2026 (OUT): Download CEN 07/2026 Exam City Details PDF at rrb.digialm.com",
+    "title": "CSIR-IIIM Recruitment 2026 – Apply Online for 2 Project Associate, Project Assistant Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 25 December 2026",
-    "content": "RRB NTPC UG City Intimation Slip 2026 (OUT): Download CEN 07/2026 Exam City Details PDF at rrb.digialm.com. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 25 December 2026",
+    "content": "CSIR-IIIM Recruitment 2026 – Apply Online for 2 Project Associate, Project Assistant Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -89,6 +89,13 @@ window.ROZGAR_EPAPER_DATA = {
     ]
   },
   "jobs_table": [
+    {
+      "recruitment": "Indian Army SSC Technical 69th Men October 2027 Recruitment",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
     {
       "recruitment": "UP CM Kamal Yojana Online Form 2026",
       "posts": "Check Notice",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "SBI Specialist Officer SCO Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6674359391111266470",
+      "id": "art-top-7549599675078998508",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC UG City Intimation Slip 2026 Out, Check CBT 1 Exam City, Date and Download Link",
+      "title": "AIIMS Deoghar Recruitment 2026 – Walkin for 4 Research Associate, Field Investigator Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB NTPC UG City Intimation Slip 2026 Out, Check CBT 1 Exam City, Date and Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Deoghar Recruitment 2026 – Walkin for 4 Research Associate, Field Investigator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 4 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5784660310378813032",
+      "id": "art-top-5768117343433984538",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC Mega Giveaway Event, Claim Free SSC & Railway Resources + Flat 50% Off",
+      "title": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "SSC Mega Giveaway Event, Claim Free SSC & Railway Resources + Flat 50% Off. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: PW",
-        "Reported: 18 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3603532982886403309",
+      "id": "art-top-4614606832127987268",
       "category": "Jobs & Recruitment Desk",
-      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+      "title": "UOK Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "UOK Recruitment 2026: Walk-in for 6 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 25 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4127574309855075330",
+      "id": "art-top-6882960660343565919",
       "category": "Jobs & Recruitment Desk",
-      "title": "OSSC CTSRE Notification 2026 Out for 294 JE Civil and Architectural Assistant Posts",
+      "title": "IIIT Naya Raipur Project Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "OSSC CTSRE Notification 2026 Out for 294 JE Civil and Architectural Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIIT Naya Raipur Project Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
-        "Reported: 2 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7459370741279070411",
+      "id": "art-top-8731149208135303394",
       "category": "Jobs & Recruitment Desk",
-      "title": "J&K Bank PO Admit Card 2026 Out, Check Exam Date and Schedule",
+      "title": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "J&K Bank PO Admit Card 2026 Out, Check Exam Date and Schedule. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6391960279979421729",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SEBI Grade A Notification 2026 Out for 184 Posts, Check Application Date and Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SEBI Grade A Notification 2026 Out for 184 Posts, Check Application Date and Eligibility. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1621789829167573692",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SSC GD Physical Result 2026 Out, Download Merit List PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "SSC GD Physical Result 2026 Out, Download Merit List PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
+        "Source: FreeJobAlert.Com",
         "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-8475716576163900452",
+      "id": "art-top-5829769987199745102",
+      "category": "Jobs & Recruitment Desk",
+      "title": "WMD Uttarakhand Recruitment 2026: 5 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "WMD Uttarakhand Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5421838706447450573",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BRAUSS Recruitment 2026 – Apply Offline for 2 Field Workers, Computer Operator Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BRAUSS Recruitment 2026 – Apply Offline for 2 Field Workers, Computer Operator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 14 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4525443538206504829",
       "category": "Admit Cards & Exam Desk",
       "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4594701915656095449",
+      "id": "art-edt-7069598325798351170",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 33 minutes ago"
+        "Published: 43 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6517803662192053409",
+      "id": "art-edt-3833062442662464614",
       "category": "Admit Cards & Exam Desk",
       "title": "ERD Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Download Link",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5175591182906787002",
+      "id": "art-edt-4181702143780801578",
       "category": "Admit Cards & Exam Desk",
       "title": "GATE 2027 Admit Card Date: IIT Madras To Release Hall Tickets Soon, Check Exam Dates",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9014591014068606541",
+      "id": "art-edt-6176892221715151215",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG City Intimation Slip 2026-27 Released! Check CBT 1 exam city link and more details here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7389114895146656963",
+      "id": "art-edt-5247210867896804227",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5915508297476660603",
+      "id": "art-eco-5163105424324959172",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6027682453387424924",
+      "id": "art-eco-5639047402646546462",
       "category": "Economy & Industry Hiring",
       "title": "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-237570347925199953",
+      "id": "art-eco-8244248030993049979",
       "category": "Economy & Industry Hiring",
       "title": "How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5420873162807981902",
+      "id": "art-eco-656270052900517447",
       "category": "Economy & Industry Hiring",
       "title": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4649036902852412284",
-      "category": "Economy & Industry Hiring",
-      "title": "Trump's new crackdown on white-collar jobs puts India's $100 billion GCC boom in crosshairs: What it means",
-      "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "Trump's new crackdown on white-collar jobs puts India's $100 billion GCC boom in crosshairs: What it means. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Today",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-120189305139198183",
+      "id": "art-eco-1191158868347217663",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | India May Give Employees 45 Days of Paid Leave to Care for Ageing Parents. Who Will Qualify?",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2982603699726099144",
+      "id": "art-eco-4057947744040797000",
+      "category": "Economy & Industry Hiring",
+      "title": "Government Job Promise, Fake IDs: How A Couple Looted Rs 4 Crore In Andhra",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Government Job Promise, Fake IDs: How A Couple Looted Rs 4 Crore In Andhra. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-2829788034718034425",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2433222973802815372",
+      "id": "art-gov-3350145447632472013",
       "category": "Governance & Schemes Desk",
       "title": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-2512295130035016496",
+      "id": "art-gov-3783499281244630747",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6947506384119619122",
-      "category": "Governance & Schemes Desk",
-      "title": "Education Minister Ranoj Pegu Clarifies PhD Is Not Mandatory for Assam Assistant Professor Jobs - The Sentinel",
-      "tag": "CONFIRMED",
-      "sources": "The Sentinel - of this Land, for its People",
-      "body": "Education Minister Ranoj Pegu Clarifies PhD Is Not Mandatory for Assam Assistant Professor Jobs - The Sentinel. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Sentinel - of this Land, for its People",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6335407533449644249",
+      "id": "art-gov-7735096151116286245",
       "category": "Governance & Schemes Desk",
       "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6427080808217572527",
+      "id": "art-gov-8848590156608047297",
       "category": "Governance & Schemes Desk",
       "title": "RRB JE CBT 2 Exam Date 2027: Test on January 19; Check CBT 1 Score Card by January 5, Keep Aadhaar Unlocked",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: AglaSem News",
         "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4672210386050319850",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Recruitment 2026: Big Change In Railway Recruitment Rules, 35,600 Vacancies Approved. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     }
   ]

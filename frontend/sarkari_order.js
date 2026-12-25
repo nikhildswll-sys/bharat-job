@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "indian-army-ssc-technical-69th-men-oct27",
     "up-cm-kamal-yojana",
     "upsrtc-bus-conductor-2027",
     "rrb-group-d-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "sbi-sco-rajbhasha-adhikari-2026",
     "indian-coast-guard-01-2028-batch",
     "indian-navy-102-b-tech-july-2027",
-    "asrb-icar-technical-assistant-2026",
-    "bank-of-maharashtra-generalist-officer-2026"
+    "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-cen-06-2026",
