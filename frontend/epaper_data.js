@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6873568820149146849",
+      "id": "art-top-3450771536903433905",
       "category": "Jobs & Recruitment Desk",
       "title": "HLL Assistant Pharmacist & Pharmacist Recruitment 2026 – Walk-in for 5 Posts",
       "tag": "CONFIRMED",
@@ -259,33 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6959266636488630977",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NUSRL Ranchi Recruitment 2026: 7 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NUSRL Ranchi Recruitment 2026: 7 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3335843190974249110",
-      "category": "Jobs & Recruitment Desk",
-      "title": "East Godavari District Court Recruitment 2026: 2 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "East Godavari District Court Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-409147457589371262",
+      "id": "art-top-8872011045517683766",
       "category": "Jobs & Recruitment Desk",
       "title": "HYV Assistant Librarian Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +272,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-339079710290036318",
+      "id": "art-top-4587071680687091087",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NUSRL Ranchi Recruitment 2026: 7 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NUSRL Ranchi Recruitment 2026: 7 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6165572064077870135",
+      "category": "Jobs & Recruitment Desk",
+      "title": "East Godavari District Court Recruitment 2026: 2 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "East Godavari District Court Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7324498965197441640",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-IIIM Recruitment 2026 – Apply Online for 2 Project Associate, Project Assistant Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1064706877903801018",
+      "id": "art-top-3419458979777054638",
       "category": "Jobs & Recruitment Desk",
       "title": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3533443267476319297",
+      "id": "art-top-3023340947374272117",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Deoghar Recruitment 2026 – Walkin for 4 Research Associate, Field Investigator Posts",
       "tag": "CONFIRMED",
@@ -337,79 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6760718676314053060",
+      "id": "art-edt-2422029002720478864",
       "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC New Year Offer 2027: Get Foundation & Optional Batches at Discounted Prices",
+      "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC New Year Offer 2027: Get Foundation & Optional Batches at Discounted Prices. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
+        "Source: NDTV",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6104461390800037800",
+      "category": "Admit Cards & Exam Desk",
+      "title": "XAT Admit Card 2027 OUT: Check Hall Ticket Download Link, Release Date & Other Details Here",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "XAT Admit Card 2027 OUT: Check Hall Ticket Download Link, Release Date & Other Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 28 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-1522048845875995538",
+      "category": "Admit Cards & Exam Desk",
+      "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3630601256223668047",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB NTPC UG City Slip 2026 OUT; Download CBT 1 Exam City Details",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC UG City Slip 2026 OUT; Download CBT 1 Exam City Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2383345491833160314",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
         "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-8668661648795916028",
+      "id": "art-edt-6199886718355576377",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Added 6 New Exam Centres in 2026 to Ease Rush Ahead of 2027 Notification",
+      "title": "ERD Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Download Link",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UPSC Added 6 New Exam Centres in 2026 to Ease Rush Ahead of 2027 Notification. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Career Power",
+      "body": "ERD Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: Yesterday"
+        "Source: Career Power",
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-8908507140271977562",
-      "category": "Admit Cards & Exam Desk",
-      "title": "HC dissolves panel probing Punjab PSC exam irregularities, signals possible CBI inquiry",
-      "tag": "REPORTED",
-      "sources": "The Tribune",
-      "body": "HC dissolves panel probing Punjab PSC exam irregularities, signals possible CBI inquiry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Tribune",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5722413276985878992",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Drishti IAS State PCS Current Affairs for PCS Exam Preparation",
-      "tag": "REPORTED",
-      "sources": "Drishti IAS",
-      "body": "Drishti IAS State PCS Current Affairs for PCS Exam Preparation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Drishti IAS",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-6360001387747721074",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Global Drone Summit 2027: Dates, Venue, Theme, Organisers and Key Highlights",
-      "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Global Drone Summit 2027: Dates, Venue, Theme, Organisers and Key Highlights. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-7502014771231872128",
-      "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC Prarambh 3.0 2029 Launched for Class 12 Pass-outs and College Students: Check Three-Year Roadmap",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC Prarambh 3.0 2029 Launched for Class 12 Pass-outs and College Students: Check Three-Year Roadmap. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-50862793120461622",
+      "id": "art-eco-4976405013752211059",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3941989819836800203",
+      "id": "art-eco-6693977087406332474",
       "category": "Economy & Industry Hiring",
       "title": "2,500 Offices, $100 Billion: Trump's Crackdown Could Hit 30 Lakh Indian Jobs",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "2,500 Offices, $100 Billion: Trump's Crackdown Could Hit 30 Lakh Indian Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-2229843073638425812",
+      "id": "art-eco-6926422542387787611",
       "category": "Economy & Industry Hiring",
       "title": "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8506050445167720151",
+      "id": "art-eco-608426110538915067",
       "category": "Economy & Industry Hiring",
       "title": "Government Has No Data On AI-Linked Job Losses In India",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-617084603483480761",
+      "id": "art-eco-6132140326482773266",
       "category": "Economy & Industry Hiring",
       "title": "Trump orders review of offshoring of American jobs through GCCs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1115645904097493556",
+      "id": "art-eco-6100462117780756181",
       "category": "Economy & Industry Hiring",
       "title": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5313026085078865590",
+      "id": "art-gov-2817198065353447529",
       "category": "Governance & Schemes Desk",
-      "title": "PIB Backgrounder",
+      "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "PIB Backgrounder. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "NDTV",
+      "body": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: Yesterday"
+        "Source: NDTV",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-1821137096690160286",
+      "id": "art-gov-5634984273848062801",
       "category": "Governance & Schemes Desk",
-      "title": "Mission YUVA has the potential to empower youth, establish viable enterprises: CM Omar Abdullah",
+      "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
       "tag": "CONFIRMED",
-      "sources": "Greater Kashmir",
-      "body": "Mission YUVA has the potential to empower youth, establish viable enterprises: CM Omar Abdullah. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Greater Kashmir",
-        "Update: 9 hours ago"
+        "Source: Career Power",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-5573653864003318497",
+      "id": "art-gov-8893828533979341393",
       "category": "Governance & Schemes Desk",
-      "title": "Parliament reveals major findings on NEET youth in MP: Bhind has highest number of young people outside edu...",
+      "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
-      "sources": "Bhaskar English",
-      "body": "Parliament reveals major findings on NEET youth in MP: Bhind has highest number of young people outside edu.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Bhaskar English",
-        "Update: 13 hours ago"
+        "Source: The Times of India",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-9216292080402866530",
+      "id": "art-gov-6308649000460300691",
       "category": "Governance & Schemes Desk",
-      "title": "Mission YUVA Has Potential to Empower Youth, Establish Viable Enterprises: CM Omar Abdullah",
+      "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
-      "sources": "Kashmir Life",
-      "body": "Mission YUVA Has Potential to Empower Youth, Establish Viable Enterprises: CM Omar Abdullah. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Kashmir Life",
+        "Source: Jagran Josh",
         "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-1566057241099643520",
+      "id": "art-gov-97295547417835909",
       "category": "Governance & Schemes Desk",
-      "title": "Rajasthan Budget 2026-27: Diya Kumari announces Rs 10 lakh interest-free loans; 42,000 km road development",
+      "title": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out",
       "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "Rajasthan Budget 2026-27: Diya Kumari announces Rs 10 lakh interest-free loans; 42,000 km road development. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DD News",
+        "Source: AglaSem News",
         "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-4252808039816832089",
+      "id": "art-gov-9215531971044975373",
       "category": "Governance & Schemes Desk",
-      "title": "𝐊𝐢𝐧𝐝𝐢𝐤𝐢 𝐔𝐫𝐠𝐞𝐬 𝐘𝐨𝐮𝐭𝐡 𝐭𝐨 𝐄𝐦𝐛𝐫𝐚𝐜𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐎𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐢𝐞𝐬, 𝐒𝐡𝐮𝐧 𝐏𝐫𝐨𝐭𝐞𝐬𝐭𝐬.\n\nDeputy President, Kithure Kindiki, has urged young people to take advantage of government-backed economic empowerment programmes, instead of engaging in opposition-led demonstrations.\n\nKindiki said the government was committed to improving the livelihoods of young people through initiatives such as the Second Phase of the National Youth Opportunities Towards Advancement (NYOTA) programme and the Access to Government Procurement Opportunities (AGPO).\n\nSpeaking during a Christmas lunch with neighbours at Irunduni in Tharaka Nithi County on Thursday, the Deputy President accused opposition leaders of using young people for political mobilization, rather than supporting their economic advancement.\n\nHe said while the opposition was planning demonstrations in January 2027, the government was focused on creating opportunities for young people to access business capital, employment and sustainable livelihoods.\n\n“When the",
+      "title": "Karnataka PU Lecturer Recruitment 2026: Last Date Extended Till December 31, Apply Online for 814 Vacancies at cetonline.karnataka.gov.in",
       "tag": "CONFIRMED",
-      "sources": "Facebook",
-      "body": "𝐊𝐢𝐧𝐝𝐢𝐤𝐢 𝐔𝐫𝐠𝐞𝐬 𝐘𝐨𝐮𝐭𝐡 𝐭𝐨 𝐄𝐦𝐛𝐫𝐚𝐜𝐞 𝐆𝐨𝐯𝐞𝐫𝐧𝐦𝐞𝐧𝐭 𝐎𝐩𝐩𝐨𝐫𝐭𝐮𝐧𝐢𝐭𝐢𝐞𝐬, 𝐒𝐡𝐮𝐧 𝐏𝐫𝐨𝐭𝐞𝐬𝐭𝐬.\n\nDeputy President, Kithure Kindiki, has urged young people to take advantage of government-backed economic empowerment programmes, instead of engaging in opposition-led demonstrations.\n\nKindiki said the government was committed to improving the livelihoods of young people through initiatives such as the Second Phase of the National Youth Opportunities Towards Advancement (NYOTA) programme and the Access to Government Procurement Opportunities (AGPO).\n\nSpeaking during a Christmas lunch with neighbours at Irunduni in Tharaka Nithi County on Thursday, the Deputy President accused opposition leaders of using young people for political mobilization, rather than supporting their economic advancement.\n\nHe said while the opposition was planning demonstrations in January 2027, the government was focused on creating opportunities for young people to access business capital, employment and sustainable livelihoods.\n\n“When the. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Karnataka PU Lecturer Recruitment 2026: Last Date Extended Till December 31, Apply Online for 814 Vacancies at cetonline.karnataka.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Facebook",
-        "Update: 1 hour ago"
+        "Source: Jagran Josh",
+        "Update: 5 hours ago"
       ]
     }
   ]
