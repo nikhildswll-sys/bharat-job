@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upsrtc-bus-conductor-2027",
     "up-cm-kamal-yojana",
     "indian-navy-ssc-officer-january-2028-batch",
     "haryana-htet-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant-2026",
     "bank-of-maharashtra-generalist-officer-2026",
     "bpsc-agriculture-various-post-2026",
-    "bpsc-ageqd-2026",
-    "uksssc-graduate-level-recruitment-2026"
+    "bpsc-ageqd-2026"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-cen-06-2026",
