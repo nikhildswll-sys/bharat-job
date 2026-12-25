@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "CSIR-IIIM Recruitment 2026 – Apply Online for 2 Project Associate, Project Assistant Posts",
+    "title": "RRB NTPC UG City Intimation Slip 2026-27 Released! Check CBT 1 exam city link and more details here",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 25 December 2026",
-    "content": "CSIR-IIIM Recruitment 2026 – Apply Online for 2 Project Associate, Project Assistant Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Education Times • 25 December 2026",
+    "content": "RRB NTPC UG City Intimation Slip 2026-27 Released! Check CBT 1 exam city link and more details here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4559191606139294883",
+      "id": "art-top-7966366086901769572",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Deoghar Recruitment 2026 – Walkin for 4 Research Associate, Field Investigator Posts",
+      "title": "RRB NTPC UG City Intimation Slip 2026 Out, Check CBT 1 Exam City, Date and Download Link",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Deoghar Recruitment 2026 – Walkin for 4 Research Associate, Field Investigator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC UG City Intimation Slip 2026 Out, Check CBT 1 Exam City, Date and Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Source: Adda247",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5598087432304330976",
+      "id": "art-top-3598988077997226129",
       "category": "Jobs & Recruitment Desk",
-      "title": "UOK Recruitment 2026: Walk-in for 6 Vacancies",
+      "title": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 (Dec 24)",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UOK Recruitment 2026: Walk-in for 6 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate CBT 1 Exam Analysis 2026 (Dec 24). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
+        "Source: Shiksha.com",
+        "Reported: 17 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4143523794956495948",
+      "id": "art-top-1800740590016406085",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIIT Naya Raipur Project Assistant Recruitment 2026 – Walkin",
+      "title": "SSC Mega Giveaway Event, Claim Free SSC & Railway Resources + Flat 50% Off",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIIT Naya Raipur Project Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "PW",
+      "body": "SSC Mega Giveaway Event, Claim Free SSC & Railway Resources + Flat 50% Off. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
+        "Source: PW",
+        "Reported: 17 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4109255419541231211",
+      "id": "art-top-6758049705600524458",
       "category": "Jobs & Recruitment Desk",
-      "title": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts",
+      "title": "RRB JE CBT 2 exam schedule announced; examination to be conducted in January, check details here",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "India Today",
+      "body": "RRB JE CBT 2 exam schedule announced; examination to be conducted in January, check details here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
+        "Source: India Today",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2427953340946989893",
+      "id": "art-top-8454186313963467815",
       "category": "Jobs & Recruitment Desk",
-      "title": "WMD Uttarakhand Recruitment 2026: 5 Vacancies, Apply Online",
+      "title": "RRB NTPC UG City Intimation Slip 2026 (OUT): Download CEN 07/2026 Exam City Details PDF at rrb.digialm.com",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "WMD Uttarakhand Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "RRB NTPC UG City Intimation Slip 2026 (OUT): Download CEN 07/2026 Exam City Details PDF at rrb.digialm.com. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
+        "Source: Jagran Josh",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6889531780085819748",
+      "id": "art-top-7391694646968770707",
       "category": "Jobs & Recruitment Desk",
-      "title": "BRAUSS Recruitment 2026 – Apply Offline for 2 Field Workers, Computer Operator Posts",
+      "title": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BRAUSS Recruitment 2026 – Apply Offline for 2 Field Workers, Computer Operator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC Graduate Exam Analysis 2026, 23 December Difficulty Level & Safe Score. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
+        "Source: Career Power",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3044107145248794852",
+      "id": "art-top-2425465896579003559",
       "category": "Jobs & Recruitment Desk",
-      "title": "ICSIL Recruitment 2026 – Apply Online for 36 Photographer, Assistant Information Officer Posts",
+      "title": "RRB NTPC Graduate 2026 CBT 1 Exam Analysis (Dec 23) OUT: Check All Shift Review & Difficulty Level",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICSIL Recruitment 2026 – Apply Online for 36 Photographer, Assistant Information Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate 2026 CBT 1 Exam Analysis (Dec 23) OUT: Check All Shift Review & Difficulty Level. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
+        "Source: Shiksha.com",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6756023962578232645",
+      "id": "art-edt-7409324196510298559",
       "category": "Admit Cards & Exam Desk",
       "title": "ERD Punjab Lecturer Admit Card 2026 Out @erd.punjab.gov.in, Download Link",
       "tag": "REPORTED",
@@ -349,19 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5220203862501648385",
+      "id": "art-edt-7979730576145672197",
       "category": "Admit Cards & Exam Desk",
-      "title": "GATE 2027 Admit Card Date: IIT Madras To Release Hall Tickets Soon On gate2027.iitm.ac.in",
+      "title": "GATE 2027 Admit Card Date: IIT Madras To Release Hall Tickets Soon, Check Exam Dates",
       "tag": "REPORTED",
       "sources": "News18",
-      "body": "GATE 2027 Admit Card Date: IIT Madras To Release Hall Tickets Soon On gate2027.iitm.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "GATE 2027 Admit Card Date: IIT Madras To Release Hall Tickets Soon, Check Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: News18",
         "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3485470916899762163",
+      "id": "art-edt-2739748324158851740",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8900528228324323134",
+      "id": "art-edt-8460440651460889336",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2738171497275096008",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8551374158394196024",
+      "id": "art-edt-1508894985319872436",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO admit card 2026 released at jkb.bank.in: Check direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5267328004726985246",
+      "id": "art-edt-6358183070780257543",
+      "category": "Admit Cards & Exam Desk",
+      "title": "J&K Bank PO admit card 2026 out at jkb.bank.in; prelims from Dec 31",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "J&K Bank PO admit card 2026 out at jkb.bank.in; prelims from Dec 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7346060539647948396",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2642324602501240316",
+      "id": "art-eco-6683265270177313835",
       "category": "Economy & Industry Hiring",
       "title": "How Trump’s 45-day jobs review could affect India’s GCC sectors and IT professionals",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4721665160385657241",
+      "id": "art-eco-8660126975767994083",
       "category": "Economy & Industry Hiring",
       "title": "How many jobs has AI cost India? Govt says no data, IT sector added 1.35 lakh jobs in FY26",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2168294163507220852",
+      "id": "art-eco-261816482878937764",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | India May Give Employees 45 Days of Paid Leave to Care for Ageing Parents. Who Will Qualify?",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "EXPLAINED | India May Give Employees 45 Days of Paid Leave to Care for Ageing Parents. Who Will Qualify?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Open Magazine",
-        "Timeline: 54 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-5348258073987302522",
+      "id": "art-eco-1893480787938123222",
       "category": "Economy & Industry Hiring",
       "title": "Government has no data on AI-linked job losses, says IT sector remains net hirer",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5745462813876683929",
+      "id": "art-eco-4386332627899521854",
       "category": "Economy & Industry Hiring",
       "title": "Trump orders review of offshoring of American jobs through GCCs",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7493545041040193653",
+      "id": "art-gov-2225609200970121369",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1280390499078291010",
+      "id": "art-gov-5683110250525381225",
       "category": "Governance & Schemes Desk",
       "title": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 15 minutes ago"
+        "Update: 25 minutes ago"
       ]
     },
     {
-      "id": "art-gov-7733195329180972503",
+      "id": "art-gov-6327907873037042544",
       "category": "Governance & Schemes Desk",
       "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5417094975189118833",
+      "id": "art-gov-6511284852715198868",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Sakshi Education",
-        "Update: Yesterday"
+        "Update: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-4168958329201607603",
+      "id": "art-gov-791483538698686989",
       "category": "Governance & Schemes Desk",
       "title": "Sarkari Naukri Year Ender 2026: Top 5 Govt Departments With Highest Vacancies (IBPS, SBI, RRB & SSC)",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-775248433375506585",
+      "id": "art-gov-6974074638384576907",
       "category": "Governance & Schemes Desk",
       "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
       "tag": "CONFIRMED",
