@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts",
+    "title": "AIIMS Deoghar Recruitment 2026: Walk-in for 4 Research Associate & Field Investigator Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 25 December 2026",
-    "content": "MPPSC Recruitment 2026 – Apply Online for 36 Assistant Conservator of Forest, Forest Ranger Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "AIIMS Deoghar Recruitment 2026: Walk-in for 4 Research Associate & Field Investigator Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6903017020072335158",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Deoghar Recruitment 2026: Walk-in for 4 Research Associate & Field Investigator Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Deoghar Recruitment 2026: Walk-in for 4 Research Associate & Field Investigator Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5086019475266678854",
+      "id": "art-top-2074619438727406095",
       "category": "Jobs & Recruitment Desk",
       "title": "UOK Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8551745316403803579",
+      "id": "art-top-813217147142263977",
       "category": "Jobs & Recruitment Desk",
       "title": "WMD Uttarakhand Recruitment 2026: 5 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WMD Uttarakhand Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1091493568497411720",
+      "id": "art-top-4258661088261195466",
       "category": "Jobs & Recruitment Desk",
       "title": "District Commissioner Kamrup Recruitment 2026 – Apply Offline for 18 Cook, Counsellor and More Posts",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8785246573613876077",
+      "id": "art-top-5815428689916000277",
       "category": "Jobs & Recruitment Desk",
       "title": "MPPSC State Service Examination 2027 Recruitment 2026 – Apply Online for 361 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3406921864101965385",
+      "id": "art-top-6619096231879773717",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Jammu Junior Research Fellow (JRF) (Electrical Engineering) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4553779308491175495",
+      "id": "art-top-3316693075586811497",
       "category": "Jobs & Recruitment Desk",
       "title": "AMC Recruitment 2026: 7 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4940197177040550660",
+      "id": "art-top-1884300168627915139",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Triveni Bakri Mahila Producer Company Recruitment 2026 – Apply Offline for 2 Accountant, CEO Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Triveni Bakri Mahila Producer Company Recruitment 2026 – Apply Offline for 2 Accountant, CEO Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-1089029630610253600",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 10 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-4659602650896773698",
+      "id": "art-edt-8773610846092037503",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7044678517431254691",
+      "id": "art-edt-6046829766170709143",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO admit card 2026 released at jkb.bank.in: Check direct link to download hall ticket here",
       "tag": "REPORTED",
@@ -373,19 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5045075296311459921",
+      "id": "art-edt-4362087938103256119",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 12 hours ago"
+        "Source: Adda247",
+        "Published: 48 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4127176958996295680",
+      "id": "art-edt-3460674392074357455",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO admit card 2026 out at jkb.bank.in; prelims from Dec 31",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-410841435442541221",
+      "id": "art-edt-4299906356557687657",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
+      "title": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "UPSC Principal and Vice Principal Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
+        "Source: Jagran Josh",
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-7217767702901387556",
+      "id": "art-eco-4780632418594090324",
       "category": "Economy & Industry Hiring",
       "title": "Coal India permanent workforce falls 9.4%, contract employment rises 10.9%",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3751515182960622491",
+      "id": "art-eco-7820090892323004946",
       "category": "Economy & Industry Hiring",
       "title": "Trump Orders Review Of US White-Collar Jobs Moving Overseas: Why India Could Feel The Impact",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Trump Orders Review Of US White-Collar Jobs Moving Overseas: Why India Could Feel The Impact. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: News18",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-6222412837527797394",
+      "id": "art-eco-938290985609650603",
       "category": "Economy & Industry Hiring",
       "title": "AI poses job risks for junior IT engineers, customer support staff: Govt",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5131353132313691994",
+      "id": "art-eco-597998853718275349",
       "category": "Economy & Industry Hiring",
       "title": "The first-job crisis is bigger than layoffs: Why young grads are losing out today",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3335478475096302937",
+      "id": "art-eco-2568578683716373002",
       "category": "Economy & Industry Hiring",
       "title": "EXPLAINED | Trump wants white-collar jobs back in the US. What does it mean for India’s 23.6 lakh GCC workers?",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2778451250769777079",
+      "id": "art-eco-2409445752287907794",
       "category": "Economy & Industry Hiring",
       "title": "PepsiCo India’s business ecosystem supports over 1.58 lakh jobs, says study",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PepsiCo India’s business ecosystem supports over 1.58 lakh jobs, says study. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: HR Katha",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-4066312091564748329",
+      "id": "art-gov-1520128106565846886",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
@@ -489,11 +489,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 9 hours ago"
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-3267719958162706685",
+      "id": "art-gov-168895750097735154",
+      "category": "Governance & Schemes Desk",
+      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
+      "tag": "CONFIRMED",
+      "sources": "Indian Masterminds",
+      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Indian Masterminds",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7905835455047150048",
       "category": "Governance & Schemes Desk",
       "title": "Tamil Nadu Assistant Professor Recruitment 2026: TRB Exam for 6,000 Posts Soon",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7673407396905269773",
+      "id": "art-gov-2689880955072003349",
       "category": "Governance & Schemes Desk",
       "title": "SEBI Grade A 2026: 184 Posts, Apply From January 29",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5512704134703761401",
+      "id": "art-gov-8841819420562875789",
       "category": "Governance & Schemes Desk",
       "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
       "tag": "CONFIRMED",
@@ -529,19 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4455293210606073021",
-      "category": "Governance & Schemes Desk",
-      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
-      "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Indian Masterminds",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-751461311589891755",
+      "id": "art-gov-4313891780059008285",
       "category": "Governance & Schemes Desk",
       "title": "RRB JE CBT 2 Exam Date 2027: Test on January 19; Check CBT 1 Score Card by January 5, Keep Aadhaar Unlocked",
       "tag": "CONFIRMED",
