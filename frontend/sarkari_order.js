@@ -27,16 +27,17 @@ window.SARKARI_SLUG_ORDER = {
     "uksssc-graduate-level-recruitment-2026"
   ],
   "admit_cards": [
+    "rrb-ntpc-graduate-cen-06-2026",
     "upsc-principal-2026",
     "railway-rrb-je-03-2018",
+    "ssc-chsl-sep-2026",
     "upsssc-inter-12th-level-2026",
-    "rrb-section-controller-04-2025",
-    "cisf-paramadical-june-2026",
     "ibps-clerk-16th-2026",
+    "cisf-paramadical-june-2026",
+    "rrb-section-controller-04-2025",
     "supreme-court-junior-court-attendant-2026",
     "bpsc-72nd-pre-2026",
     "upessc-up-tgt-07-2026",
-    "ssc-chsl-sep-2026",
     "hssc-constable-01-2026",
     "isro-sdsc-shar-various-post-2026",
     "nta-ugc-net-december-2026-2",
@@ -46,12 +47,10 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-board-2027",
     "haryana-htet-2027",
     "ukpsc-lower-pcs-2026",
-    "rrb-ntpc-graduate-cen-06-2026",
     "bpsc-71th-2026",
     "railway-rrb-station-master-2026",
     "ctet-december-2024",
-    "rpsc-apo-19-2024",
-    "rrb-isolated-categories-2026"
+    "rpsc-apo-19-2024"
   ],
   "results": [
     "delhi-high-court-spa-pa-2026",
