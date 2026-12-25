@@ -1,15 +1,15 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "mppsc-pre-2027",
-    "upsrtc-bus-conductor-2027",
     "up-cm-kamal-yojana",
+    "upsrtc-bus-conductor-2027",
+    "rrb-group-d-2027",
+    "up-police-constable",
+    "mppsc-pre-2027",
     "indian-navy-ssc-officer-january-2028-batch",
     "haryana-htet-2027",
-    "rrb-group-d-2027",
     "rrc-wr-apprentice-2027",
     "uptet-2027-feb-exam",
-    "up-police-constable",
     "up-police-sub-inspector-dec26",
     "uiic-assistant-2027",
     "allahabad-high-court-uphjs-2027",
@@ -107,9 +107,9 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admission": [
     "up-cm-kamal-yojana",
+    "nta-cmat",
     "kvs-class-1",
     "bseb-deled",
-    "nta-cmat",
     "nta-jee-mains-session-i",
     "cuet-pg",
     "up-rte",
