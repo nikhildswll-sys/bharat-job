@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dge-ncs-26-12-2626-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "26/12/2626/12/2026",
+        "title": "DGE NCS",
+        "post_name": "DGE NCS Vacancy 2026 - 140 Young Professional PostsDGE NCS Young Professional Vacancy 2026",
+        "vacancies": "Young Professional – 140 Posts",
+        "qualification": "140 Posts",
+        "last_date": "Graduate, Post Graduate",
+        "notification_url": "https://ncs.gov.in/assets/pdf/yp-annexure-i-state-wise-vacancies.pdf",
+        "apply_url": "https://ncs.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-abvims-26-12-2626-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "BDS, MBBS",
         "notification_url": "https://rrpdocuments.aiimsexams.ac.in/1797432885157-761401498.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261217%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T063034Z&X-Amz-Expires=604800&X-Amz-Signature=7504e6716958562be51b8cab7f92cef49cc3c19d12eebe82bbda6e3db32a64f6&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
         "apply_url": "https://www.aiimsexams.ac.in/advertisement/6b1faea82d7ed01f5539d826",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-itpo-17-12-2617-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "17/12/2617/12/2026",
-        "title": "ITPO",
-        "post_name": "ITPO Vacancy 2026 - 46 Junior Steno, Assistant and More PostsITPO Vacancy 2026",
-        "vacancies": "Junior Steno, Assistant and More – 46 Posts",
-        "qualification": "46 Posts",
-        "last_date": "Diploma, B.Tech/B.E, Any Graduate",
-        "notification_url": "https://jobapply.in/itpo2026/Adv_Eng.pdf",
-        "apply_url": "https://www.itpo.gov.in/",
         "status": "Application Open"
     },
     {
