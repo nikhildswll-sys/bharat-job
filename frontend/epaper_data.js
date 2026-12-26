@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4162699135392169084",
+      "id": "art-top-2966124070699118384",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2026 – Apply Online for 2 Project Technical Support, Project Nurse Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JIPMER Recruitment 2026 – Apply Online for 2 Project Technical Support, Project Nurse Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-919447136187972915",
+      "id": "art-top-417365766562016378",
       "category": "Jobs & Recruitment Desk",
       "title": "OSSC Recruitment 2027 Notification Out – Apply Online for 294 Junior Engineer, Architectural Assistant Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OSSC Recruitment 2027 Notification Out – Apply Online for 294 Junior Engineer, Architectural Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5954879684895889110",
+      "id": "art-top-4003509086671441204",
       "category": "Jobs & Recruitment Desk",
       "title": "VAMNICOM Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "VAMNICOM Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1891231233872904002",
+      "id": "art-top-7501637722407692878",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Hyderabad Research Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIIT Hyderabad Research Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-816389463006320989",
+      "id": "art-top-4693215976586618787",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Dr. RML Hospital Recruitment 2026: 4 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Dr. RML Hospital Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 13 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1603999991667786640",
       "category": "Jobs & Recruitment Desk",
       "title": "CLUJ Registrar Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,20 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4137785906604090398",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Dr. RML Hospital Recruitment 2026: 4 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Dr. RML Hospital Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5496169305590438207",
+      "id": "art-top-5701683482204973558",
       "category": "Jobs & Recruitment Desk",
       "title": "CSU Jaipur Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSU Jaipur Consultant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1607762970984741215",
+      "id": "art-edt-4399276290209100846",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main Admit Card 2027 Release Date Out: NTA To Release Hall Tickets On January 13 For Over 14 Lakh Students",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5188607360569380208",
+      "id": "art-edt-6925615765333414533",
       "category": "Admit Cards & Exam Desk",
       "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 21 hours ago"
+        "Published: 22 hours ago"
       ]
     },
     {
-      "id": "art-edt-4428897564217312118",
+      "id": "art-edt-3860910991366465483",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5107857801776017177",
+      "id": "art-edt-9011466561646447944",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 admit card date announced: NTA to release Session 1 hall tickets at jeemain.nta.nic.in on J",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-966053018268278558",
+      "id": "art-edt-6384472201244575219",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6926656737529181890",
+      "id": "art-edt-6917076494240482048",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
       "tag": "REPORTED",
@@ -409,79 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1852208378750794737",
-      "category": "Economy & Industry Hiring",
-      "title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7905227087913931105",
-      "category": "Economy & Industry Hiring",
-      "title": "GTRI says India should stay out of US debate on offshoring of jobs",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "GTRI says India should stay out of US debate on offshoring of jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3522237486252949572",
-      "category": "Economy & Industry Hiring",
-      "title": "A grinchy memo",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "A grinchy memo. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2050424281638230249",
-      "category": "Economy & Industry Hiring",
-      "title": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4516643839834529612",
-      "category": "Economy & Industry Hiring",
-      "title": "How Trump's Move Could Hit 2,500 Offices In India, Threaten 30 Lakh Jobs",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "How Trump's Move Could Hit 2,500 Offices In India, Threaten 30 Lakh Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8420438800453177562",
-      "category": "Economy & Industry Hiring",
-      "title": "Why a think tank wants India to stay silent on Trump’s job offshoring review",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "Why a think tank wants India to stay silent on Trump’s job offshoring review. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7183209888808168970",
+      "id": "art-gov-4879388285835238145",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -493,31 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6126905794224719429",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
-      "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Times of India",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2086781331130864432",
-      "category": "Governance & Schemes Desk",
-      "title": "Assam cuts a PhD’s worth in college hiring from 13 marks to 3, citing uneven university standards",
-      "tag": "CONFIRMED",
-      "sources": "CASRAI",
-      "body": "Assam cuts a PhD’s worth in college hiring from 13 marks to 3, citing uneven university standards. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: CASRAI",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5103303735539077667",
+      "id": "art-gov-8531341081436462602",
       "category": "Governance & Schemes Desk",
       "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
       "tag": "CONFIRMED",
@@ -529,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2301421093704894080",
+      "id": "art-gov-8090799613438853671",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
@@ -541,15 +445,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8857488724038994979",
+      "id": "art-gov-2170543413962840479",
       "category": "Governance & Schemes Desk",
-      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
+      "title": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2",
       "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Indian Masterminds",
+        "Source: AglaSem News",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-439822177654515350",
+      "category": "Governance & Schemes Desk",
+      "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3817748410698680607",
+      "category": "Governance & Schemes Desk",
+      "title": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 22 hours ago"
       ]
     }
   ]
