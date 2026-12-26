@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-income-tax-department-26-12-2626-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "26/12/2626/12/2026",
+        "title": "Income Tax Department",
+        "post_name": "Income Tax Department Vacancy 2026 - 151 Stenographer Grade-1 PostsIncome Tax Department Stenographer Grade-1 Vacancy 2026",
+        "vacancies": "Stenographer Grade-1 – 151 Posts",
+        "qualification": "151 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://www.incometaxindia.gov.in/",
+        "apply_url": "https://www.incometaxindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-rml-hospital-26-12-2626-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -93,23 +110,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS",
         "notification_url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/document%20(21)_removed71d8ac89-f740-4319-aadd-a1ecaee89cd9.pdf",
         "apply_url": "https://rmlh.mohfw.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-income-tax-department-26-12-2626-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "26/12/2626/12/2026",
-        "title": "Income Tax Department",
-        "post_name": "Income Tax Department Vacancy 2026 - 151 Stenographer Grade-1 PostsIncome Tax Department Stenographer Grade-1 Vacancy 2026",
-        "vacancies": "Stenographer Grade-1 – 151 Posts",
-        "qualification": "151 Posts",
-        "last_date": "Graduate",
-        "notification_url": "https://www.incometaxindia.gov.in/",
-        "apply_url": "https://www.incometaxindia.gov.in/",
         "status": "Application Open"
     },
     {
