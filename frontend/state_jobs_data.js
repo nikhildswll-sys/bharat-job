@@ -1082,6 +1082,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-sameer-26-12-2626-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "26/12/2626/12/2026",
+        "title": "SAMEER",
+        "post_name": "SAMEER Vacancy 2026 - 30 Scientist PostsSAMEER Scientist Vacancy 2026",
+        "vacancies": "Scientist – 30 PostsPay: ₹56,100-2,08,700 a month",
+        "qualification": "30 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://sameer.gov.in/storage/recruitment/4pTXIAgZZJqeAw49Ra8CAja43O2kpwCLBPRSHRRW.pdf",
+        "apply_url": "https://sameer.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-western-railway-24-12-2624-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1300,23 +1317,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Tech/B.E, M.Sc",
         "notification_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20STA%20JTA%20Signal%20and%20Telecommunication.pdf",
         "apply_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20STA%20JTA%20Signal%20and%20Telecommunication.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-sub-divisional-magistrate-office-er-18-12-2618-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "18/12/2618/12/2026",
-        "title": "Sub-Divisional Magistrate Office, Erandol",
-        "post_name": "Sub-Divisional Magistrate Office, Erandol Vacancy 2026 - 41 Police Patil PostsSub-Divisional Magistrate Office, Erandol Police Patil Vacancy 2026",
-        "vacancies": "Police Patil – 41 PostsAge: 25-45",
-        "qualification": "41 Posts",
-        "last_date": "10TH",
-        "notification_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976022367722.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17976022367722.pdf",
         "status": "Application Open"
     },
     {
