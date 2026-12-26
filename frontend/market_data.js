@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "27 Dec 2026 | 03:21 AM IST",
+    "timestamp": "27 Dec 2026 | 03:31 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -14,7 +14,7 @@ window.ROZGAR_MARKET = {
         {
             "name": "BSE SENSEX",
             "price": "82,141.19",
-            "change": "-824.14",
+            "change": "-824.11",
             "percent": "-0.99%",
             "is_up": false
         },
