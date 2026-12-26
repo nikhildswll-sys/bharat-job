@@ -1,7 +1,12 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "haryana-htet-2027",
     "indian-coast-guard-01-2028-batch",
+    "uptet-2027-feb-exam",
+    "up-police-sub-inspector-dec26",
+    "bseb-deled-2027",
+    "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "up-cm-kamal-yojana",
     "upsrtc-bus-conductor-2027",
     "rrb-group-d-2027",
@@ -10,16 +15,11 @@ window.SARKARI_SLUG_ORDER = {
     "up-police-constable",
     "mppsc-pre-2027",
     "indian-navy-ssc-officer-january-2028-batch",
-    "haryana-htet-2027",
     "rrc-wr-apprentice-2027",
-    "uptet-2027-feb-exam",
-    "up-police-sub-inspector-dec26",
     "ippb-ja-am-2027",
     "uiic-assistant-2027",
     "allahabad-high-court-uphjs-2027",
     "crpf-paramedical-staff-2027",
-    "bseb-deled-2027",
-    "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "bpsc-district-arts-culture-officer-2026",
     "bpsc-exploration-excavation-officer-assistant-director-2026",
     "nabard-assistant-manager-2027",
@@ -106,10 +106,10 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
+    "bseb-deled",
     "up-cm-kamal-yojana",
     "nta-cmat",
     "kvs-class-1",
-    "bseb-deled",
     "nta-jee-mains-session-i",
     "cuet-pg",
     "up-rte",

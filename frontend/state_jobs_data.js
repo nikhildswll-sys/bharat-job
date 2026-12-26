@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-income-tax-department-26-12-2626-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "26/12/2626/12/2026",
+        "title": "Income Tax Department",
+        "post_name": "Income Tax Department Vacancy 2026 - 151 Stenographer Grade-1 PostsIncome Tax Department Stenographer Grade-1 Vacancy 2026",
+        "vacancies": "Stenographer Grade-1 – 151 Posts",
+        "qualification": "151 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://www.incometaxindia.gov.in/",
+        "apply_url": "https://www.incometaxindia.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-icsil-24-12-2624-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794383748.pdf",
         "apply_url": "https://bsf.mha.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ircon-15-12-2615-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "15/12/2615/12/2026",
-        "title": "IRCON",
-        "post_name": "IRCON Vacancy 2026 - 54 Apprentices PostsIRCON Apprentices Vacancy 2026",
-        "vacancies": "Apprentices – 54 Posts",
-        "qualification": "54 Posts",
-        "last_date": "Any Graduate, Diploma",
-        "notification_url": "https://ircon.org/sites/default/files/2026-10/Final_advt_of_apprentice_a01_2026.pdf",
-        "apply_url": "https://ircon.org/sites/default/files/2026-10/Final_advt_of_apprentice_a01_2026.pdf",
         "status": "Application Open"
     },
     {
