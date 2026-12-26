@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6898699212191005191",
+      "id": "art-top-2782588449675505816",
       "category": "Jobs & Recruitment Desk",
       "title": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8513127817653552432",
+      "id": "art-top-6838512476141078138",
       "category": "Jobs & Recruitment Desk",
       "title": "BSNVPG College Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6744144306923898486",
+      "id": "art-top-8922229823493452565",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6201282125768101305",
+      "id": "art-top-9043712836180145259",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Jodhpur Recruitment 2026 – Walkin for 2 Project Nurse, Project Technical Support Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6350736579680930102",
+      "id": "art-top-5545781482263891415",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4627905114600780248",
+      "id": "art-top-2245080824218488858",
       "category": "Jobs & Recruitment Desk",
       "title": "DFO Latehar Recruitment 2026 – Apply Online for 5 Team Leader, RS-GIS Expert and More Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5875384449100960950",
+      "id": "art-top-345072119736327449",
       "category": "Jobs & Recruitment Desk",
       "title": "ICSIL Private Secretary Recruitment 2026: Walk-in for 3 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5329501071922680363",
+      "id": "art-edt-3233220284064595539",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Admit Card 2027 Out Tomorrow at intermediate.biharboardonline.com, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5174793475744990934",
+      "id": "art-edt-2036916320432030717",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 Session 1: Check City Intimation Slip And Admit Card Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-950613929157578175",
+      "id": "art-edt-3770401995857889820",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 Hall Ticket: NTA Releases Admit Card Date | January Session Exam Details Here!",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6895319816454690377",
+      "id": "art-edt-6431188690235725378",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-1479416009650996686",
+      "id": "art-edt-6125561400243756209",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1539490810018473838",
+      "id": "art-edt-2408045090180109493",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 at rrbdigialm.com: Download CEN 07/2026 CBT Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -409,7 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5267950332349744532",
+      "id": "art-eco-8641299856934472311",
+      "category": "Economy & Industry Hiring",
+      "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2542094026379798681",
+      "category": "Economy & Industry Hiring",
+      "title": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4450565073270189568",
+      "category": "Economy & Industry Hiring",
+      "title": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8288691359401384784",
+      "category": "Economy & Industry Hiring",
+      "title": "37% Layoffs, India Expansion, Frozen PERM: Why US job offshoring memo singles out Kroger",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "37% Layoffs, India Expansion, Frozen PERM: Why US job offshoring memo singles out Kroger. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3677610371417505932",
+      "category": "Economy & Industry Hiring",
+      "title": "596 shortlisted at Bhojpur job fair",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "596 shortlisted at Bhojpur job fair. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2237862447147741039",
+      "category": "Economy & Industry Hiring",
+      "title": "Trump targets white-collar job offshoring: What does it mean for India?",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "Trump targets white-collar job offshoring: What does it mean for India?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4119520237408164124",
       "category": "Governance & Schemes Desk",
       "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out, Last Day to Apply Today for 64 Posts",
       "tag": "CONFIRMED",
@@ -417,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out, Last Day to Apply Today for 64 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Career Power",
-        "Update: 10 minutes ago"
+        "Update: 19 minutes ago"
       ]
     },
     {
-      "id": "art-gov-3853886710983189741",
+      "id": "art-gov-5623788286347838600",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -429,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 7 hours ago"
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-5065668996278163369",
+      "id": "art-gov-2591302507926531430",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -445,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8420221960688885023",
+      "id": "art-gov-2827771088058208126",
       "category": "Governance & Schemes Desk",
       "title": "OSSC CTSRE Recruitment 2026: 294 Odisha Govt Jobs, Apply Online",
       "tag": "CONFIRMED",
@@ -457,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2182144098069869564",
+      "id": "art-gov-4152394649919680847",
       "category": "Governance & Schemes Desk",
       "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
@@ -469,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7834586188049169245",
+      "id": "art-gov-269874138762301803",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2",
       "tag": "CONFIRMED",
