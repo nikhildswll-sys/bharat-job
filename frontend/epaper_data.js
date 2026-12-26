@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "VAMNICOM Consultant Recruitment 2026 – Apply Offline",
+    "title": "SI-MET Recruitment 2026: 3 Posts, Offline Form",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 26 December 2026",
-    "content": "VAMNICOM Consultant Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "SI-MET Recruitment 2026: 3 Posts, Offline Form. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6326067167002648136",
+      "id": "art-top-6758967150997908363",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JIPMER Recruitment 2026: 2 Project Technical Support & Project Nurse Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "JIPMER Recruitment 2026: 2 Project Technical Support & Project Nurse Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5315541440662819035",
       "category": "Jobs & Recruitment Desk",
       "title": "IIIT Hyderabad Research Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4818500294640526324",
+      "id": "art-top-1357652659325754239",
       "category": "Jobs & Recruitment Desk",
       "title": "CLUJ Registrar Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8861364824874318328",
+      "id": "art-top-113395814463006868",
       "category": "Jobs & Recruitment Desk",
       "title": "Dr. RML Hospital Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8685550169052217795",
+      "id": "art-top-8132813594938295873",
       "category": "Jobs & Recruitment Desk",
       "title": "CSU Jaipur Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1437273063756789690",
+      "id": "art-top-6632744551129072114",
       "category": "Jobs & Recruitment Desk",
       "title": "ZP Amravati Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8876112905876868976",
+      "id": "art-top-8839387822509746117",
       "category": "Jobs & Recruitment Desk",
       "title": "HYV Assistant Librarian Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4786467309129091837",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Bilaspur Recruitment 2026: 2 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Bilaspur Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 18 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2875352493795634506",
+      "id": "art-edt-4111372088919673575",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main Admit Card 2027 Release Date Out: NTA To Release Hall Tickets On January 13 For Over 14 Lakh Students",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JEE Main Admit Card 2027 Release Date Out: NTA To Release Hall Tickets On January 13 For Over 14 Lakh Students. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 37 minutes ago"
+        "Published: 47 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3091904613563943089",
+      "id": "art-edt-5606838783948485576",
       "category": "Admit Cards & Exam Desk",
       "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9186148862190557717",
+      "id": "art-edt-299243452282494122",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1622634892948534759",
+      "id": "art-edt-4751429282671382771",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 admit card date announced: NTA to release Session 1 hall tickets at jeemain.nta.nic.in on J",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3917983092461006852",
+      "id": "art-edt-8301866560237297725",
       "category": "Admit Cards & Exam Desk",
       "title": "XAT 2027 admit card likely to be out today: How to check and download",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8088407992160093866",
+      "id": "art-edt-3882541369594798793",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4499633515379415267",
+      "id": "art-eco-8755883997697840575",
       "category": "Economy & Industry Hiring",
       "title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4235923700767095235",
+      "id": "art-eco-1222805773586145224",
       "category": "Economy & Industry Hiring",
       "title": "GTRI says India should stay out of US debate on offshoring of jobs",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7017057512637695665",
+      "id": "art-eco-7120788014720529918",
       "category": "Economy & Industry Hiring",
       "title": "A grinchy memo",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8717366749112365881",
+      "id": "art-eco-565942566764315348",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2311738264123599784",
+      "id": "art-eco-4192287196088829093",
       "category": "Economy & Industry Hiring",
       "title": "How Trump's Move Could Hit 2,500 Offices In India, Threaten 30 Lakh Jobs",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5520299092349964512",
+      "id": "art-eco-2712150698207167529",
       "category": "Economy & Industry Hiring",
       "title": "2,500 Offices, $100 Billion: Trump's Crackdown Could Hit 30 Lakh Indian Jobs",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "2,500 Offices, $100 Billion: Trump's Crackdown Could Hit 30 Lakh Indian Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 16 hours ago"
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-6638787153945398213",
+      "id": "art-gov-7208463877920524027",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4798094263419418365",
+      "id": "art-gov-1266335240922736488",
       "category": "Governance & Schemes Desk",
       "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3929745392684493326",
+      "id": "art-gov-7050252958740894213",
       "category": "Governance & Schemes Desk",
       "title": "Assam cuts a PhD’s worth in college hiring from 13 marks to 3, citing uneven university standards",
       "tag": "CONFIRMED",
@@ -513,11 +513,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Assam cuts a PhD’s worth in college hiring from 13 marks to 3, citing uneven university standards. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: CASRAI",
-        "Update: 23 hours ago"
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-133960127640308872",
+      "id": "art-gov-5769201536046240708",
+      "category": "Governance & Schemes Desk",
+      "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7037133209685987137",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
@@ -529,27 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-997196552569742479",
+      "id": "art-gov-4512037394374497991",
       "category": "Governance & Schemes Desk",
-      "title": "HK Labour Dept job fair offers over 2,800 vacancies for middle-aged workers",
+      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
       "tag": "CONFIRMED",
-      "sources": "clb.org.hk",
-      "body": "HK Labour Dept job fair offers over 2,800 vacancies for middle-aged workers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Indian Masterminds",
+      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: clb.org.hk",
+        "Source: Indian Masterminds",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2107229034127768383",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 19 hours ago"
       ]
     }
   ]
