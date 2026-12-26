@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 6
+        "count": 7
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -1317,6 +1317,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Tech/B.E, M.Sc",
         "notification_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20STA%20JTA%20Signal%20and%20Telecommunication.pdf",
         "apply_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20STA%20JTA%20Signal%20and%20Telecommunication.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-aiims-bathinda-26-12-2626-12-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "26/12/2626/12/2026",
+        "title": "AIIMS Bathinda",
+        "post_name": "AIIMS Bathinda Vacancy 2026 - 38 Senior Resident (Non-Academic), Junior Resident (Non-Academic) PostsAIIMS Bathinda Vacancy 2026",
+        "vacancies": "Senior Resident (Non-Academic), Junior Resident (Non-Academic) – 38 Posts",
+        "qualification": "38 Posts",
+        "last_date": "M.Phil/Ph.D",
+        "notification_url": "https://aiimsbathinda.edu.in/images/Reqruitment/20261226124754.pdf",
+        "apply_url": "https://www.aiimsbathinda.edu.in",
         "status": "Application Open"
     },
     {
