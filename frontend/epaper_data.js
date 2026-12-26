@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "IIIT Hyderabad Research Associate Recruitment 2026 – Apply Online",
+    "title": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 26 December 2026",
-    "content": "IIIT Hyderabad Research Associate Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "RozgarOne Daily Bureau • 26 December 2026",
+    "content": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,170 +246,79 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4535722285798557323",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CLUJ Registrar Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CLUJ Registrar Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 14 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8683473615246737570",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Dr. RML Hospital Recruitment 2026: 4 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Dr. RML Hospital Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3472960740321820992",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CSU Jaipur Consultant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSU Jaipur Consultant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1622376458121278984",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ZP Amravati Recruitment 2026: 4 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ZP Amravati Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6384720364920071917",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HYV Assistant Librarian Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HYV Assistant Librarian Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5266465889500476084",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Bilaspur Recruitment 2026: 2 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Bilaspur Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1507208980793791172",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HLL Assistant Pharmacist & Pharmacist Recruitment 2026 – Walk-in for 5 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HLL Assistant Pharmacist & Pharmacist Recruitment 2026 – Walk-in for 5 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 15 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8052635248981267289",
+      "id": "art-edt-8962675931263416998",
       "category": "Admit Cards & Exam Desk",
-      "title": "HPRCA Teacher Admit Card 2026 OUT: Download PGT Hall Ticket PDF at hprca.hp.gov.in",
+      "title": "UPSC Added 6 New Exam Centres in 2026 to Ease Rush Ahead of 2027 Notification",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "HPRCA Teacher Admit Card 2026 OUT: Download PGT Hall Ticket PDF at hprca.hp.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UPSC Added 6 New Exam Centres in 2026 to Ease Rush Ahead of 2027 Notification. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8819903129113049408",
-      "category": "Admit Cards & Exam Desk",
-      "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-492774607670000214",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6613237675400999374",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JEE Main 2027 admit card date announced: NTA to release Session 1 hall tickets at jeemain.nta.nic.in on J",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "JEE Main 2027 admit card date announced: NTA to release Session 1 hall tickets at jeemain.nta.nic.in on J. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1809344833426158554",
-      "category": "Admit Cards & Exam Desk",
-      "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-2262507067782467352",
-      "category": "Admit Cards & Exam Desk",
-      "title": "XAT 2027 admit card likely to be out today: How to check and download",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "XAT 2027 admit card likely to be out today: How to check and download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Business Standard",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-1865062793223563621",
+      "id": "art-edt-1184717876468944692",
+      "category": "Admit Cards & Exam Desk",
+      "title": "PW UPSC New Year Offer 2027: Get Foundation & Optional Batches at Discounted Prices",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "PW UPSC New Year Offer 2027: Get Foundation & Optional Batches at Discounted Prices. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5664232465722364736",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HC dissolves panel probing Punjab PSC exam irregularities, signals possible CBI inquiry",
+      "tag": "REPORTED",
+      "sources": "The Tribune",
+      "body": "HC dissolves panel probing Punjab PSC exam irregularities, signals possible CBI inquiry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Tribune",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-7410043116987492226",
+      "category": "Admit Cards & Exam Desk",
+      "title": "PW UPSC Prarambh 3.0 2029 Launched for Class 12 Pass-outs and College Students: Check Three-Year Roadmap",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "PW UPSC Prarambh 3.0 2029 Launched for Class 12 Pass-outs and College Students: Check Three-Year Roadmap. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-8661212874222724214",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HC scraps probe panel in PCS row, hints at CBI role",
+      "tag": "REPORTED",
+      "sources": "The Tribune",
+      "body": "HC scraps probe panel in PCS row, hints at CBI role. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Tribune",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-7214733294371797253",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC New Exam Centres 2026, Check All Six Locations",
+      "tag": "REPORTED",
+      "sources": "KollegeApply News",
+      "body": "UPSC New Exam Centres 2026, Check All Six Locations. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: KollegeApply News",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2053710028725607072",
       "category": "Economy & Industry Hiring",
       "title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
       "tag": "REPORTED",
@@ -421,7 +330,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-246476583920448629",
+      "id": "art-eco-3391004740507210652",
       "category": "Economy & Industry Hiring",
       "title": "GTRI says India should stay out of US debate on offshoring of jobs",
       "tag": "REPORTED",
@@ -429,11 +338,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GTRI says India should stay out of US debate on offshoring of jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-4462516391999422370",
+      "id": "art-eco-8874550607702438635",
       "category": "Economy & Industry Hiring",
       "title": "A grinchy memo",
       "tag": "REPORTED",
@@ -441,11 +350,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "A grinchy memo. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 53 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-415940153730815325",
+      "id": "art-eco-1111952195099550705",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus",
       "tag": "REPORTED",
@@ -457,7 +366,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1079109328053166198",
+      "id": "art-eco-3187394174383483834",
       "category": "Economy & Industry Hiring",
       "title": "How Trump's Move Could Hit 2,500 Offices In India, Threaten 30 Lakh Jobs",
       "tag": "REPORTED",
@@ -465,11 +374,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "How Trump's Move Could Hit 2,500 Offices In India, Threaten 30 Lakh Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV Profit",
-        "Timeline: 59 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-9036083299092611981",
+      "id": "art-eco-1705572016914798912",
       "category": "Economy & Industry Hiring",
       "title": "2,500 Offices, $100 Billion: Trump's Crackdown Could Hit 30 Lakh Indian Jobs",
       "tag": "REPORTED",
@@ -481,7 +390,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6876710084050552950",
+      "id": "art-gov-1918428355122359979",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Punjab Master Cadre Recruitment 2026, 5051 Posts, Subject-Wise Vacancy. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1549357348511263677",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -493,7 +414,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-475286939486642136",
+      "id": "art-gov-534268414398533778",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB NTPC UG CBT 1 Exam 2026: City Intimation Slip Out | Admit Card Update",
+      "tag": "CONFIRMED",
+      "sources": "Sakshi Education",
+      "body": "RRB NTPC UG CBT 1 Exam 2026: City Intimation Slip Out | Admit Card Update. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2114902124028336486",
       "category": "Governance & Schemes Desk",
       "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
@@ -505,7 +438,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6573952153703760140",
+      "id": "art-gov-2862686548858532424",
       "category": "Governance & Schemes Desk",
       "title": "Assam cuts a PhD’s worth in college hiring from 13 marks to 3, citing uneven university standards",
       "tag": "CONFIRMED",
@@ -517,7 +450,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-457436039350409021",
+      "id": "art-gov-5198893067241013945",
       "category": "Governance & Schemes Desk",
       "title": "Karnataka PU Lecturer Recruitment 2026: Last Date Extended Till December 31, Apply Online for 814 Vacancies at cetonline.karnataka.gov.in",
       "tag": "CONFIRMED",
@@ -526,30 +459,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3451742567445236272",
-      "category": "Governance & Schemes Desk",
-      "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7335666478496421177",
-      "category": "Governance & Schemes Desk",
-      "title": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
       ]
     }
   ]
