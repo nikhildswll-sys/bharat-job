@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 11
+        "count": 8
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -1028,57 +1028,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, Diploma, Graduate",
         "notification_url": "https://aft.gov.in/public/upload_document/1795670671.pdf",
         "apply_url": "https://aft.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-nhpc-25-11-2625-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "25/11/2625/11/2026",
-        "title": "NHPC",
-        "post_name": "NHPC Vacancy 2026 - 47 Trainee Engineer and Officer PostsNHPC Vacancy 2026",
-        "vacancies": "Trainee Engineer and Officer – 47 Posts",
-        "qualification": "47 Posts",
-        "last_date": "B.Sc, B.Tech/B.E, M.E/M.Tech, M.Sc, MCA",
-        "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795586047_7633.pdf",
-        "apply_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795586047_7633.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-nhpc-25-11-2625-11-2026-2",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "25/11/2625/11/2026",
-        "title": "NHPC",
-        "post_name": "NHPC Vacancy 2026 - 44 Trainee Officer PostsNHPC Trainee Officer Vacancy 2026",
-        "vacancies": "Trainee Officer – 44 Posts",
-        "qualification": "44 Posts",
-        "last_date": "LLB, MBA/PGDM, MSW, PG Diploma",
-        "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795585942_2973.pdf",
-        "apply_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795585942_2973.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "haryana-nhpc-24-11-2624-11-2026",
-        "state_id": "haryana",
-        "state_name": "Haryana",
-        "state_badge": "Haryana",
-        "state_color": "indigo",
-        "official_portal": "https://hssc.gov.in",
-        "post_date": "24/11/2624/11/2026",
-        "title": "NHPC",
-        "post_name": "NHPC Vacancy 2026 - 205 Trainee Engineer PostsNHPC Trainee Engineer Vacancy 2026",
-        "vacancies": "Trainee Engineer – 205 Posts",
-        "qualification": "205 Posts",
-        "last_date": "B.Tech/B.E, B.Sc",
-        "notification_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795520940_9576.pdf",
-        "apply_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795520940_9576.pdf",
         "status": "Application Open"
     },
     {
