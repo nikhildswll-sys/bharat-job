@@ -1,13 +1,13 @@
 /**
- * RozgarOne Daily — Digital Interactive Edition: Saturday, 26 December 2026
+ * RozgarOne Daily — Digital Interactive Edition: Sunday, 27 December 2026
  * Auto-Generated Daily at 6:00 AM IST
  */
 
 window.ROZGAR_EPAPER_DATA = {
   "edition": {
     "title": "ROZGARONE DAILY",
-    "edition_date": "Saturday, 26 December 2026",
-    "edition_of_record": "26 December 2026",
+    "edition_date": "Sunday, 27 December 2026",
+    "edition_of_record": "27 December 2026",
     "tagline": "Every story carries its source and publication date. Unverified items are labelled, never presented as fact.",
     "meta": "JOBS • RESULTS • NEWS — VERIFIED | DAILY DIGITAL EDITION • ENGLISH | 100% FREE INTERACTIVE ACCESS",
     "market_bar": [
@@ -49,7 +49,7 @@ window.ROZGAR_EPAPER_DATA = {
     "title": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 26 December 2026",
+    "sources": "FreeJobAlert.Com • 27 December 2026",
     "content": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
@@ -71,11 +71,11 @@ window.ROZGAR_EPAPER_DATA = {
     "title": "Indian Markets & Employment Trends: Key Indicators and Industry Hiring Focus",
     "tag": "REPORTED",
     "tag_color": "blue",
-    "sources": "Market Data Desk • 26 December 2026",
+    "sources": "Market Data Desk • 27 December 2026",
     "summary": "Economic and employment indicators continue steady momentum across manufacturing, public sector undertakings, and service sectors. Central institutions maintain recruitment drives for technical, non-technical, and executive cadres.",
     "data": [
       {
-        "date": "26 Dec",
+        "date": "27 Dec",
         "sensex": "79,800+",
         "nifty": "24,200+",
         "chg": "Steady"
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6292854443078401273",
+      "id": "art-top-7588379388374002559",
       "category": "Jobs & Recruitment Desk",
       "title": "BSNVPG College Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5424353588347531064",
+      "id": "art-top-2756733451779445790",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6315253648165168079",
+      "id": "art-top-4738941058511906090",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Jodhpur Recruitment 2026 – Walkin for 2 Project Nurse, Project Technical Support Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4018480657265038797",
+      "id": "art-top-7510036755831596257",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6600900037973783498",
+      "id": "art-top-5994311788138805375",
       "category": "Jobs & Recruitment Desk",
       "title": "DFO Latehar Recruitment 2026 – Apply Online for 5 Team Leader, RS-GIS Expert and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8428546067547482791",
+      "id": "art-top-5654287593193888986",
       "category": "Jobs & Recruitment Desk",
       "title": "ICSIL Private Secretary Recruitment 2026: Walk-in for 3 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7243487284075644409",
+      "id": "art-top-8185664848541156734",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health Society Vellore Recruitment 2026: 24 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,55 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6955857660149579162",
+      "id": "art-edt-4020692054303491545",
       "category": "Admit Cards & Exam Desk",
-      "title": "PW UPSC New Year Offer 2027: Get Foundation & Optional Batches at Discounted Prices",
+      "title": "Bihar Board Inter Practical Admit Card 2027 Out Tomorrow at intermediate.biharboardonline.com, Check Details",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "PW UPSC New Year Offer 2027: Get Foundation & Optional Batches at Discounted Prices. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "Bihar Board Inter Practical Admit Card 2027 Out Tomorrow at intermediate.biharboardonline.com, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
+        "Source: Jagran Josh",
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-4625993486428499178",
+      "id": "art-edt-7221427323190067818",
       "category": "Admit Cards & Exam Desk",
-      "title": "HC scraps probe panel in PCS row, hints at CBI role",
-      "tag": "REPORTED",
-      "sources": "The Tribune",
-      "body": "HC scraps probe panel in PCS row, hints at CBI role. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Tribune",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-1433496174120946599",
-      "category": "Economy & Industry Hiring",
-      "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
+      "title": "JEE Main 2027 Session 1: Check City Intimation Slip And Admit Card Dates",
       "tag": "REPORTED",
       "sources": "NDTV",
-      "body": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "JEE Main 2027 Session 1: Check City Intimation Slip And Admit Card Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Timeline: 11 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-3874984623426547033",
-      "category": "Economy & Industry Hiring",
-      "title": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI",
+      "id": "art-edt-7030259010118730720",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JEE Main 2027 Hall Ticket: NTA Releases Admit Card Date | January Session Exam Details Here!",
       "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Sakshi Education",
+      "body": "JEE Main 2027 Hall Ticket: NTA Releases Admit Card Date | January Session Exam Details Here!. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Livemint",
-        "Timeline: 6 hours ago"
+        "Source: Sakshi Education",
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-4221366024072956899",
+      "id": "art-edt-7988079297306875090",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "JEE Main Admit Card 2027: Hall Ticket Release Date Out, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1724284343055841147",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-475295589854312911",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-6563953500929757632",
       "category": "Economy & Industry Hiring",
       "title": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries",
       "tag": "REPORTED",
@@ -393,47 +417,71 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Shiksha.com",
-        "Timeline: 44 minutes ago"
+        "Timeline: 55 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8315584849692128786",
+      "id": "art-eco-9106680238685894839",
       "category": "Economy & Industry Hiring",
-      "title": "596 shortlisted at Bhojpur job fair",
+      "title": "Cybersecurity Careers in India: Top Jobs, Courses and Colleges",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "596 shortlisted at Bhojpur job fair. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "College Mentor",
+      "body": "Cybersecurity Careers in India: Top Jobs, Courses and Colleges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2547261097914321573",
-      "category": "Economy & Industry Hiring",
-      "title": "37% Layoffs, India Expansion, Frozen PERM: Why US job offshoring memo singles out Kroger",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "37% Layoffs, India Expansion, Frozen PERM: Why US job offshoring memo singles out Kroger. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2188905331800134483",
-      "category": "Economy & Industry Hiring",
-      "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Indian Express",
+        "Source: College Mentor",
         "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-5557647804344849284",
+      "id": "art-eco-8163746872741472838",
+      "category": "Economy & Industry Hiring",
+      "title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-2530635727692426336",
+      "category": "Economy & Industry Hiring",
+      "title": "Trump Puts India’s $100 Billion GCC Engine In The Crosshairs: What’s Next For Hiring And Salaries?",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "Trump Puts India’s $100 Billion GCC Engine In The Crosshairs: What’s Next For Hiring And Salaries?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-1122946760882039672",
+      "category": "Economy & Industry Hiring",
+      "title": "2026 Salaries: How much Nvidia pays top roles as data shows H-1B filing surge",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "2026 Salaries: How much Nvidia pays top roles as data shows H-1B filing surge. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7237044511398629272",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility",
+      "tag": "REPORTED",
+      "sources": "The Core",
+      "body": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Core",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-gov-6086532216761387477",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -445,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5584274710474614723",
+      "id": "art-gov-5804383577033729970",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -457,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8653363668011839692",
+      "id": "art-gov-7896963549735984899",
       "category": "Governance & Schemes Desk",
       "title": "OSSC CTSRE Recruitment 2026: 294 Odisha Govt Jobs, Apply Online",
       "tag": "CONFIRMED",
@@ -469,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7034110197602069616",
+      "id": "art-gov-2468792729820836612",
       "category": "Governance & Schemes Desk",
       "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
@@ -481,27 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-851979395380872260",
+      "id": "art-gov-8522991949547631087",
       "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC UG CBT 1 Exam 2026: City Intimation Slip Out | Admit Card Update",
+      "title": "JKSSB Constable Telecom Exam Postponed to December 31",
       "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "RRB NTPC UG CBT 1 Exam 2026: City Intimation Slip Out | Admit Card Update. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "JKSSB Constable Telecom Exam Postponed to December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
+        "Source: AglaSem News",
+        "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-392086344363743947",
+      "id": "art-gov-6170910660965354388",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "title": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 9 minutes ago"
+        "Source: AglaSem News",
+        "Update: Yesterday"
       ]
     }
   ]
