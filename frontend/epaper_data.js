@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6396168334753874633",
+      "id": "art-top-6274066083948876545",
       "category": "Jobs & Recruitment Desk",
       "title": "District Basic Education Officer Deoria Recruitment 2026 – Apply Offline for 23 Peon, PGT and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-890820190365870551",
+      "id": "art-top-2971554009220442479",
       "category": "Jobs & Recruitment Desk",
       "title": "APS Gopalpur Recruitment 2026 – Apply Offline for 7 TGT, PRT and More Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "APS Gopalpur Recruitment 2026 – Apply Offline for 7 TGT, PRT and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6498004705760838877",
+      "id": "art-top-2856691384592621340",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2026: 12 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JIPMER Recruitment 2026: 12 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4839926464830721607",
+      "id": "art-top-4577263705454272560",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KPESRB Deputy General Manager (Marketing) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KPESRB Deputy General Manager (Marketing) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8273864958064992132",
       "category": "Jobs & Recruitment Desk",
       "title": "IISc Assistant Librarian Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7950167239489567410",
+      "id": "art-top-6569531999456907167",
       "category": "Jobs & Recruitment Desk",
       "title": "NIT Goa Estate Engineer (on Temporary Basis) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6508553868160602691",
+      "id": "art-top-2479453125307778567",
       "category": "Jobs & Recruitment Desk",
       "title": "PU Recruitment 2026 – Apply Online for 2 Project Assistant, Office Assistant Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5860618497930026475",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CSU Jaipur Part Time Teacher Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSU Jaipur Part Time Teacher Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 52 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7380005020068628971",
+      "id": "art-edt-8872758875931895417",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 Session 1: Check City Intimation Slip And Admit Card Dates",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3130998668155478593",
+      "id": "art-edt-8057903495774460148",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Admit Card 2027 Out Tomorrow at intermediate.biharboardonline.com, Check Details",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board Inter Practical Admit Card 2027 Out Tomorrow at intermediate.biharboardonline.com, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 37 minutes ago"
+        "Published: 47 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1177495666608204118",
+      "id": "art-edt-3196841046129430521",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 Hall Ticket: NTA Releases Admit Card Date | January Session Exam Details Here!",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8362652442610839390",
+      "id": "art-edt-8998718406916624698",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3965290742321201812",
+      "id": "art-edt-4618366532268078042",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 at rrbdigialm.com: Download CEN 07/2026 CBT Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6673418959313125838",
+      "id": "art-edt-5331651883275853109",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 admit card date announced: NTA to release Session 1 hall tickets at jeemain.nta.nic.in on J",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1310511791218744555",
+      "id": "art-eco-171665122186610643",
       "category": "Economy & Industry Hiring",
       "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2369300640306333079",
+      "id": "art-eco-1514058234967210319",
+      "category": "Economy & Industry Hiring",
+      "title": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI",
+      "tag": "REPORTED",
+      "sources": "Livemint",
+      "body": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Livemint",
+        "Timeline: 13 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-8838108489391610676",
       "category": "Economy & Industry Hiring",
       "title": "37% Layoffs, India Expansion, Frozen PERM: Why US job offshoring memo singles out Kroger",
       "tag": "REPORTED",
@@ -433,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6915556802027210890",
-      "category": "Economy & Industry Hiring",
-      "title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3309729578864590895",
+      "id": "art-eco-7636395073299723137",
       "category": "Economy & Industry Hiring",
       "title": "GTRI says India should stay out of US debate on offshoring of jobs",
       "tag": "REPORTED",
@@ -457,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5309571174126513537",
+      "id": "art-eco-4125787685981383876",
+      "category": "Economy & Industry Hiring",
+      "title": "India Should Avoid Raising GCC Job Offshoring Issue in US Trade Talks: GTRI",
+      "tag": "REPORTED",
+      "sources": "KNN India",
+      "body": "India Should Avoid Raising GCC Job Offshoring Issue in US Trade Talks: GTRI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: KNN India",
+        "Timeline: 30 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-4283896212599975442",
       "category": "Economy & Industry Hiring",
       "title": "A grinchy memo",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6507629275578056597",
-      "category": "Economy & Industry Hiring",
-      "title": "How Trump's Move Could Hit 2,500 Offices In India, Threaten 30 Lakh Jobs",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "How Trump's Move Could Hit 2,500 Offices In India, Threaten 30 Lakh Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-9078919720381347530",
+      "id": "art-gov-4615474807849058538",
       "category": "Governance & Schemes Desk",
       "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out, Last Day to Apply Today for 64 Posts",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3309638828358601434",
-      "category": "Governance & Schemes Desk",
-      "title": "OSSC CTSRE Recruitment 2026: 294 Odisha Govt Jobs, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "OSSC CTSRE Recruitment 2026: 294 Odisha Govt Jobs, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7430964849212257491",
+      "id": "art-gov-1804471093056925022",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8629252607050791175",
+      "id": "art-gov-6633154220557627517",
       "category": "Governance & Schemes Desk",
       "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
@@ -529,27 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5094323716890915885",
+      "id": "art-gov-7697301298898056397",
       "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2",
+      "title": "Assam cuts PhD marks in college teacher hiring",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "CASRAI",
+      "body": "Assam cuts PhD marks in college teacher hiring. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
+        "Source: CASRAI",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-3576666090234293433",
+      "id": "art-gov-8834769665715681340",
       "category": "Governance & Schemes Desk",
-      "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
+      "title": "MP Police ASI & HC Final Result 2026 OUT: Download Merit PDF at esb.mp.gov.in- Direct Link Here",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "MP Police ASI & HC Final Result 2026 OUT: Download Merit PDF at esb.mp.gov.in- Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4170799678777544264",
+      "category": "Governance & Schemes Desk",
+      "title": "IBPS PO Vacancy 2026 Raised to 8,302 From 7,565; PNB Doubles Its Posts, Union Bank Still Not Reported",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "IBPS PO Vacancy 2026 Raised to 8,302 From 7,565; PNB Doubles Its Posts, Union Bank Still Not Reported. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 2 hours ago"
       ]
     }
   ]
