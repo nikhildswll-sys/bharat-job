@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2397509280985202199",
+      "id": "art-top-7391020313052149727",
       "category": "Jobs & Recruitment Desk",
       "title": "ABVIMS Recruitment 2026: Walk-in for 33 Vacancies",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ABVIMS Recruitment 2026: Walk-in for 33 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6127203960380327004",
+      "id": "art-top-4810705905973199457",
       "category": "Jobs & Recruitment Desk",
       "title": "SAMEER Scientist Recruitment 2026-27 Notification Out for 30 Scientist B and C Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1406921511164984463",
+      "id": "art-top-1540193504023113457",
       "category": "Jobs & Recruitment Desk",
       "title": "SI-MET Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1409601254607604720",
+      "id": "art-top-2168099602361436610",
       "category": "Jobs & Recruitment Desk",
       "title": "Income Tax Department Stenographer Recruitment 2026 - Apply Offline for 151 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5682599972851747246",
+      "id": "art-top-253742328466930455",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS New Delhi Project Technical Support III (Laboratory Technician) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1030106104412117025",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPPSC State Service Examination 2027 Notification Out – Apply Online for 361 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPPSC State Service Examination 2027 Notification Out – Apply Online for 361 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 57 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3910651145435993735",
+      "id": "art-top-3456452225708977413",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2026 – Apply Online for 2 Project Technical Support, Project Nurse Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9002474226375658060",
+      "id": "art-top-5225046974930645556",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPPSC State Service Examination 2027 Notification Out – Apply Online for 361 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPPSC State Service Examination 2027 Notification Out – Apply Online for 361 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-9023624750370453894",
       "category": "Admit Cards & Exam Desk",
       "title": "HPRCA Teacher Admit Card 2026 OUT: Download PGT Hall Ticket PDF at hprca.hp.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7183584613757954424",
+      "id": "art-edt-8327204709843491894",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-6904249365269683994",
       "category": "Admit Cards & Exam Desk",
       "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
       "tag": "REPORTED",
@@ -361,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5576775544502592001",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4025235946397497813",
+      "id": "art-edt-2082519802940395287",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 admit card date announced: NTA to release Session 1 hall tickets at jeemain.nta.nic.in on J",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7872073890457949846",
+      "id": "art-edt-2222512972684598447",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4693306953407361918",
+      "id": "art-edt-1187679845869027540",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG City Slip 2026 OUT; Download CBT 1 Exam City Details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1072980058789008040",
+      "id": "art-eco-1280359977086723220",
       "category": "Economy & Industry Hiring",
       "title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
       "tag": "REPORTED",
@@ -421,67 +421,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8604821576751087674",
+      "id": "art-eco-445255653461546768",
       "category": "Economy & Industry Hiring",
-      "title": "Cybersecurity Careers in India: Top Jobs, Courses and Colleges",
+      "title": "GTRI says India should stay out of US debate on offshoring of jobs",
       "tag": "REPORTED",
-      "sources": "College Mentor",
-      "body": "Cybersecurity Careers in India: Top Jobs, Courses and Colleges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "GTRI says India should stay out of US debate on offshoring of jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: College Mentor",
-        "Timeline: 30 minutes ago"
+        "Source: Business Standard",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-5869266324818180040",
+      "id": "art-eco-4152321545268587363",
       "category": "Economy & Industry Hiring",
-      "title": "Trump Puts India’s $100 Billion GCC Engine In The Crosshairs: What’s Next For Hiring And Salaries?",
+      "title": "A grinchy memo",
       "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "Trump Puts India’s $100 Billion GCC Engine In The Crosshairs: What’s Next For Hiring And Salaries?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "A grinchy memo. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 16 hours ago"
+        "Source: The Times of India",
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-7362422273671061531",
+      "id": "art-eco-5656980647608654081",
       "category": "Economy & Industry Hiring",
-      "title": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility",
+      "title": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus",
       "tag": "REPORTED",
-      "sources": "The Core",
-      "body": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Indian Express",
+      "body": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Core",
-        "Timeline: Yesterday"
+        "Source: The Indian Express",
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-1454019780900481475",
+      "id": "art-eco-4675019819542637882",
       "category": "Economy & Industry Hiring",
-      "title": "Minimum Salary Changes Announced",
+      "title": "Why a think tank wants India to stay silent on Trump’s job offshoring review",
       "tag": "REPORTED",
-      "sources": "Fragomen",
-      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Financial Express",
+      "body": "Why a think tank wants India to stay silent on Trump’s job offshoring review. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Fragomen",
-        "Timeline: 2 days ago"
+        "Source: The Financial Express",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-4611943392864899311",
+      "id": "art-eco-1853326213991900134",
       "category": "Economy & Industry Hiring",
-      "title": "IIT Madras Placement: Andhra village student Vedmanvit Reddy bags ₹2.25 crore package from IMC Quant",
+      "title": "2,500 Offices, $100 Billion: Trump's Crackdown Could Hit 30 Lakh Indian Jobs",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "IIT Madras Placement: Andhra village student Vedmanvit Reddy bags ₹2.25 crore package from IMC Quant. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "2,500 Offices, $100 Billion: Trump's Crackdown Could Hit 30 Lakh Indian Jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Education Times",
-        "Timeline: 10 hours ago"
+        "Source: NDTV",
+        "Timeline: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-7653305150883906547",
+      "id": "art-gov-3802556240002966560",
+      "category": "Governance & Schemes Desk",
+      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out, Last Day to Apply Today for 64 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out, Last Day to Apply Today for 64 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-7920920397413999659",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -493,43 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2907004529758426400",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
-      "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Times of India",
-        "Update: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6165947955568129116",
-      "category": "Governance & Schemes Desk",
-      "title": "Assam cuts PhD marks in college teacher hiring",
-      "tag": "CONFIRMED",
-      "sources": "CASRAI",
-      "body": "Assam cuts PhD marks in college teacher hiring. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: CASRAI",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1068995241118501332",
-      "category": "Governance & Schemes Desk",
-      "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-3748963356311814670",
+      "id": "art-gov-5198837659548066655",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
       "tag": "CONFIRMED",
@@ -541,14 +517,38 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4374863077918924265",
+      "id": "art-gov-7872186813089578716",
       "category": "Governance & Schemes Desk",
-      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
+      "title": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2",
       "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Indian Masterminds",
+        "Source: AglaSem News",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1779659215694393546",
+      "category": "Governance & Schemes Desk",
+      "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4583421079739604874",
+      "category": "Governance & Schemes Desk",
+      "title": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Central Higher Educational Institutions Filled 32715 Posts Under Mission Mode, Centre Tells Rajya Sabha. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     }
