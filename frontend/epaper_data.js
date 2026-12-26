@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "SVIMS Recruitment 2026: 76 Posts, Offline Form",
+    "title": "RRB NTPC UG City Intimation Slip 2026 Out, Check Undergraduate CBT 1 Exam City and Dates",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 27 December 2026",
-    "content": "SVIMS Recruitment 2026: 76 Posts, Offline Form. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 27 December 2026",
+    "content": "RRB NTPC UG City Intimation Slip 2026 Out, Check Undergraduate CBT 1 Exam City and Dates. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7161683492053332837",
+      "id": "art-top-8301905490421361914",
       "category": "Jobs & Recruitment Desk",
-      "title": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts",
+      "title": "RRB NTPC UG 2026 City Intimation Slip Out for CBT 1: Check Link, Admit Card Release Update",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Telegraph India",
+      "body": "RRB NTPC UG 2026 City Intimation Slip Out for CBT 1: Check Link, Admit Card Release Update. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Source: Telegraph India",
+        "Reported: 15 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-151062008001135243",
+      "id": "art-top-4818655907109019500",
       "category": "Jobs & Recruitment Desk",
-      "title": "SRTMUN Recruitment 2026: 6 Vacancies, Apply Online",
+      "title": "RRB NTPC UG CEN 07/2026 CBT 1 Intimation Slip Out: Link to Download",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SRTMUN Recruitment 2026: 6 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "ummid.com",
+      "body": "RRB NTPC UG CEN 07/2026 CBT 1 Intimation Slip Out: Link to Download. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: ummid.com",
         "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8888354169488703966",
+      "id": "art-top-8120180155755046562",
       "category": "Jobs & Recruitment Desk",
-      "title": "BSNVPG College Recruitment 2026: 3 Posts, Offline Form",
+      "title": "RRB NTPC UG City Notification 2026 out: Check CBT 1 exam dates and download steps",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BSNVPG College Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Education Times",
+      "body": "RRB NTPC UG City Notification 2026 out: Check CBT 1 exam dates and download steps. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Source: Education Times",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7939859838593742527",
+      "id": "art-top-1302347406220977456",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Jodhpur Recruitment 2026 – Walkin for 2 Project Nurse, Project Technical Support Posts",
+      "title": "OSSC CGL Syllabus 2026 and Exam Pattern, Syllabus Topics",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Jodhpur Recruitment 2026 – Walkin for 2 Project Nurse, Project Technical Support Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "OSSC CGL Syllabus 2026 and Exam Pattern, Syllabus Topics. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Source: Career Power",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7197355432479591146",
+      "id": "art-top-2503932934703753201",
       "category": "Jobs & Recruitment Desk",
-      "title": "SRTMUN Recruitment 2026: 2 Vacancies, Apply Online",
+      "title": "RRB NTPC UG City Slip 2026 OUT; Download CBT 1 Exam City Details",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SRTMUN Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC UG City Slip 2026 OUT; Download CBT 1 Exam City Details. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Source: Shiksha.com",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2761842266710666054",
+      "id": "art-top-4508221405003000525",
       "category": "Jobs & Recruitment Desk",
-      "title": "DFO Latehar Recruitment 2026 – Apply Online for 5 Team Leader, RS-GIS Expert and More Posts",
+      "title": "RRB NTPC UG Admit Card 2026 at rrbdigialm.com: Download CEN 07/2026 CBT Hall Ticket PDF Link Active Shortly",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DFO Latehar Recruitment 2026 – Apply Online for 5 Team Leader, RS-GIS Expert and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "RRB NTPC UG Admit Card 2026 at rrbdigialm.com: Download CEN 07/2026 CBT Hall Ticket PDF Link Active Shortly. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Source: Jagran Josh",
+        "Reported: 11 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7856198460955202565",
+      "id": "art-top-6881476125703029696",
       "category": "Jobs & Recruitment Desk",
-      "title": "ICSIL Private Secretary Recruitment 2026: Walk-in for 3 Posts",
+      "title": "RRB NTPC UG CBT 1 Exam 2026: City Intimation Slip Out | Admit Card Update",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICSIL Private Secretary Recruitment 2026: Walk-in for 3 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Sakshi Education",
+      "body": "RRB NTPC UG CBT 1 Exam 2026: City Intimation Slip Out | Admit Card Update. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Source: Sakshi Education",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1834177714730139113",
+      "id": "art-edt-7573100879291908516",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Admit Card 2027 Out Tomorrow at intermediate.biharboardonline.com, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1840190863852269078",
+      "id": "art-edt-4258501886396688238",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 Session 1: Check City Intimation Slip And Admit Card Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5978816553017502514",
+      "id": "art-edt-8923461540011382186",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 Hall Ticket: NTA Releases Admit Card Date | January Session Exam Details Here!",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3961048176671654513",
+      "id": "art-edt-8308008755337270400",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-4645608076514414903",
+      "id": "art-edt-4812263661718670274",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
       "tag": "REPORTED",
@@ -397,31 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8092938235953023686",
+      "id": "art-edt-4388572967403118212",
       "category": "Admit Cards & Exam Desk",
-      "title": "RRB NTPC UG Admit Card 2026 at rrbdigialm.com: Download CEN 07/2026 CBT Hall Ticket PDF Link Active Shortly",
+      "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RRB NTPC UG Admit Card 2026 at rrbdigialm.com: Download CEN 07/2026 CBT Hall Ticket PDF Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 10 hours ago"
+        "Source: Education Times",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-3853898194355730286",
-      "category": "Economy & Industry Hiring",
-      "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-140642521179794847",
+      "id": "art-eco-4091255756698993369",
       "category": "Economy & Industry Hiring",
       "title": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries",
       "tag": "REPORTED",
@@ -433,55 +421,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3922570343131339945",
+      "id": "art-eco-3553449068881202625",
       "category": "Economy & Industry Hiring",
-      "title": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI",
+      "title": "Cybersecurity Careers in India: Top Jobs, Courses and Colleges",
+      "tag": "REPORTED",
+      "sources": "College Mentor",
+      "body": "Cybersecurity Careers in India: Top Jobs, Courses and Colleges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: College Mentor",
+        "Timeline: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1743998305533069286",
+      "category": "Economy & Industry Hiring",
+      "title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
       "tag": "REPORTED",
       "sources": "Livemint",
-      "body": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Livemint",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4491273272699075533",
-      "category": "Economy & Industry Hiring",
-      "title": "596 shortlisted at Bhojpur job fair",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "596 shortlisted at Bhojpur job fair. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4779719656117115219",
-      "category": "Economy & Industry Hiring",
-      "title": "37% Layoffs, India Expansion, Frozen PERM: Why US job offshoring memo singles out Kroger",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "37% Layoffs, India Expansion, Frozen PERM: Why US job offshoring memo singles out Kroger. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6119571251124416107",
-      "category": "Economy & Industry Hiring",
-      "title": "Trump targets white-collar job offshoring: What does it mean for India?",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Trump targets white-collar job offshoring: What does it mean for India?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7695683268745542769",
+      "id": "art-eco-5445475941216535185",
+      "category": "Economy & Industry Hiring",
+      "title": "Trump Puts India’s $100 Billion GCC Engine In The Crosshairs: What’s Next For Hiring And Salaries?",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "Trump Puts India’s $100 Billion GCC Engine In The Crosshairs: What’s Next For Hiring And Salaries?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-6667344949242206935",
+      "category": "Economy & Industry Hiring",
+      "title": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility",
+      "tag": "REPORTED",
+      "sources": "The Core",
+      "body": "India's Hiring Market Is Shifting Towards Skills, Specialisation And Flexibility. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Core",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-eco-8368791527652792103",
+      "category": "Economy & Industry Hiring",
+      "title": "2026 Salaries: How much Nvidia pays top roles as data shows H-1B filing surge",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "2026 Salaries: How much Nvidia pays top roles as data shows H-1B filing surge. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7543285479597722360",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8482800803661148294",
+      "id": "art-gov-1297134471705915905",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8653857502955260834",
+      "id": "art-gov-4299998648677021204",
       "category": "Governance & Schemes Desk",
       "title": "OSSC CTSRE Recruitment 2026: 294 Odisha Govt Jobs, Apply Online",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7462297494559442405",
+      "id": "art-gov-5392964077419055182",
       "category": "Governance & Schemes Desk",
       "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
@@ -529,19 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-115029258659919216",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-8671598501948187765",
+      "id": "art-gov-2056889210751899387",
       "category": "Governance & Schemes Desk",
       "title": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out",
       "tag": "CONFIRMED",
@@ -549,6 +537,18 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-6395250505774472278",
+      "category": "Governance & Schemes Desk",
+      "title": "Assam cuts PhD marks in college teacher hiring",
+      "tag": "CONFIRMED",
+      "sources": "CASRAI",
+      "body": "Assam cuts PhD marks in college teacher hiring. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: CASRAI",
         "Update: Yesterday"
       ]
     }
