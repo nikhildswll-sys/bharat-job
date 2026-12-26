@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7545600870112890451",
+      "id": "art-top-1260006833941555968",
       "category": "Jobs & Recruitment Desk",
       "title": "ATMA Recruitment 2026: 15 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2130492247061866852",
+      "id": "art-top-9142314076251576021",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Nalgonda Recruitment 2026: 43 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2865842663059708642",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DGE NCS Young Professional Recruitment 2026-27 – Apply Online for 140 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DGE NCS Young Professional Recruitment 2026-27 – Apply Online for 140 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4733069226268400076",
+      "id": "art-top-7256803351937248935",
       "category": "Jobs & Recruitment Desk",
       "title": "Deputy Commissioner Self Employment, Maharajganj Recruitment 2026: 6 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -293,25 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Deputy Commissioner Self Employment, Maharajganj Recruitment 2026: 6 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5105264830106147780",
+      "id": "art-top-8919173634274803077",
       "category": "Jobs & Recruitment Desk",
-      "title": "ABVIMS Recruitment 2026: Walk-in for 33 Vacancies",
+      "title": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "ABVIMS Recruitment 2026: Walk-in for 33 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "ONGC Apprentice Recruitment 2026 – Apply Online for 3047 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5812562342696480856",
+      "id": "art-top-4345837603202428401",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Shivamogga Para Legal Volunteer Recruitment 2026 – Apply Offline for 150 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1896663062193140027",
+      "id": "art-top-3922226949038511584",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Bathinda Recruitment 2026: Walk-in for 38 Senior Resident & Junior Resident Posts",
       "tag": "CONFIRMED",
@@ -332,12 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Bathinda Recruitment 2026: Walk-in for 38 Senior Resident & Junior Resident Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7165984054543286872",
+      "id": "art-top-1305731157530398956",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS Kalyani Project Technical Support III Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Kalyani Project Technical Support III Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-1738523399835175669",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 Session 1: Check City Intimation Slip And Admit Card Dates",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JEE Main 2027 Session 1: Check City Intimation Slip And Admit Card Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-1196780128638148606",
+      "id": "art-edt-44171075752071404",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 Admit Card to Be Released On January 13: Details Here",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JEE Main 2027 Admit Card to Be Released On January 13: Details Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Sakshi Education",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-5900391525381177949",
+      "id": "art-edt-2221836092854756118",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main Admit Card 2027 Release Date Out: NTA To Release Hall Tickets On January 13 For Over 14 Lakh Students",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2291154854922200397",
+      "id": "art-edt-3344875953351084895",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7003174006240996586",
+      "id": "art-edt-5230590050962860824",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 admit card date announced: NTA to release Session 1 hall tickets at jeemain.nta.nic.in on J",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-19749479458240613",
+      "id": "art-edt-4106589872537440683",
       "category": "Admit Cards & Exam Desk",
-      "title": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket",
+      "title": "JEE Main 2027 session 1 city intimation slip on December 30, admit card on January 13; check exam timeline",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "XAT 2027 Admit Card Link Activated @xatonline.in; Check Steps to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "JEE Main 2027 session 1 city intimation slip on December 30, admit card on January 13; check exam timeline. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: Yesterday"
+        "Source: Careers360",
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-983954954337053108",
+      "id": "art-eco-3507346292053414797",
       "category": "Economy & Industry Hiring",
       "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1254457251219761593",
+      "id": "art-eco-7703631687637735215",
       "category": "Economy & Industry Hiring",
       "title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1992427180190302290",
+      "id": "art-eco-3637607528207058956",
       "category": "Economy & Industry Hiring",
       "title": "GTRI says India should stay out of US debate on offshoring of jobs",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6988828200145444302",
+      "id": "art-eco-209283786476798024",
       "category": "Economy & Industry Hiring",
       "title": "A grinchy memo",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8980681571692430978",
+      "id": "art-eco-3507834989685921677",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5802278503756334732",
+      "id": "art-eco-4770859652681571755",
       "category": "Economy & Industry Hiring",
       "title": "Why a think tank wants India to stay silent on Trump’s job offshoring review",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4467848575819918736",
+      "id": "art-gov-196891682524412349",
       "category": "Governance & Schemes Desk",
       "title": "OSSC CTSRE Recruitment 2026: 294 Odisha Govt Jobs, Apply Online",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OSSC CTSRE Recruitment 2026: 294 Odisha Govt Jobs, Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-5415217693915808420",
+      "id": "art-gov-5634249400094998814",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3042514056848989101",
+      "id": "art-gov-8286203409581859711",
       "category": "Governance & Schemes Desk",
       "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
@@ -517,39 +517,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5193711985944021176",
+      "id": "art-gov-2685452284619397326",
       "category": "Governance & Schemes Desk",
-      "title": "JKSSB Constable Telecom Exam Postponed to December 31",
+      "title": "Assam cuts PhD marks in college teacher hiring",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "JKSSB Constable Telecom Exam Postponed to December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "CASRAI",
+      "body": "Assam cuts PhD marks in college teacher hiring. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5840006203881048571",
-      "category": "Governance & Schemes Desk",
-      "title": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JKSSB Warder Recruitment 2026: Apply Online Reopened for 288 Posts, Check Eligibility, Vacancy & Direct Link. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
+        "Source: CASRAI",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-735636236652868187",
+      "id": "art-gov-366107525750684468",
       "category": "Governance & Schemes Desk",
-      "title": "Karnataka PU Lecturer Last Date Extended to Dec 31",
+      "title": "IBPS PO Vacancy Raised to 8,302; SO Posts at 1,109",
       "tag": "CONFIRMED",
       "sources": "AglaSem News",
-      "body": "Karnataka PU Lecturer Last Date Extended to Dec 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "IBPS PO Vacancy Raised to 8,302; SO Posts at 1,109. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 20 hours ago"
+        "Update: 8 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-4357678997821877118",
+      "category": "Governance & Schemes Desk",
+      "title": "HK Labour Dept job fair offers over 2,800 vacancies for middle-aged workers",
+      "tag": "CONFIRMED",
+      "sources": "clb.org.hk",
+      "body": "HK Labour Dept job fair offers over 2,800 vacancies for middle-aged workers. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: clb.org.hk",
+        "Update: Yesterday"
       ]
     }
   ]
