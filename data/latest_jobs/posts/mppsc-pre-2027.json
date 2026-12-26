@@ -8,7 +8,7 @@
   "organization": "MPPSC Pre",
   "post_date": "",
   "update_date": "",
-  "short_info": "Madhya Pradesh Public Service Commission MPPSC,has released aNotificationon itsofficial websitefor the examination ofState Services Examination (SSE) & State Forest Services (SFSE) Posts. This recruitment is for397 posts.MPPSCApplication Form will start on26 December 2026& the candidates can apply until08 January 2027. TheMinimum age required is 21 Years & The Maximum Age Is 33 – 40 Years as on 01 January 2027.Candidates must check the complete details forMPPSC Pre 2027 Online Formwhich has given below.(Advt. No: 15-16/2026)",
+  "short_info": "Madhya Pradesh Public Service Commission MPPSC,has released aNotificationon itsofficial websitefor the examination ofState Services Examination (SSE) & State Forest Services (SFSE) Posts. This recruitment is for397 posts.MPPSCApplication Form has started on26 December 2026& the candidates can apply until08 January 2027. TheMinimum age required is 21 Years & The Maximum Age Is 33 – 40 Years as on 01 January 2027.Candidates must check the complete details forMPPSC Pre 2027 Online Formwhich has given below.(Advt. No: 15-16/2026)",
   "total_vacancies": "397 Posts",
   "important_dates": {
     "Online Apply Start Date": "26 December 2026",
@@ -49,7 +49,15 @@
   "how_to_apply": [],
   "selection_procedure": "Pre Examination Mains Examination Interview",
   "important_links": {
-    "apply_online": [],
+    "apply_online": [
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
     "download_notification": [
       {
         "label": "Check Official Notification",
@@ -93,6 +101,13 @@
       "label": "Madhya Pradesh Public Service Commission MPPSC,",
       "text": "Click Here",
       "url": "https://mppsc.mp.gov.in/",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Apply Online Link",
+      "text": "Click Here",
+      "url": "http://mponline.gov.in/Portal/Examinations/MPPSC/Attestation/Home/Home.aspx",
       "is_pdf": false,
       "is_official_portal": true
     },
