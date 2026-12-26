@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4700521403334445151",
+      "id": "art-top-9043838761607434148",
       "category": "Jobs & Recruitment Desk",
       "title": "CLUJ Registrar Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CLUJ Registrar Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8409657369044931695",
+      "id": "art-top-8147074673627215206",
       "category": "Jobs & Recruitment Desk",
       "title": "Dr. RML Hospital Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2224165199898791778",
+      "id": "art-top-1014906346124323434",
       "category": "Jobs & Recruitment Desk",
       "title": "CSU Jaipur Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2934579379979232496",
+      "id": "art-top-4037661434516739281",
       "category": "Jobs & Recruitment Desk",
       "title": "ZP Amravati Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6476376981701953246",
+      "id": "art-top-8085186586117097647",
       "category": "Jobs & Recruitment Desk",
       "title": "HYV Assistant Librarian Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5121685693189947371",
+      "id": "art-top-346299072799626231",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Bilaspur Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-432717410587335850",
+      "id": "art-top-2412257796472460399",
       "category": "Jobs & Recruitment Desk",
       "title": "HLL Assistant Pharmacist & Pharmacist Recruitment 2026 – Walk-in for 5 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-40885944722556408",
+      "id": "art-edt-2999079232040602598",
       "category": "Admit Cards & Exam Desk",
       "title": "HPRCA Teacher Admit Card 2026 OUT: Download PGT Hall Ticket PDF at hprca.hp.gov.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6083310277278336065",
+      "id": "art-edt-812846792171336258",
       "category": "Admit Cards & Exam Desk",
       "title": "XLRI Releases Xavier Aptitude Test 2027 Admit Card; Check Exam Timings, Guidelines",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6129135491100337225",
+      "id": "art-edt-2968376112533159688",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7545393914312686385",
+      "id": "art-edt-5658866357883219564",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 admit card date announced: NTA to release Session 1 hall tickets at jeemain.nta.nic.in on J",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JEE Main 2027 admit card date announced: NTA to release Session 1 hall tickets at jeemain.nta.nic.in on J. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-6120527578240483625",
+      "id": "art-edt-8804943274507036633",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6258126005997682985",
+      "id": "art-edt-6997385491863179031",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG City Slip 2026 OUT; Download CBT 1 Exam City Details",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4468297750534851707",
+      "id": "art-eco-654501454985955005",
       "category": "Economy & Industry Hiring",
       "title": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Can Donald Trump’s offshoring review impact India’s IT jobs and GCC boom? What workers and companies need to know. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Livemint",
-        "Timeline: 7 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-1562368689478336951",
+      "id": "art-eco-5105532525196978901",
       "category": "Economy & Industry Hiring",
       "title": "GTRI says India should stay out of US debate on offshoring of jobs",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6281729789320649540",
+      "id": "art-eco-3337409084778162516",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts India’s $98-billion GCC industry and jobs in focus",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8116539363080060783",
+      "id": "art-eco-3958118011367490924",
       "category": "Economy & Industry Hiring",
       "title": "2,500 Offices, $100 Billion: Trump's Crackdown Could Hit 30 Lakh Indian Jobs",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8491785980283779334",
+      "id": "art-eco-6418001785744733669",
       "category": "Economy & Industry Hiring",
       "title": "Why a think tank wants India to stay silent on Trump’s job offshoring review",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Why a think tank wants India to stay silent on Trump’s job offshoring review. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Financial Express",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-6736151161031729702",
+      "id": "art-eco-934581939164952128",
       "category": "Economy & Industry Hiring",
       "title": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7124539200788291445",
+      "id": "art-gov-3520549429814285876",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5751263674695322967",
+      "id": "art-gov-244557729389011461",
       "category": "Governance & Schemes Desk",
       "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6490190567312361454",
+      "id": "art-gov-7977088235020037230",
       "category": "Governance & Schemes Desk",
       "title": "Assam cuts a PhD’s worth in college hiring from 13 marks to 3, citing uneven university standards",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7497847551666615503",
+      "id": "art-gov-4883754917095951049",
       "category": "Governance & Schemes Desk",
       "title": "Karnataka PU Lecturer Recruitment 2026: Last Date Extended Till December 31, Apply Online for 814 Vacancies at cetonline.karnataka.gov.in",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-16807320581419285",
+      "id": "art-gov-4894518798824932300",
       "category": "Governance & Schemes Desk",
       "title": "ICAR T3 and T4 Recruitment 2026 for 1393 Technical Assistant Posts, Last Date Extended",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7561779701991125618",
+      "id": "art-gov-8347718004909266701",
       "category": "Governance & Schemes Desk",
-      "title": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs",
+      "title": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Over 610 Appointments Through PRATIBHA Setu: How UPSC Interview Candidates Are Finding Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Indian Masterminds",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 37 minutes ago"
       ]
     }
   ]
