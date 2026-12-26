@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9002244876070849338",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KPESRB Deputy General Manager Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KPESRB Deputy General Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5489898944353924057",
+      "id": "art-top-2544570939777539637",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health Society Vellore Recruitment 2026: 24 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +259,46 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-101836761069826556",
+      "id": "art-top-7499650693262923956",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KPESRB Deputy General Manager Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KPESRB Deputy General Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5771764365274175720",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DFO Latehar Recruitment 2026: 5 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DFO Latehar Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2470632967538759258",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Andhra University Recruitment 2026 – Walkin for 4 Medical Officer, Radiographer and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Andhra University Recruitment 2026 – Walkin for 4 Medical Officer, Radiographer and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4508784636924949264",
       "category": "Jobs & Recruitment Desk",
       "title": "KPESRB Assistant Manager (Finance) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,33 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4718431553242424662",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KPESRB Skilled Worker - Draughtsman Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KPESRB Skilled Worker - Draughtsman Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7141433026531335515",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DFO Latehar Recruitment 2026: 5 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DFO Latehar Recruitment 2026: 5 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1397080362282714271",
+      "id": "art-top-4799461770878530487",
       "category": "Jobs & Recruitment Desk",
       "title": "District Basic Education Officer Deoria Recruitment 2026 – Apply Offline for 23 Peon, PGT and More Posts",
       "tag": "CONFIRMED",
@@ -324,92 +324,56 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-601241264183381031",
+      "id": "art-top-7391583316476097273",
       "category": "Jobs & Recruitment Desk",
-      "title": "KPESRB Skilled Worker - Fitter Recruitment 2026 – Apply Online",
+      "title": "APS Gopalpur Recruitment 2026 – Apply Offline for 7 TGT, PRT and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "KPESRB Skilled Worker - Fitter Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "APS Gopalpur Recruitment 2026 – Apply Offline for 7 TGT, PRT and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7485062260038570802",
+      "id": "art-edt-2509373307119103458",
       "category": "Admit Cards & Exam Desk",
-      "title": "JEE Main 2027 Session 1: Check City Intimation Slip And Admit Card Dates",
+      "title": "HC dissolves panel probing Punjab PSC exam irregularities, signals possible CBI inquiry",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "JEE Main 2027 Session 1: Check City Intimation Slip And Admit Card Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Tribune",
+      "body": "HC dissolves panel probing Punjab PSC exam irregularities, signals possible CBI inquiry. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7989688099522848935",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board Inter Practical Admit Card 2027 Out Tomorrow at intermediate.biharboardonline.com, Check Details",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Bihar Board Inter Practical Admit Card 2027 Out Tomorrow at intermediate.biharboardonline.com, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6477442562493691627",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JEE Main 2027 Hall Ticket: NTA Releases Admit Card Date | January Session Exam Details Here!",
-      "tag": "REPORTED",
-      "sources": "Sakshi Education",
-      "body": "JEE Main 2027 Hall Ticket: NTA Releases Admit Card Date | January Session Exam Details Here!. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4657960801683050074",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6937985679145667188",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
+        "Source: The Tribune",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-3119010058368115843",
+      "id": "art-edt-1488405304663776923",
       "category": "Admit Cards & Exam Desk",
-      "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
+      "title": "PW UPSC New Year Offer 2027: Get Foundation & Optional Batches at Discounted Prices",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "PW UPSC New Year Offer 2027: Get Foundation & Optional Batches at Discounted Prices. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
+        "Source: PW",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-602810577418696003",
+      "id": "art-edt-7335986931287351623",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HC scraps probe panel in PCS row, hints at CBI role",
+      "tag": "REPORTED",
+      "sources": "The Tribune",
+      "body": "HC scraps probe panel in PCS row, hints at CBI role. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Tribune",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-8485022879595800040",
       "category": "Economy & Industry Hiring",
       "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
       "tag": "REPORTED",
@@ -421,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7642201050226093756",
+      "id": "art-eco-4983921357828265279",
       "category": "Economy & Industry Hiring",
       "title": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI",
       "tag": "REPORTED",
@@ -433,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-281452948132391372",
+      "id": "art-eco-8316659333299576354",
       "category": "Economy & Industry Hiring",
       "title": "37% Layoffs, India Expansion, Frozen PERM: Why US job offshoring memo singles out Kroger",
       "tag": "REPORTED",
@@ -445,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7084800755671009032",
+      "id": "art-eco-3617555068531585545",
       "category": "Economy & Industry Hiring",
       "title": "GTRI says India should stay out of US debate on offshoring of jobs",
       "tag": "REPORTED",
@@ -453,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GTRI says India should stay out of US debate on offshoring of jobs. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 18 hours ago"
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-4683224808685695289",
+      "id": "art-eco-8574981634507668296",
       "category": "Economy & Industry Hiring",
       "title": "A grinchy memo",
       "tag": "REPORTED",
@@ -465,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "A grinchy memo. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-2299226278930231588",
+      "id": "art-eco-2526839303385474207",
       "category": "Economy & Industry Hiring",
       "title": "India Should Avoid Raising GCC Job Offshoring Issue in US Trade Talks: GTRI",
       "tag": "REPORTED",
@@ -481,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3953724619664490402",
-      "category": "Governance & Schemes Desk",
-      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out, Last Day to Apply Today for 64 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out, Last Day to Apply Today for 64 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-8724528482755584784",
+      "id": "art-gov-2641638150624580134",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -505,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5926833365425426790",
+      "id": "art-gov-8827174266213715452",
       "category": "Governance & Schemes Desk",
       "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
@@ -517,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4387284390372001362",
+      "id": "art-gov-2277744355828870164",
       "category": "Governance & Schemes Desk",
       "title": "Assam cuts PhD marks in college teacher hiring",
       "tag": "CONFIRMED",
@@ -529,27 +481,39 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8822064676928302926",
+      "id": "art-gov-3940816119047644182",
       "category": "Governance & Schemes Desk",
-      "title": "MP Police ASI & HC Final Result 2026 OUT: Download Merit PDF at esb.mp.gov.in- Direct Link Here",
+      "title": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "MP Police ASI & HC Final Result 2026 OUT: Download Merit PDF at esb.mp.gov.in- Direct Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 8 hours ago"
+        "Source: Adda247",
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-9015461396057387700",
+      "id": "art-gov-966031610377090964",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "IBPS PO Vacancy 2026 Raised to 8,302 From 7,565; PNB Doubles Its Posts, Union Bank Still Not Reported",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "IBPS PO Vacancy 2026 Raised to 8,302 From 7,565; PNB Doubles Its Posts, Union Bank Still Not Reported. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7042056765027228866",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 6 hours ago"
+        "Update: 2 hours ago"
       ]
     }
   ]
