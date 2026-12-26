@@ -1,10 +1,11 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "mppsc-pre-2027",
     "up-cm-kamal-yojana",
     "upsrtc-bus-conductor-2027",
     "rrb-group-d-2027",
+    "uiic-assistant-2027",
+    "mppsc-pre-2027",
     "up-police-constable",
     "haryana-htet-2027",
     "indian-coast-guard-01-2028-batch",
@@ -17,7 +18,6 @@ window.SARKARI_SLUG_ORDER = {
     "indian-navy-ssc-officer-january-2028-batch",
     "rrc-wr-apprentice-2027",
     "ippb-ja-am-2027",
-    "uiic-assistant-2027",
     "allahabad-high-court-uphjs-2027",
     "crpf-paramedical-staff-2027",
     "bpsc-district-arts-culture-officer-2026",
