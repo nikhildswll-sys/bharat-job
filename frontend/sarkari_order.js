@@ -28,11 +28,11 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-cen-06-2026",
+    "ibps-clerk-16th-2026",
+    "ssc-chsl-sep-2026",
     "upsc-principal-2026",
     "railway-rrb-je-03-2018",
-    "ssc-chsl-sep-2026",
     "upsssc-inter-12th-level-2026",
-    "ibps-clerk-16th-2026",
     "cisf-paramadical-june-2026",
     "rrb-section-controller-04-2025",
     "supreme-court-junior-court-attendant-2026",
