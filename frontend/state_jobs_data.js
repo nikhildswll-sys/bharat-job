@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-abvims-26-12-2626-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "26/12/2626/12/2026",
+        "title": "ABVIMS",
+        "post_name": "ABVIMS Vacancy 2026 - 33 Assistant Professor PostsABVIMS Assistant Professor Vacancy 2026",
+        "vacancies": "Assistant Professor – 33 Posts",
+        "qualification": "33 Posts",
+        "last_date": "MBBS, Post Graduate",
+        "notification_url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/dfdfd_removed634262b7-b95f-455e-89ad-968ab9b1fbb8.pdf",
+        "apply_url": "https://rmlh.mohfw.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-income-tax-department-26-12-2626-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Tech/B.E, Any Graduate",
         "notification_url": "https://jobapply.in/itpo2026/Adv_Eng.pdf",
         "apply_url": "https://www.itpo.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-dpiit-16-12-2616-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "16/12/2616/12/2026",
-        "title": "DPIIT",
-        "post_name": "DPIIT Vacancy 2026 - 39 Technical Assistant, Young Professional and More PostsDPIIT Vacancy 2026",
-        "vacancies": "Technical Assistant, Young Professional and More – 39 Posts",
-        "qualification": "39 Posts",
-        "last_date": "-",
-        "notification_url": "https://eaindustry.nic.in/recruitment/Short_Advertisement_2026.pdf",
-        "apply_url": "https://eaindustry.nic.in/recruitment",
         "status": "Application Open"
     },
     {
@@ -802,7 +802,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_date": "26/12/2626/12/2026",
         "title": "MPPSC",
         "post_name": "MPPSC Vacancy 2026 - 361 Commercial Tax Officer, Naib Tehsildar & More PostsMPPSC Vacancy 2026",
-        "vacancies": "Commercial Tax Officer, Naib Tehsildar & More – 361 PostsAge: 21-40 | Pay: ₹9,300-56,100 a month",
+        "vacancies": "Commercial Tax Officer, Naib Tehsildar & More – 361 PostsAge: 21-40 | Pay: ₹56,100-1,77,500 a month",
         "qualification": "361 Posts",
         "last_date": "Any Graduate",
         "notification_url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",

@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026"
   ],
   "results": [
+    "uiicl-ao-2026",
     "upessc-up-tgt-2026",
     "ssc-dp-head-constable-min-2025",
     "ncl-various-post-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "mppsc-adpo-2026",
     "canara-bank-apprentice-2026",
     "aiims-cre-5th-group-b-c-2026",
-    "ssc-delhi-police-constable-executive-2026",
-    "railwayicfapprentice"
+    "ssc-delhi-police-constable-executive-2026"
   ],
   "answer_keys": [
     "upessc-up-tgt",

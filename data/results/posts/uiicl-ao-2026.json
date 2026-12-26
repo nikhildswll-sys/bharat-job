@@ -3,12 +3,12 @@
   "slug": "uiicl-ao-2026",
   "source_url": "https://sarkariresult.com.cm/uiicl-ao-2026/",
   "category_id": "results",
-  "title": "UIICL Administrative Officers AO Phase-I Result 2026",
-  "short_title": "UIICL Administrative Officers AO Phase-I Result 2026",
-  "organization": "UIICL Administrative Officers AO Phase-I Result 2026",
+  "title": "UIICL Administrative Officers AO Mains Result 2026",
+  "short_title": "UIICL Administrative Officers AO Mains Result 2026",
+  "organization": "UIICL Administrative Officers AO Mains Result 2026",
   "post_date": "",
   "update_date": "",
-  "short_info": "United India Insurance Company Ltd (UIICL),has releasedthe Phase-I Resulton itsofficial websitefor the recruitment ofAdministrative Officer (AO) Scale-I Posts.The exam was conducted on22 October 2026,and the last date to submit the application form was01 October 2026.Candidates can also check theirPhase-IResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+  "short_info": "United India Insurance Company Ltd (UIICL),has releasedthe Mains Resulton itsofficial websitefor the recruitment ofAdministrative Officer (AO) Scale-I Posts.The Phase-II exam was conducted on30 November 2026,and the last date to submit the application form was01 October 2026.Candidates can also download theirMains Resultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
   "total_vacancies": "225 Posts",
   "important_dates": {
     "Online Apply Start On": "08 September 2026",
@@ -17,8 +17,8 @@
     "Pre Exam Date": "22 October 2026",
     "Admit Card": "15 October 2026",
     "Mains Exam Date": "30 November 2026",
-    "Mains Admit Card": "Before Exam",
-    "Result Declared Date": "11 November 2026 Available Now"
+    "Mains Admit Card": "21 November 2026",
+    "Mains Result Declared Date": "25 December 2026 Available Now"
   },
   "application_fee": {
     "General / OBC / EWS": "₹ 1000/",
@@ -68,6 +68,13 @@
     ],
     "download_admit_card": [
       {
+        "label": "Download Phase-II Admit Card",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/uiicljul26/oecla_nov26/login.php?appid=f7318e812cd7ed08ba74ad0b466431f9",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
         "label": "Download Phase-I Admit Card",
         "text": "Click Here",
         "url": "https://ibpsreg.ibps.in/uiicljul26/oecla_oct26/login.php?appid=ce02324495f4184290ee0e7c5a463df6",
@@ -77,6 +84,13 @@
     ],
     "download_answer_key": [],
     "download_result": [
+      {
+        "label": "Download Mains Result",
+        "text": "Download PDF",
+        "url": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/List%20of%20candidates%20shortlisted%20for%20Interview%20AO%202026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
       {
         "label": "Download Phase-I Result",
         "text": "Download PDF",
@@ -109,6 +123,20 @@
       "label": "United India Insurance Company Ltd (UIICL),",
       "text": "Click Here",
       "url": "https://uiic.co.in/",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download Mains Result",
+      "text": "Download PDF",
+      "url": "https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/List%20of%20candidates%20shortlisted%20for%20Interview%20AO%202026.pdf",
+      "is_pdf": true,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download Phase-II Admit Card",
+      "text": "Click Here",
+      "url": "https://ibpsreg.ibps.in/uiicljul26/oecla_nov26/login.php?appid=f7318e812cd7ed08ba74ad0b466431f9",
       "is_pdf": false,
       "is_official_portal": false
     },
