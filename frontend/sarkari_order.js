@@ -39,7 +39,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-72nd-pre-2026",
     "hssc-constable-01-2026",
     "isro-sdsc-shar-various-post-2026",
-    "nta-ugc-net-december-2026-2",
+    "nta-swayam-2026-2",
     "cbse-group-abc-2025",
     "rrb-ntpc-graduate-level-2026",
     "sidbi-asst-manager-nov23",
@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026"
   ],
   "results": [
+    "nta-ugc-net-december2026",
     "uiicl-ao-2026",
     "upessc-up-tgt-2026",
     "ssc-dp-head-constable-min-2025",
@@ -76,10 +77,10 @@ window.SARKARI_SLUG_ORDER = {
     "mppsc-pre-2026",
     "mppsc-adpo-2026",
     "canara-bank-apprentice-2026",
-    "aiims-cre-5th-group-b-c-2026",
-    "ssc-delhi-police-constable-executive-2026"
+    "aiims-cre-5th-group-b-c-2026"
   ],
   "answer_keys": [
+    "nta-ugc-net-december-2026",
     "upessc-up-tgt",
     "jhtet-online-form",
     "supreme-court-assistant",
@@ -93,8 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-coast-guard-cgept-01-2027-02",
     "hppsc-hpas",
     "upsssc-pet",
-    "2026-ssc-cpo-si-sep26",
-    "ncl-foreman"
+    "2026-ssc-cpo-si-sep26"
   ],
   "syllabus": [
     "ctet-september",
