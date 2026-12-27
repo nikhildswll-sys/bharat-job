@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "District and Sessions Judge, Ludhiana Process Server Recruitment 2026 – Apply Offline",
+    "title": "QISCET Recruitment 2026: Walk-in for 4 Vacancies",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 28 December 2026",
-    "content": "District and Sessions Judge, Ludhiana Process Server Recruitment 2026 – Apply Offline. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "QISCET Recruitment 2026: Walk-in for 4 Vacancies. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6238502350239034284",
+      "id": "art-top-2643538225849322183",
       "category": "Jobs & Recruitment Desk",
-      "title": "QISCET Recruitment 2026: Walk-in for 4 Vacancies",
+      "title": "District and Sessions Judge, Ludhiana Process Server Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "QISCET Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "District and Sessions Judge, Ludhiana Process Server Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-628621305833664369",
+      "id": "art-top-925944988786182264",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1064691810980308685",
+      "id": "art-top-780578344191463957",
       "category": "Jobs & Recruitment Desk",
       "title": "Shri Hublal Adarsh Sanskrit Mahavidyalaya Teacher Modern Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1067896842018635009",
+      "id": "art-top-816711168502858650",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB NTPC Undergraduate Admit Card 2026 - Download CBT 1 Hall Ticket from 29 December",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RRB NTPC Undergraduate Admit Card 2026 - Download CBT 1 Hall Ticket from 29 December. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 16 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1636645979776295361",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6554955113089697740",
-      "category": "Jobs & Recruitment Desk",
-      "title": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-801819993507952930",
+      "id": "art-top-754927026612801001",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Recruitment 2026: 274 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,12 +324,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6440336071720670041",
+      "id": "art-top-5649902331545935250",
       "category": "Jobs & Recruitment Desk",
-      "title": "BSNVPG College Recruitment 2026: 3 Posts, Offline Form",
+      "title": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "BSNVPG College Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: Yesterday",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8304839788663888497",
+      "id": "art-edt-6938973438608904796",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1333538784685662846",
+      "id": "art-edt-1223279291447175911",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit card releasing today; check exam dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7678243739512538848",
+      "id": "art-edt-2192794424226241356",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical exams 2027: BSEB Class 12 admit card to be released today; check how to downl",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8751709852381048686",
+      "id": "art-edt-4299548631974153702",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE 4.0 notification 2026: Exam date and admit card awaited for 33,320 teacher posts, check vacancies, fee and other important details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5779545785405915992",
+      "id": "art-edt-6542870244183864277",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 10 hours ago"
+        "Published: 11 hours ago"
       ]
     },
     {
-      "id": "art-edt-9075282314148735457",
+      "id": "art-edt-65281256491918202",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 Released, Download Inter Hall Ticket At biharboardonline.org",
       "tag": "REPORTED",
@@ -409,19 +409,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6997576376816969997",
+      "id": "art-eco-2332077119660735281",
       "category": "Economy & Industry Hiring",
-      "title": "17,000 jobs at risk in India | Realme plans to end its super-agent structure | Inshorts",
+      "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emp",
       "tag": "REPORTED",
-      "sources": "Inshorts",
-      "body": "17,000 jobs at risk in India | Realme plans to end its super-agent structure | Inshorts. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emp. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Inshorts",
-        "Timeline: 5 hours ago"
+        "Source: The Economic Times",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-6804245372452743632",
+      "id": "art-eco-752414371153872644",
+      "category": "Economy & Industry Hiring",
+      "title": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7781777344231449266",
       "category": "Economy & Industry Hiring",
       "title": "India has no count of AI-linked job losses, govt tells Parliament",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2560686922693821143",
+      "id": "art-eco-8411626737378851359",
       "category": "Economy & Industry Hiring",
       "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4534237257636859252",
+      "id": "art-eco-6761014116075828542",
       "category": "Economy & Industry Hiring",
       "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1297701426222137164",
+      "id": "art-eco-3033342976401129728",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1057230019743163846",
-      "category": "Economy & Industry Hiring",
-      "title": "Home turf turbulence: US visa curbs rattle Hyderabad's tech workforce",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Home turf turbulence: US visa curbs rattle Hyderabad's tech workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3510908846825304806",
+      "id": "art-gov-8452856529397659139",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4483740857218932428",
+      "id": "art-gov-3839214466313832555",
       "category": "Governance & Schemes Desk",
       "title": "IBPS Clerk Mains 2026: Only Mains Marks Count; How Cut-Offs, Vacancies and Language Test Work",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5928530529887087295",
+      "id": "art-gov-5810898737734438892",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7186867200124644445",
+      "id": "art-gov-4146294435621090030",
       "category": "Governance & Schemes Desk",
       "title": "Exams and Deadlines This Week: 28 December to 3 January",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8947382080100094200",
+      "id": "art-gov-1128856405162033294",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 22 minutes ago"
+        "Update: 32 minutes ago"
       ]
     },
     {
-      "id": "art-gov-2807015344252217671",
+      "id": "art-gov-5163183567706156377",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB SI Recruitment 2026: 274 Posts, Apply From Jan 22",
       "tag": "CONFIRMED",
