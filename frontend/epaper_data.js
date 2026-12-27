@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4545273486481179197",
+      "id": "art-top-8758819472058935039",
       "category": "Jobs & Recruitment Desk",
       "title": "BSNVPG College Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5389515576807977497",
+      "id": "art-top-906888622106937230",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8667737071308018892",
+      "id": "art-top-4810467741538556016",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Jodhpur Recruitment 2026 – Walkin for 2 Project Nurse, Project Technical Support Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5249606289296867901",
+      "id": "art-top-8743665828596371533",
       "category": "Jobs & Recruitment Desk",
       "title": "ICSIL Private Secretary Recruitment 2026: Walk-in for 3 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1544151065001855983",
+      "id": "art-top-6255952338230712880",
       "category": "Jobs & Recruitment Desk",
       "title": "DFO Latehar Recruitment 2026 – Apply Online for 5 Team Leader, RS-GIS Expert and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2629247411562007836",
+      "id": "art-top-6888054192838254137",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2608802517324756737",
+      "id": "art-top-7003585823488534086",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health Society Vellore Recruitment 2026: 24 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7804770816318003215",
+      "id": "art-edt-583447395030748972",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Admit Card 2027 Out Tomorrow at intermediate.biharboardonline.com, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3116703025869251988",
+      "id": "art-edt-1891447989749410571",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 Session 1: Check City Intimation Slip And Admit Card Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5791392177171293468",
+      "id": "art-edt-4261292277874941855",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 Hall Ticket: NTA Releases Admit Card Date | January Session Exam Details Here!",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1364223154516429158",
+      "id": "art-edt-8866528669355887197",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6661710751372471852",
+      "id": "art-edt-4383554875777902606",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG exam city intimation slip 2026 released: Check direct link to download, admit card details",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1801699439783932941",
+      "id": "art-edt-5330363013433050584",
       "category": "Admit Cards & Exam Desk",
       "title": "J&K Bank PO Admit Card 2026 Released: Check direct link to download, examination dates and required documents",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-807912642054801245",
+      "id": "art-eco-2594000923608056438",
       "category": "Economy & Industry Hiring",
       "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2205317017111603656",
+      "id": "art-eco-3287513817118090745",
       "category": "Economy & Industry Hiring",
       "title": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3161051645632107454",
+      "id": "art-eco-4166175183615594714",
       "category": "Economy & Industry Hiring",
       "title": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-922967354427979943",
+      "id": "art-eco-7880357611140630378",
       "category": "Economy & Industry Hiring",
       "title": "37% Layoffs, India Expansion, Frozen PERM: Why US job offshoring memo singles out Kroger",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-760980634007179002",
+      "id": "art-eco-4936793358224152407",
       "category": "Economy & Industry Hiring",
       "title": "596 shortlisted at Bhojpur job fair",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1847178731033488264",
+      "id": "art-eco-9152105226199529787",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -481,74 +481,74 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1780093032209187697",
+      "id": "art-gov-6837846757578916866",
       "category": "Governance & Schemes Desk",
-      "title": "Bihar RTD Scheme: Govt to Provide Industry-Oriented Skill Training to Youth, Targets 80% Job Placement",
+      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out, Last Day to Apply Today for 64 Posts",
       "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Bihar RTD Scheme: Govt to Provide Industry-Oriented Skill Training to Youth, Targets 80% Job Placement. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out, Last Day to Apply Today for 64 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Indian Masterminds",
-        "Update: 31 minutes ago"
+        "Source: Career Power",
+        "Update: 23 minutes ago"
       ]
     },
     {
-      "id": "art-gov-2940707688828619311",
+      "id": "art-gov-5293934326565173291",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: 11 hours ago"
+        "Source: Jagran Josh",
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-5528752774808426092",
+      "id": "art-gov-5542498561942438470",
       "category": "Governance & Schemes Desk",
-      "title": "Govt vacancies mount, private sector job prospects face challenges",
+      "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
-      "sources": "The New Indian Express",
-      "body": "Govt vacancies mount, private sector job prospects face challenges. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "NDTV",
+      "body": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Update: 21 hours ago"
+        "Source: NDTV",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-816204637713864747",
+      "id": "art-gov-5661191784613655786",
       "category": "Governance & Schemes Desk",
-      "title": "J&K 2026: Sinha, Omar’s Dual Engine",
-      "tag": "CONFIRMED",
-      "sources": "The Kashmir Horizon",
-      "body": "J&K 2026: Sinha, Omar’s Dual Engine. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Kashmir Horizon",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-3000976924032113812",
-      "category": "Governance & Schemes Desk",
-      "title": "UP has moved from curfews, riots to connectivity, security since 2017: Yogi",
+      "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
       "tag": "CONFIRMED",
       "sources": "The Times of India",
-      "body": "UP has moved from curfews, riots to connectivity, security since 2017: Yogi. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: The Times of India",
-        "Update: 6 hours ago"
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4560658874010131753",
+      "id": "art-gov-7074578099474450207",
       "category": "Governance & Schemes Desk",
-      "title": "MSDE’s Guwahati Programme Advances PM-SETU with MoU for SIIC, LoIs for Two ITI Clusters",
+      "title": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2",
       "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "MSDE’s Guwahati Programme Advances PM-SETU with MoU for SIIC, LoIs for Two ITI Clusters. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "RRB NTPC UG City Slip 2026 Out: CBT 1 From January 2. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DD News",
+        "Source: AglaSem News",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-153162892214836331",
+      "category": "Governance & Schemes Desk",
+      "title": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "J&K Bank PO Exam Date 2026: Prelims on December 31, January 4 and 5 for 343 Posts; Call Letter Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
         "Update: Yesterday"
       ]
     }
