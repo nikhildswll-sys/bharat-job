@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6110286481435116371",
+      "id": "art-top-4364573856264982048",
       "category": "Jobs & Recruitment Desk",
       "title": "QISCET Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -259,12 +259,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3758908461879871415",
+      "id": "art-top-5624446283330040918",
       "category": "Jobs & Recruitment Desk",
-      "title": "Ludhiana District Court Recruitment 2026: 23 Peon & Process Server Posts",
+      "title": "Ludhiana District Court Recruitment 2026 – Apply Offline for 23 Peon, Process Server Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Ludhiana District Court Recruitment 2026: 23 Peon & Process Server Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Ludhiana District Court Recruitment 2026 – Apply Offline for 23 Peon, Process Server Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6163818175674368419",
+      "id": "art-top-3132975806313991960",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8138543831180712841",
+      "id": "art-top-39439737356299028",
       "category": "Jobs & Recruitment Desk",
       "title": "Shri Hublal Adarsh Sanskrit Mahavidyalaya Teacher Modern Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Shri Hublal Adarsh Sanskrit Mahavidyalaya Teacher Modern Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5401849772709477503",
+      "id": "art-top-3490533491929519254",
       "category": "Jobs & Recruitment Desk",
       "title": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-931576941922964078",
+      "id": "art-top-5333645095898256120",
       "category": "Jobs & Recruitment Desk",
       "title": "BSNVPG College Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6643219199278629623",
+      "id": "art-top-6883150337023338906",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3597771385697027035",
+      "id": "art-edt-7352164397740345923",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1722672359675951831",
+      "id": "art-edt-8593727437751376965",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit card releasing today; check exam dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1056272417690856841",
+      "id": "art-edt-276368222049586168",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical exams 2027: BSEB Class 12 admit card to be released today; check how to downl",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board Inter Practical exams 2027: BSEB Class 12 admit card to be released today; check how to downl. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-6455384285479779684",
+      "id": "art-edt-7686561050164845662",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE 4.0 notification 2026: Exam date and admit card awaited for 33,320 teacher posts, check vacancies, fee and other important details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1791726806812684347",
+      "id": "art-edt-2419443936248258449",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4612611168816290083",
+      "id": "art-edt-5309875048185240785",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 Released, Download Inter Hall Ticket At biharboardonline.org",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3462091536486889466",
+      "id": "art-eco-8070755851545476920",
       "category": "Economy & Industry Hiring",
       "title": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m",
       "tag": "REPORTED",
@@ -421,31 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5254084057826738528",
-      "category": "Economy & Industry Hiring",
-      "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5984301046809191857",
-      "category": "Economy & Industry Hiring",
-      "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-2387179381437199026",
+      "id": "art-eco-8441509439333797104",
       "category": "Economy & Industry Hiring",
       "title": "India has no count of AI-linked job losses, govt tells Parliament",
       "tag": "REPORTED",
@@ -457,31 +433,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2603007137806106238",
+      "id": "art-eco-158702581804545074",
       "category": "Economy & Industry Hiring",
-      "title": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI",
+      "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
       "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Indian Express",
+      "body": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Livemint",
+        "Source: The Indian Express",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6797595856452368298",
+      "category": "Economy & Industry Hiring",
+      "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-8697097944478023375",
+      "id": "art-eco-1602503890877832163",
       "category": "Economy & Industry Hiring",
-      "title": "Microsoft Offers Voluntary Buyouts to 60,000 Employees Across India, US, UK and Canada",
+      "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "Microsoft Offers Voluntary Buyouts to 60,000 Employees Across India, US, UK and Canada. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "Trump targets white-collar job offshoring: What does it mean for India?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD News",
-        "Timeline: 21 hours ago"
+        "Source: Business Standard",
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-3936490210940604238",
+      "id": "art-eco-5518855414387641926",
+      "category": "Economy & Industry Hiring",
+      "title": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Timeline: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1460600211982495475",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 8 hours ago"
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-7695037107480074559",
+      "id": "art-gov-5131310885043143869",
       "category": "Governance & Schemes Desk",
       "title": "IBPS Clerk Mains 2026: Only Mains Marks Count; How Cut-Offs, Vacancies and Language Test Work",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5903973015829308308",
+      "id": "art-gov-4423228805755185349",
       "category": "Governance & Schemes Desk",
       "title": "Exams and Deadlines This Week: 28 December to 3 January",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Exams and Deadlines This Week: 28 December to 3 January. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-6314674043407186184",
+      "id": "art-gov-3954124945085881073",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8470951960955865240",
+      "id": "art-gov-1934600951948820471",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 34 minutes ago"
+        "Update: 45 minutes ago"
       ]
     },
     {
-      "id": "art-gov-3711892832831320814",
+      "id": "art-gov-4977933330511074768",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB SI Recruitment 2026: 274 Posts, Apply From Jan 22",
       "tag": "CONFIRMED",
