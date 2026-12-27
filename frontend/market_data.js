@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "27 Dec 2026 | 11:41 PM IST",
+    "timestamp": "27 Dec 2026 | 11:51 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,9 +13,9 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "82,179.20",
-            "change": "-786.10",
-            "percent": "-0.95%",
+            "price": "82,141.19",
+            "change": "-824.11",
+            "percent": "-0.99%",
             "is_up": false
         },
         {
@@ -200,9 +200,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹425.60",
-            "change": "-4.65",
-            "percent": "-1.08%",
+            "price": "₹425.35",
+            "change": "-4.90",
+            "percent": "-1.14%",
             "is_up": false
         }
     ],
