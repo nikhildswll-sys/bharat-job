@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5360199916265897015",
+      "id": "art-top-5008083341467455579",
       "category": "Jobs & Recruitment Desk",
       "title": "Fr. Agnel College of Arts & Commerce Lower Divisional Clerk Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-186019614508872524",
+      "id": "art-top-776987298149898862",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Tirupati Junior Research Fellow (JRF) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Tirupati Junior Research Fellow (JRF) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-977264484766097309",
       "category": "Jobs & Recruitment Desk",
       "title": "District and Sessions Judge, Ludhiana Process Server Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1245588028188190202",
+      "id": "art-top-5449433868960260180",
       "category": "Jobs & Recruitment Desk",
       "title": "QISCET Recruitment 2026: Walk-in for 4 Vacancies",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "QISCET Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1947227168139431977",
+      "id": "art-top-6802655101388586030",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7278600232156545207",
+      "id": "art-top-2696889741449983133",
       "category": "Jobs & Recruitment Desk",
       "title": "Shri Hublal Adarsh Sanskrit Mahavidyalaya Teacher Modern Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3872659036085095231",
+      "id": "art-top-6361819081120639057",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3972414059344428466",
-      "category": "Jobs & Recruitment Desk",
-      "title": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-93986267215371275",
+      "id": "art-edt-6839560979618210314",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1481408059830650709",
+      "id": "art-edt-2797759244615938734",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit card releasing today; check exam dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8810045533735589691",
+      "id": "art-edt-7027992282304339021",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE 4.0 notification 2026: Exam date and admit card awaited for 33,320 teacher posts, check vacancies, fee and other important details",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BPSC TRE 4.0 notification 2026: Exam date and admit card awaited for 33,320 teacher posts, check vacancies, fee and other important details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 11 hours ago"
+        "Published: 12 hours ago"
       ]
     },
     {
-      "id": "art-edt-8781135191216797756",
+      "id": "art-edt-3719107777244925737",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical exams 2027: BSEB Class 12 admit card to be released today; check how to downl",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3108953256113931008",
+      "id": "art-edt-6852860929211431705",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7882836383519709774",
+      "id": "art-edt-1741319668678389243",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 Released, Download Inter Hall Ticket At biharboardonline.org",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-840808728516814424",
+      "id": "art-eco-6622449978301521585",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emp",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-690296099952265488",
+      "id": "art-eco-379136402872674560",
       "category": "Economy & Industry Hiring",
       "title": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1785433128054730902",
+      "id": "art-eco-434851843476473887",
       "category": "Economy & Industry Hiring",
       "title": "India has no count of AI-linked job losses, govt tells Parliament",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4914228341924936385",
+      "id": "art-eco-5792458805080722029",
       "category": "Economy & Industry Hiring",
       "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5448451522969546919",
+      "id": "art-eco-3132861112417296111",
       "category": "Economy & Industry Hiring",
       "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5549999473122373199",
+      "id": "art-eco-532334143734282872",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5289777991674687478",
+      "id": "art-gov-4408425452872781826",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6020880435896118712",
+      "id": "art-gov-8454334658466493490",
       "category": "Governance & Schemes Desk",
       "title": "IBPS Clerk Mains 2026: Only Mains Marks Count; How Cut-Offs, Vacancies and Language Test Work",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5250552016955327309",
+      "id": "art-gov-6467800169794674819",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4303606415012235587",
+      "id": "art-gov-4748266257998604455",
       "category": "Governance & Schemes Desk",
       "title": "Exams and Deadlines This Week: 28 December to 3 January",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5840081622978361917",
+      "id": "art-gov-8905434363955736455",
       "category": "Governance & Schemes Desk",
       "title": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-751004524600566119",
+      "id": "art-gov-8421144793756675977",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB SI Recruitment 2026: 274 Posts, Apply From Jan 22",
       "tag": "CONFIRMED",
