@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "27 Dec 2026 | 12:12 PM IST",
+    "timestamp": "27 Dec 2026 | 12:22 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -136,7 +136,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹124,960",
             "raw_price": 124960.0,
-            "percent": "+0.00%",
+            "percent": "+0.13%",
             "is_up": true
         },
         {
@@ -144,7 +144,7 @@ window.ROZGAR_MARKET = {
             "unit": "10 Grams",
             "price": "₹114,460",
             "raw_price": 114460.0,
-            "percent": "+0.00%",
+            "percent": "+0.13%",
             "is_up": true
         },
         {
@@ -152,7 +152,7 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+0.00%",
+            "percent": "+0.13%",
             "is_up": true
         },
         {
