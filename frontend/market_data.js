@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "27 Dec 2026 | 11:51 PM IST",
+    "timestamp": "28 Dec 2026 | 12:02 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,9 +13,9 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "82,141.19",
-            "change": "-824.11",
-            "percent": "-0.99%",
+            "price": "82,179.20",
+            "change": "-786.10",
+            "percent": "-0.95%",
             "is_up": false
         },
         {
@@ -158,10 +158,10 @@ window.ROZGAR_MARKET = {
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$87.94 (₹8,172)",
-            "raw_price": 87.94,
-            "percent": "-0.32%",
-            "is_up": false
+            "price": "$88.22 (₹8,198)",
+            "raw_price": 88.22,
+            "percent": "+0.00%",
+            "is_up": true
         }
     ],
     "stocks": [
@@ -200,9 +200,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹425.35",
-            "change": "-4.90",
-            "percent": "-1.14%",
+            "price": "₹425.60",
+            "change": "-4.65",
+            "percent": "-1.08%",
             "is_up": false
         }
     ],
