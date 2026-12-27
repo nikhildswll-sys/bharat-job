@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4526969895095041074",
+      "id": "art-top-4744940898476418367",
       "category": "Jobs & Recruitment Desk",
       "title": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-590993710847827332",
+      "id": "art-top-8117853024594748230",
       "category": "Jobs & Recruitment Desk",
       "title": "BSNVPG College Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2383422548980437875",
+      "id": "art-top-7465639333595949629",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Recruitment 2026: 274 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JKSSB Recruitment 2026: 274 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 hours ago",
+        "Reported: 22 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1462228011686464935",
+      "id": "art-top-2415815843338977559",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Jodhpur Recruitment 2026 – Walkin for 2 Project Nurse, Project Technical Support Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3405462422239720171",
+      "id": "art-top-3686843674549025854",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7802116339735772653",
+      "id": "art-top-8921176534296210181",
       "category": "Jobs & Recruitment Desk",
       "title": "MHC Recruitment 2026: 143 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -319,25 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MHC Recruitment 2026: 143 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 17 hours ago",
+        "Reported: 18 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5914814410950360925",
+      "id": "art-top-5268928448534413379",
       "category": "Jobs & Recruitment Desk",
-      "title": "District Health Society Vellore Recruitment 2026: 24 Posts, Offline Form",
+      "title": "SRTMUN Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "District Health Society Vellore Recruitment 2026: 24 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "SRTMUN Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: Yesterday",
+        "Reported: 23 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1668546342951112319",
+      "id": "art-edt-3574962303480231729",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 9 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-914702013468478592",
+      "id": "art-edt-4651783952268952518",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit card releasing today; check exam dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3830080409545297623",
+      "id": "art-edt-7347429207334448314",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE 4.0 notification 2026: Exam date and admit card awaited for 33,320 teacher posts, check vacancies, fee and other important details",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-441576753396801485",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8683254650196297594",
+      "id": "art-edt-5067309736052684534",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical exams 2027: BSEB Class 12 admit card to be released today; check how to downl",
       "tag": "REPORTED",
@@ -397,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3497684248871649692",
+      "id": "art-edt-4608811878265705662",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5070124103036127382",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 Released, Download Inter Hall Ticket At biharboardonline.org",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8926279949499200151",
+      "id": "art-eco-5213138287316223638",
       "category": "Economy & Industry Hiring",
       "title": "India has no count of AI-linked job losses, govt tells Parliament",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India has no count of AI-linked job losses, govt tells Parliament. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-2877845448062990699",
+      "id": "art-eco-5034165712564948816",
       "category": "Economy & Industry Hiring",
       "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1695366290207032486",
+      "id": "art-eco-4797775576417604859",
       "category": "Economy & Industry Hiring",
       "title": "Realme flip-flops on India distribution plans; 17,000 jobs, Rs 8,000 crore at stake: AIMRA",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7777622065198360258",
+      "id": "art-eco-4206032421758842790",
       "category": "Economy & Industry Hiring",
       "title": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5035604323234519245",
+      "id": "art-eco-2629869483635116303",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3198516378375729642",
+      "id": "art-eco-5099434231689348510",
       "category": "Economy & Industry Hiring",
       "title": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-75326472650652291",
+      "id": "art-gov-8432500569902519222",
       "category": "Governance & Schemes Desk",
-      "title": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Press Information Bureau",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
+        "Source: Press Information Bureau",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5504985979716074242",
+      "category": "Governance & Schemes Desk",
+      "title": "Bihar RTD Scheme: Govt to Provide Industry-Oriented Skill Training to Youth, Targets 80% Job Placement",
+      "tag": "CONFIRMED",
+      "sources": "Indian Masterminds",
+      "body": "Bihar RTD Scheme: Govt to Provide Industry-Oriented Skill Training to Youth, Targets 80% Job Placement. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Indian Masterminds",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2627272736510839233",
+      "category": "Governance & Schemes Desk",
+      "title": "Govt vacancies mount, private sector job prospects face challenges",
+      "tag": "CONFIRMED",
+      "sources": "The New Indian Express",
+      "body": "Govt vacancies mount, private sector job prospects face challenges. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The New Indian Express",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8462762383632489307",
+      "category": "Governance & Schemes Desk",
+      "title": "Annual 2026: From Job Security to Olympic Medal Goals, Karnataka Gives New Momentum to Sports Sector",
+      "tag": "CONFIRMED",
+      "sources": "Hindusthan Samachar English",
+      "body": "Annual 2026: From Job Security to Olympic Medal Goals, Karnataka Gives New Momentum to Sports Sector. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hindusthan Samachar English",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2997554754682797417",
+      "category": "Governance & Schemes Desk",
+      "title": "2027 to be observed as Year of Youth: 2028 as Year of Women; CM announces, UCC to be implemented from Janua...",
+      "tag": "CONFIRMED",
+      "sources": "Bhaskar English",
+      "body": "2027 to be observed as Year of Youth: 2028 as Year of Women; CM announces, UCC to be implemented from Janua.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bhaskar English",
         "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-998347490208961930",
+      "id": "art-gov-3487448176819584695",
       "category": "Governance & Schemes Desk",
-      "title": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details",
+      "title": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "DD News",
+      "body": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7385797132762470981",
-      "category": "Governance & Schemes Desk",
-      "title": "IBPS Clerk Mains 2026: How Final Selection Works",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "IBPS Clerk Mains 2026: How Final Selection Works. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7897662159685503105",
-      "category": "Governance & Schemes Desk",
-      "title": "UPSC Recruitment 2027: Applications invited for junior scientific officer, veterinary officer posts",
-      "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "UPSC Recruitment 2027: Applications invited for junior scientific officer, veterinary officer posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Education Times",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4330940226442017702",
-      "category": "Governance & Schemes Desk",
-      "title": "AAP GOVT SOLD ONLY DREAMS TO THE YOUTH AND JOBS TO ITS FAVOURITES, SAYS SUNIL JAKHAR",
-      "tag": "CONFIRMED",
-      "sources": "Face2News",
-      "body": "AAP GOVT SOLD ONLY DREAMS TO THE YOUTH AND JOBS TO ITS FAVOURITES, SAYS SUNIL JAKHAR. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Face2News",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5286184160520417951",
-      "category": "Governance & Schemes Desk",
-      "title": "Appointment of Lekhpals, a major pillar of good governance in villages",
-      "tag": "CONFIRMED",
-      "sources": "The New Indian Express",
-      "body": "Appointment of Lekhpals, a major pillar of good governance in villages. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Update: Yesterday"
+        "Source: DD News",
+        "Update: 18 hours ago"
       ]
     }
   ]
