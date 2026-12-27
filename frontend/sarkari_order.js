@@ -1,8 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "indian-coast-guard-01-2028-batch",
     "up-cm-kamal-yojana",
+    "indian-coast-guard-01-2028-batch",
     "upsrtc-bus-conductor-2027",
     "rrb-group-d-2027",
     "uiic-assistant-2027",
