@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3945816367333681141",
+      "id": "art-top-5508003924895594166",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8040854682247305139",
+      "id": "art-top-3819953910890629849",
       "category": "Jobs & Recruitment Desk",
       "title": "Shri Hublal Adarsh Sanskrit Mahavidyalaya Teacher Modern Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2426455642931148214",
+      "id": "art-top-1570121968337259250",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7992081555141684503",
+      "id": "art-top-5728039306938351413",
       "category": "Jobs & Recruitment Desk",
       "title": "FDC Recruitment 2026 – Apply Online for 10 Teacher Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2475254522740639019",
+      "id": "art-top-7807931828066414082",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Recruitment 2026: 274 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4886921950771189799",
+      "id": "art-top-6468248461844117688",
       "category": "Jobs & Recruitment Desk",
       "title": "BSNVPG College Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8719304193784971622",
+      "id": "art-top-4586525270124935302",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health Society Vellore Recruitment 2026: 24 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7565918653295545480",
+      "id": "art-edt-7146667789057788514",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5335627330722395312",
+      "id": "art-edt-1473596740821618756",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit card releasing today; check exam dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9053670172162346138",
+      "id": "art-edt-7006250386345777761",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical exams 2027: BSEB Class 12 admit card to be released today; check how to downl",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7911467520506435230",
+      "id": "art-edt-2600270075513600301",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE 4.0 notification 2026: Exam date and admit card awaited for 33,320 teacher posts, check vacancies, fee and other important details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2463075510152519892",
+      "id": "art-edt-3576586514914362422",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-927199000832800122",
+      "id": "art-edt-1994139418850431149",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 Released, Download Inter Hall Ticket At biharboardonline.org",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7688430762178443274",
+      "id": "art-eco-3558524299162467700",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emp",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emp. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 23 minutes ago"
+        "Timeline: 33 minutes ago"
       ]
     },
     {
-      "id": "art-eco-4048975598090578347",
+      "id": "art-eco-6451536285244138676",
       "category": "Economy & Industry Hiring",
       "title": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-834156103244142484",
+      "id": "art-eco-8418914374161689031",
       "category": "Economy & Industry Hiring",
       "title": "India has no count of AI-linked job losses, govt tells Parliament",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9115789155782833861",
+      "id": "art-eco-6447001653000736812",
       "category": "Economy & Industry Hiring",
       "title": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-362843582188717520",
+      "id": "art-eco-1473445925758033644",
       "category": "Economy & Industry Hiring",
       "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4622477175926990038",
+      "id": "art-eco-3349276513492714225",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -481,31 +481,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6999751669633224816",
+      "id": "art-gov-4468283801410217721",
       "category": "Governance & Schemes Desk",
-      "title": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details",
+      "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 8 hours ago"
+        "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-5975975941821381834",
+      "id": "art-gov-4235920986335531522",
       "category": "Governance & Schemes Desk",
-      "title": "UPSC Recruitment 2027: Applications invited for junior scientific officer, veterinary officer posts",
+      "title": "IBPS Clerk Mains 2026: Only Mains Marks Count; How Cut-Offs, Vacancies and Language Test Work",
       "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "UPSC Recruitment 2027: Applications invited for junior scientific officer, veterinary officer posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "IBPS Clerk Mains 2026: Only Mains Marks Count; How Cut-Offs, Vacancies and Language Test Work. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Education Times",
+        "Source: AglaSem News",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3522936942375821539",
+      "category": "Governance & Schemes Desk",
+      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7053604664169871216",
+      "id": "art-gov-6059682496520935402",
       "category": "Governance & Schemes Desk",
       "title": "Exams and Deadlines This Week: 28 December to 3 January",
       "tag": "CONFIRMED",
@@ -517,39 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7143839223402047199",
+      "id": "art-gov-1422180235176182349",
       "category": "Governance & Schemes Desk",
-      "title": "Appointment of Lekhpals, a major pillar of good governance in villages",
+      "title": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF",
       "tag": "CONFIRMED",
-      "sources": "The New Indian Express",
-      "body": "Appointment of Lekhpals, a major pillar of good governance in villages. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 2 minutes ago"
       ]
     },
     {
-      "id": "art-gov-4494399013974566053",
+      "id": "art-gov-1925998068738662488",
       "category": "Governance & Schemes Desk",
-      "title": "Madhya Pradesh UCC 2027: CM Mohan Yadav Announces One Law for All Religions from January 1",
+      "title": "JKSSB SI Recruitment 2026: 274 Posts, Apply From Jan 22",
       "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Madhya Pradesh UCC 2027: CM Mohan Yadav Announces One Law for All Religions from January 1. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "JKSSB SI Recruitment 2026: 274 Posts, Apply From Jan 22. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Indian Masterminds",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6351394615561003568",
-      "category": "Governance & Schemes Desk",
-      "title": "Cal HC orders appointment of CAPF job candidate with tattoo-removal scar",
-      "tag": "CONFIRMED",
-      "sources": "The Hans India",
-      "body": "Cal HC orders appointment of CAPF job candidate with tattoo-removal scar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Hans India",
-        "Update: 9 hours ago"
+        "Source: AglaSem News",
+        "Update: 10 hours ago"
       ]
     }
   ]
