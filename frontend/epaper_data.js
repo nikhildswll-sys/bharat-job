@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9070168545237695044",
+      "id": "art-top-3015854994667581311",
       "category": "Jobs & Recruitment Desk",
       "title": "BSNVPG College Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8576058791736335421",
+      "id": "art-top-4502361349051839148",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Recruitment 2026: 274 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6054019900017628131",
+      "id": "art-top-3395508529341029551",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Jodhpur Recruitment 2026 – Walkin for 2 Project Nurse, Project Technical Support Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7872447903656398229",
+      "id": "art-top-1057739538326796780",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 6 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7168746395366153261",
+      "id": "art-top-2224914715558572751",
       "category": "Jobs & Recruitment Desk",
       "title": "MHC Recruitment 2026: 143 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8907700217711627632",
+      "id": "art-top-2952992657316879290",
       "category": "Jobs & Recruitment Desk",
       "title": "SRTMUN Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4032200055362100575",
+      "id": "art-top-7477455074626177988",
       "category": "Jobs & Recruitment Desk",
       "title": "DFO Latehar Recruitment 2026 – Apply Online for 5 Team Leader, RS-GIS Expert and More Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6258844610627941783",
+      "id": "art-edt-3524491280494317778",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4931165667311065363",
+      "id": "art-edt-1630483890977521010",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit card releasing today; check exam dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6618755531071947403",
+      "id": "art-edt-4162266934515786293",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2431805136312520784",
+      "id": "art-edt-427735747366920328",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE 4.0 notification 2026: Exam date and admit card awaited for 33,320 teacher posts, check vacancies, fee and other important details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4081673331233202085",
+      "id": "art-edt-3921804459410808075",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 PDF intermediate.biharboardonline.com",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4539766850861960082",
+      "id": "art-edt-8623685419130460437",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 Released, Download Inter Hall Ticket At biharboardonline.org",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board 12th Practical Admit Card 2027 Released, Download Inter Hall Ticket At biharboardonline.org. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 44 minutes ago"
+        "Published: 55 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1492433849143011152",
+      "id": "art-eco-8877698572518266518",
       "category": "Economy & Industry Hiring",
       "title": "India has no count of AI-linked job losses, govt tells Parliament",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1087354393195331513",
+      "id": "art-eco-4886933189068490061",
       "category": "Economy & Industry Hiring",
       "title": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6064790437672838230",
+      "id": "art-eco-3081754760899962342",
       "category": "Economy & Industry Hiring",
       "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2943061176959107562",
+      "id": "art-eco-6940633728750634717",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6050996054982302392",
+      "id": "art-eco-5933050666866018465",
       "category": "Economy & Industry Hiring",
       "title": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2880630657281133794",
+      "id": "art-eco-7581771843255086298",
       "category": "Economy & Industry Hiring",
       "title": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight",
       "tag": "REPORTED",
@@ -481,19 +481,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8814371224863115618",
+      "id": "art-gov-1594852230768702056",
       "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
+      "title": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 2 hours ago"
+        "Source: Adda247",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-6035012905801864805",
+      "id": "art-gov-5754923843171547863",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 7 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-5889534219074066663",
       "category": "Governance & Schemes Desk",
       "title": "IBPS Clerk Mains 2026: How Final Selection Works",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8020816208958484793",
+      "id": "art-gov-5371575587305125399",
       "category": "Governance & Schemes Desk",
       "title": "UPSC Announces Vacancies For Direct Recruitment To Various Government Posts, Check Details",
       "tag": "CONFIRMED",
@@ -517,39 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1305972147291690334",
+      "id": "art-gov-8920055197212464678",
       "category": "Governance & Schemes Desk",
-      "title": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui",
+      "title": "Appointment of Lekhpals, a major pillar of good governance in villages",
       "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Punjab to advertise 1,318 Bhakra Beas Management Board posts in the first phase of a 2,458-vacancy recrui. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The New Indian Express",
+      "body": "Appointment of Lekhpals, a major pillar of good governance in villages. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Times of India",
+        "Source: The New Indian Express",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5457060975952191298",
+      "id": "art-gov-8011802029625959690",
       "category": "Governance & Schemes Desk",
-      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
+      "title": "Karimnagar SC Study Circle Turns Dreams into Reality",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "https://www.metroindia.net/",
+      "body": "Karimnagar SC Study Circle Turns Dreams into Reality. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4293112841838284521",
-      "category": "Governance & Schemes Desk",
-      "title": "JKSSB SI Recruitment 2026: 274 Posts, Apply From Jan 22",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "JKSSB SI Recruitment 2026: 274 Posts, Apply From Jan 22. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 2 hours ago"
+        "Source: https://www.metroindia.net/",
+        "Update: Yesterday"
       ]
     }
   ]
