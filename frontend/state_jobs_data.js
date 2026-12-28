@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 9
+        "count": 10
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -858,6 +858,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, B.Tech/B.E",
         "notification_url": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
         "apply_url": "https://www.mponline.gov.in/portal/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-district-and-sessions-judge-gurugra-28-12-2628-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "28/12/2628/12/2026",
+        "title": "District and Sessions Judge, Gurugram",
+        "post_name": "District and Sessions Judge, Gurugram Vacancy 2026 - 94 Process Server, Peon/Additional Peon PostsDistrict and Sessions Judge, Gurugram Vacancy 2026",
+        "vacancies": "Process Server, Peon/Additional Peon – 94 Posts",
+        "qualification": "94 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3ec02326fb04c3abf030fe3f4e341f39b/uploads/2026/12/2026122868.pdf",
+        "apply_url": "https://cdnbbsr.s3waas.gov.in/s3ec02326fb04c3abf030fe3f4e341f39b/uploads/2026/12/2026122868.pdf",
         "status": "Application Open"
     },
     {

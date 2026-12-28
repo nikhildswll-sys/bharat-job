@@ -99,6 +99,13 @@
         "is_official_portal": true
       },
       {
+        "label": "Check Application Status",
+        "text": "Click Here",
+        "url": "https://cmkamal.up.gov.in/Status.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
         "label": "Check Official Announcement",
         "text": "Click Here",
         "url": "https://x.com/UPGovt/status/2131306441449538014",
