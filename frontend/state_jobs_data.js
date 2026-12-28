@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 8
+        "count": 9
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -892,6 +892,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Tech/B.E, Diploma",
         "notification_url": "https://www.mponline.gov.in/portal/",
         "apply_url": "https://www.mponline.gov.in/portal/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-gurugram-court-28-12-2628-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "28/12/2628/12/2026",
+        "title": "Gurugram Court",
+        "post_name": "Gurugram Court Vacancy 2026 - 94 Process Server and Peon PostsGurugram Court Vacancy 2026",
+        "vacancies": "Process Server and Peon – 94 Posts",
+        "qualification": "94 Posts",
+        "last_date": "10TH, 8TH",
+        "notification_url": "https://gurugram.dcourts.gov.in/",
+        "apply_url": "https://gurugram.dcourts.gov.in/",
         "status": "Application Open"
     },
     {
