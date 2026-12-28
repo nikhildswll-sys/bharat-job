@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "NIEPID Recruitment 2026 – Apply Offline for 19 Assistant, Clerk / Typist and More Posts",
+    "title": "RRB NTPC UG City Intimation Slip 2026 Out, Check Undergraduate CBT 1 Exam City and Dates",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 28 December 2026",
-    "content": "NIEPID Recruitment 2026 – Apply Offline for 19 Assistant, Clerk / Typist and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 28 December 2026",
+    "content": "RRB NTPC UG City Intimation Slip 2026 Out, Check Undergraduate CBT 1 Exam City and Dates. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-991730872446235952",
+      "id": "art-top-8069663642821654081",
       "category": "Jobs & Recruitment Desk",
-      "title": "Gurugram Court Recruitment 2027 – Apply Offline for 94 Process Server and Peon Posts",
+      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Gurugram Court Recruitment 2027 – Apply Offline for 94 Process Server and Peon Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Source: Adda247",
+        "Reported: 13 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5944629902615516741",
+      "id": "art-top-8716202571967447072",
       "category": "Jobs & Recruitment Desk",
-      "title": "GMC Jagtial Recruitment 2026: Walk-in for 98 Vacancies",
+      "title": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GMC Jagtial Recruitment 2026: Walk-in for 98 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Source: Adda247",
+        "Reported: 19 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-74271867802827500",
+      "id": "art-top-6815437153769577661",
       "category": "Jobs & Recruitment Desk",
-      "title": "DRDA Saran Computer Operator Recruitment 2026 – Apply Offline",
+      "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DRDA Saran Computer Operator Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Source: Adda247",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3028044355516596379",
+      "id": "art-top-494819651960131967",
       "category": "Jobs & Recruitment Desk",
-      "title": "NDMA Assistant Advisor Recruitment 2026 – Apply Offline",
+      "title": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Other Posts, Last Date To Apply",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NDMA Assistant Advisor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Other Posts, Last Date To Apply. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 27 minutes ago",
+        "Source: Adda247",
+        "Reported: 7 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3248299276641942410",
+      "id": "art-top-3060706599365383545",
       "category": "Jobs & Recruitment Desk",
-      "title": "Mahabubabad District Recruitment 2026 – Apply Offline for 8 Typist, Junior Assistant and More Posts",
+      "title": "RRB Technician Result 2026 Out: Download Grade 1, Grade 3 Result PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Mahabubabad District Recruitment 2026 – Apply Offline for 8 Typist, Junior Assistant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Careers360",
+      "body": "RRB Technician Result 2026 Out: Download Grade 1, Grade 3 Result PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Careers360",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6217865142555509453",
+      "id": "art-top-6699591017915369043",
       "category": "Jobs & Recruitment Desk",
-      "title": "Latehar Forest Division Recruitment 2026 – Apply Online for 3 Junior Research Fellow, SRF Posts",
+      "title": "LIC HFL Junior Assistant Recruitment 2026 Notification Out For 16 Posts, Apply Online Starts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Latehar Forest Division Recruitment 2026 – Apply Online for 3 Junior Research Fellow, SRF Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "LIC HFL Junior Assistant Recruitment 2026 Notification Out For 16 Posts, Apply Online Starts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
+        "Source: Adda247",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3194798773816997210",
+      "id": "art-top-1999347666324384626",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIA Design and Analysis Engineer (Mechanical) Recruitment 2026: Walk-in",
+      "title": "Government Job Search 2027: Latest Government Jobs, Vacancies, Eligibility and Application Dates in India",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIA Design and Analysis Engineer (Mechanical) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "theopenpress.in",
+      "body": "Government Job Search 2027: Latest Government Jobs, Vacancies, Eligibility and Application Dates in India. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Source: theopenpress.in",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-7956328491124779826",
+      "id": "art-edt-8994642094986510872",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-105145161784468858",
+      "id": "art-edt-8719172923668993926",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7126271132207133017",
+      "id": "art-edt-1501409303486656506",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-3450068731284252506",
+      "id": "art-edt-9207266562575586886",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-468027482705520953",
+      "id": "art-edt-9160525196822596421",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2195899606633167467",
+      "id": "art-edt-5294981487892036781",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC Principal, Headmaster exam city slip 2026 released; admit cards on January 4",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3232863061805509164",
+      "id": "art-eco-1602714030306582341",
       "category": "Economy & Industry Hiring",
       "title": "The Great Split: How AI, silent layoffs reshaped India's 2026 job market",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "The Great Split: How AI, silent layoffs reshaped India's 2026 job market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: CNBC TV18",
-        "Timeline: 34 minutes ago"
+        "Timeline: 44 minutes ago"
       ]
     },
     {
-      "id": "art-eco-7142682851735415584",
+      "id": "art-eco-3736878765442363010",
       "category": "Economy & Industry Hiring",
       "title": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9115946521214248926",
+      "id": "art-eco-7835501544332461653",
       "category": "Economy & Industry Hiring",
       "title": "Why India Needs Mid-Career Upskilling in a Changing Labour Market",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5817066314340451210",
+      "id": "art-eco-5617738888864047862",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emp",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1616312777931201206",
+      "id": "art-eco-3851735043592317077",
       "category": "Economy & Industry Hiring",
       "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
       "tag": "REPORTED",
@@ -469,19 +469,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6868442557515715504",
+      "id": "art-eco-1262057884060804317",
       "category": "Economy & Industry Hiring",
-      "title": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m",
+      "title": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Livemint",
+      "body": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 23 hours ago"
+        "Source: Livemint",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5846275773946396490",
+      "id": "art-gov-3547948409612093032",
+      "category": "Governance & Schemes Desk",
+      "title": "KVS Contractual Recruitment 2026 for PGT TGT PRT, Check Interview Date",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KVS Contractual Recruitment 2026 for PGT TGT PRT, Check Interview Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 minute ago"
+      ]
+    },
+    {
+      "id": "art-gov-4756503251833850733",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6367062959391204487",
+      "id": "art-gov-495060963321265950",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8819552669325355397",
+      "id": "art-gov-8134346367699469847",
       "category": "Governance & Schemes Desk",
       "title": "BHEL Recruitment 2026: Last Date Today for 415 Engineer, Supervisor Trainee Posts; Apply by 11:45 PM",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-359465282017256089",
+      "id": "art-gov-7548758994894975264",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
       "tag": "CONFIRMED",
@@ -529,19 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3419428509029318981",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-72567973375083631",
+      "id": "art-gov-3950751598774832444",
       "category": "Governance & Schemes Desk",
       "title": "IBPS Clerk Mains 2026: Only Mains Marks Count; How Cut-Offs, Vacancies and Language Test Work",
       "tag": "CONFIRMED",
