@@ -52,11 +52,11 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026"
   ],
   "results": [
+    "rrb-technician-result",
+    "nta-ugc-net-december2026",
     "ongc-apprentice",
     "mp-police-hc-and-asi-2026",
-    "rrb-technician-result",
     "rrb-ntpc-graduate-level-2026",
-    "nta-ugc-net-december2026",
     "uiicl-ao-2026",
     "upessc-up-tgt-2026",
     "ssc-dp-head-constable-min-2025",
@@ -79,10 +79,10 @@ window.SARKARI_SLUG_ORDER = {
     "mppsc-pre-2026"
   ],
   "answer_keys": [
+    "nta-ugc-net-december-2026",
     "haryana-htet-online-form",
     "supreme-court-junior-court-attendant",
     "mpesb-primary-and-secondary-teachers-mspstet",
-    "nta-ugc-net-december-2026",
     "upessc-up-tgt",
     "jhtet-online-form",
     "supreme-court-assistant",
