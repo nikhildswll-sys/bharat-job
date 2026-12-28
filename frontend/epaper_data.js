@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "NIEPID Recruitment 2026 – Apply Offline for 19 Assistant, Clerk / Typist and More Posts",
+    "title": "Gurugram Court Recruitment 2027 – Apply Offline for 94 Process Server and Peon Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 28 December 2026",
-    "content": "NIEPID Recruitment 2026 – Apply Offline for 19 Assistant, Clerk / Typist and More Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "Gurugram Court Recruitment 2027 – Apply Offline for 94 Process Server and Peon Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,33 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2832433382764077025",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JKSSB SI Recruitment 2027 Notification Out – Apply Online for 274 Sub-Inspector Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JKSSB SI Recruitment 2027 Notification Out – Apply Online for 274 Sub-Inspector Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3904492785268049169",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Gurugram Court Recruitment 2027 – Apply Offline for 94 Process Server and Peon Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Gurugram Court Recruitment 2027 – Apply Offline for 94 Process Server and Peon Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3929562401943359203",
+      "id": "art-top-4256201908514195336",
       "category": "Jobs & Recruitment Desk",
       "title": "AUD Research Assistant Recruitment 2026 – Apply Online for 2 Posts",
       "tag": "CONFIRMED",
@@ -280,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AUD Research Assistant Recruitment 2026 – Apply Online for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-691041848246022910",
+      "id": "art-top-4740846714719671801",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-CRRI Young Professional-I (YP-I) Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -298,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1824233342470163911",
+      "id": "art-top-8075549662517562562",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Group D Recruitment 2027 - 35,600 Vacancies",
       "tag": "CONFIRMED",
@@ -306,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Recruitment 2027 - 35,600 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 16 minutes ago",
+        "Reported: 26 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8693973605693904970",
+      "id": "art-top-2422101887757505109",
       "category": "Jobs & Recruitment Desk",
       "title": "SMVMCH Bus Driver Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -324,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4297548521020358584",
+      "id": "art-top-4612151384487954801",
       "category": "Jobs & Recruitment Desk",
       "title": "RCF Kapurthala Sports Quota Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -332,12 +306,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RCF Kapurthala Sports Quota Recruitment 2027 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 47 minutes ago",
+        "Reported: 57 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4940843500034225141",
+      "id": "art-top-551688750693919845",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Madras High Court Recruitment 2026 – Apply Online for 143 Photocopier Operator, Junior Transcriptor and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Madras High Court Recruitment 2026 – Apply Online for 143 Photocopier Operator, Junior Transcriptor and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5689867891835514173",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Punjab and Haryana High Court Additional District & Sessions Judge Recruitment 2026 – Apply Online for 32 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Punjab and Haryana High Court Additional District & Sessions Judge Recruitment 2026 – Apply Online for 32 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7240258495250557549",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 43 minutes ago"
+        "Published: 53 minutes ago"
       ]
     },
     {
-      "id": "art-edt-6769980772880155572",
+      "id": "art-edt-2377896074935002539",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 12 minutes ago"
+        "Published: 22 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1703099666702429292",
+      "id": "art-edt-6458679344910833366",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5349425403343469874",
+      "id": "art-edt-3514374434600081303",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2555116198632244901",
+      "id": "art-edt-2077761261150096232",
       "category": "Admit Cards & Exam Desk",
       "title": "TG TET January Hall Ticket 2027 OUT (Today) at tgtet.aptonline.in; Download Admit Card Link Active shortly",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TG TET January Hall Ticket 2027 OUT (Today) at tgtet.aptonline.in; Download Admit Card Link Active shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 15 minutes ago"
+        "Published: 25 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5393651023355138589",
+      "id": "art-edt-692466798792478455",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC Principal, Headmaster exam city slip 2026 released; admit cards on January 4",
       "tag": "REPORTED",
@@ -406,150 +406,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: The Times of India",
         "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-1962341478434134724",
-      "category": "Economy & Industry Hiring",
-      "title": "Why India Needs Mid-Career Upskilling in a Changing Labour Market",
-      "tag": "REPORTED",
-      "sources": "orfonline.org",
-      "body": "Why India Needs Mid-Career Upskilling in a Changing Labour Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: orfonline.org",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5764805726336744596",
-      "category": "Economy & Industry Hiring",
-      "title": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-9206461302863248408",
-      "category": "Economy & Industry Hiring",
-      "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emp",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emp. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6377337444262815958",
-      "category": "Economy & Industry Hiring",
-      "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-5578212078894645443",
-      "category": "Economy & Industry Hiring",
-      "title": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6147294937952390630",
-      "category": "Economy & Industry Hiring",
-      "title": "Trump targets US job offshoring, to hit India's $100-bn sector",
-      "tag": "REPORTED",
-      "sources": "Rediff.com",
-      "body": "Trump targets US job offshoring, to hit India's $100-bn sector. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Rediff.com",
-        "Timeline: 2 days ago"
-      ]
-    },
-    {
-      "id": "art-gov-2302174941695848430",
-      "category": "Governance & Schemes Desk",
-      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4096536999751598673",
-      "category": "Governance & Schemes Desk",
-      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6242332361147459735",
-      "category": "Governance & Schemes Desk",
-      "title": "BHEL Recruitment 2026: Last Date Today for 415 Engineer, Supervisor Trainee Posts; Apply by 11:45 PM",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "BHEL Recruitment 2026: Last Date Today for 415 Engineer, Supervisor Trainee Posts; Apply by 11:45 PM. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3870709838660606510",
-      "category": "Governance & Schemes Desk",
-      "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8809094357667519074",
-      "category": "Governance & Schemes Desk",
-      "title": "IBPS Clerk Mains 2026: Only Mains Marks Count; How Cut-Offs, Vacancies and Language Test Work",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "IBPS Clerk Mains 2026: Only Mains Marks Count; How Cut-Offs, Vacancies and Language Test Work. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7568477400230995992",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 19 hours ago"
       ]
     }
   ]
