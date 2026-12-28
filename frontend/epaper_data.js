@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6095002770836600921",
+      "id": "art-top-4072252329798458273",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Punjab and Haryana High Court Additional District & Sessions Judge Recruitment 2026 – Apply Online for 32 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Punjab and Haryana High Court Additional District & Sessions Judge Recruitment 2026 – Apply Online for 32 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6062470069862600337",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Tirupati Junior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4691418076291286744",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Punjab and Haryana High Court Additional District & Sessions Judge Recruitment 2026 – Apply Online for 32 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Punjab and Haryana High Court Additional District & Sessions Judge Recruitment 2026 – Apply Online for 32 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4030824563906333696",
+      "id": "art-top-6408165466730100094",
       "category": "Jobs & Recruitment Desk",
       "title": "Fr. Agnel College of Arts & Commerce Lower Divisional Clerk Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,20 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8424779270560770168",
-      "category": "Jobs & Recruitment Desk",
-      "title": "QISCET Recruitment 2026: Walk-in for 4 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "QISCET Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6758062820151070366",
+      "id": "art-top-5992267071311534880",
       "category": "Jobs & Recruitment Desk",
       "title": "District and Sessions Judge, Ludhiana Process Server Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6339864206039862462",
+      "id": "art-top-2282594535820569288",
+      "category": "Jobs & Recruitment Desk",
+      "title": "QISCET Recruitment 2026: Walk-in for 4 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "QISCET Recruitment 2026: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8419126250970026626",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1215440883738508709",
+      "id": "art-top-432133350630001181",
       "category": "Jobs & Recruitment Desk",
       "title": "Shri Hublal Adarsh Sanskrit Mahavidyalaya Teacher Modern Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8250175528381837371",
+      "id": "art-edt-5837636148568820358",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3087478588095225221",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board Inter Practical Exam 2027: Admit card releasing today; check exam dates",
+      "tag": "REPORTED",
+      "sources": "The Indian Express",
+      "body": "Bihar Board Inter Practical Exam 2027: Admit card releasing today; check exam dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Indian Express",
+        "Published: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6477056673451897530",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board Inter Practical exams 2027: BSEB Class 12 admit card to be released today; check how to downl",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Bihar Board Inter Practical exams 2027: BSEB Class 12 admit card to be released today; check how to downl. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8846943157797932292",
+      "category": "Admit Cards & Exam Desk",
+      "title": "BPSC TRE 4.0 notification 2026: Exam date and admit card awaited for 33,320 teacher posts, check vacancies, fee and other important details",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "BPSC TRE 4.0 notification 2026: Exam date and admit card awaited for 33,320 teacher posts, check vacancies, fee and other important details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6143362696552539095",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OPSC ASO Admit Card 2027 at opsc.gov.in: Download Assistant Section Officer Hall Ticket PDF Link soon",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "OPSC ASO Admit Card 2027 at opsc.gov.in: Download Assistant Section Officer Hall Ticket PDF Link soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 7 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-5877794585121424892",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3405575870335621674",
       "category": "Economy & Industry Hiring",
       "title": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees",
       "tag": "REPORTED",
@@ -345,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: HR Katha",
-        "Timeline: 37 minutes ago"
+        "Timeline: 46 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8588241718740179592",
+      "id": "art-eco-436042099543694052",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emp",
       "tag": "REPORTED",
@@ -361,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7738950128660875485",
+      "id": "art-eco-1457549671959720680",
       "category": "Economy & Industry Hiring",
       "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
       "tag": "REPORTED",
@@ -373,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3038062434098762647",
+      "id": "art-eco-878255075782254785",
       "category": "Economy & Industry Hiring",
       "title": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m",
       "tag": "REPORTED",
@@ -381,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 18 hours ago"
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-8237336525702904643",
+      "id": "art-eco-8771024898460368095",
       "category": "Economy & Industry Hiring",
       "title": "Trump targets white-collar job offshoring: What does it mean for India?",
       "tag": "REPORTED",
@@ -397,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6851959754070865118",
+      "id": "art-eco-345336825710659380",
       "category": "Economy & Industry Hiring",
       "title": "Trump orders review of job offshoring through GCCs, puts India’s $100-billion sector in spotlight",
       "tag": "REPORTED",
@@ -409,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6510930227240766609",
-      "category": "Governance & Schemes Desk",
-      "title": "KVS Contractual Recruitment 2026 for PGT TGT PRT, Check Interview Date",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "KVS Contractual Recruitment 2026 for PGT TGT PRT, Check Interview Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-2393407242159153445",
+      "id": "art-gov-582862257916079067",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -429,23 +489,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 42 minutes ago"
+        "Update: 52 minutes ago"
       ]
     },
     {
-      "id": "art-gov-4511085356012802678",
+      "id": "art-gov-8073917894159568196",
       "category": "Governance & Schemes Desk",
-      "title": "Andaman Nicobar Forest Guard Vacancy 2026 Out, Last Day to Apply Today for 64 Posts",
+      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "Andaman Nicobar Forest Guard Vacancy 2026 Out, Last Day to Apply Today for 64 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 36 minutes ago"
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8887736261071202059",
+      "id": "art-gov-8089295184395404936",
+      "category": "Governance & Schemes Desk",
+      "title": "BHEL Recruitment 2026: Last Date Today for 415 Engineer, Supervisor Trainee Posts; Apply by 11:45 PM",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "BHEL Recruitment 2026: Last Date Today for 415 Engineer, Supervisor Trainee Posts; Apply by 11:45 PM. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 52 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-1177839928818940908",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
       "tag": "CONFIRMED",
@@ -457,27 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3969286466010895459",
+      "id": "art-gov-7762237724730792784",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "title": "IBPS Clerk Mains 2026: Only Mains Marks Count; How Cut-Offs, Vacancies and Language Test Work",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "IBPS Clerk Mains 2026: Only Mains Marks Count; How Cut-Offs, Vacancies and Language Test Work. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 31 minutes ago"
+        "Source: AglaSem News",
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-3567709335870600402",
+      "id": "art-gov-8659784379820975479",
       "category": "Governance & Schemes Desk",
-      "title": "BHEL Recruitment 2026: Last Date Today for 415 Engineer, Supervisor Trainee Posts; Apply by 11:45 PM",
+      "title": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "BHEL Recruitment 2026: Last Date Today for 415 Engineer, Supervisor Trainee Posts; Apply by 11:45 PM. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 42 minutes ago"
+        "Source: Jagran Josh",
+        "Update: 17 hours ago"
       ]
     }
   ]
