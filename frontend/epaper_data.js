@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1295035014191842323",
+      "id": "art-top-4975018982338994735",
       "category": "Jobs & Recruitment Desk",
       "title": "NIHE Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIHE Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7220153931837370476",
+      "id": "art-top-2784559415866062595",
       "category": "Jobs & Recruitment Desk",
       "title": "Udupi Zilla Panchayat Recruitment 2026 – Apply Offline for 191 Bill Collector, Cleaner and More Posts",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4761572777495579438",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Banaskantha District Recruitment 2026: 11 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Banaskantha District Recruitment 2026: 11 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7036531020012428327",
+      "id": "art-top-6121343006285271207",
       "category": "Jobs & Recruitment Desk",
       "title": "MoEFCC Recruitment 2026 – Apply Offline for 4 Assistant, Stenographer and More Posts",
       "tag": "CONFIRMED",
@@ -293,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MoEFCC Recruitment 2026 – Apply Offline for 4 Assistant, Stenographer and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 35 minutes ago",
+        "Reported: 45 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4812139908941653028",
+      "id": "art-top-4821192723437356186",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Banaskantha District Recruitment 2026: 11 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Banaskantha District Recruitment 2026: 11 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 19 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-160179558907510500",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa Samagra Shiksha Recruitment 2026: Walk-in for 100 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4175574557324010653",
+      "id": "art-top-189755773297619392",
       "category": "Jobs & Recruitment Desk",
       "title": "BRIC-THSTI Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "BRIC-THSTI Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 29 minutes ago",
+        "Reported: 39 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5589842941854895030",
+      "id": "art-top-5560359509790466266",
       "category": "Jobs & Recruitment Desk",
       "title": "ICMR Project Research Scientist III Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7023951009392443493",
+      "id": "art-edt-388932906940654484",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8827551043804958460",
+      "id": "art-edt-2593352097939882062",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3726737744851828088",
+      "id": "art-edt-8687292909376653080",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6062670804672271094",
+      "id": "art-edt-3902172172970782752",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Admit Card Correction 2027: Schools to verify class 10, 12 details by Dec 31; Check MPBSE time table here",
       "tag": "REPORTED",
@@ -385,19 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4907274219751407222",
-      "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1529147055925996001",
+      "id": "art-edt-146814139775522043",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-183593557036922065",
+      "id": "art-edt-1062824157850447988",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-650770579996097698",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-596442981571845592",
+      "id": "art-eco-6823916011949991589",
       "category": "Economy & Industry Hiring",
       "title": "The Great Split: How AI, silent layoffs reshaped India's 2026 job market",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1087648093000160909",
+      "id": "art-eco-1345977637192997002",
       "category": "Economy & Industry Hiring",
       "title": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2830680624885760071",
+      "id": "art-eco-2154937810925380932",
       "category": "Economy & Industry Hiring",
       "title": "India’s labour market saw more social security, better skilling, higher employment in 2026",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s labour market saw more social security, better skilling, higher employment in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: MorungExpress",
-        "Timeline: 51 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-8341320143788031943",
+      "id": "art-eco-915709974070140293",
       "category": "Economy & Industry Hiring",
       "title": "India's labour force participation rises to 55.5% in July-September 2026, unemployment falls to 5.1%: Government",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3507018624426652128",
+      "id": "art-eco-3394577488892478604",
       "category": "Economy & Industry Hiring",
       "title": "RPLS Global: The world is leaning on India for job growth. Will it hold in 2027?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7779795933161238806",
+      "id": "art-gov-1983790203786045833",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1286708338593646309",
+      "id": "art-gov-4530940759377554322",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-634268901969994661",
+      "id": "art-gov-6666218259937595179",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6823577355157859029",
+      "id": "art-gov-1202393266950438043",
       "category": "Governance & Schemes Desk",
       "title": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2012350115777933169",
+      "id": "art-gov-3683960489213815028",
       "category": "Governance & Schemes Desk",
       "title": "BHEL Recruitment 2026: Last Date Today for 415 Engineer, Supervisor Trainee Posts; Apply by 11:45 PM",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4369479984428159968",
+      "id": "art-gov-7236833370145679089",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police PSI DV Admit Card 2026 at gprb.gujarat.gov.in, Download DV Hall Ticket Link Active shortly",
       "tag": "CONFIRMED",
