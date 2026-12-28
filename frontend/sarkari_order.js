@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026"
   ],
   "results": [
+    "sscjht",
     "rrb-technician-result",
     "rrvunl-je-junior-assistant-2026",
     "nta-ugc-net-december2026",
@@ -76,10 +77,10 @@ window.SARKARI_SLUG_ORDER = {
     "iim-cat-2026",
     "upsssc-veterinary-pharmacist-2026",
     "rrb-je-2026",
-    "delhi-high-court-jja-2026",
-    "rpsc-apo-19-2024"
+    "delhi-high-court-jja-2026"
   ],
   "answer_keys": [
+    "ssc-jht",
     "nta-ugc-net-december-2026",
     "haryana-htet-online-form",
     "supreme-court-junior-court-attendant",
@@ -93,8 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-leo",
     "upsssc-computer-operator",
     "up-pgt-teacher",
-    "rssb-cet-12th-level",
-    "indian-coast-guard-cgept-01-2027-02"
+    "rssb-cet-12th-level"
   ],
   "syllabus": [
     "ctet-september",

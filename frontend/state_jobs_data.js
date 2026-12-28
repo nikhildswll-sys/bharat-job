@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-fssai-28-12-2628-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "28/12/2628/12/2026",
+        "title": "FSSAI",
+        "post_name": "FSSAI Vacancy 2026 - 34 Joint Director, Senior Manager and More PostsFSSAI Vacancy 2026",
+        "vacancies": "Joint Director, Senior Manager and More – 34 Posts",
+        "qualification": "34 Posts",
+        "last_date": "Other",
+        "notification_url": "https://www.fssai.gov.in/",
+        "apply_url": "https://www.fssai.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-income-tax-delhi-28-12-2628-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
         "apply_url": "https://ssc.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-lhmc-21-12-2621-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "21/12/2621/12/2026",
-        "title": "LHMC",
-        "post_name": "LHMC Vacancy 2026 - 183 Senior Resident PostsLHMC Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 183 Posts",
-        "qualification": "183 Posts",
-        "last_date": "BDS, DNB, Master of Dental Surgery, MS/MD",
-        "notification_url": "https://lhmc-hosp.gov.in/WriteReadData/l892s/519182966868181081226.pdf",
-        "apply_url": "http://lhmc-hosp.gov.in",
         "status": "Application Open"
     },
     {
