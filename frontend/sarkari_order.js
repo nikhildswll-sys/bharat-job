@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-isolated-categories-2026"
   ],
   "results": [
+    "bsf-hcm-asi-steno-2025",
     "sscjht",
     "rrb-technician-result",
     "rrvunl-je-junior-assistant-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-stenographer-2026",
     "iim-cat-2026",
     "upsssc-veterinary-pharmacist-2026",
-    "rrb-je-2026",
-    "delhi-high-court-jja-2026"
+    "rrb-je-2026"
   ],
   "answer_keys": [
     "ssc-jht",
