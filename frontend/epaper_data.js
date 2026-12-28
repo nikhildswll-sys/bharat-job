@@ -246,33 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5370122189952345088",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPIGR Recruitment 2026 – Apply Online for 8 Steno Typist, Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPIGR Recruitment 2026 – Apply Online for 8 Steno Typist, Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6463847965110824906",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SWSM UP Recruitment 2026: 22 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SWSM UP Recruitment 2026: 22 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7492751810881972054",
+      "id": "art-top-7476662811900310675",
       "category": "Jobs & Recruitment Desk",
       "title": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4648314315885512941",
+      "id": "art-top-130415025145010128",
       "category": "Jobs & Recruitment Desk",
       "title": "ILBS Recruitment 2026: Walk-in for 2 Lab Technician & Nurse Posts",
       "tag": "CONFIRMED",
@@ -298,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4806750884223674069",
+      "id": "art-top-7296119402421277651",
       "category": "Jobs & Recruitment Desk",
       "title": "DME AP Registrar Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -306,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DME AP Registrar Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2086839670896854749",
+      "id": "art-top-439373314654415117",
       "category": "Jobs & Recruitment Desk",
       "title": "WDRA Consultant Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5378796538612069629",
+      "id": "art-top-7335397390229329368",
       "category": "Jobs & Recruitment Desk",
       "title": "NIHE Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -337,31 +311,105 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-749601508283645476",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Delhi To Build Rs 160-Crore Residential Academy For 500 UPSC Aspirants: CM Rekha Gupta",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "Delhi To Build Rs 160-Crore Residential Academy For 500 UPSC Aspirants: CM Rekha Gupta. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-8263355397397460473",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Banaskantha District Recruitment 2026: 11 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Banaskantha District Recruitment 2026: 11 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 13 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5085031965501625088",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UKPSC Lower PCS Answer Key 2026: Download Prelims Response Sheet PDF at psc.uk.gov.in- Link Active Shortly",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UKPSC Lower PCS Answer Key 2026: Download Prelims Response Sheet PDF at psc.uk.gov.in- Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-8104430905352123416",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Salem District Social Worker Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Salem District Social Worker Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 8 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: 50 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-eco-3347400607171478790",
+      "id": "art-edt-1968200868523619208",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-646188522914890294",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3628396021056580859",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5805577781208237597",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2650851679294523581",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-18275950736146175",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3481001999312886886",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -373,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7924536465056021241",
-      "category": "Economy & Industry Hiring",
-      "title": "Early-career roles make up 92% of India's 2026 job postings as fresher applications rise",
-      "tag": "REPORTED",
-      "sources": "EdexLive",
-      "body": "Early-career roles make up 92% of India's 2026 job postings as fresher applications rise. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: EdexLive",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3512747268249272789",
+      "id": "art-eco-1088844169247814446",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -397,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2799400788226741396",
+      "id": "art-eco-3642544863221030851",
       "category": "Economy & Industry Hiring",
       "title": "Coal India’s permanent workforce falls by 21,551 as contractual employment rises",
       "tag": "REPORTED",
@@ -409,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4021730706185256476",
+      "id": "art-eco-4999763524144564447",
+      "category": "Economy & Industry Hiring",
+      "title": "Job postings in India rise 17 pc in 2026: Report",
+      "tag": "REPORTED",
+      "sources": "tennews.in",
+      "body": "Job postings in India rise 17 pc in 2026: Report. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: tennews.in",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4333176360706145609",
       "category": "Economy & Industry Hiring",
       "title": "Four-Day Work Week In India: Can Employees Get Three Days Off?",
       "tag": "REPORTED",
@@ -417,23 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Four-Day Work Week In India: Can Employees Get Three Days Off?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV Profit",
-        "Timeline: 58 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-1907862841756116311",
+      "id": "art-eco-2473355170014825857",
       "category": "Economy & Industry Hiring",
-      "title": "India's labour force participation rises to 55.5% in July-September 2026, unemployment falls to 5.1%: Government",
+      "title": "India's 2026 labour market review shows rising regular urban salaries and lower joblessness",
       "tag": "REPORTED",
-      "sources": "DD India",
-      "body": "India's labour force participation rises to 55.5% in July-September 2026, unemployment falls to 5.1%: Government. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "EdexLive",
+      "body": "India's 2026 labour market review shows rising regular urban salaries and lower joblessness. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: DD India",
-        "Timeline: 4 hours ago"
+        "Source: EdexLive",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-6199270955960066894",
+      "id": "art-gov-5021978373673160",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
       "tag": "CONFIRMED",
@@ -441,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 6 hours ago"
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-6652797365733372446",
+      "id": "art-gov-7751446485811144900",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -457,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3788203957831168192",
-      "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 10 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-428703953367564884",
+      "id": "art-gov-8195569395309923906",
       "category": "Governance & Schemes Desk",
       "title": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies",
       "tag": "CONFIRMED",
@@ -477,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 5 hours ago"
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-5393616125177191530",
+      "id": "art-gov-1034612535373585600",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -493,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3818657993302399573",
+      "id": "art-gov-5112746375909068997",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police PSI DV Admit Card 2026 at gprb.gujarat.gov.in, Download DV Hall Ticket Link Active shortly",
       "tag": "CONFIRMED",
@@ -501,6 +537,18 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Gujarat Police PSI DV Admit Card 2026 at gprb.gujarat.gov.in, Download DV Hall Ticket Link Active shortly. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1435614637346996010",
+      "category": "Governance & Schemes Desk",
+      "title": "KPTCL Recruitment 2026: 1,375 Posts, Apply From Jan 1",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "KPTCL Recruitment 2026: 1,375 Posts, Apply From Jan 1. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
         "Update: 6 hours ago"
       ]
     }
