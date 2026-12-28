@@ -44,12 +44,12 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-ntpc-graduate-level-2026",
     "sidbi-asst-manager-nov23",
     "bihar-board-2027",
-    "haryana-htet-2027",
     "ukpsc-lower-pcs-2026",
     "bpsc-71th-2026",
     "railway-rrb-station-master-2026",
     "ctet-december-2024",
-    "rpsc-apo-19-2024"
+    "rpsc-apo-19-2024",
+    "rrb-isolated-categories-2026"
   ],
   "results": [
     "ongc-apprentice",
@@ -79,6 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "mppsc-pre-2026"
   ],
   "answer_keys": [
+    "haryana-htet-online-form",
     "supreme-court-junior-court-attendant",
     "mpesb-primary-and-secondary-teachers-mspstet",
     "nta-ugc-net-december-2026",
@@ -92,8 +93,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-computer-operator",
     "up-pgt-teacher",
     "rssb-cet-12th-level",
-    "indian-coast-guard-cgept-01-2027-02",
-    "hppsc-hpas"
+    "indian-coast-guard-cgept-01-2027-02"
   ],
   "syllabus": [
     "ctet-september",
