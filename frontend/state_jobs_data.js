@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-rrb-28-12-2628-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "28/12/2628/12/2026",
+        "title": "RRB",
+        "post_name": "RRB Vacancy 2026 - 35600 Group D PostsRRB Group D Vacancy 2026",
+        "vacancies": "Group D – 35600 Posts",
+        "qualification": "35600 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://rrb.indianrailways.gov.in/",
+        "apply_url": "https://rrb.indianrailways.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dge-ncs-26-12-2626-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH",
         "notification_url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf",
         "apply_url": "https://www.joinindiannavy.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-aiims-delhi-17-12-2617-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "17/12/2617/12/2026",
-        "title": "AIIMS Delhi",
-        "post_name": "AIIMS Delhi Vacancy 2026 - 220 Junior Resident PostsAIIMS Delhi Junior Resident Vacancy 2026",
-        "vacancies": "Junior Resident – 220 Posts",
-        "qualification": "220 Posts",
-        "last_date": "BDS, MBBS",
-        "notification_url": "https://rrpdocuments.aiimsexams.ac.in/1797432885157-761401498.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261217%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T063034Z&X-Amz-Expires=604800&X-Amz-Signature=7504e6716958562be51b8cab7f92cef49cc3c19d12eebe82bbda6e3db32a64f6&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
-        "apply_url": "https://www.aiimsexams.ac.in/advertisement/6b1faea82d7ed01f5539d826",
         "status": "Application Open"
     },
     {
