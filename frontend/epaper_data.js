@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1344213480475623404",
+      "id": "art-top-276335367504649134",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Jagtial District Recruitment 2026 – Apply Offline for 20 Watchman, Cook and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Jagtial District Recruitment 2026 – Apply Offline for 20 Watchman, Cook and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 20 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8697510671116637697",
       "category": "Jobs & Recruitment Desk",
       "title": "NIEPID Recruitment 2026 – Apply Offline for 19 Assistant, Clerk / Typist and More Posts",
       "tag": "CONFIRMED",
@@ -259,12 +272,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-190956950159087939",
+      "id": "art-top-6311333653797301216",
       "category": "Jobs & Recruitment Desk",
-      "title": "Jagtial District Recruitment 2026 – Apply Offline for 20 Watchman, Cook and More Posts",
+      "title": "AIIMS Kalyani Project Technical Support Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Jagtial District Recruitment 2026 – Apply Offline for 20 Watchman, Cook and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AIIMS Kalyani Project Technical Support Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 9 minutes ago",
@@ -272,7 +285,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7997753102919812597",
+      "id": "art-top-5925432915597237149",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ICAR CIARI Young Professional II Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ICAR CIARI Young Professional II Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-9222146913531841440",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS Kalyani Project Technical support III Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Kalyani Project Technical support III Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-9199259544191809833",
       "category": "Jobs & Recruitment Desk",
       "title": "District Employment Office Arwal Attenders Recruitment 2026 – Apply Offline for 15 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7808744741868642967",
+      "id": "art-top-7536305085015465930",
       "category": "Jobs & Recruitment Desk",
       "title": "NDMA Assistant Advisor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -293,195 +332,108 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NDMA Assistant Advisor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2729470740716540435",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MH-ESIS Part-Time Specialist Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MH-ESIS Part-Time Specialist Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1797012411711771361",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Kharagpur Senior Project Engineer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Kharagpur Senior Project Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2480476421996520423",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GMC Jagtial Recruitment 2026: Walk-in for 98 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GMC Jagtial Recruitment 2026: Walk-in for 98 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5215892753274336040",
+      "id": "art-edt-3015203882281871480",
       "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5825768727510367202",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5971072995149428388",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
+      "title": "UKPSC Lower PCS Answer Key 2026: Download Prelims Response Sheet PDF at psc.uk.gov.in- Link Active Shortly",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UKPSC Lower PCS Answer Key 2026: Download Prelims Response Sheet PDF at psc.uk.gov.in- Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 3 hours ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-9174554942868935934",
+      "id": "art-edt-5141043774438056427",
       "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
+      "title": "Delhi To Build Rs 160-Crore Residential Academy For 500 UPSC Aspirants: CM Rekha Gupta",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "Delhi To Build Rs 160-Crore Residential Academy For 500 UPSC Aspirants: CM Rekha Gupta. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
+        "Source: Jagran Josh",
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-6541577067226609717",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-6193358631842683732",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPESSC Principal, Headmaster exam city slip 2026 released; admit cards on January 4",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "UPESSC Principal, Headmaster exam city slip 2026 released; admit cards on January 4. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1303934699747948038",
+      "id": "art-eco-4118094295186590594",
       "category": "Economy & Industry Hiring",
-      "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
+      "title": "RPLS Global: The world is leaning on India for job growth. Will it hold in 2027?",
       "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Revelio Labs",
+      "body": "RPLS Global: The world is leaning on India for job growth. Will it hold in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ETHRWorld",
+        "Source: Revelio Labs",
         "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-5661309695889138921",
+      "id": "art-eco-3287228162066312553",
       "category": "Economy & Industry Hiring",
-      "title": "The Great Split: How AI, silent layoffs reshaped India's 2026 job market",
+      "title": "Infosys may give average salary hikes of 4-6% across job levels, pay arrears in January",
       "tag": "REPORTED",
-      "sources": "CNBC TV18",
-      "body": "The Great Split: How AI, silent layoffs reshaped India's 2026 job market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "Infosys may give average salary hikes of 4-6% across job levels, pay arrears in January. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: CNBC TV18",
+        "Source: Moneycontrol.com",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4481273405949367579",
+      "category": "Economy & Industry Hiring",
+      "title": "The price of coming home: up to 80 per cent of a US tech salary",
+      "tag": "REPORTED",
+      "sources": "Wocult",
+      "body": "The price of coming home: up to 80 per cent of a US tech salary. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Wocult",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2471996929658537361",
+      "category": "Economy & Industry Hiring",
+      "title": "5 career resolutions to ditch in 2027: Rethink your goals for better growth",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "5 career resolutions to ditch in 2027: Rethink your goals for better growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8892243317842826034",
+      "category": "Economy & Industry Hiring",
+      "title": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-4966217095467443175",
+      "category": "Economy & Industry Hiring",
+      "title": "Scorpio Career Horoscope 2027: A Dream Job, Big Promotion or Salary Jump? Your Career Comeback May Be Nea",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "Scorpio Career Horoscope 2027: A Dream Job, Big Promotion or Salary Jump? Your Career Comeback May Be Nea. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
         "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-7728950757702681539",
-      "category": "Economy & Industry Hiring",
-      "title": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees",
-      "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: HR Katha",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1001138632946198229",
-      "category": "Economy & Industry Hiring",
-      "title": "India’s labour force participation rises to 55.5% in July-September 2026, unemployment falls to 5.1%: Government",
-      "tag": "REPORTED",
-      "sources": "DD News",
-      "body": "India’s labour force participation rises to 55.5% in July-September 2026, unemployment falls to 5.1%: Government. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: DD News",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2030189111243637204",
-      "category": "Economy & Industry Hiring",
-      "title": "India's 2027 outlook: Strong investment, but jobs and export competitiveness hold the key",
-      "tag": "REPORTED",
-      "sources": "Firstpost",
-      "body": "India's 2027 outlook: Strong investment, but jobs and export competitiveness hold the key. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Firstpost",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-8771718503663790293",
-      "category": "Economy & Industry Hiring",
-      "title": "Why India Needs Mid-Career Upskilling in a Changing Labour Market",
-      "tag": "REPORTED",
-      "sources": "orfonline.org",
-      "body": "Why India Needs Mid-Career Upskilling in a Changing Labour Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: orfonline.org",
-        "Timeline: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8549010516883193822",
+      "id": "art-gov-4832078545335464323",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -489,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 23 minutes ago"
+        "Update: 33 minutes ago"
       ]
     },
     {
-      "id": "art-gov-4817549894965113320",
+      "id": "art-gov-4301015858566739932",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
       "tag": "CONFIRMED",
@@ -501,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 41 minutes ago"
+        "Update: 52 minutes ago"
       ]
     },
     {
-      "id": "art-gov-2409994087001631471",
+      "id": "art-gov-129800439170670243",
       "category": "Governance & Schemes Desk",
       "title": "Punjab PCS Recruitment: High Court Orders CBI Preliminary Inquiry Into PPSC Selection; Report Due by December 31",
       "tag": "CONFIRMED",
@@ -513,40 +465,40 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Punjab PCS Recruitment: High Court Orders CBI Preliminary Inquiry Into PPSC Selection; Report Due by December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 30 minutes ago"
+        "Update: 41 minutes ago"
       ]
     },
     {
-      "id": "art-gov-6853462254381210042",
+      "id": "art-gov-7994376945556899014",
+      "category": "Governance & Schemes Desk",
+      "title": "Gujarat Police PSI DV Admit Card 2026 at gprb.gujarat.gov.in, Download DV Hall Ticket Link Active shortly",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Gujarat Police PSI DV Admit Card 2026 at gprb.gujarat.gov.in, Download DV Hall Ticket Link Active shortly. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 24 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-6279181158680023657",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 3 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-8076948826402929888",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
       "sources": "AglaSem News",
       "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1892558007722546983",
-      "category": "Governance & Schemes Desk",
-      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2891088876645759393",
-      "category": "Governance & Schemes Desk",
-      "title": "BHEL Recruitment 2026: Last Date Today for 415 Engineer, Supervisor Trainee Posts; Apply by 11:45 PM",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "BHEL Recruitment 2026: Last Date Today for 415 Engineer, Supervisor Trainee Posts; Apply by 11:45 PM. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
         "Update: 7 hours ago"
