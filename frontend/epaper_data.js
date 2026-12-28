@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8505838260117945289",
+      "id": "art-top-3348632171280083099",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Nagpur Bio Medical Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8928471228207762996",
+      "id": "art-top-4337828182222991750",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Recruitment 2026 – Apply Online for 187 Constable Posts",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6560028009871216424",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JKSSB Recruitment 2026 – Apply Online for 1346 Constable Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JKSSB Recruitment 2026 – Apply Online for 1346 Constable Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1042507092770996283",
+      "id": "art-top-8592581244626417143",
       "category": "Jobs & Recruitment Desk",
       "title": "RIMS Associate Professor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RIMS Associate Professor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7062842480811295744",
+      "id": "art-top-2029001325481847779",
       "category": "Jobs & Recruitment Desk",
       "title": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6340260550616603242",
+      "id": "art-top-4503691189524035006",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Project Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-555950568622861601",
+      "id": "art-top-2214512563052790529",
       "category": "Jobs & Recruitment Desk",
       "title": "ILBS Recruitment 2026 – Walkin for 2 Lab Technician, Nurse Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4127755179962197564",
+      "id": "art-top-4872001225801643608",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DME AP Registrar Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DME AP Registrar Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-4288018230366650135",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-4863246485027297021",
+      "id": "art-edt-360767301188101277",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4902765267608227053",
+      "id": "art-edt-1008383244035189319",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-5717476605766517244",
+      "id": "art-edt-1914938463610126509",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6267517002225639058",
+      "id": "art-edt-4684200500928304670",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -397,31 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3217068463622227553",
+      "id": "art-edt-2364948620820022304",
       "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details",
+      "title": "MP Board Admit Card Correction 2027: Schools to verify class 10, 12 details by Dec 31; Check MPBSE time table here",
       "tag": "REPORTED",
       "sources": "Education Times",
-      "body": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "MP Board Admit Card Correction 2027: Schools to verify class 10, 12 details by Dec 31; Check MPBSE time table here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Education Times",
-        "Published: 17 hours ago"
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-6245416772277064243",
-      "category": "Economy & Industry Hiring",
-      "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "How AI and silent layoffs reshaped India's hiring landscape in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-956342865156689277",
+      "id": "art-eco-2209952576767742648",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -433,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8824580920802327635",
+      "id": "art-eco-3919344403581811374",
       "category": "Economy & Industry Hiring",
       "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
       "tag": "REPORTED",
@@ -445,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8166922136449076820",
+      "id": "art-eco-2961134146251560518",
       "category": "Economy & Industry Hiring",
       "title": "Coal India’s permanent workforce falls by 21,551 as contractual employment rises",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6684357045686955252",
+      "id": "art-eco-4566764228486111224",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8606824724456834514",
+      "id": "art-eco-9043082254524372025",
+      "category": "Economy & Industry Hiring",
+      "title": "The Great Split: How AI, silent layoffs reshaped India's 2026 job market",
+      "tag": "REPORTED",
+      "sources": "CNBC TV18",
+      "body": "The Great Split: How AI, silent layoffs reshaped India's 2026 job market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: CNBC TV18",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3008398271713064862",
       "category": "Economy & Industry Hiring",
       "title": "Why India Needs Mid-Career Upskilling in a Changing Labour Market",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6726903231776359276",
+      "id": "art-gov-3312170584102997523",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2517860792345115497",
+      "id": "art-gov-763681651790900927",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-712429959251200763",
+      "id": "art-gov-1401750365371997332",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7486865759147912911",
+      "id": "art-gov-3101158443417711767",
       "category": "Governance & Schemes Desk",
       "title": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4757178492868261300",
+      "id": "art-gov-7410908386809909163",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3419318243609540195",
+      "id": "art-gov-4257656073591673414",
       "category": "Governance & Schemes Desk",
-      "title": "JKSSB SI Recruitment 2026: Notification Out for 274 Vacancies, Check Eligibility and Apply Online Date Here",
+      "title": "RRB Technician Grade 1 Result 2026 (OUT): Download Zone-Wise Merit List PDF",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "JKSSB SI Recruitment 2026: Notification Out for 274 Vacancies, Check Eligibility and Apply Online Date Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "RRB Technician Grade 1 Result 2026 (OUT): Download Zone-Wise Merit List PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Update: 15 hours ago"
       ]
     }
   ]
