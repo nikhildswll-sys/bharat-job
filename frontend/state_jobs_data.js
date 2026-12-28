@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 4
+        "count": 3
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -78,6 +78,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 };
 
 window.ROZGAR_STATE_JOBS = [
+    {
+        "id": "delhi-pr-ccit-delhi-28-12-2628-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "28/12/2628/12/2026",
+        "title": "Pr.CCIT Delhi",
+        "post_name": "Pr.CCIT Delhi Vacancy 2026 - 151 Stenographer Grade I PostsPr.CCIT Delhi Stenographer Grade I Vacancy 2026",
+        "vacancies": "Stenographer Grade I – 151 Posts",
+        "qualification": "151 Posts",
+        "last_date": "-",
+        "notification_url": "https://incometaxdelhi.gov.in/pdf/whatsnewfiles/122826110856Steno%20Deputation%202026.pdf",
+        "apply_url": "https://incometaxdelhi.gov.in/",
+        "status": "Application Open"
+    },
     {
         "id": "delhi-rrb-28-12-2628-12-2026",
         "state_id": "delhi",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "BDS, DNB, Master of Dental Surgery, MS/MD",
         "notification_url": "https://lhmc-hosp.gov.in/WriteReadData/l892s/519182966868181081226.pdf",
         "apply_url": "http://lhmc-hosp.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-indian-navy-17-12-2617-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "17/12/2617/12/2026",
-        "title": "Indian Navy",
-        "post_name": "Indian Navy Vacancy 2026 - 60 10+2 B.Tech Cadet Entry PostsIndian Navy 10+2 B.Tech Cadet Entry Vacancy 2026",
-        "vacancies": "10+2 B.Tech Cadet Entry – 60 Posts",
-        "qualification": "60 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf",
-        "apply_url": "https://www.joinindiannavy.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1419,23 +1419,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.B.A, BCA, B.Com, B.Sc",
         "notification_url": "https://ranchiuniversity.ac.in/assets/notification/advertisement-online-applications-graduate-apprenticeship-training-ranchi-university.pdf",
         "apply_url": "https://ranchiuniversity.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "jharkhand-rims-31-10-2631-10-2026",
-        "state_id": "jharkhand",
-        "state_name": "Jharkhand",
-        "state_badge": "Jharkhand",
-        "state_color": "teal",
-        "official_portal": "https://jssc.nic.in",
-        "post_date": "31/10/2631/10/2026",
-        "title": "RIMS",
-        "post_name": "RIMS Vacancy 2026 - 113 Ayushman Mitra, Operational Manager and More PostsRIMS Vacancy 2026",
-        "vacancies": "Ayushman Mitra, Operational Manager and More – 113 Posts",
-        "qualification": "113 Posts",
-        "last_date": "12TH, MBA/PGDM",
-        "notification_url": "https://rimsranchi.ac.in/",
-        "apply_url": "https://rimsranchi.ac.in/",
         "status": "Application Open"
     },
     {

@@ -27,8 +27,8 @@ window.SARKARI_SLUG_ORDER = {
     "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
-    "upessc-up-tgt-07-2026",
     "rrb-ntpc-graduate-cen-06-2026",
+    "upessc-up-tgt-07-2026",
     "upsc-principal-2026",
     "ssc-chsl-sep-2026",
     "railway-rrb-je-03-2018",
@@ -49,8 +49,7 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-lower-pcs-2026",
     "bpsc-71th-2026",
     "railway-rrb-station-master-2026",
-    "ctet-december-2024",
-    "rpsc-apo-19-2024"
+    "ctet-december-2024"
   ],
   "results": [
     "nta-ugc-net-december2026",
