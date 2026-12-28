@@ -36,7 +36,6 @@ window.SARKARI_SLUG_ORDER = {
     "ibps-clerk-16th-2026",
     "cisf-paramadical-june-2026",
     "rrb-section-controller-04-2025",
-    "supreme-court-junior-court-attendant-2026",
     "bpsc-72nd-pre-2026",
     "hssc-constable-01-2026",
     "isro-sdsc-shar-various-post-2026",
@@ -49,7 +48,8 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-lower-pcs-2026",
     "bpsc-71th-2026",
     "railway-rrb-station-master-2026",
-    "ctet-december-2024"
+    "ctet-december-2024",
+    "rpsc-apo-19-2024"
   ],
   "results": [
     "rrb-technician-result",
@@ -79,6 +79,7 @@ window.SARKARI_SLUG_ORDER = {
     "canara-bank-apprentice-2026"
   ],
   "answer_keys": [
+    "supreme-court-junior-court-attendant",
     "mpesb-primary-and-secondary-teachers-mspstet",
     "nta-ugc-net-december-2026",
     "upessc-up-tgt",
@@ -92,8 +93,7 @@ window.SARKARI_SLUG_ORDER = {
     "up-pgt-teacher",
     "rssb-cet-12th-level",
     "indian-coast-guard-cgept-01-2027-02",
-    "hppsc-hpas",
-    "upsssc-pet"
+    "hppsc-hpas"
   ],
   "syllabus": [
     "ctet-september",
