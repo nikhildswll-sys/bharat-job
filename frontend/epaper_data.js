@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here",
+    "title": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 28 December 2026",
-    "content": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 28 December 2026",
+    "content": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,170 +246,122 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8778061018964895099",
+      "id": "art-top-3695689732378092923",
       "category": "Jobs & Recruitment Desk",
-      "title": "MPIGR Recruitment 2026 – Apply Online for 8 Steno Typist, Assistant Posts",
+      "title": "RRB NTPC Undergraduate Admit Card 2026, CEN 07/2026 Hall Ticket from 29 December",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPIGR Recruitment 2026 – Apply Online for 8 Steno Typist, Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC Undergraduate Admit Card 2026, CEN 07/2026 Hall Ticket from 29 December. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4657982930986999794",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SWSM UP Recruitment 2026: 22 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SWSM UP Recruitment 2026: 22 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Career Power",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-715944212345271000",
+      "id": "art-top-4526700649722814804",
       "category": "Jobs & Recruitment Desk",
-      "title": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts",
+      "title": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Admit Card Download Link and Exam Date",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Admit Card Download Link and Exam Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1656230414080017522",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ILBS Recruitment 2026: Walk-in for 2 Lab Technician & Nurse Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ILBS Recruitment 2026: Walk-in for 2 Lab Technician & Nurse Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3421583879501413039",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Banaskantha District Recruitment 2026: 11 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Banaskantha District Recruitment 2026: 11 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-553851071723569306",
+      "id": "art-top-5826603195027729359",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIHE Recruitment 2026: 3 Vacancies, Apply Online",
+      "title": "RRB NTPC UG Official Mock Test 2026 Link Active for CEN 07/2026 CBT 1, Attempt Now",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIHE Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC UG Official Mock Test 2026 Link Active for CEN 07/2026 CBT 1, Attempt Now. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Career Power",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4969678060211648",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-96173578461916359",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 47 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1377825480852916936",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB NTPC Graduate Exam Analysis 2026 (Dec 28)",
+      "tag": "CONFIRMED",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate Exam Analysis 2026 (Dec 28). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Shiksha.com",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5553684141550018902",
+      "id": "art-top-2043395054901765306",
       "category": "Jobs & Recruitment Desk",
-      "title": "WDRA Consultant Recruitment 2026 – Apply Offline",
+      "title": "RRB NTPC Graduate Final Cut Off CEN 06/2025 2026 Out - Check Zone Wise Cut Off Marks",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "WDRA Consultant Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "RRB NTPC Graduate Final Cut Off CEN 06/2025 2026 Out - Check Zone Wise Cut Off Marks. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5934196021507082926",
+      "id": "art-edt-6784341539799653029",
       "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board 12th Practical Admit Card 2027 Out at intermediate.biharboardonline.com",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "Bihar Board 12th Practical Admit Card 2027 Out at intermediate.biharboardonline.com. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-286317261333209850",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
+      "title": "Delhi To Build Rs 160-Crore Residential Academy For 500 UPSC Aspirants: CM Rekha Gupta",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "Delhi To Build Rs 160-Crore Residential Academy For 500 UPSC Aspirants: CM Rekha Gupta. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-2505825039602456332",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UKPSC Lower PCS Answer Key 2026: Download Prelims Response Sheet PDF at psc.uk.gov.in- Link Active Shortly",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "UKPSC Lower PCS Answer Key 2026: Download Prelims Response Sheet PDF at psc.uk.gov.in- Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
         "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-8485283327858582922",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1747224913576816831",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Design Entrance Exams in Jan 2027: NIFT, UCEED and CEED Exam Dates and Admit Card Schedule",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "Design Entrance Exams in Jan 2027: NIFT, UCEED and CEED Exam Dates and Admit Card Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4975379073174332492",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1663087653926300116",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-5704862202988398684",
+      "id": "art-eco-8093943532436674347",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -421,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3491064589096257655",
+      "id": "art-eco-2608022404141484100",
       "category": "Economy & Industry Hiring",
       "title": "Early-career roles make up 92% of India's 2026 job postings as fresher applications rise",
       "tag": "REPORTED",
@@ -433,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2426187892050900138",
+      "id": "art-eco-1481932282330823163",
+      "category": "Economy & Industry Hiring",
+      "title": "Coal India’s permanent workforce falls by 21,551 as contractual employment rises",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "Coal India’s permanent workforce falls by 21,551 as contractual employment rises. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: HR Katha",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-709073478466471010",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -445,19 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8744256821670545896",
+      "id": "art-eco-2477842946183936186",
       "category": "Economy & Industry Hiring",
-      "title": "Coal India’s permanent workforce falls by 21,551 as contractual employment rises",
+      "title": "Four-Day Work Week In India: Can Employees Get Three Days Off?",
       "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "Coal India’s permanent workforce falls by 21,551 as contractual employment rises. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV Profit",
+      "body": "Four-Day Work Week In India: Can Employees Get Three Days Off?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: HR Katha",
-        "Timeline: 6 hours ago"
+        "Source: NDTV Profit",
+        "Timeline: 28 minutes ago"
       ]
     },
     {
-      "id": "art-eco-6275298637150113000",
+      "id": "art-eco-7393403370485031604",
       "category": "Economy & Industry Hiring",
       "title": "India's labour force participation rises to 55.5% in July-September 2026, unemployment falls to 5.1%: Government",
       "tag": "REPORTED",
@@ -469,19 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-145076603148588918",
-      "category": "Economy & Industry Hiring",
-      "title": "RPLS Global: The world is leaning on India for job growth. Will it hold in 2027?",
-      "tag": "REPORTED",
-      "sources": "Revelio Labs",
-      "body": "RPLS Global: The world is leaning on India for job growth. Will it hold in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Revelio Labs",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1035594742175681501",
+      "id": "art-gov-8756740418444017013",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
       "tag": "CONFIRMED",
@@ -493,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3003051462754938835",
+      "id": "art-gov-3611899837591061809",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -501,11 +453,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 5 hours ago"
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-4707701287658391270",
+      "id": "art-gov-446853146176347940",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 39 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-6583110675434128040",
       "category": "Governance & Schemes Desk",
       "title": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies",
       "tag": "CONFIRMED",
@@ -517,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4458334247663447348",
+      "id": "art-gov-7383889208629514103",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -529,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1831160548620512626",
+      "id": "art-gov-6147688729072577085",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police PSI DV Admit Card 2026 at gprb.gujarat.gov.in, Download DV Hall Ticket Link Active shortly",
       "tag": "CONFIRMED",
@@ -537,18 +501,6 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Gujarat Police PSI DV Admit Card 2026 at gprb.gujarat.gov.in, Download DV Hall Ticket Link Active shortly. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2990423596517451628",
-      "category": "Governance & Schemes Desk",
-      "title": "KPTCL Recruitment 2026: 1,375 Posts, Apply From Jan 1",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "KPTCL Recruitment 2026: 1,375 Posts, Apply From Jan 1. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
         "Update: 5 hours ago"
       ]
     }
