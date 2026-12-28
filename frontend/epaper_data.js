@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3791810224091011035",
+      "id": "art-top-2846406856581040428",
       "category": "Jobs & Recruitment Desk",
       "title": "Mahabubabad District Recruitment 2026 – Apply Offline for 8 Typist, Junior Assistant and More Posts",
       "tag": "CONFIRMED",
@@ -254,38 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Mahabubabad District Recruitment 2026 – Apply Offline for 8 Typist, Junior Assistant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 minutes ago",
+        "Reported: 14 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3243324629462466618",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BECIL Recruitment 2026: 24 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BECIL Recruitment 2026: 24 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1399489280573474208",
-      "category": "Jobs & Recruitment Desk",
-      "title": "WAPCOS Recruitment 2027 – Apply Online for Expert, Engineer and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "WAPCOS Recruitment 2027 – Apply Online for Expert, Engineer and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3045423061197276348",
+      "id": "art-top-3225981989980232915",
       "category": "Jobs & Recruitment Desk",
       "title": "Gurugram Court Recruitment 2027 – Apply Offline for 94 Process Server and Peon Posts",
       "tag": "CONFIRMED",
@@ -298,25 +272,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5546113478144382",
+      "id": "art-top-5398247420814299929",
       "category": "Jobs & Recruitment Desk",
-      "title": "ANIIDCO Consultant Recruitment 2026 – Walkin",
+      "title": "PM SHRI KV No.-2 Gaya Recruitment 2026: Walk-in for 2 Vacancies",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "ANIIDCO Consultant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 28 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8371137725958292862",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AUD Research Assistant Recruitment 2026 – Apply Online for 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AUD Research Assistant Recruitment 2026 – Apply Online for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "PM SHRI KV No.-2 Gaya Recruitment 2026: Walk-in for 2 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -324,20 +285,59 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7476211626098007472",
+      "id": "art-top-4341858747569864186",
       "category": "Jobs & Recruitment Desk",
-      "title": "Pr.CCIT Delhi Stenographer Grade I Recruitment 2026 – Apply Offline for 151 Posts",
+      "title": "BECIL Recruitment 2026: 24 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Pr.CCIT Delhi Stenographer Grade I Recruitment 2026 – Apply Offline for 151 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "BECIL Recruitment 2026: 24 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-723714284965579935",
+      "id": "art-top-3744962957940085237",
+      "category": "Jobs & Recruitment Desk",
+      "title": "WAPCOS Recruitment 2027 – Apply Online for Expert, Engineer and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "WAPCOS Recruitment 2027 – Apply Online for Expert, Engineer and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5355200609710091594",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ANIIDCO Consultant Recruitment 2026 – Walkin",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ANIIDCO Consultant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 38 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3922488412121585486",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Delhi Consultant Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Delhi Consultant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 14 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2046149011134749623",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6900302560719494594",
+      "id": "art-edt-7644063334654687823",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1809227386647182846",
+      "id": "art-edt-7798778447583449448",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 22 minutes ago"
+        "Published: 32 minutes ago"
       ]
     },
     {
-      "id": "art-edt-322718300900353115",
+      "id": "art-edt-3576626012146667266",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7494627087707750622",
+      "id": "art-edt-7255225112581038035",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6738076883711275104",
+      "id": "art-edt-3765318502148695634",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC Principal, Headmaster exam city slip 2026 released; admit cards on January 4",
       "tag": "REPORTED",
@@ -409,79 +409,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3492528657644010920",
+      "id": "art-eco-8221099223618933971",
       "category": "Economy & Industry Hiring",
-      "title": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees",
+      "title": "The price of coming home: up to 80 per cent of a US tech salary",
       "tag": "REPORTED",
-      "sources": "HR Katha",
-      "body": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Wocult",
+      "body": "The price of coming home: up to 80 per cent of a US tech salary. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: HR Katha",
-        "Timeline: 3 hours ago"
+        "Source: Wocult",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-6887939344632307027",
+      "id": "art-eco-914540008940595150",
       "category": "Economy & Industry Hiring",
-      "title": "Why India Needs Mid-Career Upskilling in a Changing Labour Market",
+      "title": "Infosys may give average salary hikes of 4-6% across job levels, pay arrears in January",
       "tag": "REPORTED",
-      "sources": "orfonline.org",
-      "body": "Why India Needs Mid-Career Upskilling in a Changing Labour Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "Infosys may give average salary hikes of 4-6% across job levels, pay arrears in January. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: orfonline.org",
-        "Timeline: 20 hours ago"
+        "Source: Moneycontrol.com",
+        "Timeline: 43 minutes ago"
       ]
     },
     {
-      "id": "art-eco-4604582834034768697",
+      "id": "art-eco-3572097594307306597",
       "category": "Economy & Industry Hiring",
-      "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emp",
+      "title": "5 career resolutions to ditch in 2027: Rethink your goals for better growth",
       "tag": "REPORTED",
       "sources": "The Economic Times",
-      "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emp. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "5 career resolutions to ditch in 2027: Rethink your goals for better growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 12 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-220698434939955678",
+      "id": "art-eco-155604391497381963",
       "category": "Economy & Industry Hiring",
-      "title": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce",
+      "title": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "7.8 Million Workers, 3 Sectors: How Flexi Jobs Are Changing India's Workforce. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Shiksha.com",
+      "body": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
+        "Source: Shiksha.com",
         "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-7255829914953508861",
+      "id": "art-eco-354553735210168686",
       "category": "Economy & Industry Hiring",
-      "title": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m",
+      "title": "Taurus Career Horoscope 2027: Salary Hike or Job Trouble? Sade Sati Begins in June, Bringing a Major Care",
       "tag": "REPORTED",
       "sources": "The Times of India",
-      "body": "An IT worker in England applied for 115 jobs after being laid off, then spent £25,000 of his redundancy m. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Taurus Career Horoscope 2027: Salary Hike or Job Trouble? Sade Sati Begins in June, Bringing a Major Care. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 22 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-1878420011534248451",
+      "id": "art-eco-581195880503191218",
       "category": "Economy & Industry Hiring",
-      "title": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI",
+      "title": "Why 2027 could be a good year for Indian salaries and a bad one for Big AI",
       "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Trump's overseas jobs probe: Why India should not raise GCC concerns with US, explains GTRI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Newslaundry",
+      "body": "Why 2027 could be a good year for Indian salaries and a bad one for Big AI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Livemint",
-        "Timeline: Yesterday"
+        "Source: Newslaundry",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-1726293572529019937",
+      "id": "art-gov-6360287030036578860",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1287430694312495422",
+      "id": "art-gov-7016871622313053056",
       "category": "Governance & Schemes Desk",
       "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-492917129913075519",
+      "id": "art-gov-7687518780045060633",
       "category": "Governance & Schemes Desk",
       "title": "BHEL Recruitment 2026: Last Date Today for 415 Engineer, Supervisor Trainee Posts; Apply by 11:45 PM",
       "tag": "CONFIRMED",
@@ -517,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-555337979413884367",
-      "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 53 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-4348237293276259050",
+      "id": "art-gov-54172044415000703",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
       "tag": "CONFIRMED",
@@ -541,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6212369343168169410",
+      "id": "art-gov-7523121746387416945",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-3009879479989144403",
       "category": "Governance & Schemes Desk",
       "title": "IBPS Clerk Mains 2026: Only Mains Marks Count; How Cut-Offs, Vacancies and Language Test Work",
       "tag": "CONFIRMED",
