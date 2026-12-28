@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "results": [
     "rrb-technician-result",
+    "rrvunl-je-junior-assistant-2026",
     "nta-ugc-net-december2026",
     "ongc-apprentice",
     "mp-police-hc-and-asi-2026",
@@ -75,8 +76,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-veterinary-pharmacist-2026",
     "rrb-je-2026",
     "delhi-high-court-jja-2026",
-    "rpsc-apo-19-2024",
-    "mppsc-pre-2026"
+    "rpsc-apo-19-2024"
   ],
   "answer_keys": [
     "nta-ugc-net-december-2026",
