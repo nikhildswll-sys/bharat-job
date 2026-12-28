@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1327134329634364932",
+      "id": "art-top-563742698621058977",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Nagpur Bio Medical Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,20 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8526903631289552667",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPIGR Recruitment 2026 – Apply Online for 8 Steno Typist, Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPIGR Recruitment 2026 – Apply Online for 8 Steno Typist, Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7778564402264349915",
+      "id": "art-top-6555135644909361549",
       "category": "Jobs & Recruitment Desk",
       "title": "RIMS Associate Professor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3845502135850152678",
+      "id": "art-top-5452195360191812194",
       "category": "Jobs & Recruitment Desk",
       "title": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6765329851281758475",
+      "id": "art-top-8687493758479998780",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Project Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5763313999031602602",
+      "id": "art-top-4791581482070682777",
       "category": "Jobs & Recruitment Desk",
       "title": "ILBS Recruitment 2026 – Walkin for 2 Lab Technician, Nurse Posts",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5936841653226813863",
+      "id": "art-top-7587323670499281941",
       "category": "Jobs & Recruitment Desk",
       "title": "Salem District Social Worker Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,75 +324,232 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8452340119208349783",
-      "category": "Economy & Industry Hiring",
-      "title": "'140% salary hike, Rs 18 LPA offer': Employee quits old job for startup, gets laid off in 11 months; IIT M",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "'140% salary hike, Rs 18 LPA offer': Employee quits old job for startup, gets laid off in 11 months; IIT M. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-top-3650210540651387246",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ASBB Internship Position Recruitment 2026 – Apply Offline for 32 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ASBB Internship Position Recruitment 2026 – Apply Offline for 32 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 3 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-eco-8748533607472959820",
-      "category": "Economy & Industry Hiring",
-      "title": "Global Job Market, November 2026: India Leads Job Growth",
+      "id": "art-edt-2515488999773280799",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
       "tag": "REPORTED",
-      "sources": "Revelio Labs",
-      "body": "Global Job Market, November 2026: India Leads Job Growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Shiksha.com",
+      "body": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Revelio Labs",
+        "Source: Shiksha.com",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8375418583682129228",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1016556731158835326",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3533224465441907668",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6018162598596242052",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-4146289181591884338",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2325581258762539671",
+      "category": "Economy & Industry Hiring",
+      "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "How AI and silent layoffs reshaped India's hiring landscape in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3626581344299811037",
+      "category": "Economy & Industry Hiring",
+      "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld",
+      "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-8312244047142307434",
+      "category": "Economy & Industry Hiring",
+      "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6416427157281472080",
+      "category": "Economy & Industry Hiring",
+      "title": "Coal India’s permanent workforce falls by 21,551 as contractual employment rises",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "Coal India’s permanent workforce falls by 21,551 as contractual employment rises. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: HR Katha",
         "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-3458967056200527962",
+      "id": "art-eco-452365688782810163",
       "category": "Economy & Industry Hiring",
-      "title": "Who Wants to Be a Journalist Anymore?",
+      "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
-      "sources": "Al Jazeera Media Institute",
-      "body": "Who Wants to Be a Journalist Anymore?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Revelio Labs",
+      "body": "Labor market news: slow hiring and India's job growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Al Jazeera Media Institute",
-        "Timeline: 6 hours ago"
+        "Source: Revelio Labs",
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-5091305544583659416",
+      "id": "art-eco-1390648082887622986",
       "category": "Economy & Industry Hiring",
-      "title": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries",
+      "title": "Why India Needs Mid-Career Upskilling in a Changing Labour Market",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "Is AI Affecting Engineering Jobs in India? US Study Reveals Changes in Hiring and Salaries. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "orfonline.org",
+      "body": "Why India Needs Mid-Career Upskilling in a Changing Labour Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Timeline: 2 days ago"
+        "Source: orfonline.org",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-973875564091871323",
-      "category": "Economy & Industry Hiring",
-      "title": "The price of coming home: up to 80 per cent of a US tech salary",
-      "tag": "REPORTED",
-      "sources": "Wocult",
-      "body": "The price of coming home: up to 80 per cent of a US tech salary. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-gov-7961536668784411497",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Wocult",
-        "Timeline: 20 hours ago"
+        "Source: Jagran Josh",
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-7855666197244889088",
-      "category": "Economy & Industry Hiring",
-      "title": "Infosys may give average salary hikes of 4-6% across job levels, pay arrears in January",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Infosys may give average salary hikes of 4-6% across job levels, pay arrears in January. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-gov-2437544027494523315",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 15 hours ago"
+        "Source: AglaSem News",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2731136731933551631",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7223542498617141102",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1907706703295905064",
+      "category": "Governance & Schemes Desk",
+      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3887450996717530989",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Technician Grade 1 Result 2026 (OUT): Download Zone-Wise Merit List PDF",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Technician Grade 1 Result 2026 (OUT): Download Zone-Wise Merit List PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 15 hours ago"
       ]
     }
   ]
