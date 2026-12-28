@@ -52,6 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "rpsc-apo-19-2024"
   ],
   "results": [
+    "mp-police-hc-and-asi-2026",
     "rrb-technician-result",
     "rrb-ntpc-graduate-level-2026",
     "nta-ugc-net-december2026",
@@ -75,8 +76,7 @@ window.SARKARI_SLUG_ORDER = {
     "delhi-high-court-jja-2026",
     "rpsc-apo-19-2024",
     "mppsc-pre-2026",
-    "mppsc-adpo-2026",
-    "canara-bank-apprentice-2026"
+    "mppsc-adpo-2026"
   ],
   "answer_keys": [
     "supreme-court-junior-court-attendant",
