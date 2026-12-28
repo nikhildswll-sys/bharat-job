@@ -79,18 +79,18 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
-        "id": "delhi-pr-ccit-delhi-28-12-2628-12-2026",
+        "id": "delhi-income-tax-delhi-28-12-2628-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
         "state_badge": "Delhi",
         "state_color": "sky",
         "official_portal": "https://dsssb.delhi.gov.in",
         "post_date": "28/12/2628/12/2026",
-        "title": "Pr.CCIT Delhi",
-        "post_name": "Pr.CCIT Delhi Vacancy 2026 - 151 Stenographer Grade I PostsPr.CCIT Delhi Stenographer Grade I Vacancy 2026",
+        "title": "Income Tax Delhi",
+        "post_name": "Income Tax Delhi Vacancy 2026 - 151 Stenographer Grade I PostsIncome Tax Delhi Stenographer Grade I Vacancy 2026",
         "vacancies": "Stenographer Grade I – 151 Posts",
         "qualification": "151 Posts",
-        "last_date": "-",
+        "last_date": "Other",
         "notification_url": "https://incometaxdelhi.gov.in/pdf/whatsnewfiles/122826110856Steno%20Deputation%202026.pdf",
         "apply_url": "https://incometaxdelhi.gov.in/",
         "status": "Application Open"
@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-gsvm-medical-college-28-12-2628-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "28/12/2628/12/2026",
+        "title": "GSVM Medical College",
+        "post_name": "GSVM Medical College Vacancy 2026 - 132 Professor, Associate Professor and More PostsGSVM Medical College Vacancy 2026",
+        "vacancies": "Professor, Associate Professor and More – 132 Posts",
+        "qualification": "132 Posts",
+        "last_date": "M.Phil/Ph.D",
+        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/notice-no-317.pdf",
+        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/notice-no-317.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-upsrtc-24-12-2624-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -552,23 +569,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, BPT, B.Sc, Diploma, DMLT, M.Ch, MLT, MS/MD, M.Sc, PG Diploma",
         "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2791",
         "apply_url": "https://tmc.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-upprpb-10-12-2610-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "10/12/2610/12/2026",
-        "title": "UPPRPB",
-        "post_name": "UPPRPB Vacancy 2026 - 2954 Constable PostsUPPRPB Constable Vacancy 2026",
-        "vacancies": "Constable – 2954 PostsAge: 18-25 | Pay: ₹21,700-69,100 a month",
-        "qualification": "2954 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
-        "apply_url": "https://uppbpb.gov.in",
         "status": "Application Open"
     },
     {
