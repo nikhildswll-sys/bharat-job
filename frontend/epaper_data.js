@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4152386544473068361",
+      "id": "art-top-8277978011217549762",
       "category": "Jobs & Recruitment Desk",
       "title": "NIEPID Recruitment 2026 – Apply Offline for 19 Assistant, Clerk / Typist and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3558162737025906546",
+      "id": "art-top-7279093429284407623",
       "category": "Jobs & Recruitment Desk",
       "title": "District Employment Office Arwal Attenders Recruitment 2026 – Apply Offline for 15 Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "District Employment Office Arwal Attenders Recruitment 2026 – Apply Offline for 15 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6984346298816353924",
+      "id": "art-top-263834144028714318",
       "category": "Jobs & Recruitment Desk",
       "title": "NDMA Assistant Advisor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5067597697320927816",
+      "id": "art-top-146455443111976032",
       "category": "Jobs & Recruitment Desk",
       "title": "MH-ESIS Part-Time Specialist Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3505124697870501894",
+      "id": "art-top-1893563097856541307",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kharagpur Senior Project Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2950595266479247678",
+      "id": "art-top-8291497226445088008",
       "category": "Jobs & Recruitment Desk",
       "title": "GMC Jagtial Recruitment 2026: Walk-in for 98 Vacancies",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GMC Jagtial Recruitment 2026: Walk-in for 98 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8185548334405659248",
+      "id": "art-top-2183660308659025745",
       "category": "Jobs & Recruitment Desk",
       "title": "DRDA Saran Computer Operator Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3978937154036747401",
+      "id": "art-edt-4543311532124688286",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7849895522109760728",
+      "id": "art-edt-2145264506257406727",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-7259451544900658154",
+      "id": "art-edt-7206130524813984226",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7695865883836106283",
+      "id": "art-edt-660914219493562787",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3974392583770423451",
+      "id": "art-edt-8729602120318780697",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6346521316602305341",
+      "id": "art-edt-5085551522953460609",
       "category": "Admit Cards & Exam Desk",
       "title": "UPESSC Principal, Headmaster exam city slip 2026 released; admit cards on January 4",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8722439820862882249",
+      "id": "art-eco-8044253608677327613",
       "category": "Economy & Industry Hiring",
       "title": "The Great Split: How AI, silent layoffs reshaped India's 2026 job market",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1301073855108754030",
+      "id": "art-eco-7107248573951411547",
       "category": "Economy & Industry Hiring",
       "title": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4600165459903854147",
+      "id": "art-eco-6383834266130689313",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s labour force participation rises to 55.5% in July-September 2026, unemployment falls to 5.1%: Government",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "India’s labour force participation rises to 55.5% in July-September 2026, unemployment falls to 5.1%: Government. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1928943792597631662",
       "category": "Economy & Industry Hiring",
       "title": "India's 2027 outlook: Strong investment, but jobs and export competitiveness hold the key",
       "tag": "REPORTED",
@@ -441,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's 2027 outlook: Strong investment, but jobs and export competitiveness hold the key. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Firstpost",
-        "Timeline: 50 minutes ago"
+        "Timeline: 59 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8584764812172035606",
+      "id": "art-eco-3691774264171778096",
       "category": "Economy & Industry Hiring",
       "title": "Why India Needs Mid-Career Upskilling in a Changing Labour Market",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4965080962461037827",
+      "id": "art-eco-2019902790165666002",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emp",
       "tag": "REPORTED",
@@ -469,87 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8888848153014875009",
-      "category": "Economy & Industry Hiring",
-      "title": "RPLS Global Reports India Driving 60% of Global Net Job Growth as Hiring Slows",
-      "tag": "REPORTED",
-      "sources": "PR Newswire",
-      "body": "RPLS Global Reports India Driving 60% of Global Net Job Growth as Hiring Slows. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-gov-3257468625355966592",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PR Newswire",
-        "Timeline: 31 minutes ago"
+        "Source: Jagran Josh",
+        "Update: 31 minutes ago"
       ]
     },
     {
-      "id": "art-gov-4445005233905746553",
+      "id": "art-gov-7577708711222487670",
       "category": "Governance & Schemes Desk",
-      "title": "MY Bharat, District Administration Kargil and Team Stringmo Organise Workshop on Flagship Government Schemes at SAI Kargil. | The Administration of Union Territory of Ladakh | India - Administration of Union Territory of Ladakh",
+      "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
-      "sources": "Administration of Union Territory of Ladakh",
-      "body": "MY Bharat, District Administration Kargil and Team Stringmo Organise Workshop on Flagship Government Schemes at SAI Kargil. | The Administration of Union Territory of Ladakh | India - Administration of Union Territory of Ladakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Administration of Union Territory of Ladakh",
-        "Update: 4 hours ago"
+        "Source: AglaSem News",
+        "Update: 13 minutes ago"
       ]
     },
     {
-      "id": "art-gov-5563943253453333570",
+      "id": "art-gov-8528730332683615783",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "Punjab PCS Recruitment: High Court Orders CBI Preliminary Inquiry Into PPSC Selection; Report Due by December 31",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "Punjab PCS Recruitment: High Court Orders CBI Preliminary Inquiry Into PPSC Selection; Report Due by December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
+        "Source: AglaSem News",
+        "Update: 20 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-6573775996960588779",
+      "category": "Governance & Schemes Desk",
+      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-4555727287416277611",
+      "id": "art-gov-3359699202406321913",
       "category": "Governance & Schemes Desk",
-      "title": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra",
+      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
-      "sources": "DD News",
-      "body": "Yogi govt presents Rs 9.12 lakh crore UP Budget with focus on law and order, health, infra. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: DD News",
-        "Update: 15 hours ago"
+        "Source: AglaSem News",
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-3206244125394638166",
+      "id": "art-gov-7254195381679234552",
       "category": "Governance & Schemes Desk",
-      "title": "CM Yogi distributes scooters to 1,584 meritorious girl students and tablets to more than 50,000 students...",
+      "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
       "tag": "CONFIRMED",
-      "sources": "MillenniumPost",
-      "body": "CM Yogi distributes scooters to 1,584 meritorious girl students and tablets to more than 50,000 students.... Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: MillenniumPost",
-        "Update: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1953193458460686009",
-      "category": "Governance & Schemes Desk",
-      "title": "Bihar RTD Scheme: Govt to Provide Industry-Oriented Skill Training to Youth, Targets 80% Job Placement",
-      "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Bihar RTD Scheme: Govt to Provide Industry-Oriented Skill Training to Youth, Targets 80% Job Placement. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Indian Masterminds",
+        "Source: Jagran Josh",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-142750010745960578",
-      "category": "Governance & Schemes Desk",
-      "title": "CM Yogi to distribute scooters to 1,026 girls, tablets to over 50,000 students in Jhansi on Monday",
-      "tag": "CONFIRMED",
-      "sources": "The Hans India",
-      "body": "CM Yogi to distribute scooters to 1,026 girls, tablets to over 50,000 students in Jhansi on Monday. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Hans India",
-        "Update: 7 hours ago"
       ]
     }
   ]
