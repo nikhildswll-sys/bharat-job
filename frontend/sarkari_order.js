@@ -52,6 +52,7 @@ window.SARKARI_SLUG_ORDER = {
     "ctet-december-2024"
   ],
   "results": [
+    "rrb-technician-result",
     "nta-ugc-net-december2026",
     "uiicl-ao-2026",
     "upessc-up-tgt-2026",
@@ -75,8 +76,7 @@ window.SARKARI_SLUG_ORDER = {
     "rpsc-apo-19-2024",
     "mppsc-pre-2026",
     "mppsc-adpo-2026",
-    "canara-bank-apprentice-2026",
-    "aiims-cre-5th-group-b-c-2026"
+    "canara-bank-apprentice-2026"
   ],
   "answer_keys": [
     "mpesb-primary-and-secondary-teachers-mspstet",
