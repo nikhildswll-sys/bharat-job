@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments",
+    "title": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "RozgarOne Daily Bureau • 28 December 2026",
-    "content": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Jagran Josh • 28 December 2026",
+    "content": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -244,5 +244,241 @@ window.ROZGAR_EPAPER_DATA = {
       "finding": "CAUTION. Official exam fees must ONLY be deposited directly through authorized government payment gateways."
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "id": "art-top-3077760198928293564",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Jagtial District Recruitment 2026 – Apply Offline for 20 Watchman, Cook and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Jagtial District Recruitment 2026 – Apply Offline for 20 Watchman, Cook and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2089177528419230342",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Gujarat University Recruitment 2026: 2 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Gujarat University Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2034325267350640988",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIEPID Recruitment 2026 – Apply Offline for 19 Assistant, Clerk / Typist and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIEPID Recruitment 2026 – Apply Offline for 19 Assistant, Clerk / Typist and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5685860542621408102",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NSU Recruitment 2026: 3 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NSU Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4516836990288303613",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NSU Recruitment 2026: 3 Assistant Professor & Public Relations Officer Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NSU Recruitment 2026: 3 Assistant Professor & Public Relations Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1128628304070457723",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CSL Recruitment 2026: 4 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CSL Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 40 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8985342907909103405",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DoT Medical Consultant Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DoT Medical Consultant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2096832238341877911",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5216744295102122686",
+      "category": "Admit Cards & Exam Desk",
+      "title": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1014627878580626610",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RVUNL Admit Card 2026 (OUT): Download Junior Assistant Hall Ticket PDF at energy.rajasthan.gov.in- Link Active",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "RVUNL Admit Card 2026 (OUT): Download Junior Assistant Hall Ticket PDF at energy.rajasthan.gov.in- Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 44 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-8178407252843054911",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-4671287947692405452",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-5329355324668637072",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UPESSC Principal, Headmaster exam city slip 2026 released; admit cards on January 4",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "UPESSC Principal, Headmaster exam city slip 2026 released; admit cards on January 4. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: The Times of India",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9193895413279420240",
+      "category": "Economy & Industry Hiring",
+      "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld",
+      "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7593377840031959219",
+      "category": "Economy & Industry Hiring",
+      "title": "The Great Split: How AI, silent layoffs reshaped India's 2026 job market",
+      "tag": "REPORTED",
+      "sources": "CNBC TV18",
+      "body": "The Great Split: How AI, silent layoffs reshaped India's 2026 job market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: CNBC TV18",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2332723084953843264",
+      "category": "Economy & Industry Hiring",
+      "title": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees",
+      "tag": "REPORTED",
+      "sources": "HR Katha",
+      "body": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: HR Katha",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5851275414641946973",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s labour force participation rises to 55.5% in July-September 2026, unemployment falls to 5.1%: Government",
+      "tag": "REPORTED",
+      "sources": "DD News",
+      "body": "India’s labour force participation rises to 55.5% in July-September 2026, unemployment falls to 5.1%: Government. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: DD News",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2378626821889400831",
+      "category": "Economy & Industry Hiring",
+      "title": "RPLS Global: The world is leaning on India for job growth. Will it hold in 2027?",
+      "tag": "REPORTED",
+      "sources": "Revelio Labs",
+      "body": "RPLS Global: The world is leaning on India for job growth. Will it hold in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Revelio Labs",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3244077663013947914",
+      "category": "Economy & Industry Hiring",
+      "title": "India's 2027 outlook: Strong investment, but jobs and export competitiveness hold the key",
+      "tag": "REPORTED",
+      "sources": "Firstpost",
+      "body": "India's 2027 outlook: Strong investment, but jobs and export competitiveness hold the key. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Firstpost",
+        "Timeline: 2 hours ago"
+      ]
+    }
+  ]
 };
