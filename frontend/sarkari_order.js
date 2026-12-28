@@ -80,6 +80,7 @@ window.SARKARI_SLUG_ORDER = {
     "aiims-cre-5th-group-b-c-2026"
   ],
   "answer_keys": [
+    "mpesb-primary-and-secondary-teachers-mspstet",
     "nta-ugc-net-december-2026",
     "upessc-up-tgt",
     "jhtet-online-form",
@@ -93,8 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-cet-12th-level",
     "indian-coast-guard-cgept-01-2027-02",
     "hppsc-hpas",
-    "upsssc-pet",
-    "2026-ssc-cpo-si-sep26"
+    "upsssc-pet"
   ],
   "syllabus": [
     "ctet-september",

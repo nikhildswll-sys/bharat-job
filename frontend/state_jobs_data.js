@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 11
+        "count": 10
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -705,23 +705,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, Diploma, MSW",
         "notification_url": "https://cdn.s3waas.gov.in/s3b5b41fac0361d157d9673ecb926af5ae/uploads/2026/12/17967226178043.pdf",
         "apply_url": "https://katihar.nic.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "bihar-collectorate-munger-02-12-2602-12-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "02/12/2602/12/2026",
-        "title": "Collectorate Munger",
-        "post_name": "Collectorate Munger Vacancy 2026 - 41 PDS Dealer (Public Distribution System Shop Licence) PostsCollectorate Munger PDS Dealer (Public Distribution System Shop Licence) Vacancy 2026",
-        "vacancies": "PDS Dealer (Public Distribution System Shop Licence) – 41 Posts",
-        "qualification": "41 Posts",
-        "last_date": "10TH",
-        "notification_url": "https://cdn.s3waas.gov.in/s3e0c641195b27425bb056ac56f8953d24/uploads/2026/12/17962049322282.pdf",
-        "apply_url": "https://www.munger.bih.nic.in",
         "status": "Application Open"
     },
     {
