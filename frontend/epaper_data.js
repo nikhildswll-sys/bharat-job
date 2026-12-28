@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5811696513655322794",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ICMR Project Research Scientist III Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICMR Project Research Scientist III Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8208855403523942690",
+      "id": "art-top-2231872275672970010",
       "category": "Jobs & Recruitment Desk",
       "title": "OSSC CTSRE Recruitment 2027 Notification Out – Apply Online for 294 Junior Engineer, Architectural Assistant Posts",
       "tag": "CONFIRMED",
@@ -267,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OSSC CTSRE Recruitment 2027 Notification Out – Apply Online for 294 Junior Engineer, Architectural Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5851543007290055810",
+      "id": "art-top-2551771202752063536",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa Samagra Shiksha Recruitment 2026: Walk-in for 100 Vacancies",
       "tag": "CONFIRMED",
@@ -280,25 +267,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Goa Samagra Shiksha Recruitment 2026: Walk-in for 100 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6032673921122600516",
+      "id": "art-top-3890057355556430097",
       "category": "Jobs & Recruitment Desk",
-      "title": "Jagtial District Recruitment 2026 – Apply Offline for 20 Watchman, Cook and More Posts",
+      "title": "ICMR Project Research Scientist III Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Jagtial District Recruitment 2026 – Apply Offline for 20 Watchman, Cook and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "ICMR Project Research Scientist III Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1768546357936867743",
+      "id": "art-top-61789794794512296",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NALCO Recruitment 2026 – Apply Online for 51 Deputy Manager, Manager and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NALCO Recruitment 2026 – Apply Online for 51 Deputy Manager, Manager and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5624505818881586624",
       "category": "Jobs & Recruitment Desk",
       "title": "Gujarat University Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -306,38 +306,50 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Gujarat University Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1122468827889652550",
+      "category": "Jobs & Recruitment Desk",
+      "title": "BISAG-N Young Professional Recruitment 2027 – Apply Offline for 200 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "BISAG-N Young Professional Recruitment 2027 – Apply Offline for 200 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 49 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3668743601505209596",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CET Clerk cum Data Entry Operator Recruitment 2026 – Apply Online for 13 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CET Clerk cum Data Entry Operator Recruitment 2026 – Apply Online for 13 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4256908917919705348",
-      "category": "Jobs & Recruitment Desk",
-      "title": "FSSAI Recruitment 2026 – Apply Offline for 34 Joint Director, Senior Manager and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "FSSAI Recruitment 2026 – Apply Offline for 34 Joint Director, Senior Manager and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "id": "art-edt-3768768003411764336",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 19 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Source: Jagran Josh",
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-top-1228221206504170229",
-      "category": "Jobs & Recruitment Desk",
-      "title": "ILBS Project Research Scientist I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ILBS Project Research Scientist I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2331196472467791233",
+      "id": "art-edt-8268666528725636632",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
       "tag": "REPORTED",
@@ -349,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5923358778823796896",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RVUNL Admit Card 2026 (OUT): Download Junior Assistant Hall Ticket PDF at energy.rajasthan.gov.in- Link Active",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "RVUNL Admit Card 2026 (OUT): Download Junior Assistant Hall Ticket PDF at energy.rajasthan.gov.in- Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7784056554263072753",
+      "id": "art-edt-2243598371049921909",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-9107305352007698625",
+      "id": "art-edt-8483257026462638953",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Admit Card Correction 2027: Schools to verify class 10, 12 details by Dec 31; Check MPBSE time table here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9158065371476243379",
+      "id": "art-edt-9130760241019660552",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2278270507323438277",
+      "id": "art-edt-5964608997638303268",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-613420509022591791",
+      "id": "art-eco-2214841517937673320",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6588515258289967581",
+      "id": "art-eco-9122196995092729469",
       "category": "Economy & Industry Hiring",
       "title": "The Great Split: How AI, silent layoffs reshaped India's 2026 job market",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3171759957083623917",
+      "id": "art-eco-191708759860151676",
       "category": "Economy & Industry Hiring",
       "title": "US review of overseas jobs raises concerns for India’s 23.6 lakh GCC employees",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2366939167754184585",
+      "id": "art-eco-3034193358455683426",
       "category": "Economy & Industry Hiring",
       "title": "India's labour force participation rises to 55.5% in July-September 2026, unemployment falls to 5.1%: Government",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2029859797818429743",
+      "id": "art-eco-8529426916311709288",
       "category": "Economy & Industry Hiring",
       "title": "India’s labour market saw more social security, better skilling, higher employment in 2026",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s labour market saw more social security, better skilling, higher employment in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: MorungExpress",
-        "Timeline: 11 minutes ago"
+        "Timeline: 21 minutes ago"
       ]
     },
     {
-      "id": "art-eco-6650813968849754040",
+      "id": "art-eco-1384802064521654863",
       "category": "Economy & Industry Hiring",
       "title": "RPLS Global: The world is leaning on India for job growth. Will it hold in 2027?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2674772926885569406",
+      "id": "art-gov-2015159168736607127",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5237369906132992362",
+      "id": "art-gov-4716939721410051314",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1424884114516753241",
+      "id": "art-gov-2284152899103849045",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3488936652033462662",
+      "id": "art-gov-8548791421080619077",
       "category": "Governance & Schemes Desk",
       "title": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4385089270628566413",
+      "id": "art-gov-4733492523241252660",
       "category": "Governance & Schemes Desk",
       "title": "BHEL Recruitment 2026: Last Date Today for 415 Engineer, Supervisor Trainee Posts; Apply by 11:45 PM",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1290194601055612439",
+      "id": "art-gov-6344048954416471320",
       "category": "Governance & Schemes Desk",
       "title": "Gujarat Police PSI DV Admit Card 2026 at gprb.gujarat.gov.in, Download DV Hall Ticket Link Active shortly",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Gujarat Police PSI DV Admit Card 2026 at gprb.gujarat.gov.in, Download DV Hall Ticket Link Active shortly. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     }
   ]
