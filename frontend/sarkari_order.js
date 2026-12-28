@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "nabard-assistant-manager-2027"
   ],
   "admit_cards": [
+    "isro-ursc-various-post-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "upessc-up-tgt-07-2026",
     "upsc-principal-2026",
