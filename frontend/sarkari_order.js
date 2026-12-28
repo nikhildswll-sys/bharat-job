@@ -1,30 +1,30 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "up-cm-kamal-yojana",
     "upsrtc-bus-conductor-2027",
     "rrb-group-d-2027",
-    "uiic-assistant-2027",
-    "mppsc-pre-2027",
     "up-police-constable",
-    "uptet-2027-feb-exam",
-    "up-police-sub-inspector-dec26",
+    "mppsc-pre-2027",
     "bseb-deled-2027",
+    "bpsc-aedo-nov26",
+    "uiic-assistant-2027",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
+    "crpf-paramedical-staff-2027",
+    "up-police-sub-inspector-dec26",
+    "uptet-2027-feb-exam",
+    "rrc-wr-apprentice-2027",
+    "allahabad-high-court-uphjs-2027",
+    "indian-navy-102-b-tech-july-2027",
+    "up-cm-kamal-yojana",
     "indian-army-ssc-technical-69th-women-oct2027",
     "indian-army-ssc-technical-69th-men-oct27",
     "indian-navy-ssc-officer-january-2028-batch",
-    "rrc-wr-apprentice-2027",
     "ippb-ja-am-2027",
-    "allahabad-high-court-uphjs-2027",
-    "crpf-paramedical-staff-2027",
     "bpsc-district-arts-culture-officer-2026",
     "bpsc-exploration-excavation-officer-assistant-director-2026",
     "nabard-assistant-manager-2027",
     "sbi-sco-rajbhasha-adhikari-2026",
-    "indian-navy-102-b-tech-july-2027",
-    "asrb-icar-technical-assistant-2026",
-    "bank-of-maharashtra-generalist-officer-2026"
+    "asrb-icar-technical-assistant-2026"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-cen-06-2026",
@@ -106,8 +106,8 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
-    "up-cm-kamal-yojana",
     "bseb-deled",
+    "up-cm-kamal-yojana",
     "nta-cmat",
     "kvs-class-1",
     "nta-jee-mains-session-i",
