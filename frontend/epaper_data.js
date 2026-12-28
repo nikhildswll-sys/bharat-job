@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5818751344516756555",
+      "id": "art-top-1570049655347981737",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Nagpur Bio Medical Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3136788913395162325",
+      "id": "art-top-5554915142118432663",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Recruitment 2026 – Apply Online for 187 Constable Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JKSSB Recruitment 2026 – Apply Online for 187 Constable Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1321578948257266115",
+      "id": "art-top-8831718462476916501",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Recruitment 2026 – Apply Online for 1346 Constable Posts",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JKSSB Recruitment 2026 – Apply Online for 1346 Constable Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5991105443783639942",
+      "id": "art-top-7991871042575776972",
       "category": "Jobs & Recruitment Desk",
       "title": "RIMS Associate Professor Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1586412957064676899",
+      "id": "art-top-6329867029422927051",
       "category": "Jobs & Recruitment Desk",
       "title": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4104811792426378311",
+      "id": "art-top-5486335210141662108",
       "category": "Jobs & Recruitment Desk",
       "title": "ILBS Recruitment 2026 – Walkin for 2 Lab Technician, Nurse Posts",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ILBS Recruitment 2026 – Walkin for 2 Lab Technician, Nurse Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1430391997811258001",
+      "id": "art-top-1818581633632779968",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Project Scientist Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,84 +332,48 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Delhi Project Scientist Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4194279354541758636",
+      "id": "art-edt-1857718313412639102",
       "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
+      "title": "UPSC CSE 2027 Notification 12 or 13 January FAQs",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC CSE 2027 Notification 12 or 13 January FAQs. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3473578886002292395",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UP Principal Admit Card 2027 at upessc.up.gov.in: Download Hall Ticket PDF Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
+        "Source: PW",
         "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-9193207722303382680",
+      "id": "art-edt-1973568026013988683",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF",
+      "title": "Delhi To Build Rs 160-Crore Residential Academy For 500 UPSC Aspirants: CM Rekha Gupta",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "Delhi To Build Rs 160-Crore Residential Academy For 500 UPSC Aspirants: CM Rekha Gupta. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Adda247",
-        "Published: 3 hours ago"
+        "Source: Jagran Josh",
+        "Published: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-7857616340821249951",
+      "id": "art-edt-2363731452561012475",
       "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
+      "title": "UKPSC Lower PCS Answer Key 2026: Download Prelims Response Sheet PDF at psc.uk.gov.in- Link Active Shortly",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "UKPSC Lower PCS Answer Key 2026: Download Prelims Response Sheet PDF at psc.uk.gov.in- Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 15 hours ago"
+        "Source: Jagran Josh",
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-edt-2628216090452666684",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-6853251111741030691",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-943931889012373610",
+      "id": "art-eco-112274786480851013",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -417,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "How AI and silent layoffs reshaped India's hiring landscape in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 12 hours ago"
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-376620013471782404",
+      "id": "art-eco-5462774252492519759",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -429,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ETHRWorld",
-        "Timeline: 29 minutes ago"
+        "Timeline: 39 minutes ago"
       ]
     },
     {
-      "id": "art-eco-2357828795682400976",
+      "id": "art-eco-3725219330601585455",
       "category": "Economy & Industry Hiring",
       "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
       "tag": "REPORTED",
@@ -441,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV Profit",
-        "Timeline: 3 hours ago"
+        "Timeline: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-3059361452640342096",
+      "id": "art-eco-796402119285146667",
       "category": "Economy & Industry Hiring",
       "title": "Coal India’s permanent workforce falls by 21,551 as contractual employment rises",
       "tag": "REPORTED",
@@ -457,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3504948245199336788",
+      "id": "art-eco-7251562985865083234",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -469,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6406853318395894575",
+      "id": "art-eco-1388406125158050995",
       "category": "Economy & Industry Hiring",
       "title": "Job postings in India rise 17 pc in 2026: Report",
       "tag": "REPORTED",
@@ -481,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1379417922468054815",
+      "id": "art-gov-7006644564460996123",
+      "category": "Governance & Schemes Desk",
+      "title": "KVS Contractual Recruitment 2026 for PGT TGT PRT, Check Interview Date",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "KVS Contractual Recruitment 2026 for PGT TGT PRT, Check Interview Date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-852657929432203170",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
       "tag": "CONFIRMED",
@@ -493,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-58038258399740611",
+      "id": "art-gov-3852353032579411495",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -505,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4207000640232506735",
+      "id": "art-gov-5594423821151248332",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification",
       "tag": "CONFIRMED",
@@ -517,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2437479084552943239",
+      "id": "art-gov-1600000071316252707",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 17 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-281247529116298155",
       "category": "Governance & Schemes Desk",
       "title": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies",
       "tag": "CONFIRMED",
@@ -526,30 +514,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2174538566126529297",
-      "category": "Governance & Schemes Desk",
-      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6643999335402691591",
-      "category": "Governance & Schemes Desk",
-      "title": "JKSSB SI Recruitment 2026: Notification Out for 274 Vacancies, Check Eligibility and Apply Online Date Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JKSSB SI Recruitment 2026: Notification Out for 274 Vacancies, Check Eligibility and Apply Online Date Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
       ]
     }
   ]
