@@ -1,6 +1,6 @@
 {
-  "updated_at": "28 December 2026, 04:01 AM",
-  "total_count": 280,
+  "updated_at": "28 December 2026, 04:11 AM",
+  "total_count": 290,
   "categories": {
     "top_news": [
       {
@@ -47,7 +47,7 @@
         "title": "QISCET Recruitment 2026: Walk-in for 4 Vacancies",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSG1BemJUOTJIa2VjckFpNFVybHFiTEY4dkZJWHpSZWpERlRxNkdfSnEwZWJsSHVIYW5YaWo2V3N3ZmdSUnBtcTlsMlo0TS1QVm1VenhYQ3hTUHRQa1NOMVdYQ21OYUlpcHhmU3FsN19HSHI4cS1EbndNdnctS21xcjhPdTd1UzZrQ1RwZndRcE5va3NXLWlfbFpRTXYtc3B2?oc=5",
-        "time_ago": "12 hours ago",
+        "time_ago": "13 hours ago",
         "category": "top_news",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -55,7 +55,7 @@
         "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcUoyNDRKbEdCTWhUUVFmMlNla0xvWndlYnBNS28yR3NqVXd0OEtMblJyUXptMlNnZGF1OG85Z0RvV29QQWplMFZncXdYUkRiWnZJbk1VRWFKb3R4RUtUQzBweTktNDF4d05kZ1hjZlJrRkM0NW42bTJXdHdZYTFsOEYxR0tZUnNWdmNLQjhacjdUemxsdTRvNzBwOGlGa01oS1lMTmJmSEpmWUJKNC1TTTR3?oc=5",
-        "time_ago": "14 hours ago",
+        "time_ago": "15 hours ago",
         "category": "top_news",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -332,14 +332,6 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
-        "title": "Indian Army SSC Tech 69th Recruitment 2027 - Short Notice Out, Apply Online from 4 January",
-        "source": "FreeJobAlert.Com",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlQ0UkVqckthLVlPNjVPWjd4T0xySGxJNUxaNXlhSncwbDFVSm83R193YWExeUg1dTUtRzl0UVJlVGFVSVViRnFjZTZSZEVpRndxTjZZY2h0TGVQQ2dQd3lDbWJmcEkxTmc1MG1vZGQ1Q0wxTjc3b1EtLWxCX2RNaUhzcnkzYThwYk95QWJGRzdpUQ?oc=5",
-        "time_ago": "Yesterday",
-        "category": "top_news",
-        "image": "assets/logo-ssc.png"
-      },
-      {
         "title": "IIT Kharagpur Post Doctoral Fellowship - Development Recruitment 2026 – Apply Online",
         "source": "FreeJobAlert.Com",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYi1VYjdkZk10clN1cEdIUW1mV2Q1TjJ1bzRmWldzbUpuekZROHJleU80X0EtZFBXUF9sOURCYkNYa1UtelBtdTFkcXZWVk9KcWhTUTBuZDVQaGc0N3F0bE9EdkU4UnQyU2w2VmVhczJzRi1XN1ZMTjZPU3J5UEtYNXNlYXo5azdNdmdOQnNndjdXZy1wdGpHZDJSdGgwYlRWeHA2QnNhWk5qWDhPdXN6U2twYw?oc=5",
@@ -354,6 +346,14 @@
         "time_ago": "Yesterday",
         "category": "top_news",
         "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Indian Army SSC Tech 69th Recruitment 2027 - Short Notice Out, Apply Online from 4 January",
+        "source": "FreeJobAlert.Com",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlQ0UkVqckthLVlPNjVPWjd4T0xySGxJNUxaNXlhSncwbDFVSm83R193YWExeUg1dTUtRzl0UVJlVGFVSVViRnFjZTZSZEVpRndxTjZZY2h0TGVQQ2dQd3lDbWJmcEkxTmc1MG1vZGQ1Q0wxTjc3b1EtLWxCX2RNaUhzcnkzYThwYk95QWJGRzdpUQ?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/logo-ssc.png"
       },
       {
         "title": "TMC Senior Resident (Anaesthesiology, Critical Care & Pain) Recruitment 2026: Apply Online",
@@ -522,6 +522,94 @@
         "time_ago": "Yesterday",
         "category": "top_news",
         "image": "assets/logo-teaching.svg"
+      },
+      {
+        "title": "RRB NTPC UG City Intimation Slip 2026 Out, Check Undergraduate CBT 1 Exam City and Dates",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcFItTDFHVnBCVDFVc09hQ25wWnVNaTJ2TldlVXppVGFJZGdQbVhaeXpvcmRLaUFKbUVyN2hZd0JtWFMtUUt3amZ4TW16ZWF2UUdZU3ZxTUREaUlZdkl1UFBjelF6bjZRUGluZlFERFNKbU5KNEFqaEZCU2tWT2YxcWV3?oc=5",
+        "time_ago": "36 minutes ago",
+        "category": "top_news",
+        "image": "assets/logo-railway.png"
+      },
+      {
+        "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJR0ZZTXQtNzctX0c5ODRXU1hTN1RlMzRLMDJ3aXppZ1lBRG5PcDlTSlU5M09HeDdKSkFFdzJKd1FmXzVUR0tsdUJreWVnT3VkZExCWUxFbVJ5OGl0a0QtcTF2SmVZdnV2Y185ZEh5U1kwQ1pC?oc=5",
+        "time_ago": "11 minutes ago",
+        "category": "top_news",
+        "image": "assets/logo-ssc.png"
+      },
+      {
+        "title": "LIC HFL Junior Assistant Recruitment 2026 Notification Out For 16 Posts, Apply Online Starts",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYUpuVXJxN1BnWXpVX0N6QjRWVXpFc0J1SzE2bHNWY2xaOGZCMmRaWHZSVHp6d2FtVV9JYkVxbXd2Q0xiZ3JnUm9tX1RMU1FtRzY5NURMdU1CUFFoUEtSM2p5c085MDFrel94T0VSSlFYSVhHQkdDOUFzUlNUODJRaEgxbUdhcVF1X1p5aHVrRQ?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Fire Station Officer Posts, Last Date Extended",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HeFZFZjV1WE4xODBsTmNhLVVIRU1tWXBPdUw3c3lSS3k4NTJua1FsSjhyY2JxbG4td2xYTk54Y0hsdkJpRzJra0NlakFYTDFsMGoyTE15WEp6NDJ1RFJSYWJfVHltdV82a3QtZ0tKZU8?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "IBPS Clerk Mains Exam Analysis 2026 Starts 2nd Shift 27th December, Check Difficulty Level and Good Attempts",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY1VVbk9qUlZiR1hGTW11WkNYWUs2eUdwY0ltOVI1UlJmV2VpM2U4X2FzcHg0bGd5RjhzTk05VXVzTDU1MDR0enVaNWtXM2hSQ2xPMDRZMDRQSDJzYno5YnpVVXl1ZmJUM0NLZzlwT1BMVXhibzNqLTdITUtpdnpJOEF6U29hUENTT1J1TVg2aDJvenNzNDFCQUtpQQ?oc=5",
+        "time_ago": "17 hours ago",
+        "category": "top_news",
+        "image": "assets/logo-upsc.png"
+      },
+      {
+        "title": "Government Job Search 2027: Latest Government Jobs, Vacancies, Eligibility and Application Dates in India",
+        "source": "theopenpress.in",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZDllUWJ4LTlxOTFmb3QwSjU3SHJ1WHQxM01iMGZIZGduZ0J0QlZoQm9obUc0WEJOM0VEbHYwTDNhLV90XzJiRUxyTVp0eGY3VUtpRm9EdVRyX0hvaEhHQ29aZw?oc=5",
+        "time_ago": "22 hours ago",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "HP Assistant Forest Guard Recruitment 2026 Notification Out for 468 AFG Posts, Apply Online Starts Today",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzBxeWp0NjZyUExXNU1LdndSeE5wMGdxdnNqSE1TTUp3T3Y3eDctWmxmSGpBdDA4MUdXRlBaejVkcmd3aGpRSDNfY0huUkRxZTdVZkpaT3FvZ2tXeEFDTnUtVmhCcTdoYjNSTmNfRFFYclIyWjRiSHdWdlFQZUlJVkc5WlpyazJJa0JCbzhienFucjl5?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "SIDBI Grade A and B Admit Card 2026 Out @sidbi.in for Phase 1 and 2, Download Call Letter",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtY2swbmdqNWg2V0ZtMEtnSEMxSmpDR1A1LVpzcEtxSlFPRXF0V1g0cFNKa0pNTE9PdVVRc252QlZ2dHZGcnhpenJoaVZlejBVdGw2eVBGLWVXcW1Eb2lqNFowbktTaHc?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "IBPS Clerk Mains Exam Analysis 2026 Starts 1st Shift 27th December, Check Difficulty Level and Good Attempts",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3hhWGNrRVY4bkxabEdDRjBXLVpCcDZWbnJxSkRYRFAwZWxobWwzTFZ1c0ZBOGlwOXkyd1ZaeE9JSEVQSS1wTm5TUHROQ0JOYnhIRFIxVzV4eGl5THVWQzR5VTFxVENJb2lSNTgtbDFUY2Z2VnlPUGl2a3FrTEFGby1jYnJhZlZ5OFluQVZSU3RQQXdKVjh2S29hTQ?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/logo-upsc.png"
+      },
+      {
+        "title": "CUET PG MBA 2027 Registration Begins, Apply Online at nta.gov.in",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pNlpwN1dQeGRJM0ZyeWEtSVN6ODBpWV9ZMy0yOTROd25qZnFjNDhDOG9hcGREbFBvNUluU3Z3UEE2eWdHSWstS0xuT3R1eXVCSElTRw?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "MP Police ASI & HC Final Result 2026 Out at esb.mp.gov.in, Download Merit PDF",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdZelJ6OTg5NFc5VHlrUnJtS2JVYktlZ0Q2M2NkNGd6TFU2R1hVenFSUDk1d1ZEeUtFamhqZi1JUC01MWNxby1fOG05Tkt1TExnaHEtY0dxNVZNS3lFbkJ5TUtxakF6el9pYks4bVJNNnhfUzZGeWY1LUFQLXBtTFRHWEo?oc=5",
+        "time_ago": "Yesterday",
+        "category": "top_news",
+        "image": "assets/logo-police.png"
       }
     ],
     "editorial": [
@@ -529,7 +617,7 @@
         "title": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details",
         "source": "Education Times",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLTZ2b3BPQWhhcmVGQ0JIYjB2eC1GQWJ4NDFrTGhKN3hWN2tMQjhlRDVSWHU5LWxDaElxcWJ1Q2dCVmZlOWs2S3pCMkZlYVNKOHBnc0dYNHpOMkFBaW9nczJ5RnpOOFYzODBpNDhoUU0tWjM1QWI0RXQxakg0RlhfTTRFMlh2ODFERGRFRFJrY09IVmtIU094NjdhVzJMVVgxVUp4UkJBOTdrRnNkLXNTZlZBMXBUZjFLNjhJMGNqNHhXdklvX3I3aHlNeXN1QQ?oc=5",
-        "time_ago": "24 minutes ago",
+        "time_ago": "34 minutes ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -553,7 +641,7 @@
         "title": "OPSC ASO Admit Card 2027 at opsc.gov.in: Download Assistant Section Officer Hall Ticket PDF Link soon",
         "source": "Jagran Josh",
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaElUWEhwTVhLXzlFLXJEQlVWWmo4TlE5OFVGYktRVHZvSkw5dzhnZDZDeUpDNXIxeHN5a3ZRLWNMalA4N3dZZTFXTzRvN0VJUHlfUF9ZQ3h1TElYeDJuVXN6NGR5cEdEQmVHYmtBdEp2QkR5SmgwZGtEYlJuTWpLQkNwNHk3b0ZrRkgwd050RnYxaXBkOTJCbWV4eUF5ZzFNWmZKcnJ5aGI4OGRncUIxYnJPTWZqU05yV1NKWHB4WkhaMVcyLUV3SjJvamxoNkdESGtTMkZPenpBb3FvY2VzatIB5wFBVV95cUxPcWJtYUh0RlllQ05nSDBxUmxTZmFjNEdxcjFlNHNtUlZwQzZVX0k0ZkxzUWEzVGF5WVVQbktSZVBPelJ5OXl2V1E2c2dtMHUzLXpzTk5mZTZ2NVhUZG1pcnpkMEJDMGRlbEJVZmVJR1dEUGNGbVBTdVNDT21XRlB2NG53eU9JUUlIV01VYnZpdGN6eXFuMVZsdjFxTGo2NlJ1X2d0b3NnMXdSWEtJYnE2d0JLVXdrM0hrWWhWUm5DZk5YaUVBOEdWLVlER29rN3ZRQ2x6d3Z6RDBELUMyZkVRYVhXdDY3T1E?oc=5",
-        "time_ago": "27 minutes ago",
+        "time_ago": "37 minutes ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -609,7 +697,7 @@
         "title": "BPSC TRE 4.0 notification 2026: Exam date and admit card awaited for 33,320 teacher posts, check vacancies, fee and other important details",
         "source": "Education Times",
         "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOWGpnbmNtX0lGWnBQR3EtMWpBUGJBTFRPUUpSRGs4Vm5pUE16bGVhaGF5bVc1djEyandfZGw4YWZuNTBMMEo2M2QtSWh5clI1ZXU5elFTU1pnYzVRb3BvczVxUlExVFBuLWNkQzBxb290VjRSTklSNHpkYlZPYUxhaC1ISlB3TVNjUG5sNE8xSEt3NGhudXBSVE56MWpCNm5ETHBoWm9CeEQ1NFBGdHVZelRjMlJDeWNTUU9oazdVMGR5YW5QeUNSWTJXLVJlZ3B5U0FRNjNqbWNBeklTZDN5MFJTNzRhZkltVWhCRVZvMUxNTldVdzJaVGcyd1BYWDN2UkdFMkdIOUxmalk4ZkhTeUUzR0Y5Z2tTbGZBZlZyTmhyaGvSAagCQVVfeXFMTTZnVG5CdjJDTXpDQXdEYURQMENmNHpGenhaT0FTajMtTnA3VVM1MUl2UUg2Vi1uX3RZUk9GRDNOZEltd2pyak5KV3VTMHFWLU9qZlA1c3Y0cU5qbHl0RFJoM0VXaUI3U2NXZ19MUVVKVXAyeEZrU1dMLWo5UkxiQXE2amFJZi1LYWlGZWZmOGhteDRkVTFJX2dWV1R2dXdDWmRYVmM3cVd5Z1FlSEUwTy1QNC12bVp1dlpteVdyWE9oSHRGNlBnN2Z5SGhJQWpYR1dPOWlkSDhkOFlGMlg4ZFdtR3EzZGdxVFo0Qkc5dzJYeGdicHRtTktxWUEyRnNBdl9pQWxJOUd3c3RUclVrVFhYV1Z5WEV3N2c3RnhSaWNJQVNhR25GaTA?oc=5",
-        "time_ago": "18 hours ago",
+        "time_ago": "19 hours ago",
         "category": "editorial",
         "image": "assets/logo-teaching.svg"
       },
@@ -665,7 +753,7 @@
         "title": "RRB NTPC UG Admit Card 2026 at rrbdigialm.com: Download CEN 07/2026 CBT Hall Ticket PDF Link Active Shortly",
         "source": "Jagran Josh",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc2Q3VG5yZjg2VjBobmdhbTI5Vnc2Q3hPR2QxV2EzU3ZyanU2QXU0RWdtWXowdjlXbGp0V2JBSlVqX1BhaFJvSW9mMVpHYlljanFuV1JpdkZtM2lVSHlDZDc2dXBQTHhpXzY1ZFI4TXBibkx3VmtBTUVkVHRqTldrRXVBWWYzVkdwMjBNbGU4bVd4T0xHS2JUdXVibXBSZTFpeGZqOF92ZGRQNWI3RU1RMEt6dWJBX0x6eW5KSU90Rjd3WnlTOGdPejJRUGdLekxKRW5GNEdqVmzSAd8BQVVfeXFMTkhfSE9lck5KZndrbzNwRUJCLTA3b0taQVAta0RVQmpkMHp4UnVwNjJLOEV2bzhZNmxNX2VMVnVPZkxjTEZEbHZBTmJoeFgwaHB5dGlQTlhzVV9VUzgwSnlkOXAxQkp4b1NuZEJ2R3Q3YUlWNlZTYTFaYnFkQTFVXzNYMFNreVdhRXNQLW9hQ0d5YWhXaXlKMmJZczVabkE3cE9SUUpleWRaMG5TazJuWklCYzJ3VDB2S0trX0dfZmllcUcwNmRaUW1oTF9sZXV0blBkQmd4dWpxcElabUx5RQ?oc=5",
-        "time_ago": "22 hours ago",
+        "time_ago": "23 hours ago",
         "category": "editorial",
         "image": "assets/logo-railway.png"
       },
@@ -718,6 +806,14 @@
         "image": "assets/logo-teaching.svg"
       },
       {
+        "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa2VpZ3phT1lqSk12dWN4dGtZSVJEQ1JoT1NLSkhPRDVRanBNSVZPNDFWTW42eGZwb2VocUh6WnB2OWtORWRPTUF2Tng5TUdkNXNFOEMzOEIxOHZaWFFKWThkZlpzcTc5SXBPVGNzcW1LYUdYdlFsNnBYSmk5SVhGMmFRaw?oc=5",
+        "time_ago": "1 hour ago",
+        "category": "editorial",
+        "image": "assets/logo-ssc.png"
+      },
+      {
         "title": "HTET Question Paper 2026 PDF OUT, Check PRT, TGT and PGT Papers",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WZlJONXlZM3V1aE14eG5NejNZNHVHdWE0WXNIakFpS21wVk1NOGFpU25ocmhxUlkzdk9Ua0VSRk1OLXd0MzFBYmhqNTRoNmdIMTUwQnByT3Naa3BBbXRha1U0TktoOF9lRXpYYl9tV1Vxd3hjNDJwMlo3bEQ?oc=5",
@@ -729,7 +825,7 @@
         "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Kc0NsQ1BweTl5S093eGJRN2dHYk11NnNqOTZLWHpmQWlzNmt4TzZISEhCT1pQeDJnd3BBME84Y3FkeDloU2xCT3kzcFM3N2prTkVJT1pVZF9hRlEzdXVqNmFNdUxQdXlNS1REMG0xancyeHNtaDZEWkpvcw?oc=5",
-        "time_ago": "1 hour ago",
+        "time_ago": "2 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -738,14 +834,6 @@
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOekU5MWlrbmVzZjNPVzFPaTEyenpYOVVxTnM5c2NfTEp6YklZMEw1OTU3Z0dUY24tVXZHc05uZURaRkdFNDA3bTBmNlU1RkpXUmVOWUh2TmI3SG5hM0tqemJFTXVqYWhxel9lbXI4dzRNRXJEazdrVTNnRkJ0OU9jR0ZvYzBURHd2?oc=5",
         "time_ago": "Yesterday",
-        "category": "editorial",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "Punjab Master Cadre Previous Year Question Paper 2027",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkIzSDVzU05rMFlxX1ppQnB1eWlrcEVCcVNDd3RSOF9ycmhwLTI2VTl3dzVhZVAtSW05T0NCWFhIdDhZNDA2VnN3Z3RhU0E5UTluTF9HNWlKNkxxWUF1ME45WjBRamZqb01odkZEdXE0S1N6T1BYeEFyV0U5c0o2d2c3MjJ3cktwYnMyWnZnTjNYNExwVFVz?oc=5",
-        "time_ago": "3 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -761,7 +849,7 @@
         "title": "GATE 2027: 86 Applications Rejected After Scrutiny; Check Your Status Before the Exam City Notice on January 4",
         "source": "AglaSem News",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WRTRRMDBYaHFOOGlGVlBBY3BZd0J4LWZrR0pfMEJmN29wMmFzaEJjREVOc3hWZ3k2MFlSejR5Q1c3alMwWXpId21remVXb3lUNXFKVnN1b29RUDNVNGxVRDNBQVVJal9LTDdwRnhaSQ?oc=5",
-        "time_ago": "18 hours ago",
+        "time_ago": "19 hours ago",
         "category": "editorial",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -769,7 +857,7 @@
         "title": "UPSC Principal and Vice-Principal Syllabus 2026, Check Exam Pattern Here",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVENXcjVYTEhEcWVER1pILU1JRlI4MEdUQ0hrbUNIYTJldDJSSWppYmJibDZLNkpmaW5hLTM2R2pPNW0wMW4zM2ctRjFFUjliTUFTbkdNQm1ORkV0WHpLd21DZjFwd19aaTBjLUdzdHFVYWZqaVg5RHJTNFJleWNIZW5OMnNiNXFfT2kxNHVQNA?oc=5",
-        "time_ago": "17 hours ago",
+        "time_ago": "18 hours ago",
         "category": "editorial",
         "image": "assets/logo-upsc.png"
       },
@@ -798,14 +886,6 @@
         "image": "assets/logo-teaching.svg"
       },
       {
-        "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa2VpZ3phT1lqSk12dWN4dGtZSVJEQ1JoT1NLSkhPRDVRanBNSVZPNDFWTW42eGZwb2VocUh6WnB2OWtORWRPTUF2Tng5TUdkNXNFOEMzOEIxOHZaWFFKWThkZlpzcTc5SXBPVGNzcW1LYUdYdlFsNnBYSmk5SVhGMmFRaw?oc=5",
-        "time_ago": "Yesterday",
-        "category": "editorial",
-        "image": "assets/logo-ssc.png"
-      },
-      {
         "title": "ATMA 2027 Registration Begins: Apply Online for February Exam, Check Last Date and Eligibility",
         "source": "Jagran Josh",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRjZFRGNjV1dUWHZ5ajNwLV9ZYUc0aWk0NnN1RDFQdllrYlowbGRza0lsZ2lIelNobmM4YV9uNW5UWmhWQWpwUjcteklUVVpocWtreGl1ZWlsWnVILVFid0hBQ1NuYlhGcEhpaWN5ZWRLYU03M3hueEowNlE5dUZoV0tDcWV6Y3k5TjR0Zk52Q3EyTWp4WXh2X0hvcFFNZ0w5eXlXSzU5eVg3OG9YVjdwUXhYQUJGRzV0NnV4QUZOazZxZ292dkVUQ1lSQdIB0gFBVV95cUxObmRyUmNMQkFORzVCLXRwUWw4VWFVWVlXU09IM1Z4Y2ZWSjQyVTNqRDdsOFBJWUk3NjcycTE1MDFGVnZYRFpBb3hPcHJNMXNwTTk4MDZwVXgtQlIwNm5UbkxlUzFQUm9nRDVMRlJyS1R0eTgtcEhDTjZMak1xaG43bERoa3IzZ3hRTFdMWTYyZ0JVdmtjbHpXWGdUMFNmVU9WWVIyTVhyeGNseTZwZmE0T3Rwa2dNUUMyOUNtel9JWFlrZHM5UmFOdW44UVl5UWEwN0E?oc=5",
@@ -822,10 +902,18 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
+        "title": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDOHU2VW13S3pnN0syU2NSaHp4M3N3LU8ySjZEeXNlUXZXN3VwMDdwRkhqSDZudWtyYXBqRnZrZFhTUER3X2hFaURWaWhkYjJlTUJpVmxxbEtrZWRHa0lOZkczbmdLLUdDS0MtRl93R2E5WmQ4ZzhsQkl3Z09naFE?oc=5",
+        "time_ago": "21 hours ago",
+        "category": "editorial",
+        "image": "assets/logo-teaching.svg"
+      },
+      {
         "title": "BPSC TRE 4.0 Selection Process 2026, Stage-wise Process Explained",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWldLVEFQdU1PZ012WkFodi1UYmZTM0Mtd0g1VDJZOU1qZmN5bzJBcTVsOGpjVEZiQ2QtMXdCaFVmWGpQNGlZUDFYYnEzVXktU2ZVYU9hT2ZQVFItUW0wNUV6OFBfczhMUU9XcHFfc1FvTVVqaHI1Slp5U2VZQlp2dlhTUGdmXzhCbWR3cXVUalZzckw1Y1BNNUxyVEFERGpzVWllcVZqUURtbElX?oc=5",
-        "time_ago": "10 hours ago",
+        "time_ago": "11 hours ago",
         "category": "editorial",
         "image": "assets/logo-brand.svg"
       },
@@ -1056,14 +1144,6 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Samsung vendor hack leaks over 1,600 employee phone numbers, 145 names",
-        "source": "India Today",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWhFVE9lZEhXSFVnc3MyODdiendlVnViZ2xBb2Y3UENCcHg0SWt1ckI5YlBiZDJZR3hqNWhMbWRVR191cWNDQURPUEFGeEdHXzVncExXTDA0dm5Tb0ZocjRkcVRBUU5DWUZQbnFCbnF1UUowMHM4azczY0s4cUdCM0FMTlFwUVZpbE5FMUh0WUVDcU9qOWFYVHNZUGZJZXZ0dHVGTHY1VGJOMDZmOEhCa0dNcVEyaDFjek5HeEFLVnRKZjFYWmg1VDk4R2Jxamo30gHWAUFVX3lxTE0xOFJIVF9IZmcza0d5QXNEZXR5NVVPcElaQ0MxbkhaQVdjYkNXdW95WEpfRUxYMFMtb1cxYzgzMEpubHRLb0RjeFVKZ0lUSWpfTUp0dVdkcWNMc1dnMmdiM3VhS0FNdWFwdUxwWUVhQnVTZ3N6UFhWZFhaaFpqX2hNRUo0RFZmRC0zZElad0NVNDJ5TzY0TlFzMTN2UmN6QndmRFgxZkVHZmMyR3ZpU1ZQZ0kzNVVJTVpzYVhkTkRMdGZHZDRrU3pMaXhfcVQtdVZHTW5qSVE?oc=5",
-        "time_ago": "1 hour ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "596 shortlisted at Bhojpur job fair",
         "source": "The Times of India",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUFNITTJTd192TUNCNHdvNlM0Z3pHNEpQWm00Qy1RMTZocEpEQ1FRU2JQdy1RMmM1b1BTNkVHUm5XZGZ2YUFqTUprVVcza21TbTlKak5yQ2ExYVQ0dkEwVTB6WW91UEtqUmlkck9mQnlWOG5FQlk4ZUxBUDVGVWxyal80dm5IZ2VFMHhRSGNrSWVJR0xkUVd5MFNJYkxOOVAxMno4NUlwZ0NMQ1hlVVdTaVNB0gGyAUFVX3lxTE5QU0hNMlN3X3ZNQ0I0d282UzRnekc0SlBabTRDLVExNmhwSkRDUVFTYlB3LVEyYzVvUFM2RUdSbldkZnZhQWpNSmtVVzNrbVNtOUpqTnJDYTFhVDR2QTBVMHpZb3VQS2pSaWRyT2ZCeVY4bkVCWThlTEFQNUZVbHJqXzR2bkhnZUUweFFIY2tJZUlHTGRRV3kwU0liTE45UDEyejg1SXBnQ0xDWGVVV1NpU0E?oc=5",
@@ -1080,14 +1160,6 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "How Trump's Move Could Hit 2,500 Offices In India, Threaten 30 Lakh Jobs",
-        "source": "NDTV Profit",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnhYNUwtVmF4bGdNTjBoNDdLS0Q0X1JiVjRIRFVqSV82SUZrWVNBS1Y2UDBMZ3FSazctLVBkNEpJYmpha3h4LUp5LW92ZzFBblI2cERFM2xvVFZkU3ZaQVJTbkwwVE81ZW5JV0tlQWxpV2NseDlmanZMbGpYZnNWVUtHOGVVRVpZWVFXaWxONFhVaERFclg0eWpWNWhfRUdpamMwUTFkRVRMVTRfZzh5dlBVSE5KZ9IBvgFBVV95cUxOWDFBOFBIbXpEVUFXV0p2Z0V4VUt0YnFZekJCYlF4TXhPU3JUTm1lSVpZdjJaNzktS0EyeWV3amlGUVNMYi1HRDhQaDZEb0V4UE44dzRQdGhQTTlCa0FHNk9IemkwRmQ0M0V3WGNzRUR1anBWNEZYSzgzcXlVNHRjZ1VMS0tPSVRubHVzX0lzSmswSThrbDQ0RFk4Y0Z4ZlNvaW1URlRNd3FZakNrQlFXa3FmYmIxWGlUNTFXS2dn?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "EXPLAINED | India May Give Employees 45 Days of Paid Leave to Care for Ageing Parents. Who Will Qualify?",
         "source": "Open Magazine",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbTk3SEphYlR1QkVjSmw2Tkdwengtd3hYMjRVTlFwbnc2M0pYQjE1aWVRcDByVTQ5NGc4OFZVU2taSU5aam11am5uaGlBNFhSOW80c1pJRzRJTTBBQXpOUFNHZmJPN09iN0gyV2x5S04yUkh5UHB1a3FNOTl0bzczcXVYWnoweGMzbzRoMHR5ak9PcVBYcC1ON3N0bGI1T19NSF9MRHhlSVcxUVJ4ajlQb2hSOVIzNmNicGkyYVJEOTBaSXczWTZaUEp5ZUVLMzg?oc=5",
@@ -1099,6 +1171,14 @@
         "title": "Why a think tank wants India to stay silent on Trump’s job offshoring review",
         "source": "The Financial Express",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRXdmYWd2OWdhWU1OYmVqUUZCSHBZQ1ZXQ2xtRVUxVzRtRkJBekVIeHduV0EwN1g2ZVBxX25paEt0blJ4NUc4aC1DTWxXek1zNl9Ja203LVl3bUdCNjU0SGsyTm85TFdKMHg0U0VSUWdxNUhDaVo3WHJtZ3Zhd09rVXRBZWp4OFJXYzkxdzVaT1RieWI3N1RIRThaR0ljaXV4OFc0VGgtczJuQXhONk94MTZnMVNtM0NlNEpuLVo1UEhpSHFNVENrM2VDb2p3QnfSAdYBQVVfeXFMTzVjbVRwT2h0Uk1uem80YWFYS2hMR1ZXdWdZMFJSdXlSZS03Z3BFcXIxSXZ4Y2NFVjZucWdIYXlMZGZDV0RTUXVaQUZnWEV5djg2WHUwRTlmRktVWDAyRmxJdU5nUkd4ZzV4RGI4T3U1c0RnR1NWOW1ETC1ybUFWMnMyeUZ6N2k3aFJnYnJMT19oTnY1SWhVRzhGY0FrWmQyT2VsckhOSmIwbE43TUJwcU5QT2xkc1hWS3BWVmE5VDQzMkFQVzFaQVM5UC16YUJwcTBIdktNdw?oc=5",
+        "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "How Trump's Move Could Hit 2,500 Offices In India, Threaten 30 Lakh Jobs",
+        "source": "NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnhYNUwtVmF4bGdNTjBoNDdLS0Q0X1JiVjRIRFVqSV82SUZrWVNBS1Y2UDBMZ3FSazctLVBkNEpJYmpha3h4LUp5LW92ZzFBblI2cERFM2xvVFZkU3ZaQVJTbkwwVE81ZW5JV0tlQWxpV2NseDlmanZMbGpYZnNWVUtHOGVVRVpZWVFXaWxONFhVaERFclg0eWpWNWhfRUdpamMwUTFkRVRMVTRfZzh5dlBVSE5KZ9IBvgFBVV95cUxOWDFBOFBIbXpEVUFXV0p2Z0V4VUt0YnFZekJCYlF4TXhPU3JUTm1lSVpZdjJaNzktS0EyeWV3amlGUVNMYi1HRDhQaDZEb0V4UE44dzRQdGhQTTlCa0FHNk9IemkwRmQ0M0V3WGNzRUR1anBWNEZYSzgzcXlVNHRjZ1VMS0tPSVRubHVzX0lzSmswSThrbDQ0RFk4Y0Z4ZlNvaW1URlRNd3FZakNrQlFXa3FmYmIxWGlUNTFXS2dn?oc=5",
         "time_ago": "2 days ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
@@ -1136,6 +1216,14 @@
         "image": "assets/news-1.jpg"
       },
       {
+        "title": "Government Job Promise, Fake IDs: How A Couple Looted Rs 4 Crore In Andhra",
+        "source": "NDTV",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX052OEZIZnpUcUc5ZkhJMTA1NEVzajlQYXJ3clI0SU50d3ZWaERGeWZidzNnb0R5Mnd0d3ZuVmw0dVNzcmlHazhxcUVNRXUwVTBIckphUk9sMlBZN08xazNhVGd3T0pESEh4dDBabXVPS3BWa3VUejFJZWdsTEVNVVFMcGE2UzExbDZGc0tfZk0zbEJPMzlESnlyU1hkUnExWU5tNUF4c0U5cE5CU2g3ajBfSdIBuwFBVV95cUxPZEV0dWVLVGNhM2pFMFFJTjBrYUxqelhsdkxyVkxoVHAwV2ZTMGR6aHVmUXlvZlh4Vjd1bTUyRXdCTEJ6emVBR1k3SF9DT1BHQTV1UE9GblJtbUdsMXNCVGw0alZRMDFjSWtUSEc1NldwdGFDQkY2OC1ENTZianNZNnBwLWc2LUtVT01rYjVVcXpsRUxDcEVUQ3FNaG8tVHlyRHVmT25oSVNRTzdjNHhSdll0U3lCdDBKemZV?oc=5",
+        "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
         "title": "Trump's offshoring review puts India's fast-growing GCC industry in focus",
         "source": "Business Standard",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORUVjV1RCNHNiRHRLZllqZHRDbnROaWhwanhxQUlXc0p1NWRXeFNkanVBMmFjZlNEZURja2xqOVRTeWI0LVNhWGNsVUZXSWN5M2djZDF1T2RUOXBjTlhpYnZhQ19XaHFwUG5aNkVyQk5FNEdrWDlUMTBndDJfNkw3SmVTcXZIdFJ1VXVibWY5SjU2ZWdvZE5tTkt6NkEzNS0zMXlWelpZZzJidkxpTjR5MGJ4Q3hhUGpCQ0JaMWhOdWhGUG5SRVp6bE9iakdsa1BvVFN1OXpIa9IB3AFBVV95cUxOV0JBWWE2cE9NRjE0MFN0TjhIYWxqNnlobzRMZEF3emlaMV9kVUlZTWs2TzJ2ejhISWNVQW01YklaeWR5VzZrcDI0cVhBemZUYnNCeE5DTXFhTWFPVHdKbFV4VW5zSGdmY3NVMnZfNVVWZFFLYkZYLVFBRWotUF9kMGRNcW5XSmtVeGZpZUFLaEhHbjFmRGFwWkY4djZlSXVCZEtzWVNsVktXTlo2YW9nMHA0ZVdZN0VEbHBneTZFY0Frc1NUbmhtcHdWUjcwTkpNd0RWWktVTFJqbnpo?oc=5",
@@ -1147,14 +1235,6 @@
         "title": "Trump Puts India’s $100 Billion GCC Engine In The Crosshairs: What’s Next For Hiring And Salaries?",
         "source": "NDTV Profit",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYklwOFlEYjM5VnBfRlhiTXplWERfakFKTF9kVk9kRHVteUJqVjZLREh0bjJQU1RKaEZqMFRtNVJ5a25Nd1ZoLWJuSVRHck9SMVZDV1hQNEhxVWFsWTIyTjg5dnJYUGZXSHY5RkFENURzRFlDU0xnSndvSG5zNXpOVDBzci1USGJVcGItQmFVYldlbTU4dllPRUZxb3BIYlZpMFNtTk9LWE1qbUFYZ3Qxc1ZXWHBiUk82b1F5Tm9BNmtjWWRCVHlleThqdnp1ek5qYWxF?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Government Job Promise, Fake IDs: How A Couple Looted Rs 4 Crore In Andhra",
-        "source": "NDTV",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX052OEZIZnpUcUc5ZkhJMTA1NEVzajlQYXJ3clI0SU50d3ZWaERGeWZidzNnb0R5Mnd0d3ZuVmw0dVNzcmlHazhxcUVNRXUwVTBIckphUk9sMlBZN08xazNhVGd3T0pESEh4dDBabXVPS3BWa3VUejFJZWdsTEVNVVFMcGE2UzExbDZGc0tfZk0zbEJPMzlESnlyU1hkUnExWU5tNUF4c0U5cE5CU2g3ajBfSdIBuwFBVV95cUxPZEV0dWVLVGNhM2pFMFFJTjBrYUxqelhsdkxyVkxoVHAwV2ZTMGR6aHVmUXlvZlh4Vjd1bTUyRXdCTEJ6emVBR1k3SF9DT1BHQTV1UE9GblJtbUdsMXNCVGw0alZRMDFjSWtUSEc1NldwdGFDQkY2OC1ENTZianNZNnBwLWc2LUtVT01rYjVVcXpsRUxDcEVUQ3FNaG8tVHlyRHVmT25oSVNRTzdjNHhSdll0U3lCdDBKemZV?oc=5",
         "time_ago": "2 days ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
@@ -1264,18 +1344,18 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Anthropic employee says elites who control AGI need not be human, open-source camp hits back",
-        "source": "India Today",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTktRSmljRGctNHc0VDFqRXlaVXRQLUFJYU1aWXBJQUdiZkRHeVhCZDFVNjQ1ck1CQ2RtWnVXSlpYNTBPeTRINUcxcmo5akMzdzdrYmJ4eGNCVDZxVDBkQzRVUmlPbWV0ck5uZDVkc3MzX2hLN3FZamlCMTdJb1FwVHVFTVlBV2tocHpXMGNEeXNVc1JLNFlxdUh1VldEd0tQd3pKdWwzdndSb0U4d1pVdHVRZG1OS1Zadkk0TW52S2x3OXBQclI2V0NTd1ZQRkRLdDJDNG9aU2J2UHdDSjRZRUJjeVQ3LU1mNVB1elg4Y9IB9AFBVV95cUxPbHpBNzl4UFRXODhIRVkxZlExMVBKTmtNS2dpRGJqc2I1VVRnM1J0QzBjZEpwV3JjY1YzTXlpSmJ1Z2Y0V0xEbFJNTWpTQTYxVTJSUmdJT2Z3M21STG0taVNGQ3lDNk9rZVhHQXBwLXZGVk5uWDFPWjA5MmFubUhQVmZldFNQYUhWUGVvRkp5SHJzbmU1ZG84MjNVUUFXSHg0SlA2NDNCQS1SQU95em1BSWVtLUtWWk91QUFNaFFMcXhWOXZsOTlyTGZEUnV2QlRUemg0TkY0Q3VGQlhYZ180THRHTTZZRU1ScWZSajlybmdKTXVV?oc=5",
-        "time_ago": "20 hours ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
         "title": "Trump Orders Review Of White-Collar Job Offshoring, Puts India's GCC Industry In Focus",
         "source": "CIOL",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVhLNFB0NEQ1UkZPRjFnOENPNm95THNldWdyTXNHdGdjRW0xV1RZbmk1MW9uUEt2b0x3Z2haUEtQLWRJYV9DeGJfY040UWpkOHVXbW9kSW9zdlhoNURKSW1zTlppZzBPWnhqbW01UWhwbHdxb3ROM2hkQWg3VGVJbWdKY9IBgwFBVV95cUxOZVhLNFB0NEQ1UkZPRjFnOENPNm95THNldWdyTXNHdGdjRW0xV1RZbmk1MW9uUEt2b0x3Z2haUEtQLWRJYV9DeGJfY040UWpkOHVXbW9kSW9zdlhoNURKSW1zTlppZzBPWnhqbW01UWhwbHdxb3ROM2hkQWg3VGVJbWdKYw?oc=5",
         "time_ago": "Yesterday",
+        "category": "economy",
+        "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "Anthropic employee says elites who control AGI need not be human, open-source camp hits back",
+        "source": "India Today",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTktRSmljRGctNHc0VDFqRXlaVXRQLUFJYU1aWXBJQUdiZkRHeVhCZDFVNjQ1ck1CQ2RtWnVXSlpYNTBPeTRINUcxcmo5akMzdzdrYmJ4eGNCVDZxVDBkQzRVUmlPbWV0ck5uZDVkc3MzX2hLN3FZamlCMTdJb1FwVHVFTVlBV2tocHpXMGNEeXNVc1JLNFlxdUh1VldEd0tQd3pKdWwzdndSb0U4d1pVdHVRZG1OS1Zadkk0TW52S2x3OXBQclI2V0NTd1ZQRkRLdDJDNG9aU2J2UHdDSjRZRUJjeVQ3LU1mNVB1elg4Y9IB9AFBVV95cUxPbHpBNzl4UFRXODhIRVkxZlExMVBKTmtNS2dpRGJqc2I1VVRnM1J0QzBjZEpwV3JjY1YzTXlpSmJ1Z2Y0V0xEbFJNTWpTQTYxVTJSUmdJT2Z3M21STG0taVNGQ3lDNk9rZVhHQXBwLXZGVk5uWDFPWjA5MmFubUhQVmZldFNQYUhWUGVvRkp5SHJzbmU1ZG84MjNVUUFXSHg0SlA2NDNCQS1SQU95em1BSWVtLUtWWk91QUFNaFFMcXhWOXZsOTlyTGZEUnV2QlRUemg0TkY0Q3VGQlhYZ180THRHTTZZRU1ScWZSajlybmdKTXVV?oc=5",
+        "time_ago": "20 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -1475,15 +1555,7 @@
         "title": "Cloud Infrastructure: With massive traffic on Facebook and Instagram, why don't these sites slow down?",
         "source": "Dailyhunt",
         "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQMUlUbGNVYUw4TDNFMmtzMFB2WmJuRWpQeWlGS1VYTW81SzN1WDduUGMtV3FvRzF4dHVHSzNoNGZKRkR6d0tOemV2OWlxUXZBWEQxaW1tcVlGdGVxTTJZczJvR0hmN2gyX3ljc2ZoeGduYTJNZ3Foa0p2X2Q3YlM0elIzek8tM09Md25OVHlucXBuVWpIaTdYc1I1WEdaZnRmN0dGd3lyWFhMTUhHZ1ZJcEx4NVgzd3h3QVRGNWo0Mlh3NDJadGVwTnkyNURCQTY4UU9xcVZzT245dlp0M1YtMlJja3hiMk4yQVhqNndYMURfX3NQeEtIajY0ajFUdEtKV2hCZS10NzJvN2lmMXJBaldKVzZqVjhSbExhVFhOV21HUQ?oc=5",
-        "time_ago": "33 minutes ago",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "Government Job Search 2027: Latest Government Jobs, Vacancies, Eligibility and Application Dates in India",
-        "source": "theopenpress.in",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZDllUWJ4LTlxOTFmb3QwSjU3SHJ1WHQxM01iMGZIZGduZ0J0QlZoQm9obUc0WEJOM0VEbHYwTDNhLV90XzJiRUxyTVp0eGY3VUtpRm9EdVRyX0hvaEhHQ29aZw?oc=5",
-        "time_ago": "22 hours ago",
+        "time_ago": "43 minutes ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -1584,14 +1656,6 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "Holiday calendar for 2027 released in MP; find out when offices and schools will remain closed..",
-        "source": "Dailyhunt",
-        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPTzZ6bGtoSlhrcVE1eUgtWmVTM0EwYkxHVkNGT0owbE5uU1ItVkcyWll1LVVWU3VQWkNhS3ZhRG1qdGpJeTVmZGRvZUxmUUU2WXljSFBnOE5lYW9aQldHSkEtOEdlZFdvem5mMEZJa0JHb2NzU2hSRTlITFc0U3FGWkpCemNrMG1nZllJOUFlRE9wUkFsQUQ3QlFEUDFEcXJHMEg3bUFNYXl1SlN0bTJrLUdwdVJ5ejRXNTlJeTdVOWJqUG13d0l3OFF0UUk4bWtZT0twUnFnYkkzc1FKelo2Vi1sZVlGOEVsUnlLNVFic2o2ay1zNkVRYW8wdzhWRWFncTlRQzVmYkstSi1KWnJtVmFiNS1nbkZhQkJj?oc=5",
-        "time_ago": "2 days ago",
-        "category": "economy",
-        "image": "assets/logo-upsc.png"
-      },
-      {
         "title": "PNG Gas Connection: ₹6,000 for Ujjwala Scheme Beneficiaries, ₹3,000 for Others",
         "source": "Dailyhunt",
         "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOFBOZ3R5anRpb2I1UmZrb01Gai1HZ253Q2ZTQ0x2NW1vcGVGSllFVGJpX1h5eWk1cGhrOG5nR2diNHVRNDZFdUcycllscVpaQ3U4eVJHUmJxOWZnWFpERXh0RGhHSEt3YkpadmppaElyQ2N1dUpaZ2dsdHBWbDEtRVhXYzNPQ2V3MXl0a3dCdWJCWXRleEhQd0ZqRDVDaXNLOGFHT1N5RzlEUTYwNmdOc2piaWI1OXlhelMwTUdnTWROX05WSzVWd0lscjNFTEZYZmxYV3l2ZkdSN1k1RElOa1JIMnBsSlBvWThiTC1LZW9iWmRIeEZmNm9KSVcxQkU?oc=5",
@@ -1606,6 +1670,14 @@
         "time_ago": "2 days ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "What to do if your banking app stops working? How to keep your money, Aadhaar, and property documents safe",
+        "source": "Dailyhunt",
+        "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRm12cjJFR1BfbHZBd2lodHlBYkhscWY5aXlueFQtc3dfMVMycjJQWkJHMTJFalFzZWJ0ZGJIajEyUm1BYl9pZ2NoNllHai1tQW1VbTB0WmRudnpnQjg0UFpHazdQRGRQTTBYUUpPcDRKem9XbjJxTFJwelBIc29ZMHAyZEx2bGRsSV96NmJ4WXdRTXhxNmNVQUJ6aHZYMkJiSGtBSkI5b2ZCb2tFUkl4akNLVWFHdkljWWNoMExPQ3JibmVoLVpaM3FhT0dubV9taG0zb05FaFRoWk12Qy0yeDh4dGhzcWxQWTNEbEdoaUFHbzE0OTZkaXgxa1hVdnlJTGdxNlViRVh5VUVNSmdZUEprT1A1dWhXZ2Qxd3I3Q1JjbXRLQWVRaA?oc=5",
+        "time_ago": "2 days ago",
+        "category": "economy",
+        "image": "assets/logo-ibps.png"
       },
       {
         "title": "EPFO New Rules: PF rules have changed; now you need to keep less money in your account..",
@@ -1688,20 +1760,20 @@
         "image": "assets/news-1.jpg"
       },
       {
-        "title": "KVS Contractual Recruitment 2026 for PGT TGT PRT, Check Interview Date",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tVWNfbFlPQTdYX1JPR090blRMdXEzR3NrUmc4R0lmN2tvNFdURlNYSHhZbzhMczJzTGVxMXkwMEVtNFRnWkMxX3pzYU5Uak03ZU9kVEpYaE05SXpreTdoVi02WExQMzFWMVJQT1J4TUk4NWtrRkotRVdkTQ?oc=5",
-        "time_ago": "1 hour ago",
-        "category": "economy",
-        "image": "assets/logo-teaching.svg"
-      },
-      {
         "title": "Rs 2.3 crore Amazon salary wasn't enough: 30-year-old engineer quits tech career to build his own window-cleaning business",
         "source": "Education Times",
         "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNHI1TUp6cENhQncwcURsMlFKYUF3ZEJZdkhIdVk2Y1lPTXBxUjNtUTZOVHJydHBfdnJfcGNkaFhtVGExQzJUeEc1VXJTNnFhTml4WG5iN2o1WlhDUXA2aGo5RXBWTEx6eGF5Ymk4QXViWnBBUHVjWDh2blI1Wkx0QW1DNXNxZDdoeXJQU25jM0R3alQwbXdHLWNMN2V1UVdlRGtnSE9iRlh2anpVVzhWME5LaURfQ0pGNUFacWdkeUlScXNGbVdob3k0Q1dDVUhpbnZhTXVEd0V6LWVmVWZONG9ZRXIxTHFQeTZQZXUtLXgzdjBtSUY0Tm5uMHk0VVVocWZ4VDlJVFQ2TlNlYXFlNGFJb0LSAZoCQVVfeXFMTktnN2NEUVJtQnpaM2p2QzRoVTNxTEdUc25zbHdNZ0NjVURjOU5RWWt0clVaT0tXWDMxT1Y1dlpkajFzTWVSUkpLdEp4aTNKXzNhdFVYazJHM1V3MkdScEtGc3pYdGJQMmM3X2xSZ29vSE9ZVGtucldiUFAzckZXdlNRUEpZb3o5RklQQjVTODJ6MEVSc0VYRnUzODRYLV96Tk1pTy0zNEZ0Yk5COXNTTjFaMnZnekhHeXQ3a1VtTjRmcmlIV2lPRE1fNFdGOFh6LVRITUtuaGRXVlp3ZE1aN2hJUE1ZWHpPc0J4WEZNVkNDTXhpYXBteFJneEZ6ZXhfeG84cnVDWEpmbXNVV0NUbklBSXU2dEh6V2hB?oc=5",
         "time_ago": "17 hours ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
+      },
+      {
+        "title": "KVS Contractual Recruitment 2026 for PGT TGT PRT, Check Interview Date",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tVWNfbFlPQTdYX1JPR090blRMdXEzR3NrUmc4R0lmN2tvNFdURlNYSHhZbzhMczJzTGVxMXkwMEVtNFRnWkMxX3pzYU5Uak03ZU9kVEpYaE05SXpreTdoVi02WExQMzFWMVJQT1J4TUk4NWtrRkotRVdkTQ?oc=5",
+        "time_ago": "1 hour ago",
+        "category": "economy",
+        "image": "assets/logo-teaching.svg"
       },
       {
         "title": "Gemini Career Horoscope 2027: A Golden 5-Month Window Could Bring a Dream Job, Promotion or Salary Jump",
@@ -1740,14 +1812,6 @@
         "source": "The Times of India",
         "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVlZrZzNoLW1Bc3A3Y2FrS1hzWFZUVHljOFdkMHlSdnlYUzA0X0s2VEZoRjhic1dRMVNBZXJ5VXVsQ3BoMFdJOFJHS0F4NFRseXZLdkctUHlyYjdiMi1BZW9VX25kTFpGTnF5Y1BwX2h3RlZrVVlERWFPRWlpVjQ2QllIdkM4QURqMjVaRllPanVxTGFRRDRaaDcwNHYtNFpBc3k5ZTBKZG1lRE55Y1J3MnpBYm9rdzd2OHIw0gHAAUFVX3lxTE8zNVJDU2tWbWhCQUZGZWt1Rk9EcGJ2SUI5RkFkS3RwQlp6Qk5RRHRwbTljdWMwTWNZbGMwUHdWcU1sbjZOVEhFc2RHaW52WUpiX253VW5yZld0TjJ3QXVkQjZ1V3lCdXBpUnpnU3JpSDZnb3d6NEU3a2NUZER2YXhEcGFqaDBCT0JVZHgyS3daOG9GNWNMSjQ5OERfZFg4WXFBQ2hubzVWMjZuNlhGakVTVTFsN0JFTG03US1GOU1rdQ?oc=5",
         "time_ago": "Yesterday",
-        "category": "economy",
-        "image": "assets/news-1.jpg"
-      },
-      {
-        "title": "AI job cuts looked cheap on paper — Until companies went looking to rehire staff",
-        "source": "The Financial Express",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd256Z0dSdlk4X0lST01kYmtQVnhacDhucHE0Y1ZwWmZFMzhFU2hZWHZfclNyclBJNXQybFVWZ0lRRVhidVVOV1VETlgxdHhjYkdoTWZleXdtT2puZlA5MmpkUDVaSEJ2bVZfcV9aN1MyWDUxTlU2dkl3dzZQdGFWMHkxM1lMU2VubnZEckVjVUgxb3dvSG1hZjVsalA5OEtLTEplSktqdTlTbm0tN0dpRVNEN3NaUWJlaVBuNUZOR2NkYW9vLXRwYldSQ3fSAdMBQVVfeXFMTl82RXVhcFNMaHhaamFHYkdLMF9qYi1uMkpYTFFSVXRPM1d0cEhyQWxfT3NoNi1RbWJkSUdLWnlHS1VYb3pMdnlsMG9LaVpjcjQwQUZBWFlYb2lxT3dFNGk4SFFlamk5MUFWMEpfaFRvS0NRMXcwYWtBa3NRWmxkbHRReFItTkl0Yy1hN1ZZb0pXSnVwTnVTSFhnNzF6REN6RHN3RE83ZzQzaWVESi13RlhuMVJwMVRMSVNFVmdlQjl2RWU5bWpEbmdFY2ZyUTZ0Vng1TQ?oc=5",
-        "time_ago": "2 days ago",
         "category": "economy",
         "image": "assets/news-1.jpg"
       },
@@ -1931,7 +1995,7 @@
         "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
         "source": "Adda247",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2sxQXNlbm0yR1ZZMlo2R3puSEppYVM3NlE5SFJNc2t2ajlNQ0EyTXg1UE9ocDRRbWhwd0NFMmxkNERGYnRBbkdWQkx0czMyVTlRdzJUX2d2RmtReGkydUtpeU9FeG1PdnByTmhUOENFbDFqamQwM2phNjRfWWlIbjBOOA?oc=5",
-        "time_ago": "2 hours ago",
+        "time_ago": "3 hours ago",
         "category": "economy",
         "image": "assets/logo-ssc.png"
       },
@@ -1978,10 +2042,10 @@
         "image": "assets/logo-court.svg"
       },
       {
-        "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
+        "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
         "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdDNHT25TNHlKbkpEczNtelIzaXlmdWE3SXdqX1M3R3N6cHE1QXpLRWdhcnhuaEdXa01tZFFoMWM5eW1RdllvNGNzNXhmd09oVEw3R3V3YXllazU4djFYbVAybVo0QkF5RzB1V090U0l4X3Bqel9wY2tjb1ZOal9paVFocU5iY2FzeE9RRXFSSmRGWURESmdMN0dyWkJMZVZIM3VWak41cThtNFQwWnp4QnM5ZVhmc0tQTk12R1hyYzh2VldUd0dzLXhRd0NTdWpILU1tOGJkWlU4UzFHV01tN0ZtU2RuZVN3WXp4RGJoQWF6Nm5YcmfSAfwBQVVfeXFMTWlPMWlyUHZNb2phZUpxN29lUlNIaXhlRGdidmw5V2FUQldKQlRuSEVrRzViRXVHLTVGOS1hWFNvWTMtY20zQ3Z5QUdNNGFXLU1hWnNUYXB6WEtxV2tfZUtDeUNfUGc2TEctSEJST3NFc0hVS3k5RjZBSE4wMmkyWnc3cE1tT1QtRXVXVHllY2w0VjJKU0RlN1hCVFdRa0s5VlA1THFLNFMyaFh2ZThtVzlYcnNqazdJMTQxWFNuTFFkOGFGSDA0Uk8xVk5RNzk4eGtOaF8xRjNodkJROXJCR1kyd0cteEJ3cDJGT2RpNWpRYkxPMWR5ZWg0RVBo?oc=5",
-        "time_ago": "Yesterday",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdkFZVzNOZEdlYmppRjlwMjNjSEpPUlF0N004UWljVVJoTUhNNUlJU1d6X2NVaERpc0pYVDNWckpuWFBUbmdibWRrTFJvN3BxTkZXNmdBRlVKOGphdmxGSkRWZ0Z0LWJKcUFhU0FPb0xza2pySnhwQlhpa0kwNG9TUEtTdllLdGZobFdweHpPTEtLWHYyN2k5alJDRXhkYm9EMWFKNmNLaElMYjNqQUZOdE1rbVU0LWZuLWNMb1VuY1NrQm12VHlMdmE4cnZmbHQteWE1VXg5aTlYZjDSAeIBQVVfeXFMTVRHQy1TRzFXZVRZLUw5QjkwZ25MZ0NBUHdWSEVfVmhwNXFoYThDVzZzUEtnMlJLeF9sQ0J4dWp3ZndTREZlZWk2dXJ6QXFBZEg1SFl2VnFUQWx4VlItSWJLZVVqM2dGbzV4R3o5YmFpaUxhU3VTQUhMdm15RFUxRWM4N0hnamZhanJMd0xzdVphREcxdkVzT2VXY2w5RHU4T0lUbEVSczc1MHZ2dWN1SlBBMFpIRm9hOHkySXNHVkZ2VWJVSkVJVzMtc1RwMHNTaFdyUFFZRmczaktSY2RjcU52QQ?oc=5",
+        "time_ago": "20 hours ago",
         "category": "government",
         "image": "assets/logo-police.png"
       },
@@ -1994,10 +2058,34 @@
         "image": "assets/logo-railway.png"
       },
       {
-        "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
+        "title": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details",
         "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdkFZVzNOZEdlYmppRjlwMjNjSEpPUlF0N004UWljVVJoTUhNNUlJU1d6X2NVaERpc0pYVDNWckpuWFBUbmdibWRrTFJvN3BxTkZXNmdBRlVKOGphdmxGSkRWZ0Z0LWJKcUFhU0FPb0xza2pySnhwQlhpa0kwNG9TUEtTdllLdGZobFdweHpPTEtLWHYyN2k5alJDRXhkYm9EMWFKNmNLaElMYjNqQUZOdE1rbVU0LWZuLWNMb1VuY1NrQm12VHlMdmE4cnZmbHQteWE1VXg5aTlYZjDSAeIBQVVfeXFMTVRHQy1TRzFXZVRZLUw5QjkwZ25MZ0NBUHdWSEVfVmhwNXFoYThDVzZzUEtnMlJLeF9sQ0J4dWp3ZndTREZlZWk2dXJ6QXFBZEg1SFl2VnFUQWx4VlItSWJLZVVqM2dGbzV4R3o5YmFpaUxhU3VTQUhMdm15RFUxRWM4N0hnamZhanJMd0xzdVphREcxdkVzT2VXY2w5RHU4T0lUbEVSczc1MHZ2dWN1SlBBMFpIRm9hOHkySXNHVkZ2VWJVSkVJVzMtc1RwMHNTaFdyUFFZRmczaktSY2RjcU52QQ?oc=5",
-        "time_ago": "20 hours ago",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzU3TmFaSkdsSUVLVUphOEJtaDVnVktCRFRyY2FhTElhekJlam1RZDlZTTZiZjJEQlM3elQ4VGFsTWZ1UUxKcHRobnVtbGdpRGs0YldGRzF3cERTcl9GQUgzeTJGM3A1b1NPMFp0TWc2bllZeENRSC1fSkUxeVh2ZExFN0hvUkN2V1hCU09vek5OX19udzVnMzlOSzdoc2JuUnFFUTB4eFVKMTdCNk41YkdhanZMZTZINmxST21R0gHEAUFVX3lxTE8wQnlaVjhDNVVNejlWcTNFSGYxc280SVNMM0xlX2ZEbEFpb0k3THIzRzVNaXBWaGJEbTJNa05WY0ZaLWYyNFl5VmNQY2FCUnF5RDZVVEdfYTNKdlMtM1hGUFlXbnVzSUR5cklMaWtJbDBSUS1CNzFraUFidHN6ZU1IeU94aFNoakdzSnI1OXJPbXJFc1lkWklWckFHQ1NYUlVsV1ZvTS1GMUgtT0MxMEZkeGtZWWFZV21qbm5taUNIc2tzUVA?oc=5",
+        "time_ago": "17 hours ago",
+        "category": "government",
+        "image": "assets/logo-court.svg"
+      },
+      {
+        "title": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF",
+        "source": "Adda247",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjRLTzJmY2wtYUZwXzFKeEc2MmpHRGJ3RnhlVV9pUzFPRU9xMlZxbUVFanAwdFVKOU9kOGxUUkl3NnBvMGZyQy1KZC10ZmpsakpHeENHVTN3Y3ozcXRoTWFLaEJXNlFFRk1TR0lHQXFwdWwtSXY4ZTR1Q3FOelBoZGhnbUlFUzVZdk5lTC13?oc=5",
+        "time_ago": "9 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Exams and Deadlines This Week: 28 December to 3 January",
+        "source": "AglaSem News",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGxGbl96NUlKdnpZYW9HRE5tX1RGVjI1R09pQTRIZVVqS29YcGdldGdFME1qeFMwV1NxbllHX1Z4aGkwOVluUTgzY0M2bXo5WmU4Z1NqQmFqMG1YOU5Wa2FzUWNsLWJXajBmTmFDOHNma0dGeXNzMFkxWTBzMXZTUTFJZm8?oc=5",
+        "time_ago": "14 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
+        "source": "Jagran Josh",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdDNHT25TNHlKbkpEczNtelIzaXlmdWE3SXdqX1M3R3N6cHE1QXpLRWdhcnhuaEdXa01tZFFoMWM5eW1RdllvNGNzNXhmd09oVEw3R3V3YXllazU4djFYbVAybVo0QkF5RzB1V090U0l4X3Bqel9wY2tjb1ZOal9paVFocU5iY2FzeE9RRXFSSmRGWURESmdMN0dyWkJMZVZIM3VWak41cThtNFQwWnp4QnM5ZVhmc0tQTk12R1hyYzh2VldUd0dzLXhRd0NTdWpILU1tOGJkWlU4UzFHV01tN0ZtU2RuZVN3WXp4RGJoQWF6Nm5YcmfSAfwBQVVfeXFMTWlPMWlyUHZNb2phZUpxN29lUlNIaXhlRGdidmw5V2FUQldKQlRuSEVrRzViRXVHLTVGOS1hWFNvWTMtY20zQ3Z5QUdNNGFXLU1hWnNUYXB6WEtxV2tfZUtDeUNfUGc2TEctSEJST3NFc0hVS3k5RjZBSE4wMmkyWnc3cE1tT1QtRXVXVHllY2w0VjJKU0RlN1hCVFdRa0s5VlA1THFLNFMyaFh2ZThtVzlYcnNqazdJMTQxWFNuTFFkOGFGSDA0Uk8xVk5RNzk4eGtOaF8xRjNodkJROXJCR1kyd0cteEJ3cDJGT2RpNWpRYkxPMWR5ZWg0RVBo?oc=5",
+        "time_ago": "Yesterday",
         "category": "government",
         "image": "assets/logo-police.png"
       },
@@ -2010,42 +2098,10 @@
         "image": "assets/logo-upsc.png"
       },
       {
-        "title": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjRLTzJmY2wtYUZwXzFKeEc2MmpHRGJ3RnhlVV9pUzFPRU9xMlZxbUVFanAwdFVKOU9kOGxUUkl3NnBvMGZyQy1KZC10ZmpsakpHeENHVTN3Y3ozcXRoTWFLaEJXNlFFRk1TR0lHQXFwdWwtSXY4ZTR1Q3FOelBoZGhnbUlFUzVZdk5lTC13?oc=5",
-        "time_ago": "9 hours ago",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details",
-        "source": "Jagran Josh",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzU3TmFaSkdsSUVLVUphOEJtaDVnVktCRFRyY2FhTElhekJlam1RZDlZTTZiZjJEQlM3elQ4VGFsTWZ1UUxKcHRobnVtbGdpRGs0YldGRzF3cERTcl9GQUgzeTJGM3A1b1NPMFp0TWc2bllZeENRSC1fSkUxeVh2ZExFN0hvUkN2V1hCU09vek5OX19udzVnMzlOSzdoc2JuUnFFUTB4eFVKMTdCNk41YkdhanZMZTZINmxST21R0gHEAUFVX3lxTE8wQnlaVjhDNVVNejlWcTNFSGYxc280SVNMM0xlX2ZEbEFpb0k3THIzRzVNaXBWaGJEbTJNa05WY0ZaLWYyNFl5VmNQY2FCUnF5RDZVVEdfYTNKdlMtM1hGUFlXbnVzSUR5cklMaWtJbDBSUS1CNzFraUFidHN6ZU1IeU94aFNoakdzSnI1OXJPbXJFc1lkWklWckFHQ1NYUlVsV1ZvTS1GMUgtT0MxMEZkeGtZWWFZV21qbm5taUNIc2tzUVA?oc=5",
-        "time_ago": "17 hours ago",
-        "category": "government",
-        "image": "assets/logo-court.svg"
-      },
-      {
-        "title": "Exams and Deadlines This Week: 28 December to 3 January",
-        "source": "AglaSem News",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGxGbl96NUlKdnpZYW9HRE5tX1RGVjI1R09pQTRIZVVqS29YcGdldGdFME1qeFMwV1NxbllHX1Z4aGkwOVluUTgzY0M2bXo5WmU4Z1NqQmFqMG1YOU5Wa2FzUWNsLWJXajBmTmFDOHNma0dGeXNzMFkxWTBzMXZTUTFJZm8?oc=5",
-        "time_ago": "14 hours ago",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
         "title": "JKSSB SI Recruitment 2026: 274 Posts, Apply From Jan 22",
         "source": "AglaSem News",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ic2g0XzFvYXcwM0I1aDdYN3JnaEJ1bEg2RmlSLUtmaWh3YWFxanlzRG9QTGRQbjBCSHJqLWZTRHJUMnFNZTZaYjRuNmVHalZkRjhRano5di1MSDk5RlVrR2U3V3ZBM3kxNlEwZGMzZV9id19FWUZnbExCQVI?oc=5",
         "time_ago": "20 hours ago",
-        "category": "government",
-        "image": "assets/logo-police.png"
-      },
-      {
-        "title": "MP Police ASI & HC Final Result 2026 Out at esb.mp.gov.in, Download Merit PDF",
-        "source": "Adda247",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdZelJ6OTg5NFc5VHlrUnJtS2JVYktlZ0Q2M2NkNGd6TFU2R1hVenFSUDk1d1ZEeUtFamhqZi1JUC01MWNxby1fOG05Tkt1TExnaHEtY0dxNVZNS3lFbkJ5TUtxakF6el9pYks4bVJNNnhfUzZGeWY1LUFQLXBtTFRHWEo?oc=5",
-        "time_ago": "Yesterday",
         "category": "government",
         "image": "assets/logo-police.png"
       },
@@ -2101,7 +2157,7 @@
         "title": "2027 to be observed as Year of Youth: 2028 as Year of Women; CM announces, UCC to be implemented from Janua...",
         "source": "Bhaskar English",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLWZ0MWJOQ3hkRzBUQWo1TG80czBWcjEyTW1oVHgxU0lsYjNVNDVRTUllZFdrRjhVLW84cmxHdE5jR2plWTVQZEZ0eTRscTN4YmtMSDRpUTNPel9iME5hbWNrOU8zZzRWdWFxNFBvV2NhOUFGS0J3XzM2LWVwV1NhRUlLNnh3eEFUQThvWm9Ic2RBNng5dlFQMV9sOVNsSG1Vb3FNYzV1ak1qQk10eGE3eEpGYzRLRWRkWWFTUGhoSDF2TG5fS3RIbl83dmtWd9IB0wFBVV95cUxOekpLdkg3RGd0eEYxdF9TREw1NnNxb2xxTnJKaElFczlPaWtCdmp6ZXJfMDNua3dCNXF6Z3JXcEdmc252N2xFdFkwb1lLYWppbEdTWVhDYmpVbzFDaFREZmxYMHBTMUt3LWVvZlZsQkcyTEo3anhxN3laSWhmYmo1Q2lTVm5Oc3BNNEN0LWo2RTgtdmlFM3dxN3FZaF9UWUJ5Q0owQnZhOWhhT2QyRmVXREN5RG9FYTcxZ1R4emVwSjlJRlRRNE50c1o2QnlMekRhT01R?oc=5",
-        "time_ago": "21 hours ago",
+        "time_ago": "22 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -2141,7 +2197,7 @@
         "title": "South Korea's Party-Government-Youth Meeting Hears Call to Expand Youth Income Tax Deductions",
         "source": "파이낸셜뉴스",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CaHBfYU5TWVMyRVJCQTVoU3JXbnh5MmpwUDdLQTRBYlN1a0VvMjBBSTB1bC03X2xOLWNUVVR0eGJ3cGNKSXdqZVBRV2VXQjJFbXpCc215amc?oc=5",
-        "time_ago": "50 minutes ago",
+        "time_ago": "59 minutes ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -2170,6 +2226,46 @@
         "image": "assets/parliament-hero-opt.jpg"
       },
       {
+        "title": "PM Modi launches nationwide HPV drive, unveils Rs. 17,000 crore projects in Ajmer",
+        "source": "DD News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUThjaW5jeG1kaGhzbVBqc25jU0ZuREJhWEtWUDJaQ1gtRTB0aHJ3Z3BwZEl3VFdKajQ4VGNfZ1RFVlpaY0cxdHdfTjBoeXBQTFpNVjNlWFlJckxIOEttZ3dIbUVEd1h3TExBUk1Vd3JqWldVb2owTDhpX0JNaU5qVlI0R29xZERqYlpDbmw3WVRTNS1za0tMQkYzWQ?oc=5",
+        "time_ago": "Yesterday",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Welsh Labour proposes expanding Young Person’s Guarantee",
+        "source": "Herald.Wales",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU3VjajJGOExwVkhUR0Y2cDB2NzJWZ0JFTGlqeGYzMXNWc1V2U3FZaktnOHBfTmpmYW5sLWlLOVJ6dnI1SFUxLWdxQVpjZEdNR29SRWxvYU0xS2pWa0xBcE5acEVwRVRmRjZITkhNRzRsZHVSMUFmS2JHUUhBZW4tU2tIX3NHWHJYdm9iYzdqdVQxY1RocXc?oc=5",
+        "time_ago": "Yesterday",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Women’s Safety and Empowerment Top Priority for Uttarakhand Government: CM Pushkar Singh Dhami",
+        "source": "Indian Masterminds",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblhpN2x3UkQyMGlfem93WkprME1SVWg5VGdDNGhJQ1laa2RfcHpyWmY5eGY2UDVOM0ZsZC1JMmtNRkNVOG41YzRldDB3WGVWMGo0c0pqcUtNTGhUWU8xYi1tS0FldnpjNzZENkl4VFFZUy1RZXd4Yi1kbU1Bd1E1M1NNY09rSDg1VlVkbldVYWZIaUptYjlDc3VxaEZhdzRrZkxReDEwZzY?oc=5",
+        "time_ago": "23 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Tinubu Targets 95% Student Digital Literacy, Distributes 3,000 Devices In Ondo",
+        "source": "LEADERSHIP Newspapers",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3hDbXlnTkZXZmJDTlJYYmtsSUtNWERiVWtuMHYxUXZialJtZ0ZvaTQ4RkZxeWlmOU1RQXhFaG1LY2pGTzVoaUx1eGkwSDlUSnlCYXpXZGhmRXp1YUJibmJWSDZwTnhHYVRJMWpULXFZcEFXM2Vxcm9HR3FWeUJxTnpmc3VSXzRlRlJPZ2FQazE1eFdKZEdnNkZVWThBZ28?oc=5",
+        "time_ago": "12 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "Graduate Unemployment: FG Challenges Universities To Turn Students Into Entrepreneurs",
+        "source": "LEADERSHIP Newspapers",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObFR3Sl9tb3dhZFJEUXNNa25uVDNwS3ZGMlQ2NlZZbWY1V3UwSS1HYUNCZmQ4TmRUbUJ0WWtXYmUtb2FKRE5fRlctWXRodTh6TjZFUXN6MWIydnp6bTBaUGl3a1ZOWXdXbjFCeXJ4cFhBdG9jTUstU0FkS3pTaUE3OGcwX1V2a1hlYVI4NEhoMkI1dWlVZXJaR05DMElCVHgxcXhSX2QwSS1MQjg?oc=5",
+        "time_ago": "20 hours ago",
+        "category": "government",
+        "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
         "title": "Salaga North MP outlines development agenda, seeks second term",
         "source": "MyJoyOnline",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW9md1BmdmRXWUl0TlVyNUdoUFJqWnhIczRwTUlybG90X1JsWEU0bU1MNzhYc3hMYVdhM3ViTEZxMFNpY2RaYklqaExTTllQaVJ3SkJuZ0lTUDFrSEFNbDNOdWxZaW5CMDNnc2lUd0FDR1RTLS1Qc01INXdtRnl2eEtaeU5sdzFQdHNBV0tfY2toSVgz?oc=5",
@@ -2182,30 +2278,6 @@
         "source": "Fiji Sun",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVTBNaGtJd3FYMkU1NlN5SUVfMG9JcUVpWmdkSTNmMmZfN2FuYURVc0FYYzhtMmVYeFNiSXIwX1dzUG1kc0o3b2tBRWx4OFp6c0VHVlRjeS0wajM3UXBUUk5jMUprYzk2cjI0TXVqREtpWXNYUkNZSEo0TW9EZHZ4aTBKcGxSdU96TVZvMFJOQVpuenVjSWxGNFZCS1lxZEQ0?oc=5",
         "time_ago": "Yesterday",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "Women’s Safety and Empowerment Top Priority for Uttarakhand Government: CM Pushkar Singh Dhami",
-        "source": "Indian Masterminds",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblhpN2x3UkQyMGlfem93WkprME1SVWg5VGdDNGhJQ1laa2RfcHpyWmY5eGY2UDVOM0ZsZC1JMmtNRkNVOG41YzRldDB3WGVWMGo0c0pqcUtNTGhUWU8xYi1tS0FldnpjNzZENkl4VFFZUy1RZXd4Yi1kbU1Bd1E1M1NNY09rSDg1VlVkbldVYWZIaUptYjlDc3VxaEZhdzRrZkxReDEwZzY?oc=5",
-        "time_ago": "22 hours ago",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "Tinubu Targets 95% Student Digital Literacy, Distributes 3,000 Devices In Ondo",
-        "source": "LEADERSHIP Newspapers",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3hDbXlnTkZXZmJDTlJYYmtsSUtNWERiVWtuMHYxUXZialJtZ0ZvaTQ4RkZxeWlmOU1RQXhFaG1LY2pGTzVoaUx1eGkwSDlUSnlCYXpXZGhmRXp1YUJibmJWSDZwTnhHYVRJMWpULXFZcEFXM2Vxcm9HR3FWeUJxTnpmc3VSXzRlRlJPZ2FQazE1eFdKZEdnNkZVWThBZ28?oc=5",
-        "time_ago": "11 hours ago",
-        "category": "government",
-        "image": "assets/parliament-hero-opt.jpg"
-      },
-      {
-        "title": "Graduate Unemployment: FG Challenges Universities To Turn Students Into Entrepreneurs",
-        "source": "LEADERSHIP Newspapers",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObFR3Sl9tb3dhZFJEUXNNa25uVDNwS3ZGMlQ2NlZZbWY1V3UwSS1HYUNCZmQ4TmRUbUJ0WWtXYmUtb2FKRE5fRlctWXRodTh6TjZFUXN6MWIydnp6bTBaUGl3a1ZOWXdXbjFCeXJ4cFhBdG9jTUstU0FkS3pTaUE3OGcwX1V2a1hlYVI4NEhoMkI1dWlVZXJaR05DMElCVHgxcXhSX2QwSS1MQjg?oc=5",
-        "time_ago": "20 hours ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
       },
@@ -2229,9 +2301,17 @@
         "title": "MP declares 2027 Women’s Year, UCC to take effect from Jan 1",
         "source": "Daijiworld",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXSmFadnVtQ0c5LXFXTVFVZUdoakxKZmFIb2IxUFo5Q0tvUTRoSTBHTXU3b3J3THQzRUFUQWcwNnlfazNzWVhKZmoyTnpjcjFYM0FGWlA2WlFfaXhYZFVUOWNpaEQ?oc=5",
-        "time_ago": "29 minutes ago",
+        "time_ago": "39 minutes ago",
         "category": "government",
         "image": "assets/parliament-hero-opt.jpg"
+      },
+      {
+        "title": "National Youth Day 2027 on January 12: History, Significance and Swami Vivekananda's Legacy",
+        "source": "Dainik Jagran MP CG",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbTY0OWYwQlFIdkRvN3lfdXZxTVBBcGlQRU1Vd0xQeGpNXzFob3NNMFY2b3BVVzdMWE5NanhWbHoxTkJ4SFRNYzVzMGtGQTl3cWhvVFkzRGEzUUh6OFBnSDRmYUhwUW9lR21GbU13dk5kUzZqLUNSZVZMMkJhWmw2eEt4cjhESkRUanhadWsxZHQ2b05SZ201SXRtQ0N3bXA3S0g2QXAwQUIwWlMwYlJwZWRJSVhlaEYyVVg1WXJRZw?oc=5",
+        "time_ago": "6 minutes ago",
+        "category": "government",
+        "image": "assets/logo-upsc.png"
       },
       {
         "title": "MP: BJP plans intensified tribal outreach, focuses on youth and local issues",
@@ -2296,7 +2376,7 @@
       "title": "QISCET Recruitment 2026: Walk-in for 4 Vacancies",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSG1BemJUOTJIa2VjckFpNFVybHFiTEY4dkZJWHpSZWpERlRxNkdfSnEwZWJsSHVIYW5YaWo2V3N3ZmdSUnBtcTlsMlo0TS1QVm1VenhYQ3hTUHRQa1NOMVdYQ21OYUlpcHhmU3FsN19HSHI4cS1EbndNdnctS21xcjhPdTd1UzZrQ1RwZndRcE5va3NXLWlfbFpRTXYtc3B2?oc=5",
-      "time_ago": "12 hours ago",
+      "time_ago": "13 hours ago",
       "category": "top_news",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2304,7 +2384,7 @@
       "title": "IIT Kharagpur Junior Research Fellow (JRF) - Research Recruitment 2026 – Apply Online",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcUoyNDRKbEdCTWhUUVFmMlNla0xvWndlYnBNS28yR3NqVXd0OEtMblJyUXptMlNnZGF1OG85Z0RvV29QQWplMFZncXdYUkRiWnZJbk1VRWFKb3R4RUtUQzBweTktNDF4d05kZ1hjZlJrRkM0NW42bTJXdHdZYTFsOEYxR0tZUnNWdmNLQjhacjdUemxsdTRvNzBwOGlGa01oS1lMTmJmSEpmWUJKNC1TTTR3?oc=5",
-      "time_ago": "14 hours ago",
+      "time_ago": "15 hours ago",
       "category": "top_news",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2581,14 +2661,6 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
-      "title": "Indian Army SSC Tech 69th Recruitment 2027 - Short Notice Out, Apply Online from 4 January",
-      "source": "FreeJobAlert.Com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlQ0UkVqckthLVlPNjVPWjd4T0xySGxJNUxaNXlhSncwbDFVSm83R193YWExeUg1dTUtRzl0UVJlVGFVSVViRnFjZTZSZEVpRndxTjZZY2h0TGVQQ2dQd3lDbWJmcEkxTmc1MG1vZGQ1Q0wxTjc3b1EtLWxCX2RNaUhzcnkzYThwYk95QWJGRzdpUQ?oc=5",
-      "time_ago": "Yesterday",
-      "category": "top_news",
-      "image": "assets/logo-ssc.png"
-    },
-    {
       "title": "IIT Kharagpur Post Doctoral Fellowship - Development Recruitment 2026 – Apply Online",
       "source": "FreeJobAlert.Com",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYi1VYjdkZk10clN1cEdIUW1mV2Q1TjJ1bzRmWldzbUpuekZROHJleU80X0EtZFBXUF9sOURCYkNYa1UtelBtdTFkcXZWVk9KcWhTUTBuZDVQaGc0N3F0bE9EdkU4UnQyU2w2VmVhczJzRi1XN1ZMTjZPU3J5UEtYNXNlYXo5azdNdmdOQnNndjdXZy1wdGpHZDJSdGgwYlRWeHA2QnNhWk5qWDhPdXN6U2twYw?oc=5",
@@ -2603,6 +2675,14 @@
       "time_ago": "Yesterday",
       "category": "top_news",
       "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Indian Army SSC Tech 69th Recruitment 2027 - Short Notice Out, Apply Online from 4 January",
+      "source": "FreeJobAlert.Com",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQlQ0UkVqckthLVlPNjVPWjd4T0xySGxJNUxaNXlhSncwbDFVSm83R193YWExeUg1dTUtRzl0UVJlVGFVSVViRnFjZTZSZEVpRndxTjZZY2h0TGVQQ2dQd3lDbWJmcEkxTmc1MG1vZGQ1Q0wxTjc3b1EtLWxCX2RNaUhzcnkzYThwYk95QWJGRzdpUQ?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/logo-ssc.png"
     },
     {
       "title": "TMC Senior Resident (Anaesthesiology, Critical Care & Pain) Recruitment 2026: Apply Online",
@@ -2773,10 +2853,98 @@
       "image": "assets/logo-teaching.svg"
     },
     {
+      "title": "RRB NTPC UG City Intimation Slip 2026 Out, Check Undergraduate CBT 1 Exam City and Dates",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcFItTDFHVnBCVDFVc09hQ25wWnVNaTJ2TldlVXppVGFJZGdQbVhaeXpvcmRLaUFKbUVyN2hZd0JtWFMtUUt3amZ4TW16ZWF2UUdZU3ZxTUREaUlZdkl1UFBjelF6bjZRUGluZlFERFNKbU5KNEFqaEZCU2tWT2YxcWV3?oc=5",
+      "time_ago": "36 minutes ago",
+      "category": "top_news",
+      "image": "assets/logo-railway.png"
+    },
+    {
+      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJR0ZZTXQtNzctX0c5ODRXU1hTN1RlMzRLMDJ3aXppZ1lBRG5PcDlTSlU5M09HeDdKSkFFdzJKd1FmXzVUR0tsdUJreWVnT3VkZExCWUxFbVJ5OGl0a0QtcTF2SmVZdnV2Y185ZEh5U1kwQ1pC?oc=5",
+      "time_ago": "11 minutes ago",
+      "category": "top_news",
+      "image": "assets/logo-ssc.png"
+    },
+    {
+      "title": "LIC HFL Junior Assistant Recruitment 2026 Notification Out For 16 Posts, Apply Online Starts",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYUpuVXJxN1BnWXpVX0N6QjRWVXpFc0J1SzE2bHNWY2xaOGZCMmRaWHZSVHp6d2FtVV9JYkVxbXd2Q0xiZ3JnUm9tX1RMU1FtRzY5NURMdU1CUFFoUEtSM2p5c085MDFrel94T0VSSlFYSVhHQkdDOUFzUlNUODJRaEgxbUdhcVF1X1p5aHVrRQ?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Fire Station Officer Posts, Last Date Extended",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HeFZFZjV1WE4xODBsTmNhLVVIRU1tWXBPdUw3c3lSS3k4NTJua1FsSjhyY2JxbG4td2xYTk54Y0hsdkJpRzJra0NlakFYTDFsMGoyTE15WEp6NDJ1RFJSYWJfVHltdV82a3QtZ0tKZU8?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "IBPS Clerk Mains Exam Analysis 2026 Starts 2nd Shift 27th December, Check Difficulty Level and Good Attempts",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPY1VVbk9qUlZiR1hGTW11WkNYWUs2eUdwY0ltOVI1UlJmV2VpM2U4X2FzcHg0bGd5RjhzTk05VXVzTDU1MDR0enVaNWtXM2hSQ2xPMDRZMDRQSDJzYno5YnpVVXl1ZmJUM0NLZzlwT1BMVXhibzNqLTdITUtpdnpJOEF6U29hUENTT1J1TVg2aDJvenNzNDFCQUtpQQ?oc=5",
+      "time_ago": "17 hours ago",
+      "category": "top_news",
+      "image": "assets/logo-upsc.png"
+    },
+    {
+      "title": "Government Job Search 2027: Latest Government Jobs, Vacancies, Eligibility and Application Dates in India",
+      "source": "theopenpress.in",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZDllUWJ4LTlxOTFmb3QwSjU3SHJ1WHQxM01iMGZIZGduZ0J0QlZoQm9obUc0WEJOM0VEbHYwTDNhLV90XzJiRUxyTVp0eGY3VUtpRm9EdVRyX0hvaEhHQ29aZw?oc=5",
+      "time_ago": "22 hours ago",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "HP Assistant Forest Guard Recruitment 2026 Notification Out for 468 AFG Posts, Apply Online Starts Today",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMzBxeWp0NjZyUExXNU1LdndSeE5wMGdxdnNqSE1TTUp3T3Y3eDctWmxmSGpBdDA4MUdXRlBaejVkcmd3aGpRSDNfY0huUkRxZTdVZkpaT3FvZ2tXeEFDTnUtVmhCcTdoYjNSTmNfRFFYclIyWjRiSHdWdlFQZUlJVkc5WlpyazJJa0JCbzhienFucjl5?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "SIDBI Grade A and B Admit Card 2026 Out @sidbi.in for Phase 1 and 2, Download Call Letter",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtY2swbmdqNWg2V0ZtMEtnSEMxSmpDR1A1LVpzcEtxSlFPRXF0V1g0cFNKa0pNTE9PdVVRc252QlZ2dHZGcnhpenJoaVZlejBVdGw2eVBGLWVXcW1Eb2lqNFowbktTaHc?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "IBPS Clerk Mains Exam Analysis 2026 Starts 1st Shift 27th December, Check Difficulty Level and Good Attempts",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQa3hhWGNrRVY4bkxabEdDRjBXLVpCcDZWbnJxSkRYRFAwZWxobWwzTFZ1c0ZBOGlwOXkyd1ZaeE9JSEVQSS1wTm5TUHROQ0JOYnhIRFIxVzV4eGl5THVWQzR5VTFxVENJb2lSNTgtbDFUY2Z2VnlPUGl2a3FrTEFGby1jYnJhZlZ5OFluQVZSU3RQQXdKVjh2S29hTQ?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/logo-upsc.png"
+    },
+    {
+      "title": "CUET PG MBA 2027 Registration Begins, Apply Online at nta.gov.in",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pNlpwN1dQeGRJM0ZyeWEtSVN6ODBpWV9ZMy0yOTROd25qZnFjNDhDOG9hcGREbFBvNUluU3Z3UEE2eWdHSWstS0xuT3R1eXVCSElTRw?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "MP Police ASI & HC Final Result 2026 Out at esb.mp.gov.in, Download Merit PDF",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdZelJ6OTg5NFc5VHlrUnJtS2JVYktlZ0Q2M2NkNGd6TFU2R1hVenFSUDk1d1ZEeUtFamhqZi1JUC01MWNxby1fOG05Tkt1TExnaHEtY0dxNVZNS3lFbkJ5TUtxakF6el9pYks4bVJNNnhfUzZGeWY1LUFQLXBtTFRHWEo?oc=5",
+      "time_ago": "Yesterday",
+      "category": "top_news",
+      "image": "assets/logo-police.png"
+    },
+    {
       "title": "Bihar Board Inter 2027 Practical admit card 2027 declared; check details",
       "source": "Education Times",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLTZ2b3BPQWhhcmVGQ0JIYjB2eC1GQWJ4NDFrTGhKN3hWN2tMQjhlRDVSWHU5LWxDaElxcWJ1Q2dCVmZlOWs2S3pCMkZlYVNKOHBnc0dYNHpOMkFBaW9nczJ5RnpOOFYzODBpNDhoUU0tWjM1QWI0RXQxakg0RlhfTTRFMlh2ODFERGRFRFJrY09IVmtIU094NjdhVzJMVVgxVUp4UkJBOTdrRnNkLXNTZlZBMXBUZjFLNjhJMGNqNHhXdklvX3I3aHlNeXN1QQ?oc=5",
-      "time_ago": "24 minutes ago",
+      "time_ago": "34 minutes ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2800,7 +2968,7 @@
       "title": "OPSC ASO Admit Card 2027 at opsc.gov.in: Download Assistant Section Officer Hall Ticket PDF Link soon",
       "source": "Jagran Josh",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNaElUWEhwTVhLXzlFLXJEQlVWWmo4TlE5OFVGYktRVHZvSkw5dzhnZDZDeUpDNXIxeHN5a3ZRLWNMalA4N3dZZTFXTzRvN0VJUHlfUF9ZQ3h1TElYeDJuVXN6NGR5cEdEQmVHYmtBdEp2QkR5SmgwZGtEYlJuTWpLQkNwNHk3b0ZrRkgwd050RnYxaXBkOTJCbWV4eUF5ZzFNWmZKcnJ5aGI4OGRncUIxYnJPTWZqU05yV1NKWHB4WkhaMVcyLUV3SjJvamxoNkdESGtTMkZPenpBb3FvY2VzatIB5wFBVV95cUxPcWJtYUh0RlllQ05nSDBxUmxTZmFjNEdxcjFlNHNtUlZwQzZVX0k0ZkxzUWEzVGF5WVVQbktSZVBPelJ5OXl2V1E2c2dtMHUzLXpzTk5mZTZ2NVhUZG1pcnpkMEJDMGRlbEJVZmVJR1dEUGNGbVBTdVNDT21XRlB2NG53eU9JUUlIV01VYnZpdGN6eXFuMVZsdjFxTGo2NlJ1X2d0b3NnMXdSWEtJYnE2d0JLVXdrM0hrWWhWUm5DZk5YaUVBOEdWLVlER29rN3ZRQ2x6d3Z6RDBELUMyZkVRYVhXdDY3T1E?oc=5",
-      "time_ago": "27 minutes ago",
+      "time_ago": "37 minutes ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2856,7 +3024,7 @@
       "title": "BPSC TRE 4.0 notification 2026: Exam date and admit card awaited for 33,320 teacher posts, check vacancies, fee and other important details",
       "source": "Education Times",
       "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOWGpnbmNtX0lGWnBQR3EtMWpBUGJBTFRPUUpSRGs4Vm5pUE16bGVhaGF5bVc1djEyandfZGw4YWZuNTBMMEo2M2QtSWh5clI1ZXU5elFTU1pnYzVRb3BvczVxUlExVFBuLWNkQzBxb290VjRSTklSNHpkYlZPYUxhaC1ISlB3TVNjUG5sNE8xSEt3NGhudXBSVE56MWpCNm5ETHBoWm9CeEQ1NFBGdHVZelRjMlJDeWNTUU9oazdVMGR5YW5QeUNSWTJXLVJlZ3B5U0FRNjNqbWNBeklTZDN5MFJTNzRhZkltVWhCRVZvMUxNTldVdzJaVGcyd1BYWDN2UkdFMkdIOUxmalk4ZkhTeUUzR0Y5Z2tTbGZBZlZyTmhyaGvSAagCQVVfeXFMTTZnVG5CdjJDTXpDQXdEYURQMENmNHpGenhaT0FTajMtTnA3VVM1MUl2UUg2Vi1uX3RZUk9GRDNOZEltd2pyak5KV3VTMHFWLU9qZlA1c3Y0cU5qbHl0RFJoM0VXaUI3U2NXZ19MUVVKVXAyeEZrU1dMLWo5UkxiQXE2amFJZi1LYWlGZWZmOGhteDRkVTFJX2dWV1R2dXdDWmRYVmM3cVd5Z1FlSEUwTy1QNC12bVp1dlpteVdyWE9oSHRGNlBnN2Z5SGhJQWpYR1dPOWlkSDhkOFlGMlg4ZFdtR3EzZGdxVFo0Qkc5dzJYeGdicHRtTktxWUEyRnNBdl9pQWxJOUd3c3RUclVrVFhYV1Z5WEV3N2c3RnhSaWNJQVNhR25GaTA?oc=5",
-      "time_ago": "18 hours ago",
+      "time_ago": "19 hours ago",
       "category": "editorial",
       "image": "assets/logo-teaching.svg"
     },
@@ -2912,7 +3080,7 @@
       "title": "RRB NTPC UG Admit Card 2026 at rrbdigialm.com: Download CEN 07/2026 CBT Hall Ticket PDF Link Active Shortly",
       "source": "Jagran Josh",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNc2Q3VG5yZjg2VjBobmdhbTI5Vnc2Q3hPR2QxV2EzU3ZyanU2QXU0RWdtWXowdjlXbGp0V2JBSlVqX1BhaFJvSW9mMVpHYlljanFuV1JpdkZtM2lVSHlDZDc2dXBQTHhpXzY1ZFI4TXBibkx3VmtBTUVkVHRqTldrRXVBWWYzVkdwMjBNbGU4bVd4T0xHS2JUdXVibXBSZTFpeGZqOF92ZGRQNWI3RU1RMEt6dWJBX0x6eW5KSU90Rjd3WnlTOGdPejJRUGdLekxKRW5GNEdqVmzSAd8BQVVfeXFMTkhfSE9lck5KZndrbzNwRUJCLTA3b0taQVAta0RVQmpkMHp4UnVwNjJLOEV2bzhZNmxNX2VMVnVPZkxjTEZEbHZBTmJoeFgwaHB5dGlQTlhzVV9VUzgwSnlkOXAxQkp4b1NuZEJ2R3Q3YUlWNlZTYTFaYnFkQTFVXzNYMFNreVdhRXNQLW9hQ0d5YWhXaXlKMmJZczVabkE3cE9SUUpleWRaMG5TazJuWklCYzJ3VDB2S0trX0dfZmllcUcwNmRaUW1oTF9sZXV0blBkQmd4dWpxcElabUx5RQ?oc=5",
-      "time_ago": "22 hours ago",
+      "time_ago": "23 hours ago",
       "category": "editorial",
       "image": "assets/logo-railway.png"
     },
@@ -2965,6 +3133,14 @@
       "image": "assets/logo-teaching.svg"
     },
     {
+      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa2VpZ3phT1lqSk12dWN4dGtZSVJEQ1JoT1NLSkhPRDVRanBNSVZPNDFWTW42eGZwb2VocUh6WnB2OWtORWRPTUF2Tng5TUdkNXNFOEMzOEIxOHZaWFFKWThkZlpzcTc5SXBPVGNzcW1LYUdYdlFsNnBYSmk5SVhGMmFRaw?oc=5",
+      "time_ago": "1 hour ago",
+      "category": "editorial",
+      "image": "assets/logo-ssc.png"
+    },
+    {
       "title": "HTET Question Paper 2026 PDF OUT, Check PRT, TGT and PGT Papers",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WZlJONXlZM3V1aE14eG5NejNZNHVHdWE0WXNIakFpS21wVk1NOGFpU25ocmhxUlkzdk9Ua0VSRk1OLXd0MzFBYmhqNTRoNmdIMTUwQnByT3Naa3BBbXRha1U0TktoOF9lRXpYYl9tV1Vxd3hjNDJwMlo3bEQ?oc=5",
@@ -2976,7 +3152,7 @@
       "title": "Bihar DElEd Answer Key 2026 Out @bsebdeled.com, Steps to Download Official PDF",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Kc0NsQ1BweTl5S093eGJRN2dHYk11NnNqOTZLWHpmQWlzNmt4TzZISEhCT1pQeDJnd3BBME84Y3FkeDloU2xCT3kzcFM3N2prTkVJT1pVZF9hRlEzdXVqNmFNdUxQdXlNS1REMG0xancyeHNtaDZEWkpvcw?oc=5",
-      "time_ago": "1 hour ago",
+      "time_ago": "2 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -2985,14 +3161,6 @@
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOekU5MWlrbmVzZjNPVzFPaTEyenpYOVVxTnM5c2NfTEp6YklZMEw1OTU3Z0dUY24tVXZHc05uZURaRkdFNDA3bTBmNlU1RkpXUmVOWUh2TmI3SG5hM0tqemJFTXVqYWhxel9lbXI4dzRNRXJEazdrVTNnRkJ0OU9jR0ZvYzBURHd2?oc=5",
       "time_ago": "Yesterday",
-      "category": "editorial",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "Punjab Master Cadre Previous Year Question Paper 2027",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZkIzSDVzU05rMFlxX1ppQnB1eWlrcEVCcVNDd3RSOF9ycmhwLTI2VTl3dzVhZVAtSW05T0NCWFhIdDhZNDA2VnN3Z3RhU0E5UTluTF9HNWlKNkxxWUF1ME45WjBRamZqb01odkZEdXE0S1N6T1BYeEFyV0U5c0o2d2c3MjJ3cktwYnMyWnZnTjNYNExwVFVz?oc=5",
-      "time_ago": "3 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -3008,7 +3176,7 @@
       "title": "GATE 2027: 86 Applications Rejected After Scrutiny; Check Your Status Before the Exam City Notice on January 4",
       "source": "AglaSem News",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WRTRRMDBYaHFOOGlGVlBBY3BZd0J4LWZrR0pfMEJmN29wMmFzaEJjREVOc3hWZ3k2MFlSejR5Q1c3alMwWXpId21remVXb3lUNXFKVnN1b29RUDNVNGxVRDNBQVVJal9LTDdwRnhaSQ?oc=5",
-      "time_ago": "18 hours ago",
+      "time_ago": "19 hours ago",
       "category": "editorial",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -3016,7 +3184,7 @@
       "title": "UPSC Principal and Vice-Principal Syllabus 2026, Check Exam Pattern Here",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVENXcjVYTEhEcWVER1pILU1JRlI4MEdUQ0hrbUNIYTJldDJSSWppYmJibDZLNkpmaW5hLTM2R2pPNW0wMW4zM2ctRjFFUjliTUFTbkdNQm1ORkV0WHpLd21DZjFwd19aaTBjLUdzdHFVYWZqaVg5RHJTNFJleWNIZW5OMnNiNXFfT2kxNHVQNA?oc=5",
-      "time_ago": "17 hours ago",
+      "time_ago": "18 hours ago",
       "category": "editorial",
       "image": "assets/logo-upsc.png"
     },
@@ -3045,14 +3213,6 @@
       "image": "assets/logo-teaching.svg"
     },
     {
-      "title": "JSSC JTAACCE Eligibility Criteria 2026, Educational Qualification, TET Requirement & Age Limit",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa2VpZ3phT1lqSk12dWN4dGtZSVJEQ1JoT1NLSkhPRDVRanBNSVZPNDFWTW42eGZwb2VocUh6WnB2OWtORWRPTUF2Tng5TUdkNXNFOEMzOEIxOHZaWFFKWThkZlpzcTc5SXBPVGNzcW1LYUdYdlFsNnBYSmk5SVhGMmFRaw?oc=5",
-      "time_ago": "Yesterday",
-      "category": "editorial",
-      "image": "assets/logo-ssc.png"
-    },
-    {
       "title": "ATMA 2027 Registration Begins: Apply Online for February Exam, Check Last Date and Eligibility",
       "source": "Jagran Josh",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRjZFRGNjV1dUWHZ5ajNwLV9ZYUc0aWk0NnN1RDFQdllrYlowbGRza0lsZ2lIelNobmM4YV9uNW5UWmhWQWpwUjcteklUVVpocWtreGl1ZWlsWnVILVFid0hBQ1NuYlhGcEhpaWN5ZWRLYU03M3hueEowNlE5dUZoV0tDcWV6Y3k5TjR0Zk52Q3EyTWp4WXh2X0hvcFFNZ0w5eXlXSzU5eVg3OG9YVjdwUXhYQUJGRzV0NnV4QUZOazZxZ292dkVUQ1lSQdIB0gFBVV95cUxObmRyUmNMQkFORzVCLXRwUWw4VWFVWVlXU09IM1Z4Y2ZWSjQyVTNqRDdsOFBJWUk3NjcycTE1MDFGVnZYRFpBb3hPcHJNMXNwTTk4MDZwVXgtQlIwNm5UbkxlUzFQUm9nRDVMRlJyS1R0eTgtcEhDTjZMak1xaG43bERoa3IzZ3hRTFdMWTYyZ0JVdmtjbHpXWGdUMFNmVU9WWVIyTVhyeGNseTZwZmE0T3Rwa2dNUUMyOUNtel9JWFlrZHM5UmFOdW44UVl5UWEwN0E?oc=5",
@@ -3069,10 +3229,18 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
+      "title": "WBPSC Teacher Recruitment 2027 Out Soon, 3,000 Vacancies",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDOHU2VW13S3pnN0syU2NSaHp4M3N3LU8ySjZEeXNlUXZXN3VwMDdwRkhqSDZudWtyYXBqRnZrZFhTUER3X2hFaURWaWhkYjJlTUJpVmxxbEtrZWRHa0lOZkczbmdLLUdDS0MtRl93R2E5WmQ4ZzhsQkl3Z09naFE?oc=5",
+      "time_ago": "21 hours ago",
+      "category": "editorial",
+      "image": "assets/logo-teaching.svg"
+    },
+    {
       "title": "BPSC TRE 4.0 Selection Process 2026, Stage-wise Process Explained",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWldLVEFQdU1PZ012WkFodi1UYmZTM0Mtd0g1VDJZOU1qZmN5bzJBcTVsOGpjVEZiQ2QtMXdCaFVmWGpQNGlZUDFYYnEzVXktU2ZVYU9hT2ZQVFItUW0wNUV6OFBfczhMUU9XcHFfc1FvTVVqaHI1Slp5U2VZQlp2dlhTUGdmXzhCbWR3cXVUalZzckw1Y1BNNUxyVEFERGpzVWllcVZqUURtbElX?oc=5",
-      "time_ago": "10 hours ago",
+      "time_ago": "11 hours ago",
       "category": "editorial",
       "image": "assets/logo-brand.svg"
     },
@@ -3301,14 +3469,6 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Samsung vendor hack leaks over 1,600 employee phone numbers, 145 names",
-      "source": "India Today",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeWhFVE9lZEhXSFVnc3MyODdiendlVnViZ2xBb2Y3UENCcHg0SWt1ckI5YlBiZDJZR3hqNWhMbWRVR191cWNDQURPUEFGeEdHXzVncExXTDA0dm5Tb0ZocjRkcVRBUU5DWUZQbnFCbnF1UUowMHM4azczY0s4cUdCM0FMTlFwUVZpbE5FMUh0WUVDcU9qOWFYVHNZUGZJZXZ0dHVGTHY1VGJOMDZmOEhCa0dNcVEyaDFjek5HeEFLVnRKZjFYWmg1VDk4R2Jxamo30gHWAUFVX3lxTE0xOFJIVF9IZmcza0d5QXNEZXR5NVVPcElaQ0MxbkhaQVdjYkNXdW95WEpfRUxYMFMtb1cxYzgzMEpubHRLb0RjeFVKZ0lUSWpfTUp0dVdkcWNMc1dnMmdiM3VhS0FNdWFwdUxwWUVhQnVTZ3N6UFhWZFhaaFpqX2hNRUo0RFZmRC0zZElad0NVNDJ5TzY0TlFzMTN2UmN6QndmRFgxZkVHZmMyR3ZpU1ZQZ0kzNVVJTVpzYVhkTkRMdGZHZDRrU3pMaXhfcVQtdVZHTW5qSVE?oc=5",
-      "time_ago": "1 hour ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "596 shortlisted at Bhojpur job fair",
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUFNITTJTd192TUNCNHdvNlM0Z3pHNEpQWm00Qy1RMTZocEpEQ1FRU2JQdy1RMmM1b1BTNkVHUm5XZGZ2YUFqTUprVVcza21TbTlKak5yQ2ExYVQ0dkEwVTB6WW91UEtqUmlkck9mQnlWOG5FQlk4ZUxBUDVGVWxyal80dm5IZ2VFMHhRSGNrSWVJR0xkUVd5MFNJYkxOOVAxMno4NUlwZ0NMQ1hlVVdTaVNB0gGyAUFVX3lxTE5QU0hNMlN3X3ZNQ0I0d282UzRnekc0SlBabTRDLVExNmhwSkRDUVFTYlB3LVEyYzVvUFM2RUdSbldkZnZhQWpNSmtVVzNrbVNtOUpqTnJDYTFhVDR2QTBVMHpZb3VQS2pSaWRyT2ZCeVY4bkVCWThlTEFQNUZVbHJqXzR2bkhnZUUweFFIY2tJZUlHTGRRV3kwU0liTE45UDEyejg1SXBnQ0xDWGVVV1NpU0E?oc=5",
@@ -3325,14 +3485,6 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "How Trump's Move Could Hit 2,500 Offices In India, Threaten 30 Lakh Jobs",
-      "source": "NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnhYNUwtVmF4bGdNTjBoNDdLS0Q0X1JiVjRIRFVqSV82SUZrWVNBS1Y2UDBMZ3FSazctLVBkNEpJYmpha3h4LUp5LW92ZzFBblI2cERFM2xvVFZkU3ZaQVJTbkwwVE81ZW5JV0tlQWxpV2NseDlmanZMbGpYZnNWVUtHOGVVRVpZWVFXaWxONFhVaERFclg0eWpWNWhfRUdpamMwUTFkRVRMVTRfZzh5dlBVSE5KZ9IBvgFBVV95cUxOWDFBOFBIbXpEVUFXV0p2Z0V4VUt0YnFZekJCYlF4TXhPU3JUTm1lSVpZdjJaNzktS0EyeWV3amlGUVNMYi1HRDhQaDZEb0V4UE44dzRQdGhQTTlCa0FHNk9IemkwRmQ0M0V3WGNzRUR1anBWNEZYSzgzcXlVNHRjZ1VMS0tPSVRubHVzX0lzSmswSThrbDQ0RFk4Y0Z4ZlNvaW1URlRNd3FZakNrQlFXa3FmYmIxWGlUNTFXS2dn?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "EXPLAINED | India May Give Employees 45 Days of Paid Leave to Care for Ageing Parents. Who Will Qualify?",
       "source": "Open Magazine",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbTk3SEphYlR1QkVjSmw2Tkdwengtd3hYMjRVTlFwbnc2M0pYQjE1aWVRcDByVTQ5NGc4OFZVU2taSU5aam11am5uaGlBNFhSOW80c1pJRzRJTTBBQXpOUFNHZmJPN09iN0gyV2x5S04yUkh5UHB1a3FNOTl0bzczcXVYWnoweGMzbzRoMHR5ak9PcVBYcC1ON3N0bGI1T19NSF9MRHhlSVcxUVJ4ajlQb2hSOVIzNmNicGkyYVJEOTBaSXczWTZaUEp5ZUVLMzg?oc=5",
@@ -3344,6 +3496,14 @@
       "title": "Why a think tank wants India to stay silent on Trump’s job offshoring review",
       "source": "The Financial Express",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRXdmYWd2OWdhWU1OYmVqUUZCSHBZQ1ZXQ2xtRVUxVzRtRkJBekVIeHduV0EwN1g2ZVBxX25paEt0blJ4NUc4aC1DTWxXek1zNl9Ja203LVl3bUdCNjU0SGsyTm85TFdKMHg0U0VSUWdxNUhDaVo3WHJtZ3Zhd09rVXRBZWp4OFJXYzkxdzVaT1RieWI3N1RIRThaR0ljaXV4OFc0VGgtczJuQXhONk94MTZnMVNtM0NlNEpuLVo1UEhpSHFNVENrM2VDb2p3QnfSAdYBQVVfeXFMTzVjbVRwT2h0Uk1uem80YWFYS2hMR1ZXdWdZMFJSdXlSZS03Z3BFcXIxSXZ4Y2NFVjZucWdIYXlMZGZDV0RTUXVaQUZnWEV5djg2WHUwRTlmRktVWDAyRmxJdU5nUkd4ZzV4RGI4T3U1c0RnR1NWOW1ETC1ybUFWMnMyeUZ6N2k3aFJnYnJMT19oTnY1SWhVRzhGY0FrWmQyT2VsckhOSmIwbE43TUJwcU5QT2xkc1hWS3BWVmE5VDQzMkFQVzFaQVM5UC16YUJwcTBIdktNdw?oc=5",
+      "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "How Trump's Move Could Hit 2,500 Offices In India, Threaten 30 Lakh Jobs",
+      "source": "NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSnhYNUwtVmF4bGdNTjBoNDdLS0Q0X1JiVjRIRFVqSV82SUZrWVNBS1Y2UDBMZ3FSazctLVBkNEpJYmpha3h4LUp5LW92ZzFBblI2cERFM2xvVFZkU3ZaQVJTbkwwVE81ZW5JV0tlQWxpV2NseDlmanZMbGpYZnNWVUtHOGVVRVpZWVFXaWxONFhVaERFclg0eWpWNWhfRUdpamMwUTFkRVRMVTRfZzh5dlBVSE5KZ9IBvgFBVV95cUxOWDFBOFBIbXpEVUFXV0p2Z0V4VUt0YnFZekJCYlF4TXhPU3JUTm1lSVpZdjJaNzktS0EyeWV3amlGUVNMYi1HRDhQaDZEb0V4UE44dzRQdGhQTTlCa0FHNk9IemkwRmQ0M0V3WGNzRUR1anBWNEZYSzgzcXlVNHRjZ1VMS0tPSVRubHVzX0lzSmswSThrbDQ0RFk4Y0Z4ZlNvaW1URlRNd3FZakNrQlFXa3FmYmIxWGlUNTFXS2dn?oc=5",
       "time_ago": "2 days ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
@@ -3381,6 +3541,14 @@
       "image": "assets/news-1.jpg"
     },
     {
+      "title": "Government Job Promise, Fake IDs: How A Couple Looted Rs 4 Crore In Andhra",
+      "source": "NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX052OEZIZnpUcUc5ZkhJMTA1NEVzajlQYXJ3clI0SU50d3ZWaERGeWZidzNnb0R5Mnd0d3ZuVmw0dVNzcmlHazhxcUVNRXUwVTBIckphUk9sMlBZN08xazNhVGd3T0pESEh4dDBabXVPS3BWa3VUejFJZWdsTEVNVVFMcGE2UzExbDZGc0tfZk0zbEJPMzlESnlyU1hkUnExWU5tNUF4c0U5cE5CU2g3ajBfSdIBuwFBVV95cUxPZEV0dWVLVGNhM2pFMFFJTjBrYUxqelhsdkxyVkxoVHAwV2ZTMGR6aHVmUXlvZlh4Vjd1bTUyRXdCTEJ6emVBR1k3SF9DT1BHQTV1UE9GblJtbUdsMXNCVGw0alZRMDFjSWtUSEc1NldwdGFDQkY2OC1ENTZianNZNnBwLWc2LUtVT01rYjVVcXpsRUxDcEVUQ3FNaG8tVHlyRHVmT25oSVNRTzdjNHhSdll0U3lCdDBKemZV?oc=5",
+      "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
       "title": "Trump's offshoring review puts India's fast-growing GCC industry in focus",
       "source": "Business Standard",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORUVjV1RCNHNiRHRLZllqZHRDbnROaWhwanhxQUlXc0p1NWRXeFNkanVBMmFjZlNEZURja2xqOVRTeWI0LVNhWGNsVUZXSWN5M2djZDF1T2RUOXBjTlhpYnZhQ19XaHFwUG5aNkVyQk5FNEdrWDlUMTBndDJfNkw3SmVTcXZIdFJ1VXVibWY5SjU2ZWdvZE5tTkt6NkEzNS0zMXlWelpZZzJidkxpTjR5MGJ4Q3hhUGpCQ0JaMWhOdWhGUG5SRVp6bE9iakdsa1BvVFN1OXpIa9IB3AFBVV95cUxOV0JBWWE2cE9NRjE0MFN0TjhIYWxqNnlobzRMZEF3emlaMV9kVUlZTWs2TzJ2ejhISWNVQW01YklaeWR5VzZrcDI0cVhBemZUYnNCeE5DTXFhTWFPVHdKbFV4VW5zSGdmY3NVMnZfNVVWZFFLYkZYLVFBRWotUF9kMGRNcW5XSmtVeGZpZUFLaEhHbjFmRGFwWkY4djZlSXVCZEtzWVNsVktXTlo2YW9nMHA0ZVdZN0VEbHBneTZFY0Frc1NUbmhtcHdWUjcwTkpNd0RWWktVTFJqbnpo?oc=5",
@@ -3392,14 +3560,6 @@
       "title": "Trump Puts India’s $100 Billion GCC Engine In The Crosshairs: What’s Next For Hiring And Salaries?",
       "source": "NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYklwOFlEYjM5VnBfRlhiTXplWERfakFKTF9kVk9kRHVteUJqVjZLREh0bjJQU1RKaEZqMFRtNVJ5a25Nd1ZoLWJuSVRHck9SMVZDV1hQNEhxVWFsWTIyTjg5dnJYUGZXSHY5RkFENURzRFlDU0xnSndvSG5zNXpOVDBzci1USGJVcGItQmFVYldlbTU4dllPRUZxb3BIYlZpMFNtTk9LWE1qbUFYZ3Qxc1ZXWHBiUk82b1F5Tm9BNmtjWWRCVHlleThqdnp1ek5qYWxF?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Government Job Promise, Fake IDs: How A Couple Looted Rs 4 Crore In Andhra",
-      "source": "NDTV",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX052OEZIZnpUcUc5ZkhJMTA1NEVzajlQYXJ3clI0SU50d3ZWaERGeWZidzNnb0R5Mnd0d3ZuVmw0dVNzcmlHazhxcUVNRXUwVTBIckphUk9sMlBZN08xazNhVGd3T0pESEh4dDBabXVPS3BWa3VUejFJZWdsTEVNVVFMcGE2UzExbDZGc0tfZk0zbEJPMzlESnlyU1hkUnExWU5tNUF4c0U5cE5CU2g3ajBfSdIBuwFBVV95cUxPZEV0dWVLVGNhM2pFMFFJTjBrYUxqelhsdkxyVkxoVHAwV2ZTMGR6aHVmUXlvZlh4Vjd1bTUyRXdCTEJ6emVBR1k3SF9DT1BHQTV1UE9GblJtbUdsMXNCVGw0alZRMDFjSWtUSEc1NldwdGFDQkY2OC1ENTZianNZNnBwLWc2LUtVT01rYjVVcXpsRUxDcEVUQ3FNaG8tVHlyRHVmT25oSVNRTzdjNHhSdll0U3lCdDBKemZV?oc=5",
       "time_ago": "2 days ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
@@ -3509,18 +3669,18 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Anthropic employee says elites who control AGI need not be human, open-source camp hits back",
-      "source": "India Today",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTktRSmljRGctNHc0VDFqRXlaVXRQLUFJYU1aWXBJQUdiZkRHeVhCZDFVNjQ1ck1CQ2RtWnVXSlpYNTBPeTRINUcxcmo5akMzdzdrYmJ4eGNCVDZxVDBkQzRVUmlPbWV0ck5uZDVkc3MzX2hLN3FZamlCMTdJb1FwVHVFTVlBV2tocHpXMGNEeXNVc1JLNFlxdUh1VldEd0tQd3pKdWwzdndSb0U4d1pVdHVRZG1OS1Zadkk0TW52S2x3OXBQclI2V0NTd1ZQRkRLdDJDNG9aU2J2UHdDSjRZRUJjeVQ3LU1mNVB1elg4Y9IB9AFBVV95cUxPbHpBNzl4UFRXODhIRVkxZlExMVBKTmtNS2dpRGJqc2I1VVRnM1J0QzBjZEpwV3JjY1YzTXlpSmJ1Z2Y0V0xEbFJNTWpTQTYxVTJSUmdJT2Z3M21STG0taVNGQ3lDNk9rZVhHQXBwLXZGVk5uWDFPWjA5MmFubUhQVmZldFNQYUhWUGVvRkp5SHJzbmU1ZG84MjNVUUFXSHg0SlA2NDNCQS1SQU95em1BSWVtLUtWWk91QUFNaFFMcXhWOXZsOTlyTGZEUnV2QlRUemg0TkY0Q3VGQlhYZ180THRHTTZZRU1ScWZSajlybmdKTXVV?oc=5",
-      "time_ago": "20 hours ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
       "title": "Trump Orders Review Of White-Collar Job Offshoring, Puts India's GCC Industry In Focus",
       "source": "CIOL",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZVhLNFB0NEQ1UkZPRjFnOENPNm95THNldWdyTXNHdGdjRW0xV1RZbmk1MW9uUEt2b0x3Z2haUEtQLWRJYV9DeGJfY040UWpkOHVXbW9kSW9zdlhoNURKSW1zTlppZzBPWnhqbW01UWhwbHdxb3ROM2hkQWg3VGVJbWdKY9IBgwFBVV95cUxOZVhLNFB0NEQ1UkZPRjFnOENPNm95THNldWdyTXNHdGdjRW0xV1RZbmk1MW9uUEt2b0x3Z2haUEtQLWRJYV9DeGJfY040UWpkOHVXbW9kSW9zdlhoNURKSW1zTlppZzBPWnhqbW01UWhwbHdxb3ROM2hkQWg3VGVJbWdKYw?oc=5",
       "time_ago": "Yesterday",
+      "category": "economy",
+      "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "Anthropic employee says elites who control AGI need not be human, open-source camp hits back",
+      "source": "India Today",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTktRSmljRGctNHc0VDFqRXlaVXRQLUFJYU1aWXBJQUdiZkRHeVhCZDFVNjQ1ck1CQ2RtWnVXSlpYNTBPeTRINUcxcmo5akMzdzdrYmJ4eGNCVDZxVDBkQzRVUmlPbWV0ck5uZDVkc3MzX2hLN3FZamlCMTdJb1FwVHVFTVlBV2tocHpXMGNEeXNVc1JLNFlxdUh1VldEd0tQd3pKdWwzdndSb0U4d1pVdHVRZG1OS1Zadkk0TW52S2x3OXBQclI2V0NTd1ZQRkRLdDJDNG9aU2J2UHdDSjRZRUJjeVQ3LU1mNVB1elg4Y9IB9AFBVV95cUxPbHpBNzl4UFRXODhIRVkxZlExMVBKTmtNS2dpRGJqc2I1VVRnM1J0QzBjZEpwV3JjY1YzTXlpSmJ1Z2Y0V0xEbFJNTWpTQTYxVTJSUmdJT2Z3M21STG0taVNGQ3lDNk9rZVhHQXBwLXZGVk5uWDFPWjA5MmFubUhQVmZldFNQYUhWUGVvRkp5SHJzbmU1ZG84MjNVUUFXSHg0SlA2NDNCQS1SQU95em1BSWVtLUtWWk91QUFNaFFMcXhWOXZsOTlyTGZEUnV2QlRUemg0TkY0Q3VGQlhYZ180THRHTTZZRU1ScWZSajlybmdKTXVV?oc=5",
+      "time_ago": "20 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -3720,15 +3880,7 @@
       "title": "Cloud Infrastructure: With massive traffic on Facebook and Instagram, why don't these sites slow down?",
       "source": "Dailyhunt",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQMUlUbGNVYUw4TDNFMmtzMFB2WmJuRWpQeWlGS1VYTW81SzN1WDduUGMtV3FvRzF4dHVHSzNoNGZKRkR6d0tOemV2OWlxUXZBWEQxaW1tcVlGdGVxTTJZczJvR0hmN2gyX3ljc2ZoeGduYTJNZ3Foa0p2X2Q3YlM0elIzek8tM09Md25OVHlucXBuVWpIaTdYc1I1WEdaZnRmN0dGd3lyWFhMTUhHZ1ZJcEx4NVgzd3h3QVRGNWo0Mlh3NDJadGVwTnkyNURCQTY4UU9xcVZzT245dlp0M1YtMlJja3hiMk4yQVhqNndYMURfX3NQeEtIajY0ajFUdEtKV2hCZS10NzJvN2lmMXJBaldKVzZqVjhSbExhVFhOV21HUQ?oc=5",
-      "time_ago": "33 minutes ago",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "Government Job Search 2027: Latest Government Jobs, Vacancies, Eligibility and Application Dates in India",
-      "source": "theopenpress.in",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZDllUWJ4LTlxOTFmb3QwSjU3SHJ1WHQxM01iMGZIZGduZ0J0QlZoQm9obUc0WEJOM0VEbHYwTDNhLV90XzJiRUxyTVp0eGY3VUtpRm9EdVRyX0hvaEhHQ29aZw?oc=5",
-      "time_ago": "22 hours ago",
+      "time_ago": "43 minutes ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -3829,14 +3981,6 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "Holiday calendar for 2027 released in MP; find out when offices and schools will remain closed..",
-      "source": "Dailyhunt",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPTzZ6bGtoSlhrcVE1eUgtWmVTM0EwYkxHVkNGT0owbE5uU1ItVkcyWll1LVVWU3VQWkNhS3ZhRG1qdGpJeTVmZGRvZUxmUUU2WXljSFBnOE5lYW9aQldHSkEtOEdlZFdvem5mMEZJa0JHb2NzU2hSRTlITFc0U3FGWkpCemNrMG1nZllJOUFlRE9wUkFsQUQ3QlFEUDFEcXJHMEg3bUFNYXl1SlN0bTJrLUdwdVJ5ejRXNTlJeTdVOWJqUG13d0l3OFF0UUk4bWtZT0twUnFnYkkzc1FKelo2Vi1sZVlGOEVsUnlLNVFic2o2ay1zNkVRYW8wdzhWRWFncTlRQzVmYkstSi1KWnJtVmFiNS1nbkZhQkJj?oc=5",
-      "time_ago": "2 days ago",
-      "category": "economy",
-      "image": "assets/logo-upsc.png"
-    },
-    {
       "title": "PNG Gas Connection: ₹6,000 for Ujjwala Scheme Beneficiaries, ₹3,000 for Others",
       "source": "Dailyhunt",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOFBOZ3R5anRpb2I1UmZrb01Gai1HZ253Q2ZTQ0x2NW1vcGVGSllFVGJpX1h5eWk1cGhrOG5nR2diNHVRNDZFdUcycllscVpaQ3U4eVJHUmJxOWZnWFpERXh0RGhHSEt3YkpadmppaElyQ2N1dUpaZ2dsdHBWbDEtRVhXYzNPQ2V3MXl0a3dCdWJCWXRleEhQd0ZqRDVDaXNLOGFHT1N5RzlEUTYwNmdOc2piaWI1OXlhelMwTUdnTWROX05WSzVWd0lscjNFTEZYZmxYV3l2ZkdSN1k1RElOa1JIMnBsSlBvWThiTC1LZW9iWmRIeEZmNm9KSVcxQkU?oc=5",
@@ -3851,6 +3995,14 @@
       "time_ago": "2 days ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "What to do if your banking app stops working? How to keep your money, Aadhaar, and property documents safe",
+      "source": "Dailyhunt",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNRm12cjJFR1BfbHZBd2lodHlBYkhscWY5aXlueFQtc3dfMVMycjJQWkJHMTJFalFzZWJ0ZGJIajEyUm1BYl9pZ2NoNllHai1tQW1VbTB0WmRudnpnQjg0UFpHazdQRGRQTTBYUUpPcDRKem9XbjJxTFJwelBIc29ZMHAyZEx2bGRsSV96NmJ4WXdRTXhxNmNVQUJ6aHZYMkJiSGtBSkI5b2ZCb2tFUkl4akNLVWFHdkljWWNoMExPQ3JibmVoLVpaM3FhT0dubV9taG0zb05FaFRoWk12Qy0yeDh4dGhzcWxQWTNEbEdoaUFHbzE0OTZkaXgxa1hVdnlJTGdxNlViRVh5VUVNSmdZUEprT1A1dWhXZ2Qxd3I3Q1JjbXRLQWVRaA?oc=5",
+      "time_ago": "2 days ago",
+      "category": "economy",
+      "image": "assets/logo-ibps.png"
     },
     {
       "title": "EPFO New Rules: PF rules have changed; now you need to keep less money in your account..",
@@ -3933,20 +4085,20 @@
       "image": "assets/news-1.jpg"
     },
     {
-      "title": "KVS Contractual Recruitment 2026 for PGT TGT PRT, Check Interview Date",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tVWNfbFlPQTdYX1JPR090blRMdXEzR3NrUmc4R0lmN2tvNFdURlNYSHhZbzhMczJzTGVxMXkwMEVtNFRnWkMxX3pzYU5Uak03ZU9kVEpYaE05SXpreTdoVi02WExQMzFWMVJQT1J4TUk4NWtrRkotRVdkTQ?oc=5",
-      "time_ago": "1 hour ago",
-      "category": "economy",
-      "image": "assets/logo-teaching.svg"
-    },
-    {
       "title": "Rs 2.3 crore Amazon salary wasn't enough: 30-year-old engineer quits tech career to build his own window-cleaning business",
       "source": "Education Times",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNHI1TUp6cENhQncwcURsMlFKYUF3ZEJZdkhIdVk2Y1lPTXBxUjNtUTZOVHJydHBfdnJfcGNkaFhtVGExQzJUeEc1VXJTNnFhTml4WG5iN2o1WlhDUXA2aGo5RXBWTEx6eGF5Ymk4QXViWnBBUHVjWDh2blI1Wkx0QW1DNXNxZDdoeXJQU25jM0R3alQwbXdHLWNMN2V1UVdlRGtnSE9iRlh2anpVVzhWME5LaURfQ0pGNUFacWdkeUlScXNGbVdob3k0Q1dDVUhpbnZhTXVEd0V6LWVmVWZONG9ZRXIxTHFQeTZQZXUtLXgzdjBtSUY0Tm5uMHk0VVVocWZ4VDlJVFQ2TlNlYXFlNGFJb0LSAZoCQVVfeXFMTktnN2NEUVJtQnpaM2p2QzRoVTNxTEdUc25zbHdNZ0NjVURjOU5RWWt0clVaT0tXWDMxT1Y1dlpkajFzTWVSUkpLdEp4aTNKXzNhdFVYazJHM1V3MkdScEtGc3pYdGJQMmM3X2xSZ29vSE9ZVGtucldiUFAzckZXdlNRUEpZb3o5RklQQjVTODJ6MEVSc0VYRnUzODRYLV96Tk1pTy0zNEZ0Yk5COXNTTjFaMnZnekhHeXQ3a1VtTjRmcmlIV2lPRE1fNFdGOFh6LVRITUtuaGRXVlp3ZE1aN2hJUE1ZWHpPc0J4WEZNVkNDTXhpYXBteFJneEZ6ZXhfeG84cnVDWEpmbXNVV0NUbklBSXU2dEh6V2hB?oc=5",
       "time_ago": "17 hours ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
+    },
+    {
+      "title": "KVS Contractual Recruitment 2026 for PGT TGT PRT, Check Interview Date",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4tVWNfbFlPQTdYX1JPR090blRMdXEzR3NrUmc4R0lmN2tvNFdURlNYSHhZbzhMczJzTGVxMXkwMEVtNFRnWkMxX3pzYU5Uak03ZU9kVEpYaE05SXpreTdoVi02WExQMzFWMVJQT1J4TUk4NWtrRkotRVdkTQ?oc=5",
+      "time_ago": "1 hour ago",
+      "category": "economy",
+      "image": "assets/logo-teaching.svg"
     },
     {
       "title": "Gemini Career Horoscope 2027: A Golden 5-Month Window Could Bring a Dream Job, Promotion or Salary Jump",
@@ -3985,14 +4137,6 @@
       "source": "The Times of India",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVlZrZzNoLW1Bc3A3Y2FrS1hzWFZUVHljOFdkMHlSdnlYUzA0X0s2VEZoRjhic1dRMVNBZXJ5VXVsQ3BoMFdJOFJHS0F4NFRseXZLdkctUHlyYjdiMi1BZW9VX25kTFpGTnF5Y1BwX2h3RlZrVVlERWFPRWlpVjQ2QllIdkM4QURqMjVaRllPanVxTGFRRDRaaDcwNHYtNFpBc3k5ZTBKZG1lRE55Y1J3MnpBYm9rdzd2OHIw0gHAAUFVX3lxTE8zNVJDU2tWbWhCQUZGZWt1Rk9EcGJ2SUI5RkFkS3RwQlp6Qk5RRHRwbTljdWMwTWNZbGMwUHdWcU1sbjZOVEhFc2RHaW52WUpiX253VW5yZld0TjJ3QXVkQjZ1V3lCdXBpUnpnU3JpSDZnb3d6NEU3a2NUZER2YXhEcGFqaDBCT0JVZHgyS3daOG9GNWNMSjQ5OERfZFg4WXFBQ2hubzVWMjZuNlhGakVTVTFsN0JFTG03US1GOU1rdQ?oc=5",
       "time_ago": "Yesterday",
-      "category": "economy",
-      "image": "assets/news-1.jpg"
-    },
-    {
-      "title": "AI job cuts looked cheap on paper — Until companies went looking to rehire staff",
-      "source": "The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd256Z0dSdlk4X0lST01kYmtQVnhacDhucHE0Y1ZwWmZFMzhFU2hZWHZfclNyclBJNXQybFVWZ0lRRVhidVVOV1VETlgxdHhjYkdoTWZleXdtT2puZlA5MmpkUDVaSEJ2bVZfcV9aN1MyWDUxTlU2dkl3dzZQdGFWMHkxM1lMU2VubnZEckVjVUgxb3dvSG1hZjVsalA5OEtLTEplSktqdTlTbm0tN0dpRVNEN3NaUWJlaVBuNUZOR2NkYW9vLXRwYldSQ3fSAdMBQVVfeXFMTl82RXVhcFNMaHhaamFHYkdLMF9qYi1uMkpYTFFSVXRPM1d0cEhyQWxfT3NoNi1RbWJkSUdLWnlHS1VYb3pMdnlsMG9LaVpjcjQwQUZBWFlYb2lxT3dFNGk4SFFlamk5MUFWMEpfaFRvS0NRMXcwYWtBa3NRWmxkbHRReFItTkl0Yy1hN1ZZb0pXSnVwTnVTSFhnNzF6REN6RHN3RE83ZzQzaWVESi13RlhuMVJwMVRMSVNFVmdlQjl2RWU5bWpEbmdFY2ZyUTZ0Vng1TQ?oc=5",
-      "time_ago": "2 days ago",
       "category": "economy",
       "image": "assets/news-1.jpg"
     },
@@ -4176,7 +4320,7 @@
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "source": "Adda247",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ2sxQXNlbm0yR1ZZMlo2R3puSEppYVM3NlE5SFJNc2t2ajlNQ0EyTXg1UE9ocDRRbWhwd0NFMmxkNERGYnRBbkdWQkx0czMyVTlRdzJUX2d2RmtReGkydUtpeU9FeG1PdnByTmhUOENFbDFqamQwM2phNjRfWWlIbjBOOA?oc=5",
-      "time_ago": "2 hours ago",
+      "time_ago": "3 hours ago",
       "category": "economy",
       "image": "assets/logo-ssc.png"
     },
@@ -4221,10 +4365,10 @@
       "image": "assets/logo-court.svg"
     },
     {
-      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
+      "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
       "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdDNHT25TNHlKbkpEczNtelIzaXlmdWE3SXdqX1M3R3N6cHE1QXpLRWdhcnhuaEdXa01tZFFoMWM5eW1RdllvNGNzNXhmd09oVEw3R3V3YXllazU4djFYbVAybVo0QkF5RzB1V090U0l4X3Bqel9wY2tjb1ZOal9paVFocU5iY2FzeE9RRXFSSmRGWURESmdMN0dyWkJMZVZIM3VWak41cThtNFQwWnp4QnM5ZVhmc0tQTk12R1hyYzh2VldUd0dzLXhRd0NTdWpILU1tOGJkWlU4UzFHV01tN0ZtU2RuZVN3WXp4RGJoQWF6Nm5YcmfSAfwBQVVfeXFMTWlPMWlyUHZNb2phZUpxN29lUlNIaXhlRGdidmw5V2FUQldKQlRuSEVrRzViRXVHLTVGOS1hWFNvWTMtY20zQ3Z5QUdNNGFXLU1hWnNUYXB6WEtxV2tfZUtDeUNfUGc2TEctSEJST3NFc0hVS3k5RjZBSE4wMmkyWnc3cE1tT1QtRXVXVHllY2w0VjJKU0RlN1hCVFdRa0s5VlA1THFLNFMyaFh2ZThtVzlYcnNqazdJMTQxWFNuTFFkOGFGSDA0Uk8xVk5RNzk4eGtOaF8xRjNodkJROXJCR1kyd0cteEJ3cDJGT2RpNWpRYkxPMWR5ZWg0RVBo?oc=5",
-      "time_ago": "Yesterday",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdkFZVzNOZEdlYmppRjlwMjNjSEpPUlF0N004UWljVVJoTUhNNUlJU1d6X2NVaERpc0pYVDNWckpuWFBUbmdibWRrTFJvN3BxTkZXNmdBRlVKOGphdmxGSkRWZ0Z0LWJKcUFhU0FPb0xza2pySnhwQlhpa0kwNG9TUEtTdllLdGZobFdweHpPTEtLWHYyN2k5alJDRXhkYm9EMWFKNmNLaElMYjNqQUZOdE1rbVU0LWZuLWNMb1VuY1NrQm12VHlMdmE4cnZmbHQteWE1VXg5aTlYZjDSAeIBQVVfeXFMTVRHQy1TRzFXZVRZLUw5QjkwZ25MZ0NBUHdWSEVfVmhwNXFoYThDVzZzUEtnMlJLeF9sQ0J4dWp3ZndTREZlZWk2dXJ6QXFBZEg1SFl2VnFUQWx4VlItSWJLZVVqM2dGbzV4R3o5YmFpaUxhU3VTQUhMdm15RFUxRWM4N0hnamZhanJMd0xzdVphREcxdkVzT2VXY2w5RHU4T0lUbEVSczc1MHZ2dWN1SlBBMFpIRm9hOHkySXNHVkZ2VWJVSkVJVzMtc1RwMHNTaFdyUFFZRmczaktSY2RjcU52QQ?oc=5",
+      "time_ago": "20 hours ago",
       "category": "government",
       "image": "assets/logo-police.png"
     },
@@ -4237,10 +4381,34 @@
       "image": "assets/logo-railway.png"
     },
     {
-      "title": "Gujarat Police PSI DV List 2026 OUT: 1,154 Candidates Qualified, Check Category-Wise Cut-Off Marks",
+      "title": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details",
       "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdkFZVzNOZEdlYmppRjlwMjNjSEpPUlF0N004UWljVVJoTUhNNUlJU1d6X2NVaERpc0pYVDNWckpuWFBUbmdibWRrTFJvN3BxTkZXNmdBRlVKOGphdmxGSkRWZ0Z0LWJKcUFhU0FPb0xza2pySnhwQlhpa0kwNG9TUEtTdllLdGZobFdweHpPTEtLWHYyN2k5alJDRXhkYm9EMWFKNmNLaElMYjNqQUZOdE1rbVU0LWZuLWNMb1VuY1NrQm12VHlMdmE4cnZmbHQteWE1VXg5aTlYZjDSAeIBQVVfeXFMTVRHQy1TRzFXZVRZLUw5QjkwZ25MZ0NBUHdWSEVfVmhwNXFoYThDVzZzUEtnMlJLeF9sQ0J4dWp3ZndTREZlZWk2dXJ6QXFBZEg1SFl2VnFUQWx4VlItSWJLZVVqM2dGbzV4R3o5YmFpaUxhU3VTQUhMdm15RFUxRWM4N0hnamZhanJMd0xzdVphREcxdkVzT2VXY2w5RHU4T0lUbEVSczc1MHZ2dWN1SlBBMFpIRm9hOHkySXNHVkZ2VWJVSkVJVzMtc1RwMHNTaFdyUFFZRmczaktSY2RjcU52QQ?oc=5",
-      "time_ago": "20 hours ago",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzU3TmFaSkdsSUVLVUphOEJtaDVnVktCRFRyY2FhTElhekJlam1RZDlZTTZiZjJEQlM3elQ4VGFsTWZ1UUxKcHRobnVtbGdpRGs0YldGRzF3cERTcl9GQUgzeTJGM3A1b1NPMFp0TWc2bllZeENRSC1fSkUxeVh2ZExFN0hvUkN2V1hCU09vek5OX19udzVnMzlOSzdoc2JuUnFFUTB4eFVKMTdCNk41YkdhanZMZTZINmxST21R0gHEAUFVX3lxTE8wQnlaVjhDNVVNejlWcTNFSGYxc280SVNMM0xlX2ZEbEFpb0k3THIzRzVNaXBWaGJEbTJNa05WY0ZaLWYyNFl5VmNQY2FCUnF5RDZVVEdfYTNKdlMtM1hGUFlXbnVzSUR5cklMaWtJbDBSUS1CNzFraUFidHN6ZU1IeU94aFNoakdzSnI1OXJPbXJFc1lkWklWckFHQ1NYUlVsV1ZvTS1GMUgtT0MxMEZkeGtZWWFZV21qbm5taUNIc2tzUVA?oc=5",
+      "time_ago": "17 hours ago",
+      "category": "government",
+      "image": "assets/logo-court.svg"
+    },
+    {
+      "title": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF",
+      "source": "Adda247",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjRLTzJmY2wtYUZwXzFKeEc2MmpHRGJ3RnhlVV9pUzFPRU9xMlZxbUVFanAwdFVKOU9kOGxUUkl3NnBvMGZyQy1KZC10ZmpsakpHeENHVTN3Y3ozcXRoTWFLaEJXNlFFRk1TR0lHQXFwdWwtSXY4ZTR1Q3FOelBoZGhnbUlFUzVZdk5lTC13?oc=5",
+      "time_ago": "9 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Exams and Deadlines This Week: 28 December to 3 January",
+      "source": "AglaSem News",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGxGbl96NUlKdnpZYW9HRE5tX1RGVjI1R09pQTRIZVVqS29YcGdldGdFME1qeFMwV1NxbllHX1Z4aGkwOVluUTgzY0M2bXo5WmU4Z1NqQmFqMG1YOU5Wa2FzUWNsLWJXajBmTmFDOHNma0dGeXNzMFkxWTBzMXZTUTFJZm8?oc=5",
+      "time_ago": "14 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "WBPRB Police Recruitment 2027 Short Notice: WBPRB Releases New Vacancies, Check Eligibility, Selection Steps And More",
+      "source": "Jagran Josh",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdDNHT25TNHlKbkpEczNtelIzaXlmdWE3SXdqX1M3R3N6cHE1QXpLRWdhcnhuaEdXa01tZFFoMWM5eW1RdllvNGNzNXhmd09oVEw3R3V3YXllazU4djFYbVAybVo0QkF5RzB1V090U0l4X3Bqel9wY2tjb1ZOal9paVFocU5iY2FzeE9RRXFSSmRGWURESmdMN0dyWkJMZVZIM3VWak41cThtNFQwWnp4QnM5ZVhmc0tQTk12R1hyYzh2VldUd0dzLXhRd0NTdWpILU1tOGJkWlU4UzFHV01tN0ZtU2RuZVN3WXp4RGJoQWF6Nm5YcmfSAfwBQVVfeXFMTWlPMWlyUHZNb2phZUpxN29lUlNIaXhlRGdidmw5V2FUQldKQlRuSEVrRzViRXVHLTVGOS1hWFNvWTMtY20zQ3Z5QUdNNGFXLU1hWnNUYXB6WEtxV2tfZUtDeUNfUGc2TEctSEJST3NFc0hVS3k5RjZBSE4wMmkyWnc3cE1tT1QtRXVXVHllY2w0VjJKU0RlN1hCVFdRa0s5VlA1THFLNFMyaFh2ZThtVzlYcnNqazdJMTQxWFNuTFFkOGFGSDA0Uk8xVk5RNzk4eGtOaF8xRjNodkJROXJCR1kyd0cteEJ3cDJGT2RpNWpRYkxPMWR5ZWg0RVBo?oc=5",
+      "time_ago": "Yesterday",
       "category": "government",
       "image": "assets/logo-police.png"
     },
@@ -4253,42 +4421,10 @@
       "image": "assets/logo-upsc.png"
     },
     {
-      "title": "Punjab Master Cadre Syllabus 2027 Subject Wise PDF",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjRLTzJmY2wtYUZwXzFKeEc2MmpHRGJ3RnhlVV9pUzFPRU9xMlZxbUVFanAwdFVKOU9kOGxUUkl3NnBvMGZyQy1KZC10ZmpsakpHeENHVTN3Y3ozcXRoTWFLaEJXNlFFRk1TR0lHQXFwdWwtSXY4ZTR1Q3FOelBoZGhnbUlFUzVZdk5lTC13?oc=5",
-      "time_ago": "9 hours ago",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "Punjab PCS Recruitment Row: High Court Orders CBI Preliminary Inquiry, Check Details",
-      "source": "Jagran Josh",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzU3TmFaSkdsSUVLVUphOEJtaDVnVktCRFRyY2FhTElhekJlam1RZDlZTTZiZjJEQlM3elQ4VGFsTWZ1UUxKcHRobnVtbGdpRGs0YldGRzF3cERTcl9GQUgzeTJGM3A1b1NPMFp0TWc2bllZeENRSC1fSkUxeVh2ZExFN0hvUkN2V1hCU09vek5OX19udzVnMzlOSzdoc2JuUnFFUTB4eFVKMTdCNk41YkdhanZMZTZINmxST21R0gHEAUFVX3lxTE8wQnlaVjhDNVVNejlWcTNFSGYxc280SVNMM0xlX2ZEbEFpb0k3THIzRzVNaXBWaGJEbTJNa05WY0ZaLWYyNFl5VmNQY2FCUnF5RDZVVEdfYTNKdlMtM1hGUFlXbnVzSUR5cklMaWtJbDBSUS1CNzFraUFidHN6ZU1IeU94aFNoakdzSnI1OXJPbXJFc1lkWklWckFHQ1NYUlVsV1ZvTS1GMUgtT0MxMEZkeGtZWWFZV21qbm5taUNIc2tzUVA?oc=5",
-      "time_ago": "17 hours ago",
-      "category": "government",
-      "image": "assets/logo-court.svg"
-    },
-    {
-      "title": "Exams and Deadlines This Week: 28 December to 3 January",
-      "source": "AglaSem News",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTGxGbl96NUlKdnpZYW9HRE5tX1RGVjI1R09pQTRIZVVqS29YcGdldGdFME1qeFMwV1NxbllHX1Z4aGkwOVluUTgzY0M2bXo5WmU4Z1NqQmFqMG1YOU5Wa2FzUWNsLWJXajBmTmFDOHNma0dGeXNzMFkxWTBzMXZTUTFJZm8?oc=5",
-      "time_ago": "14 hours ago",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
       "title": "JKSSB SI Recruitment 2026: 274 Posts, Apply From Jan 22",
       "source": "AglaSem News",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ic2g0XzFvYXcwM0I1aDdYN3JnaEJ1bEg2RmlSLUtmaWh3YWFxanlzRG9QTGRQbjBCSHJqLWZTRHJUMnFNZTZaYjRuNmVHalZkRjhRano5di1MSDk5RlVrR2U3V3ZBM3kxNlEwZGMzZV9id19FWUZnbExCQVI?oc=5",
       "time_ago": "20 hours ago",
-      "category": "government",
-      "image": "assets/logo-police.png"
-    },
-    {
-      "title": "MP Police ASI & HC Final Result 2026 Out at esb.mp.gov.in, Download Merit PDF",
-      "source": "Adda247",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQejdZelJ6OTg5NFc5VHlrUnJtS2JVYktlZ0Q2M2NkNGd6TFU2R1hVenFSUDk1d1ZEeUtFamhqZi1JUC01MWNxby1fOG05Tkt1TExnaHEtY0dxNVZNS3lFbkJ5TUtxakF6el9pYks4bVJNNnhfUzZGeWY1LUFQLXBtTFRHWEo?oc=5",
-      "time_ago": "Yesterday",
       "category": "government",
       "image": "assets/logo-police.png"
     },
@@ -4344,7 +4480,7 @@
       "title": "2027 to be observed as Year of Youth: 2028 as Year of Women; CM announces, UCC to be implemented from Janua...",
       "source": "Bhaskar English",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLWZ0MWJOQ3hkRzBUQWo1TG80czBWcjEyTW1oVHgxU0lsYjNVNDVRTUllZFdrRjhVLW84cmxHdE5jR2plWTVQZEZ0eTRscTN4YmtMSDRpUTNPel9iME5hbWNrOU8zZzRWdWFxNFBvV2NhOUFGS0J3XzM2LWVwV1NhRUlLNnh3eEFUQThvWm9Ic2RBNng5dlFQMV9sOVNsSG1Vb3FNYzV1ak1qQk10eGE3eEpGYzRLRWRkWWFTUGhoSDF2TG5fS3RIbl83dmtWd9IB0wFBVV95cUxOekpLdkg3RGd0eEYxdF9TREw1NnNxb2xxTnJKaElFczlPaWtCdmp6ZXJfMDNua3dCNXF6Z3JXcEdmc252N2xFdFkwb1lLYWppbEdTWVhDYmpVbzFDaFREZmxYMHBTMUt3LWVvZlZsQkcyTEo3anhxN3laSWhmYmo1Q2lTVm5Oc3BNNEN0LWo2RTgtdmlFM3dxN3FZaF9UWUJ5Q0owQnZhOWhhT2QyRmVXREN5RG9FYTcxZ1R4emVwSjlJRlRRNE50c1o2QnlMekRhT01R?oc=5",
-      "time_ago": "21 hours ago",
+      "time_ago": "22 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -4384,7 +4520,7 @@
       "title": "South Korea's Party-Government-Youth Meeting Hears Call to Expand Youth Income Tax Deductions",
       "source": "파이낸셜뉴스",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1CaHBfYU5TWVMyRVJCQTVoU3JXbnh5MmpwUDdLQTRBYlN1a0VvMjBBSTB1bC03X2xOLWNUVVR0eGJ3cGNKSXdqZVBRV2VXQjJFbXpCc215amc?oc=5",
-      "time_ago": "50 minutes ago",
+      "time_ago": "59 minutes ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -4413,6 +4549,46 @@
       "image": "assets/parliament-hero-opt.jpg"
     },
     {
+      "title": "PM Modi launches nationwide HPV drive, unveils Rs. 17,000 crore projects in Ajmer",
+      "source": "DD News",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUThjaW5jeG1kaGhzbVBqc25jU0ZuREJhWEtWUDJaQ1gtRTB0aHJ3Z3BwZEl3VFdKajQ4VGNfZ1RFVlpaY0cxdHdfTjBoeXBQTFpNVjNlWFlJckxIOEttZ3dIbUVEd1h3TExBUk1Vd3JqWldVb2owTDhpX0JNaU5qVlI0R29xZERqYlpDbmw3WVRTNS1za0tMQkYzWQ?oc=5",
+      "time_ago": "Yesterday",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Welsh Labour proposes expanding Young Person’s Guarantee",
+      "source": "Herald.Wales",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU3VjajJGOExwVkhUR0Y2cDB2NzJWZ0JFTGlqeGYzMXNWc1V2U3FZaktnOHBfTmpmYW5sLWlLOVJ6dnI1SFUxLWdxQVpjZEdNR29SRWxvYU0xS2pWa0xBcE5acEVwRVRmRjZITkhNRzRsZHVSMUFmS2JHUUhBZW4tU2tIX3NHWHJYdm9iYzdqdVQxY1RocXc?oc=5",
+      "time_ago": "Yesterday",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Women’s Safety and Empowerment Top Priority for Uttarakhand Government: CM Pushkar Singh Dhami",
+      "source": "Indian Masterminds",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblhpN2x3UkQyMGlfem93WkprME1SVWg5VGdDNGhJQ1laa2RfcHpyWmY5eGY2UDVOM0ZsZC1JMmtNRkNVOG41YzRldDB3WGVWMGo0c0pqcUtNTGhUWU8xYi1tS0FldnpjNzZENkl4VFFZUy1RZXd4Yi1kbU1Bd1E1M1NNY09rSDg1VlVkbldVYWZIaUptYjlDc3VxaEZhdzRrZkxReDEwZzY?oc=5",
+      "time_ago": "23 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Tinubu Targets 95% Student Digital Literacy, Distributes 3,000 Devices In Ondo",
+      "source": "LEADERSHIP Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3hDbXlnTkZXZmJDTlJYYmtsSUtNWERiVWtuMHYxUXZialJtZ0ZvaTQ4RkZxeWlmOU1RQXhFaG1LY2pGTzVoaUx1eGkwSDlUSnlCYXpXZGhmRXp1YUJibmJWSDZwTnhHYVRJMWpULXFZcEFXM2Vxcm9HR3FWeUJxTnpmc3VSXzRlRlJPZ2FQazE1eFdKZEdnNkZVWThBZ28?oc=5",
+      "time_ago": "12 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "Graduate Unemployment: FG Challenges Universities To Turn Students Into Entrepreneurs",
+      "source": "LEADERSHIP Newspapers",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObFR3Sl9tb3dhZFJEUXNNa25uVDNwS3ZGMlQ2NlZZbWY1V3UwSS1HYUNCZmQ4TmRUbUJ0WWtXYmUtb2FKRE5fRlctWXRodTh6TjZFUXN6MWIydnp6bTBaUGl3a1ZOWXdXbjFCeXJ4cFhBdG9jTUstU0FkS3pTaUE3OGcwX1V2a1hlYVI4NEhoMkI1dWlVZXJaR05DMElCVHgxcXhSX2QwSS1MQjg?oc=5",
+      "time_ago": "20 hours ago",
+      "category": "government",
+      "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
       "title": "Salaga North MP outlines development agenda, seeks second term",
       "source": "MyJoyOnline",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMW9md1BmdmRXWUl0TlVyNUdoUFJqWnhIczRwTUlybG90X1JsWEU0bU1MNzhYc3hMYVdhM3ViTEZxMFNpY2RaYklqaExTTllQaVJ3SkJuZ0lTUDFrSEFNbDNOdWxZaW5CMDNnc2lUd0FDR1RTLS1Qc01INXdtRnl2eEtaeU5sdzFQdHNBV0tfY2toSVgz?oc=5",
@@ -4425,30 +4601,6 @@
       "source": "Fiji Sun",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVTBNaGtJd3FYMkU1NlN5SUVfMG9JcUVpWmdkSTNmMmZfN2FuYURVc0FYYzhtMmVYeFNiSXIwX1dzUG1kc0o3b2tBRWx4OFp6c0VHVlRjeS0wajM3UXBUUk5jMUprYzk2cjI0TXVqREtpWXNYUkNZSEo0TW9EZHZ4aTBKcGxSdU96TVZvMFJOQVpuenVjSWxGNFZCS1lxZEQ0?oc=5",
       "time_ago": "Yesterday",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "Women’s Safety and Empowerment Top Priority for Uttarakhand Government: CM Pushkar Singh Dhami",
-      "source": "Indian Masterminds",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOblhpN2x3UkQyMGlfem93WkprME1SVWg5VGdDNGhJQ1laa2RfcHpyWmY5eGY2UDVOM0ZsZC1JMmtNRkNVOG41YzRldDB3WGVWMGo0c0pqcUtNTGhUWU8xYi1tS0FldnpjNzZENkl4VFFZUy1RZXd4Yi1kbU1Bd1E1M1NNY09rSDg1VlVkbldVYWZIaUptYjlDc3VxaEZhdzRrZkxReDEwZzY?oc=5",
-      "time_ago": "22 hours ago",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "Tinubu Targets 95% Student Digital Literacy, Distributes 3,000 Devices In Ondo",
-      "source": "LEADERSHIP Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN3hDbXlnTkZXZmJDTlJYYmtsSUtNWERiVWtuMHYxUXZialJtZ0ZvaTQ4RkZxeWlmOU1RQXhFaG1LY2pGTzVoaUx1eGkwSDlUSnlCYXpXZGhmRXp1YUJibmJWSDZwTnhHYVRJMWpULXFZcEFXM2Vxcm9HR3FWeUJxTnpmc3VSXzRlRlJPZ2FQazE1eFdKZEdnNkZVWThBZ28?oc=5",
-      "time_ago": "11 hours ago",
-      "category": "government",
-      "image": "assets/parliament-hero-opt.jpg"
-    },
-    {
-      "title": "Graduate Unemployment: FG Challenges Universities To Turn Students Into Entrepreneurs",
-      "source": "LEADERSHIP Newspapers",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObFR3Sl9tb3dhZFJEUXNNa25uVDNwS3ZGMlQ2NlZZbWY1V3UwSS1HYUNCZmQ4TmRUbUJ0WWtXYmUtb2FKRE5fRlctWXRodTh6TjZFUXN6MWIydnp6bTBaUGl3a1ZOWXdXbjFCeXJ4cFhBdG9jTUstU0FkS3pTaUE3OGcwX1V2a1hlYVI4NEhoMkI1dWlVZXJaR05DMElCVHgxcXhSX2QwSS1MQjg?oc=5",
-      "time_ago": "20 hours ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
     },
@@ -4472,9 +4624,17 @@
       "title": "MP declares 2027 Women’s Year, UCC to take effect from Jan 1",
       "source": "Daijiworld",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXSmFadnVtQ0c5LXFXTVFVZUdoakxKZmFIb2IxUFo5Q0tvUTRoSTBHTXU3b3J3THQzRUFUQWcwNnlfazNzWVhKZmoyTnpjcjFYM0FGWlA2WlFfaXhYZFVUOWNpaEQ?oc=5",
-      "time_ago": "29 minutes ago",
+      "time_ago": "39 minutes ago",
       "category": "government",
       "image": "assets/parliament-hero-opt.jpg"
+    },
+    {
+      "title": "National Youth Day 2027 on January 12: History, Significance and Swami Vivekananda's Legacy",
+      "source": "Dainik Jagran MP CG",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbTY0OWYwQlFIdkRvN3lfdXZxTVBBcGlQRU1Vd0xQeGpNXzFob3NNMFY2b3BVVzdMWE5NanhWbHoxTkJ4SFRNYzVzMGtGQTl3cWhvVFkzRGEzUUh6OFBnSDRmYUhwUW9lR21GbU13dk5kUzZqLUNSZVZMMkJhWmw2eEt4cjhESkRUanhadWsxZHQ2b05SZ201SXRtQ0N3bXA3S0g2QXAwQUIwWlMwYlJwZWRJSVhlaEYyVVg1WXJRZw?oc=5",
+      "time_ago": "6 minutes ago",
+      "category": "government",
+      "image": "assets/logo-upsc.png"
     },
     {
       "title": "MP: BJP plans intensified tribal outreach, focuses on youth and local issues",
