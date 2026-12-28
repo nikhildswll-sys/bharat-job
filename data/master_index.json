@@ -4180,6 +4180,161 @@
     "status": "Admit Card Out"
   },
   {
+    "id": "ongc-apprentice-2026",
+    "slug": "ongc-apprentice-2026",
+    "source_url": "https://sarkariresult.com.cm/ongc-apprentice-2026/",
+    "category_id": "results",
+    "title": "ONGC Apprentice Result 2026",
+    "short_title": "ONGC Apprentice Result 2026",
+    "organization": "ONGC Apprentice Result 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Oil and Natural Gas Corporation Limited (ONGC),has released theResult / Merit Listonofficial websitefor the recruitment ofApprentice Posts.This recruitment is for3047positions.ONGC Application Formwas started on29 October 2026& the candidates were apply till the20 November 2026. Minimum age required is18 Years & The Maximum Age Is 24 Years as on 29 November 2026.Candidates must check the complete details forONGC Apprentice Recruitment 2026.which has given below.(Advt. No. : ONGC/APPR/1/2026)",
+    "total_vacancies": "3047 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "29 October 2026",
+      "Online Apply Last Date": "20 November 2026",
+      "Last Date For Fee Payment": "20 November 2026",
+      "Merit List": "26 December 2026 Available Now"
+    },
+    "application_fee": {
+      "No Fee For All Candidates": "₹ 00/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "24 Years",
+      "Born Between": "06/11/2002 and 06/11/2008",
+      "Age Rule": "ONGC provides age relaxation for the Apprentice position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Trade / Diploma / Graduate Apprentice Posts",
+        "total": "3047",
+        "eligibility": "Candidates must have completed 10th, ITI, Diploma, or Graduation in the relevant field. Check Trade Wise Full Details… Click Here"
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Merit List Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply For (Trade Apprentice)",
+          "text": "Click Here",
+          "url": "https://www.apprenticeshipindia.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Apply For (Graduate / Tech. Apprentice)",
+          "text": "Click Here",
+          "url": "https://nats.education.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Advertisement021126.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Result",
+          "text": "Click Here",
+          "url": "https://ongcindia.com/web/eng/career/apprenticeship-opportunities",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of ONGC",
+          "text": "Click Here",
+          "url": "https://ongcindia.com/web/eng",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "ONGC Official Website",
+          "text": "Click Here",
+          "url": "https://ongcindia.com/web/eng",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Oil and Natural Gas Corporation Limited (ONGC),",
+        "text": "Click Here",
+        "url": "https://ongcindia.com/web/eng",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "official website of ONGC",
+        "text": "Click Here",
+        "url": "https://ongcindia.com/web/eng",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Result",
+        "text": "Click Here",
+        "url": "https://ongcindia.com/web/eng/career/apprenticeship-opportunities",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply For (Trade Apprentice)",
+        "text": "Click Here",
+        "url": "https://www.apprenticeshipindia.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply For (Graduate / Tech. Apprentice)",
+        "text": "Click Here",
+        "url": "https://nats.education.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Advertisement021126.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "ONGC Official Website",
+        "text": "Click Here",
+        "url": "https://ongcindia.com/web/eng",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
+    "status": "Result Declared"
+  },
+  {
     "id": "mp-police-hc-and-asi-2026",
     "slug": "mp-police-hc-and-asi-2026",
     "source_url": "https://sarkariresult.com.cm/mp-police-hc-and-asi-2026/",
@@ -10393,197 +10548,6 @@
         "label": "Check Official Notification",
         "text": "Download PDF",
         "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Forest_Service_Examination_2026_Dated_31_12_2025.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "MPPSC Official Website",
-        "text": "Click Here",
-        "url": "https://mppsc.mp.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared"
-  },
-  {
-    "id": "mppsc-adpo-2026",
-    "slug": "mppsc-adpo-2026",
-    "source_url": "https://sarkariresult.com.cm/mppsc-adpo-2026/",
-    "category_id": "results",
-    "title": "MPPSC ADPO Result 2026",
-    "short_title": "MPPSC ADPO Result 2026",
-    "organization": "MPPSC ADPO Result 2026",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Madhya Pradesh Public Service Commission (MPPSC)has releasedthe Resulton its official website for the recruitment ofAssistant District Prosecution Officer (ADPO) posts. The exam was conducted on01 November 2026,and the last date to submit the application form was24 July 2026.Candidates can also check theirResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. : 03/2026)",
-    "total_vacancies": "107 Post",
-    "important_dates": {
-      "Online Apply Start Date": "10 July 2026",
-      "Online Apply Last Date": "24 July 2026",
-      "Last Date For Fee Payment": "24 July 2026",
-      "Correction Last Date": "26 July 2026",
-      "Late Fee Payment (Rs. 3000) With Last Date": "25 – 31 July 2026",
-      "Late Fee Payment (Rs. 25000) With Last Date": "01 August – 23 September 2026",
-      "Exam Date": "01 November 2026",
-      "Admit Card": "21 October 2026",
-      "Result Date": "22 December 2026 Available Now"
-    },
-    "application_fee": {
-      "General, Other State": "₹ 500/",
-      "MP Reserve Category": "₹ 250/",
-      "Portal Charge Extra": "₹ 40/",
-      "Correction Charge": "₹ 50/"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "40 Years",
-      "Age Rule": "MPPSC provides age relaxation for the ADPO position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "MPPSC ADPO",
-        "total": "107 Post",
-        "eligibility": "Candidates must have a Bachelor’s Degree in Law (LLB) from a recognized university in India. Check Official Notification For More Details."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Exam Personal Interview Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/PO26/Declaration.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Corrigendum_ADPPO_Exam_2026_Dated_07_09_2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Form Re-Open Notice",
-          "text": "Download PDF",
-          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_ADPPO_Exam_2026_Dated_03_08_2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_ADPO_Exam_2026_Dated_10_03_2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/AdmitCard/PO26Login.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download Result",
-          "text": "Download PDF",
-          "url": "https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Result Notice",
-          "text": "Download PDF",
-          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "MPPSC Official Website",
-          "text": "Click Here",
-          "url": "https://mppsc.mp.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Madhya Pradesh Public Service Commission (MPPSC)",
-        "text": "Click Here",
-        "url": "https://mppsc.mp.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Result",
-        "text": "Download PDF",
-        "url": "https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Result Notice",
-        "text": "Download PDF",
-        "url": "https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/AdmitCard/PO26Login.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://mppsc.mp.gov.in/uploads/advertisement/Corrigendum_ADPPO_Exam_2026_Dated_07_09_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/PO26/Declaration.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Form Re-Open Notice",
-        "text": "Download PDF",
-        "url": "https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_ADPPO_Exam_2026_Dated_03_08_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_ADPO_Exam_2026_Dated_10_03_2026.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
@@ -17078,6 +17042,197 @@
     "org": "Bank of Baroda",
     "vac": "Official Exam Scheme & Pattern PDF",
     "qualification": "Detailed Subject-Wise Syllabus, Exam Scheme, Marks Distribution & Negative Marking Rules Included."
+  },
+  {
+    "id": "mppsc-adpo-2026",
+    "slug": "mppsc-adpo-2026",
+    "source_url": "https://sarkariresult.com.cm/mppsc-adpo-2026/",
+    "category_id": "results",
+    "title": "MPPSC ADPO Result 2026",
+    "short_title": "MPPSC ADPO Result 2026",
+    "organization": "MPPSC ADPO Result 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Madhya Pradesh Public Service Commission (MPPSC)has releasedthe Resulton its official website for the recruitment ofAssistant District Prosecution Officer (ADPO) posts. The exam was conducted on01 November 2026,and the last date to submit the application form was24 July 2026.Candidates can also check theirResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. : 03/2026)",
+    "total_vacancies": "107 Post",
+    "important_dates": {
+      "Online Apply Start Date": "10 July 2026",
+      "Online Apply Last Date": "24 July 2026",
+      "Last Date For Fee Payment": "24 July 2026",
+      "Correction Last Date": "26 July 2026",
+      "Late Fee Payment (Rs. 3000) With Last Date": "25 – 31 July 2026",
+      "Late Fee Payment (Rs. 25000) With Last Date": "01 August – 23 September 2026",
+      "Exam Date": "01 November 2026",
+      "Admit Card": "21 October 2026",
+      "Result Date": "22 December 2026 Available Now"
+    },
+    "application_fee": {
+      "General, Other State": "₹ 500/",
+      "MP Reserve Category": "₹ 250/",
+      "Portal Charge Extra": "₹ 40/",
+      "Correction Charge": "₹ 50/"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "40 Years",
+      "Age Rule": "MPPSC provides age relaxation for the ADPO position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "MPPSC ADPO",
+        "total": "107 Post",
+        "eligibility": "Candidates must have a Bachelor’s Degree in Law (LLB) from a recognized university in India. Check Official Notification For More Details."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Personal Interview Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/PO26/Declaration.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Corrigendum_ADPPO_Exam_2026_Dated_07_09_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Form Re-Open Notice",
+          "text": "Download PDF",
+          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_ADPPO_Exam_2026_Dated_03_08_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_ADPO_Exam_2026_Dated_10_03_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/AdmitCard/PO26Login.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Result",
+          "text": "Download PDF",
+          "url": "https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Result Notice",
+          "text": "Download PDF",
+          "url": "https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "MPPSC Official Website",
+          "text": "Click Here",
+          "url": "https://mppsc.mp.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Madhya Pradesh Public Service Commission (MPPSC)",
+        "text": "Click Here",
+        "url": "https://mppsc.mp.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Download PDF",
+        "url": "https://mppsc.mp.gov.in/uploads/files/Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Result Notice",
+        "text": "Download PDF",
+        "url": "https://mppsc.mp.gov.in/uploads/advertisement/Caveat_Vigyapti_Written_Exam_Result_ADPPO_Exam_2026_Dated_22_12_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/AdmitCard/PO26Login.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://mppsc.mp.gov.in/uploads/advertisement/Corrigendum_ADPPO_Exam_2026_Dated_07_09_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://mppsc.mponline.gov.in/Portal/Examinations/MPPSC/2026/PO26/Declaration.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Form Re-Open Notice",
+        "text": "Download PDF",
+        "url": "https://mppsc.mp.gov.in/uploads/advertisement/Vigyapti_ADPPO_Exam_2026_Dated_03_08_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_ADPO_Exam_2026_Dated_10_03_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "MPPSC Official Website",
+        "text": "Click Here",
+        "url": "https://mppsc.mp.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
   },
   {
     "id": "canara-bank-apprentice-2026",
@@ -94917,146 +95072,6 @@
       }
     ],
     "status": "Admit Card Out"
-  },
-  {
-    "id": "ongc-apprentice-2026",
-    "slug": "ongc-apprentice-2026",
-    "source_url": "https://sarkariresult.com.cm/ongc-apprentice-2026/",
-    "category_id": "latest_jobs",
-    "title": "ONGC Apprentice Recruitment 2026",
-    "short_title": "ONGC Apprentice Online Form 2026",
-    "organization": "ONGC Apprentice",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Oil and Natural Gas Corporation Limited (ONGC),has released a notification onofficial websitefor the recruitment ofApprentice Posts.This recruitment is for3047positions.ONGC Application Formhas been started on29 October 2026& the candidates can apply till the20 November 2026. Minimum age required is18 Years & The Maximum Age Is 24 Years as on 29 November 2026.Candidates must check the complete details forONGC Apprentice Recruitment 2026.which has given below.(Advt. No. : ONGC/APPR/1/2026)",
-    "total_vacancies": "3047 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "29 October 2026",
-      "Online Apply Last Date": "20 November 2026",
-      "Last Date For Fee Payment": "20 November 2026",
-      "Merit List": "15 December 2026"
-    },
-    "application_fee": {
-      "No Fee For All Candidates": "₹ 00/"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "24 Years",
-      "Born Between": "06/11/2002 and 06/11/2008",
-      "Age Rule": "ONGC provides age relaxation for the Apprentice position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Trade / Diploma / Graduate Apprentice Posts",
-        "total": "3047",
-        "eligibility": "Candidates must have completed 10th, ITI, Diploma, or Graduation in the relevant field. Check Trade Wise Full Details… Click Here"
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Merit List Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply For (Trade Apprentice)",
-          "text": "Click Here",
-          "url": "https://www.apprenticeshipindia.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Apply For (Graduate / Tech. Apprentice)",
-          "text": "Click Here",
-          "url": "https://nats.education.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Advertisement021126.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of ONGC",
-          "text": "Click Here",
-          "url": "https://ongcindia.com/web/eng",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "ONGC Official Website",
-          "text": "Click Here",
-          "url": "https://ongcindia.com/web/eng",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Oil and Natural Gas Corporation Limited (ONGC),",
-        "text": "Click Here",
-        "url": "https://ongcindia.com/web/eng",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "official website of ONGC",
-        "text": "Click Here",
-        "url": "https://ongcindia.com/web/eng",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Apply For (Trade Apprentice)",
-        "text": "Click Here",
-        "url": "https://www.apprenticeshipindia.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply For (Graduate / Tech. Apprentice)",
-        "text": "Click Here",
-        "url": "https://nats.education.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/Advertisement021126.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "ONGC Official Website",
-        "text": "Click Here",
-        "url": "https://ongcindia.com/web/eng",
-        "is_pdf": false,
-        "is_official_portal": false
-      }
-    ],
-    "status": "Application Open"
   },
   {
     "id": "isro-ursc-various-post-2026",
