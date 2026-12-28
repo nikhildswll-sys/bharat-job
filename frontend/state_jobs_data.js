@@ -343,7 +343,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_date": "28/12/2628/12/2026",
         "title": "GSVM Medical College",
         "post_name": "GSVM Medical College Vacancy 2026 - 132 Professor, Associate Professor and More PostsGSVM Medical College Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 132 Posts",
+        "vacancies": "Professor, Associate Professor and More – 132 PostsAge: up to 68 | Pay: ₹1,20,000-2,20,000 a month",
         "qualification": "132 Posts",
         "last_date": "M.Phil/Ph.D",
         "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/notice-no-317.pdf",
