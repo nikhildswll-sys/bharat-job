@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "lic-hfl-junior-assistant-2027",
     "up-cm-kamal-yojana",
     "upsrtc-bus-conductor-2027",
     "rrb-group-d-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-district-arts-culture-officer-2026",
     "bpsc-exploration-excavation-officer-assistant-director-2026",
     "nabard-assistant-manager-2027",
-    "sbi-sco-rajbhasha-adhikari-2026",
-    "asrb-icar-technical-assistant-2026"
+    "sbi-sco-rajbhasha-adhikari-2026"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-cen-06-2026",
