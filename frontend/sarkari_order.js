@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "results": [
     "rrb-technician-result",
+    "rrb-ntpc-graduate-level-2026",
     "nta-ugc-net-december2026",
     "uiicl-ao-2026",
     "upessc-up-tgt-2026",
@@ -70,7 +71,6 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-stenographer-2026",
     "iim-cat-2026",
     "upsssc-veterinary-pharmacist-2026",
-    "rrb-ntpc-graduate-level-2026",
     "rrb-je-2026",
     "delhi-high-court-jja-2026",
     "rpsc-apo-19-2024",
