@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 6
+        "count": 5
     },
     "haryana": {
         "name": "Haryana",
@@ -874,23 +874,6 @@ window.ROZGAR_STATE_JOBS = [
         "qualification": "36 Posts",
         "last_date": "B.Sc, B.Tech/B.E",
         "notification_url": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
-        "apply_url": "https://www.mponline.gov.in/portal/",
-        "status": "Application Open"
-    },
-    {
-        "id": "mp-mprdc-25-11-2625-11-2026",
-        "state_id": "mp",
-        "state_name": "Madhya Pradesh",
-        "state_badge": "MP",
-        "state_color": "emerald",
-        "official_portal": "https://esb.mp.gov.in",
-        "post_date": "25/11/2625/11/2026",
-        "title": "MPRDC",
-        "post_name": "MPRDC Vacancy 2026 - 30 Computer Technician, Manager and More PostsMPRDC Vacancy 2026",
-        "vacancies": "Computer Technician, Manager and More – 30 PostsPay: ₹32,800-1,77,500 a month",
-        "qualification": "30 Posts",
-        "last_date": "B.Tech/B.E, Diploma",
-        "notification_url": "https://www.mponline.gov.in/portal/",
         "apply_url": "https://www.mponline.gov.in/portal/",
         "status": "Application Open"
     },

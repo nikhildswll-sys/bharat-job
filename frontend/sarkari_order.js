@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "up-cm-kamal-yojana",
     "upsrtc-bus-conductor-2027",
     "rrb-group-d-2027",
     "up-police-constable",
@@ -15,7 +16,6 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-wr-apprentice-2027",
     "allahabad-high-court-uphjs-2027",
     "indian-navy-102-b-tech-july-2027",
-    "up-cm-kamal-yojana",
     "indian-army-ssc-technical-69th-women-oct2027",
     "indian-army-ssc-technical-69th-men-oct27",
     "indian-navy-ssc-officer-january-2028-batch",
@@ -28,11 +28,11 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-cen-06-2026",
-    "ibps-clerk-16th-2026",
-    "ssc-chsl-sep-2026",
     "upsc-principal-2026",
+    "ssc-chsl-sep-2026",
     "railway-rrb-je-03-2018",
     "upsssc-inter-12th-level-2026",
+    "ibps-clerk-16th-2026",
     "cisf-paramadical-june-2026",
     "rrb-section-controller-04-2025",
     "supreme-court-junior-court-attendant-2026",
@@ -106,8 +106,8 @@ window.SARKARI_SLUG_ORDER = {
     "2026-bank-of-baroda-lbo-aug26"
   ],
   "admission": [
-    "bseb-deled",
     "up-cm-kamal-yojana",
+    "bseb-deled",
     "nta-cmat",
     "kvs-class-1",
     "nta-jee-mains-session-i",
