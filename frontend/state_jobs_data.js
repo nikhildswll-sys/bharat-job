@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-cmo-ghazipur-29-12-2629-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "29/12/2629/12/2026",
+        "title": "CMO Ghazipur",
+        "post_name": "CMO Ghazipur Vacancy 2026 - 57 ASHA, Urban ASHA PostsCMO Ghazipur Vacancy 2026",
+        "vacancies": "ASHA, Urban ASHA – 57 PostsAge: 20-45",
+        "qualification": "57 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdn.s3waas.gov.in/s3f2fc990265c712c49d51a18a32b39f0c/uploads/2026/12/17985518537285.pdf",
+        "apply_url": "https://ghazipur.nic.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-district-programme-officer-unnao-29-12-2629-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -552,23 +569,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "-",
         "notification_url": "https://srlm.up.gov.in/site/writereaddata/UploadNews/pdf/UPSRLMVacancyNotification4th.pdf",
         "apply_url": "http://www.srlm.up.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-pgich-noida-16-12-2616-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "16/12/2616/12/2026",
-        "title": "PGICH Noida",
-        "post_name": "PGICH Noida Vacancy 2026 - 74 Professor, Associate Professor and More PostsPGICH Noida Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 74 Posts",
-        "qualification": "74 Posts",
-        "last_date": "DM, DNB, M.Ch, MS/MD",
-        "notification_url": "https://pgich.edu.in/upload/recruitment/adv/9212_Advt.no._35_to_56_for_Regular_Faculty_2026.pdf",
-        "apply_url": "https://www.pgich.edu.in",
         "status": "Application Open"
     },
     {
