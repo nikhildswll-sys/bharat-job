@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-district-arts-culture-officer-2026"
   ],
   "admit_cards": [
+    "rrb-ntpc-graduate-level-2026",
     "sscjht",
     "railway-rrb-ntpc-ug-level-07-2026",
     "rrb-ntpc-graduate-cen-06-2026",
@@ -43,7 +44,6 @@ window.SARKARI_SLUG_ORDER = {
     "isro-sdsc-shar-various-post-2026",
     "nta-swayam-2026-2",
     "cbse-group-abc-2025",
-    "rrb-ntpc-graduate-level-2026",
     "sidbi-asst-manager-nov23",
     "bihar-board-2027",
     "ukpsc-lower-pcs-2026",
