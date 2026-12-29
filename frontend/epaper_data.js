@@ -246,85 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6138831716109243306",
-      "category": "Jobs & Recruitment Desk",
-      "title": "OPTCL Recruitment 2026: Short Notice Out for 229 Posts, Check All Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "OPTCL Recruitment 2026: Short Notice Out for 229 Posts, Check All Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 13 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7871231207823635258",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 17 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2623499839392220543",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UKSSSC Police Constable Recruitment 2026: Apply Online Closing Soon for 1694 Posts, Check Eligibility & Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UKSSSC Police Constable Recruitment 2026: Apply Online Closing Soon for 1694 Posts, Check Eligibility & Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 15 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-493720970308725442",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Gujarat High Court Recruitment 2026: Apply Online Begins for 237 Stenographer & Translator Vacancies, Check Direct Link Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Gujarat High Court Recruitment 2026: Apply Online Begins for 237 Stenographer & Translator Vacancies, Check Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 18 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-122861952664231252",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KSFES Recruitment 2026: Apply Online Last Date for 490 Vacancies Tomorrow, Check Eligibility Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "KSFES Recruitment 2026: Apply Online Last Date for 490 Vacancies Tomorrow, Check Eligibility Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3292824696657569831",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Madras High Court Recruitment 2026 Notification Out: Apply Online Begins for 143 Vacancies, Check Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Madras High Court Recruitment 2026 Notification Out: Apply Online Begins for 143 Vacancies, Check Eligibility. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3069361575050329772",
+      "id": "art-top-4554203932387637706",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Nagpur Bio Medical Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +259,85 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1680868915822512168",
+      "id": "art-top-578867484429075051",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPIGR Recruitment 2026 – Apply Online for 8 Steno Typist, Assistant Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPIGR Recruitment 2026 – Apply Online for 8 Steno Typist, Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6839987952738940930",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Delhi Research Associate (Centre for Applied Research in Electronics) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Delhi Research Associate (Centre for Applied Research in Electronics) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6907159359650766132",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6657165271444896428",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ILBS Recruitment 2026 – Walkin for 2 Lab Technician, Nurse Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ILBS Recruitment 2026 – Walkin for 2 Lab Technician, Nurse Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-126836221582985811",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RIMS Associate Professor Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RIMS Associate Professor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8585910223060583808",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIHE Recruitment 2026: 3 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIHE Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 13 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-6004119168403426109",
       "category": "Admit Cards & Exam Desk",
       "title": "ACCCEE 2027 Admit Card Released, Download PDF at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1856342363453765288",
+      "id": "art-edt-4018276225931148578",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3368871007310014102",
+      "id": "art-edt-3565095938163759260",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4484348960179091947",
+      "id": "art-edt-8392841906554042794",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 8 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-7444185303350639891",
+      "id": "art-edt-6667327294625247719",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5854626647585572477",
+      "id": "art-edt-7003685742440618484",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit card releasing today; check exam dates",
       "tag": "REPORTED",
@@ -409,31 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4635938290058998733",
-      "category": "Economy & Industry Hiring",
-      "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "How AI and silent layoffs reshaped India's hiring landscape in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3853623424759291150",
-      "category": "Economy & Industry Hiring",
-      "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3338845747459759218",
+      "id": "art-eco-3240359397438781496",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -445,7 +421,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8785009877079457292",
+      "id": "art-eco-8964677619734588069",
+      "category": "Economy & Industry Hiring",
+      "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "How AI and silent layoffs reshaped India's hiring landscape in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5934501072994852016",
+      "category": "Economy & Industry Hiring",
+      "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld",
+      "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4553572910013793308",
       "category": "Economy & Industry Hiring",
       "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3392873557856043427",
-      "category": "Economy & Industry Hiring",
-      "title": "2026 was the year AI became everyone's colleague, not just a tech tool",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "2026 was the year AI became everyone's colleague, not just a tech tool. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 31 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-1683099785749384454",
+      "id": "art-eco-4320701894472860530",
       "category": "Economy & Industry Hiring",
       "title": "US-India Coal Deal Could Boost Panamax Employment",
       "tag": "REPORTED",
@@ -481,7 +469,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4546457520492190474",
+      "id": "art-eco-7680020372625242442",
+      "category": "Economy & Industry Hiring",
+      "title": "2026 was the year AI became everyone's colleague, not just a tech tool",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "2026 was the year AI became everyone's colleague, not just a tech tool. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 34 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-5357521925185951186",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8101508463557278580",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 54 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-2189420930820781523",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -493,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2801911567535705815",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3065376583787413190",
+      "id": "art-gov-6783628371352914898",
       "category": "Governance & Schemes Desk",
       "title": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3354999976122996867",
+      "id": "art-gov-3261611485277686260",
       "category": "Governance & Schemes Desk",
       "title": "Punjab PCS Recruitment: High Court Orders CBI Preliminary Inquiry Into PPSC Selection; Report Due by December 31",
       "tag": "CONFIRMED",
@@ -529,19 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5193375014842549555",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1438906191236719996",
+      "id": "art-gov-9059722233678422345",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
