@@ -246,7 +246,46 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3740345122099244094",
+      "id": "art-top-6211613757611313604",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ESIC Bengaluru Recruitment 2026 – Apply Online for 3 Visiting / Part-time Lecturer Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ESIC Bengaluru Recruitment 2026 – Apply Online for 3 Visiting / Part-time Lecturer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-9018759148095448121",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UoH Guest Faculty Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UoH Guest Faculty Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-248025735849136892",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SGPGIMS Project Technical Support III Recruitment 2026: 2 Posts, Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SGPGIMS Project Technical Support III Recruitment 2026: 2 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6167684186509412651",
       "category": "Jobs & Recruitment Desk",
       "title": "PBCWWB Accounts Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3586224200481416822",
+      "id": "art-top-4022982074920768333",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPKV Recruitment 2026 – Apply Offline for 2 Research Associate, Assistant Research Associate Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPKV Recruitment 2026 – Apply Offline for 2 Research Associate, Assistant Research Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5930280357450253104",
       "category": "Jobs & Recruitment Desk",
       "title": "CZA Deputy Inspector General Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,77 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CZA Deputy Inspector General Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 50 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6748730698731924577",
+      "id": "art-top-8669205318523974831",
       "category": "Jobs & Recruitment Desk",
-      "title": "SDAU Agricultural Assistant Recruitment 2026 – Walkin",
+      "title": "Central Bank of India-SUAPS Recruitment 2026 – Apply Offline for 9 Office Assistant, Watchman/Gardener and More Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "SDAU Agricultural Assistant Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Central Bank of India-SUAPS Recruitment 2026 – Apply Offline for 9 Office Assistant, Watchman/Gardener and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 5 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6648549827082553520",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SDAU Senior Research Fellow Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SDAU Senior Research Fellow Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2885280522968401685",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JKSSB Constable Telecom and Photographer Recruitment 2027 – Apply Online for 187 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JKSSB Constable Telecom and Photographer Recruitment 2027 – Apply Online for 187 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1377092979999371587",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NEEPCO Apprentice Recruitment 2026-27 – Apply Online for 140 Graduate Apprentice, Trade Apprentice and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NEEPCO Apprentice Recruitment 2026-27 – Apply Online for 140 Graduate Apprentice, Trade Apprentice and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1635218323878735467",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Nagpur Bio Medical Engineer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Nagpur Bio Medical Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7611268007845896502",
+      "id": "art-edt-1166666830595858251",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -349,7 +349,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4659252876786944298",
+      "id": "art-edt-6702469868435241225",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UCEED 2027 Admit Card on January 1; Check Details Candidates Must Verify After Downloading",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "UCEED 2027 Admit Card on January 1; Check Details Candidates Must Verify After Downloading. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 12 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-769329387356217730",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ACC January 2027 admit card out: NTA releases hall ticket; check exam date and direct link",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "ACC January 2027 admit card out: NTA releases hall ticket; check exam date and direct link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 28 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-5662506375214052068",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-1276398454583227450",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 admit card released, download hall ticket at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -361,19 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3343323712994120900",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5918778178172481940",
+      "id": "art-edt-281741571104710109",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit card releasing today; check exam dates",
       "tag": "REPORTED",
@@ -385,31 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7282059845513140550",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-4903946610522121356",
-      "category": "Admit Cards & Exam Desk",
-      "title": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6345435693645106741",
+      "id": "art-eco-5935257603146779865",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2890092623552104449",
+      "id": "art-eco-1896910054806447437",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-282807900450551715",
+      "id": "art-eco-7874702319645264389",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6726975448303394277",
-      "category": "Economy & Industry Hiring",
-      "title": "2026 was the year AI became everyone's colleague, not just a tech tool",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "2026 was the year AI became everyone's colleague, not just a tech tool. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1246398683349910725",
+      "id": "art-eco-7538909941891596556",
       "category": "Economy & Industry Hiring",
       "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5361995072576590264",
+      "id": "art-eco-3107040927206104278",
+      "category": "Economy & Industry Hiring",
+      "title": "2026 was the year AI became everyone's colleague, not just a tech tool",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "2026 was the year AI became everyone's colleague, not just a tech tool. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5541578615814628058",
       "category": "Economy & Industry Hiring",
       "title": "US-India Coal Deal Could Boost Panamax Employment",
       "tag": "REPORTED",
@@ -481,43 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4728669037301270888",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8424385123736053090",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-437365239120396638",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-202896754833576818",
+      "id": "art-gov-8905126237035143007",
       "category": "Governance & Schemes Desk",
       "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -529,7 +493,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4165532859243827059",
+      "id": "art-gov-6397501453355614939",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6414855747593175124",
+      "category": "Governance & Schemes Desk",
+      "title": "FSSAI Recruitment 2027 Notification Out for 34 Group A Posts, Apply Online From 2 Jan",
+      "tag": "CONFIRMED",
+      "sources": "Bankersadda",
+      "body": "FSSAI Recruitment 2027 Notification Out for 34 Group A Posts, Apply Online From 2 Jan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Bankersadda",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8448195054075068427",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-998611450204591498",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3506156114827337936",
+      "id": "art-gov-1259268212305376130",
       "category": "Governance & Schemes Desk",
-      "title": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 19 hours ago"
+        "Source: Adda247",
+        "Update: 6 hours ago"
       ]
     }
   ]
