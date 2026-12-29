@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-district-arts-culture-officer-2026"
   ],
   "admit_cards": [
+    "sscjht",
     "railway-rrb-ntpc-ug-level-07-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "upessc-up-tgt-07-2026",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-71th-2026",
     "railway-rrb-station-master-2026",
     "ctet-december-2024",
-    "rpsc-apo-19-2024",
-    "rssb-cet-graduate-level-july26"
+    "rpsc-apo-19-2024"
   ],
   "results": [
     "upsssc-junior-assistant-2026",
@@ -58,7 +58,6 @@ window.SARKARI_SLUG_ORDER = {
     "upcisb-cooperative-bank-2026",
     "cisf-asi-paramedical-staff-2026",
     "bsf-hcm-asi-steno-2025",
-    "sscjht",
     "rrb-technician-result",
     "rrvunl-je-junior-assistant-2026",
     "nta-ugc-net-december2026",
@@ -77,11 +76,11 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-aa-auditor-03-exam-2024",
     "upsssc-pharmacist-01-2026",
     "upsssc-leo-2026",
-    "patna-hc-computer-operator-2026"
+    "patna-hc-computer-operator-2026",
+    "ssc-stenographer-2026"
   ],
   "answer_keys": [
     "cisf-asi-paramedical-staff",
-    "ssc-jht",
     "nta-ugc-net-december-2026",
     "haryana-htet-online-form",
     "supreme-court-junior-court-attendant",
@@ -94,7 +93,8 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-veterinary-pharmacist",
     "upsssc-leo",
     "upsssc-computer-operator",
-    "up-pgt-teacher"
+    "up-pgt-teacher",
+    "rssb-cet-12th-level"
   ],
   "syllabus": [
     "ctet-september",
