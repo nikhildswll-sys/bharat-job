@@ -2165,7 +2165,7 @@
     "organization": "OICL Administrative Officer",
     "post_date": "",
     "update_date": "",
-    "short_info": "Oriental Insurance Company Limited (OICL),has released ashort noticeon itsofficial websitefor the recruitment ofAdministrative Officer Posts.This recruitment is for596 posts.OICLApplication Form will start on29 December 2026& the candidates can apply until12 January 2027.The Minimum age required is21 Years& The Maximum Age Is30 Yearsas on31 December 2026.Candidates must check the complete details forOICL Administrative Officer Recruitment 2027which has given below.",
+    "short_info": "Oriental Insurance Company Limited (OICL),has released ashort noticeon itsofficial websitefor the recruitment ofAdministrative Officer Posts.This recruitment is for596 posts.OICLApplication Form has started on29 December 2026& the candidates can apply until12 January 2027.The Minimum age required is21 Years& The Maximum Age Is30 Yearsas on31 December 2026.Candidates must check the complete details forOICL Administrative Officer Recruitment 2027which has given below.",
     "total_vacancies": "596 Posts",
     "important_dates": {
       "Online Apply Start Date": "26 December 2026",
@@ -2203,8 +2203,24 @@
     "how_to_apply": [],
     "selection_procedure": "Tier-I Written Exam Tier-II Written Exam Personal Interview Document Verification Medical Examination",
     "important_links": {
-      "apply_online": [],
-      "download_notification": [],
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://ibpsreg.ibps.in/oiclaoapr26/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
       "download_admit_card": [],
       "download_answer_key": [],
       "download_result": [],
@@ -2244,10 +2260,24 @@
         "is_official_portal": true
       },
       {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/oiclaoapr26/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
         "label": "Check Short Notice",
         "text": "Click Here",
         "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/OICL-AO-Recruitment-2026-Short-Notification.webp",
         "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://oicl-cms-media.s3.ap-south-1.amazonaws.com/ADVERTISEMENT_DR_AO_EXERCISE_2026_GENERALIST_and_SPECIALIST_fdadabfddd.pdf",
+        "is_pdf": true,
         "is_official_portal": false
       },
       {
