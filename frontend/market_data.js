@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "30 Dec 2026 | 03:41 AM IST",
+    "timestamp": "30 Dec 2026 | 03:51 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -90,25 +90,25 @@ window.ROZGAR_MARKET = {
             "symbol": "C$",
             "rate": 64.95,
             "change": "-0.15",
-            "percent": "-0.23%",
+            "percent": "-0.22%",
             "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.88,
-            "change": "+0.14",
-            "percent": "+0.23%",
+            "rate": 60.85,
+            "change": "+0.11",
+            "percent": "+0.18%",
             "is_up": true
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 71.96,
+            "rate": 71.95,
             "change": "+0.12",
-            "percent": "+0.17%",
+            "percent": "+0.16%",
             "is_up": true
         },
         {
