@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 8
+        "count": 9
     }
 };
 
@@ -1436,6 +1436,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.B.A, BCA, B.Com, B.Sc",
         "notification_url": "https://ranchiuniversity.ac.in/assets/notification/advertisement-online-applications-graduate-apprenticeship-training-ranchi-university.pdf",
         "apply_url": "https://ranchiuniversity.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-esic-haridwar-29-12-2629-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "29/12/2629/12/2026",
+        "title": "ESIC Haridwar",
+        "post_name": "ESIC Haridwar Vacancy 2026 - 140 Professor, Assistant Professor and More PostsESIC Haridwar Vacancy 2026",
+        "vacancies": "Professor, Assistant Professor and More – 140 Posts",
+        "qualification": "140 Posts",
+        "last_date": "MBBS, M.Phil/Ph.D, MS/MD, BDS",
+        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_on_31_12_2026_for_recruitment_of_Faculty_and_Senior_Residents_on_a_contract_basis_at_ESIC_Medical_College_amp_Hospital_Haridwar_1798533280.pdf",
+        "apply_url": "https://esic.gov.in",
         "status": "Application Open"
     },
     {

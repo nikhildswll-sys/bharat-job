@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-district-arts-culture-officer-2026"
   ],
   "admit_cards": [
+    "railway-rrb-ntpc-ug-level-07-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "upessc-up-tgt-07-2026",
     "ssc-chsl-sep-2026",
@@ -49,7 +50,6 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-station-master-2026",
     "ctet-december-2024",
     "rpsc-apo-19-2024",
-    "rrb-isolated-categories-2026",
     "rssb-cet-graduate-level-july26"
   ],
   "results": [
