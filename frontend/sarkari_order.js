@@ -3,6 +3,7 @@ window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
+    "assam-rifles-technical-tradesman-2026",
     "upsrtc-bus-conductor-2027",
     "pspcl-lineman-apprentice-2026",
     "up-police-constable",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-army-ssc-technical-69th-men-oct27",
     "indian-navy-ssc-officer-january-2028-batch",
     "ippb-ja-am-2027",
-    "bpsc-district-arts-culture-officer-2026",
-    "bpsc-exploration-excavation-officer-assistant-director-2026"
+    "bpsc-district-arts-culture-officer-2026"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-cen-06-2026",
