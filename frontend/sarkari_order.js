@@ -53,6 +53,8 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-cet-graduate-level-july26"
   ],
   "results": [
+    "upsssc-junior-assistant-2026",
+    "upsssc-junior-analyst-food-result-2025",
     "upcisb-cooperative-bank-2026",
     "cisf-asi-paramedical-staff-2026",
     "bsf-hcm-asi-steno-2025",
@@ -75,9 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-aa-auditor-03-exam-2024",
     "upsssc-pharmacist-01-2026",
     "upsssc-leo-2026",
-    "patna-hc-computer-operator-2026",
-    "ssc-stenographer-2026",
-    "iim-cat-2026"
+    "patna-hc-computer-operator-2026"
   ],
   "answer_keys": [
     "cisf-asi-paramedical-staff",
