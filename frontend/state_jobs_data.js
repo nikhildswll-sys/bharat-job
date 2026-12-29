@@ -1031,6 +1031,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-mssidc-29-12-2629-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "29/12/2629/12/2026",
+        "title": "MSSIDC",
+        "post_name": "MSSIDC Vacancy 2026 - 32 Trainee, Trainer and More PostsMSSIDC Vacancy 2026",
+        "vacancies": "Trainee, Trainer and More – 32 PostsAge: 18-35 | Pay: ₹6,200-15,000 a month",
+        "qualification": "32 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://mssidc.maharashtra.gov.in/Site/Upload/Pdf/Paithani_Weaving_Training.pdf",
+        "apply_url": "https://mssidc.maharashtra.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-rcf-29-12-2629-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1249,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "CA, ICWA",
         "notification_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
         "apply_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-sub-divisional-magistrate-office-pa-20-12-2620-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "20/12/2620/12/2026",
-        "title": "Sub-Divisional Magistrate Office, Pachora",
-        "post_name": "Sub-Divisional Magistrate Office, Pachora Vacancy 2026 - 35 Police Patil PostsSub-Divisional Magistrate Office, Pachora Police Patil Vacancy 2026",
-        "vacancies": "Police Patil – 35 PostsAge: 25-45",
-        "qualification": "35 Posts",
-        "last_date": "10TH",
-        "notification_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
         "status": "Application Open"
     },
     {
