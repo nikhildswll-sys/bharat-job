@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2507511741526339613",
+      "id": "art-top-7347319548432792162",
       "category": "Jobs & Recruitment Desk",
       "title": "TMH IT Technical Engineer Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TMH IT Technical Engineer Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6165124051173406795",
+      "id": "art-top-4936251122550194393",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA Motor Vehicle Inspector Recruitment 2026 – Apply Online for 14 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1797803819842316786",
+      "id": "art-top-4178312612694875763",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Project Technical Support II Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6066416703778322713",
+      "id": "art-top-7358130141597970292",
       "category": "Jobs & Recruitment Desk",
       "title": "JUT-CIIE Deputy Chief Executive Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8764467535008204518",
+      "id": "art-top-1544482680435021414",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-405230097700686866",
+      "id": "art-top-1019459631892793747",
       "category": "Jobs & Recruitment Desk",
       "title": "PSPCL Clerk Recruitment 2026 - Apply Online from 29 December for 450 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3922026068577335053",
+      "id": "art-top-5806796214634303431",
       "category": "Jobs & Recruitment Desk",
       "title": "CSR&TI Recruitment 2026 – Walk-in for 3 Project Assistant Posts",
       "tag": "CONFIRMED",
@@ -337,79 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-150191449524219252",
+      "id": "art-edt-1256415987079099371",
       "category": "Admit Cards & Exam Desk",
-      "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
+      "title": "Public Spending on Health and Education in India: Jobs, GDP",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Army Cadet College January 2027 Exam Admit Card Released, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "Public Spending on Health and Education in India: Jobs, GDP. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: NDTV",
-        "Published: 15 hours ago"
+        "Source: StudyIQ",
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-3288800728541712538",
+      "id": "art-edt-2953798240786505936",
       "category": "Admit Cards & Exam Desk",
-      "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
+      "title": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable",
       "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Shiksha.com",
-        "Published: 13 hours ago"
+        "Source: PW",
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-4507880185411429854",
+      "id": "art-edt-7154536135860319281",
       "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
+      "title": "Important International Conventions on Civil Aviation",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "Bihar Board Inter Practical Exam 2027: Admit cards out. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "GK Today",
+      "body": "Important International Conventions on Civil Aviation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Indian Express",
-        "Published: 14 hours ago"
+        "Source: GK Today",
+        "Published: 19 hours ago"
       ]
     },
     {
-      "id": "art-edt-4084142395294242214",
+      "id": "art-edt-2501565247601963",
       "category": "Admit Cards & Exam Desk",
-      "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
+      "title": "Outcome-Based Budgeting: Aligning State Budgets with SDGs",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "Outcome-Based Budgeting: Aligning State Budgets with SDGs. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 4 hours ago"
+        "Source: StudyIQ",
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-5468878379902827236",
+      "id": "art-edt-412656977486999098",
       "category": "Admit Cards & Exam Desk",
-      "title": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule",
+      "title": "UKPSC Lower PCS Answer Key 2026: Download Prelims Response Sheet PDF at psc.uk.gov.in- Link Active Shortly",
       "tag": "REPORTED",
       "sources": "Jagran Josh",
-      "body": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UKPSC Lower PCS Answer Key 2026: Download Prelims Response Sheet PDF at psc.uk.gov.in- Link Active Shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 11 hours ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-430388340853919510",
+      "id": "art-edt-3010031866166268403",
       "category": "Admit Cards & Exam Desk",
-      "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
+      "title": "UPSC CSE 2027 Notification 12 or 13 January FAQs",
       "tag": "REPORTED",
-      "sources": "News18",
-      "body": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "UPSC CSE 2027 Notification 12 or 13 January FAQs. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: News18",
-        "Published: 16 hours ago"
+        "Source: PW",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-248771777925306001",
+      "id": "art-eco-3153917417181520131",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts jobs at risk in India: Trade body",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Trump’s offshoring review puts jobs at risk in India: Trade body. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The New Indian Express",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-79090525196581737",
+      "id": "art-eco-1023507404924702367",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7953719664459419433",
+      "id": "art-eco-6498654802346317475",
       "category": "Economy & Industry Hiring",
       "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-821893983575524822",
+      "id": "art-eco-2497786864500219088",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2265892227349418953",
+      "id": "art-eco-2832835295110132814",
       "category": "Economy & Industry Hiring",
       "title": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 12 hours ago"
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-6972808213739904190",
+      "id": "art-eco-5910306865730736609",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -481,7 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8960427055163330174",
+      "id": "art-gov-1777294044482004815",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8653637774114170401",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -493,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5220678181363228164",
+      "id": "art-gov-6195125865677988170",
       "category": "Governance & Schemes Desk",
       "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
@@ -505,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7650963803395694239",
+      "id": "art-gov-8543605114022144757",
       "category": "Governance & Schemes Desk",
       "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
       "tag": "CONFIRMED",
@@ -513,23 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: MSME Africa",
-        "Update: 6 hours ago"
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-6407559385027188958",
-      "category": "Governance & Schemes Desk",
-      "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6118430760028460307",
+      "id": "art-gov-3397934666725859069",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6277941755622046388",
+      "id": "art-gov-5469122136423368299",
       "category": "Governance & Schemes Desk",
-      "title": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in",
+      "title": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Telangana Assistant Professor Vacancy 2026 OUT for 526 Posts, Notification on 1 December. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 8 hours ago"
+        "Source: Adda247",
+        "Update: 17 hours ago"
       ]
     }
   ]
