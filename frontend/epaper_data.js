@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3862340662833256526",
+      "id": "art-top-3688479225012189692",
       "category": "Jobs & Recruitment Desk",
       "title": "TMH IT Technical Engineer Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TMH IT Technical Engineer Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2772111297034269820",
+      "id": "art-top-2324492700485426841",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA Motor Vehicle Inspector Recruitment 2026 – Apply Online for 14 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3768218832398558441",
+      "id": "art-top-7338343903738514243",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Project Technical Support II Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3052638243232065607",
+      "id": "art-top-3807268308303803285",
       "category": "Jobs & Recruitment Desk",
       "title": "JUT-CIIE Deputy Chief Executive Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2156751387583744425",
+      "id": "art-top-4978205928052789665",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8181556191763468847",
+      "id": "art-top-3938425446802406118",
       "category": "Jobs & Recruitment Desk",
       "title": "PSPCL Clerk Recruitment 2026 - Apply Online from 29 December for 450 Posts",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2461887958241260247",
+      "id": "art-top-5486118579741694419",
       "category": "Jobs & Recruitment Desk",
-      "title": "CSR&TI Recruitment 2026 – Walk-in for 3 Project Assistant Posts",
+      "title": "KVK Kumher Technology Agent Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CSR&TI Recruitment 2026 – Walk-in for 3 Project Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "KVK Kumher Technology Agent Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5902285919470384220",
+      "id": "art-edt-2423433011313699244",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3801588812419408093",
+      "id": "art-edt-5334201393674338669",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8894810685631180433",
+      "id": "art-edt-7966874440481496632",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5752553878270552434",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-8977814434809101947",
+      "id": "art-edt-6977390639825709312",
       "category": "Admit Cards & Exam Desk",
       "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -393,11 +381,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 5 hours ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-405940984761172974",
+      "id": "art-edt-9057030569597921034",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4030343785183756672",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -405,11 +405,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: News18",
-        "Published: 14 hours ago"
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-1466100047675273573",
+      "id": "art-eco-912701199729048972",
+      "category": "Economy & Industry Hiring",
+      "title": "Trump’s offshoring review puts jobs at risk in India: Trade body",
+      "tag": "REPORTED",
+      "sources": "The New Indian Express",
+      "body": "Trump’s offshoring review puts jobs at risk in India: Trade body. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The New Indian Express",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-1507452452785414125",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-96266186084823519",
+      "id": "art-eco-4287784526846609188",
       "category": "Economy & Industry Hiring",
       "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
       "tag": "REPORTED",
@@ -433,31 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8398626612298753101",
-      "category": "Economy & Industry Hiring",
-      "title": "US visa woes to AI layoffs: 72% of Indian techies willing to switch careers",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "US visa woes to AI layoffs: 72% of Indian techies willing to switch careers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-290737907122759031",
-      "category": "Economy & Industry Hiring",
-      "title": "Trump visa curbs, AI layoffs and more: Why 72% of Indian techies want to switch careers from IT | Explained",
-      "tag": "REPORTED",
-      "sources": "Livemint",
-      "body": "Trump visa curbs, AI layoffs and more: Why 72% of Indian techies want to switch careers from IT | Explained. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Livemint",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7335038747253887029",
+      "id": "art-eco-6229095044087277679",
       "category": "Economy & Industry Hiring",
       "title": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block",
       "tag": "REPORTED",
@@ -465,23 +453,59 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-7599122988696991794",
+      "id": "art-eco-5270821660121256749",
       "category": "Economy & Industry Hiring",
-      "title": "Salesforce, Oracle or Adobe, 72% of Indians would switch careers tomorrow, study finds",
+      "title": "India's services output growth rises to 9.9% in October from 8.6% in Sept",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Salesforce, Oracle or Adobe, 72% of Indians would switch careers tomorrow, study finds. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Standard",
+      "body": "India's services output growth rises to 9.9% in October from 8.6% in Sept. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 6 hours ago"
+        "Source: Business Standard",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-6157060860870684449",
+      "id": "art-eco-5527150795173348199",
+      "category": "Economy & Industry Hiring",
+      "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld",
+      "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld",
+        "Timeline: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3400811716105504415",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6774184482391655249",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-9139356338033741957",
       "category": "Governance & Schemes Desk",
       "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
@@ -493,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-412379410679187398",
-      "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1596984721494415305",
+      "id": "art-gov-7558135426726238737",
       "category": "Governance & Schemes Desk",
       "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
       "tag": "CONFIRMED",
@@ -513,23 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: MSME Africa",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-6526825076225902499",
-      "category": "Governance & Schemes Desk",
-      "title": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7608597554686923627",
+      "id": "art-gov-1384481122358412289",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -541,14 +541,14 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2699262523825379325",
+      "id": "art-gov-8991745760474282724",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
+        "Source: Jagran Josh",
         "Update: 6 hours ago"
       ]
     }
