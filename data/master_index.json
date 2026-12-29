@@ -27,6 +27,11 @@
     "vacancies": [],
     "vacancy_details": [
       {
+        "post_name": "Scheme Name",
+        "total": "मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना (CM KAMAL Yojana UP)",
+        "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
+      },
+      {
         "post_name": "Launched By",
         "total": "उत्तर प्रदेश सरकार (UP Government)",
         "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
@@ -74,11 +79,39 @@
     "important_links": {
       "apply_online": [
         {
-          "label": "UCM Kamal Yojana UP 2026: Online Registration, Eligibility, Form & ₹20,000 Benefit –",
+          "label": "CM Kamal Yojana UP 2026: Online Registration, Eligibility, Form & ₹20,000 Benefit –",
           "text": "Click Here",
           "url": "https://cmkamal.up.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
+        },
+        {
+          "label": "स्वयं ऑनलाइन आवेदन (Self-Registration)",
+          "text": "Click Here",
+          "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "सहायक / CSC द्वारा आवेदन (Assisted Apply)",
+          "text": "Click Here",
+          "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Form-6 ऑनलाइन आवेदन",
+          "text": "Click Here",
+          "url": "https://voters.eci.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Form-6 ऑफलाइन आवेदन",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Form_6_English.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
         },
         {
           "label": "Apply Online (Self)",
@@ -127,7 +160,7 @@
         "is_official_portal": false
       },
       {
-        "label": "UCM Kamal Yojana UP 2026: Online Registration, Eligibility, Form & ₹20,000 Benefit –",
+        "label": "CM Kamal Yojana UP 2026: Online Registration, Eligibility, Form & ₹20,000 Benefit –",
         "text": "Click Here",
         "url": "https://cmkamal.up.gov.in/",
         "is_pdf": false,
@@ -139,6 +172,55 @@
         "url": "https://cmkamal.up.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
+      },
+      {
+        "label": "cmkamal.up.gov.in",
+        "text": "Click Here",
+        "url": "https://cmkamal.up.gov.in/?utm_source=chatgpt.com",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "स्वयं ऑनलाइन आवेदन (Self-Registration)",
+        "text": "Click Here",
+        "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "सहायक / CSC द्वारा आवेदन (Assisted Apply)",
+        "text": "Click Here",
+        "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Application Status Check",
+        "text": "Click Here",
+        "url": "https://cmkamal.up.gov.in/Status.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Form-6 कैसे भरें",
+        "text": "Download PDF",
+        "url": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Form-6 ऑनलाइन आवेदन",
+        "text": "Click Here",
+        "url": "https://voters.eci.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Form-6 ऑफलाइन आवेदन",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Form_6_English.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
       },
       {
         "label": "Apply Online (Self)",
