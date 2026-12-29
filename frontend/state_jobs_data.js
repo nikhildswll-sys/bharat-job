@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-programme-officer-unnao-29-12-2629-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "29/12/2629/12/2026",
+        "title": "District Programme Officer, Unnao",
+        "post_name": "District Programme Officer, Unnao Vacancy 2026 - 281 Anganwadi Helper PostsDistrict Programme Officer, Unnao Anganwadi Helper Vacancy 2026",
+        "vacancies": "Anganwadi Helper – 281 PostsAge: 18-35",
+        "qualification": "281 Posts",
+        "last_date": "12TH, Graduate, Post Graduate, Intermediate",
+        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796894560.pdf",
+        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1796894560.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-gsvm-medical-college-28-12-2628-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -552,23 +569,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "DM, DNB, M.Ch, MS/MD",
         "notification_url": "https://pgich.edu.in/upload/recruitment/adv/9212_Advt.no._35_to_56_for_Regular_Faculty_2026.pdf",
         "apply_url": "https://www.pgich.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-tmc-15-12-2615-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "15/12/2615/12/2026",
-        "title": "TMC",
-        "post_name": "TMC Vacancy 2026 - 48 Scientific Assistant, Technician and More PostsTMC Vacancy 2026",
-        "vacancies": "Scientific Assistant, Technician and More – 48 PostsAge: up to 55 | Pay: ₹19,900-1,31,100 a month",
-        "qualification": "48 Posts",
-        "last_date": "10TH, 12TH, BPT, B.Sc, Diploma, DMLT, M.Ch, MLT, MS/MD, M.Sc, PG Diploma",
-        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2791",
-        "apply_url": "https://tmc.gov.in",
         "status": "Application Open"
     },
     {
