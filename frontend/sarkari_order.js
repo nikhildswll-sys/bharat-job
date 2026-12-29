@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "rssb-cet-graduate-level-july26"
   ],
   "results": [
+    "upcisb-cooperative-bank-2026",
     "cisf-asi-paramedical-staff-2026",
     "bsf-hcm-asi-steno-2025",
     "sscjht",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-leo-2026",
     "patna-hc-computer-operator-2026",
     "ssc-stenographer-2026",
-    "iim-cat-2026",
-    "upsssc-veterinary-pharmacist-2026"
+    "iim-cat-2026"
   ],
   "answer_keys": [
     "cisf-asi-paramedical-staff",

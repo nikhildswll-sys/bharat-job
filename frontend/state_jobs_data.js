@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 9
+        "count": 10
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -861,6 +861,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "haryana-hppa-29-12-2629-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "29/12/2629/12/2026",
+        "title": "HPPA",
+        "post_name": "HPPA Vacancy 2026 - 275 CRIM, ZCRIM and Field Coordinator Panel PostsHPPA Vacancy 2026",
+        "vacancies": "CRIM, ZCRIM and Field Coordinator Panel – 275 Posts",
+        "qualification": "275 Posts",
+        "last_date": "B.Tech/B.E, MBA/PGDM, M.Sc",
+        "notification_url": "https://hppa.haryana.gov.in/Docs/Detail_Document.pdf",
+        "apply_url": "https://hppa.haryana.gov.in/Advertisement_Technical.aspx",
+        "status": "Application Open"
+    },
+    {
         "id": "haryana-district-and-sessions-judge-gurugra-28-12-2628-12-2026",
         "state_id": "haryana",
         "state_name": "Haryana",
@@ -1011,6 +1028,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, 12TH, Diploma, Graduate",
         "notification_url": "https://aft.gov.in/public/upload_document/1795670671.pdf",
         "apply_url": "https://aft.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-rcf-29-12-2629-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "29/12/2629/12/2026",
+        "title": "RCF",
+        "post_name": "RCF Vacancy 2026 - 36 Specialist Doctors, Super-Specialist Doctors and More PostsRCF Vacancy 2026",
+        "vacancies": "Specialist Doctors, Super-Specialist Doctors and More – 36 Posts",
+        "qualification": "36 Posts",
+        "last_date": "MBBS, MS/MD, BDS, BAMS, BHMS, DNB, DM, Diploma",
+        "notification_url": "https://www.rcfltd.com/files/Advertisememt%20%20for%20Honorary%20%20and%20Panel%20Doctors.pdf",
+        "apply_url": "https://www.rcfltd.com/files/Advertisememt%20%20for%20Honorary%20%20and%20Panel%20Doctors.pdf",
         "status": "Application Open"
     },
     {
@@ -1232,23 +1266,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-krcl-19-12-2619-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "19/12/2619/12/2026",
-        "title": "KRCL",
-        "post_name": "KRCL Vacancy 2026 - 30 Senior Technical Assistant (Signal & Telecommunication, Civil Engineering, Electrical Engineering), Junior Technical Assistant (Signal & Telecommunication) PostsKRCL Vacancy 2026",
-        "vacancies": "Senior Technical Assistant (Signal & Telecommunication, Civil Engineering, Electrical Engineering), Junior Technical Assistant (Signal & Telecommunication) – 30 PostsAge: up to 33 | Pay: ₹41,380-50,060 a month",
-        "qualification": "30 Posts",
-        "last_date": "Diploma, B.Tech/B.E, M.Sc",
-        "notification_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20STA%20JTA%20Signal%20and%20Telecommunication.pdf",
-        "apply_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20STA%20JTA%20Signal%20and%20Telecommunication.pdf",
         "status": "Application Open"
     },
     {
