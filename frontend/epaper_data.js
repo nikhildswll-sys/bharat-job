@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-876021840438511071",
+      "id": "art-top-7437345711461698114",
       "category": "Jobs & Recruitment Desk",
       "title": "NSIC Recruitment 2026: 42 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4368528161097882398",
+      "id": "art-top-3446153234641390190",
       "category": "Jobs & Recruitment Desk",
       "title": "DGFT Young Professional Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DGFT Young Professional Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8280414059408290284",
+      "id": "art-top-3498112903589937298",
       "category": "Jobs & Recruitment Desk",
       "title": "Cabinet Secretariat Staff Car Driver Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5640394635367603935",
+      "id": "art-top-8900568943500774877",
       "category": "Jobs & Recruitment Desk",
       "title": "MEA Consultant in CCCS Division Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MEA Consultant in CCCS Division Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7084553810940434378",
+      "id": "art-top-1179960126483085847",
       "category": "Jobs & Recruitment Desk",
       "title": "AP Mahesh Bank Branch Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7949848242531602277",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IICA Recruitment 2026 – Apply Online for 3 Project Associate, MTS Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IICA Recruitment 2026 – Apply Online for 3 Project Associate, MTS Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-9160049740005489216",
+      "id": "art-top-4480313187796703338",
       "category": "Jobs & Recruitment Desk",
       "title": "DoT Chairperson Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -332,12 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DoT Chairperson Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5573505687458952985",
+      "id": "art-top-2238523380789585247",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ISM Associate Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ISM Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-5275682946400781174",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4843290586897676840",
+      "id": "art-edt-374937826087334697",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3956376272556477253",
+      "id": "art-edt-493093725114667170",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2168085221461779965",
+      "id": "art-edt-8650599095701391602",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-79019695505174815",
+      "id": "art-edt-1782091779401000909",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-854533206655652885",
+      "id": "art-edt-5148932961279445340",
       "category": "Admit Cards & Exam Desk",
       "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-2602688365853382261",
+      "id": "art-eco-7330680174144555351",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -417,23 +417,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Global South Opportunities",
-        "Timeline: 57 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-4165535958475553744",
-      "category": "Economy & Industry Hiring",
-      "title": "US visa woes to AI layoffs: 72% of Indian techies willing to switch careers",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "US visa woes to AI layoffs: 72% of Indian techies willing to switch careers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
         "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-2506266050844675341",
+      "id": "art-eco-2657239388879282065",
+      "category": "Economy & Industry Hiring",
+      "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "How AI and silent layoffs reshaped India's hiring landscape in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-3751400202881718731",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-530135130172835126",
+      "id": "art-eco-7322057262752263569",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -453,11 +453,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Labor market news: slow hiring and India's job growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Revelio Labs",
-        "Timeline: 17 hours ago"
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-eco-3899566114965888605",
+      "id": "art-eco-236860939578244610",
+      "category": "Economy & Industry Hiring",
+      "title": "The Screen Economy: India’s Digital Creators Are Now a Job Market",
+      "tag": "REPORTED",
+      "sources": "NE India Broadcast",
+      "body": "The Screen Economy: India’s Digital Creators Are Now a Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NE India Broadcast",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3962977165153082220",
       "category": "Economy & Industry Hiring",
       "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
       "tag": "REPORTED",
@@ -469,19 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8364153789492484795",
-      "category": "Economy & Industry Hiring",
-      "title": "Lufthansa crew reject deal promising 1,000 jobs, putting 2.5% pay hike at risk",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Lufthansa crew reject deal promising 1,000 jobs, putting 2.5% pay hike at risk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-gov-1674608293145654127",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Recruitment; Check Details Here",
+      "tag": "CONFIRMED",
+      "sources": "UdaipurTimes.com",
+      "body": "RRB Group D Recruitment; Check Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 4 hours ago"
+        "Source: UdaipurTimes.com",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-6801626297583620236",
+      "id": "art-gov-8512282795105201804",
       "category": "Governance & Schemes Desk",
       "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -493,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5384606666825945368",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8268568795027297993",
+      "id": "art-gov-7253858174281821290",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6008657499924678032",
+      "id": "art-gov-1932920371239708636",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6093965291048819926",
+      "id": "art-gov-4497153159324866489",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7599579993638957128",
+      "id": "art-gov-1088456549007903077",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 11 hours ago"
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     }
   ]
