@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here",
+    "title": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Admit Card Download Link and Exam Date",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 29 December 2026",
-    "content": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 29 December 2026",
+    "content": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Admit Card Download Link and Exam Date. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2770710211546996731",
+      "id": "art-top-893976009845951551",
       "category": "Jobs & Recruitment Desk",
-      "title": "APS Kanpur Recruitment 2026 – Apply Offline for TGT, PRT and More Posts",
+      "title": "RRB NTPC UG Admit Card 2026 Out (Today), CEN 07/2026 Undergraduate Hall Ticket Link",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APS Kanpur Recruitment 2026 – Apply Offline for TGT, PRT and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC UG Admit Card 2026 Out (Today), CEN 07/2026 Undergraduate Hall Ticket Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 38 minutes ago",
+        "Source: Career Power",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7791277429519314546",
+      "id": "art-top-2697660138963765617",
       "category": "Jobs & Recruitment Desk",
-      "title": "ICAR-ISRI Young Professional-II Recruitment 2026 – Walk-in",
+      "title": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ICAR-ISRI Young Professional-II Recruitment 2026 – Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 12 minutes ago",
+        "Source: Adda247",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2741314735621969338",
+      "id": "art-top-5212978721394495295",
       "category": "Jobs & Recruitment Desk",
-      "title": "BEL Advisor for NWCS SBU Recruitment 2026 – Apply Offline",
+      "title": "RRB NTPC UG Official Mock Test 2026 Link Active for CEN 07/2026 CBT 1, Attempt Now",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "BEL Advisor for NWCS SBU Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC UG Official Mock Test 2026 Link Active for CEN 07/2026 CBT 1, Attempt Now. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 28 minutes ago",
+        "Source: Career Power",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1274898611004697185",
+      "id": "art-top-4158539792182208129",
       "category": "Jobs & Recruitment Desk",
-      "title": "ESIC Bengaluru Recruitment 2026 – Apply Online for 3 Visiting / Part-time Lecturer Posts",
+      "title": "RRB NTPC Graduate Exam Analysis 2026 (Dec 28)",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "ESIC Bengaluru Recruitment 2026 – Apply Online for 3 Visiting / Part-time Lecturer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate Exam Analysis 2026 (Dec 28). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 44 minutes ago",
+        "Source: Shiksha.com",
+        "Reported: 17 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5967654140358643104",
+      "id": "art-top-5037039886573108528",
       "category": "Jobs & Recruitment Desk",
-      "title": "UoH Guest Faculty Recruitment 2026 – Apply Offline",
+      "title": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UoH Guest Faculty Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Source: Adda247",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1374311425943385277",
+      "id": "art-top-833480850418542163",
       "category": "Jobs & Recruitment Desk",
-      "title": "IIT Bombay Recruitment 2026 – Apply Online for 15 Junior Mechanic, Junior Lab. Assistant Posts",
+      "title": "RRB Technician Result 2026 Out: Download Grade 1, Grade 3 Result PDF",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Bombay Recruitment 2026 – Apply Online for 15 Junior Mechanic, Junior Lab. Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Careers360",
+      "body": "RRB Technician Result 2026 Out: Download Grade 1, Grade 3 Result PDF. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 39 minutes ago",
+        "Source: Careers360",
+        "Reported: 23 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2769034961885318711",
+      "id": "art-top-70151263555700127",
       "category": "Jobs & Recruitment Desk",
-      "title": "SGPGIMS Project Technical Support III Recruitment 2026: 2 Posts, Apply Offline",
+      "title": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SGPGIMS Project Technical Support III Recruitment 2026: 2 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 58 minutes ago",
+        "Source: Career Power",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5187353691870191609",
+      "id": "art-edt-3771784716938337955",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Army Cadet College January 2027 Exam Admit Card Released, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 21 minutes ago"
+        "Published: 24 minutes ago"
       ]
     },
     {
-      "id": "art-edt-2984756508137462246",
+      "id": "art-edt-5235484795300372315",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5428821500349907918",
+      "id": "art-edt-5430090492832876435",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED 2027 Admit Card on January 1; Check Details Candidates Must Verify After Downloading",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UCEED 2027 Admit Card on January 1; Check Details Candidates Must Verify After Downloading. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 49 minutes ago"
+        "Published: 52 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3998774703533894523",
+      "id": "art-edt-7011691910408737428",
       "category": "Admit Cards & Exam Desk",
       "title": "ACC January 2027 admit card out: NTA releases hall ticket; check exam date and direct link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8483694817015983975",
+      "id": "art-edt-5998228302871363214",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-920947571137549891",
+      "id": "art-edt-6397280581676550305",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 admit card released, download hall ticket at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -405,35 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Army Cadet College January 2027 admit card released, download hall ticket at exams.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-eco-6123723522100801685",
-      "category": "Economy & Industry Hiring",
-      "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
-      "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "How AI and silent layoffs reshaped India's hiring landscape in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Standard",
-        "Timeline: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2872625006501315048",
-      "category": "Economy & Industry Hiring",
-      "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6818194303248434186",
+      "id": "art-eco-1912179137958895969",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -445,111 +421,135 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8675482914866293572",
+      "id": "art-eco-7161655857573244813",
       "category": "Economy & Industry Hiring",
-      "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
+      "title": "He quit his job for a 140% salary hike and Rs 18 LPA package; worked 14-hour shifts, slept in office, fac",
       "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "He quit his job for a 140% salary hike and Rs 18 LPA package; worked 14-hour shifts, slept in office, fac. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 13 hours ago"
+        "Source: The Times of India",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-368144106496438511",
+      "id": "art-eco-7218484273386563803",
       "category": "Economy & Industry Hiring",
-      "title": "2026 was the year AI became everyone's colleague, not just a tech tool",
+      "title": "'140% salary hike, Rs 18 LPA offer': Employee quits old job for startup, gets laid off in 11 months; IIT M",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "'140% salary hike, Rs 18 LPA offer': Employee quits old job for startup, gets laid off in 11 months; IIT M. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8781726616939244111",
+      "category": "Economy & Industry Hiring",
+      "title": "Lufthansa crew reject deal promising 1,000 jobs, putting 2.5% pay hike at risk",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "2026 was the year AI became everyone's colleague, not just a tech tool. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Lufthansa crew reject deal promising 1,000 jobs, putting 2.5% pay hike at risk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 4 hours ago"
+        "Timeline: 31 minutes ago"
       ]
     },
     {
-      "id": "art-eco-202774176803067529",
+      "id": "art-eco-9032013520251133965",
       "category": "Economy & Industry Hiring",
-      "title": "US-India Coal Deal Could Boost Panamax Employment",
+      "title": "UK Skilled Worker visa: 7 things Indians must check before accepting a job offer",
       "tag": "REPORTED",
-      "sources": "Hellenic Shipping News",
-      "body": "US-India Coal Deal Could Boost Panamax Employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Financial Express",
+      "body": "UK Skilled Worker visa: 7 things Indians must check before accepting a job offer. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Hellenic Shipping News",
-        "Timeline: 8 hours ago"
+        "Source: The Financial Express",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-7065158549330887406",
-      "category": "Governance & Schemes Desk",
-      "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-3213467407190496498",
+      "category": "Economy & Industry Hiring",
+      "title": "Infosys salary hike 2027: 4-6% average raise likely for three job levels, revision letters expected by December 29 and arrears in January pay",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "Infosys salary hike 2027: 4-6% average raise likely for three job levels, revision letters expected by December 29 and arrears in January pay. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 2 hours ago"
+        "Source: Education Times",
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-5134902208541440349",
+      "id": "art-gov-8719525727288772256",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Press Information Bureau",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 21 hours ago"
+        "Source: Press Information Bureau",
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-254095462614229238",
+      "id": "art-gov-4975162276860834062",
       "category": "Governance & Schemes Desk",
-      "title": "FSSAI Recruitment 2027 Notification Out for 34 Group A Posts, Apply Online From 2 Jan",
+      "title": "SKILL DEVELOPMENT AND APPRENTICESHIP PROGRAMMES",
       "tag": "CONFIRMED",
-      "sources": "Bankersadda",
-      "body": "FSSAI Recruitment 2027 Notification Out for 34 Group A Posts, Apply Online From 2 Jan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Howl.Link",
+      "body": "SKILL DEVELOPMENT AND APPRENTICESHIP PROGRAMMES. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Bankersadda",
-        "Update: 17 hours ago"
+        "Source: Howl.Link",
+        "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-8921814088380851335",
+      "id": "art-gov-6756638658598000813",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
+      "title": "Sophie urges youth to preserve cultural roots",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Nagaland Post",
+      "body": "Sophie urges youth to preserve cultural roots. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 21 hours ago"
+        "Source: Nagaland Post",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-6205336185492827790",
+      "id": "art-gov-8128771034184933927",
       "category": "Governance & Schemes Desk",
-      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
+      "title": "Dhami announces expansion of Kanalichhina ground during Pithoragarh rally | Hindustan Times",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Hindustan Times",
+      "body": "Dhami announces expansion of Kanalichhina ground during Pithoragarh rally | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
+        "Source: Hindustan Times",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-6949999551171477100",
+      "id": "art-gov-1697371730152869039",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "Uzbekistan is making its vocational classrooms a diplomatic concern",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Eurasianet",
+      "body": "Uzbekistan is making its vocational classrooms a diplomatic concern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 7 hours ago"
+        "Source: Eurasianet",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1927360187893691356",
+      "category": "Governance & Schemes Desk",
+      "title": "Labour MP urges quick rollout of employment schemes for young disabled people",
+      "tag": "CONFIRMED",
+      "sources": "The Guardian",
+      "body": "Labour MP urges quick rollout of employment schemes for young disabled people. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Guardian",
+        "Update: 20 hours ago"
       ]
     }
   ]
