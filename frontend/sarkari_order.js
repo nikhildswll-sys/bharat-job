@@ -35,7 +35,6 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-je-03-2018",
     "upsssc-inter-12th-level-2026",
     "ibps-clerk-16th-2026",
-    "cisf-paramadical-june-2026",
     "rrb-section-controller-04-2025",
     "bpsc-72nd-pre-2026",
     "hssc-constable-01-2026",
@@ -50,9 +49,11 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-station-master-2026",
     "ctet-december-2024",
     "rpsc-apo-19-2024",
-    "rrb-isolated-categories-2026"
+    "rrb-isolated-categories-2026",
+    "rssb-cet-graduate-level-july26"
   ],
   "results": [
+    "cisf-asi-paramedical-staff-2026",
     "bsf-hcm-asi-steno-2025",
     "sscjht",
     "rrb-technician-result",
@@ -76,10 +77,10 @@ window.SARKARI_SLUG_ORDER = {
     "patna-hc-computer-operator-2026",
     "ssc-stenographer-2026",
     "iim-cat-2026",
-    "upsssc-veterinary-pharmacist-2026",
-    "rrb-je-2026"
+    "upsssc-veterinary-pharmacist-2026"
   ],
   "answer_keys": [
+    "cisf-asi-paramedical-staff",
     "ssc-jht",
     "nta-ugc-net-december-2026",
     "haryana-htet-online-form",
@@ -93,8 +94,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-veterinary-pharmacist",
     "upsssc-leo",
     "upsssc-computer-operator",
-    "up-pgt-teacher",
-    "rssb-cet-12th-level"
+    "up-pgt-teacher"
   ],
   "syllabus": [
     "ctet-september",

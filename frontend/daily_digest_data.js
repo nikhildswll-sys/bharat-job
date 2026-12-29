@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "29 दिसंबर 2026",
   "date_en": "29 December 2026",
   "day_hi": "मंगलवार",
-  "updated_at": "2026-12-29 11:51:38 IST",
+  "updated_at": "2026-12-29 11:58:51 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (29 दिसंबर 2026): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (29 December 2026): Top 5 Vacancy & Result Alerts",
   "bullets": [
@@ -30,9 +30,9 @@ window.ROZGAR_DAILY_DIGEST = {
     {
       "badge": "RESULT OUT",
       "badge_color": "rose",
-      "title_hi": "BSF CAPF HC (Ministerial) CBT Result 2026 आधिकारिक पोर्टल पर घोषित",
+      "title_hi": "CISF ASI Paramedical Staff Answer Key 2026 आधिकारिक पोर्टल पर घोषित",
       "desc_hi": "परीक्षार्थी अपना रोल नंबर व स्कोर कार्ड सीधे आधिकारिक सर्वर लिंक से चेक कर सकते हैं।",
-      "url": "https://rozgarone.online/posts/bsf-hcm-asi-steno-2025"
+      "url": "https://rozgarone.online/posts/cisf-asi-paramedical-staff-2026"
     },
     {
       "badge": "ADMIT CARD",
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/ssc-chsl-sep-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 29 दिसंबर 2026 (मंगलवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP CM Kamal Yojana Online Form 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRB Group D Recruitment 2027 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *UPSRTC Bus Conductor Recruitment 2027 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *BSF CAPF HC (Ministerial) CBT Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/bsf-hcm-asi-steno-2025\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 29 दिसंबर 2026 (मंगलवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP CM Kamal Yojana Online Form 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRB Group D Recruitment 2027 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *UPSRTC Bus Conductor Recruitment 2027 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *CISF ASI Paramedical Staff Answer Key 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/cisf-asi-paramedical-staff-2026\n\n5️⃣ *SSC CHSL 10+2 Tier-I Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/ssc-chsl-sep-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };
