@@ -202,13 +202,6 @@
         "is_official_portal": true
       },
       {
-        "label": "How To Fill Form",
-        "text": "Click Here",
-        "url": "https://youtu.be/7fz6NcruTWM",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
         "label": "Form-6 कैसे भरें",
         "text": "Download PDF",
         "url": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
@@ -256,13 +249,6 @@
         "url": "https://cmkamal.up.gov.in/Status.aspx",
         "is_pdf": false,
         "is_official_portal": true
-      },
-      {
-        "label": "How To Fill Form",
-        "text": "Click Here",
-        "url": "https://youtu.be/7fz6NcruTWM",
-        "is_pdf": false,
-        "is_official_portal": false
       },
       {
         "label": "Check Official Announcement",
@@ -4788,6 +4774,309 @@
         "label": "Railway RRB ALP Official Website",
         "text": "Click Here",
         "url": "https://rrb.indianrailways.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
+  },
+  {
+    "id": "drdo-ceptam-11-2026",
+    "slug": "drdo-ceptam-11-2026",
+    "source_url": "https://sarkariresult.com.cm/drdo-ceptam-11-2026/",
+    "category_id": "results",
+    "title": "DRDO CEPTAM-11 Tier-II Result 2026",
+    "short_title": "DRDO CEPTAM-11 Tier-II Result 2026",
+    "organization": "DRDO CEPTAM-11 Tier-II Result 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Defence Research and Development Organisation (DRDO)has released theTier-II Resultfor the recruitment ofSenior Technical Assistant-BandTechnician-Aposts on its official website. The tier-II exam was conducted on15 June 2026, and the last date to submit the application form was11 January 2026. Candidates can check theirTier-II Resultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+    "total_vacancies": "764 Post",
+    "important_dates": {
+      "Online Apply Start Date": "11 December 2025",
+      "Online Apply Last Date": "11 January 2026",
+      "Last Date For Fee Payment": "13 January 2026",
+      "Exam Date": "23 March 2026",
+      "Exam City Details": "13 March 2026",
+      "Admit Card": "20 March 2026",
+      "Answer Key": "25 March 2026",
+      "Tier-I Result Date": "25 May 2026",
+      "Tier-II Exam Date": "15 June 2026",
+      "Tier-II Admit Card": "12 June 2026",
+      "Tier-II Answer Key": "18 June 2026",
+      "Tier-II Result": "09 November 2026 Available Now"
+    },
+    "application_fee": {
+      "Gen / OBC / EWS / MSP": "₹ 600/- (For Tech. A Post)",
+      "SC / ST / PH / ESM / All Female": "₹ 500/- (For Both Posts)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "28 Years",
+      "Age Rule": "DRDO provides age relaxation for the CEPTAM-11 position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Senior Technician Assistant-B",
+        "total": "561",
+        "eligibility": "Candidates must have a B.Sc degree or a Diploma in Engineering in the relevant trade."
+      },
+      {
+        "post_name": "Technician-A",
+        "total": "203",
+        "eligibility": "Candidates must have ITI certification in the relevant trade."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Trade Test/ Skill Test Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/Index.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Tier-II Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://drdo.gov.in/drdo/sites/default/files/vacancy/Tier_II_CBT_intimation26052026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Exam Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/CEPTAM_Notice05032026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/CEPTAM-11_AdvtHindi.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/CEPTAM-11_AdvtEnglish.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Tier-II Admit Card",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Tier-II Result",
+          "text": "Click Here",
+          "url": "https://drdo.res.in/ceptam_noticeboard/drentrystatus/",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Tier-I Result",
+          "text": "Click Here",
+          "url": "https://drdo.res.in/ceptam_noticeboard/drentrystatus/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "DRDO Official Website",
+          "text": "Click Here",
+          "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Download Tier-II Answer Key",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Tier-I Final Answer Key",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Answer Key",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Date Extend Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/12/Screenshot_20251231_171728.webp",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Short Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/12/DRDO-Ceptam-11-Recruitment-2025-Short-Notice.jpeg",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Defence Research and Development Organisation (DRDO)",
+        "text": "Click Here",
+        "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tier-II Result",
+        "text": "Click Here",
+        "url": "https://drdo.res.in/ceptam_noticeboard/drentrystatus/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Tier-II Answer Key",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Tier-II Admit Card",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Tier-II Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://drdo.gov.in/drdo/sites/default/files/vacancy/Tier_II_CBT_intimation26052026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Tier-I Final Answer Key",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Tier-I Result",
+        "text": "Click Here",
+        "url": "https://drdo.res.in/ceptam_noticeboard/drentrystatus/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Exam City Details",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Exam Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/CEPTAM_Notice05032026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/Index.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Date Extend Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/12/Screenshot_20251231_171728.webp",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/12/DRDO-Ceptam-11-Recruitment-2025-Short-Notice.jpeg",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/CEPTAM-11_AdvtHindi.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/CEPTAM-11_AdvtEnglish.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "DRDO Official Website",
+        "text": "Click Here",
+        "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -10679,142 +10968,6 @@
         "label": "UPSSSC Official Website",
         "text": "Click Here",
         "url": "http://upsssc.gov.in/Default.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared"
-  },
-  {
-    "id": "upsssc-computer-operator-2026",
-    "slug": "upsssc-computer-operator-2026",
-    "source_url": "https://sarkariresult.com.cm/upsssc-computer-operator-2026/",
-    "category_id": "results",
-    "title": "UPSSSC Computer Operator Eligibility Result 2026",
-    "short_title": "UPSSSC Computer Operator Eligibility Result 2026",
-    "organization": "Staff Selection Commission (SSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Eligibility Resultonits official websitefor the recruitment ofComputer Operator Grade-A & Assistant Computer Operator posts.This recruitment is for12 posts.TheUPSSSCapplication form has started on07 September 2026,and candidates can apply until28 September 2026.Theminimum age required is 21 years,while themaximumage limit is40 yearsas on01 July 2026.Candidates are advised to check the complete details for theUPSSSC Computer Operator Recruitment 2026provided below.(Advt. No. 20 Exam 2026)",
-    "total_vacancies": "12 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "07 September 2026",
-      "Online Apply Last Date": "28 September 2026",
-      "Last Date For Fee Payment": "28 September 2026",
-      "Correction Last Date": "05 October 2026",
-      "Eligibility Result": "21 November 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, OBC, EWS": "₹ 25/",
-      "SC / ST": "₹ 25/",
-      "PH Candidates": "₹ 25/"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "40 Years.",
-      "Age Rule": "Age Relaxation Extra as per UPSSSC Examination 2026"
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Computer Operator Grade-A",
-        "total": "12 Posts",
-        "eligibility": "Candidates must have Graduation with a Diploma in Computer Science or ‘O’ Level Certificate, along with 3 years of relevant experience and UPSSSC PET 2025 qualification."
-      },
-      {
-        "post_name": "Assistant Computer Operator",
-        "total": "12 Posts",
-        "eligibility": "Candidates must have Graduation with a Diploma in Computer Science or ‘O’ Level Certificate, along with 2 years of relevant experience and UPSSSC PET 2025 qualification."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Shortlisting (PET 2025 Score) Written Examination Document Verification",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online",
-          "text": "Click Here",
-          "url": "https://upsssc.gov.in//AllNotifications.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download Eligibility Result",
-          "text": "Click Here",
-          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=174&Result_Type=P&Exam_Code=7&Advt_Code=735&Dept_Code=663&Post_Code=1&OnlyIntview=No",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Eligibility Result Notice",
-          "text": "Download PDF",
-          "url": "https://upsssc.gov.in//ViewPdf.aspx?APVifkSIbpI6o/UAY3tE7d4ax5BrDpM9ucbEi7fpKSQ=",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "UPSSSC Official Website",
-          "text": "Click Here",
-          "url": "https://upsssc.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Eligibility Result",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=174&Result_Type=P&Exam_Code=7&Advt_Code=735&Dept_Code=663&Post_Code=1&OnlyIntview=No",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Eligibility Result Notice",
-        "text": "Download PDF",
-        "url": "https://upsssc.gov.in//ViewPdf.aspx?APVifkSIbpI6o/UAY3tE7d4ax5BrDpM9ucbEi7fpKSQ=",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in//AllNotifications.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "UPSSSC Official Website",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -17465,6 +17618,142 @@
     "org": "Bank of Baroda",
     "vac": "Official Exam Scheme & Pattern PDF",
     "qualification": "Detailed Subject-Wise Syllabus, Exam Scheme, Marks Distribution & Negative Marking Rules Included."
+  },
+  {
+    "id": "upsssc-computer-operator-2026",
+    "slug": "upsssc-computer-operator-2026",
+    "source_url": "https://sarkariresult.com.cm/upsssc-computer-operator-2026/",
+    "category_id": "results",
+    "title": "UPSSSC Computer Operator Eligibility Result 2026",
+    "short_title": "UPSSSC Computer Operator Eligibility Result 2026",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)hasreleased the Eligibility Resultonits official websitefor the recruitment ofComputer Operator Grade-A & Assistant Computer Operator posts.This recruitment is for12 posts.TheUPSSSCapplication form has started on07 September 2026,and candidates can apply until28 September 2026.Theminimum age required is 21 years,while themaximumage limit is40 yearsas on01 July 2026.Candidates are advised to check the complete details for theUPSSSC Computer Operator Recruitment 2026provided below.(Advt. No. 20 Exam 2026)",
+    "total_vacancies": "12 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "07 September 2026",
+      "Online Apply Last Date": "28 September 2026",
+      "Last Date For Fee Payment": "28 September 2026",
+      "Correction Last Date": "05 October 2026",
+      "Eligibility Result": "21 November 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 25/",
+      "SC / ST": "₹ 25/",
+      "PH Candidates": "₹ 25/"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "40 Years.",
+      "Age Rule": "Age Relaxation Extra as per UPSSSC Examination 2026"
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Computer Operator Grade-A",
+        "total": "12 Posts",
+        "eligibility": "Candidates must have Graduation with a Diploma in Computer Science or ‘O’ Level Certificate, along with 3 years of relevant experience and UPSSSC PET 2025 qualification."
+      },
+      {
+        "post_name": "Assistant Computer Operator",
+        "total": "12 Posts",
+        "eligibility": "Candidates must have Graduation with a Diploma in Computer Science or ‘O’ Level Certificate, along with 2 years of relevant experience and UPSSSC PET 2025 qualification."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Shortlisting (PET 2025 Score) Written Examination Document Verification",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in//AllNotifications.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Eligibility Result",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=174&Result_Type=P&Exam_Code=7&Advt_Code=735&Dept_Code=663&Post_Code=1&OnlyIntview=No",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Eligibility Result Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in//ViewPdf.aspx?APVifkSIbpI6o/UAY3tE7d4ax5BrDpM9ucbEi7fpKSQ=",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "UPSSSC Official Website",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Eligibility Result",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=174&Result_Type=P&Exam_Code=7&Advt_Code=735&Dept_Code=663&Post_Code=1&OnlyIntview=No",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Eligibility Result Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in//ViewPdf.aspx?APVifkSIbpI6o/UAY3tE7d4ax5BrDpM9ucbEi7fpKSQ=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in//AllNotifications.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "UPSSSC Official Website",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
   },
   {
     "id": "ssc-stenographer-2026",
@@ -83248,309 +83537,6 @@
     "is_expired": true,
     "deadline": "2026-01-30",
     "deadline_display": "30 January 2026"
-  },
-  {
-    "id": "drdo-ceptam-11-2026",
-    "slug": "drdo-ceptam-11-2026",
-    "source_url": "https://sarkariresult.com.cm/drdo-ceptam-11-2026/",
-    "category_id": "results",
-    "title": "DRDO CEPTAM-11 Tier-II Result 2026",
-    "short_title": "DRDO CEPTAM-11 Tier-II Result 2026",
-    "organization": "DRDO CEPTAM-11 Tier-II Result 2026",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Defence Research and Development Organisation (DRDO)has released theTier-II Resultfor the recruitment ofSenior Technical Assistant-BandTechnician-Aposts on its official website. The tier-II exam was conducted on15 June 2026, and the last date to submit the application form was11 January 2026. Candidates can check theirTier-II Resultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
-    "total_vacancies": "764 Post",
-    "important_dates": {
-      "Online Apply Start Date": "11 December 2025",
-      "Online Apply Last Date": "11 January 2026",
-      "Last Date For Fee Payment": "13 January 2026",
-      "Exam Date": "23 March 2026",
-      "Exam City Details": "13 March 2026",
-      "Admit Card": "20 March 2026",
-      "Answer Key": "25 March 2026",
-      "Tier-I Result Date": "25 May 2026",
-      "Tier-II Exam Date": "15 June 2026",
-      "Tier-II Admit Card": "12 June 2026",
-      "Tier-II Answer Key": "18 June 2026",
-      "Tier-II Result": "09 November 2026 Available Now"
-    },
-    "application_fee": {
-      "Gen / OBC / EWS / MSP": "₹ 600/- (For Tech. A Post)",
-      "SC / ST / PH / ESM / All Female": "₹ 500/- (For Both Posts)"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "28 Years",
-      "Age Rule": "DRDO provides age relaxation for the CEPTAM-11 position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Senior Technician Assistant-B",
-        "total": "561",
-        "eligibility": "Candidates must have a B.Sc degree or a Diploma in Engineering in the relevant trade."
-      },
-      {
-        "post_name": "Technician-A",
-        "total": "203",
-        "eligibility": "Candidates must have ITI certification in the relevant trade."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Exam Trade Test/ Skill Test Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/Index.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Tier-II Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://drdo.gov.in/drdo/sites/default/files/vacancy/Tier_II_CBT_intimation26052026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Exam Date Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/CEPTAM_Notice05032026.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Official Notification",
-          "text": "Download PDF",
-          "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/CEPTAM-11_AdvtHindi.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Official Notification",
-          "text": "Download PDF",
-          "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/CEPTAM-11_AdvtEnglish.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Tier-II Admit Card",
-          "text": "Click Here",
-          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download Tier-II Result",
-          "text": "Click Here",
-          "url": "https://drdo.res.in/ceptam_noticeboard/drentrystatus/",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Tier-I Result",
-          "text": "Click Here",
-          "url": "https://drdo.res.in/ceptam_noticeboard/drentrystatus/",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "DRDO Official Website",
-          "text": "Click Here",
-          "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Download Tier-II Answer Key",
-          "text": "Click Here",
-          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Tier-I Final Answer Key",
-          "text": "Click Here",
-          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Answer Key",
-          "text": "Click Here",
-          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Date Extend Notice",
-          "text": "Click Here",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/12/Screenshot_20251231_171728.webp",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Short Notice",
-          "text": "Click Here",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/12/DRDO-Ceptam-11-Recruitment-2025-Short-Notice.jpeg",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Defence Research and Development Organisation (DRDO)",
-        "text": "Click Here",
-        "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Tier-II Result",
-        "text": "Click Here",
-        "url": "https://drdo.res.in/ceptam_noticeboard/drentrystatus/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Tier-II Answer Key",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Tier-II Admit Card",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Tier-II Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://drdo.gov.in/drdo/sites/default/files/vacancy/Tier_II_CBT_intimation26052026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Tier-I Final Answer Key",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Tier-I Result",
-        "text": "Click Here",
-        "url": "https://drdo.res.in/ceptam_noticeboard/drentrystatus/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Answer Key",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Exam City Details",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Exam Date Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/CEPTAM_Notice05032026.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96576/Index.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Date Extend Notice",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/12/Screenshot_20251231_171728.webp",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Short Notice",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/12/DRDO-Ceptam-11-Recruitment-2025-Short-Notice.jpeg",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Official Notification",
-        "text": "Download PDF",
-        "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/CEPTAM-11_AdvtHindi.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Official Notification",
-        "text": "Download PDF",
-        "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/CEPTAM-11_AdvtEnglish.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "DRDO Official Website",
-        "text": "Click Here",
-        "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared"
   },
   {
     "id": "rrc-cr-apprentice-2026",
