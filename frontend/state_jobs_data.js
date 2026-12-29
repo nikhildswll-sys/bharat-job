@@ -1269,6 +1269,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "punjab-pspcl-29-12-2629-12-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "29/12/2629/12/2026",
+        "title": "PSPCL",
+        "post_name": "PSPCL Vacancy 2026 - 450 Clerk PostsPSPCL Clerk Vacancy 2026",
+        "vacancies": "Clerk – 450 Posts",
+        "qualification": "450 Posts",
+        "last_date": "-",
+        "notification_url": "https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf",
+        "apply_url": "https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "punjab-aiims-bathinda-26-12-2626-12-2026",
         "state_id": "punjab",
         "state_name": "Punjab",
@@ -1300,23 +1317,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Retired Staff",
         "notification_url": "https://www.pspcl.in/Otherlinks/Walkin%20for%20lineman%20and%20ssa/Notice%202%20Website.pdf",
         "apply_url": "https://www.pspcl.in/Otherlinks/Walkin%20for%20lineman%20and%20ssa/Notice%202%20Website.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-pspcl-23-12-2623-12-2026-2",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "23/12/2623/12/2026",
-        "title": "PSPCL",
-        "post_name": "PSPCL Vacancy 2026 - 450 Clerk PostsPSPCL Clerk Vacancy 2026",
-        "vacancies": "Clerk – 450 Posts",
-        "qualification": "450 Posts",
-        "last_date": "Graduate",
-        "notification_url": "https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf",
-        "apply_url": "https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf",
         "status": "Application Open"
     },
     {
