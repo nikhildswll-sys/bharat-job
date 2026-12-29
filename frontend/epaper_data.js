@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5860072464466583516",
+      "id": "art-top-41826169543182761",
       "category": "Jobs & Recruitment Desk",
       "title": "NSIC Recruitment 2026: 42 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4603841787408992921",
+      "id": "art-top-1857801912807649925",
       "category": "Jobs & Recruitment Desk",
       "title": "DGFT Young Professional Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4406676396319705019",
+      "id": "art-top-6537926634594168506",
       "category": "Jobs & Recruitment Desk",
       "title": "RITES Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RITES Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5089938435051088132",
+      "id": "art-top-7630617825784592138",
       "category": "Jobs & Recruitment Desk",
       "title": "MEA Consultant in CCCS Division Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4794381748297061529",
+      "id": "art-top-6848505898696403400",
+      "category": "Jobs & Recruitment Desk",
+      "title": "LSSSSB Matriculation Level Recruitment 2026-27 – Apply Online for 120 Tailoring Assistant, Hosiery Assistant and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "LSSSSB Matriculation Level Recruitment 2026-27 – Apply Online for 120 Tailoring Assistant, Hosiery Assistant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 30 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4482669045698332543",
       "category": "Jobs & Recruitment Desk",
       "title": "Cabinet Secretariat Staff Car Driver Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2091085284278506006",
+      "id": "art-top-476097693359563522",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Nagpur Recruitment 2026: 2 Project Nurse & Project Technical Support Posts",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Nagpur Recruitment 2026: 2 Project Nurse & Project Technical Support Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2354892605715247085",
-      "category": "Jobs & Recruitment Desk",
-      "title": "LSSSSB Matriculation Level Recruitment 2026-27 – Apply Online for 120 Tailoring Assistant, Hosiery Assistant and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "LSSSSB Matriculation Level Recruitment 2026-27 – Apply Online for 120 Tailoring Assistant, Hosiery Assistant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1131367305889247902",
+      "id": "art-edt-1107558022421833597",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4806675521753835385",
+      "id": "art-edt-7367205331713927800",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-1324136993681493798",
+      "id": "art-edt-6164479831033630712",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2224026928948810663",
+      "id": "art-edt-430595908874645957",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6800610065820703515",
+      "id": "art-edt-6224336009474841091",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: News18",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-edt-6549190911196904129",
+      "id": "art-edt-2679122951112800406",
       "category": "Admit Cards & Exam Desk",
       "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8671736950633970096",
+      "id": "art-eco-6863178083036450559",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8528108542276054800",
+      "id": "art-eco-896317527546346764",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2910482645660121693",
+      "id": "art-eco-6183671758277218676",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ETHRWorld",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-2956473135540469655",
+      "id": "art-eco-1828143479980820636",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5676216902255077379",
+      "id": "art-eco-2240233590383974637",
       "category": "Economy & Industry Hiring",
       "title": "The Screen Economy: India’s Digital Creators Are Now a Job Market",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3691032681639019006",
+      "id": "art-eco-9056968636693289062",
       "category": "Economy & Industry Hiring",
       "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3788099387279511852",
+      "id": "art-gov-6168261692293996029",
       "category": "Governance & Schemes Desk",
       "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3986645076410764246",
+      "id": "art-gov-8825761298830831889",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3355054805740174113",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
       "tag": "CONFIRMED",
@@ -501,35 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 37 minutes ago"
+        "Update: 47 minutes ago"
       ]
     },
     {
-      "id": "art-gov-2418702802878822070",
-      "category": "Governance & Schemes Desk",
-      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1329030509277673361",
-      "category": "Governance & Schemes Desk",
-      "title": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6190475850358828932",
+      "id": "art-gov-8747294584219720323",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -541,12 +529,24 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7558349324062267123",
+      "id": "art-gov-2758176995500466270",
       "category": "Governance & Schemes Desk",
-      "title": "Exams and Deadlines This Week: 28 December to 3 January",
+      "title": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2946302846552940542",
+      "category": "Governance & Schemes Desk",
+      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
       "sources": "AglaSem News",
-      "body": "Exams and Deadlines This Week: 28 December to 3 January. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
         "Update: Yesterday"
