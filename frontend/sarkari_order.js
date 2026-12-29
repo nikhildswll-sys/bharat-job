@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "pspcl-lineman-apprentice-2026",
     "up-cm-kamal-yojana",
     "upsrtc-bus-conductor-2027",
     "rrb-group-d-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-navy-ssc-officer-january-2028-batch",
     "ippb-ja-am-2027",
     "bpsc-district-arts-culture-officer-2026",
-    "bpsc-exploration-excavation-officer-assistant-director-2026",
-    "nabard-assistant-manager-2027"
+    "bpsc-exploration-excavation-officer-assistant-director-2026"
   ],
   "admit_cards": [
     "isro-ursc-various-post-2026",
