@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-471977480512374305",
+      "id": "art-top-712860606764439213",
       "category": "Jobs & Recruitment Desk",
       "title": "PBCWWB Accounts Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2125291994704814464",
+      "id": "art-top-5356162322441480636",
       "category": "Jobs & Recruitment Desk",
       "title": "SDAU Agricultural Assistant Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SDAU Agricultural Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6509568136282441092",
+      "id": "art-top-5576188517192246710",
       "category": "Jobs & Recruitment Desk",
       "title": "NEEPCO Recruitment 2026: 140 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NEEPCO Recruitment 2026: 140 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8663285376718175652",
+      "id": "art-top-899326039186732439",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Constable Telecom and Photographer Recruitment 2027 – Apply Online for 187 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3945018687960151036",
+      "id": "art-top-6182066131050872420",
       "category": "Jobs & Recruitment Desk",
       "title": "SDAU Senior Research Fellow Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SDAU Senior Research Fellow Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4517411282324323674",
+      "id": "art-top-7604709736074196124",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Nagpur Bio Medical Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2233037855045504505",
+      "id": "art-top-6455922196496867215",
       "category": "Jobs & Recruitment Desk",
       "title": "MPIGR Recruitment 2026 – Apply Online for 8 Steno Typist, Assistant Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1860731853282424128",
+      "id": "art-edt-8031073439747986297",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: News18",
-        "Published: 40 minutes ago"
+        "Published: 50 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4800759414758167661",
+      "id": "art-edt-2062329606188371333",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 37 minutes ago"
+        "Published: 46 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5320057449566374526",
+      "id": "art-edt-5052746983929209300",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 admit card released, download hall ticket at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6448571199770393705",
+      "id": "art-edt-6997585762844687888",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit card releasing today; check exam dates",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7309533366020405496",
+      "id": "art-edt-3991762705608899346",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Published: 23 hours ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-5214287375878858578",
+      "id": "art-edt-7922965772277661295",
       "category": "Admit Cards & Exam Desk",
       "title": "MP Board Admit Card Correction 2027: Schools Must Verify Class 10, 12 Details by Dec 31",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3694574595954184407",
+      "id": "art-eco-2960889904584229504",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4318109992050441361",
+      "id": "art-eco-6370647718839072095",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9096348360277912461",
+      "id": "art-eco-3283739572697268026",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8420491379754903787",
+      "id": "art-eco-4075839915601802200",
       "category": "Economy & Industry Hiring",
       "title": "2026 was the year AI became everyone's colleague, not just a tech tool",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5884901161221895501",
+      "id": "art-eco-1979363540511935337",
       "category": "Economy & Industry Hiring",
       "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5457471954044235912",
+      "id": "art-eco-1962095372578855149",
       "category": "Economy & Industry Hiring",
       "title": "US-India Coal Deal Could Boost Panamax Employment",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "US-India Coal Deal Could Boost Panamax Employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Hellenic Shipping News",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-1426380269771574537",
+      "id": "art-gov-806628858991810710",
       "category": "Governance & Schemes Desk",
       "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 58 minutes ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-775634046838616696",
+      "id": "art-gov-7576471990079238349",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-242895466116103208",
+      "id": "art-gov-371684677240914523",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5524208772031859117",
+      "id": "art-gov-1941913628450320635",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
       "tag": "CONFIRMED",
@@ -525,23 +525,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9101492352740968928",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab PCS Recruitment: High Court Orders CBI Preliminary Inquiry Into PPSC Selection; Report Due by December 31",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Punjab PCS Recruitment: High Court Orders CBI Preliminary Inquiry Into PPSC Selection; Report Due by December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
         "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-1886233045033966560",
-      "category": "Governance & Schemes Desk",
-      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6738173103837447367",
+      "id": "art-gov-5568193914236490687",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",

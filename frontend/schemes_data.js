@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2026-12-29 05:01:56 UTC
+ * Last Updated: 2026-12-29 05:11:29 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3262,6 +3262,26 @@ window.ROZGAR_SCHEMES_DATA = [
         "ministry_url": "https://tn.gov.in/"
     },
     {
+        "id": "nta-acccee-admission-2027",
+        "title": "NTA Army Cadet College ACCCEE Admit Card 2027",
+        "hindi_title": "NTA Army Cadet College ACCCEE Admit Card 2027",
+        "category": "youth",
+        "ministry": "Government of India / State Administration",
+        "badge": "Youth & Skills",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "NTA Army Cadet College ACCCEE Admit Card 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://exams.nta.nic.in/acc-cee-january-2027-admit-card/",
+        "status_url": "https://exams.nta.nic.in/acc-cee-january-2027-admit-card/",
+        "guidelines_pdf": "https://exams.nta.nic.in/acc-cee-january-2027-admit-card/",
+        "tags": [
+            "youth",
+            "yojana",
+            "sarkari",
+            "nta acccee admission 2027"
+        ]
+    },
+    {
         "id": "clat-admission-jul26",
         "title": "CLAT 2027 Admission Result",
         "hindi_title": "CLAT 2027 Admission Result",
@@ -3299,26 +3319,6 @@ window.ROZGAR_SCHEMES_DATA = [
             "yojana",
             "sarkari",
             "nta shrestha nets admission nov26"
-        ]
-    },
-    {
-        "id": "nta-acccee-admission-2027",
-        "title": "NTA Army Cadet College ACCCEE Exam City 2027",
-        "hindi_title": "NTA Army Cadet College ACCCEE Exam City 2027",
-        "category": "youth",
-        "ministry": "Government of India / State Administration",
-        "badge": "Youth & Skills",
-        "stipend": "Government Scheme / Verification Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "NTA Army Cadet College ACCCEE Exam City 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=VgqT8fTBgr1pQUk%2BJPihFQ%3D%3D&examAttempt=01",
-        "status_url": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=VgqT8fTBgr1pQUk%2BJPihFQ%3D%3D&examAttempt=01",
-        "guidelines_pdf": "https://cnr.nic.in/ExamDocumentsPortal/login?moduleId=60&appFormId=VgqT8fTBgr1pQUk%2BJPihFQ%3D%3D&examAttempt=01",
-        "tags": [
-            "youth",
-            "yojana",
-            "sarkari",
-            "nta acccee admission 2027"
         ]
     },
     {
@@ -3519,26 +3519,6 @@ window.ROZGAR_SCHEMES_DATA = [
             "yojana",
             "sarkari",
             "xim university admission 2027"
-        ]
-    },
-    {
-        "id": "up-polytechnic-jeecup-2027",
-        "title": "UP Polytechnic JEECUP Admission Online Form 2027",
-        "hindi_title": "UP Polytechnic JEECUP Admission Online Form 2027",
-        "category": "student",
-        "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
-        "stipend": "Direct Central / State Entrance & Admission Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "UP Polytechnic JEECUP Admission Online Form 2027 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
-        "status_url": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
-        "guidelines_pdf": "https://admissions.nic.in/JEECUP/Applicant/root/home.aspx?enc=k5U5Gp8NR6abhZ8Lld4oWhG8zHLvKrrpD40ei4JpQDPbFKvjTuTNZgy9u3Odc1wqJLDZLRjWq7NPpNhpeK+nqw==",
-        "tags": [
-            "student",
-            "yojana",
-            "sarkari",
-            "up polytechnic jeecup 2027"
         ]
     }
 ];
