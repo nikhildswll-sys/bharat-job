@@ -1040,7 +1040,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_date": "29/12/2629/12/2026",
         "title": "RCF",
         "post_name": "RCF Vacancy 2026 - 36 Specialist Doctors, Super-Specialist Doctors and More PostsRCF Vacancy 2026",
-        "vacancies": "Specialist Doctors, Super-Specialist Doctors and More – 36 Posts",
+        "vacancies": "Specialist Doctors, Super-Specialist Doctors and More – 36 PostsPay: ₹2,100 a month",
         "qualification": "36 Posts",
         "last_date": "MBBS, MS/MD, BDS, BAMS, BHMS, DNB, DM, Diploma",
         "notification_url": "https://www.rcfltd.com/files/Advertisememt%20%20for%20Honorary%20%20and%20Panel%20Doctors.pdf",
