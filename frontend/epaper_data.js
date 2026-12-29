@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7498506586390343123",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NSIC Recruitment 2026: 42 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NSIC Recruitment 2026: 42 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6179843279620579548",
+      "id": "art-top-3208072020242931485",
       "category": "Jobs & Recruitment Desk",
       "title": "APS Kanpur Recruitment 2026 – Apply Offline for TGT, PRT and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8640721382324933771",
+      "id": "art-top-5353222911215180238",
       "category": "Jobs & Recruitment Desk",
       "title": "ISM Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ISM Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 29 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6487708147883661112",
+      "id": "art-top-1713773146157770626",
       "category": "Jobs & Recruitment Desk",
       "title": "HPPA CRID Recruitment 2026 – Apply Online for 275 CRIM, ZCRIM and Field Coordinator Panel Posts",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HPPA CRID Recruitment 2026 – Apply Online for 275 CRIM, ZCRIM and Field Coordinator Panel Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 15 minutes ago",
+        "Reported: 26 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2580387782866279498",
+      "id": "art-top-7969614558880980990",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-ISRI Young Professional-II Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -306,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICAR-ISRI Young Professional-II Recruitment 2026 – Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 55 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5220101811946482232",
+      "id": "art-top-6525125373307163974",
       "category": "Jobs & Recruitment Desk",
       "title": "UoH Guest Faculty Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1359085952554359375",
+      "id": "art-top-2286509878584162949",
       "category": "Jobs & Recruitment Desk",
       "title": "BEL Advisor for NWCS SBU Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7900941801913541167",
+      "id": "art-top-8704792593276848400",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SGPGIMS Project Technical Support III Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SGPGIMS Project Technical Support III Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-3819284080565600344",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3180525005081084009",
+      "id": "art-edt-7113532413760266145",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: News18",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-7215319161862933066",
+      "id": "art-edt-8278638120008302456",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED 2027 Admit Card on January 1; Check Details Candidates Must Verify After Downloading",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2338165259503784129",
+      "id": "art-edt-4861575645195021340",
       "category": "Admit Cards & Exam Desk",
       "title": "HPRCA Teacher Admit Card 2026 Out For History And Computer Posts, Check Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HPRCA Teacher Admit Card 2026 Out For History And Computer Posts, Check Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 40 minutes ago"
+        "Published: 50 minutes ago"
       ]
     },
     {
-      "id": "art-edt-9222485071853324897",
+      "id": "art-edt-8314088785110194173",
       "category": "Admit Cards & Exam Desk",
       "title": "ACC January 2027 admit card out: NTA releases hall ticket; check exam date and direct link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8866142704906723383",
+      "id": "art-edt-1173503751841918554",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3109227322818692394",
+      "id": "art-eco-3098186454959476168",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6150226323049739375",
+      "id": "art-eco-3689150922308890374",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3688209850571320526",
+      "id": "art-eco-8854008057693457900",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1654845777901720731",
+      "id": "art-eco-5524908912214903705",
       "category": "Economy & Industry Hiring",
       "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3862993671839817137",
+      "id": "art-eco-3007670038500143444",
       "category": "Economy & Industry Hiring",
       "title": "2026 was the year AI became everyone's colleague, not just a tech tool",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2903804548557115563",
+      "id": "art-eco-1557312560092414940",
       "category": "Economy & Industry Hiring",
       "title": "US-India Coal Deal Could Boost Panamax Employment",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5019975638271613719",
+      "id": "art-gov-5394098875484020710",
       "category": "Governance & Schemes Desk",
       "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7701780716884319614",
+      "id": "art-gov-8545939138596868965",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8496762366469644200",
+      "id": "art-gov-86966238473314051",
       "category": "Governance & Schemes Desk",
       "title": "FSSAI Recruitment 2027 Notification Out for 34 Group A Posts, Apply Online From 2 Jan",
       "tag": "CONFIRMED",
@@ -517,7 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1961366283511461169",
+      "id": "art-gov-5667201997441026435",
+      "category": "Governance & Schemes Desk",
+      "title": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 56 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-8592495058542114376",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -529,19 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5110737925412351444",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6938394672687404217",
+      "id": "art-gov-2520067002142065242",
       "category": "Governance & Schemes Desk",
       "title": "UP TGT PGT Syllabus 2026, Subject-Wise PDF Download and Exam Pattern",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT PGT Syllabus 2026, Subject-Wise PDF Download and Exam Pattern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 30 minutes ago"
+        "Update: 41 minutes ago"
       ]
     }
   ]
