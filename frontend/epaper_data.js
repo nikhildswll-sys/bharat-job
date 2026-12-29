@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9117054650267245935",
+      "id": "art-top-2670354260811274459",
       "category": "Jobs & Recruitment Desk",
       "title": "TMH IT Technical Engineer Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9125809140624143224",
+      "id": "art-top-3733645119738100733",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA Motor Vehicle Inspector Recruitment 2026 – Apply Online for 14 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-352848394323538604",
+      "id": "art-top-7442743807265391883",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Project Technical Support II Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2979958494368940312",
+      "id": "art-top-6125625045731466623",
       "category": "Jobs & Recruitment Desk",
       "title": "JUT-CIIE Deputy Chief Executive Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-717573528358259268",
+      "id": "art-top-1191734312606024496",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3259297612322998628",
+      "id": "art-top-3319420820034368588",
       "category": "Jobs & Recruitment Desk",
       "title": "PSPCL Clerk Recruitment 2026 - Apply Online from 29 December for 450 Posts",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6897527549225420247",
+      "id": "art-top-2366005648639345914",
       "category": "Jobs & Recruitment Desk",
-      "title": "CSR&TI Recruitment 2026 – Walk-in for 3 Project Assistant Posts",
+      "title": "KVK Kumher Technology Agent Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CSR&TI Recruitment 2026 – Walk-in for 3 Project Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "KVK Kumher Technology Agent Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2502237703954020132",
+      "id": "art-edt-2683803651159452549",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1124273409460910248",
+      "id": "art-edt-2641711321847999915",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-26622866208550454",
+      "id": "art-edt-431391105850460553",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1769264923713898017",
+      "id": "art-edt-5251909013758241019",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 Out, Download Inter Hall Ticket At biharboardonline.org",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-553761283521754804",
+      "id": "art-edt-2363854080216476728",
       "category": "Admit Cards & Exam Desk",
       "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9152139213174108651",
+      "id": "art-edt-4695216296162323602",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4196523449949745809",
+      "id": "art-eco-1994546325264070271",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts jobs at risk in India: Trade body",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-854251951162929602",
+      "id": "art-eco-2593071374729987446",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Global South Opportunities",
-        "Timeline: 9 hours ago"
+        "Timeline: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-6448053885852108752",
+      "id": "art-eco-6730625931710957287",
       "category": "Economy & Industry Hiring",
       "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7784609956360639522",
-      "category": "Economy & Industry Hiring",
-      "title": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6902919807599621496",
+      "id": "art-eco-9111497186049818425",
       "category": "Economy & Industry Hiring",
       "title": "India's services output growth rises to 9.9% in October from 8.6% in Sept",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7753360569081521543",
+      "id": "art-eco-1268234919491594885",
+      "category": "Economy & Industry Hiring",
+      "title": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4073425402249504892",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2378285402010289227",
+      "id": "art-gov-7087704201487548400",
       "category": "Governance & Schemes Desk",
       "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7341065676957164080",
+      "id": "art-gov-2238210273888915464",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 2 hours ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-8902963317847974452",
+      "id": "art-gov-6508625884816763807",
       "category": "Governance & Schemes Desk",
       "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5285377427135356237",
+      "id": "art-gov-7013161457596363041",
       "category": "Governance & Schemes Desk",
       "title": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 6 hours ago"
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-3901018776017348975",
+      "id": "art-gov-7318469491132173022",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4359590700215907492",
+      "id": "art-gov-1976065447313770363",
       "category": "Governance & Schemes Desk",
       "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
