@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5009773402384746040",
+      "id": "art-top-8693782915036634734",
       "category": "Jobs & Recruitment Desk",
       "title": "THSTI Recruitment 2026: Walk-in for 8 Vacancies",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "THSTI Recruitment 2026: Walk-in for 8 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2862696499211203808",
+      "id": "art-top-7757576317307249527",
       "category": "Jobs & Recruitment Desk",
       "title": "CSR&TI Recruitment 2026: Walk-in for 3 Vacancies",
       "tag": "CONFIRMED",
@@ -267,12 +267,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSR&TI Recruitment 2026: Walk-in for 3 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7439226752595896015",
+      "id": "art-top-7994528932772556761",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SoFED Recruitment 2026: 166 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SoFED Recruitment 2026: 166 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7963201149308147569",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Indore Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Indore Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-94648098149481442",
+      "id": "art-top-2755727496836106819",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Minority Development Department, Maharashtra Deputy Chief Executive Officer Recruitment 2026: Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Minority Development Department, Maharashtra Deputy Chief Executive Officer Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2897389908160570529",
       "category": "Jobs & Recruitment Desk",
       "title": "CGSSB Recruitment 2026: 5659 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -293,25 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CGSSB Recruitment 2026: 5659 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6204975054009810936",
-      "category": "Jobs & Recruitment Desk",
-      "title": "NIFT Director General Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIFT Director General Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5289273393803275066",
+      "id": "art-top-1655234739301174699",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Kanpur Computer Analyst Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Kanpur Computer Analyst Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2577298737546994494",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APS Ahmednagar Recruitment 2026 – Apply Offline for LDC, DEO and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APS Ahmednagar Recruitment 2026 – Apply Offline for LDC, DEO and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5645712727571077919",
+      "id": "art-edt-2818819060939342524",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7720158771197768739",
+      "id": "art-edt-6291409843351354679",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4473597457018021348",
+      "id": "art-edt-5574002461205118574",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6273206579785043478",
+      "id": "art-edt-2121410920112144800",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8878250456653884297",
+      "id": "art-edt-9092996967572857828",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1262784537613444482",
+      "id": "art-edt-3983882200452876651",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 Out at intermediate.biharboardonline.com",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4340876693930136264",
+      "id": "art-eco-5272078806659670310",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4426233894404194373",
+      "id": "art-eco-9187522119782419734",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7163727463097227127",
+      "id": "art-eco-550332699751739148",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4237771910845728894",
+      "id": "art-eco-3770411546785346467",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -457,19 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-205044187354362080",
-      "category": "Economy & Industry Hiring",
-      "title": "Ram Mandir construction boosts business, jobs and migration in Ayodhya - India Today",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Ram Mandir construction boosts business, jobs and migration in Ayodhya - India Today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2106434921798600034",
+      "id": "art-eco-3022420133943347056",
       "category": "Economy & Industry Hiring",
       "title": "The Screen Economy: India’s Digital Creators Are Now a Job Market",
       "tag": "REPORTED",
@@ -477,79 +465,91 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "The Screen Economy: India’s Digital Creators Are Now a Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NE India Broadcast",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-1762484482525692309",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-1943385898041894296",
+      "category": "Economy & Industry Hiring",
+      "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 14 minutes ago"
+        "Source: NDTV Profit",
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-792276915029665944",
+      "id": "art-gov-3224034908240861564",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Press Information Bureau",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
+        "Source: Press Information Bureau",
+        "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-507465053274031216",
+      "id": "art-gov-7228538804044400248",
       "category": "Governance & Schemes Desk",
-      "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
+      "title": "Punjab government puts jobs and skills at centre of youth development agenda",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Livemint",
+      "body": "Punjab government puts jobs and skills at centre of youth development agenda. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5409010130752042284",
-      "category": "Governance & Schemes Desk",
-      "title": "FSSAI Recruitment 2027 Notification Out for 34 Group A Posts, Apply Online From 2 Jan",
-      "tag": "CONFIRMED",
-      "sources": "Bankersadda",
-      "body": "FSSAI Recruitment 2027 Notification Out for 34 Group A Posts, Apply Online From 2 Jan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Bankersadda",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4807714120979724543",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-148102961280561059",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
+        "Source: Livemint",
         "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2713025837093188662",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics",
+      "tag": "CONFIRMED",
+      "sources": "The Economic Times",
+      "body": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3550801243235077607",
+      "category": "Governance & Schemes Desk",
+      "title": "Rekha Gupta: Delhi will soon have career centres for youth",
+      "tag": "CONFIRMED",
+      "sources": "The Statesman",
+      "body": "Rekha Gupta: Delhi will soon have career centres for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Statesman",
+        "Update: 56 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-3125166459320407406",
+      "category": "Governance & Schemes Desk",
+      "title": "PM Internship Scheme: Bihar skill development mission urges youth to apply for 6 to 12 month internship programme",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "PM Internship Scheme: Bihar skill development mission urges youth to apply for 6 to 12 month internship programme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3959735216434792279",
+      "category": "Governance & Schemes Desk",
+      "title": "Sophie urges youth to preserve cultural roots",
+      "tag": "CONFIRMED",
+      "sources": "Nagaland Post",
+      "body": "Sophie urges youth to preserve cultural roots. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Nagaland Post",
+        "Update: 10 hours ago"
       ]
     }
   ]

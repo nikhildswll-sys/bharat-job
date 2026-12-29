@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 5
+        "count": 6
     },
     "haryana": {
         "name": "Haryana",
@@ -773,6 +773,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, GNM, M.Sc",
         "notification_url": "https://rajswasthya.rajasthan.gov.in/admin/upload/cho_file/2026/12/DETAILED%20ADVT.pdf",
         "apply_url": "https://rajswasthya.rajasthan.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-mppgcl-29-12-2629-12-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "29/12/2629/12/2026",
+        "title": "MPPGCL",
+        "post_name": "MPPGCL Vacancy 2026 - 375 Office Assistant, Junior Stenographer and More PostsMPPGCL Vacancy 2026",
+        "vacancies": "Office Assistant, Junior Stenographer and More – 375 Posts",
+        "qualification": "375 Posts",
+        "last_date": "B.Tech/B.E, Diploma, MBBS, MBA/PGDM, 10TH, M.Sc, CA, ICWA, PGDM, ICMAI",
+        "notification_url": "https://mppgcl.mp.gov.in/CAREER/5074/Advertisement_2026-27_Phase-I_5074_29122026.pdf",
+        "apply_url": "https://chayan.mponline.gov.in",
         "status": "Application Open"
     },
     {
