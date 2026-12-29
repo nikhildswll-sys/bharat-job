@@ -54,12 +54,12 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "results": [
     "rrb-alp-2026",
+    "rrb-technician-result",
     "upsssc-junior-assistant-2026",
     "upsssc-junior-analyst-food-result-2025",
     "upcisb-cooperative-bank-2026",
     "cisf-asi-paramedical-staff-2026",
     "bsf-hcm-asi-steno-2025",
-    "rrb-technician-result",
     "rrvunl-je-junior-assistant-2026",
     "nta-ugc-net-december2026",
     "ongc-apprentice",
