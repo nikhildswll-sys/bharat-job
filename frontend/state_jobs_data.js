@@ -1218,23 +1218,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-gmc-baramati-21-12-2621-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "21/12/2621/12/2026",
-        "title": "GMC Baramati",
-        "post_name": "GMC Baramati Vacancy 2026 - 48 Professor, Associate Professor and More PostsGMC Baramati Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 48 PostsAge: up to 69 | Pay: ₹1,00,000-2,00,000 a month",
-        "qualification": "48 Posts",
-        "last_date": "MBBS",
-        "notification_url": "https://dmer.maharashtra.gov.in/wp-content/uploads/2026/12/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95-%E0%A4%B8%E0%A4%B9%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95-%E0%A4%B5-%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A5%8D%E0%A4%AF%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95-%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%AC%E0%A4%B0-2026-%E0%A4",
-        "apply_url": "https://dmer.maharashtra.gov.in/wp-content/uploads/2026/12/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95-%E0%A4%B8%E0%A4%B9%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A5%80-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95-%E0%A4%B5-%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A5%8D%E0%A4%AF%E0%A4%95-%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95-%E0%A4%9C%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%B0%E0%A4%BE%E0%A4%A4-%E0%A4%A1%E0%A4%BF%E0%A4%B8%E0%A5%87%E0%A4%82%E0%A4%AC%E0%A4%B0-2026-%E0%A4",
-        "status": "Application Open"
-    },
-    {
         "id": "maharashtra-beed-district-21-12-2621-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1283,6 +1266,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "CA, ICWA",
         "notification_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
         "apply_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "maharashtra-sub-divisional-magistrate-office-pa-20-12-2620-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "20/12/2620/12/2026",
+        "title": "Sub-Divisional Magistrate Office, Pachora",
+        "post_name": "Sub-Divisional Magistrate Office, Pachora Vacancy 2026 - 35 Police Patil PostsSub-Divisional Magistrate Office, Pachora Police Patil Vacancy 2026",
+        "vacancies": "Police Patil – 35 PostsAge: 25-45",
+        "qualification": "35 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
         "status": "Application Open"
     },
     {
