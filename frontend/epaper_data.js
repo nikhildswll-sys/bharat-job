@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3246769675952107263",
+      "id": "art-top-6445326393774196519",
       "category": "Jobs & Recruitment Desk",
       "title": "TMH IT Technical Engineer Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5237983377099998679",
+      "id": "art-top-3067243050663883038",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA Motor Vehicle Inspector Recruitment 2026 – Apply Online for 14 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2923704837385072152",
+      "id": "art-top-622954439561210710",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Project Technical Support II Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8499928035192587337",
+      "id": "art-top-470644287141444352",
       "category": "Jobs & Recruitment Desk",
       "title": "JUT-CIIE Deputy Chief Executive Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1205402226165382586",
+      "id": "art-top-7966124288265415915",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2229940543865359316",
+      "id": "art-top-854016674554238573",
       "category": "Jobs & Recruitment Desk",
       "title": "PSPCL Clerk Recruitment 2026 - Apply Online from 29 December for 450 Posts",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-962297038171154963",
+      "id": "art-top-8446426745991688143",
       "category": "Jobs & Recruitment Desk",
-      "title": "CSR&TI Recruitment 2026 – Walk-in for 3 Project Assistant Posts",
+      "title": "KVK Kumher Technology Agent Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CSR&TI Recruitment 2026 – Walk-in for 3 Project Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "KVK Kumher Technology Agent Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-6303218240386755369",
+      "id": "art-edt-7938751492458749599",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-924702562878892265",
+      "id": "art-edt-7088044637608792331",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5801036151797540532",
+      "id": "art-edt-1410892974820285415",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2488806787392148763",
+      "id": "art-edt-266980934964643070",
       "category": "Admit Cards & Exam Desk",
       "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7794391433633361737",
+      "id": "art-edt-8931562945676389433",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8025651720330524770",
+      "id": "art-edt-5546030419021018843",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6693017073077757888",
+      "id": "art-eco-2728096872550151761",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts jobs at risk in India: Trade body",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5735558255437129561",
+      "id": "art-eco-7603738925819986019",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8803730843315484121",
+      "id": "art-eco-8355442566192284068",
       "category": "Economy & Industry Hiring",
       "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Deccan Herald",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-2925750008529763321",
+      "id": "art-eco-1651161887110453577",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4423546172744257392",
+      "id": "art-eco-8140841590845550025",
       "category": "Economy & Industry Hiring",
       "title": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8723651734509876842",
+      "id": "art-eco-3286815381261818305",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-965454829894997883",
+      "id": "art-gov-7252397075950070335",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-9174369519429849327",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Focuses on Skilling, Technical Education",
-      "tag": "CONFIRMED",
-      "sources": "Deccan Chronicle",
-      "body": "Telangana Focuses on Skilling, Technical Education. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Deccan Chronicle",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6760871669077567017",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab government puts jobs and skills at centre of youth development agenda",
-      "tag": "CONFIRMED",
-      "sources": "Livemint",
-      "body": "Punjab government puts jobs and skills at centre of youth development agenda. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Livemint",
+        "Source: Jagran Josh",
         "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-2119628814751121299",
+      "id": "art-gov-7029844593794052189",
       "category": "Governance & Schemes Desk",
-      "title": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
-      "sources": "The Economic Times",
-      "body": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Economic Times",
-        "Update: 13 hours ago"
+        "Source: Adda247",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-583274712328531333",
+      "id": "art-gov-1977776830793737237",
       "category": "Governance & Schemes Desk",
-      "title": "Rekha Gupta: Delhi will soon have career centres for youth",
+      "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
-      "sources": "The Statesman",
-      "body": "Rekha Gupta: Delhi will soon have career centres for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Statesman",
+        "Source: Jagran Josh",
         "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-6957687110493639750",
+      "id": "art-gov-402295838728544433",
       "category": "Governance & Schemes Desk",
-      "title": "Telangana makes strides in education, sports in 2026",
+      "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
       "tag": "CONFIRMED",
-      "sources": "The Hans India",
-      "body": "Telangana makes strides in education, sports in 2026. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "MSME Africa",
+      "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Hans India",
-        "Update: 1 hour ago"
+        "Source: MSME Africa",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2486591107894366152",
+      "category": "Governance & Schemes Desk",
+      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4963898522427283883",
+      "category": "Governance & Schemes Desk",
+      "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 17 hours ago"
       ]
     }
   ]
