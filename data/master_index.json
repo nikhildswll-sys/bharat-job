@@ -202,6 +202,13 @@
         "is_official_portal": true
       },
       {
+        "label": "How To Fill Form",
+        "text": "Click Here",
+        "url": "https://youtu.be/7fz6NcruTWM",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
         "label": "Form-6 कैसे भरें",
         "text": "Download PDF",
         "url": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
@@ -249,6 +256,13 @@
         "url": "https://cmkamal.up.gov.in/Status.aspx",
         "is_pdf": false,
         "is_official_portal": true
+      },
+      {
+        "label": "How To Fill Form",
+        "text": "Click Here",
+        "url": "https://youtu.be/7fz6NcruTWM",
+        "is_pdf": false,
+        "is_official_portal": false
       },
       {
         "label": "Check Official Announcement",
@@ -4776,6 +4790,227 @@
         "url": "https://rrb.indianrailways.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
+  },
+  {
+    "id": "sbi-po-2026",
+    "slug": "sbi-po-2026",
+    "source_url": "https://sarkariresult.com.cm/sbi-po-2026/",
+    "category_id": "results",
+    "title": "SBI Probationary Officers PO Final Result 2026",
+    "short_title": "SBI Probationary Officers PO Final Result 2026 - Out",
+    "organization": "SBI Probationary Officers PO Final Result 2026",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "State Bank of India (SBI),has releasedFinal Resulton itsofficial websitefor theProbationary Officer PO Examination 2026.Theinterviewwill be conducted on01 December 2026,and thelast dateto submit the application form was08 July 2026.Candidates can check theirFinal Resultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. CRPD/PO/2026-27/09)",
+    "total_vacancies": "1500 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "18 June 2026",
+      "Online Apply Last Date": "08 July 2026",
+      "Last Date For Fee Payment": "08 July 2026",
+      "Pre Exam Training PET": "17 July 2026",
+      "Pre Exam Date": "02 August 2026",
+      "Pre Admit Card": "22 July 2026",
+      "Pre Result": "28 August 2026",
+      "Mains Exam Date": "12 September2026",
+      "Mains Admit Card": "02 September 2026",
+      "Mains Result": "15 October 2026",
+      "Interview Start Date": "01 December 2026",
+      "Interview Letter": "21 November 2026",
+      "Final Result": "29 December 2026 Available Now"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 750/",
+      "SC / ST, PH": "₹ 00/"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "30 Years",
+      "Age Rule": "SBI provides age relaxation for the Probationary Officer PO position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "SBI Probationary Officer PO",
+        "total": "1500 Posts",
+        "eligibility": "Candidates must have passed or be appearing in the final year of a Bachelor’s Degree in any stream from a recognized university in India."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Pre Exam Mains Exam Group Exercise Interview",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ibpsreg.ibps.in/sbipojun26/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://sbi.bank.in/documents/77530/57941/18062026_1_Detailed_Adv.2026.pdf/1f1a9532-8a2f-6e59-08a0-616d62a497b1?t=1781759726353",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Mains Admit Card",
+          "text": "Click Here",
+          "url": "https://ibpsreg.ibps.in/sbipojun26/oecla_aug26/login.php?appid=9ffa4307ae3a0ea80932c577bade9718",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Pre Admit Card",
+          "text": "Click Here",
+          "url": "https://ibpsreg.ibps.in/sbipojun26/oecla_jul26/login.php?appid=37197c13b10b90a86bb3b522106262c9",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Final Result",
+          "text": "Download PDF",
+          "url": "https://sbi.bank.in/webfiles/uploads/files_2627/12/SBIPO-RESULT-2026-27-15-COL-FORMAT.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Mains Result",
+          "text": "Download PDF",
+          "url": "https://sbi.bank.in/webfiles/uploads/files_2627/10/SBIPO2026-Main-WTRESULT-15_columns.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Pre Score Card / Marks",
+          "text": "Click Here",
+          "url": "https://sbi.bank.in/web/careers/popre-results-2026",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Pre Result",
+          "text": "Download PDF",
+          "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/SBIPO2026-Prelims-WTRESULT-15_columns.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "SBI Official Website",
+          "text": "Click Here",
+          "url": "https://sbi.co.in/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "State Bank of India (SBI),",
+        "text": "Click Here",
+        "url": "https://sbi.co.in/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Final Result",
+        "text": "Download PDF",
+        "url": "https://sbi.bank.in/webfiles/uploads/files_2627/12/SBIPO-RESULT-2026-27-15-COL-FORMAT.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Interview Letter",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/sbipojun26/geicla_novm26/login.php?appid=c13394dc2fab18c4ca2c73aa0e903f65",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Mains Result",
+        "text": "Download PDF",
+        "url": "https://sbi.bank.in/webfiles/uploads/files_2627/10/SBIPO2026-Main-WTRESULT-15_columns.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Mains Admit Card",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/sbipojun26/oecla_aug26/login.php?appid=9ffa4307ae3a0ea80932c577bade9718",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Pre Score Card / Marks",
+        "text": "Click Here",
+        "url": "https://sbi.bank.in/web/careers/popre-results-2026",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Pre Result",
+        "text": "Download PDF",
+        "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/SBIPO2026-Prelims-WTRESULT-15_columns.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Pre Admit Card",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/sbipojun26/oecla_jul26/login.php?appid=37197c13b10b90a86bb3b522106262c9",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Pre Exam Training Link",
+        "text": "Click Here",
+        "url": "https://sbi.bank.in/web/careers/po-study-material-2026",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ibpsreg.ibps.in/sbipojun26/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://sbi.bank.in/documents/77530/57941/18062026_1_Detailed_Adv.2026.pdf/1f1a9532-8a2f-6e59-08a0-616d62a497b1?t=1781759726353",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "SBI Official Website",
+        "text": "Click Here",
+        "url": "https://sbi.co.in/",
+        "is_pdf": false,
+        "is_official_portal": false
       }
     ],
     "status": "Result Declared"
@@ -10795,172 +11030,6 @@
         "label": "Check Official Notification",
         "text": "Download PDF",
         "url": "https://upsssc.gov.in/ViewPdf.aspx?CSZTbXFLQRz/5MZaLnlokmwT0pv9K4wjRylGSlUjpqw=",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "UPSSSC Official Website",
-        "text": "Click Here",
-        "url": "http://upsssc.gov.in/Default.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared"
-  },
-  {
-    "id": "upsssc-leo-2026",
-    "slug": "upsssc-leo-2026",
-    "source_url": "https://sarkariresult.com.cm/upsssc-leo-2026/",
-    "category_id": "results",
-    "title": "UPSSSC Livestock Extension Officer Eligibility Result 2026",
-    "short_title": "UPSSSC Livestock Extension Officer Eligibility Result 2026",
-    "organization": "Staff Selection Commission (SSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC),has released the Eligibility Result on itsofficial websitefor the recruitment ofLivestock Extension Officer LEO Posts.This recruitment is for1251 posts.UPSSSCApplication Form has started on09 September 2026& the candidates can apply until29 September 2026. TheMinimum age required is 21 Years & The Maximum Age Is 40 Years as on 01 July 2026.Candidates must check the complete details forUPSSSC Livestock Extension Officer Recruitment 2026which has given below.(Advt. No. 17-Exam/2026)",
-    "total_vacancies": "1251 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "09 September 2026",
-      "Online Apply Last Date": "29 September 2026",
-      "Fee Payment Last Date": "29 September 2026",
-      "Correction Last Date": "06 October 2026",
-      "Eligibility Result": "21 November 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card Available": "Before Exam",
-      "Result Declared": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, OBC, EWS": "₹ 25/",
-      "SC, ST": "₹ 25/",
-      "PH Candidates": "₹ 25/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "For Minimum Age": "21 Years",
-      "For Maximum Age": "40 Years",
-      "Age Rule": "Age Relaxation Extra As Per Rules Of UPSSSC Bharti 2026"
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Livestock Extension Officer (Regular)",
-        "total": "1248 Posts",
-        "eligibility": "Candidates must have UPSSSC PET + Intermediate (10+2) in Biology Group + 2-Year Livestock Extension Diploma from a recognized Veterinary University/College + Knowledge of Hindi in Devanagari script. For More Details Read Official Notification."
-      },
-      {
-        "post_name": "Livestock Extension Officer (Special Recruitment)",
-        "total": "03 Posts",
-        "eligibility": "Candidates must have UPSSSC PET + Intermediate (10+2) in Biology Group + 2-Year Livestock Extension Diploma from a recognized Veterinary University/College + Knowledge of Hindi in Devanagari script. For More Details Read Official Notification."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "UP PET 2025 Shortlisting Mains Examination Document Verification Final Merit List",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://upsssc.gov.in/AllNotifications.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?8f1ccvnPlOm2snCCCtwDSmuqpivoGd8VDuahy3LB7Tc=",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download Eligibility Result",
-          "text": "Click Here",
-          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=172&Result_Type=P&Exam_Code=5&Advt_Code=576&Dept_Code=665&Post_Code=1&OnlyIntview=No",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Eligibility Result Notice",
-          "text": "Download PDF",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?odSdC9yivdTZ7KPFboEmQU/4B64bR1hafjFNjRKraZ4=",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of UPSSSC",
-          "text": "Click Here",
-          "url": "https://upsssc.gov.in//default.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "UPSSSC Official Website",
-          "text": "Click Here",
-          "url": "http://upsssc.gov.in/Default.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
-        "text": "Click Here",
-        "url": "http://upsssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of UPSSSC",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in//default.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Eligibility Result",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=172&Result_Type=P&Exam_Code=5&Advt_Code=576&Dept_Code=665&Post_Code=1&OnlyIntview=No",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Eligibility Result Notice",
-        "text": "Download PDF",
-        "url": "https://upsssc.gov.in/ViewPdf.aspx?odSdC9yivdTZ7KPFboEmQU/4B64bR1hafjFNjRKraZ4=",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/AllNotifications.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://upsssc.gov.in/ViewPdf.aspx?8f1ccvnPlOm2snCCCtwDSmuqpivoGd8VDuahy3LB7Tc=",
         "is_pdf": true,
         "is_official_portal": true
       },
@@ -17386,6 +17455,172 @@
     "org": "Bank of Baroda",
     "vac": "Official Exam Scheme & Pattern PDF",
     "qualification": "Detailed Subject-Wise Syllabus, Exam Scheme, Marks Distribution & Negative Marking Rules Included."
+  },
+  {
+    "id": "upsssc-leo-2026",
+    "slug": "upsssc-leo-2026",
+    "source_url": "https://sarkariresult.com.cm/upsssc-leo-2026/",
+    "category_id": "results",
+    "title": "UPSSSC Livestock Extension Officer Eligibility Result 2026",
+    "short_title": "UPSSSC Livestock Extension Officer Eligibility Result 2026",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC),has released the Eligibility Result on itsofficial websitefor the recruitment ofLivestock Extension Officer LEO Posts.This recruitment is for1251 posts.UPSSSCApplication Form has started on09 September 2026& the candidates can apply until29 September 2026. TheMinimum age required is 21 Years & The Maximum Age Is 40 Years as on 01 July 2026.Candidates must check the complete details forUPSSSC Livestock Extension Officer Recruitment 2026which has given below.(Advt. No. 17-Exam/2026)",
+    "total_vacancies": "1251 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "09 September 2026",
+      "Online Apply Last Date": "29 September 2026",
+      "Fee Payment Last Date": "29 September 2026",
+      "Correction Last Date": "06 October 2026",
+      "Eligibility Result": "21 November 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card Available": "Before Exam",
+      "Result Declared": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 25/",
+      "SC, ST": "₹ 25/",
+      "PH Candidates": "₹ 25/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "For Minimum Age": "21 Years",
+      "For Maximum Age": "40 Years",
+      "Age Rule": "Age Relaxation Extra As Per Rules Of UPSSSC Bharti 2026"
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Livestock Extension Officer (Regular)",
+        "total": "1248 Posts",
+        "eligibility": "Candidates must have UPSSSC PET + Intermediate (10+2) in Biology Group + 2-Year Livestock Extension Diploma from a recognized Veterinary University/College + Knowledge of Hindi in Devanagari script. For More Details Read Official Notification."
+      },
+      {
+        "post_name": "Livestock Extension Officer (Special Recruitment)",
+        "total": "03 Posts",
+        "eligibility": "Candidates must have UPSSSC PET + Intermediate (10+2) in Biology Group + 2-Year Livestock Extension Diploma from a recognized Veterinary University/College + Knowledge of Hindi in Devanagari script. For More Details Read Official Notification."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "UP PET 2025 Shortlisting Mains Examination Document Verification Final Merit List",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/AllNotifications.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?8f1ccvnPlOm2snCCCtwDSmuqpivoGd8VDuahy3LB7Tc=",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Eligibility Result",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=172&Result_Type=P&Exam_Code=5&Advt_Code=576&Dept_Code=665&Post_Code=1&OnlyIntview=No",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Eligibility Result Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?odSdC9yivdTZ7KPFboEmQU/4B64bR1hafjFNjRKraZ4=",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of UPSSSC",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in//default.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "UPSSSC Official Website",
+          "text": "Click Here",
+          "url": "http://upsssc.gov.in/Default.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+        "text": "Click Here",
+        "url": "http://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of UPSSSC",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in//default.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Eligibility Result",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=172&Result_Type=P&Exam_Code=5&Advt_Code=576&Dept_Code=665&Post_Code=1&OnlyIntview=No",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Eligibility Result Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?odSdC9yivdTZ7KPFboEmQU/4B64bR1hafjFNjRKraZ4=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/AllNotifications.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?8f1ccvnPlOm2snCCCtwDSmuqpivoGd8VDuahy3LB7Tc=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UPSSSC Official Website",
+        "text": "Click Here",
+        "url": "http://upsssc.gov.in/Default.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
   },
   {
     "id": "bpsc-school-teacher-tre-4-0-2026",
@@ -90433,212 +90668,6 @@
         "url": "https://rssb.rajasthan.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
-      }
-    ],
-    "status": "Admit Card Out"
-  },
-  {
-    "id": "sbi-po-2026",
-    "slug": "sbi-po-2026",
-    "source_url": "https://sarkariresult.com.cm/sbi-po-2026/",
-    "category_id": "admit_cards",
-    "title": "SBI Probationary Officers PO Interview letter 2026",
-    "short_title": "SBI Probationary Officers PO Interview letter 2026",
-    "organization": "SBI Probationary Officers PO Interview letter 2026",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "State Bank of India (SBI),has releasedInterview Letteron itsofficial websitefor theProbationary Officer PO Examination 2026.Theinterviewwill be conducted on01 December 2026,and thelast dateto submit the application form was08 July 2026.Candidates can check theirInterview Letterusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt. No. CRPD/PO/2026-27/09)",
-    "total_vacancies": "1500 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "18 June 2026",
-      "Online Apply Last Date": "08 July 2026",
-      "Last Date For Fee Payment": "08 July 2026",
-      "Pre Exam Training PET": "17 July 2026",
-      "Pre Exam Date": "02 August 2026",
-      "Pre Admit Card": "22 July 2026",
-      "Pre Result": "28 August 2026",
-      "Mains Exam Date": "12 September2026",
-      "Mains Admit Card": "02 September 2026",
-      "Mains Result": "15 October 2026",
-      "Interview Start Date": "01 December 2026",
-      "Interview Letter": "21 November 2026 Available Now"
-    },
-    "application_fee": {
-      "General, OBC, EWS": "₹ 750/",
-      "SC / ST, PH": "₹ 00/"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "30 Years",
-      "Age Rule": "SBI provides age relaxation for the Probationary Officer PO position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "SBI Probationary Officer PO",
-        "total": "1500 Posts",
-        "eligibility": "Candidates must have passed or be appearing in the final year of a Bachelor’s Degree in any stream from a recognized university in India."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Pre Exam Mains Exam Group Exercise Interview",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://ibpsreg.ibps.in/sbipojun26/",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://sbi.bank.in/documents/77530/57941/18062026_1_Detailed_Adv.2026.pdf/1f1a9532-8a2f-6e59-08a0-616d62a497b1?t=1781759726353",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Mains Admit Card",
-          "text": "Click Here",
-          "url": "https://ibpsreg.ibps.in/sbipojun26/oecla_aug26/login.php?appid=9ffa4307ae3a0ea80932c577bade9718",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Pre Admit Card",
-          "text": "Click Here",
-          "url": "https://ibpsreg.ibps.in/sbipojun26/oecla_jul26/login.php?appid=37197c13b10b90a86bb3b522106262c9",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download Mains Result",
-          "text": "Download PDF",
-          "url": "https://sbi.bank.in/webfiles/uploads/files_2627/10/SBIPO2026-Main-WTRESULT-15_columns.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Pre Score Card / Marks",
-          "text": "Click Here",
-          "url": "https://sbi.bank.in/web/careers/popre-results-2026",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Pre Result",
-          "text": "Download PDF",
-          "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/SBIPO2026-Prelims-WTRESULT-15_columns.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "SBI Official Website",
-          "text": "Click Here",
-          "url": "https://sbi.co.in/",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "State Bank of India (SBI),",
-        "text": "Click Here",
-        "url": "https://sbi.co.in/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Interview Letter",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/sbipojun26/geicla_novm26/login.php?appid=c13394dc2fab18c4ca2c73aa0e903f65",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Mains Result",
-        "text": "Download PDF",
-        "url": "https://sbi.bank.in/webfiles/uploads/files_2627/10/SBIPO2026-Main-WTRESULT-15_columns.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Mains Admit Card",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/sbipojun26/oecla_aug26/login.php?appid=9ffa4307ae3a0ea80932c577bade9718",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Pre Score Card / Marks",
-        "text": "Click Here",
-        "url": "https://sbi.bank.in/web/careers/popre-results-2026",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Pre Result",
-        "text": "Download PDF",
-        "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/SBIPO2026-Prelims-WTRESULT-15_columns.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Pre Admit Card",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/sbipojun26/oecla_jul26/login.php?appid=37197c13b10b90a86bb3b522106262c9",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Pre Exam Training Link",
-        "text": "Click Here",
-        "url": "https://sbi.bank.in/web/careers/po-study-material-2026",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://ibpsreg.ibps.in/sbipojun26/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://sbi.bank.in/documents/77530/57941/18062026_1_Detailed_Adv.2026.pdf/1f1a9532-8a2f-6e59-08a0-616d62a497b1?t=1781759726353",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "SBI Official Website",
-        "text": "Click Here",
-        "url": "https://sbi.co.in/",
-        "is_pdf": false,
-        "is_official_portal": false
       }
     ],
     "status": "Admit Card Out"

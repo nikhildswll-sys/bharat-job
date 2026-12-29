@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "results": [
     "rrb-alp-2026",
+    "sbi-po-2026",
     "drdo-ceptam-11",
     "rrb-technician-result",
     "upsssc-junior-assistant-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-junior-engineer-je-2025",
     "upsssc-vidhan-bhawan-guard-fire-guard-2026",
     "upsssc-aa-auditor-03-exam-2024",
-    "upsssc-pharmacist-01-2026",
-    "upsssc-leo-2026"
+    "upsssc-pharmacist-01-2026"
   ],
   "answer_keys": [
     "cisf-asi-paramedical-staff",

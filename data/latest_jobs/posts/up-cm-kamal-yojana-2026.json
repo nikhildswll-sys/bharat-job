@@ -201,6 +201,13 @@
       "is_official_portal": true
     },
     {
+      "label": "How To Fill Form",
+      "text": "Click Here",
+      "url": "https://youtu.be/7fz6NcruTWM",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
       "label": "Form-6 कैसे भरें",
       "text": "Download PDF",
       "url": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
@@ -248,6 +255,13 @@
       "url": "https://cmkamal.up.gov.in/Status.aspx",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "How To Fill Form",
+      "text": "Click Here",
+      "url": "https://youtu.be/7fz6NcruTWM",
+      "is_pdf": false,
+      "is_official_portal": false
     },
     {
       "label": "Check Official Announcement",
