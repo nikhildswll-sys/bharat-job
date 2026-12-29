@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here",
+    "title": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Admit Card Download Link and Exam Date",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 29 December 2026",
-    "content": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 29 December 2026",
+    "content": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Admit Card Download Link and Exam Date. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1636254650642201864",
+      "id": "art-top-382384197069122208",
       "category": "Jobs & Recruitment Desk",
-      "title": "THSTI Recruitment 2026: Walk-in for 8 Vacancies",
+      "title": "SSC Selection Post Phase 14 Result 2026 Soon, Level-wise Merit List PDF at ssc.gov.in",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "THSTI Recruitment 2026: Walk-in for 8 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "SSC Selection Post Phase 14 Result 2026 Soon, Level-wise Merit List PDF at ssc.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Source: Career Power",
+        "Reported: 42 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7226256362421095468",
+      "id": "art-top-2515947594805404606",
       "category": "Jobs & Recruitment Desk",
-      "title": "NSIC Recruitment 2026: 42 Vacancies, Apply Online",
+      "title": "RRB NTPC UG Official Mock Test 2026 Link Active for CEN 07/2026 CBT 1, Attempt Now",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NSIC Recruitment 2026: 42 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC UG Official Mock Test 2026 Link Active for CEN 07/2026 CBT 1, Attempt Now. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4561434384617703739",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APS Ahmednagar Recruitment 2026 – Apply Offline for LDC, DEO and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APS Ahmednagar Recruitment 2026 – Apply Offline for LDC, DEO and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Career Power",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3024963188436485404",
+      "id": "art-top-4796467376352324130",
       "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Delhi Recruitment 2026: 6 Vacancies, Apply Online",
+      "title": "From CM Kamal Yojana to Ayushman Bharat: Important Government Scheme Questions for SSC, Banking, UPSC and Other Government Exams",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Delhi Recruitment 2026: 6 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Jagran Josh",
+      "body": "From CM Kamal Yojana to Ayushman Bharat: Important Government Scheme Questions for SSC, Banking, UPSC and Other Government Exams. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5560737302309378877",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RLDA Recruitment 2026: 6 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RLDA Recruitment 2026: 6 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1901655632033247160",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RITES Recruitment 2026: 3 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "RITES Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Jagran Josh",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8905946560915853667",
+      "id": "art-top-447774771643835037",
       "category": "Jobs & Recruitment Desk",
-      "title": "Simdega District Superintendent Recruitment 2026 – Apply Offline",
+      "title": "RRB ALP CBT 1 Result 2026 Out, Download Zone-Wise Result PDF, Check Cut Off Marks",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Simdega District Superintendent Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB ALP CBT 1 Result 2026 Out, Download Zone-Wise Result PDF, Check Cut Off Marks. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Source: Adda247",
+        "Reported: 54 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2184817897282488453",
+      "id": "art-top-6541876015053266500",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB NTPC Graduate Exam Analysis 2026 (Dec 28)",
+      "tag": "CONFIRMED",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate Exam Analysis 2026 (Dec 28). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6133951960619199023",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB NTPC UG Admit Card 2026 Out: Download Hall Ticket, Check Exam City and Shift Timing",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "RRB NTPC UG Admit Card 2026 Out: Download Hall Ticket, Check Exam City and Shift Timing. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Careers360",
+        "Reported: 29 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5610797993393249783",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "SSC CHSL Admit Card 2026 Out, Tier 1 Hall Ticket Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 23 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-3665924084954712334",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7020831044485731267",
+      "id": "art-edt-308441012126708213",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-8368658718078579527",
+      "id": "art-edt-6610620237256509066",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1511637250259689927",
+      "id": "art-edt-2534112240426525537",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3723330300648677673",
+      "id": "art-edt-5367423700215953383",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2579415781781946556",
+      "id": "art-edt-6986529391229386823",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 Out at intermediate.biharboardonline.com",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6849868456781142527",
+      "id": "art-eco-6185850865296337655",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3699352983312344290",
+      "id": "art-eco-3502820421424418510",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ETHRWorld",
-        "Timeline: 16 hours ago"
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-1015368484748200122",
+      "id": "art-eco-4460161056069910566",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-374798266798817485",
-      "category": "Economy & Industry Hiring",
-      "title": "Ram Mandir construction boosts business, jobs and migration in Ayodhya - India Today",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Ram Mandir construction boosts business, jobs and migration in Ayodhya - India Today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6822723666159869843",
+      "id": "art-eco-8175832567827765830",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8681362802250062949",
+      "id": "art-eco-6111655334258978926",
+      "category": "Economy & Industry Hiring",
+      "title": "Ram Mandir construction boosts business, jobs and migration in Ayodhya - India Today",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "Ram Mandir construction boosts business, jobs and migration in Ayodhya - India Today. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-258815915651639252",
       "category": "Economy & Industry Hiring",
       "title": "The Screen Economy: India’s Digital Creators Are Now a Job Market",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3608799088149159428",
+      "id": "art-gov-7008658174949548778",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Press Information Bureau",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
+        "Source: Press Information Bureau",
+        "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-1191748612331840803",
+      "id": "art-gov-4442853249039286810",
       "category": "Governance & Schemes Desk",
-      "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
+      "title": "Punjab government puts jobs and skills at centre of youth development agenda",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Livemint",
+      "body": "Punjab government puts jobs and skills at centre of youth development agenda. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2145590581537830693",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
+        "Source: Livemint",
         "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-7887508935275540817",
+      "id": "art-gov-2130833598334862362",
       "category": "Governance & Schemes Desk",
-      "title": "FSSAI Recruitment 2027 Notification Out for 34 Group A Posts, Apply Online From 2 Jan",
+      "title": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics",
       "tag": "CONFIRMED",
-      "sources": "Bankersadda",
-      "body": "FSSAI Recruitment 2027 Notification Out for 34 Group A Posts, Apply Online From 2 Jan. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Economic Times",
+      "body": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Bankersadda",
-        "Update: Yesterday"
+        "Source: The Economic Times",
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-973457208416514021",
+      "id": "art-gov-7744562084908246246",
       "category": "Governance & Schemes Desk",
-      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
+      "title": "Rekha Gupta: Delhi will soon have career centres for youth",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Statesman",
+      "body": "Rekha Gupta: Delhi will soon have career centres for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: Yesterday"
+        "Source: The Statesman",
+        "Update: 26 minutes ago"
       ]
     },
     {
-      "id": "art-gov-9066331358307469011",
+      "id": "art-gov-2655073437438177970",
       "category": "Governance & Schemes Desk",
-      "title": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here",
+      "title": "UP school students should use tablets for learning, not making social media reels: CM Yogi",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Careers360",
+      "body": "UP school students should use tablets for learning, not making social media reels: CM Yogi. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 6 hours ago"
+        "Source: Careers360",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-8169120743134337193",
+      "category": "Governance & Schemes Desk",
+      "title": "PM Internship Scheme: Bihar skill development mission urges youth to apply for 6 to 12 month internship programme",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "PM Internship Scheme: Bihar skill development mission urges youth to apply for 6 to 12 month internship programme. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
+        "Update: 5 hours ago"
       ]
     }
   ]

@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-district-arts-culture-officer-2026"
   ],
   "admit_cards": [
+    "bpsc-school-teacher-26-2023",
     "rrb-ntpc-graduate-level-2026",
     "sscjht",
     "railway-rrb-ntpc-ug-level-07-2026",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "ukpsc-lower-pcs-2026",
     "bpsc-71th-2026",
     "railway-rrb-station-master-2026",
-    "ctet-december-2024",
-    "rpsc-apo-19-2024"
+    "ctet-december-2024"
   ],
   "results": [
     "rrb-alp-2026",
@@ -100,7 +100,6 @@ window.SARKARI_SLUG_ORDER = {
     "ctet-september",
     "asrb-icar-technical-assistant",
     "uppsc-various-posts",
-    "bpsc-school-teacher-tre-4-0",
     "aai-junior-executive-manager",
     "nielit-ccc-exam",
     "2026-bank-of-baroda-lbo-aug26"

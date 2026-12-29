@@ -1,6 +1,6 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "29 December 2026, 13:21 IST",
-  "total": 7,
+  "updated_at": "29 December 2026, 13:31 IST",
+  "total": 6,
   "syllabus": [
     {
       "title": "CTET Exam Admit Card 2026",
@@ -33,19 +33,6 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/uppsc-various-posts-2026/",
       "slug": "uppsc-various-posts",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "BPSC School Teacher TRE 4.0 Online Form 2026 (33,320 Posts)",
-      "category": "Official Exam Syllabus",
-      "url": "https://sarkariresult.com.cm/bpsc-school-teacher-tre-4-0-2026/",
-      "slug": "bpsc-school-teacher-tre-4-0",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",
