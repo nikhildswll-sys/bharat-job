@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6456168166532151078",
+      "id": "art-top-2633222082973261365",
       "category": "Jobs & Recruitment Desk",
       "title": "NSIC Recruitment 2026: 42 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4264753496936438681",
+      "id": "art-top-3842404849358894985",
       "category": "Jobs & Recruitment Desk",
       "title": "Cabinet Secretariat Staff Car Driver Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5682600301891842843",
+      "id": "art-top-6707841841393612552",
       "category": "Jobs & Recruitment Desk",
       "title": "IICA Recruitment 2026 – Apply Online for 3 Project Associate, MTS Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7213251535376901210",
+      "id": "art-top-7196636545138981445",
       "category": "Jobs & Recruitment Desk",
       "title": "ISM Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ISM Associate Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6976448699613780326",
+      "id": "art-top-1223480646513558589",
       "category": "Jobs & Recruitment Desk",
       "title": "HPPA CRID Recruitment 2026 – Apply Online for 275 CRIM, ZCRIM and Field Coordinator Panel Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5772862522565531872",
+      "id": "art-top-1015763785940805838",
       "category": "Jobs & Recruitment Desk",
       "title": "JKSSB Junior Engineer Recruitment 2026 – Apply Online for 458 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4771139113497274843",
+      "id": "art-top-3424908410928857684",
       "category": "Jobs & Recruitment Desk",
       "title": "JNPA Sr. Manager (Legal) Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JNPA Sr. Manager (Legal) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5597783287513904812",
+      "id": "art-edt-2937388156246271177",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1123701676888998065",
+      "id": "art-edt-9071887427749268961",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8884952339162522711",
+      "id": "art-edt-4955559649602729611",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6009268160072700865",
+      "id": "art-edt-8295489135533230667",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 28 minutes ago"
+        "Published: 38 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3115275927653469509",
+      "id": "art-edt-3845678841275994173",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -397,19 +397,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2337611490216814052",
+      "id": "art-edt-7143696620170723785",
       "category": "Admit Cards & Exam Desk",
-      "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
+      "title": "UPESSC principal, headmaster recruitment exam 2027 city slip out; admit card to be released on January 4",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Times of India",
+      "body": "UPESSC principal, headmaster recruitment exam 2027 city slip out; admit card to be released on January 4. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 58 minutes ago"
+        "Source: The Times of India",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-7465669644595198993",
+      "id": "art-eco-5427299633660105721",
+      "category": "Economy & Industry Hiring",
+      "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
+      "tag": "REPORTED",
+      "sources": "Global South Opportunities",
+      "body": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Global South Opportunities",
+        "Timeline: 7 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-5079366236278940817",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3654601838795955659",
+      "id": "art-eco-3777060276392158962",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8243569005458368044",
+      "id": "art-eco-8005357596146046074",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -441,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Labor market news: slow hiring and India's job growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Revelio Labs",
-        "Timeline: 16 hours ago"
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-7132972960306158766",
+      "id": "art-eco-3812121013726384771",
       "category": "Economy & Industry Hiring",
       "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
       "tag": "REPORTED",
@@ -457,31 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5678476950975031198",
+      "id": "art-eco-4664611786760065307",
       "category": "Economy & Industry Hiring",
-      "title": "2026 was the year AI became everyone's colleague, not just a tech tool",
+      "title": "Lufthansa crew reject deal promising 1,000 jobs, putting 2.5% pay hike at risk",
       "tag": "REPORTED",
       "sources": "India Today",
-      "body": "2026 was the year AI became everyone's colleague, not just a tech tool. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Lufthansa crew reject deal promising 1,000 jobs, putting 2.5% pay hike at risk. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 7 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-1299697259190969288",
-      "category": "Economy & Industry Hiring",
-      "title": "US-India Coal Deal Could Boost Panamax Employment",
-      "tag": "REPORTED",
-      "sources": "Hellenic Shipping News",
-      "body": "US-India Coal Deal Could Boost Panamax Employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Hellenic Shipping News",
-        "Timeline: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-730122781659032987",
+      "id": "art-gov-7348984100300178001",
       "category": "Governance & Schemes Desk",
       "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6843104046624106987",
+      "id": "art-gov-5319052169673473526",
       "category": "Governance & Schemes Desk",
       "title": "FSSAI Recruitment 2027 Notification Out for 34 Group A Posts, Apply Online From 2 Jan",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3740259507793138477",
+      "id": "art-gov-7626333786392573728",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1456491455914724831",
+      "id": "art-gov-2001007790561485603",
       "category": "Governance & Schemes Desk",
       "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-705758806457163207",
+      "id": "art-gov-8652337467880433412",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4863108230963099037",
+      "id": "art-gov-1544883121212842843",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
