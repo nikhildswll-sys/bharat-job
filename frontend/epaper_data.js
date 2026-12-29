@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Admit Card Download Link and Exam Date",
+    "title": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 29 December 2026",
-    "content": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Admit Card Download Link and Exam Date. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Jagran Josh • 29 December 2026",
+    "content": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9103914193813353400",
+      "id": "art-top-5444905059410326063",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC UG Admit Card 2026 Out (Today), CEN 07/2026 Undergraduate Hall Ticket Link",
+      "title": "AIIMS Nagpur Bio Medical Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB NTPC UG Admit Card 2026 Out (Today), CEN 07/2026 Undergraduate Hall Ticket Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Nagpur Bio Medical Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
-        "Reported: 50 minutes ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3968554695250788624",
+      "id": "art-top-4381255879355181837",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket",
+      "title": "MPIGR Recruitment 2026 – Apply Online for 8 Steno Typist, Assistant Posts",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPIGR Recruitment 2026 – Apply Online for 8 Steno Typist, Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Adda247",
-        "Reported: 2 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-575580248893274970",
+      "id": "art-top-1888847283391785144",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC UG Official Mock Test 2026 Link Active for CEN 07/2026 CBT 1, Attempt Now",
+      "title": "IIT Delhi Research Associate (Centre for Applied Research in Electronics) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB NTPC UG Official Mock Test 2026 Link Active for CEN 07/2026 CBT 1, Attempt Now. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Delhi Research Associate (Centre for Applied Research in Electronics) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Career Power",
-        "Reported: 2 hours ago",
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-482747960582704187",
+      "id": "art-top-6551248136682864436",
       "category": "Jobs & Recruitment Desk",
-      "title": "RRB NTPC Graduate Exam Analysis 2026 (Dec 28)",
+      "title": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts",
       "tag": "CONFIRMED",
-      "sources": "Shiksha.com",
-      "body": "RRB NTPC Graduate Exam Analysis 2026 (Dec 28). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "FreeJobAlert.Com",
+      "body": "NTR District Health Society ASHA Recruitment 2026 – Apply Offline for 57 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Shiksha.com",
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2394940213126333458",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ILBS Recruitment 2026 – Walkin for 2 Lab Technician, Nurse Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ILBS Recruitment 2026 – Walkin for 2 Lab Technician, Nurse Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 12 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7305328679159081860",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RIMS Associate Professor Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RIMS Associate Professor Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4390131800960205995",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIHE Recruitment 2026: 3 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIHE Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2049963082686831741",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Manipur Police Recruitment 2026 Notification Out For 2698 SI, Constable & More Posts, Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Manipur Police Recruitment 2026 Notification Out For 2698 SI, Constable & More Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 34 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4937740215564615865",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5910265526318561394",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UIIC Assistant Apply Online 2026 Starts Now, Check Official Notification PDF and Apply Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Adda247",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8283429979308478337",
+      "id": "art-edt-3438812297107056345",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 admit card released, download hall ticket at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Army Cadet College January 2027 admit card released, download hall ticket at exams.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 41 minutes ago"
+        "Published: 51 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3969877708844579235",
+      "id": "art-edt-1633454509385777264",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Class 12th Practical Admit Card 2027 OUT: Download BSEB Inter Practical Hall Ticket Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3022109588284423727",
+      "id": "art-edt-8474244129100775793",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Intermediate Practical Exam Admit Card 2027 Releasing Today, Download Link Here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5519197015607462366",
+      "id": "art-edt-7389228906222389176",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Principal and Vice Principal Admit Card 2026 OUT, Download Hall Ticket PDF",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2936221715714452798",
+      "id": "art-edt-6965688943143005481",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 released; check steps to download hall ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4603602176624901656",
+      "id": "art-edt-2461686874564444664",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit card releasing today; check exam dates",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7299742743374320520",
+      "id": "art-eco-6359344308615495265",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1258999082092348347",
+      "id": "art-eco-3408580318456640725",
       "category": "Economy & Industry Hiring",
       "title": "Desi show, DC remote? Trump's latest plan and AI could expose the fragility of India's outsourcing-led emplo..",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8618201335719021544",
+      "id": "art-eco-2469683092175797006",
       "category": "Economy & Industry Hiring",
       "title": "Labor market news: slow hiring and India's job growth",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8566985389040720079",
+      "id": "art-eco-6891247259036535456",
       "category": "Economy & Industry Hiring",
       "title": "Flat IT Hiring, Booming AI Roles, Silent Layoffs: How AI Reshaped India's Job Market In 2026",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5598554493809620952",
+      "id": "art-eco-8120179941151027850",
       "category": "Economy & Industry Hiring",
       "title": "2026 was the year AI became everyone's colleague, not just a tech tool",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3536623354066057353",
+      "id": "art-eco-3083030709861585059",
       "category": "Economy & Industry Hiring",
       "title": "US-India Coal Deal Could Boost Panamax Employment",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2461347484188992076",
+      "id": "art-gov-8580072860680486719",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: 10 hours ago"
+        "Source: Jagran Josh",
+        "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-5931548192869725918",
+      "id": "art-gov-5131800548150430615",
       "category": "Governance & Schemes Desk",
-      "title": "SKILL DEVELOPMENT AND APPRENTICESHIP PROGRAMMES",
+      "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
-      "sources": "Howl.Link",
-      "body": "SKILL DEVELOPMENT AND APPRENTICESHIP PROGRAMMES. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Howl.Link",
-        "Update: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8004315828171444352",
-      "category": "Governance & Schemes Desk",
-      "title": "Bundelkhand youth will no longer have to seek jobs in distant cities: Yogi | Hindustan Times",
-      "tag": "CONFIRMED",
-      "sources": "Hindustan Times",
-      "body": "Bundelkhand youth will no longer have to seek jobs in distant cities: Yogi | Hindustan Times. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Hindustan Times",
-        "Update: 50 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-5900064416141689324",
-      "category": "Governance & Schemes Desk",
-      "title": "Uzbekistan is making its vocational classrooms a diplomatic concern",
-      "tag": "CONFIRMED",
-      "sources": "Eurasianet",
-      "body": "Uzbekistan is making its vocational classrooms a diplomatic concern. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Eurasianet",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8745815321754288198",
-      "category": "Governance & Schemes Desk",
-      "title": "Labour MP urges quick rollout of employment schemes for young disabled people",
-      "tag": "CONFIRMED",
-      "sources": "The Guardian",
-      "body": "Labour MP urges quick rollout of employment schemes for young disabled people. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Guardian",
+        "Source: AglaSem News",
         "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-2581881937607345707",
+      "id": "art-gov-5644018512756270329",
       "category": "Governance & Schemes Desk",
-      "title": "MY Bharat, District Administration Kargil and Team Stringmo Organise Workshop on Flagship Government Schemes at SAI Kargil. | The Administration of Union Territory of Ladakh | India - Administration of Union Territory of Ladakh",
+      "title": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification",
       "tag": "CONFIRMED",
-      "sources": "Administration of Union Territory of Ladakh",
-      "body": "MY Bharat, District Administration Kargil and Team Stringmo Organise Workshop on Flagship Government Schemes at SAI Kargil. | The Administration of Union Territory of Ladakh | India - Administration of Union Territory of Ladakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Administration of Union Territory of Ladakh",
-        "Update: 22 hours ago"
+        "Source: Career Power",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6025863522464923363",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UP Primary Teacher Recruitment: D.El.Ed, B.El.Ed Candidates Protest in Lucknow Over 60,958 Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6707103030384344411",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab PCS Recruitment: High Court Orders CBI Preliminary Inquiry Into PPSC Selection; Report Due by December 31",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Punjab PCS Recruitment: High Court Orders CBI Preliminary Inquiry Into PPSC Selection; Report Due by December 31. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2490361041438965684",
+      "category": "Governance & Schemes Desk",
+      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: Yesterday"
       ]
     }
   ]
