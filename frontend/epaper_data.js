@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Tripura ICA Young Professional Recruitment 2026 – Apply Online",
+    "title": "ICAR Technical Assistant Recruitment 2026 – 1393 Posts, Last Date Extended",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 31 December 2026",
-    "content": "Tripura ICA Young Professional Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "ICAR Technical Assistant Recruitment 2026 – 1393 Posts, Last Date Extended. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4394345489704942676",
+      "id": "art-top-2057830445658833050",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Tripura ICA Young Professional Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Tripura ICA Young Professional Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5811502565010714922",
       "category": "Jobs & Recruitment Desk",
       "title": "Raiganj University Junior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3344334188684936233",
+      "id": "art-top-252864712290196990",
       "category": "Jobs & Recruitment Desk",
       "title": "IAV Accountant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6224561117343091501",
+      "id": "art-top-8279381622196074782",
       "category": "Jobs & Recruitment Desk",
       "title": "MPA Sr Accounts Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4653720800207342330",
+      "id": "art-top-5257420205386946199",
       "category": "Jobs & Recruitment Desk",
       "title": "NHIDCL Recruitment 2026 – Apply Online for 13 Senior Expert, Expert Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6725643806855064420",
+      "id": "art-top-183142305362630403",
       "category": "Jobs & Recruitment Desk",
       "title": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2071964783500720539",
+      "id": "art-top-5511761114912985595",
       "category": "Jobs & Recruitment Desk",
       "title": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts",
       "tag": "CONFIRMED",
@@ -324,92 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8062356743951432223",
-      "category": "Jobs & Recruitment Desk",
-      "title": "WAPCOS Recruitment 2026: 195 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "WAPCOS Recruitment 2026: 195 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "id": "art-edt-8969013779070359360",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Source: Careers360",
+        "Published: 15 hours ago"
       ]
     },
     {
-      "id": "art-edt-303271245529837113",
+      "id": "art-edt-8934857400391284749",
       "category": "Admit Cards & Exam Desk",
-      "title": "Public Spending on Health and Education in India: Jobs, GDP",
+      "title": "CBSE Private Candidate Admit Card 2027 (Class 10, 12): Release Date & Steps to Download",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Public Spending on Health and Education in India: Jobs, GDP. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Shiksha.com",
+      "body": "CBSE Private Candidate Admit Card 2027 (Class 10, 12): Release Date & Steps to Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
+        "Source: Shiksha.com",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8456552187801699976",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1121323580211064116",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Army Cadet College January 2027 Exam Admit Card Released, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-5531965045272198673",
+      "id": "art-edt-7901147639321042215",
       "category": "Admit Cards & Exam Desk",
-      "title": "Important International Conventions on Civil Aviation",
+      "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
-      "sources": "GK Today",
-      "body": "Important International Conventions on Civil Aviation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: GK Today",
-        "Published: Yesterday"
+        "Source: Education Times",
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-6776160029030402774",
+      "id": "art-edt-7310464897504283397",
       "category": "Admit Cards & Exam Desk",
-      "title": "UKPSC JE Recruitment 2027 Notification Out, Apply Online For 289 Vacancies",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "UKPSC JE Recruitment 2027 Notification Out, Apply Online For 289 Vacancies. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 13 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-5966216778351401272",
-      "category": "Admit Cards & Exam Desk",
-      "title": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-1083103690979982813",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Outcome-Based Budgeting: Aligning State Budgets with SDGs",
-      "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Outcome-Based Budgeting: Aligning State Budgets with SDGs. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-3027870400038062675",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule",
-      "tag": "REPORTED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Published: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6446863807604342194",
+      "id": "art-eco-455148506260336594",
       "category": "Economy & Industry Hiring",
       "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4030433220392827123",
+      "id": "art-eco-3740001757368130788",
       "category": "Economy & Industry Hiring",
       "title": "India plans policy roadmap to bring senior citizens back to work",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1426934304138728434",
+      "id": "art-eco-2234610121519223909",
       "category": "Economy & Industry Hiring",
       "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Financial Express",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-1304889925383996352",
+      "id": "art-eco-3155592270446375091",
       "category": "Economy & Industry Hiring",
       "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5334497312898269329",
+      "id": "art-eco-1293647624291601407",
       "category": "Economy & Industry Hiring",
       "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1915343056802566123",
+      "id": "art-eco-6803373979862406604",
       "category": "Economy & Industry Hiring",
       "title": "AI might displace 15-20L tech jobs in India by 2031",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7521735099106544822",
+      "id": "art-gov-3089331860776493401",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 11 hours ago"
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-7101495631647332273",
+      "id": "art-gov-3117066848631137267",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5925508236035942877",
+      "id": "art-gov-464692951916465720",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-2138369063002932969",
+      "id": "art-gov-4212535377234819513",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6449663950958432655",
+      "id": "art-gov-6485480545739022689",
       "category": "Governance & Schemes Desk",
       "title": "PSEB Date Sheet 2027 Out for Class 8, 10, 12: Punjabi Paper on April 3 Falls in JEE Main Window",
       "tag": "CONFIRMED",
@@ -537,19 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PSEB Date Sheet 2027 Out for Class 8, 10, 12: Punjabi Paper on April 3 Falls in JEE Main Window. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 8 hours ago"
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-1544013467993338495",
+      "id": "art-gov-8526499987311187480",
       "category": "Governance & Schemes Desk",
-      "title": "Scope After Qualifying CTET Exam 2027, Career Opportunities",
+      "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Scope After Qualifying CTET Exam 2027, Career Opportunities. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 3 hours ago"
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     }
   ]
