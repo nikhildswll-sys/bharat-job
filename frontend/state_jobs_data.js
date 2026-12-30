@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 6
+        "count": 7
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -78,6 +78,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 };
 
 window.ROZGAR_STATE_JOBS = [
+    {
+        "id": "delhi-asrb-30-12-2630-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "ASRB",
+        "post_name": "ASRB Vacancy 2026 - 1393 Technical Assistant and Senior Technical Assistant PostsASRB Vacancy 2026",
+        "vacancies": "Technical Assistant and Senior Technical Assistant – 1393 Posts",
+        "qualification": "1393 Posts",
+        "last_date": "B.Tech/B.E, Diploma, BVSC, BFSc",
+        "notification_url": "https://asrb.gov.in/UserDocs/__/__a8e35380-822a-4a20-bd98-26c948adc721_ASRB%20Addendum%20Notice%2023%2012%202026_.pdf",
+        "apply_url": "https://asrb.gov.in/",
+        "status": "Application Open"
+    },
     {
         "id": "delhi-directorate-of-enforcement-30-12-2630-12-2026",
         "state_id": "delhi",
@@ -246,23 +263,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "12TH, Graduate, 10TH, Diploma, PG Diploma",
         "notification_url": "https://icsil.in/app/uploads/advertisement/DIP_Photographer_Asst__Information_Officer_ONLINE1.pdf",
         "apply_url": "https://icsil.in/app/uploads/advertisement/DIP_Photographer_Asst__Information_Officer_ONLINE1.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-asrb-23-12-2623-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "23/12/2623/12/2026",
-        "title": "ASRB",
-        "post_name": "ASRB Vacancy 2026 - 1393 Technical Assistant and Senior Technical Assistant PostsASRB Vacancy 2026",
-        "vacancies": "Technical Assistant and Senior Technical Assistant – 1393 Posts",
-        "qualification": "1393 Posts",
-        "last_date": "B.Tech/B.E, Diploma, BVSC, BFSc",
-        "notification_url": "https://asrb.gov.in/UserDocs/__/__a8e35380-822a-4a20-bd98-26c948adc721_ASRB%20Addendum%20Notice%2023%2012%202026_.pdf",
-        "apply_url": "https://asrb.gov.in/",
         "status": "Application Open"
     },
     {
@@ -1283,6 +1283,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-pstcl-30-12-2630-12-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "PSTCL",
+        "post_name": "PSTCL Vacancy 2026 - 637 ASSA, JE and LDC PostsPSTCL Vacancy 2026",
+        "vacancies": "ASSA, JE and LDC – 637 Posts",
+        "qualification": "637 Posts",
+        "last_date": "Graduate, ITI",
+        "notification_url": "https://sssb.punjab.gov.in",
+        "apply_url": "https://sssb.punjab.gov.in",
         "status": "Application Open"
     },
     {

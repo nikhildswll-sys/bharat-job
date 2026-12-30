@@ -1,14 +1,16 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "uptet-2027-feb-exam",
+    "bpsc-aedo-nov26",
+    "uksssc-police-constable-2026",
+    "sbi-sco-rajbhasha-adhikari-2026",
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
     "assam-rifles-technical-tradesman-2026",
     "upsrtc-bus-conductor-2027",
     "up-police-constable",
     "mppsc-pre-2027",
-    "bpsc-aedo-nov26",
-    "uptet-2027-feb-exam",
     "up-police-sub-inspector-dec26",
     "oicl-administrative-officer-2027",
     "lic-hfl-junior-assistant-2027",
@@ -22,9 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-army-ssc-technical-69th-women-oct2027",
     "indian-army-ssc-technical-69th-men-oct27",
     "indian-navy-ssc-officer-january-2028-batch",
-    "ippb-ja-am-2027",
-    "bpsc-district-arts-culture-officer-2026",
-    "bpsc-exploration-excavation-officer-assistant-director-2026"
+    "ippb-ja-am-2027"
   ],
   "admit_cards": [
     "bpsc-school-teacher-26-2023",
