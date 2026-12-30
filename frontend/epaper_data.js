@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5631127083902194145",
+      "id": "art-top-1479177375587149924",
       "category": "Jobs & Recruitment Desk",
       "title": "Raiganj University Junior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7455542875888272104",
+      "id": "art-top-3383105167216217880",
       "category": "Jobs & Recruitment Desk",
       "title": "IAV Accountant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2968526202600637254",
+      "id": "art-top-8048515778704614385",
       "category": "Jobs & Recruitment Desk",
       "title": "MPA Sr Accounts Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-995346557213913699",
+      "id": "art-top-2182720321207633647",
       "category": "Jobs & Recruitment Desk",
       "title": "NHIDCL Recruitment 2026 – Apply Online for 13 Senior Expert, Expert Posts",
       "tag": "CONFIRMED",
@@ -298,33 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-619199428944823402",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4090836697643511022",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2738654092561064915",
+      "id": "art-top-7635673334133215506",
       "category": "Jobs & Recruitment Desk",
       "title": "OPTCL Chief General Manager Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5650746483702870301",
+      "id": "art-top-8431866074050685281",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2273567916149546195",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-3867927352841543599",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -349,7 +349,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5705605882823059948",
+      "id": "art-edt-2771667159204625247",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CBSE Private Candidate Admit Card 2027 (Class 10, 12): Release Date & Steps to Download",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CBSE Private Candidate Admit Card 2027 (Class 10, 12): Release Date & Steps to Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1272793611602960909",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -361,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2675253164476831655",
+      "id": "art-edt-6968612858606885364",
       "category": "Admit Cards & Exam Desk",
       "title": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here",
       "tag": "REPORTED",
@@ -369,11 +381,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 16 hours ago"
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-edt-8479324095874064467",
+      "id": "art-edt-947931862768558547",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 46 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-397688505067665420",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
@@ -385,31 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5837026198870493221",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6650415839465140289",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
-      "tag": "REPORTED",
-      "sources": "News18",
-      "body": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: News18",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-719485907514524271",
+      "id": "art-eco-1617656593830777317",
       "category": "Economy & Industry Hiring",
       "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6457517640502792174",
+      "id": "art-eco-8898956652016870690",
       "category": "Economy & Industry Hiring",
       "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Financial Express",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-214530295938344124",
+      "id": "art-eco-2484281231010821287",
       "category": "Economy & Industry Hiring",
       "title": "India plans policy roadmap to bring senior citizens back to work",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8553556065990087287",
+      "id": "art-eco-2905503315237794332",
       "category": "Economy & Industry Hiring",
       "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5541449076203645988",
+      "id": "art-eco-650480229727612849",
       "category": "Economy & Industry Hiring",
       "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
       "tag": "REPORTED",
@@ -469,19 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3388784150734812478",
+      "id": "art-eco-4268697034629774632",
       "category": "Economy & Industry Hiring",
-      "title": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt",
+      "title": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government",
       "tag": "REPORTED",
-      "sources": "The Statesman",
-      "body": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "ANI News",
+      "body": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Statesman",
-        "Timeline: 11 hours ago"
+        "Source: ANI News",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-6235499873164729020",
+      "id": "art-gov-5495658520769617465",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 13 hours ago"
+        "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-1313058875738002279",
+      "id": "art-gov-4609852695637014059",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5113397094498535162",
+      "id": "art-gov-3417051755175091860",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 2 hours ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-8291366529848458488",
+      "id": "art-gov-3073272311293113161",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8586819741428353492",
+      "id": "art-gov-3324150283767701207",
       "category": "Governance & Schemes Desk",
       "title": "PSEB Date Sheet 2027 Out for Class 8, 10, 12: Punjabi Paper on April 3 Falls in JEE Main Window",
       "tag": "CONFIRMED",
@@ -537,18 +537,18 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PSEB Date Sheet 2027 Out for Class 8, 10, 12: Punjabi Paper on April 3 Falls in JEE Main Window. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 10 hours ago"
+        "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-4552349487782483112",
+      "id": "art-gov-7789107932760161166",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Technician Admit Card 2026, CBT Held 6-9 October, Grade 1 Result Out",
+      "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB Technician Admit Card 2026, CBT Held 6-9 October, Grade 1 Result Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
+        "Source: Jagran Josh",
         "Update: Yesterday"
       ]
     }
