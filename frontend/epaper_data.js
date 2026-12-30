@@ -246,20 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4670672497687083156",
+      "id": "art-top-4400209316141373161",
       "category": "Jobs & Recruitment Desk",
-      "title": "GeM Manager-Design and Development Recruitment 2026 – Apply Online",
+      "title": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "GeM Manager-Design and Development Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4351617813581418038",
+      "id": "art-top-1054190076379245300",
       "category": "Jobs & Recruitment Desk",
       "title": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-177339700130598864",
+      "id": "art-top-3542776636092811708",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GeM Manager-Design and Development Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GeM Manager-Design and Development Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4933360330700903719",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager - Architect Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2467832394402589537",
+      "id": "art-top-3758772058275052241",
       "category": "Jobs & Recruitment Desk",
       "title": "RITES Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RITES Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 54 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7819646404110440158",
+      "id": "art-top-6715788328077063363",
       "category": "Jobs & Recruitment Desk",
       "title": "Rubber Board Secretary Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4343318377760038655",
+      "id": "art-top-774354914036026724",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Bhubaneswar Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,32 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3135550254935642092",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Aggarwal College Recruitment 2026: 41 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Aggarwal College Recruitment 2026: 41 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1981984275157440700",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-4933676344920403727",
+      "id": "art-edt-6853605381397909434",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 Admit Card Scheduled for January 5; Last Year’s Hall Ticket Was Delayed by Eight Days",
       "tag": "REPORTED",
@@ -357,11 +345,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT JAM 2027 Admit Card Scheduled for January 5; Last Year’s Hall Ticket Was Delayed by Eight Days. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 18 minutes ago"
+        "Published: 28 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4665894656108038105",
+      "id": "art-edt-2420387645277030512",
+      "category": "Admit Cards & Exam Desk",
+      "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4877550082402972124",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6847594780597510806",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 4 hall ticket 2026 released at tnpsc.gov.in; exam on January 10: Direct link to download here",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "TNPSC Group 4 hall ticket 2026 released at tnpsc.gov.in; exam on January 10: Direct link to download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-1320153175622829182",
+      "id": "art-edt-4072907698257904621",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1984613953847347671",
+      "id": "art-edt-1605585778179777021",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
       "tag": "REPORTED",
@@ -409,31 +397,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5729702510798479334",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc steps up disability inclusion, women's career push",
+      "id": "art-edt-8068034021129341464",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TNPSC Group 4 hall ticket 2026 released at tnpsc.gov.in; exam on January 10: Direct link to download here",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India Inc steps up disability inclusion, women's career push. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "TNPSC Group 4 hall ticket 2026 released at tnpsc.gov.in; exam on January 10: Direct link to download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 3 hours ago"
+        "Source: The Times of India",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-5783065332921405986",
+      "id": "art-eco-4744231128549905464",
       "category": "Economy & Industry Hiring",
-      "title": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns",
+      "title": "India’s 2027 jobs test: Can labour codes protect workers as AI reshapes work?",
       "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "India’s 2027 jobs test: Can labour codes protect workers as AI reshapes work?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ETHRWorld",
+        "Source: The Economic Times",
         "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-6032846280458596135",
+      "id": "art-eco-6538791125805971998",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts jobs at risk in India: Trade body",
       "tag": "REPORTED",
@@ -445,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8308601754789226648",
+      "id": "art-eco-748493168707947556",
       "category": "Economy & Industry Hiring",
       "title": "India's 2027 Jobs: Labour Codes, AI Skilling, Worker Concerns",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5430860282922644844",
+      "id": "art-eco-3534940292422246327",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -465,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "How AI and silent layoffs reshaped India's hiring landscape in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: Yesterday"
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-eco-3827524450735249425",
+      "id": "art-eco-1925154861545092980",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -481,75 +469,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3768178629469608731",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship",
-      "tag": "CONFIRMED",
-      "sources": "The New Indian Express",
-      "body": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-2395131274149385844",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
+      "tag": "REPORTED",
+      "sources": "Deccan Herald",
+      "body": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Update: 3 hours ago"
+        "Source: Deccan Herald",
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-4290932956091151814",
+      "id": "art-gov-6474191033201466967",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-2482354703384342728",
+      "id": "art-gov-4290046167199437005",
       "category": "Governance & Schemes Desk",
-      "title": "Odisha Youth Policy 2027: Government plans digital platform, career centres and entrepreneurship support",
+      "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
       "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Odisha Youth Policy 2027: Government plans digital platform, career centres and entrepreneurship support. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Times of India",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-3130879557486893639",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Focuses on Skilling, Technical Education",
-      "tag": "CONFIRMED",
-      "sources": "Deccan Chronicle",
-      "body": "Telangana Focuses on Skilling, Technical Education. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Deccan Chronicle",
-        "Update: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5342114766105002728",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab government puts jobs and skills at centre of youth development agenda",
-      "tag": "CONFIRMED",
-      "sources": "Livemint",
-      "body": "Punjab government puts jobs and skills at centre of youth development agenda. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Livemint",
+        "Source: Jagran Josh",
         "Update: 21 hours ago"
       ]
     },
     {
-      "id": "art-gov-5779484873429185987",
+      "id": "art-gov-5273794650207909218",
       "category": "Governance & Schemes Desk",
-      "title": "Rekha Gupta: Delhi will soon have career centres for youth",
+      "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
-      "sources": "The Statesman",
-      "body": "Rekha Gupta: Delhi will soon have career centres for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Statesman",
+        "Source: Jagran Josh",
         "Update: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6597942533126845135",
+      "category": "Governance & Schemes Desk",
+      "title": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-468495574809419589",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-1467153829214108351",
+      "category": "Governance & Schemes Desk",
+      "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
       ]
     }
   ]
