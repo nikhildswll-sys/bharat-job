@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-378262365533210682",
+      "id": "art-top-9139446445040535237",
       "category": "Jobs & Recruitment Desk",
       "title": "KRCL Chief Operations Manager (COM) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7688257972881175596",
+      "id": "art-top-3666818246291257665",
       "category": "Jobs & Recruitment Desk",
       "title": "TMH IT Technical Engineer Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TMH IT Technical Engineer Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 9 hours ago",
+        "Reported: 10 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4358418004452070054",
+      "id": "art-top-71064383050269352",
       "category": "Jobs & Recruitment Desk",
       "title": "PSPCL Clerk Recruitment 2026 - Apply Online from 29 December for 450 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3905825380783131939",
+      "id": "art-top-3481961209166592348",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA Motor Vehicle Inspector Recruitment 2026 – Apply Online for 14 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5313621225772869750",
+      "id": "art-top-9160928677350339969",
       "category": "Jobs & Recruitment Desk",
       "title": "JUT-CIIE Deputy Chief Executive Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3707876341575510149",
+      "id": "art-top-3198399852578141115",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3918532582223450922",
+      "id": "art-top-4157316350892424665",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC Project Technical Support II Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1573030474388117088",
+      "id": "art-edt-8765533330945257322",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7696279648909720313",
+      "id": "art-edt-1079580115171561700",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6268048674495138983",
+      "id": "art-edt-2238560372642759917",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3923779109217655151",
+      "id": "art-edt-7119179202963125269",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 16 hours ago"
+        "Published: 17 hours ago"
       ]
     },
     {
-      "id": "art-edt-3904847156606108800",
+      "id": "art-edt-195261391918993795",
       "category": "Admit Cards & Exam Desk",
       "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8180928452698389962",
+      "id": "art-edt-1644382069439979064",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -409,31 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6087118174592963724",
+      "id": "art-eco-4888874727477964433",
       "category": "Economy & Industry Hiring",
-      "title": "Trump’s offshoring review puts jobs at risk in India: Trade body",
+      "title": "Minimum Salary Changes Announced",
       "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "Trump’s offshoring review puts jobs at risk in India: Trade body. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 7 hours ago"
+        "Source: Fragomen",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-8588754139198074094",
-      "category": "Economy & Industry Hiring",
-      "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
-      "tag": "REPORTED",
-      "sources": "Global South Opportunities",
-      "body": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Global South Opportunities",
-        "Timeline: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7097777239052618406",
+      "id": "art-eco-6033799952021264424",
       "category": "Economy & Industry Hiring",
       "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
       "tag": "REPORTED",
@@ -445,31 +433,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4822097066315550060",
+      "id": "art-eco-1249064761125670147",
       "category": "Economy & Industry Hiring",
-      "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
+      "title": "Budget 2027: Graduating In 2027? Here's What The Job Market Really Looks Like",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "How AI and silent layoffs reshaped India's hiring landscape in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV Profit",
+      "body": "Budget 2027: Graduating In 2027? Here's What The Job Market Really Looks Like. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: Yesterday"
+        "Source: NDTV Profit",
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-132228091281307151",
+      "id": "art-eco-1830875355040351729",
       "category": "Economy & Industry Hiring",
-      "title": "15 career centres to bridge skill gap, prepare youth for jobs: CM Rekha",
+      "title": "Salesforce, Oracle or Adobe, 72% of Indians would switch careers tomorrow, study finds",
       "tag": "REPORTED",
-      "sources": "The Tribune",
-      "body": "15 career centres to bridge skill gap, prepare youth for jobs: CM Rekha. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Salesforce, Oracle or Adobe, 72% of Indians would switch careers tomorrow, study finds. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Tribune",
-        "Timeline: 2 hours ago"
+        "Source: India Today",
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-5230450803139564303",
+      "id": "art-eco-1207301886071803726",
       "category": "Economy & Industry Hiring",
       "title": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block",
       "tag": "REPORTED",
@@ -477,11 +465,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 17 hours ago"
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-7603081942401982502",
+      "id": "art-eco-9201849443810045544",
+      "category": "Economy & Industry Hiring",
+      "title": "Labor market news: slow hiring and India's job growth",
+      "tag": "REPORTED",
+      "sources": "Revelio Labs",
+      "body": "Labor market news: slow hiring and India's job growth. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Revelio Labs",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-123534657013541458",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -489,47 +489,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-5558091963241676785",
+      "id": "art-gov-7751920255130972349",
       "category": "Governance & Schemes Desk",
-      "title": "UPSRTC Recruitment 2026: Government job opportunity for 12th pass candidates, 4,087 bus conductor posts available across 18 regions, check how to apply",
+      "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "UPSRTC Recruitment 2026: Government job opportunity for 12th pass candidates, 4,087 bus conductor posts available across 18 regions, check how to apply. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Education Times",
-        "Update: Yesterday"
+        "Source: Jagran Josh",
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-8479171389577322139",
-      "category": "Governance & Schemes Desk",
-      "title": "NOTICE OF VACANCY | The following positions at the Department of the Interior and Local Government - Central Office in Quezon City are open for application:\n\n📍Administrative Assistant II (OSEC-DILGB-ADAS2-26-2005/SG-8)\n📍Planning Officer II (OSEC-DILGB-PEO2-5-1998/SG-15)\n📍Project Evaluation Officer II (OSEC-DILGB-ADAS2-21-2013/SG-8)\n📍Administrative Officer I (OSEC-DILGB-ADOF1-23-2005/ SG-10)\n\nInterested applicants may check the DILG website at https://careers.dilg.gov.ph/ for full details (including job application requirements, qualifications, and other instructions).\n\nThe deadline for submission is January 7, 2026.\n\n#DILGNatin",
-      "tag": "CONFIRMED",
-      "sources": "Facebook",
-      "body": "NOTICE OF VACANCY | The following positions at the Department of the Interior and Local Government - Central Office in Quezon City are open for application:\n\n📍Administrative Assistant II (OSEC-DILGB-ADAS2-26-2005/SG-8)\n📍Planning Officer II (OSEC-DILGB-PEO2-5-1998/SG-15)\n📍Project Evaluation Officer II (OSEC-DILGB-ADAS2-21-2013/SG-8)\n📍Administrative Officer I (OSEC-DILGB-ADOF1-23-2005/ SG-10)\n\nInterested applicants may check the DILG website at https://careers.dilg.gov.ph/ for full details (including job application requirements, qualifications, and other instructions).\n\nThe deadline for submission is January 7, 2026.\n\n#DILGNatin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Facebook",
-        "Update: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1229171569250931162",
-      "category": "Governance & Schemes Desk",
-      "title": "PIB Recruitment 2026: Vacancies in Chandigarh, Mumbai and Lucknow; Apply by this date",
-      "tag": "CONFIRMED",
-      "sources": "Babushahi.com",
-      "body": "PIB Recruitment 2026: Vacancies in Chandigarh, Mumbai and Lucknow; Apply by this date. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Babushahi.com",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-1118443169938357656",
+      "id": "art-gov-3068900705061814129",
       "category": "Governance & Schemes Desk",
       "title": "Centre appoints SK Singh as CBDT Chairman",
       "tag": "CONFIRMED",
@@ -541,14 +517,38 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7578725119761579399",
+      "id": "art-gov-2181447874520351412",
       "category": "Governance & Schemes Desk",
-      "title": "RRB group D recruitment 2026 for over 35,000 vacancies starts on January 5",
+      "title": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in",
       "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "RRB group D recruitment 2026 for over 35,000 vacancies starts on January 5. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Careers360",
+        "Source: Jagran Josh",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-9199271609564020480",
+      "category": "Governance & Schemes Desk",
+      "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
+      "tag": "CONFIRMED",
+      "sources": "MSME Africa",
+      "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: MSME Africa",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3106088076436247741",
+      "category": "Governance & Schemes Desk",
+      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
         "Update: Yesterday"
       ]
     }
