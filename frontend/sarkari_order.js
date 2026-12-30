@@ -27,10 +27,10 @@ window.SARKARI_SLUG_ORDER = {
     "indian-navy-ssc-officer-january-2028-batch"
   ],
   "admit_cards": [
+    "rrb-ntpc-graduate-level-2026",
     "up-special-tet-exam",
     "hssc-constable-01-2024",
     "bpsc-school-teacher-26-2023",
-    "rrb-ntpc-graduate-level-2026",
     "sscjht",
     "railway-rrb-ntpc-ug-level-07-2026",
     "rrb-ntpc-graduate-cen-06-2026",

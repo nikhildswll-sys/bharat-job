@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6648430945813809947",
+      "id": "art-top-7688908762033693061",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Rishikesh Recruitment 2026: 30 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Rishikesh Recruitment 2026: 30 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7628811554118765501",
+      "id": "art-top-3783608909404726161",
       "category": "Jobs & Recruitment Desk",
       "title": "Aggarwal College Recruitment 2026: 41 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8954108754756494276",
+      "id": "art-top-3034370615466307581",
       "category": "Jobs & Recruitment Desk",
       "title": "MPA Chief Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4675105713759631138",
+      "id": "art-top-5316970326398623052",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CRIS Project Officer Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CRIS Project Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2511259601986517553",
       "category": "Jobs & Recruitment Desk",
       "title": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts",
       "tag": "CONFIRMED",
@@ -298,20 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6892694244615167352",
+      "id": "art-top-3770076813894064526",
       "category": "Jobs & Recruitment Desk",
-      "title": "CRIS Project Officer Recruitment 2026 – Apply Offline",
+      "title": "IIT Dharwad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CRIS Project Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IIT Dharwad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8972174262667248988",
+      "id": "art-top-5662056972636606912",
       "category": "Jobs & Recruitment Desk",
       "title": "SVNIT Recruitment 2026 – Apply Online for 6 Junior Research Fellow, Research Associate and More Posts",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SVNIT Recruitment 2026 – Apply Online for 6 Junior Research Fellow, Research Associate and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 42 minutes ago",
+        "Reported: 52 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2693080932850002605",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HCSL Chief Executive Officer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HCSL Chief Executive Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-4045546319370934329",
+      "id": "art-edt-6135508655243413329",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1473459968759393592",
+      "id": "art-edt-6340982998981031817",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 Admit Card Scheduled for January 5; Last Year’s Hall Ticket Was Delayed by Eight Days",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3851759379562598371",
+      "id": "art-edt-2352023807533343515",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB Inter Practical Admit Card 2027 Out: Download Here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6967168306031039267",
+      "id": "art-edt-1379638249432997501",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2968696556243568295",
+      "id": "art-edt-2749974169498450323",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-921425310741547907",
+      "id": "art-edt-6953725257457624809",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4516534226340798186",
+      "id": "art-eco-8025246651621353951",
       "category": "Economy & Industry Hiring",
       "title": "More data centres, fewer jobs? India’s 2027 dilemma",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "More data centres, fewer jobs? India’s 2027 dilemma. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 4 hours ago"
+        "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-5891594275816951686",
+      "id": "art-eco-1305799715813587191",
       "category": "Economy & Industry Hiring",
       "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8199803970838563301",
+      "id": "art-eco-5844192543554336359",
       "category": "Economy & Industry Hiring",
       "title": "Over 2 lakh tech jobs vanish globally amid AI disruption, but India's IT industry has a surprising story to tell",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Over 2 lakh tech jobs vanish globally amid AI disruption, but India's IT industry has a surprising story to tell. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Livemint",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-3735075452153930306",
+      "id": "art-eco-4236147847791870963",
       "category": "Economy & Industry Hiring",
       "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6665930841920318332",
+      "id": "art-eco-658839959131155517",
       "category": "Economy & Industry Hiring",
       "title": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ETHRWorld",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-3060678978667224404",
+      "id": "art-eco-4840903654634076098",
       "category": "Economy & Industry Hiring",
       "title": "India Job Market 2027: MSMEs, Tier-2 Cities and Practical Skills Set the Pace After a 17% Hiring Rise in 2026",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India Job Market 2027: MSMEs, Tier-2 Cities and Practical Skills Set the Pace After a 17% Hiring Rise in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: SMEStreet",
-        "Timeline: 6 minutes ago"
+        "Timeline: 16 minutes ago"
       ]
     },
     {
-      "id": "art-gov-2760995061505432419",
+      "id": "art-gov-7844954392213477358",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-1179524892073720848",
+      "id": "art-gov-2222151900152099272",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
@@ -505,51 +505,51 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-103328118181087212",
+      "id": "art-gov-8677637017126735138",
       "category": "Governance & Schemes Desk",
-      "title": "UPSC Recruitment Results November 2026 Out – Check",
+      "title": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates",
       "tag": "CONFIRMED",
-      "sources": "Howl.Link",
-      "body": "UPSC Recruitment Results November 2026 Out – Check. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "AglaSem News",
+      "body": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Howl.Link",
-        "Update: 1 hour ago"
+        "Source: AglaSem News",
+        "Update: 5 minutes ago"
       ]
     },
     {
-      "id": "art-gov-6157812664120841911",
+      "id": "art-gov-454973181307480891",
       "category": "Governance & Schemes Desk",
-      "title": "NOTICE OF VACANCY | The following positions at the Department of the Interior and Local Government - Central Office in Quezon City are open for application:\n\n📍Administrative Assistant II (OSEC-DILGB-ADAS2-26-2005/SG-8)\n📍Planning Officer II (OSEC-DILGB-PEO2-5-1998/SG-15)\n📍Project Evaluation Officer II (OSEC-DILGB-ADAS2-21-2013/SG-8)\n📍Administrative Officer I (OSEC-DILGB-ADOF1-23-2005/ SG-10)\n\nInterested applicants may check the DILG website at https://careers.dilg.gov.ph/ for full details (including job application requirements, qualifications, and other instructions).\n\nThe deadline for submission is January 7, 2026.\n\n#DILGNatin",
+      "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
       "tag": "CONFIRMED",
-      "sources": "Facebook",
-      "body": "NOTICE OF VACANCY | The following positions at the Department of the Interior and Local Government - Central Office in Quezon City are open for application:\n\n📍Administrative Assistant II (OSEC-DILGB-ADAS2-26-2005/SG-8)\n📍Planning Officer II (OSEC-DILGB-PEO2-5-1998/SG-15)\n📍Project Evaluation Officer II (OSEC-DILGB-ADAS2-21-2013/SG-8)\n📍Administrative Officer I (OSEC-DILGB-ADOF1-23-2005/ SG-10)\n\nInterested applicants may check the DILG website at https://careers.dilg.gov.ph/ for full details (including job application requirements, qualifications, and other instructions).\n\nThe deadline for submission is January 7, 2026.\n\n#DILGNatin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "MSME Africa",
+      "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Facebook",
+        "Source: MSME Africa",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7745741185544195301",
+      "category": "Governance & Schemes Desk",
+      "title": "ESIC Recruitment 2027: Notification, Vacancy, Eligibility, Salary and Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "ESIC Recruitment 2027: Notification, Vacancy, Eligibility, Salary and Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Careers360",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5279003783858702798",
+      "id": "art-gov-5991990974819894921",
       "category": "Governance & Schemes Desk",
-      "title": "CBSE Class 12 High-Weightage Chapters in Biology: Check Unit-Wise Weightage and Marks Distribution",
+      "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "CBSE Class 12 High-Weightage Chapters in Biology: Check Unit-Wise Weightage and Marks Distribution. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-7131601445442650437",
-      "category": "Governance & Schemes Desk",
-      "title": "Federal Civil Service warns against fake recruitment notice",
-      "tag": "CONFIRMED",
-      "sources": "Punch Newspapers",
-      "body": "Federal Civil Service warns against fake recruitment notice. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Punch Newspapers",
-        "Update: 13 hours ago"
+        "Update: 23 hours ago"
       ]
     }
   ]
