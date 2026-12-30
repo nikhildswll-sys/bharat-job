@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5981548787964803768",
+      "id": "art-top-7853715973212732156",
       "category": "Jobs & Recruitment Desk",
       "title": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2429512109281244276",
+      "id": "art-top-4412762840818881236",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GeM Manager - Architect Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GeM Manager - Architect Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4172448464111960941",
       "category": "Jobs & Recruitment Desk",
       "title": "CCI Recruitment 2026 – Walk-in for 2 Consultant Posts",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2287212224388691094",
+      "id": "art-top-6719510145691768326",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-CFTRI Project Associate-I (PAT-I) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSIR-CFTRI Project Associate-I (PAT-I) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9043986827895351362",
+      "id": "art-top-9142711768360033057",
+      "category": "Jobs & Recruitment Desk",
+      "title": "District Social Welfare Office, Theni Recruitment 2026: 3 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Social Welfare Office, Theni Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 30 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6277585886939882546",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa University Research Assistant Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -293,25 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Goa University Research Assistant Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7443316243846439921",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS New Delhi (Medical Oncology) Recruitment 2026 – Apply Online for 3 Project Research Scientist and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS New Delhi (Medical Oncology) Recruitment 2026 – Apply Online for 3 Project Research Scientist and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-921149266946041766",
+      "id": "art-top-8262792120007414195",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Jodhpur Project Research Scientist -I (Medical) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -319,25 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Jodhpur Project Research Scientist -I (Medical) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1250794592162706823",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JIPMER Project Research Scientist-I (Medical) Recruitment 2026: Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JIPMER Project Research Scientist-I (Medical) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-515204791768192540",
+      "id": "art-edt-2620599196621563830",
       "category": "Admit Cards & Exam Desk",
       "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4139717713708701522",
+      "id": "art-edt-3413509672198430912",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2509623139789706699",
+      "id": "art-edt-2131950580511944959",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 OUT: Get Direct Link to Download CEN 07/2026 Undergraduate Hall Ticket Here",
       "tag": "REPORTED",
@@ -373,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4225356025343915216",
+      "id": "art-edt-7419872597331683127",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-9115060544986632298",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2860247506953677918",
+      "id": "art-edt-7007546462999254542",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6111075053414848392",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JEE Main 2027 Session I exam: NTA to release city intimation notification; check details",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "JEE Main 2027 Session I exam: NTA to release city intimation notification; check details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Education Times",
-        "Published: 39 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-7838690284529169681",
+      "id": "art-eco-4407423302884449549",
       "category": "Economy & Industry Hiring",
       "title": "India Inc steps up disability inclusion, women's career push",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4704752314091622681",
+      "id": "art-eco-7972244369310888489",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts jobs at risk in India: Trade body",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8605495086546962253",
+      "id": "art-eco-7064126567876612279",
       "category": "Economy & Industry Hiring",
       "title": "India's 2027 Jobs: Labour Codes, AI Skilling, Worker Concerns",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's 2027 Jobs: Labour Codes, AI Skilling, Worker Concerns. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Rediff MoneyWiz",
-        "Timeline: 41 minutes ago"
+        "Timeline: 50 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8106262239735022288",
+      "id": "art-eco-8619083542771946496",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4797839357385863315",
+      "id": "art-eco-7142148466572822819",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2117697045758062335",
+      "id": "art-eco-7396434691329129221",
       "category": "Economy & Industry Hiring",
       "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
       "tag": "REPORTED",
@@ -477,23 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Deccan Herald",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-7079986050395220684",
-      "category": "Governance & Schemes Desk",
-      "title": "Centre appoints SK Singh as CBDT Chairman",
-      "tag": "CONFIRMED",
-      "sources": "ANI News",
-      "body": "Centre appoints SK Singh as CBDT Chairman. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: ANI News",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2188347599374766536",
+      "id": "art-gov-9045009572038436795",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5282968113260665799",
+      "id": "art-gov-6812737009629130991",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4884552715909606646",
+      "id": "art-gov-7233266088785625690",
       "category": "Governance & Schemes Desk",
       "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
@@ -525,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 16 hours ago"
+        "Update: 17 hours ago"
       ]
     },
     {
-      "id": "art-gov-7491745283322884833",
+      "id": "art-gov-7307183970331227323",
       "category": "Governance & Schemes Desk",
       "title": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here",
       "tag": "CONFIRMED",
@@ -541,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9184487207162645664",
+      "id": "art-gov-3461543035018638411",
       "category": "Governance & Schemes Desk",
       "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-7164793532078932427",
+      "category": "Governance & Schemes Desk",
+      "title": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 17 hours ago"
       ]
     }
   ]

@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 10
+        "count": 11
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -875,6 +875,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, B.Tech/B.E",
         "notification_url": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
         "apply_url": "https://www.mponline.gov.in/portal/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-aggarwal-college-30-12-2630-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "Aggarwal College",
+        "post_name": "Aggarwal College Vacancy 2026 - 41 Professor, Assistant Professor and More PostsAggarwal College Vacancy 2026",
+        "vacancies": "Professor, Assistant Professor and More – 41 Posts",
+        "qualification": "41 Posts",
+        "last_date": "M.Phil/Ph.D, B.Ed, M.Ed, M.P.Ed",
+        "notification_url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Dec/4_12-30-2026_11-24-30_DCDC%20Letter%20with%20Advertisement.pdf",
+        "apply_url": "https://www.aggarwalcollegeballabgarh.ac.in",
         "status": "Application Open"
     },
     {
