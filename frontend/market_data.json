@@ -1,5 +1,5 @@
 {
-  "timestamp": "31 Dec 2026 | 12:11 AM IST",
+  "timestamp": "31 Dec 2026 | 12:21 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -56,18 +56,18 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 99.32,
-      "change": "-0.10",
-      "percent": "-0.10%",
+      "rate": 99.31,
+      "change": "-0.11",
+      "percent": "-0.11%",
       "is_up": false
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 118.99,
-      "change": "-0.10",
-      "percent": "-0.08%",
+      "rate": 118.98,
+      "change": "-0.12",
+      "percent": "-0.10%",
       "is_up": false
     },
     {
@@ -83,9 +83,9 @@
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 64.89,
-      "change": "-0.06",
-      "percent": "-0.09%",
+      "rate": 64.88,
+      "change": "-0.07",
+      "percent": "-0.11%",
       "is_up": false
     },
     {
@@ -101,8 +101,8 @@
       "name": "Singapore Dollar (SGD)",
       "code": "SGD",
       "symbol": "S$",
-      "rate": 71.92,
-      "change": "-0.03",
+      "rate": 71.91,
+      "change": "-0.04",
       "percent": "-0.05%",
       "is_up": false
     },
@@ -129,16 +129,16 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹121,970",
-      "raw_price": 121970.0,
+      "price": "₹122,230",
+      "raw_price": 122230.0,
       "percent": "-1.00%",
       "is_up": false
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹111,720",
-      "raw_price": 111720.0,
+      "price": "₹111,960",
+      "raw_price": 111960.0,
       "percent": "-1.00%",
       "is_up": false
     },
