@@ -1,5 +1,5 @@
 {
-  "timestamp": "30 Dec 2026 | 03:31 PM IST",
+  "timestamp": "30 Dec 2026 | 03:41 PM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -15,24 +15,24 @@
     },
     {
       "name": "NIFTY 50",
-      "price": "25,148.00",
-      "change": "-242.70",
-      "percent": "-0.96%",
+      "price": "25,078.65",
+      "change": "-312.05",
+      "percent": "-1.23%",
       "is_up": false
     },
     {
       "name": "BANK NIFTY",
-      "price": "62,719.95",
-      "change": "-671.85",
-      "percent": "-1.06%",
+      "price": "62,653.45",
+      "change": "-738.35",
+      "percent": "-1.16%",
       "is_up": false
     },
     {
       "name": "NIFTY IT",
-      "price": "31,977.65",
-      "change": "+106.05",
-      "percent": "+0.33%",
-      "is_up": true
+      "price": "31,749.55",
+      "change": "-122.05",
+      "percent": "-0.38%",
+      "is_up": false
     },
     {
       "name": "BSE MIDCAP",
@@ -56,54 +56,54 @@
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 99.39,
-      "change": "-0.03",
-      "percent": "-0.03%",
+      "rate": 99.38,
+      "change": "-0.04",
+      "percent": "-0.04%",
       "is_up": false
     },
     {
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 119.01,
-      "change": "-0.08",
-      "percent": "-0.07%",
+      "rate": 118.98,
+      "change": "-0.11",
+      "percent": "-0.09%",
       "is_up": false
     },
     {
       "name": "UAE Dirham (AED)",
       "code": "AED",
       "symbol": "د.إ",
-      "rate": 25.46,
+      "rate": 25.45,
       "change": "+0.03",
-      "percent": "+0.12%",
+      "percent": "+0.11%",
       "is_up": true
     },
     {
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 64.87,
-      "change": "-0.08",
-      "percent": "-0.13%",
+      "rate": 64.86,
+      "change": "-0.09",
+      "percent": "-0.14%",
       "is_up": false
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 60.7,
-      "change": "-0.15",
-      "percent": "-0.24%",
+      "rate": 60.68,
+      "change": "-0.17",
+      "percent": "-0.27%",
       "is_up": false
     },
     {
       "name": "Singapore Dollar (SGD)",
       "code": "SGD",
       "symbol": "S$",
-      "rate": 71.97,
-      "change": "+0.02",
-      "percent": "+0.02%",
+      "rate": 71.95,
+      "change": "+0.00",
+      "percent": "+0.01%",
       "is_up": true
     },
     {
@@ -129,16 +129,16 @@
     {
       "name": "Gold 24K (Pure)",
       "unit": "10 Grams",
-      "price": "₹122,900",
-      "raw_price": 122900.0,
+      "price": "₹122,950",
+      "raw_price": 122950.0,
       "percent": "-0.14%",
       "is_up": false
     },
     {
       "name": "Gold 22K (Jewellery)",
       "unit": "10 Grams",
-      "price": "₹112,580",
-      "raw_price": 112580.0,
+      "price": "₹112,620",
+      "raw_price": 112620.0,
       "percent": "-0.14%",
       "is_up": false
     },
@@ -147,15 +147,15 @@
       "unit": "1 Kilogram",
       "price": "₹229,900",
       "raw_price": 229900.0,
-      "percent": "-0.57%",
+      "percent": "-0.50%",
       "is_up": false
     },
     {
       "name": "Brent Crude Oil",
       "unit": "1 Barrel",
-      "price": "$85.49 (₹8,008)",
-      "raw_price": 85.49,
-      "percent": "-1.94%",
+      "price": "$85.20 (₹7,981)",
+      "raw_price": 85.2,
+      "percent": "-2.27%",
       "is_up": false
     }
   ],
@@ -163,33 +163,33 @@
     {
       "name": "State Bank of India",
       "sector": "Banking / PSU",
-      "price": "₹1,077.00",
-      "change": "-8.10",
-      "percent": "-0.75%",
+      "price": "₹1,071.70",
+      "change": "-13.40",
+      "percent": "-1.23%",
       "is_up": false
     },
     {
       "name": "Reliance Industries",
       "sector": "Energy & Telecom",
-      "price": "₹1,224.90",
-      "change": "+3.90",
-      "percent": "+0.32%",
-      "is_up": true
+      "price": "₹1,220.70",
+      "change": "-0.30",
+      "percent": "-0.02%",
+      "is_up": false
     },
     {
       "name": "Tata Consultancy Services",
       "sector": "IT Services",
-      "price": "₹2,510.00",
-      "change": "+39.30",
-      "percent": "+1.59%",
-      "is_up": true
+      "price": "₹2,432.40",
+      "change": "-38.30",
+      "percent": "-1.55%",
+      "is_up": false
     },
     {
       "name": "HDFC Bank",
       "sector": "Banking / Finance",
-      "price": "₹835.90",
-      "change": "-14.85",
-      "percent": "-1.75%",
+      "price": "₹831.80",
+      "change": "-18.95",
+      "percent": "-2.23%",
       "is_up": false
     },
     {
