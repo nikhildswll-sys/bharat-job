@@ -53,6 +53,7 @@ window.SARKARI_SLUG_ORDER = {
     "ctet-december-2024"
   ],
   "results": [
+    "upsssc-pet-2026",
     "rrb-technician-02-2024",
     "rrb-alp-2026",
     "isro-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "delhi-high-court-spa-pa-2026",
     "upsssc-regional-youth-welfare-officer-2026",
     "upsssc-sports-directorate-2026",
-    "ssc-junior-engineer-je-2025",
-    "upsssc-vidhan-bhawan-guard-fire-guard-2026"
+    "ssc-junior-engineer-je-2025"
   ],
   "answer_keys": [
     "cisf-asi-paramedical-staff",
