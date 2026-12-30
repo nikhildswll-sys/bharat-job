@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 6
+        "count": 7
     },
     "haryana": {
         "name": "Haryana",
@@ -773,6 +773,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, GNM, M.Sc",
         "notification_url": "https://rajswasthya.rajasthan.gov.in/admin/upload/cho_file/2026/12/DETAILED%20ADVT.pdf",
         "apply_url": "https://rajswasthya.rajasthan.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-wcd-mp-30-12-2630-12-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "WCD MP",
+        "post_name": "WCD MP Vacancy 2026 - 3125 Anganwadi Worker and Anganwadi Helper PostsWCD MP Vacancy 2026",
+        "vacancies": "Anganwadi Worker and Anganwadi Helper – 3125 PostsAge: 18-35",
+        "qualification": "3125 Posts",
+        "last_date": "12TH",
+        "notification_url": "https://chayan.mponline.gov.in/Portal/services/ImageShow.aspx?src=tcTxBFkjvCVFhzMm0U4xCb7Ohs+ELORKItvvzroCej1hXJlFX+4tGvmnQQLtNtzthekmMbM+HOuOzITLhbdSTIjaIKGBcI/HeTMB7IkU3OQ=",
+        "apply_url": "https://chayan.mponline.gov.in/Portal/Services/WCDR/links.aspx?langid=en-US&Post=226",
         "status": "Application Open"
     },
     {
