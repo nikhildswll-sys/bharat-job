@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dsssb-30-12-2630-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "DSSSB",
+        "post_name": "DSSSB Vacancy 2026 - 1994 Assistant Teacher, Nursing Officer and More PostsDSSSB Vacancy 2026",
+        "vacancies": "Assistant Teacher, Nursing Officer and More – 1994 Posts",
+        "qualification": "1994 Posts",
+        "last_date": "10TH, 12TH, B.A, B.Ed, B.Sc, B.Tech/B.E, Diploma, ITI, M.E/M.Tech, M.Phil/Ph.D, M.Sc, MBA/PGDM, MCA, PGDCA",
+        "notification_url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/final_advt_07-2026_1.pdf",
+        "apply_url": "https://dsssb.delhi.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-asrb-30-12-2630-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBA/PGDM, LLB, CA, CS, ICWA, PGDM, ICSI",
         "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202612221437363532.pdf",
         "apply_url": "https://sfio.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ssc-21-12-2621-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "21/12/2621/12/2026",
-        "title": "SSC",
-        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
-        "vacancies": "Stenographers Grade C – 320 Posts",
-        "qualification": "320 Posts",
-        "last_date": "Any Graduate",
-        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
-        "apply_url": "https://ssc.gov.in/",
         "status": "Application Open"
     },
     {

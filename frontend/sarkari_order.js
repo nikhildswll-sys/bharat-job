@@ -5,6 +5,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-group-d-2027",
     "upsrtc-bus-conductor-2027",
     "up-police-constable",
+    "cgpsc-sse-2027",
     "uptet-2027-feb-exam",
     "uksssc-police-constable-2026",
     "rrc-ser-apprentice-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-navy-102-b-tech-july-2027",
     "indian-army-ssc-technical-69th-women-oct2027",
     "indian-army-ssc-technical-69th-men-oct27",
-    "indian-navy-ssc-officer-january-2028-batch",
-    "ippb-ja-am-2027"
+    "indian-navy-ssc-officer-january-2028-batch"
   ],
   "admit_cards": [
     "up-special-tet-exam",
