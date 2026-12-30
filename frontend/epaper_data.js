@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8580803482289796194",
+      "id": "art-top-4338652790529906892",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Rishikesh Recruitment 2026: 30 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8423894612527028017",
+      "id": "art-top-3278555444700896496",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3094262917088604552",
       "category": "Jobs & Recruitment Desk",
       "title": "MPA Chief Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4618938759587802262",
+      "id": "art-top-7834768734788195111",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Dharwad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Dharwad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 40 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5570117127390658623",
       "category": "Jobs & Recruitment Desk",
       "title": "CRIS Project Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,33 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1498231912845011618",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Dharwad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Dharwad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6503905081233573485",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SVNIT Recruitment 2026 – Apply Online for 6 Junior Research Fellow, Research Associate and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SVNIT Recruitment 2026 – Apply Online for 6 Junior Research Fellow, Research Associate and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6240928467507771841",
+      "id": "art-top-8875413601028289946",
       "category": "Jobs & Recruitment Desk",
       "title": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5210236330400298332",
+      "id": "art-top-5816338200103997679",
       "category": "Jobs & Recruitment Desk",
       "title": "Aggarwal College Recruitment 2026: 41 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9209828866480300654",
+      "id": "art-edt-2283751584536865853",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-22557703492542763",
+      "id": "art-edt-373355676516734346",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 Admit Card Scheduled for January 5; Last Year’s Hall Ticket Was Delayed by Eight Days",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2927348103040048265",
+      "id": "art-edt-3154010628290410571",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB Inter Practical Admit Card 2027 Out: Download Here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4886009108488714325",
+      "id": "art-edt-3962569492288077091",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6881431146069207151",
+      "id": "art-edt-8521361780814002961",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7420978450597845119",
+      "id": "art-edt-3650399655286279531",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 4 hall ticket 2026 released at tnpsc.gov.in; exam on January 10: Direct link to download here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-274353277264554074",
+      "id": "art-eco-4711925375387501259",
       "category": "Economy & Industry Hiring",
       "title": "More data centres, fewer jobs? India’s 2027 dilemma",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6833963866833099926",
+      "id": "art-eco-5545646728711604778",
       "category": "Economy & Industry Hiring",
       "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1538064927940087196",
+      "id": "art-eco-7884541700430605860",
       "category": "Economy & Industry Hiring",
       "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-26031176784076189",
+      "id": "art-eco-2430346513747859372",
       "category": "Economy & Industry Hiring",
       "title": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8913655333339398793",
+      "id": "art-eco-6310423735715810510",
       "category": "Economy & Industry Hiring",
       "title": "Over 2 lakh tech jobs vanish globally amid AI disruption, but India's IT industry has a surprising story to tell",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5125871084010598257",
+      "id": "art-eco-4934021674822435727",
       "category": "Economy & Industry Hiring",
       "title": "India Job Market 2027: MSMEs, Tier-2 Cities and Practical Skills Set the Pace After a 17% Hiring Rise in 2026",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India Job Market 2027: MSMEs, Tier-2 Cities and Practical Skills Set the Pace After a 17% Hiring Rise in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: SMEStreet",
-        "Timeline: 36 minutes ago"
+        "Timeline: 45 minutes ago"
       ]
     },
     {
-      "id": "art-gov-6734517564297088435",
+      "id": "art-gov-6563885385185271151",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6227412553537594956",
+      "id": "art-gov-7678645870404080871",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7919055509909754884",
+      "id": "art-gov-4615610159456708154",
       "category": "Governance & Schemes Desk",
       "title": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 25 minutes ago"
+        "Update: 35 minutes ago"
       ]
     },
     {
-      "id": "art-gov-3659427160708198186",
+      "id": "art-gov-637528412964987365",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-3696227496459586482",
+      "id": "art-gov-3540217879103198687",
       "category": "Governance & Schemes Desk",
       "title": "CGSSB Recruitment 2027: Apply Online For 5,659 Jail Prahari, Constable And Other Posts at gssb.cgstate.gov.in, Check Eligibility, Apply Online and More",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6709880500127546148",
+      "id": "art-gov-8151995450500141522",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
