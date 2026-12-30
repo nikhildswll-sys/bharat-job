@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 11
+        "count": 10
     }
 };
 
@@ -1657,23 +1657,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, M.Sc",
         "notification_url": "https://ukmssb.org/wp-content/uploads/2026/12/Detail-Advertisment-Tutor.pdf",
         "apply_url": "https://ukmssb.org/wp-content/uploads/2026/12/Detail-Advertisment-Tutor.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "uttarakhand-uksssc-16-12-2616-12-2026",
-        "state_id": "uttarakhand",
-        "state_name": "Uttarakhand",
-        "state_badge": "Uttarakhand",
-        "state_color": "purple",
-        "official_portal": "https://sssc.uk.gov.in",
-        "post_date": "16/12/2616/12/2026",
-        "title": "UKSSSC",
-        "post_name": "UKSSSC Vacancy 2026 - 1684 Constable, Fireman and More PostsUKSSSC Vacancy 2026",
-        "vacancies": "Constable, Fireman and More – 1684 Posts",
-        "qualification": "1684 Posts",
-        "last_date": "12TH",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
-        "apply_url": "https://sssc.uk.gov.in/",
         "status": "Application Open"
     },
     {
