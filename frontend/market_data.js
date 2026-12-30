@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "31 Dec 2026 | 01:31 AM IST",
+    "timestamp": "31 Dec 2026 | 01:42 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,9 +61,9 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 99.35,
-            "change": "-0.07",
-            "percent": "-0.07%",
+            "rate": 99.32,
+            "change": "-0.10",
+            "percent": "-0.10%",
             "is_up": false
         },
         {
@@ -79,7 +79,7 @@ window.ROZGAR_MARKET = {
             "name": "UAE Dirham (AED)",
             "code": "AED",
             "symbol": "د.إ",
-            "rate": 25.46,
+            "rate": 25.45,
             "change": "+0.03",
             "percent": "+0.12%",
             "is_up": true
@@ -97,9 +97,9 @@ window.ROZGAR_MARKET = {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.62,
-            "change": "-0.23",
-            "percent": "-0.37%",
+            "rate": 60.6,
+            "change": "-0.24",
+            "percent": "-0.40%",
             "is_up": false
         },
         {
@@ -108,7 +108,7 @@ window.ROZGAR_MARKET = {
             "symbol": "S$",
             "rate": 71.92,
             "change": "-0.03",
-            "percent": "-0.04%",
+            "percent": "-0.05%",
             "is_up": false
         },
         {
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹122,060",
-            "raw_price": 122060.0,
+            "price": "₹121,880",
+            "raw_price": 121880.0,
             "percent": "-0.68%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹111,810",
-            "raw_price": 111810.0,
+            "price": "₹111,640",
+            "raw_price": 111640.0,
             "percent": "-0.68%",
             "is_up": false
         },
