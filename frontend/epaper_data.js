@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here",
+    "title": "RRB NTPC UG Admit Card 2026-27 Out, Check City Intimation Link and Exam Date",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Jagran Josh • 30 December 2026",
-    "content": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 30 December 2026",
+    "content": "RRB NTPC UG Admit Card 2026-27 Out, Check City Intimation Link and Exam Date. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4720471186598435330",
+      "id": "art-top-6674301804343004264",
       "category": "Jobs & Recruitment Desk",
-      "title": "Nainital Bank HR Advisor (On Contract) Recruitment 2026: Apply Offline",
+      "title": "SSC Selection Post Phase 14 Result 2026 Soon, Level-wise Merit List PDF at ssc.gov.in",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Nainital Bank HR Advisor (On Contract) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "SSC Selection Post Phase 14 Result 2026 Soon, Level-wise Merit List PDF at ssc.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
+        "Source: Career Power",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3546100766656641795",
+      "id": "art-top-7224336394411221902",
       "category": "Jobs & Recruitment Desk",
-      "title": "KRCL Chief Operations Manager (COM) Recruitment 2026: Apply Online",
+      "title": "RRB NTPC Graduate Exam Analysis 2026 (Dec 29)",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KRCL Chief Operations Manager (COM) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate Exam Analysis 2026 (Dec 29). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7147099539756532621",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TMH IT Technical Engineer Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TMH IT Technical Engineer Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3557431530845161212",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PSPCL Clerk Recruitment 2026 - Apply Online from 29 December for 450 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PSPCL Clerk Recruitment 2026 - Apply Online from 29 December for 450 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Shiksha.com",
         "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8434921485689543834",
+      "id": "art-top-9174049976367586",
       "category": "Jobs & Recruitment Desk",
-      "title": "KEA Motor Vehicle Inspector Recruitment 2026 – Apply Online for 14 Posts",
+      "title": "RRB ALP CBT 1 Result 2026 Out, Download Zone-Wise Result PDF, Check Cut Off Marks",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KEA Motor Vehicle Inspector Recruitment 2026 – Apply Online for 14 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB ALP CBT 1 Result 2026 Out, Download Zone-Wise Result PDF, Check Cut Off Marks. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Source: Adda247",
+        "Reported: 12 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4575729436755601250",
+      "id": "art-top-5527192669147329963",
       "category": "Jobs & Recruitment Desk",
-      "title": "JUT-CIIE Deputy Chief Executive Officer Recruitment 2026 – Apply Offline",
+      "title": "RRB NTPC UG Official Mock Test 2026 Link Active for CEN 07/2026 CBT 1, Attempt Now",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JUT-CIIE Deputy Chief Executive Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC UG Official Mock Test 2026 Link Active for CEN 07/2026 CBT 1, Attempt Now. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
+        "Source: Career Power",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2262826173452591624",
+      "id": "art-top-8820741413799797774",
       "category": "Jobs & Recruitment Desk",
-      "title": "JIPMER Recruitment 2026: 2 Vacancies, Apply Online",
+      "title": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Other Posts, Last Date To Apply",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JIPMER Recruitment 2026: 2 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "KSFES Recruitment 2026 Notification Out for 476 Fire Fighter & Other Posts, Last Date To Apply. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
+        "Source: Adda247",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4152938291289718987",
+      "id": "art-top-2342818417369469835",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "RRB Group D Eligibility Criteria 2027, Age Limit and Educational Qualification. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Career Power",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1537928135139423799",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "RRB NTPC Graduate Admit Card 2026 Out, Download CEN 06/2026 CBT 1 Hall Ticket. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-7933794454857716068",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9200229922731535749",
+      "id": "art-edt-8219518256535158008",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-335396318754235548",
+      "id": "art-edt-2470716392985145450",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3928484190090865814",
+      "id": "art-edt-2194611164545946981",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Practical Exams 2027: Class 10, 12 Admit Card Soon, Check Important Guidelines, Exam Schedule",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8267380775025115139",
+      "id": "art-edt-5281316322825279206",
       "category": "Admit Cards & Exam Desk",
       "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7510918205083481893",
+      "id": "art-edt-6969855142448027901",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-48647707824279172",
+      "id": "art-eco-5259980729106033969",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts jobs at risk in India: Trade body",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6872993250395471421",
+      "id": "art-eco-6040878487119791865",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6211153260912691375",
+      "id": "art-eco-8779103277962456730",
       "category": "Economy & Industry Hiring",
       "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3531357986190254416",
+      "id": "art-eco-7859931162099566339",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6006973271423947236",
+      "id": "art-eco-1205367097603649079",
       "category": "Economy & Industry Hiring",
       "title": "15 career centres to bridge skill gap, prepare youth for jobs: CM Rekha",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3735364542005885785",
+      "id": "art-eco-5682275024144348318",
       "category": "Economy & Industry Hiring",
       "title": "Layoffs in 2026: The year companies put thousands of jobs on the chopping block",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5521439932695617495",
+      "id": "art-gov-5381797727214490571",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Press Information Bureau",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7119778877003201540",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2676987465483238985",
-      "category": "Governance & Schemes Desk",
-      "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
-      "tag": "CONFIRMED",
-      "sources": "MSME Africa",
-      "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: MSME Africa",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-242035686447705310",
-      "category": "Governance & Schemes Desk",
-      "title": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "Madras High Court Recruitment 2026: 143 Typist, Driver and Other Posts, Apply by January 27; Age Limit Up by 5 Years. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
+        "Source: Press Information Bureau",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8028221058007035952",
+      "id": "art-gov-9119159774647158507",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "Telangana Focuses on Skilling, Technical Education",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Telangana Focuses on Skilling, Technical Education. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 12 hours ago"
+        "Source: Deccan Chronicle",
+        "Update: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-6050434112253088289",
+      "id": "art-gov-8164688777664944567",
       "category": "Governance & Schemes Desk",
-      "title": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in",
+      "title": "Punjab government puts jobs and skills at centre of youth development agenda",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Livemint",
+      "body": "Punjab government puts jobs and skills at centre of youth development agenda. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 12 hours ago"
+        "Source: Livemint",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8825243450014744036",
+      "category": "Governance & Schemes Desk",
+      "title": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics",
+      "tag": "CONFIRMED",
+      "sources": "The Economic Times",
+      "body": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2918945496363669816",
+      "category": "Governance & Schemes Desk",
+      "title": "Rekha Gupta: Delhi will soon have career centres for youth",
+      "tag": "CONFIRMED",
+      "sources": "The Statesman",
+      "body": "Rekha Gupta: Delhi will soon have career centres for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Statesman",
+        "Update: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4751743464429969261",
+      "category": "Governance & Schemes Desk",
+      "title": "Govt. plans career, skill centres for youth",
+      "tag": "CONFIRMED",
+      "sources": "The Hindu",
+      "body": "Govt. plans career, skill centres for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The Hindu",
+        "Update: 1 hour ago"
       ]
     }
   ]
