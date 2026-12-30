@@ -53,9 +53,9 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-station-master-2026"
   ],
   "results": [
+    "upsssc-pet-2026",
     "rrb-alp-cen-01-2025-result",
     "rrb-technician-02-2024",
-    "upsssc-pet-2026",
     "isro-2026",
     "upsc-cds-ii-2025",
     "sbi-po-2026",

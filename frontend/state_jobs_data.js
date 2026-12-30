@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 2
+        "count": 3
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -756,6 +756,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Agriculture-Advt-No.-17-to-21-2026_BPSC-20261126-mj9cbs.pdf",
         "apply_url": "https://bpsconline.bihar.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "rajasthan-wapcos-30-12-2630-12-2026",
+        "state_id": "rajasthan",
+        "state_name": "Rajasthan",
+        "state_badge": "Rajasthan",
+        "state_color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "WAPCOS",
+        "post_name": "WAPCOS Vacancy 2026 - 33 Civil Engineer, GIS Expert and More PostsWAPCOS Vacancy 2026",
+        "vacancies": "Civil Engineer, GIS Expert and More – 33 Posts",
+        "qualification": "33 Posts",
+        "last_date": "ITI, Diploma, B.Tech/B.E, M.E/M.Tech",
+        "notification_url": "https://rep.wapcos.co.in/careers/ADVERTISEMENT%20NO.%20WAPCOS/HR/WR&WS/TECH/2026/1/",
+        "apply_url": "https://rep.wapcos.co.in/careers/ADVERTISEMENT%20NO.%20WAPCOS/HR/WR&WS/TECH/2026/1/",
         "status": "Application Open"
     },
     {

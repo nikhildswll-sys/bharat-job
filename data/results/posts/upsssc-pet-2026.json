@@ -4,11 +4,11 @@
   "source_url": "https://sarkariresult.com.cm/upsssc-pet-2026/",
   "category_id": "results",
   "title": "UPSSSC PET Result 2026",
-  "short_title": "UPSSSC PET Result 2026 - Soon",
+  "short_title": "UPSSSC PET Result 2026 - Out",
   "organization": "Staff Selection Commission (SSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC), Will release theResultfor the examination ofPreliminary Eligibility Test UPSSSC PETon itsofficial website.Theexamwas conducted on25 October, 30 October & 01 November 2026.and the last date to submit the application form was07 September 2026.Candidates can also check theirResultby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : 16 Exam/2026)",
+  "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC), has released theResultfor the examination ofPreliminary Eligibility Test UPSSSC PETon itsofficial website.Theexamwas conducted on25 October, 30 October & 01 November 2026.and the last date to submit the application form was07 September 2026.Candidates can also check theirResultby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : 16 Exam/2026)",
   "total_vacancies": "N/A",
   "important_dates": {
     "Application Start": "03 August 2026",
@@ -20,7 +20,7 @@
     "Exam City Details": "12 October 2026",
     "Admit Card": "17 October 2026",
     "Answer key": "02 November 2026",
-    "Result Declared Date": "Will Be Updated Here Soon"
+    "Result Declared Date": "30 December 2026 Available Now"
   },
   "application_fee": {
     "General, OBC": "₹ 185/",
@@ -123,7 +123,22 @@
       }
     ],
     "download_answer_key": [],
-    "download_result": [],
+    "download_result": [
+      {
+        "label": "Download Result",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=183&Result_Type=P&Exam_Code=7&Advt_Code=740&Dept_Code=681&Post_Code=1&OnlyIntview=No",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Result Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/UP_PET_Result_2026_Notice.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      }
+    ],
     "download_syllabus": [],
     "official_website": [
       {
@@ -207,6 +222,20 @@
       "url": "https://upsssc.gov.in/",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Download Result",
+      "text": "Click Here",
+      "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=183&Result_Type=P&Exam_Code=7&Advt_Code=740&Dept_Code=681&Post_Code=1&OnlyIntview=No",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Check Result Notice",
+      "text": "Download PDF",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/UP_PET_Result_2026_Notice.pdf",
+      "is_pdf": true,
+      "is_official_portal": false
     },
     {
       "label": "Download Revised Answer Key",
