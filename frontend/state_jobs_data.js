@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 12
+        "count": 11
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 7
+        "count": 6
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -742,23 +742,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "bihar-bpsc-01-12-2601-12-2026",
-        "state_id": "bihar",
-        "state_name": "Bihar",
-        "state_badge": "Bihar",
-        "state_color": "rose",
-        "official_portal": "https://bpsc.bih.nic.in",
-        "post_date": "01/12/2601/12/2026",
-        "title": "BPSC",
-        "post_name": "BPSC Vacancy 2026 - 935 Assistant Education Development Officer PostsBPSC Assistant Education Development Officer Vacancy 2026",
-        "vacancies": "Assistant Education Development Officer – 935 Posts",
-        "qualification": "935 Posts",
-        "last_date": "Any Bachelors Degree",
-        "notification_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
-        "apply_url": "https://bpsconline.bihar.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "bihar-bpsc-27-11-2627-11-2026",
         "state_id": "bihar",
         "state_name": "Bihar",
@@ -1436,23 +1419,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "-",
         "notification_url": "https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf",
         "apply_url": "https://www.pspcl.in/Otherlinks/CRA-319-2026/CRA%20319-26%20Clerk%20advertisement%2023.12.26%20(website).pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "punjab-aiims-bathinda-26-12-2626-12-2026",
-        "state_id": "punjab",
-        "state_name": "Punjab",
-        "state_badge": "Punjab",
-        "state_color": "yellow",
-        "official_portal": "https://sssb.punjab.gov.in",
-        "post_date": "26/12/2626/12/2026",
-        "title": "AIIMS Bathinda",
-        "post_name": "AIIMS Bathinda Vacancy 2026 - 38 Senior Resident (Non-Academic), Junior Resident (Non-Academic) PostsAIIMS Bathinda Vacancy 2026",
-        "vacancies": "Senior Resident (Non-Academic), Junior Resident (Non-Academic) – 38 Posts",
-        "qualification": "38 Posts",
-        "last_date": "M.Phil/Ph.D",
-        "notification_url": "https://aiimsbathinda.edu.in/images/Reqruitment/20261226124754.pdf",
-        "apply_url": "https://www.aiimsbathinda.edu.in",
         "status": "Application Open"
     },
     {
