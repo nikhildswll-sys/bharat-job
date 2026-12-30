@@ -53,8 +53,8 @@ window.SARKARI_SLUG_ORDER = {
     "ctet-december-2024"
   ],
   "results": [
-    "upsssc-pet-2026",
     "rrb-technician-02-2024",
+    "upsssc-pet-2026",
     "rrb-alp-2026",
     "isro-2026",
     "upsc-cds-ii-2025",
