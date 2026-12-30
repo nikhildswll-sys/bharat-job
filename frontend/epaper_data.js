@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "OSSC Recruitment 2026 – Apply Online for 128 Junior Executive Assistant Posts",
+    "title": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Your Exam City and Exam Date",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 30 December 2026",
-    "content": "OSSC Recruitment 2026 – Apply Online for 128 Junior Executive Assistant Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 30 December 2026",
+    "content": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Your Exam City and Exam Date. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,170 +246,170 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2083416704391351512",
+      "id": "art-top-826222305509371913",
       "category": "Jobs & Recruitment Desk",
-      "title": "MPA Sr Accounts Officer Recruitment 2026 – Apply Offline",
+      "title": "SSC Selection Post Phase 14 Result 2026 Soon, Level-wise Merit List PDF at ssc.gov.in",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPA Sr Accounts Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "SSC Selection Post Phase 14 Result 2026 Soon, Level-wise Merit List PDF at ssc.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 58 minutes ago",
+        "Source: Career Power",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6238480075719842134",
+      "id": "art-top-6472069580273033634",
       "category": "Jobs & Recruitment Desk",
-      "title": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online",
+      "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Source: Adda247",
+        "Reported: 7 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6839437264642506655",
+      "id": "art-top-5635371887053285902",
       "category": "Jobs & Recruitment Desk",
-      "title": "NHIDCL Recruitment 2026 – Apply Online for 13 Senior Expert, Expert Posts",
+      "title": "RRB NTPC Graduate Exam Analysis 2026 (Dec 29): Check Shift-Wise Difficulty Level, Good Attempts & Me",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NHIDCL Recruitment 2026 – Apply Online for 13 Senior Expert, Expert Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate Exam Analysis 2026 (Dec 29): Check Shift-Wise Difficulty Level, Good Attempts & Me. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 38 minutes ago",
+        "Source: Shiksha.com",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4695210225380805602",
+      "id": "art-top-2825323206760748991",
       "category": "Jobs & Recruitment Desk",
-      "title": "OPTCL Chief General Manager Recruitment 2026 – Apply Offline",
+      "title": "RRB NTPC Undergraduate (UG) Admit Card 2026-27 Out for 2 January, Direct Download link",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "OPTCL Chief General Manager Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC Undergraduate (UG) Admit Card 2026-27 Out for 2 January, Direct Download link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Source: Career Power",
+        "Reported: 23 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7671937522027646961",
+      "id": "art-top-7528920638290510511",
       "category": "Jobs & Recruitment Desk",
-      "title": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts",
+      "title": "OSSSC Junior Assistant Recruitment 2027 Notification Out For 1712 District Cadre Group C Posts",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "OSSSC Junior Assistant Recruitment 2027 Notification Out For 1712 District Cadre Group C Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Source: Adda247",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8888608361236675679",
+      "id": "art-top-2100016773787545342",
       "category": "Jobs & Recruitment Desk",
-      "title": "SJHIFM Recruitment 2026 – Apply Online for 9 State Programme Officer, Team Lead Posts",
+      "title": "WBP EFR Rifleman Recruitment 2027 Notification Out For 985 Posts, Online Form at psc.wb.gov.in",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SJHIFM Recruitment 2026 – Apply Online for 9 State Programme Officer, Team Lead Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "WBP EFR Rifleman Recruitment 2027 Notification Out For 985 Posts, Online Form at psc.wb.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6727520978586272257",
+      "id": "art-top-7849449298265115075",
       "category": "Jobs & Recruitment Desk",
-      "title": "WAPCOS Recruitment 2026: 195 Vacancies, Apply Online",
+      "title": "PSTCL LDC Recruitment 2026 Notification Out For 100 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "WAPCOS Recruitment 2026: 195 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "PSTCL LDC Recruitment 2026 Notification Out For 100 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Source: Adda247",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5106896038739015933",
+      "id": "art-edt-7643884451481209108",
       "category": "Admit Cards & Exam Desk",
-      "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
+      "title": "Public Spending on Health and Education in India: Jobs, GDP",
       "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "Public Spending on Health and Education in India: Jobs, GDP. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5112553220506393870",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5685941282153397849",
-      "category": "Admit Cards & Exam Desk",
-      "title": "JEE Mains 2027 Exam Centre or City - What will Be Mentioned on City Slip?",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "JEE Mains 2027 Exam Centre or City - What will Be Mentioned on City Slip?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4221851464929596373",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Army Cadet College January 2027 Exam Admit Card Released, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
+        "Source: StudyIQ",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-2683800274876906502",
+      "id": "art-edt-710911436819166303",
       "category": "Admit Cards & Exam Desk",
-      "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
+      "title": "Important International Conventions on Civil Aviation",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "GK Today",
+      "body": "Important International Conventions on Civil Aviation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
+        "Source: GK Today",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-7314460275406274631",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UKPSC JE Recruitment 2027 Notification Out, Apply Online For 289 Vacancies",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UKPSC JE Recruitment 2027 Notification Out, Apply Online For 289 Vacancies. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7453450923230688774",
+      "category": "Admit Cards & Exam Desk",
+      "title": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-9132603974283314984",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Outcome-Based Budgeting: Aligning State Budgets with SDGs",
+      "tag": "REPORTED",
+      "sources": "StudyIQ",
+      "body": "Outcome-Based Budgeting: Aligning State Budgets with SDGs. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: StudyIQ",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-5644958528382115168",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule",
+      "tag": "REPORTED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-edt-4204376916328459953",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3558670104997046549",
+      "id": "art-eco-4669395182730503580",
       "category": "Economy & Industry Hiring",
       "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 20 minutes ago"
+        "Timeline: 22 minutes ago"
       ]
     },
     {
-      "id": "art-eco-6612192707831458308",
+      "id": "art-eco-5016575970036797322",
       "category": "Economy & Industry Hiring",
       "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1370320400394578021",
+      "id": "art-eco-7391442392738582380",
       "category": "Economy & Industry Hiring",
       "title": "More data centres, fewer jobs? India’s 2027 dilemma",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2921108735926405368",
+      "id": "art-eco-8847328892509710840",
       "category": "Economy & Industry Hiring",
       "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6838173345876047465",
+      "id": "art-eco-3058041044395069497",
       "category": "Economy & Industry Hiring",
       "title": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5823900676974792531",
+      "id": "art-eco-3127735308886262966",
       "category": "Economy & Industry Hiring",
       "title": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6689007701755572778",
+      "id": "art-gov-4501287226519136989",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6064668252304779675",
+      "id": "art-gov-6378569021843043765",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
@@ -505,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4045616384433186980",
+      "id": "art-gov-4665594940445718796",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1782046453427996848",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9096809230219431066",
+      "id": "art-gov-8674889696865977262",
       "category": "Governance & Schemes Desk",
       "title": "PSEB Date Sheet 2027 Out for Class 8, 10, 12: Punjabi Paper on April 3 Falls in JEE Main Window",
       "tag": "CONFIRMED",
@@ -529,27 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3745757682031718666",
+      "id": "art-gov-1020609103187620867",
       "category": "Governance & Schemes Desk",
-      "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
+      "title": "Scope After Qualifying CTET Exam 2027, Career Opportunities",
       "tag": "CONFIRMED",
-      "sources": "MSME Africa",
-      "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Scope After Qualifying CTET Exam 2027, Career Opportunities. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: MSME Africa",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-571808330474197358",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 7 hours ago"
       ]
     }
   ]
