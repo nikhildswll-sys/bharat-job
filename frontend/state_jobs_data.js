@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-programme-officer-barabank-30-12-2630-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "District Programme Officer, Barabanki",
+        "post_name": "District Programme Officer, Barabanki Vacancy 2026 - 439 Anganwadi Sahayika PostsDistrict Programme Officer, Barabanki Anganwadi Sahayika Vacancy 2026",
+        "vacancies": "Anganwadi Sahayika – 439 Posts",
+        "qualification": "439 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1798615082.pdf",
+        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1798615082.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-district-programme-officer-shamli-30-12-2630-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -552,23 +569,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Com, Diploma, PG Diploma",
         "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
         "apply_url": "https://uppbpb.gov.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-esic-17-12-2617-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "17/12/2617/12/2026",
-        "title": "ESIC",
-        "post_name": "ESIC Vacancy 2026 - 32 Senior Resident PostsESIC Senior Resident Vacancy 2026",
-        "vacancies": "Senior Resident – 32 PostsAge: up to 45 | Pay: ₹1,48,669 a month",
-        "qualification": "32 Posts",
-        "last_date": "MBBS, DNB",
-        "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Request_for_Senior_Resident_Interview_Advertisement_Esic_MC_amp_Hospital_Noida_1797493589.pdf",
-        "apply_url": "https://esic.gov.in/",
         "status": "Application Open"
     },
     {
