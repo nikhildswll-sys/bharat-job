@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 11
+        "count": 12
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -960,6 +960,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, B.Tech/B.E",
         "notification_url": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
         "apply_url": "https://www.mponline.gov.in/portal/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-wapcos-30-12-2630-12-2026",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "WAPCOS",
+        "post_name": "WAPCOS Vacancy 2026 - 195 Computer Operator NonTechnical, Civil Engineer and More PostsWAPCOS Vacancy 2026",
+        "vacancies": "Computer Operator NonTechnical, Civil Engineer and More – 195 Posts",
+        "qualification": "195 Posts",
+        "last_date": "B.Tech/B.E, Diploma, ITI, 10TH, MBA/PGDM, B.Com, B.A, BCA, CA",
+        "notification_url": "https://www.wapcos.co.in/media/docs/Career/ae02544e1d254a819666f4d084193738_Terms__Conditions__2wrws_fXdOuU.pdf#view=FitH",
+        "apply_url": "https://www.wapcos.co.in/media/docs/Career/ae02544e1d254a819666f4d084193738_Terms__Conditions__2wrws_fXdOuU.pdf#view=FitH",
         "status": "Application Open"
     },
     {
