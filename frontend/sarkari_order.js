@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "ippb-ja-am-2027"
   ],
   "admit_cards": [
+    "hssc-constable-01-2024",
     "bpsc-school-teacher-26-2023",
     "rrb-ntpc-graduate-level-2026",
     "sscjht",
@@ -41,7 +42,6 @@ window.SARKARI_SLUG_ORDER = {
     "ibps-clerk-16th-2026",
     "rrb-section-controller-04-2025",
     "bpsc-72nd-pre-2026",
-    "hssc-constable-01-2026",
     "isro-sdsc-shar-various-post-2026",
     "nta-swayam-2026-2",
     "cbse-group-abc-2025",
@@ -53,8 +53,8 @@ window.SARKARI_SLUG_ORDER = {
     "ctet-december-2024"
   ],
   "results": [
-    "rrb-alp-2026",
     "rrb-technician-02-2024",
+    "rrb-alp-2026",
     "isro-2026",
     "upsc-cds-ii-2025",
     "sbi-po-2026",
