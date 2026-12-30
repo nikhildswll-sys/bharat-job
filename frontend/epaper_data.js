@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8143909742731746156",
+      "id": "art-top-7874212521485720386",
       "category": "Jobs & Recruitment Desk",
       "title": "Women and Child Development Department, Durg Recruitment 2026: 10 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-139671081293733776",
+      "id": "art-top-5619649895894281596",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager-Design and Development Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4355996717902846483",
+      "id": "art-top-3448945600547209927",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Jadavpur University Project Associate-II Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Jadavpur University Project Associate-II Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 6 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1608971156385583338",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIM Kozhikode Support Engineer (IT) Recruitment 2026: 3 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIM Kozhikode Support Engineer (IT) Recruitment 2026: 3 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 36 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4798150896674958051",
       "category": "Jobs & Recruitment Desk",
       "title": "MCD GLMH Recruitment 2026 – Walkin for 9 Senior Resident Posts",
       "tag": "CONFIRMED",
@@ -285,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2155900133916220281",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIM Kozhikode Support Engineer (IT) Recruitment 2026: 3 Posts, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIM Kozhikode Support Engineer (IT) Recruitment 2026: 3 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7098470765536378763",
+      "id": "art-top-8259516700845834956",
       "category": "Jobs & Recruitment Desk",
       "title": "UPBDMFR Economics and Statistics Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -306,38 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPBDMFR Economics and Statistics Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 16 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-788362042247851264",
+      "id": "art-top-2682657196191316088",
       "category": "Jobs & Recruitment Desk",
-      "title": "DHFWS Recruitment 2026: 2 Posts, Offline Form",
+      "title": "BMC Recruitment 2026 – Apply Offline for 2 Registrar, House Officer Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "DHFWS Recruitment 2026: 2 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "BMC Recruitment 2026 – Apply Offline for 2 Registrar, House Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 16 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6142670236432073908",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CHF CAU Medical Officer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CHF CAU Medical Officer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-256016197349952635",
+      "id": "art-edt-2060189049585110573",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8091686343510731853",
+      "id": "art-edt-1873992723865234535",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 Admit Card Scheduled for January 5; Last Year’s Hall Ticket Was Delayed by Eight Days",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT JAM 2027 Admit Card Scheduled for January 5; Last Year’s Hall Ticket Was Delayed by Eight Days. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-6753567788499821818",
+      "id": "art-edt-8931292893181990116",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 Admit Card to Be Released on January 5: How To Download Hall Ticket",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT JAM 2027 Admit Card to Be Released on January 5: How To Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 18 minutes ago"
+        "Published: 23 minutes ago"
       ]
     },
     {
-      "id": "art-edt-4339318174092588808",
+      "id": "art-edt-759906991245932712",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -385,19 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-402912109483801453",
+      "id": "art-edt-7847294908622995534",
       "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
+      "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "Bihar Board Inter Practical Exam 2027: Admit cards out. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Adda247",
+      "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Indian Express",
-        "Published: Yesterday"
+        "Source: Adda247",
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-2592704343671337932",
+      "id": "art-edt-1823354163250898506",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 4 hall ticket 2026 released at tnpsc.gov.in; exam on January 10: Direct link to download here",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2481153488808394153",
-      "category": "Economy & Industry Hiring",
-      "title": "Minimum Salary Changes Announced",
-      "tag": "REPORTED",
-      "sources": "Fragomen",
-      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Fragomen",
-        "Timeline: 9 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6494061182662829786",
+      "id": "art-eco-7805235731413234372",
       "category": "Economy & Industry Hiring",
       "title": "More data centres, fewer jobs? India’s 2027 dilemma",
       "tag": "REPORTED",
@@ -433,19 +421,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3648484162763811013",
+      "id": "art-eco-8822092529082295989",
       "category": "Economy & Industry Hiring",
-      "title": "IIT Graduate Earning 10 Times More Than Her Railway Employee Father Says His Job Had More Stability",
+      "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "IIT Graduate Earning 10 Times More Than Her Railway Employee Father Says His Job Had More Stability. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The New Indian Express",
+      "body": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
+        "Source: The New Indian Express",
         "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-6816508705730755063",
+      "id": "art-eco-5394466567900497661",
+      "category": "Economy & Industry Hiring",
+      "title": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld",
+      "body": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: ETHRWorld",
+        "Timeline: 51 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-2302198372687708540",
+      "category": "Economy & Industry Hiring",
+      "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
+      "tag": "REPORTED",
+      "sources": "Business Standard",
+      "body": "How AI and silent layoffs reshaped India's hiring landscape in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Standard",
+        "Timeline: 2 days ago"
+      ]
+    },
+    {
+      "id": "art-eco-6645834710255022676",
+      "category": "Economy & Industry Hiring",
+      "title": "India's 2027 Jobs: Labour Codes, AI Skilling, Worker Concerns",
+      "tag": "REPORTED",
+      "sources": "Rediff MoneyWiz",
+      "body": "India's 2027 Jobs: Labour Codes, AI Skilling, Worker Concerns. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Rediff MoneyWiz",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7248291814619056988",
       "category": "Economy & Industry Hiring",
       "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
       "tag": "REPORTED",
@@ -453,35 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Deccan Herald",
-        "Timeline: 18 hours ago"
+        "Timeline: 19 hours ago"
       ]
     },
     {
-      "id": "art-eco-8941669266696815069",
-      "category": "Economy & Industry Hiring",
-      "title": "Budget 2027: Graduating In 2027? Here's What The Job Market Really Looks Like",
-      "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "Budget 2027: Graduating In 2027? Here's What The Job Market Really Looks Like. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-251847380844119589",
-      "category": "Economy & Industry Hiring",
-      "title": "Salesforce, Oracle or Adobe, 72% of Indians would switch careers tomorrow, study finds",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "Salesforce, Oracle or Adobe, 72% of Indians would switch careers tomorrow, study finds. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5708564097876790615",
+      "id": "art-gov-1327115121327597759",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 41 minutes ago"
+        "Update: 47 minutes ago"
       ]
     },
     {
-      "id": "art-gov-6050495802161821636",
+      "id": "art-gov-3737547034507247874",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
@@ -501,11 +501,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 54 minutes ago"
+        "Update: 59 minutes ago"
       ]
     },
     {
-      "id": "art-gov-450586437179294848",
+      "id": "art-gov-3635198205002684749",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3074496828618563457",
       "category": "Governance & Schemes Desk",
       "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7614658170815943908",
+      "id": "art-gov-8836681487489506635",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2318088190215832513",
+      "id": "art-gov-3260834100706488709",
       "category": "Governance & Schemes Desk",
       "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
@@ -537,19 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6286828952706373303",
-      "category": "Governance & Schemes Desk",
-      "title": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Update: 21 hours ago"
       ]
     }
   ]
