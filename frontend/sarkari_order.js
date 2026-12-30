@@ -28,6 +28,7 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admit_cards": [
     "upsssc-pet-2026",
+    "nta-jee-mains-session-i-2027",
     "rrb-ntpc-graduate-level-2026",
     "up-special-tet-exam",
     "hssc-constable-01-2024",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "cbse-group-abc-2025",
     "sidbi-asst-manager-nov23",
     "bihar-board-2027",
-    "ukpsc-lower-pcs-2026",
-    "bpsc-71th-2026"
+    "ukpsc-lower-pcs-2026"
   ],
   "results": [
     "upsssc-pet-2026",
@@ -109,7 +109,6 @@ window.SARKARI_SLUG_ORDER = {
     "bseb-deled",
     "nta-cmat",
     "kvs-class-1",
-    "nta-jee-mains-session-i",
     "cuet-pg",
     "up-rte",
     "up-polytechnic-jeecup",
@@ -119,6 +118,7 @@ window.SARKARI_SLUG_ORDER = {
     "bcece-online-mop-up-counselling",
     "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
     "up-polytechnic-jeecup-online-counseling",
-    "muit-diploma-admissions-online-form"
+    "muit-diploma-admissions-online-form",
+    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form"
   ]
 };

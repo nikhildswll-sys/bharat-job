@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5980836960920543412",
+      "id": "art-top-5438468513523909940",
       "category": "Jobs & Recruitment Desk",
       "title": "NIPER Ahmedabad Research Associate III Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8479703275608830521",
+      "id": "art-top-6473865950118792600",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AP High Court Field Assistant Recruitment 2026 – Apply Online for 85 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AP High Court Field Assistant Recruitment 2026 – Apply Online for 85 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 39 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-996685879772015249",
+      "category": "Jobs & Recruitment Desk",
+      "title": "APHC Recruitment 2026 – Apply Online for 54 Copyist Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "APHC Recruitment 2026 – Apply Online for 54 Copyist Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 59 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5069755688900049217",
       "category": "Jobs & Recruitment Desk",
       "title": "PGICH Recruitment 2026 – Apply Offline for 2 Chief Nursing Officer, Nursing Superintendent Posts",
       "tag": "CONFIRMED",
@@ -272,33 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4692054520814210391",
+      "id": "art-top-3578416109313195233",
       "category": "Jobs & Recruitment Desk",
-      "title": "AP High Court Field Assistant Recruitment 2026 – Apply Online for 85 Posts",
+      "title": "KGMU Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "AP High Court Field Assistant Recruitment 2026 – Apply Online for 85 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "KGMU Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 29 minutes ago",
+        "Reported: 39 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-83723991728389456",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APHC Recruitment 2026 – Apply Online for 54 Copyist Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APHC Recruitment 2026 – Apply Online for 54 Copyist Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-299919556980107736",
+      "id": "art-top-1461868088456440138",
       "category": "Jobs & Recruitment Desk",
       "title": "NERAMAC Field Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,12 +324,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8480813792653952554",
+      "id": "art-top-6147477153933192365",
       "category": "Jobs & Recruitment Desk",
-      "title": "KGMU Recruitment 2026: 3 Vacancies, Apply Online",
+      "title": "APHC Process Server Recruitment 2026 – Apply Online for 213 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "KGMU Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "APHC Process Server Recruitment 2026 – Apply Online for 213 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 29 minutes ago",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7663579706024330973",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APHC Driver Recruitment 2026 – Apply Online for 19 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APHC Driver Recruitment 2026 – Apply Online for 19 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 49 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2429784348248609680",
+      "id": "art-edt-2809618610345560404",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -345,23 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 4 hours ago"
+        "Published: 9 hours ago"
       ]
     },
     {
-      "id": "art-edt-4080678853324532519",
-      "category": "Admit Cards & Exam Desk",
-      "title": "BSEB Inter Practical Admit Card 2027 Out: Download Here",
-      "tag": "REPORTED",
-      "sources": "Sakshi Education",
-      "body": "BSEB Inter Practical Admit Card 2027 Out: Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6466780353064723964",
+      "id": "art-edt-1474672216487502164",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1662409191206130303",
+      "id": "art-edt-2360180996600182890",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -385,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1147951087868496552",
+      "id": "art-edt-1939124322413119966",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8707738871279941279",
+      "id": "art-edt-4175967819622875579",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1340113698992995179",
+      "id": "art-edt-6677913864863995260",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-2074316220985509052",
       "category": "Economy & Industry Hiring",
       "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3599205657408813295",
+      "id": "art-eco-767585580864563322",
       "category": "Economy & Industry Hiring",
       "title": "More data centres, fewer jobs? India’s 2027 dilemma",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4092144327613666511",
+      "id": "art-eco-6209891954773955643",
       "category": "Economy & Industry Hiring",
       "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-817993937536371088",
+      "id": "art-eco-6516155503480909063",
       "category": "Economy & Industry Hiring",
       "title": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4497977397088742095",
+      "id": "art-eco-2034660986629660912",
       "category": "Economy & Industry Hiring",
       "title": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2425928801269234927",
+      "id": "art-eco-5965887364997042831",
       "category": "Economy & Industry Hiring",
       "title": "AI might displace 15-20L tech jobs in India by 2031",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI might displace 15-20L tech jobs in India by 2031. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NewsBytes",
-        "Timeline: 53 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-5694180436876933273",
+      "id": "art-gov-8681621384897448889",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6613563554023762205",
+      "id": "art-gov-7733252434498294863",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6488964621495624639",
+      "id": "art-gov-2789123445927006377",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 3 hours ago"
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-2859025146976517760",
+      "id": "art-gov-8083926838606794066",
       "category": "Governance & Schemes Desk",
       "title": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates",
       "tag": "CONFIRMED",
@@ -529,27 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8823809243610141853",
+      "id": "art-gov-5267448817485003298",
       "category": "Governance & Schemes Desk",
-      "title": "ESIC Recruitment 2027: Notification, Vacancy, Eligibility, Salary and Apply Online",
+      "title": "CGSSB Recruitment 2027: Apply Online For 5,659 Jail Prahari, Constable And Other Posts at gssb.cgstate.gov.in, Check Eligibility, Apply Online and More",
       "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "ESIC Recruitment 2027: Notification, Vacancy, Eligibility, Salary and Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "CGSSB Recruitment 2027: Apply Online For 5,659 Jail Prahari, Constable And Other Posts at gssb.cgstate.gov.in, Check Eligibility, Apply Online and More. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Careers360",
-        "Update: Yesterday"
+        "Source: Jagran Josh",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-1533431543947236102",
+      "id": "art-gov-8063062170560306680",
       "category": "Governance & Schemes Desk",
-      "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
-      "sources": "MSME Africa",
-      "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: MSME Africa",
-        "Update: Yesterday"
+        "Source: Adda247",
+        "Update: 8 hours ago"
       ]
     }
   ]
