@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here",
+    "title": "MP Anganwadi Recruitment 2027: Apply Online for 3,125 Worker and Helper Posts from December 31, Check Eligibility and Last Date",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "Jagran Josh • 30 December 2026",
-    "content": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "MP Anganwadi Recruitment 2027: Apply Online for 3,125 Worker and Helper Posts from December 31, Check Eligibility and Last Date. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,72 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2801772683658494021",
+      "id": "art-top-8527083797031503282",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Govt Jobs Without Interview in Uttarakhand 2026: Check Latest Vacancies, Eligibility Criteria, and Other Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-254282461372008229",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5324611511481556708",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OPTCL Recruitment 2026: Short Notice Out for 229 Posts, Check All Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "OPTCL Recruitment 2026: Short Notice Out for 229 Posts, Check All Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1141065171284590904",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UKSSSC Police Constable Recruitment 2026: Apply Online Closing Soon for 1694 Posts, Check Eligibility & Direct Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "UKSSSC Police Constable Recruitment 2026: Apply Online Closing Soon for 1694 Posts, Check Eligibility & Direct Link Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-881034684994620144",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4239480040526697983",
       "category": "Jobs & Recruitment Desk",
       "title": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts",
       "tag": "CONFIRMED",
@@ -254,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 5 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3252940811487652748",
+      "id": "art-top-3934708789512868890",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager-Design and Development Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,72 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6948189643126936460",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7190154660932980775",
-      "category": "Jobs & Recruitment Desk",
-      "title": "GeM Manager - Architect Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "GeM Manager - Architect Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6794191403335532382",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Tahsil Office Barshi Recruitment 2026 – Apply Offline for 10 Revenue Sevak Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Tahsil Office Barshi Recruitment 2026 – Apply Offline for 10 Revenue Sevak Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-4843107161183338918",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Rubber Board Secretary Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Rubber Board Secretary Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3762157265844618040",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Bhubaneswar Recruitment 2026: 3 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Bhubaneswar Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-2296584522587880284",
+      "id": "art-edt-5203603399408267697",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 2 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3529605896831198511",
+      "id": "art-edt-8780163658604945890",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 Admit Card Scheduled for January 5; Last Year’s Hall Ticket Was Delayed by Eight Days",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8299604075675189795",
+      "id": "art-edt-4153255726065942833",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4129692242268810046",
+      "id": "art-edt-6071711931401662226",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3724109004857538767",
+      "id": "art-edt-194548752779057033",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5961048501789129521",
+      "id": "art-edt-2783082038925006296",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 4 hall ticket 2026 released at tnpsc.gov.in; exam on January 10: Direct link to download here",
       "tag": "REPORTED",
@@ -409,91 +409,91 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6767679092234808838",
+      "id": "art-eco-4539955586967708175",
       "category": "Economy & Industry Hiring",
-      "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
+      "title": "Minimum Salary Changes Announced",
       "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 26 minutes ago"
+        "Source: Fragomen",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-1223617431413777223",
+      "id": "art-eco-3991662217331796568",
       "category": "Economy & Industry Hiring",
-      "title": "India’s 2027 jobs test: Can labour codes protect workers as AI reshapes work?",
+      "title": "More data centres, fewer jobs? India’s 2027 dilemma",
       "tag": "REPORTED",
       "sources": "The Economic Times",
-      "body": "India’s 2027 jobs test: Can labour codes protect workers as AI reshapes work?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "More data centres, fewer jobs? India’s 2027 dilemma. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 2 hours ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-6116509468139777057",
+      "id": "art-eco-7284654916464746834",
       "category": "Economy & Industry Hiring",
-      "title": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns",
+      "title": "IIT Graduate Earning 10 Times More Than Her Railway Employee Father Says His Job Had More Stability",
       "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "IIT Graduate Earning 10 Times More Than Her Railway Employee Father Says His Job Had More Stability. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 2 hours ago"
+        "Source: NDTV",
+        "Timeline: 49 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1726080782306728039",
+      "id": "art-eco-1697652222331841776",
       "category": "Economy & Industry Hiring",
-      "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
+      "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "How AI and silent layoffs reshaped India's hiring landscape in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Deccan Herald",
+      "body": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 2 days ago"
+        "Source: Deccan Herald",
+        "Timeline: 17 hours ago"
       ]
     },
     {
-      "id": "art-eco-2536821324099891112",
+      "id": "art-eco-5618669543389766836",
       "category": "Economy & Industry Hiring",
-      "title": "India's 2027 Jobs: Labour Codes, AI Skilling, Worker Concerns",
+      "title": "Budget 2027: Graduating In 2027? Here's What The Job Market Really Looks Like",
       "tag": "REPORTED",
-      "sources": "Rediff MoneyWiz",
-      "body": "India's 2027 Jobs: Labour Codes, AI Skilling, Worker Concerns. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV Profit",
+      "body": "Budget 2027: Graduating In 2027? Here's What The Job Market Really Looks Like. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Rediff MoneyWiz",
-        "Timeline: 3 hours ago"
+        "Source: NDTV Profit",
+        "Timeline: 22 hours ago"
       ]
     },
     {
-      "id": "art-eco-913219876024221367",
+      "id": "art-eco-6804061528245320220",
       "category": "Economy & Industry Hiring",
-      "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
+      "title": "Salesforce, Oracle or Adobe, 72% of Indians would switch careers tomorrow, study finds",
       "tag": "REPORTED",
-      "sources": "Global South Opportunities",
-      "body": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "Salesforce, Oracle or Adobe, 72% of Indians would switch careers tomorrow, study finds. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Global South Opportunities",
-        "Timeline: 23 hours ago"
+        "Source: India Today",
+        "Timeline: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-2375218299201445631",
+      "id": "art-gov-7616812527940236774",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "title": "Assam Rifles Recruitment 2026 Out, Apply Online Link Reopened till 18 January 2027",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Assam Rifles Recruitment 2026 Out, Apply Online Link Reopened till 18 January 2027. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 2 hours ago"
+        "Update: 57 minutes ago"
       ]
     },
     {
-      "id": "art-gov-7810864732893875156",
+      "id": "art-gov-8444240283232129069",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
       "tag": "CONFIRMED",
@@ -505,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6784062514307281252",
+      "id": "art-gov-5877030316125209287",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5590735297522488964",
       "category": "Governance & Schemes Desk",
       "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
@@ -517,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4089680003728347607",
+      "id": "art-gov-3704829731508482281",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2787570204761633406",
+      "id": "art-gov-7638519106473779422",
       "category": "Governance & Schemes Desk",
       "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: MSME Africa",
         "Update: 18 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4471908253157657672",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
       ]
     }
   ]
