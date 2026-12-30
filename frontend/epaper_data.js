@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts",
+    "title": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "FreeJobAlert.Com • 30 December 2026",
-    "content": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,46 +246,59 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-9076266914469332447",
+      "id": "art-top-5848334938127703060",
       "category": "Jobs & Recruitment Desk",
-      "title": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts",
+      "title": "HPPWD Multi Task Worker (Lok Nirman) Recruitment 2026: 5 Posts, Apply Offline",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "HPPWD Multi Task Worker (Lok Nirman) Recruitment 2026: 5 Posts, Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 32 minutes ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5426446638266739797",
+      "id": "art-top-3531079671625246915",
       "category": "Jobs & Recruitment Desk",
-      "title": "SVIMS Recruitment 2026: Walk-in for 8 Vacancies",
+      "title": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "SVIMS Recruitment 2026: Walk-in for 8 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4880223640800966632",
+      "id": "art-top-720030377990308040",
       "category": "Jobs & Recruitment Desk",
-      "title": "MPA Chief Engineer (HoD) Recruitment 2026: Apply Online",
+      "title": "AIIMS Rishikesh Recruitment 2026: 30 Vacancies, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "MPA Chief Engineer (HoD) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AIIMS Rishikesh Recruitment 2026: 30 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3264174947752566462",
+      "id": "art-top-351176931212009321",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPA Chief Engineer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPA Chief Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 21 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8066617744592442088",
       "category": "Jobs & Recruitment Desk",
       "title": "NLSIU Communications Associate Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7920432944285066408",
+      "id": "art-top-3854836351957071379",
       "category": "Jobs & Recruitment Desk",
       "title": "KEA Teacher Recruitment 2026-27 – Apply Online for 187 Kannada Teacher, English Teacher and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4452032026178636498",
+      "id": "art-top-3356712232317909046",
       "category": "Jobs & Recruitment Desk",
       "title": "Jadavpur University Project Associate-II Recruitment 2026: Walk-in",
       "tag": "CONFIRMED",
@@ -324,92 +337,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8761216212881342227",
-      "category": "Jobs & Recruitment Desk",
-      "title": "BCKV Recruitment 2026 – Apply Offline for 14 Stenographer, Programme Assistant and More Posts",
-      "tag": "CONFIRMED",
+      "id": "art-edt-2437701719271433504",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Public Spending on Health and Education in India: Jobs, GDP",
+      "tag": "REPORTED",
+      "sources": "StudyIQ",
+      "body": "Public Spending on Health and Education in India: Jobs, GDP. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: StudyIQ",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-5953369023533895444",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Important International Conventions on Civil Aviation",
+      "tag": "REPORTED",
+      "sources": "GK Today",
+      "body": "Important International Conventions on Civil Aviation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: GK Today",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-4147861072248864354",
+      "category": "Admit Cards & Exam Desk",
+      "title": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-7444485963563437757",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Outcome-Based Budgeting: Aligning State Budgets with SDGs",
+      "tag": "REPORTED",
+      "sources": "StudyIQ",
+      "body": "Outcome-Based Budgeting: Aligning State Budgets with SDGs. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: StudyIQ",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-3816919837779373495",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule",
+      "tag": "REPORTED",
       "sources": "FreeJobAlert.Com",
-      "body": "BCKV Recruitment 2026 – Apply Offline for 14 Stenographer, Programme Assistant and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 56 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-940756714049019929",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-edt-7845242636048425729",
-      "category": "Admit Cards & Exam Desk",
-      "title": "IIT JAM 2027 Admit Card Scheduled for January 5; Last Year’s Hall Ticket Was Delayed by Eight Days",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "IIT JAM 2027 Admit Card Scheduled for January 5; Last Year’s Hall Ticket Was Delayed by Eight Days. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
         "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-5071647550066704265",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Army Cadet College January 2027 Exam Admit Card Released, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-5225809454744485940",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
-      "tag": "REPORTED",
-      "sources": "The Indian Express",
-      "body": "Bihar Board Inter Practical Exam 2027: Admit cards out. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Indian Express",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-263725179124149997",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 4 hall ticket 2026 released at tnpsc.gov.in; exam on January 10: Direct link to download here",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "TNPSC Group 4 hall ticket 2026 released at tnpsc.gov.in; exam on January 10: Direct link to download here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7703078417939729326",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
-      "tag": "REPORTED",
-      "sources": "News18",
-      "body": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: News18",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-5525906239922299885",
+      "id": "art-eco-960920177469147000",
       "category": "Economy & Industry Hiring",
       "title": "More data centres, fewer jobs? India’s 2027 dilemma",
       "tag": "REPORTED",
@@ -421,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9128595854955422409",
+      "id": "art-eco-1138483589359678118",
       "category": "Economy & Industry Hiring",
       "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
@@ -433,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7116175460739947105",
+      "id": "art-eco-7468461523155867229",
       "category": "Economy & Industry Hiring",
       "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
       "tag": "REPORTED",
@@ -445,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1428305662259662391",
+      "id": "art-eco-574974289917737767",
       "category": "Economy & Industry Hiring",
       "title": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8580716339215064765",
+      "id": "art-eco-3203712321190740551",
       "category": "Economy & Industry Hiring",
       "title": "Over 2 lakh tech jobs vanish globally amid AI disruption, but India's IT industry has a surprising story to tell",
       "tag": "REPORTED",
@@ -469,19 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5393115863387418893",
+      "id": "art-eco-2362605986464288897",
       "category": "Economy & Industry Hiring",
-      "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
+      "title": "Sebi tightens property transaction rules for employees over conflict risks",
       "tag": "REPORTED",
       "sources": "Business Standard",
-      "body": "How AI and silent layoffs reshaped India's hiring landscape in 2026. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Sebi tightens property transaction rules for employees over conflict risks. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Standard",
-        "Timeline: 2 days ago"
+        "Timeline: 8 minutes ago"
       ]
     },
     {
-      "id": "art-gov-2948014672989987967",
+      "id": "art-gov-2702486158380884804",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -493,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5848146702233456278",
+      "id": "art-gov-4447299667303373955",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
@@ -505,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6277253005881648736",
+      "id": "art-gov-7455907285503994735",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-371041056211557454",
       "category": "Governance & Schemes Desk",
       "title": "CBSE Class 12 High-Weightage Chapters in Biology: Check Unit-Wise Weightage and Marks Distribution",
       "tag": "CONFIRMED",
@@ -513,23 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CBSE Class 12 High-Weightage Chapters in Biology: Check Unit-Wise Weightage and Marks Distribution. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 56 minutes ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-7486544811567501560",
-      "category": "Governance & Schemes Desk",
-      "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
-      "tag": "CONFIRMED",
-      "sources": "MSME Africa",
-      "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: MSME Africa",
-        "Update: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-8300301491284293098",
+      "id": "art-gov-8555024245510589827",
       "category": "Governance & Schemes Desk",
       "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
       "tag": "CONFIRMED",
@@ -541,15 +529,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2001589507481743749",
+      "id": "art-gov-3492759308051131757",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
+      "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "MSME Africa",
+      "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
+        "Source: MSME Africa",
+        "Update: 21 hours ago"
       ]
     }
   ]
