@@ -4394,311 +4394,272 @@
     "status": "Admit Card Out"
   },
   {
-    "id": "isro-2026",
-    "slug": "isro-2026",
-    "source_url": "https://sarkariresult.com.cm/isro-2026/",
+    "id": "rrb-alp-2026",
+    "slug": "rrb-alp-2026",
+    "source_url": "https://sarkariresult.com.cm/rrb-alp-2026/",
     "category_id": "results",
-    "title": "ISRO ISTRAC Various Post Result 2026",
-    "short_title": "ISRO ISTRAC Various Post Result 2026",
-    "organization": "Indian Space Research Organisation (ISRO)",
+    "title": "RRB ALP CEN 01/2026 Result 2026",
+    "short_title": "RRB ALP CEN 01/2026 Result 2026 - Out",
+    "organization": "Railway Recruitment Board (RRB)",
     "post_date": "",
     "update_date": "",
-    "short_info": "Indian Space Research Organization ISRO,has released theResulton itsofficial websitefor theISTRAC Various Posts Examination 2026.Theexamwas conducted on25 September 2026, and the last date to submit the application form was20 July 2026. Candidates can also check theirResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(Advt No. : ISTRAC:02:2026)",
-    "total_vacancies": "26 Posts",
+    "short_info": "Railway Recruitment Board (RRB)has released theResultonits official websitefor the recruitment ofAssistant Loco Pilot (ALP) posts.Theexamwas conducted on03 – 05 November 2026, and the last date to submit the application form was15 May 2026. Candidates can also check theirResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(CEN – 01/2026)",
+    "total_vacancies": "14,627 Posts",
     "important_dates": {
-      "Online Apply Start Date": "27 June 2026",
-      "Online Apply Last Date": "20 July 2026",
-      "Last Date For Fee Payment": "20 July 2026",
-      "Exam Date": "25 September 2026",
-      "Admit Card": "21 September 2026",
-      "Result": "29 December 2026 Available Now"
+      "Official Notification": "13 May 2026",
+      "Online Apply Start Date": "15 May 2026",
+      "Online Apply Last Date": "14 June 2026",
+      "Last Date For Fee Payment": "16 June 2026",
+      "Correction Date": "17 – 26 June 2026",
+      "Application Status": "22 August 2026",
+      "Exam Date": "03 – 05 November 2026",
+      "Exam City Details": "24 October 2026",
+      "Admit Card": "30 October 2026",
+      "Answer Key": "12 November 2026",
+      "Result Date": "29 December 2026 Available Now"
     },
     "application_fee": {
-      "All Category Candidate": "₹ 750/",
-      "After Appear CBT Exam Refund": "₹ 500/",
-      "SC / ST / PH / Women": "Full Refund After CBT Exam"
+      "General/ OBC Candidates": "₹ 500/",
+      "SC/ ST/ PwBD Ex-Serviceman Candidates": "₹ 250/"
     },
     "age_limit": {
       "Minimum Age": "18 Years",
-      "Maximum Age": "35 Years",
-      "Age Rule": "ISRO provides age relaxation for the ISTRAC Various Post position as per their regulations."
+      "Maximum Age": "30 Years",
+      "Age Rule": "Railway provides age relaxation for the Railway RRB ALP position as per their regulations."
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "Technical Assistant (Electronics) Post Code: 005",
-        "total": "26 Posts",
-        "eligibility": "Candidates must have a First Class Diploma in Electronics Engineering from a recognized board or institute."
+        "post_name": "Category Name",
+        "total": "No. Of Post",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
       },
       {
-        "post_name": "Technical Assistant (Mechanical) Post Code: 006",
-        "total": "26 Posts",
-        "eligibility": "Candidates must have a First Class Diploma in Mechanical Engineering from a recognized State Board."
+        "post_name": "UR",
+        "total": "4860",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
       },
       {
-        "post_name": "Scientific Assistant (Computer Science) Post Code: 007",
-        "total": "26 Posts",
-        "eligibility": "Candidates must have a B.Sc. (Science) Degree with Computer Science as the main subject from a recognized university in India."
+        "post_name": "OBC",
+        "total": "2598",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
       },
       {
-        "post_name": "Scientific Assistant (B.Sc Mathematics) Post Code: 008",
-        "total": "26 Posts",
-        "eligibility": "Candidates must have a B.Sc. (Science) Degree with Mathematics as the main subject from any recognized university in India."
+        "post_name": "EWS",
+        "total": "1004",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
       },
       {
-        "post_name": "Library Assistant-A Post Code: 009",
-        "total": "26 Posts",
-        "eligibility": "Candidates must have a First Class Bachelor’s Degree along with a First Class Master’s Degree in Library Science or Library & Information Science from a recognized university."
+        "post_name": "SC",
+        "total": "1746",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
       },
       {
-        "post_name": "Cook-A Post Code: 010",
-        "total": "26 Posts",
-        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board and possess at least 5 years of relevant work experience."
+        "post_name": "ST",
+        "total": "919",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
       },
       {
-        "post_name": "Technician-B ITI Electronics Mechanic Post Code: 001",
-        "total": "26 Posts",
-        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board along with an ITI / NTC / NAC Certificate in Electronics Mechanic, Technician Power Electronic Systems, Mechanic Consumer Electronic Appliances, or Mechanic Industrial Electronics trade from NCVT."
+        "post_name": "RRB Zone Name",
+        "total": "Check Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
       },
       {
-        "post_name": "Technician-B ITI Carpenter Post Code: 002",
-        "total": "26 Posts",
-        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board along with an ITI / NTC / NAC Certificate in Carpenter Trade from NCVT."
+        "post_name": "RRB Mumbai",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
       },
       {
-        "post_name": "Draughtsman-B (Civil) Post Code: 003",
-        "total": "26 Posts",
-        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board along with an ITI / NTC / NAC Certificate in Draughtsman (Civil) Trade from NCVT."
+        "post_name": "RRB Ranchi",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
       },
       {
-        "post_name": "Draughtsman-B (Mechanical) Post Code: 004",
-        "total": "26 Posts",
-        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board along with an ITI / NTC / NAC Certificate in Draughtsman (Mechanical) Trade from NCVT."
+        "post_name": "RRB Patna",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Muzaffarpur",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Ahmedabad",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Allahabad",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Gorakhpur",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Bhopal",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Ajmer",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Chandigarh",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Guhawati",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Bilaspur",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Jammu-Srinagar",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Kolkata",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Siliguri",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Malda",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Bhubneshwar",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Thrivanthapuram",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Secunderabad",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Bangalore",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+      },
+      {
+        "post_name": "RRB Chennai",
+        "total": "Result",
+        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
       }
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [],
     "how_to_apply": [],
-    "selection_procedure": "Pre Exam Mains Exam Group Exercise Interview",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/Registration.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/5/8001770779.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download Result",
-          "text": "Click Here",
-          "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "ISRO Official Website",
-          "text": "Click Here",
-          "url": "https://www.isro.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Indian Space Research Organization ISRO,",
-        "text": "Click Here",
-        "url": "https://www.isro.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Result",
-        "text": "Click Here",
-        "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/Registration.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/5/8001770779.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "ISRO Official Website",
-        "text": "Click Here",
-        "url": "https://www.isro.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared"
-  },
-  {
-    "id": "upsc-cds-i-2026",
-    "slug": "upsc-cds-i-2026",
-    "source_url": "https://www.sarkariresult.com/upsc/upsc-cds-i-2026/",
-    "category_id": "results",
-    "title": "UPSC CDS I Recruitment 2026 Final Result 2026",
-    "short_title": "UPSC CDS I 2026 Final Result",
-    "organization": "Union Public Service Commission (UPSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Union Public Service Commission (UPSC) has released Combined Defence Services Exam First Examination 2026 Notification. Those candidates who are Enrolled in this UPSC CDS I Vacancy 2026 can Download Result. Read the notification for recruitment eligibility, post information, selection procedure, pay scale and all other information",
-    "total_vacancies": "Check Notification",
-    "important_dates": {
-      "Application Begin": "10/12/2025",
-      "Last Date for Apply Online": "30/12/2025",
-      "Last Date Pay Exam Fee": "30/12/2025",
-      "Exam Date": "12/04/2026",
-      "Admit Card Available": "02/04/2026",
-      "Result Available": "08/05/2026",
-      "Final Result Available": "02/11/2026"
-    },
-    "application_fee": {
-      "General / OBC / EWS": "100/",
-      "SC / ST": "0/",
-      "Female": "0/"
-    },
-    "age_limit": {
-      "IMA & INA": "19-24 Years",
-      "Air Force": "20-24 Years",
-      "OTA": "19-25 Years",
-      "Age Rule": "Age Relaxation Extra as per UPSC CDS I Recruitment Rules."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "UPSC CDS I Recruitment 2026 Final Result 2026",
-        "total": "Check Notification",
-        "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Name Of Post",
+    "selection_procedure": "CBT 1 (Computer-Based Test ) CBT 2 (Computer-Based Test ) CBAT (Computer-Based Aptitude Test) Document Verification & Medical Examination",
     "important_links": {
       "apply_online": [
         {
           "label": "Apply Online",
           "text": "Click Here",
-          "url": "https://upsconline.nic.in/",
+          "url": "https://www.rrbapply.gov.in/#/auth/home",
           "is_pdf": false,
           "is_official_portal": true
         }
       ],
       "download_notification": [
         {
-          "label": "Download Notification",
+          "label": "Check Answer Key Notice",
           "text": "Download PDF",
-          "url": "https://upsc.gov.in/sites/default/files/Notif-CDSE-I-2026-Engl-101225.pdf",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1794472337264english_objection_notice_final.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Vacancy Increased Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/RRB-APL-CEN-01-2026-Revised-Vacancy.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Exam City Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1789988819651ALP_NOTICE_ENGLISH.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Revised Application Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf",
           "is_pdf": true,
           "is_official_portal": true
         }
       ],
       "download_admit_card": [
         {
-          "label": "Download Admit Card",
+          "label": "Download Exam City / Admit Card",
           "text": "Click Here",
-          "url": "https://upsconline.nic.in/login",
+          "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
           "is_pdf": false,
-          "is_official_portal": true
+          "is_official_portal": false
         }
       ],
       "download_answer_key": [],
       "download_result": [
         {
-          "label": "Download Final Result",
+          "label": "RRB Ajmer",
           "text": "Download PDF",
-          "url": "https://www.upsc.gov.in/sites/default/files/FR-CDSE-I-2026-Engl-021126.pdf",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1798546534431Result_and_Cut_Off_Marks_for_ALP_CBT_1_Under_CEN_01_2026.pdf/examsDocuments",
           "is_pdf": true,
           "is_official_portal": true
         },
         {
-          "label": "Download Result",
+          "label": "RRB Bilaspur",
           "text": "Download PDF",
-          "url": "https://upsc.gov.in/sites/default/files/WR-RollList-CDSE-I-2026-Engl-080526.pdf",
+          "url": "https://rrb.indianrailways.gov.in/-/image/179854708495830-BILASPUR-RRB_ALP_CEN_01_2026_Publishing_report-v1.0.pdf/examsDocuments",
           "is_pdf": true,
           "is_official_portal": true
-        },
-        {
-          "label": "Rojgar Result",
-          "text": "Click Here",
-          "url": "https://rojgarresult.com/",
-          "is_pdf": false,
-          "is_official_portal": false
         }
       ],
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "Official Website",
+          "label": "Railway RRB ALP Official Website",
           "text": "Click Here",
-          "url": "https://upsc.gov.in/",
+          "url": "https://rrb.indianrailways.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         }
@@ -4707,15 +4668,22 @@
         {
           "label": "Download Answer Key",
           "text": "Click Here",
-          "url": "https://upsc.gov.in/whats-new/Combined%20Defence%20Services%20Examination%20%28I%29%2C%202026/Provisional%20Answer%20Key",
+          "url": "https://digialm.com/EForms/loginAction.do?subAction=ViewLoginPage&formId=102956&orgId=33244",
           "is_pdf": false,
-          "is_official_portal": true
+          "is_official_portal": false
         },
         {
-          "label": "Download Syllabus",
+          "label": "Check Short Notice",
           "text": "Click Here",
-          "url": "https://tinyurl.com/4reph534",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
           "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-ALP-Syllabus-Exam-Pattern-2026.pdf",
+          "is_pdf": true,
           "is_official_portal": false
         }
       ]
@@ -4729,88 +4697,137 @@
         "is_official_portal": false
       },
       {
-        "label": "Follow",
+        "label": "Railway Recruitment Board (RRB)",
         "text": "Click Here",
-        "url": "https://x.com/srofficial2012",
+        "url": "https://indianrailways.gov.in/",
         "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Assistant Loco Pilot (ALP)",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/CEN-01-2026-Eng-639143539720035538-24.pdf",
+        "is_pdf": true,
         "is_official_portal": false
       },
       {
-        "label": "Download Final Result",
+        "label": "RRB Ajmer",
         "text": "Download PDF",
-        "url": "https://www.upsc.gov.in/sites/default/files/FR-CDSE-I-2026-Engl-021126.pdf",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1798546534431Result_and_Cut_Off_Marks_for_ALP_CBT_1_Under_CEN_01_2026.pdf/examsDocuments",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Download Result",
+        "label": "RRB Ajmer",
         "text": "Download PDF",
-        "url": "https://upsc.gov.in/sites/default/files/WR-RollList-CDSE-I-2026-Engl-080526.pdf",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1798546534431Result_and_Cut_Off_Marks_for_ALP_CBT_1_Under_CEN_01_2026.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "RRB Bilaspur",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/179854708495830-BILASPUR-RRB_ALP_CEN_01_2026_Publishing_report-v1.0.pdf/examsDocuments",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
         "label": "Download Answer Key",
         "text": "Click Here",
-        "url": "https://upsc.gov.in/whats-new/Combined%20Defence%20Services%20Examination%20%28I%29%2C%202026/Provisional%20Answer%20Key",
+        "url": "https://digialm.com/EForms/loginAction.do?subAction=ViewLoginPage&formId=102956&orgId=33244",
         "is_pdf": false,
-        "is_official_portal": true
+        "is_official_portal": false
       },
       {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://upsconline.nic.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Exam Schedule",
+        "label": "Check Answer Key Notice",
         "text": "Download PDF",
-        "url": "https://upsc.gov.in/sites/default/files/TimeTable-CDSE-I-2026-Engl-070126.pdf",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1794472337264english_objection_notice_final.pdf/examsDocuments",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Download Syllabus",
+        "label": "Download Exam City / Admit Card",
         "text": "Click Here",
-        "url": "https://tinyurl.com/4reph534",
+        "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
         "is_pdf": false,
         "is_official_portal": false
+      },
+      {
+        "label": "Check Vacancy Increased Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/RRB-APL-CEN-01-2026-Revised-Vacancy.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1789988819651ALP_NOTICE_ENGLISH.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Application Status",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/#/auth/home",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Revised Application Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Online Correction Link",
+        "text": "Click Here",
+        "url": "https://www.rrbapply.gov.in/#/auth/home",
+        "is_pdf": false,
+        "is_official_portal": true
       },
       {
         "label": "Apply Online",
         "text": "Click Here",
-        "url": "https://upsconline.nic.in/",
+        "url": "https://www.rrbapply.gov.in/#/auth/home",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Download Notification",
+        "label": "Check Short Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
         "text": "Download PDF",
-        "url": "https://upsc.gov.in/sites/default/files/Notif-CDSE-I-2026-Engl-101225.pdf",
+        "url": "https://rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Official Website",
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-ALP-Syllabus-Exam-Pattern-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Railway RRB ALP Official Website",
         "text": "Click Here",
-        "url": "https://upsc.gov.in/",
+        "url": "https://rrb.indianrailways.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
-      },
-      {
-        "label": "Rojgar Result",
-        "text": "Click Here",
-        "url": "https://rojgarresult.com/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Linkedin",
-        "text": "Click Here",
-        "url": "https://www.linkedin.com/company/sarkariresult-com/",
-        "is_pdf": false,
-        "is_official_portal": false
       }
     ],
     "status": "Result Declared"
@@ -5315,245 +5332,123 @@
     "status": "Result Declared"
   },
   {
-    "id": "rrb-alp-2026",
-    "slug": "rrb-alp-2026",
-    "source_url": "https://sarkariresult.com.cm/rrb-alp-2026/",
+    "id": "isro-2026",
+    "slug": "isro-2026",
+    "source_url": "https://sarkariresult.com.cm/isro-2026/",
     "category_id": "results",
-    "title": "RRB ALP CEN 01/2026 Result 2026",
-    "short_title": "RRB ALP CEN 01/2026 Result 2026 - Out",
-    "organization": "Railway Recruitment Board (RRB)",
+    "title": "ISRO ISTRAC Various Post Result 2026",
+    "short_title": "ISRO ISTRAC Various Post Result 2026",
+    "organization": "Indian Space Research Organisation (ISRO)",
     "post_date": "",
     "update_date": "",
-    "short_info": "Railway Recruitment Board (RRB)has released theResultonits official websitefor the recruitment ofAssistant Loco Pilot (ALP) posts.Theexamwas conducted on03 – 05 November 2026, and the last date to submit the application form was15 May 2026. Candidates can also check theirResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(CEN – 01/2026)",
-    "total_vacancies": "14,627 Posts",
+    "short_info": "Indian Space Research Organization ISRO,has released theResulton itsofficial websitefor theISTRAC Various Posts Examination 2026.Theexamwas conducted on25 September 2026, and the last date to submit the application form was20 July 2026. Candidates can also check theirResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(Advt No. : ISTRAC:02:2026)",
+    "total_vacancies": "26 Posts",
     "important_dates": {
-      "Official Notification": "13 May 2026",
-      "Online Apply Start Date": "15 May 2026",
-      "Online Apply Last Date": "14 June 2026",
-      "Last Date For Fee Payment": "16 June 2026",
-      "Correction Date": "17 – 26 June 2026",
-      "Application Status": "22 August 2026",
-      "Exam Date": "03 – 05 November 2026",
-      "Exam City Details": "24 October 2026",
-      "Admit Card": "30 October 2026",
-      "Answer Key": "12 November 2026",
-      "Result Date": "29 December 2026 Available Now"
+      "Online Apply Start Date": "27 June 2026",
+      "Online Apply Last Date": "20 July 2026",
+      "Last Date For Fee Payment": "20 July 2026",
+      "Exam Date": "25 September 2026",
+      "Admit Card": "21 September 2026",
+      "Result": "29 December 2026 Available Now"
     },
     "application_fee": {
-      "General/ OBC Candidates": "₹ 500/",
-      "SC/ ST/ PwBD Ex-Serviceman Candidates": "₹ 250/"
+      "All Category Candidate": "₹ 750/",
+      "After Appear CBT Exam Refund": "₹ 500/",
+      "SC / ST / PH / Women": "Full Refund After CBT Exam"
     },
     "age_limit": {
       "Minimum Age": "18 Years",
-      "Maximum Age": "30 Years",
-      "Age Rule": "Railway provides age relaxation for the Railway RRB ALP position as per their regulations."
+      "Maximum Age": "35 Years",
+      "Age Rule": "ISRO provides age relaxation for the ISTRAC Various Post position as per their regulations."
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "Category Name",
-        "total": "No. Of Post",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+        "post_name": "Technical Assistant (Electronics) Post Code: 005",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have a First Class Diploma in Electronics Engineering from a recognized board or institute."
       },
       {
-        "post_name": "UR",
-        "total": "4860",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+        "post_name": "Technical Assistant (Mechanical) Post Code: 006",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have a First Class Diploma in Mechanical Engineering from a recognized State Board."
       },
       {
-        "post_name": "OBC",
-        "total": "2598",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+        "post_name": "Scientific Assistant (Computer Science) Post Code: 007",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have a B.Sc. (Science) Degree with Computer Science as the main subject from a recognized university in India."
       },
       {
-        "post_name": "EWS",
-        "total": "1004",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+        "post_name": "Scientific Assistant (B.Sc Mathematics) Post Code: 008",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have a B.Sc. (Science) Degree with Mathematics as the main subject from any recognized university in India."
       },
       {
-        "post_name": "SC",
-        "total": "1746",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+        "post_name": "Library Assistant-A Post Code: 009",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have a First Class Bachelor’s Degree along with a First Class Master’s Degree in Library Science or Library & Information Science from a recognized university."
       },
       {
-        "post_name": "ST",
-        "total": "919",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+        "post_name": "Cook-A Post Code: 010",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board and possess at least 5 years of relevant work experience."
       },
       {
-        "post_name": "RRB Zone Name",
-        "total": "Check Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+        "post_name": "Technician-B ITI Electronics Mechanic Post Code: 001",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board along with an ITI / NTC / NAC Certificate in Electronics Mechanic, Technician Power Electronic Systems, Mechanic Consumer Electronic Appliances, or Mechanic Industrial Electronics trade from NCVT."
       },
       {
-        "post_name": "RRB Mumbai",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+        "post_name": "Technician-B ITI Carpenter Post Code: 002",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board along with an ITI / NTC / NAC Certificate in Carpenter Trade from NCVT."
       },
       {
-        "post_name": "RRB Ranchi",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+        "post_name": "Draughtsman-B (Civil) Post Code: 003",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board along with an ITI / NTC / NAC Certificate in Draughtsman (Civil) Trade from NCVT."
       },
       {
-        "post_name": "RRB Patna",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Muzaffarpur",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Ahmedabad",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Allahabad",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Gorakhpur",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Bhopal",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Ajmer",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Chandigarh",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Guhawati",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Bilaspur",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Jammu-Srinagar",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Kolkata",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Siliguri",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Malda",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Bhubneshwar",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Thrivanthapuram",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Secunderabad",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Bangalore",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
-      },
-      {
-        "post_name": "RRB Chennai",
-        "total": "Result",
-        "eligibility": "Candidates must have passed 10th grade along with an ITI certificate in the relevant trade or hold a Diploma/Degree in Engineering in the respective field. For Zone-wise eligibility, check the official notification…Click Here"
+        "post_name": "Draughtsman-B (Mechanical) Post Code: 004",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board along with an ITI / NTC / NAC Certificate in Draughtsman (Mechanical) Trade from NCVT."
       }
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [],
     "how_to_apply": [],
-    "selection_procedure": "CBT 1 (Computer-Based Test ) CBT 2 (Computer-Based Test ) CBAT (Computer-Based Aptitude Test) Document Verification & Medical Examination",
+    "selection_procedure": "Pre Exam Mains Exam Group Exercise Interview",
     "important_links": {
       "apply_online": [
         {
-          "label": "Apply Online",
+          "label": "Apply Online Link",
           "text": "Click Here",
-          "url": "https://www.rrbapply.gov.in/#/auth/home",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/Registration.html",
           "is_pdf": false,
-          "is_official_portal": true
+          "is_official_portal": false
+        },
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
         }
       ],
       "download_notification": [
         {
-          "label": "Check Answer Key Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1794472337264english_objection_notice_final.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Vacancy Increased Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/RRB-APL-CEN-01-2026-Revised-Vacancy.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Exam City Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1789988819651ALP_NOTICE_ENGLISH.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Revised Application Notice",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
           "label": "Check Official Notification",
           "text": "Download PDF",
-          "url": "https://rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf",
+          "url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/5/8001770779.pdf",
           "is_pdf": true,
-          "is_official_portal": true
+          "is_official_portal": false
         }
       ],
       "download_admit_card": [
         {
-          "label": "Download Exam City / Admit Card",
+          "label": "Download Admit Card",
           "text": "Click Here",
-          "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html",
           "is_pdf": false,
           "is_official_portal": false
         }
@@ -5561,26 +5456,187 @@
       "download_answer_key": [],
       "download_result": [
         {
-          "label": "RRB Ajmer",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/1798546534431Result_and_Cut_Off_Marks_for_ALP_CBT_1_Under_CEN_01_2026.pdf/examsDocuments",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "RRB Bilaspur",
-          "text": "Download PDF",
-          "url": "https://rrb.indianrailways.gov.in/-/image/179854708495830-BILASPUR-RRB_ALP_CEN_01_2026_Publishing_report-v1.0.pdf/examsDocuments",
-          "is_pdf": true,
+          "label": "Download Result",
+          "text": "Click Here",
+          "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+          "is_pdf": false,
           "is_official_portal": true
         }
       ],
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "Railway RRB ALP Official Website",
+          "label": "ISRO Official Website",
           "text": "Click Here",
-          "url": "https://rrb.indianrailways.gov.in/",
+          "url": "https://www.isro.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Indian Space Research Organization ISRO,",
+        "text": "Click Here",
+        "url": "https://www.isro.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Click Here",
+        "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/Registration.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/5/8001770779.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "ISRO Official Website",
+        "text": "Click Here",
+        "url": "https://www.isro.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
+  },
+  {
+    "id": "upsc-cds-i-2026",
+    "slug": "upsc-cds-i-2026",
+    "source_url": "https://www.sarkariresult.com/upsc/upsc-cds-i-2026/",
+    "category_id": "results",
+    "title": "UPSC CDS I Recruitment 2026 Final Result 2026",
+    "short_title": "UPSC CDS I 2026 Final Result",
+    "organization": "Union Public Service Commission (UPSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Union Public Service Commission (UPSC) has released Combined Defence Services Exam First Examination 2026 Notification. Those candidates who are Enrolled in this UPSC CDS I Vacancy 2026 can Download Result. Read the notification for recruitment eligibility, post information, selection procedure, pay scale and all other information",
+    "total_vacancies": "Check Notification",
+    "important_dates": {
+      "Application Begin": "10/12/2025",
+      "Last Date for Apply Online": "30/12/2025",
+      "Last Date Pay Exam Fee": "30/12/2025",
+      "Exam Date": "12/04/2026",
+      "Admit Card Available": "02/04/2026",
+      "Result Available": "08/05/2026",
+      "Final Result Available": "02/11/2026"
+    },
+    "application_fee": {
+      "General / OBC / EWS": "100/",
+      "SC / ST": "0/",
+      "Female": "0/"
+    },
+    "age_limit": {
+      "IMA & INA": "19-24 Years",
+      "Air Force": "20-24 Years",
+      "OTA": "19-25 Years",
+      "Age Rule": "Age Relaxation Extra as per UPSC CDS I Recruitment Rules."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "UPSC CDS I Recruitment 2026 Final Result 2026",
+        "total": "Check Notification",
+        "eligibility": "Educational Qualification / Eligibility Criteria as prescribed by the Official Conducting Authority."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Name Of Post",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://upsconline.nic.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Download Notification",
+          "text": "Download PDF",
+          "url": "https://upsc.gov.in/sites/default/files/Notif-CDSE-I-2026-Engl-101225.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://upsconline.nic.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Final Result",
+          "text": "Download PDF",
+          "url": "https://www.upsc.gov.in/sites/default/files/FR-CDSE-I-2026-Engl-021126.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Result",
+          "text": "Download PDF",
+          "url": "https://upsc.gov.in/sites/default/files/WR-RollList-CDSE-I-2026-Engl-080526.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Rojgar Result",
+          "text": "Click Here",
+          "url": "https://rojgarresult.com/",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "Official Website",
+          "text": "Click Here",
+          "url": "https://upsc.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         }
@@ -5589,22 +5645,15 @@
         {
           "label": "Download Answer Key",
           "text": "Click Here",
-          "url": "https://digialm.com/EForms/loginAction.do?subAction=ViewLoginPage&formId=102956&orgId=33244",
+          "url": "https://upsc.gov.in/whats-new/Combined%20Defence%20Services%20Examination%20%28I%29%2C%202026/Provisional%20Answer%20Key",
           "is_pdf": false,
-          "is_official_portal": false
+          "is_official_portal": true
         },
         {
-          "label": "Check Short Notice",
+          "label": "Download Syllabus",
           "text": "Click Here",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
+          "url": "https://tinyurl.com/4reph534",
           "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Syllabus & Exam Pattern",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-ALP-Syllabus-Exam-Pattern-2026.pdf",
-          "is_pdf": true,
           "is_official_portal": false
         }
       ]
@@ -5618,137 +5667,88 @@
         "is_official_portal": false
       },
       {
-        "label": "Railway Recruitment Board (RRB)",
+        "label": "Follow",
         "text": "Click Here",
-        "url": "https://indianrailways.gov.in/",
+        "url": "https://x.com/srofficial2012",
         "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Assistant Loco Pilot (ALP)",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/CEN-01-2026-Eng-639143539720035538-24.pdf",
-        "is_pdf": true,
         "is_official_portal": false
       },
       {
-        "label": "RRB Ajmer",
+        "label": "Download Final Result",
         "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1798546534431Result_and_Cut_Off_Marks_for_ALP_CBT_1_Under_CEN_01_2026.pdf/examsDocuments",
+        "url": "https://www.upsc.gov.in/sites/default/files/FR-CDSE-I-2026-Engl-021126.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "RRB Ajmer",
+        "label": "Download Result",
         "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1798546534431Result_and_Cut_Off_Marks_for_ALP_CBT_1_Under_CEN_01_2026.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "RRB Bilaspur",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/179854708495830-BILASPUR-RRB_ALP_CEN_01_2026_Publishing_report-v1.0.pdf/examsDocuments",
+        "url": "https://upsc.gov.in/sites/default/files/WR-RollList-CDSE-I-2026-Engl-080526.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
         "label": "Download Answer Key",
         "text": "Click Here",
-        "url": "https://digialm.com/EForms/loginAction.do?subAction=ViewLoginPage&formId=102956&orgId=33244",
+        "url": "https://upsc.gov.in/whats-new/Combined%20Defence%20Services%20Examination%20%28I%29%2C%202026/Provisional%20Answer%20Key",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://upsconline.nic.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Exam Schedule",
+        "text": "Download PDF",
+        "url": "https://upsc.gov.in/sites/default/files/TimeTable-CDSE-I-2026-Engl-070126.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Syllabus",
+        "text": "Click Here",
+        "url": "https://tinyurl.com/4reph534",
         "is_pdf": false,
         "is_official_portal": false
-      },
-      {
-        "label": "Check Answer Key Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1794472337264english_objection_notice_final.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Exam City / Admit Card",
-        "text": "Click Here",
-        "url": "https://rrb.digialm.com/EForms/configuredHtml/33244/102956/cOPXnjiLXCY5nEw5Vt/login.html",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Vacancy Increased Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/11/RRB-APL-CEN-01-2026-Revised-Vacancy.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Exam City Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1792763913591City_Intimation_alp_eng.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1789988819651ALP_NOTICE_ENGLISH.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Application Status",
-        "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/home",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Revised Application Notice",
-        "text": "Download PDF",
-        "url": "https://rrb.indianrailways.gov.in/-/image/1791961353606revised_application_status.pdf/examsDocuments",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Online Correction Link",
-        "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/home",
-        "is_pdf": false,
-        "is_official_portal": true
       },
       {
         "label": "Apply Online",
         "text": "Click Here",
-        "url": "https://www.rrbapply.gov.in/#/auth/home",
+        "url": "https://upsconline.nic.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "Check Short Notice",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/03/9e6b6ba2-0683-48b5-a706-03c544b98509.jpg",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
+        "label": "Download Notification",
         "text": "Download PDF",
-        "url": "https://rrbajmer.gov.in/Upload_PDF/CEN%2001-2026%20Eng-639143539720035538.pdf",
+        "url": "https://upsc.gov.in/sites/default/files/Notif-CDSE-I-2026-Engl-101225.pdf",
         "is_pdf": true,
         "is_official_portal": true
       },
       {
-        "label": "Check Syllabus & Exam Pattern",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/Railway-RRB-ALP-Syllabus-Exam-Pattern-2026.pdf",
-        "is_pdf": true,
+        "label": "Official Website",
+        "text": "Click Here",
+        "url": "https://upsc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Rojgar Result",
+        "text": "Click Here",
+        "url": "https://rojgarresult.com/",
+        "is_pdf": false,
         "is_official_portal": false
       },
       {
-        "label": "Railway RRB ALP Official Website",
+        "label": "Linkedin",
         "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/",
+        "url": "https://www.linkedin.com/company/sarkariresult-com/",
         "is_pdf": false,
-        "is_official_portal": true
+        "is_official_portal": false
       }
     ],
     "status": "Result Declared"
