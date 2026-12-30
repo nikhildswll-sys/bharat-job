@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8481192735758935478",
+      "id": "art-top-6892266668514024890",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Muzaffarpur Recruitment 2026: Walk-in for 52 Vacancies",
       "tag": "CONFIRMED",
@@ -254,12 +254,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HBCH&RC Muzaffarpur Recruitment 2026: Walk-in for 52 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3290450365209623863",
+      "id": "art-top-4311201086617108075",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PGICH Recruitment 2026 – Apply Offline for 2 Chief Nursing Officer, Nursing Superintendent Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PGICH Recruitment 2026 – Apply Offline for 2 Chief Nursing Officer, Nursing Superintendent Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-336090145968261037",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DSSSB Advt 07/2026 Recruitment Notification Out for 1994 Posts, Apply Online for 1355 Nursing Officer & More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "DSSSB Advt 07/2026 Recruitment Notification Out for 1994 Posts, Apply Online for 1355 Nursing Officer & More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8169301182913659131",
       "category": "Jobs & Recruitment Desk",
       "title": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts",
       "tag": "CONFIRMED",
@@ -272,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4551604482060629162",
+      "id": "art-top-7272824056123142188",
       "category": "Jobs & Recruitment Desk",
       "title": "NLSIU Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,25 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NLSIU Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 48 minutes ago",
+        "Reported: 58 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6789883838479354736",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Dharwad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Dharwad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7759278356805997002",
+      "id": "art-top-5600505279335125674",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR CFTRI Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSIR CFTRI Project Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 46 minutes ago",
+        "Reported: 56 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8746126051949606926",
+      "id": "art-top-6254266590345992402",
       "category": "Jobs & Recruitment Desk",
       "title": "MPA Chief Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,232 +337,219 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6901497533984123296",
-      "category": "Jobs & Recruitment Desk",
-      "title": "VTU Project Associate I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "VTU Project Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "id": "art-edt-7530102926796536399",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
+        "Source: Careers360",
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-7781144479139546920",
+      "id": "art-edt-359667374092886751",
       "category": "Admit Cards & Exam Desk",
-      "title": "Public Spending on Health and Education in India: Jobs, GDP",
+      "title": "BSEB Inter Practical Admit Card 2027 Out: Download Here",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Public Spending on Health and Education in India: Jobs, GDP. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Sakshi Education",
+      "body": "BSEB Inter Practical Admit Card 2027 Out: Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
+        "Source: Sakshi Education",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-1329623705942973165",
+      "id": "art-edt-7863638912891905781",
       "category": "Admit Cards & Exam Desk",
-      "title": "Important International Conventions on Civil Aviation",
+      "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
-      "sources": "GK Today",
-      "body": "Important International Conventions on Civil Aviation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: GK Today",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-3575208194994915313",
-      "category": "Admit Cards & Exam Desk",
-      "title": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-1234387655053571314",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Outcome-Based Budgeting: Aligning State Budgets with SDGs",
-      "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Outcome-Based Budgeting: Aligning State Budgets with SDGs. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-4383038603003297516",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CGPSC SSE Notification 2026 Out for 143 State Service Posts, Apply Online From 04 Jan",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "CGPSC SSE Notification 2026 Out for 143 State Service Posts, Apply Online From 04 Jan. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-6089349339310102441",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule",
-      "tag": "REPORTED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Education Times",
         "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-6070150522237802765",
-      "category": "Economy & Industry Hiring",
-      "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
+      "id": "art-edt-6731847111763085936",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "Army Cadet College January 2027 Exam Admit Card Released, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 1 hour ago"
+        "Source: NDTV",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-8523768980179234227",
+      "id": "art-edt-4460039181186323515",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6485608893308057551",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-3487608673100547382",
       "category": "Economy & Industry Hiring",
-      "title": "More data centres, fewer jobs? India’s 2027 dilemma",
+      "title": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa",
       "tag": "REPORTED",
       "sources": "The Economic Times",
-      "body": "More data centres, fewer jobs? India’s 2027 dilemma. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5421453355966840330",
-      "category": "Economy & Industry Hiring",
-      "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
-      "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2112581485893041721",
-      "category": "Economy & Industry Hiring",
-      "title": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
-      "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Hindu",
-        "Timeline: 24 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-2781457442594508196",
-      "category": "Economy & Industry Hiring",
-      "title": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt",
-      "tag": "REPORTED",
-      "sources": "The Statesman",
-      "body": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Statesman",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-4403635278800365096",
-      "category": "Economy & Industry Hiring",
-      "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
-      "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Today",
         "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-132116298393494260",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
-      "tag": "CONFIRMED",
-      "sources": "jeevanutsahnews.in",
-      "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-7474190039746052968",
+      "category": "Economy & Industry Hiring",
+      "title": "IIT graduate earns 10 times her father's salary, but says his Railway job was better",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "IIT graduate earns 10 times her father's salary, but says his Railway job was better. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: jeevanutsahnews.in",
+        "Source: India Today",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-3866848414061135969",
+      "category": "Economy & Industry Hiring",
+      "title": "Minimum Salary Changes Announced",
+      "tag": "REPORTED",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fragomen",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6824322965772483361",
+      "category": "Economy & Industry Hiring",
+      "title": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-5323080761198634902",
+      "category": "Economy & Industry Hiring",
+      "title": "IIT Graduate Earning 10 Times More Than Her Railway Employee Father Says His Job Had More Stability",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "IIT Graduate Earning 10 Times More Than Her Railway Employee Father Says His Job Had More Stability. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3196856994349436707",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
+      "tag": "REPORTED",
+      "sources": "Deccan Herald",
+      "body": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Deccan Herald",
+        "Timeline: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8102639565556728075",
+      "category": "Governance & Schemes Desk",
+      "title": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship",
+      "tag": "CONFIRMED",
+      "sources": "The New Indian Express",
+      "body": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The New Indian Express",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6603085211136734359",
+      "category": "Governance & Schemes Desk",
+      "title": "Odisha Youth Policy 2027: Youth mission to focus on Education, jobs and startups; Check key proposals",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "Odisha Youth Policy 2027: Youth mission to focus on Education, jobs and startups; Check key proposals. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
         "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-2886527210588598880",
+      "id": "art-gov-777460796630640041",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Press Information Bureau",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 4 hours ago"
+        "Source: Press Information Bureau",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-2100317086728055322",
+      "id": "art-gov-5186490327216432875",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "title": "Odisha Youth Policy 2027: Government plans digital platform, career centres and entrepreneurship support",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "Odisha Youth Policy 2027: Government plans digital platform, career centres and entrepreneurship support. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
+        "Source: The Times of India",
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-2845707700912368800",
+      "id": "art-gov-5857467066518171844",
       "category": "Governance & Schemes Desk",
-      "title": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates",
+      "title": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Economic Times",
+      "body": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 1 hour ago"
+        "Source: The Economic Times",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7317350188600877509",
+      "id": "art-gov-5112157381864349486",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Technician Admit Card 2026, CBT Held 6-9 October, Grade 1 Result Out",
+      "title": "Telangana Focuses on Skilling, Technical Education",
       "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "RRB Technician Admit Card 2026, CBT Held 6-9 October, Grade 1 Result Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Telangana Focuses on Skilling, Technical Education. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Career Power",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-7320364264634830081",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 2 hours ago"
+        "Source: Deccan Chronicle",
+        "Update: 19 hours ago"
       ]
     }
   ]
