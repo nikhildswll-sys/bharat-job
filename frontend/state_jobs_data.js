@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 10
+        "count": 11
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -569,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Com, Diploma, PG Diploma",
         "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
         "apply_url": "https://uppbpb.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-hbch-rc-muzaffarpur-30-12-2630-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "HBCH&RC Muzaffarpur",
+        "post_name": "HBCH&RC Muzaffarpur Vacancy 2026 - 52 DEO, MTS and More PostsHBCH&RC Muzaffarpur Vacancy 2026",
+        "vacancies": "DEO, MTS and More – 52 Posts",
+        "qualification": "52 Posts",
+        "last_date": "10TH, 12TH, MBBS, BDS, BAMS, MBA/PGDM, MSW, BMLT, MPH, M.Sc",
+        "notification_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2906",
+        "apply_url": "https://tmc.gov.in",
         "status": "Application Open"
     },
     {
