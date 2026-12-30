@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6892266668514024890",
+      "id": "art-top-6085143111546322013",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Muzaffarpur Recruitment 2026: Walk-in for 52 Vacancies",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HBCH&RC Muzaffarpur Recruitment 2026: Walk-in for 52 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4311201086617108075",
+      "id": "art-top-5535337048471067217",
       "category": "Jobs & Recruitment Desk",
       "title": "PGICH Recruitment 2026 – Apply Offline for 2 Chief Nursing Officer, Nursing Superintendent Posts",
       "tag": "CONFIRMED",
@@ -267,38 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PGICH Recruitment 2026 – Apply Offline for 2 Chief Nursing Officer, Nursing Superintendent Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-336090145968261037",
-      "category": "Jobs & Recruitment Desk",
-      "title": "DSSSB Advt 07/2026 Recruitment Notification Out for 1994 Posts, Apply Online for 1355 Nursing Officer & More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "DSSSB Advt 07/2026 Recruitment Notification Out for 1994 Posts, Apply Online for 1355 Nursing Officer & More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8169301182913659131",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7272824056123142188",
+      "id": "art-top-8041418347876076352",
       "category": "Jobs & Recruitment Desk",
       "title": "NLSIU Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NLSIU Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 58 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5600505279335125674",
+      "id": "art-top-3121871340633003549",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR CFTRI Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSIR CFTRI Project Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 56 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6254266590345992402",
+      "id": "art-top-379738145384532027",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Dharwad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Dharwad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5447241504298015322",
       "category": "Jobs & Recruitment Desk",
       "title": "MPA Chief Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7530102926796536399",
+      "id": "art-top-1032634890012846832",
+      "category": "Jobs & Recruitment Desk",
+      "title": "VTU Project Associate I Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "VTU Project Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-8016184858400905122",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-359667374092886751",
+      "id": "art-edt-6878021378484709933",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB Inter Practical Admit Card 2027 Out: Download Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7863638912891905781",
+      "id": "art-edt-3588531376429151959",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6731847111763085936",
+      "id": "art-edt-2240948268407364854",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4460039181186323515",
+      "id": "art-edt-2380393761392848488",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6485608893308057551",
+      "id": "art-edt-8803169749334748139",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -409,147 +409,147 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3487608673100547382",
+      "id": "art-eco-928171433455676910",
       "category": "Economy & Industry Hiring",
-      "title": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa",
+      "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-3084465325230721447",
+      "category": "Economy & Industry Hiring",
+      "title": "More data centres, fewer jobs? India’s 2027 dilemma",
       "tag": "REPORTED",
       "sources": "The Economic Times",
-      "body": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "More data centres, fewer jobs? India’s 2027 dilemma. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 3 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-7474190039746052968",
+      "id": "art-eco-3412409707409752187",
       "category": "Economy & Industry Hiring",
-      "title": "IIT graduate earns 10 times her father's salary, but says his Railway job was better",
+      "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "IIT graduate earns 10 times her father's salary, but says his Railway job was better. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The New Indian Express",
+      "body": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-3866848414061135969",
-      "category": "Economy & Industry Hiring",
-      "title": "Minimum Salary Changes Announced",
-      "tag": "REPORTED",
-      "sources": "Fragomen",
-      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Fragomen",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6824322965772483361",
-      "category": "Economy & Industry Hiring",
-      "title": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy",
-      "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Education Times",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-5323080761198634902",
-      "category": "Economy & Industry Hiring",
-      "title": "IIT Graduate Earning 10 Times More Than Her Railway Employee Father Says His Job Had More Stability",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "IIT Graduate Earning 10 Times More Than Her Railway Employee Father Says His Job Had More Stability. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
+        "Source: The New Indian Express",
         "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-3196856994349436707",
+      "id": "art-eco-6370183842493812514",
       "category": "Economy & Industry Hiring",
-      "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
+      "title": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
       "tag": "REPORTED",
-      "sources": "Deccan Herald",
-      "body": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Hindu",
+      "body": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Deccan Herald",
-        "Timeline: 22 hours ago"
+        "Source: The Hindu",
+        "Timeline: 43 minutes ago"
       ]
     },
     {
-      "id": "art-gov-8102639565556728075",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship",
-      "tag": "CONFIRMED",
-      "sources": "The New Indian Express",
-      "body": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-6060909491172914162",
+      "category": "Economy & Industry Hiring",
+      "title": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt",
+      "tag": "REPORTED",
+      "sources": "The Statesman",
+      "body": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Update: 9 hours ago"
+        "Source: The Statesman",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-6603085211136734359",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha Youth Policy 2027: Youth mission to focus on Education, jobs and startups; Check key proposals",
-      "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "Odisha Youth Policy 2027: Youth mission to focus on Education, jobs and startups; Check key proposals. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-1095737065857599350",
+      "category": "Economy & Industry Hiring",
+      "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
+      "tag": "REPORTED",
+      "sources": "Business Today",
+      "body": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Education Times",
+        "Source: Business Today",
+        "Timeline: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5933034732633775806",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
+      "tag": "CONFIRMED",
+      "sources": "jeevanutsahnews.in",
+      "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: jeevanutsahnews.in",
         "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-777460796630640041",
+      "id": "art-gov-5156512020287849476",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
+        "Source: Jagran Josh",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5384865019262661932",
+      "category": "Governance & Schemes Desk",
+      "title": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-7690229553742836169",
+      "category": "Governance & Schemes Desk",
+      "title": "ESIC Recruitment 2027: Notification, Vacancy, Eligibility, Salary and Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "ESIC Recruitment 2027: Notification, Vacancy, Eligibility, Salary and Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Careers360",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-5186490327216432875",
+      "id": "art-gov-618440974494418709",
       "category": "Governance & Schemes Desk",
-      "title": "Odisha Youth Policy 2027: Government plans digital platform, career centres and entrepreneurship support",
+      "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
       "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Odisha Youth Policy 2027: Government plans digital platform, career centres and entrepreneurship support. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "MSME Africa",
+      "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Times of India",
+        "Source: MSME Africa",
+        "Update: 23 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-615670930384281012",
+      "category": "Governance & Schemes Desk",
+      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
         "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5857467066518171844",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics",
-      "tag": "CONFIRMED",
-      "sources": "The Economic Times",
-      "body": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-5112157381864349486",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Focuses on Skilling, Technical Education",
-      "tag": "CONFIRMED",
-      "sources": "Deccan Chronicle",
-      "body": "Telangana Focuses on Skilling, Technical Education. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Deccan Chronicle",
-        "Update: 19 hours ago"
       ]
     }
   ]
