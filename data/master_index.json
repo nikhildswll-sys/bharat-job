@@ -4394,6 +4394,210 @@
     "status": "Admit Card Out"
   },
   {
+    "id": "isro-2026",
+    "slug": "isro-2026",
+    "source_url": "https://sarkariresult.com.cm/isro-2026/",
+    "category_id": "results",
+    "title": "ISRO ISTRAC Various Post Result 2026",
+    "short_title": "ISRO ISTRAC Various Post Result 2026",
+    "organization": "Indian Space Research Organisation (ISRO)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Indian Space Research Organization ISRO,has released theResulton itsofficial websitefor theISTRAC Various Posts Examination 2026.Theexamwas conducted on25 September 2026, and the last date to submit the application form was20 July 2026. Candidates can also check theirResultusing theirEnrollment Number, Registration Number, or Date of Birthby logging into the portal. Thedirect linkis provided below.(Advt No. : ISTRAC:02:2026)",
+    "total_vacancies": "26 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "27 June 2026",
+      "Online Apply Last Date": "20 July 2026",
+      "Last Date For Fee Payment": "20 July 2026",
+      "Exam Date": "25 September 2026",
+      "Admit Card": "21 September 2026",
+      "Result": "29 December 2026 Available Now"
+    },
+    "application_fee": {
+      "All Category Candidate": "₹ 750/",
+      "After Appear CBT Exam Refund": "₹ 500/",
+      "SC / ST / PH / Women": "Full Refund After CBT Exam"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "35 Years",
+      "Age Rule": "ISRO provides age relaxation for the ISTRAC Various Post position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Technical Assistant (Electronics) Post Code: 005",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have a First Class Diploma in Electronics Engineering from a recognized board or institute."
+      },
+      {
+        "post_name": "Technical Assistant (Mechanical) Post Code: 006",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have a First Class Diploma in Mechanical Engineering from a recognized State Board."
+      },
+      {
+        "post_name": "Scientific Assistant (Computer Science) Post Code: 007",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have a B.Sc. (Science) Degree with Computer Science as the main subject from a recognized university in India."
+      },
+      {
+        "post_name": "Scientific Assistant (B.Sc Mathematics) Post Code: 008",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have a B.Sc. (Science) Degree with Mathematics as the main subject from any recognized university in India."
+      },
+      {
+        "post_name": "Library Assistant-A Post Code: 009",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have a First Class Bachelor’s Degree along with a First Class Master’s Degree in Library Science or Library & Information Science from a recognized university."
+      },
+      {
+        "post_name": "Cook-A Post Code: 010",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board and possess at least 5 years of relevant work experience."
+      },
+      {
+        "post_name": "Technician-B ITI Electronics Mechanic Post Code: 001",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board along with an ITI / NTC / NAC Certificate in Electronics Mechanic, Technician Power Electronic Systems, Mechanic Consumer Electronic Appliances, or Mechanic Industrial Electronics trade from NCVT."
+      },
+      {
+        "post_name": "Technician-B ITI Carpenter Post Code: 002",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board along with an ITI / NTC / NAC Certificate in Carpenter Trade from NCVT."
+      },
+      {
+        "post_name": "Draughtsman-B (Civil) Post Code: 003",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board along with an ITI / NTC / NAC Certificate in Draughtsman (Civil) Trade from NCVT."
+      },
+      {
+        "post_name": "Draughtsman-B (Mechanical) Post Code: 004",
+        "total": "26 Posts",
+        "eligibility": "Candidates must have passed Class 10 (Matriculation) from a recognized board along with an ITI / NTC / NAC Certificate in Draughtsman (Mechanical) Trade from NCVT."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Pre Exam Mains Exam Group Exercise Interview",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/Registration.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/5/8001770779.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Result",
+          "text": "Click Here",
+          "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "ISRO Official Website",
+          "text": "Click Here",
+          "url": "https://www.isro.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Indian Space Research Organization ISRO,",
+        "text": "Click Here",
+        "url": "https://www.isro.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Click Here",
+        "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/Registration.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/5/8001770779.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "ISRO Official Website",
+        "text": "Click Here",
+        "url": "https://www.isro.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
+  },
+  {
     "id": "upsc-cds-i-2026",
     "slug": "upsc-cds-i-2026",
     "source_url": "https://www.sarkariresult.com/upsc/upsc-cds-i-2026/",
@@ -10930,195 +11134,6 @@
     "status": "Result Declared"
   },
   {
-    "id": "upsssc-auditor-assistant-accountant-2026",
-    "slug": "upsssc-auditor-assistant-accountant-2026",
-    "source_url": "https://sarkariresult.com.cm/upsssc-auditor-assistant-accountant-2026/",
-    "category_id": "results",
-    "title": "UPSSSC Auditor / Assistant Accountant Eligibility Result 2026",
-    "short_title": "UPSSSC Auditor / Assistant Accountant Eligibility Result 2026",
-    "organization": "National Testing Agency (NTA)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC),has released theEligibility Resulton itsofficial websitefor the recruitment ofAuditor / Assistant Accountant Posts.This recruitment is for1957 posts.UPSSSCApplication Form has started on14 July 2026& the candidates can apply until03 August 2026. TheMinimum age required is 21 Years & The Maximum Age Is 40 Years as on 01 July 2026.Candidates must check the complete details forUPSSSC Auditor / Assistant Accountant Recruitment 2026which has given below.(Advt. No. 14/2026)",
-    "total_vacancies": "1957 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "14 July 2026",
-      "Online Apply Last Date": "03 August 2026",
-      "Fee Payment Last Date": "03 August 2026",
-      "Correction Last Date": "10 August 2026",
-      "Exam Date": "Notify Later",
-      "Admit Card Available": "Before Exam",
-      "Result Declared": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General, OBC, EWS": "₹ 25/",
-      "SC, ST": "₹ 25/",
-      "PH Candidates": "₹ 25/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Driver Post": "21 Years",
-      "Other Post": "40 Years",
-      "Age Rule": "Age Relaxation Extra As Per Rules Of UPSSSC Bharti 2026"
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Auditor",
-        "total": "1957 Posts",
-        "eligibility": "Bachelor Degree in Commerce B.Com OR PG Diploma in Accountancy UPSSSC PET 2025 Score Card. O Level Exam Passed For More Details Read Official Notification."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Preliminary Examination Mains Examination Document Verification Final Merit List",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://upsssc.gov.in/AllNotifications.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Vacancy Increased Notice",
-          "text": "Download PDF",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?9/9aa8mvUjMP442KKBRGmRogliXNUMr1JBTtyoDtp54=",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://upsssc.gov.in//ViewPdf.aspx?j6Q72q1h7HZDO9eIXfk3uX63Ij9op59XxTFzzpPqzWE=",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download Eligibility Result",
-          "text": "Click Here",
-          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=171&Result_Type=P&Exam_Code=7&Advt_Code=733&Dept_Code=622&Post_Code=1&OnlyIntview=No",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Eligibility Result Notice",
-          "text": "Download PDF",
-          "url": "https://upsssc.gov.in/ViewPdf.aspx?ngEtdaUC9p1/xYyxlIIzMCYGAWZpCUo7eRPdV8AJ2wY=",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of UPSSSC",
-          "text": "Click Here",
-          "url": "https://upsssc.gov.in//default.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "UPSSSC Official Website",
-          "text": "Click Here",
-          "url": "http://upsssc.gov.in/Default.aspx",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Check Syllabus & Exam Pattern",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/ViewPdf-22-25.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
-        "text": "Click Here",
-        "url": "http://upsssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of UPSSSC",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in//default.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Eligibility Result",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=171&Result_Type=P&Exam_Code=7&Advt_Code=733&Dept_Code=622&Post_Code=1&OnlyIntview=No",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Eligibility Result Notice",
-        "text": "Download PDF",
-        "url": "https://upsssc.gov.in/ViewPdf.aspx?ngEtdaUC9p1/xYyxlIIzMCYGAWZpCUo7eRPdV8AJ2wY=",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://upsssc.gov.in/AllNotifications.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Vacancy Increased Notice",
-        "text": "Download PDF",
-        "url": "https://upsssc.gov.in/ViewPdf.aspx?9/9aa8mvUjMP442KKBRGmRogliXNUMr1JBTtyoDtp54=",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://upsssc.gov.in//ViewPdf.aspx?j6Q72q1h7HZDO9eIXfk3uX63Ij9op59XxTFzzpPqzWE=",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Syllabus & Exam Pattern",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/ViewPdf-22-25.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "UPSSSC Official Website",
-        "text": "Click Here",
-        "url": "http://upsssc.gov.in/Default.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared"
-  },
-  {
     "id": "upsssc-junior-engineer-je-electrical-2026",
     "slug": "upsssc-junior-engineer-je-electrical-2026",
     "source_url": "https://sarkariresult.com.cm/upsssc-junior-engineer-je-electrical-2026/",
@@ -17530,6 +17545,195 @@
     "org": "Bank of Baroda",
     "vac": "Official Exam Scheme & Pattern PDF",
     "qualification": "Detailed Subject-Wise Syllabus, Exam Scheme, Marks Distribution & Negative Marking Rules Included."
+  },
+  {
+    "id": "upsssc-auditor-assistant-accountant-2026",
+    "slug": "upsssc-auditor-assistant-accountant-2026",
+    "source_url": "https://sarkariresult.com.cm/upsssc-auditor-assistant-accountant-2026/",
+    "category_id": "results",
+    "title": "UPSSSC Auditor / Assistant Accountant Eligibility Result 2026",
+    "short_title": "UPSSSC Auditor / Assistant Accountant Eligibility Result 2026",
+    "organization": "National Testing Agency (NTA)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC),has released theEligibility Resulton itsofficial websitefor the recruitment ofAuditor / Assistant Accountant Posts.This recruitment is for1957 posts.UPSSSCApplication Form has started on14 July 2026& the candidates can apply until03 August 2026. TheMinimum age required is 21 Years & The Maximum Age Is 40 Years as on 01 July 2026.Candidates must check the complete details forUPSSSC Auditor / Assistant Accountant Recruitment 2026which has given below.(Advt. No. 14/2026)",
+    "total_vacancies": "1957 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "14 July 2026",
+      "Online Apply Last Date": "03 August 2026",
+      "Fee Payment Last Date": "03 August 2026",
+      "Correction Last Date": "10 August 2026",
+      "Exam Date": "Notify Later",
+      "Admit Card Available": "Before Exam",
+      "Result Declared": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General, OBC, EWS": "₹ 25/",
+      "SC, ST": "₹ 25/",
+      "PH Candidates": "₹ 25/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Driver Post": "21 Years",
+      "Other Post": "40 Years",
+      "Age Rule": "Age Relaxation Extra As Per Rules Of UPSSSC Bharti 2026"
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Auditor",
+        "total": "1957 Posts",
+        "eligibility": "Bachelor Degree in Commerce B.Com OR PG Diploma in Accountancy UPSSSC PET 2025 Score Card. O Level Exam Passed For More Details Read Official Notification."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Preliminary Examination Mains Examination Document Verification Final Merit List",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/AllNotifications.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Vacancy Increased Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?9/9aa8mvUjMP442KKBRGmRogliXNUMr1JBTtyoDtp54=",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in//ViewPdf.aspx?j6Q72q1h7HZDO9eIXfk3uX63Ij9op59XxTFzzpPqzWE=",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Eligibility Result",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=171&Result_Type=P&Exam_Code=7&Advt_Code=733&Dept_Code=622&Post_Code=1&OnlyIntview=No",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Eligibility Result Notice",
+          "text": "Download PDF",
+          "url": "https://upsssc.gov.in/ViewPdf.aspx?ngEtdaUC9p1/xYyxlIIzMCYGAWZpCUo7eRPdV8AJ2wY=",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of UPSSSC",
+          "text": "Click Here",
+          "url": "https://upsssc.gov.in//default.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "UPSSSC Official Website",
+          "text": "Click Here",
+          "url": "http://upsssc.gov.in/Default.aspx",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/ViewPdf-22-25.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttar Pradesh Subordinate Service Selection Commission (UPSSSC)",
+        "text": "Click Here",
+        "url": "http://upsssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of UPSSSC",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in//default.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Eligibility Result",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/Online_App/Results.aspx?ID=171&Result_Type=P&Exam_Code=7&Advt_Code=733&Dept_Code=622&Post_Code=1&OnlyIntview=No",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Eligibility Result Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?ngEtdaUC9p1/xYyxlIIzMCYGAWZpCUo7eRPdV8AJ2wY=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://upsssc.gov.in/AllNotifications.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Vacancy Increased Notice",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in/ViewPdf.aspx?9/9aa8mvUjMP442KKBRGmRogliXNUMr1JBTtyoDtp54=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://upsssc.gov.in//ViewPdf.aspx?j6Q72q1h7HZDO9eIXfk3uX63Ij9op59XxTFzzpPqzWE=",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/07/ViewPdf-22-25.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "UPSSSC Official Website",
+        "text": "Click Here",
+        "url": "http://upsssc.gov.in/Default.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Result Declared"
   },
   {
     "id": "upsssc-veterinary-pharmacist-2026",
