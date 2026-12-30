@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-68064430530369284",
+      "id": "art-top-7288103137177132726",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB NTPC Undergraduate (UG) Admit Card 2026-27 Out for 2 January, Direct Download link",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC Undergraduate (UG) Admit Card 2026-27 Out for 2 January, Direct Download link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Career Power",
-        "Reported: 2 hours ago",
+        "Reported: 5 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8217413551631877667",
+      "id": "art-top-545461024538866368",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB ALP CBT 1 Result 2026 Announced Along With Cutoffs; Check List of Qualified Candidates",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-19954706925328806",
+      "id": "art-top-4014476880725630842",
       "category": "Jobs & Recruitment Desk",
       "title": "SSC Selection Post Phase 14 Result 2026 Soon, Level-wise Merit List PDF at ssc.gov.in",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-698936218731064764",
+      "id": "art-top-3735861697230008241",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB NTPC Graduate Exam Analysis 2026 (Dec 29): Check Shift-Wise Difficulty Level, Good Attempts & Me",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2931316975694598814",
+      "id": "art-top-7921101557009470370",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7461314611976982138",
+      "id": "art-top-2939794304166908333",
       "category": "Jobs & Recruitment Desk",
       "title": "PSTCL LDC Recruitment 2026 Notification Out For 100 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2306127098719996622",
+      "id": "art-top-1124522051841310303",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Technician Admit Card 2026, CBT Held 6-9 October, Grade 1 Result Out",
       "tag": "CONFIRMED",
@@ -337,67 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4364642552778868868",
+      "id": "art-edt-1090388697173994992",
       "category": "Admit Cards & Exam Desk",
-      "title": "Public Spending on Health and Education in India: Jobs, GDP",
+      "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Public Spending on Health and Education in India: Jobs, GDP. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
+        "Source: Careers360",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5753377486295923040",
+      "category": "Admit Cards & Exam Desk",
+      "title": "BSEB Inter Practical Admit Card 2027 Out: Download Here",
+      "tag": "REPORTED",
+      "sources": "Sakshi Education",
+      "body": "BSEB Inter Practical Admit Card 2027 Out: Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Sakshi Education",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-7291860085829617690",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5566209634931439872",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Army Cadet College January 2027 Exam Admit Card Released, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-1373568433660026508",
+      "id": "art-edt-5076971517175639956",
       "category": "Admit Cards & Exam Desk",
-      "title": "Important International Conventions on Civil Aviation",
+      "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
       "tag": "REPORTED",
-      "sources": "GK Today",
-      "body": "Important International Conventions on Civil Aviation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Moneycontrol.com",
+      "body": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: GK Today",
+        "Source: Moneycontrol.com",
+        "Published: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-1872927167455281192",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
         "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-492927184462818879",
-      "category": "Admit Cards & Exam Desk",
-      "title": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable",
-      "tag": "REPORTED",
-      "sources": "PW",
-      "body": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-2273736433930005806",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Outcome-Based Budgeting: Aligning State Budgets with SDGs",
-      "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Outcome-Based Budgeting: Aligning State Budgets with SDGs. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-edt-9060646406687716243",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule",
-      "tag": "REPORTED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2821271722398943604",
+      "id": "art-eco-5892406060780875458",
       "category": "Economy & Industry Hiring",
       "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
       "tag": "REPORTED",
@@ -409,63 +421,135 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8071073634054469672",
+      "id": "art-eco-2841744655380109783",
       "category": "Economy & Industry Hiring",
-      "title": "More data centres, fewer jobs? India’s 2027 dilemma",
+      "title": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa",
       "tag": "REPORTED",
       "sources": "The Economic Times",
-      "body": "More data centres, fewer jobs? India’s 2027 dilemma. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2926738120963671595",
-      "category": "Economy & Industry Hiring",
-      "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
-      "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4743018366100299986",
-      "category": "Economy & Industry Hiring",
-      "title": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
-      "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Hindu",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-8419119536347323180",
-      "category": "Economy & Industry Hiring",
-      "title": "AI might displace 15-20L tech jobs in India by 2031",
-      "tag": "REPORTED",
-      "sources": "NewsBytes",
-      "body": "AI might displace 15-20L tech jobs in India by 2031. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NewsBytes",
-        "Timeline: 13 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-7317948244227561486",
-      "category": "Economy & Industry Hiring",
-      "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
-      "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Today",
         "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6435756175026758894",
+      "category": "Economy & Industry Hiring",
+      "title": "IIT graduate earns 10 times her father's salary, but says his Railway job was better",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "IIT graduate earns 10 times her father's salary, but says his Railway job was better. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5667845428604494170",
+      "category": "Economy & Industry Hiring",
+      "title": "Minimum Salary Changes Announced",
+      "tag": "REPORTED",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fragomen",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-6990202949596812403",
+      "category": "Economy & Industry Hiring",
+      "title": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3042534415544305333",
+      "category": "Economy & Industry Hiring",
+      "title": "IIT Graduate Earning 10 Times More Than Her Railway Employee Father Says His Job Had More Stability",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "IIT Graduate Earning 10 Times More Than Her Railway Employee Father Says His Job Had More Stability. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV",
+        "Timeline: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4603454521200222467",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
+      "tag": "CONFIRMED",
+      "sources": "jeevanutsahnews.in",
+      "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: jeevanutsahnews.in",
+        "Update: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4240523738296674385",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1101435660274206948",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5166667627601428348",
+      "category": "Governance & Schemes Desk",
+      "title": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-2496774947762399218",
+      "category": "Governance & Schemes Desk",
+      "title": "ESIC Recruitment 2027: Notification, Vacancy, Eligibility, Salary and Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "ESIC Recruitment 2027: Notification, Vacancy, Eligibility, Salary and Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Careers360",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-61028224807415164",
+      "category": "Governance & Schemes Desk",
+      "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
+      "tag": "CONFIRMED",
+      "sources": "MSME Africa",
+      "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: MSME Africa",
+        "Update: Yesterday"
       ]
     }
   ]
