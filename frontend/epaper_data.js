@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6328816601907199736",
+      "id": "art-top-2971041515461513408",
       "category": "Jobs & Recruitment Desk",
       "title": "Directorate of Enforcement Legal Consultant Recruitment 2026 – Apply Online for 124 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7534441832438386309",
+      "id": "art-top-6358775602589144096",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager-Design and Development Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,20 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1489159300694795722",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2633936423886728846",
+      "id": "art-top-1316468558002898743",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager - Architect Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GeM Manager - Architect Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-162874796832508106",
+      "id": "art-top-366205777449648565",
       "category": "Jobs & Recruitment Desk",
       "title": "Rubber Board Secretary Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1961238701195298513",
+      "id": "art-top-6642295223328928294",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RITES Engineer Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "RITES Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3987267571623120213",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Bhubaneswar Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5427770070992335367",
+      "id": "art-top-3723080967798338986",
       "category": "Jobs & Recruitment Desk",
       "title": "Aggarwal College Recruitment 2026: 41 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7193468457117216604",
+      "id": "art-edt-7882622990770177973",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8007299738887054529",
+      "id": "art-edt-7832904367798764088",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 Admit Card Scheduled for January 5; Last Year’s Hall Ticket Was Delayed by Eight Days",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT JAM 2027 Admit Card Scheduled for January 5; Last Year’s Hall Ticket Was Delayed by Eight Days. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 48 minutes ago"
+        "Published: 58 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3207222379365580537",
+      "id": "art-edt-7171887329031578100",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3944743365335543313",
+      "id": "art-edt-1029509156338406791",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3899801915000400453",
+      "id": "art-edt-8634294468769380175",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9019094563888893080",
+      "id": "art-edt-4039490350259273281",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 4 hall ticket 2026 released at tnpsc.gov.in; exam on January 10: Direct link to download here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-837868277600897853",
+      "id": "art-eco-4342516906203720411",
       "category": "Economy & Industry Hiring",
       "title": "More data centres, fewer jobs? India’s 2027 dilemma",
       "tag": "REPORTED",
@@ -417,23 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "More data centres, fewer jobs? India’s 2027 dilemma. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 35 minutes ago"
+        "Timeline: 45 minutes ago"
       ]
     },
     {
-      "id": "art-eco-7151930412063012640",
-      "category": "Economy & Industry Hiring",
-      "title": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5245305134024367914",
+      "id": "art-eco-433774182336818870",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts jobs at risk in India: Trade body",
       "tag": "REPORTED",
@@ -445,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-713343029574026085",
+      "id": "art-eco-7501809785290421563",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6090674963207885692",
+      "id": "art-eco-190568304650024296",
       "category": "Economy & Industry Hiring",
       "title": "India's 2027 Jobs: Labour Codes, AI Skilling, Worker Concerns",
       "tag": "REPORTED",
@@ -469,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3663525641602924205",
+      "id": "art-eco-4583846906842370346",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4449189388649425308",
+      "id": "art-eco-50304977717368084",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
+      "tag": "REPORTED",
+      "sources": "Deccan Herald",
+      "body": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Deccan Herald",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-888482478844113446",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-4372058918854370486",
+      "id": "art-gov-4924420155611699226",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5627797063680754702",
+      "id": "art-gov-2231731819867730105",
       "category": "Governance & Schemes Desk",
       "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1820512386613741703",
+      "id": "art-gov-4755176912294748105",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 1 Result 2026, Zone-Wise Cut-Off",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6666457995257520513",
+      "id": "art-gov-3365249518973646456",
       "category": "Governance & Schemes Desk",
       "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4719332553933950019",
+      "id": "art-gov-2416340338144547445",
       "category": "Governance & Schemes Desk",
       "title": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in",
       "tag": "CONFIRMED",
