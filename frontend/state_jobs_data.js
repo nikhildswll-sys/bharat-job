@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 9
+        "count": 10
     }
 };
 
@@ -1487,6 +1487,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.B.A, BCA, B.Com, B.Sc",
         "notification_url": "https://ranchiuniversity.ac.in/assets/notification/advertisement-online-applications-graduate-apprenticeship-training-ranchi-university.pdf",
         "apply_url": "https://ranchiuniversity.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-ukpsc-30-12-2630-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "UKPSC",
+        "post_name": "UKPSC Vacancy 2026 - 487 Assistant Engineer and Junior Engineer PostsUKPSC Vacancy 2026",
+        "vacancies": "Assistant Engineer and Junior Engineer – 487 Posts",
+        "qualification": "487 Posts",
+        "last_date": "B.Tech/B.E, Diploma",
+        "notification_url": "https://psc.uk.gov.in/",
+        "apply_url": "https://psc.uk.gov.in/",
         "status": "Application Open"
     },
     {
