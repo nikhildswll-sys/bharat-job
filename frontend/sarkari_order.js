@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "ippb-ja-am-2027"
   ],
   "admit_cards": [
+    "up-special-tet-exam",
     "hssc-constable-01-2024",
     "bpsc-school-teacher-26-2023",
     "rrb-ntpc-graduate-level-2026",
@@ -49,8 +50,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-board-2027",
     "ukpsc-lower-pcs-2026",
     "bpsc-71th-2026",
-    "railway-rrb-station-master-2026",
-    "ctet-december-2024"
+    "railway-rrb-station-master-2026"
   ],
   "results": [
     "rrb-technician-02-2024",
