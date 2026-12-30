@@ -246,7 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6085143111546322013",
+      "id": "art-top-4990300037315829861",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NIPER Ahmedabad Research Associate (RA) III Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NIPER Ahmedabad Research Associate (RA) III Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6733529551237520656",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PGICH Recruitment 2026 – Apply Offline for 2 Chief Nursing Officer, Nursing Superintendent Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PGICH Recruitment 2026 – Apply Offline for 2 Chief Nursing Officer, Nursing Superintendent Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 30 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3354078538954584329",
       "category": "Jobs & Recruitment Desk",
       "title": "HBCH&RC Muzaffarpur Recruitment 2026: Walk-in for 52 Vacancies",
       "tag": "CONFIRMED",
@@ -259,20 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5535337048471067217",
+      "id": "art-top-3020281363001456604",
       "category": "Jobs & Recruitment Desk",
-      "title": "PGICH Recruitment 2026 – Apply Offline for 2 Chief Nursing Officer, Nursing Superintendent Posts",
+      "title": "NERAMAC Field Executive Recruitment 2026: 2 Posts, Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "PGICH Recruitment 2026 – Apply Offline for 2 Chief Nursing Officer, Nursing Superintendent Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NERAMAC Field Executive Recruitment 2026: 2 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 10 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8041418347876076352",
+      "id": "art-top-6770303401934492398",
       "category": "Jobs & Recruitment Desk",
       "title": "NLSIU Executive Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3121871340633003549",
+      "id": "art-top-8088171157743929837",
+      "category": "Jobs & Recruitment Desk",
+      "title": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-973520746881770829",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR CFTRI Project Associate I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,46 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-379738145384532027",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IIT Dharwad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IIT Dharwad Project Research Scientist-I (Non-Medical) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5447241504298015322",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPA Chief Engineer Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPA Chief Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1032634890012846832",
-      "category": "Jobs & Recruitment Desk",
-      "title": "VTU Project Associate I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "VTU Project Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8016184858400905122",
+      "id": "art-edt-1324251637976161250",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 3 hours ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-6878021378484709933",
+      "id": "art-edt-713295172458059656",
       "category": "Admit Cards & Exam Desk",
       "title": "BSEB Inter Practical Admit Card 2027 Out: Download Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3588531376429151959",
+      "id": "art-edt-4268005383398704832",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2240948268407364854",
+      "id": "art-edt-3562412234393337903",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2380393761392848488",
+      "id": "art-edt-1583066105693397324",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8803169749334748139",
+      "id": "art-edt-6040906791695522094",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-928171433455676910",
-      "category": "Economy & Industry Hiring",
-      "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-3084465325230721447",
+      "id": "art-eco-4104812872852002362",
       "category": "Economy & Industry Hiring",
       "title": "More data centres, fewer jobs? India’s 2027 dilemma",
       "tag": "REPORTED",
@@ -433,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3412409707409752187",
+      "id": "art-eco-1030771570607672462",
       "category": "Economy & Industry Hiring",
       "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
@@ -445,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6370183842493812514",
+      "id": "art-eco-4154862646843742431",
       "category": "Economy & Industry Hiring",
       "title": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
       "tag": "REPORTED",
@@ -453,23 +441,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hindu",
-        "Timeline: 43 minutes ago"
+        "Timeline: 53 minutes ago"
       ]
     },
     {
-      "id": "art-eco-6060909491172914162",
+      "id": "art-eco-8405733459930760648",
       "category": "Economy & Industry Hiring",
-      "title": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt",
+      "title": "AI might displace 15-20L tech jobs in India by 2031",
       "tag": "REPORTED",
-      "sources": "The Statesman",
-      "body": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NewsBytes",
+      "body": "AI might displace 15-20L tech jobs in India by 2031. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Statesman",
-        "Timeline: 1 hour ago"
+        "Source: NewsBytes",
+        "Timeline: 3 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1095737065857599350",
+      "id": "art-eco-8349688007083066889",
       "category": "Economy & Industry Hiring",
       "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
       "tag": "REPORTED",
@@ -481,75 +469,87 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5933034732633775806",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
-      "tag": "CONFIRMED",
-      "sources": "jeevanutsahnews.in",
-      "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-6066173612610873613",
+      "category": "Economy & Industry Hiring",
+      "title": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns",
+      "tag": "REPORTED",
+      "sources": "ETHRWorld",
+      "body": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: jeevanutsahnews.in",
+        "Source: ETHRWorld",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3352811455075289704",
+      "category": "Governance & Schemes Desk",
+      "title": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship",
+      "tag": "CONFIRMED",
+      "sources": "The New Indian Express",
+      "body": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The New Indian Express",
+        "Update: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4833941909456659063",
+      "category": "Governance & Schemes Desk",
+      "title": "Odisha Youth Policy 2027: Youth mission to focus on Education, jobs and startups; Check key proposals",
+      "tag": "CONFIRMED",
+      "sources": "Education Times",
+      "body": "Odisha Youth Policy 2027: Youth mission to focus on Education, jobs and startups; Check key proposals. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Education Times",
         "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-5156512020287849476",
+      "id": "art-gov-4392355781461072944",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
+      "title": "Empowering Youth, Transforming India",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Press Information Bureau",
+      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5384865019262661932",
-      "category": "Governance & Schemes Desk",
-      "title": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "PSEB Date Sheet 2027 Out: Class 8, 10, 12 Exam Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-7690229553742836169",
-      "category": "Governance & Schemes Desk",
-      "title": "ESIC Recruitment 2027: Notification, Vacancy, Eligibility, Salary and Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Careers360",
-      "body": "ESIC Recruitment 2027: Notification, Vacancy, Eligibility, Salary and Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Careers360",
+        "Source: Press Information Bureau",
         "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-618440974494418709",
+      "id": "art-gov-2872834180273543758",
       "category": "Governance & Schemes Desk",
-      "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
+      "title": "Odisha Youth Policy 2027: Government plans digital platform, career centres and entrepreneurship support",
       "tag": "CONFIRMED",
-      "sources": "MSME Africa",
-      "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Times of India",
+      "body": "Odisha Youth Policy 2027: Government plans digital platform, career centres and entrepreneurship support. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: MSME Africa",
-        "Update: 23 hours ago"
+        "Source: The Times of India",
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-615670930384281012",
+      "id": "art-gov-4418202093590293350",
       "category": "Governance & Schemes Desk",
-      "title": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance",
+      "title": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP Super TET Salary 2026, Check Job Responsibility, Perks and Allowance. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Economic Times",
+      "body": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 7 hours ago"
+        "Source: The Economic Times",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-4130174152162261977",
+      "category": "Governance & Schemes Desk",
+      "title": "Telangana Focuses on Skilling, Technical Education",
+      "tag": "CONFIRMED",
+      "sources": "Deccan Chronicle",
+      "body": "Telangana Focuses on Skilling, Technical Education. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Deccan Chronicle",
+        "Update: 19 hours ago"
       ]
     }
   ]
