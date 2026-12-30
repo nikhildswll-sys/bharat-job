@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-programme-officer-shamli-30-12-2630-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "District Programme Officer, Shamli",
+        "post_name": "District Programme Officer, Shamli Vacancy 2026 - 176 Anganwadi Worker (Karyakatri), Anganwadi Helper (Sahayika) PostsDistrict Programme Officer, Shamli Vacancy 2026",
+        "vacancies": "Anganwadi Worker (Karyakatri), Anganwadi Helper (Sahayika) – 176 PostsAge: 18-35",
+        "qualification": "176 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1798614268.pdf",
+        "apply_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1798614268.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-cmo-ghazipur-29-12-2629-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -552,23 +569,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, DNB",
         "notification_url": "https://esic.gov.in/attachments/recruitmentfile/Request_for_Senior_Resident_Interview_Advertisement_Esic_MC_amp_Hospital_Noida_1797493589.pdf",
         "apply_url": "https://esic.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-upsrlm-17-12-2617-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "17/12/2617/12/2026",
-        "title": "UPSRLM",
-        "post_name": "UPSRLM Vacancy 2026 - 63 DEO, Account Assistant and More PostsUPSRLM Vacancy 2026",
-        "vacancies": "DEO, Account Assistant and More – 63 Posts",
-        "qualification": "63 Posts",
-        "last_date": "-",
-        "notification_url": "https://srlm.up.gov.in/site/writereaddata/UploadNews/pdf/UPSRLMVacancyNotification4th.pdf",
-        "apply_url": "http://www.srlm.up.gov.in",
         "status": "Application Open"
     },
     {
@@ -1331,9 +1331,9 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "PSTCL Vacancy 2026 - 637 ASSA, JE and LDC PostsPSTCL Vacancy 2026",
         "vacancies": "ASSA, JE and LDC – 637 Posts",
         "qualification": "637 Posts",
-        "last_date": "Graduate, ITI",
-        "notification_url": "https://sssb.punjab.gov.in",
-        "apply_url": "https://sssb.punjab.gov.in",
+        "last_date": "Any Graduate, Diploma, ITI",
+        "notification_url": "https://pstcl.org/PDF/rec/2017_O/2026123011044923.pdf",
+        "apply_url": "https://pstcl.org/PDF/rec/2017_O/2026123011044923.pdf",
         "status": "Application Open"
     },
     {

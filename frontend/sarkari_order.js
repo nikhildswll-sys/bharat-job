@@ -1,14 +1,14 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "up-cm-kamal-yojana",
     "rrb-group-d-2027",
-    "uptet-2027-feb-exam",
-    "uksssc-police-constable-2026",
     "upsrtc-bus-conductor-2027",
     "up-police-constable",
+    "uptet-2027-feb-exam",
+    "uksssc-police-constable-2026",
+    "rrc-ser-apprentice-2027",
+    "up-cm-kamal-yojana",
     "assam-rifles-technical-tradesman-2026",
-    "rrc-wr-apprentice-2027",
     "up-police-sub-inspector-dec26",
     "bpsc-aedo-nov26",
     "sbi-sco-rajbhasha-adhikari-2026",
@@ -53,8 +53,8 @@ window.SARKARI_SLUG_ORDER = {
     "railway-rrb-station-master-2026"
   ],
   "results": [
-    "rrb-technician-02-2024",
     "rrb-alp-2026",
+    "rrb-technician-02-2024",
     "upsssc-pet-2026",
     "isro-2026",
     "upsc-cds-ii-2025",

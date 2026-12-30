@@ -111,7 +111,15 @@
   "selection_procedure": "Computer Based Test (CBT-1) Physical Efficiency Test Document Verification Medical Examination",
   "important_links": {
     "apply_online": [],
-    "download_notification": [],
+    "download_notification": [
+      {
+        "label": "Check Short Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1798608896046102026Level1-IndicativeNotice.pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      }
+    ],
     "download_admit_card": [],
     "download_answer_key": [],
     "download_result": [],
@@ -132,15 +140,7 @@
         "is_official_portal": true
       }
     ],
-    "other_links": [
-      {
-        "label": "Check Short Notice",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Railway-RRB-Group-D-Short-Notice.jpg",
-        "is_pdf": false,
-        "is_official_portal": false
-      }
-    ]
+    "other_links": []
   },
   "all_links": [
     {
@@ -166,10 +166,10 @@
     },
     {
       "label": "Check Short Notice",
-      "text": "Click Here",
-      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Railway-RRB-Group-D-Short-Notice.jpg",
-      "is_pdf": false,
-      "is_official_portal": false
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1798608896046102026Level1-IndicativeNotice.pdf/examsDocuments",
+      "is_pdf": true,
+      "is_official_portal": true
     },
     {
       "label": "RRB Group D Official Website",
