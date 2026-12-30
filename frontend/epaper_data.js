@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5959489962784309075",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6882225131439476541",
+      "id": "art-top-8311659305766587581",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager-Design and Development Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GeM Manager-Design and Development Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-63007245865621810",
+      "id": "art-top-777963764020340826",
       "category": "Jobs & Recruitment Desk",
       "title": "GeM Manager - Architect Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GeM Manager - Architect Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4649189970477343960",
+      "id": "art-top-920245377413335055",
       "category": "Jobs & Recruitment Desk",
       "title": "RITES Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RITES Engineer Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 minutes ago",
+        "Reported: 13 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4975070667623001158",
+      "id": "art-top-7724571187774987328",
       "category": "Jobs & Recruitment Desk",
       "title": "Rubber Board Secretary (Level 12) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +293,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Rubber Board Secretary (Level 12) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1506094375197278066",
+      "id": "art-top-5003480731999075016",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SJD Kerala Recruitment 2026 – Apply Offline for 23 Clerk, Program Officer and More Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SJD Kerala Recruitment 2026 – Apply Offline for 23 Clerk, Program Officer and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 19 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8451942935224630530",
       "category": "Jobs & Recruitment Desk",
       "title": "CCI Recruitment 2026 – Walk-in for 2 Consultant Posts",
       "tag": "CONFIRMED",
@@ -324,56 +324,32 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6517893138078358699",
+      "id": "art-top-2878061238817749792",
       "category": "Jobs & Recruitment Desk",
-      "title": "SJD Kerala Recruitment 2026 – Apply Offline for 23 Clerk, Program Officer and More Posts",
+      "title": "District Social Welfare Office, Theni Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "SJD Kerala Recruitment 2026 – Apply Offline for 23 Clerk, Program Officer and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "District Social Welfare Office, Theni Recruitment 2026: 3 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4737004305737445608",
+      "id": "art-edt-1888257496466460521",
       "category": "Admit Cards & Exam Desk",
-      "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
+      "title": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link",
       "tag": "REPORTED",
       "sources": "Careers360",
-      "body": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "ITI CBT Exam Admit Card: ITI Back Paper Hall Ticket Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Careers360",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-1757543389770279252",
-      "category": "Admit Cards & Exam Desk",
-      "title": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 13 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-8702190430408486925",
-      "category": "Admit Cards & Exam Desk",
-      "title": "RRB NTPC UG Admit Card 2026 OUT: Get Direct Link to Download CEN 07/2026 Undergraduate Hall Ticket Here",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "RRB NTPC UG Admit Card 2026 OUT: Get Direct Link to Download CEN 07/2026 Undergraduate Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-7256366747748273277",
+      "id": "art-edt-1774719707016346124",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -385,7 +361,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4811823062909937488",
+      "id": "art-edt-3503291101570668927",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB NTPC UG Admit Card 2026 OUT: Get Direct Link to Download CEN 07/2026 Undergraduate Hall Ticket Here",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC UG Admit Card 2026 OUT: Get Direct Link to Download CEN 07/2026 Undergraduate Hall Ticket Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8640482549834354716",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Published: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-edt-445674316909836176",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket",
       "tag": "REPORTED",
@@ -393,35 +393,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVS Admit Card 2026 OUT, Download TGT, PGT and Principal Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-4086556993353383886",
+      "id": "art-edt-4247834074347966931",
       "category": "Admit Cards & Exam Desk",
-      "title": "JEE Main 2027 Session I exam: NTA to release city intimation notification; check details",
+      "title": "Bihar Board Inter Practical Exam 2027: Admit cards out",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "JEE Main 2027 Session I exam: NTA to release city intimation notification; check details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Indian Express",
+      "body": "Bihar Board Inter Practical Exam 2027: Admit cards out. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 1 hour ago"
+        "Source: The Indian Express",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-8172813545726602604",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc steps up disability inclusion, women's career push",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India Inc steps up disability inclusion, women's career push. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-853227936162555897",
+      "id": "art-eco-5232644099654197056",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts jobs at risk in India: Trade body",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1812190894431727048",
+      "id": "art-eco-2937113035174429341",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc steps up disability inclusion, women's career push",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India Inc steps up disability inclusion, women's career push. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8107476296950114939",
       "category": "Economy & Industry Hiring",
       "title": "India's 2027 Jobs: Labour Codes, AI Skilling, Worker Concerns",
       "tag": "REPORTED",
@@ -445,19 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6856127678455163657",
-      "category": "Economy & Industry Hiring",
-      "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
-      "tag": "REPORTED",
-      "sources": "Global South Opportunities",
-      "body": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Global South Opportunities",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-777077329299226262",
+      "id": "art-eco-6919292471941007274",
       "category": "Economy & Industry Hiring",
       "title": "How AI and silent layoffs reshaped India's hiring landscape in 2026",
       "tag": "REPORTED",
@@ -469,7 +457,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-71638963128578877",
+      "id": "art-eco-3844140513085958002",
+      "category": "Economy & Industry Hiring",
+      "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
+      "tag": "REPORTED",
+      "sources": "Global South Opportunities",
+      "body": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Global South Opportunities",
+        "Timeline: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2383434461492382258",
       "category": "Economy & Industry Hiring",
       "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5924984284834776352",
+      "id": "art-gov-9039442960756032160",
       "category": "Governance & Schemes Desk",
-      "title": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
-      "sources": "The New Indian Express",
-      "body": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The New Indian Express",
-        "Update: 2 hours ago"
+        "Source: Adda247",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-7181452285853140357",
+      "id": "art-gov-3239802123132768620",
       "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
+      "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
       "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Press Information Bureau",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-7012640551285288896",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha Youth Policy 2027: Government plans digital platform, career centres and entrepreneurship support",
-      "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Odisha Youth Policy 2027: Government plans digital platform, career centres and entrepreneurship support. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Times of India",
-        "Update: 34 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-8418921945809430698",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Focuses on Skilling, Technical Education",
-      "tag": "CONFIRMED",
-      "sources": "Deccan Chronicle",
-      "body": "Telangana Focuses on Skilling, Technical Education. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Deccan Chronicle",
-        "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5581110796885431146",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab government puts jobs and skills at centre of youth development agenda",
-      "tag": "CONFIRMED",
-      "sources": "Livemint",
-      "body": "Punjab government puts jobs and skills at centre of youth development agenda. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Livemint",
+        "Source: Jagran Josh",
         "Update: 20 hours ago"
       ]
     },
     {
-      "id": "art-gov-5470427743846703279",
+      "id": "art-gov-7086708732065766459",
       "category": "Governance & Schemes Desk",
-      "title": "Rekha Gupta: Delhi will soon have career centres for youth",
+      "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",
-      "sources": "The Statesman",
-      "body": "Rekha Gupta: Delhi will soon have career centres for youth. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Statesman",
+        "Source: Jagran Josh",
         "Update: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8938180766298883610",
+      "category": "Governance & Schemes Desk",
+      "title": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JKSSB JE Civil Recruitment 2026: Last Date To Apply Online For 458 Posts Extended Till 8 January, Check Eligibility Criteria and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-1502284248375349025",
+      "category": "Governance & Schemes Desk",
+      "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8194794280475485046",
+      "category": "Governance & Schemes Desk",
+      "title": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "GSSSB Accountant Result 2026 OUT: Download Prelims Merit List PDF at gsssb.gujarat.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 18 hours ago"
       ]
     }
   ]

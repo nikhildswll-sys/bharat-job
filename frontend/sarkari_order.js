@@ -53,10 +53,10 @@ window.SARKARI_SLUG_ORDER = {
     "ctet-december-2024"
   ],
   "results": [
+    "rrb-technician-02-2024",
     "rrb-alp-2026",
     "sbi-po-2026",
     "drdo-ceptam-11",
-    "rrb-technician-result",
     "upsssc-junior-assistant-2026",
     "upsssc-junior-analyst-food-result-2025",
     "upcisb-cooperative-bank-2026",
