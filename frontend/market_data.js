@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "31 Dec 2026 | 02:51 AM IST",
+    "timestamp": "31 Dec 2026 | 03:01 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,9 +61,9 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 99.28,
-            "change": "-0.14",
-            "percent": "-0.14%",
+            "rate": 99.29,
+            "change": "-0.13",
+            "percent": "-0.13%",
             "is_up": false
         },
         {
@@ -81,25 +81,25 @@ window.ROZGAR_MARKET = {
             "symbol": "د.إ",
             "rate": 25.45,
             "change": "+0.03",
-            "percent": "+0.12%",
+            "percent": "+0.11%",
             "is_up": true
         },
         {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.88,
-            "change": "-0.07",
-            "percent": "-0.11%",
+            "rate": 64.91,
+            "change": "-0.05",
+            "percent": "-0.07%",
             "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.61,
-            "change": "-0.24",
-            "percent": "-0.39%",
+            "rate": 60.62,
+            "change": "-0.23",
+            "percent": "-0.38%",
             "is_up": false
         },
         {
@@ -107,7 +107,7 @@ window.ROZGAR_MARKET = {
             "code": "SGD",
             "symbol": "S$",
             "rate": 71.91,
-            "change": "-0.04",
+            "change": "-0.05",
             "percent": "-0.06%",
             "is_up": false
         },
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹121,980",
-            "raw_price": 121980.0,
+            "price": "₹122,030",
+            "raw_price": 122030.0,
             "percent": "-0.89%",
             "is_up": false
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹111,730",
-            "raw_price": 111730.0,
+            "price": "₹111,780",
+            "raw_price": 111780.0,
             "percent": "-0.89%",
             "is_up": false
         },
