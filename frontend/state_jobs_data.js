@@ -343,7 +343,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_date": "30/12/2630/12/2026",
         "title": "District Programme Officer, Barabanki",
         "post_name": "District Programme Officer, Barabanki Vacancy 2026 - 439 Anganwadi Sahayika PostsDistrict Programme Officer, Barabanki Anganwadi Sahayika Vacancy 2026",
-        "vacancies": "Anganwadi Sahayika – 439 Posts",
+        "vacancies": "Anganwadi Sahayika – 439 PostsAge: 18-35",
         "qualification": "439 Posts",
         "last_date": "10TH",
         "notification_url": "https://upanganwadibharti.in/helper-v2/uploadOrder/ordercopy1798615082.pdf",
