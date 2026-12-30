@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "ICAR Technical Assistant Recruitment 2026 – 1393 Posts, Last Date Extended",
+    "title": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Your Exam City and Exam Date",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 30 December 2026",
-    "content": "ICAR Technical Assistant Recruitment 2026 – 1393 Posts, Last Date Extended. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Adda247 • 30 December 2026",
+    "content": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Your Exam City and Exam Date. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,170 +246,170 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4990300037315829861",
+      "id": "art-top-68064430530369284",
       "category": "Jobs & Recruitment Desk",
-      "title": "NIPER Ahmedabad Research Associate (RA) III Recruitment 2026: Apply Online",
+      "title": "RRB NTPC Undergraduate (UG) Admit Card 2026-27 Out for 2 January, Direct Download link",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NIPER Ahmedabad Research Associate (RA) III Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC Undergraduate (UG) Admit Card 2026-27 Out for 2 January, Direct Download link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Source: Career Power",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6733529551237520656",
+      "id": "art-top-8217413551631877667",
       "category": "Jobs & Recruitment Desk",
-      "title": "PGICH Recruitment 2026 – Apply Offline for 2 Chief Nursing Officer, Nursing Superintendent Posts",
+      "title": "RRB ALP CBT 1 Result 2026 Announced Along With Cutoffs; Check List of Qualified Candidates",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PGICH Recruitment 2026 – Apply Offline for 2 Chief Nursing Officer, Nursing Superintendent Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Telegraph India",
+      "body": "RRB ALP CBT 1 Result 2026 Announced Along With Cutoffs; Check List of Qualified Candidates. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Source: Telegraph India",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3354078538954584329",
+      "id": "art-top-19954706925328806",
       "category": "Jobs & Recruitment Desk",
-      "title": "HBCH&RC Muzaffarpur Recruitment 2026: Walk-in for 52 Vacancies",
+      "title": "SSC Selection Post Phase 14 Result 2026 Soon, Level-wise Merit List PDF at ssc.gov.in",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HBCH&RC Muzaffarpur Recruitment 2026: Walk-in for 52 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "SSC Selection Post Phase 14 Result 2026 Soon, Level-wise Merit List PDF at ssc.gov.in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Source: Career Power",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3020281363001456604",
+      "id": "art-top-698936218731064764",
       "category": "Jobs & Recruitment Desk",
-      "title": "NERAMAC Field Executive Recruitment 2026: 2 Posts, Apply Online",
+      "title": "RRB NTPC Graduate Exam Analysis 2026 (Dec 29): Check Shift-Wise Difficulty Level, Good Attempts & Me",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NERAMAC Field Executive Recruitment 2026: 2 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Shiksha.com",
+      "body": "RRB NTPC Graduate Exam Analysis 2026 (Dec 29): Check Shift-Wise Difficulty Level, Good Attempts & Me. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Source: Shiksha.com",
+        "Reported: Yesterday",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6770303401934492398",
+      "id": "art-top-2931316975694598814",
       "category": "Jobs & Recruitment Desk",
-      "title": "NLSIU Executive Recruitment 2026 – Apply Online",
+      "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "NLSIU Executive Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8088171157743929837",
-      "category": "Jobs & Recruitment Desk",
-      "title": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "PSTCL Recruitment 2026-27 – Apply Online for 637 ASSA, JE and LDC Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Adda247",
         "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-973520746881770829",
+      "id": "art-top-7461314611976982138",
       "category": "Jobs & Recruitment Desk",
-      "title": "CSIR CFTRI Project Associate I Recruitment 2026 – Apply Online",
+      "title": "PSTCL LDC Recruitment 2026 Notification Out For 100 Posts, Apply Online",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSIR CFTRI Project Associate I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "PSTCL LDC Recruitment 2026 Notification Out For 100 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Source: Adda247",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-1324251637976161250",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "id": "art-top-2306127098719996622",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB Technician Admit Card 2026, CBT Held 6-9 October, Grade 1 Result Out",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "RRB Technician Admit Card 2026, CBT Held 6-9 October, Grade 1 Result Out. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: Careers360",
-        "Published: 4 hours ago"
+        "Source: Career Power",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-713295172458059656",
+      "id": "art-edt-4364642552778868868",
       "category": "Admit Cards & Exam Desk",
-      "title": "BSEB Inter Practical Admit Card 2027 Out: Download Here",
+      "title": "Public Spending on Health and Education in India: Jobs, GDP",
       "tag": "REPORTED",
-      "sources": "Sakshi Education",
-      "body": "BSEB Inter Practical Admit Card 2027 Out: Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "Public Spending on Health and Education in India: Jobs, GDP. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Sakshi Education",
-        "Published: 4 hours ago"
+        "Source: StudyIQ",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-4268005383398704832",
+      "id": "art-edt-1373568433660026508",
       "category": "Admit Cards & Exam Desk",
-      "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
+      "title": "Important International Conventions on Civil Aviation",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "GK Today",
+      "body": "Important International Conventions on Civil Aviation. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
+        "Source: GK Today",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-492927184462818879",
+      "category": "Admit Cards & Exam Desk",
+      "title": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable",
+      "tag": "REPORTED",
+      "sources": "PW",
+      "body": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: PW",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-2273736433930005806",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Outcome-Based Budgeting: Aligning State Budgets with SDGs",
+      "tag": "REPORTED",
+      "sources": "StudyIQ",
+      "body": "Outcome-Based Budgeting: Aligning State Budgets with SDGs. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: StudyIQ",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-9060646406687716243",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule",
+      "tag": "REPORTED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-3562412234393337903",
-      "category": "Admit Cards & Exam Desk",
-      "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
+      "id": "art-eco-2821271722398943604",
+      "category": "Economy & Industry Hiring",
+      "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
       "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "Army Cadet College January 2027 Exam Admit Card Released, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "The Financial Express",
+      "body": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
-        "Published: Yesterday"
+        "Source: The Financial Express",
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-1583066105693397324",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Published: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6040906791695522094",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CBSE Admit Card 2027: Practical Admit Card Expected Soon at cbse.gov.in; Check Exam Dates. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-4104812872852002362",
+      "id": "art-eco-8071073634054469672",
       "category": "Economy & Industry Hiring",
       "title": "More data centres, fewer jobs? India’s 2027 dilemma",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1030771570607672462",
+      "id": "art-eco-2926738120963671595",
       "category": "Economy & Industry Hiring",
       "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The New Indian Express",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-4154862646843742431",
+      "id": "art-eco-4743018366100299986",
       "category": "Economy & Industry Hiring",
       "title": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Hindu",
-        "Timeline: 53 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-8405733459930760648",
+      "id": "art-eco-8419119536347323180",
       "category": "Economy & Industry Hiring",
       "title": "AI might displace 15-20L tech jobs in India by 2031",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI might displace 15-20L tech jobs in India by 2031. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NewsBytes",
-        "Timeline: 3 minutes ago"
+        "Timeline: 13 minutes ago"
       ]
     },
     {
-      "id": "art-eco-8349688007083066889",
+      "id": "art-eco-7317948244227561486",
       "category": "Economy & Industry Hiring",
       "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
       "tag": "REPORTED",
@@ -465,91 +465,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Today",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6066173612610873613",
-      "category": "Economy & Industry Hiring",
-      "title": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "Labour codes, AI-led skilling to shape India's jobs agenda in 2027 amid worker concerns. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld",
         "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3352811455075289704",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship",
-      "tag": "CONFIRMED",
-      "sources": "The New Indian Express",
-      "body": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4833941909456659063",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha Youth Policy 2027: Youth mission to focus on Education, jobs and startups; Check key proposals",
-      "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "Odisha Youth Policy 2027: Youth mission to focus on Education, jobs and startups; Check key proposals. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Education Times",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4392355781461072944",
-      "category": "Governance & Schemes Desk",
-      "title": "Empowering Youth, Transforming India",
-      "tag": "CONFIRMED",
-      "sources": "Press Information Bureau",
-      "body": "Empowering Youth, Transforming India. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Press Information Bureau",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-2872834180273543758",
-      "category": "Governance & Schemes Desk",
-      "title": "Odisha Youth Policy 2027: Government plans digital platform, career centres and entrepreneurship support",
-      "tag": "CONFIRMED",
-      "sources": "The Times of India",
-      "body": "Odisha Youth Policy 2027: Government plans digital platform, career centres and entrepreneurship support. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Times of India",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4418202093590293350",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics",
-      "tag": "CONFIRMED",
-      "sources": "The Economic Times",
-      "body": "Punjab youth first: Mann government provides 77,149 jobs, opens 1,512 Aam Aadmi Clinics. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4130174152162261977",
-      "category": "Governance & Schemes Desk",
-      "title": "Telangana Focuses on Skilling, Technical Education",
-      "tag": "CONFIRMED",
-      "sources": "Deccan Chronicle",
-      "body": "Telangana Focuses on Skilling, Technical Education. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Deccan Chronicle",
-        "Update: 19 hours ago"
       ]
     }
   ]

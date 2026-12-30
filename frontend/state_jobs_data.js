@@ -1099,6 +1099,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-idemi-30-12-2630-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "IDEMI",
+        "post_name": "IDEMI Vacancy 2026 - 33 Fitter, Carpenter and More PostsIDEMI Vacancy 2026",
+        "vacancies": "Fitter, Carpenter and More – 33 PostsPay: ₹9,600-10,560 a month",
+        "qualification": "33 Posts",
+        "last_date": "ITI",
+        "notification_url": "https://idemi.org/assets/downloads/Engagement%20of%20Trade%20Apprentices%20in%20IDEMI,%20Mumbai%2015012027.pdf",
+        "apply_url": "https://www.apprenticeshipindia.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-mssidc-29-12-2629-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1317,23 +1334,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "CA, ICWA",
         "notification_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
         "apply_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-sub-divisional-magistrate-office-pa-20-12-2620-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "20/12/2620/12/2026",
-        "title": "Sub-Divisional Magistrate Office, Pachora",
-        "post_name": "Sub-Divisional Magistrate Office, Pachora Vacancy 2026 - 35 Police Patil PostsSub-Divisional Magistrate Office, Pachora Police Patil Vacancy 2026",
-        "vacancies": "Police Patil – 35 PostsAge: 25-45",
-        "qualification": "35 Posts",
-        "last_date": "10TH",
-        "notification_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
-        "apply_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
         "status": "Application Open"
     },
     {
