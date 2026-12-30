@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-831514938201813381",
+      "id": "art-top-4985543333791242703",
       "category": "Jobs & Recruitment Desk",
       "title": "SJHIFM Recruitment 2026: 9 State Programme Officer & Team Lead Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SJHIFM Recruitment 2026: 9 State Programme Officer & Team Lead Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6999100652721286331",
+      "id": "art-top-1915392602846835837",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OSSSC Recruitment 2026: 1712 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "OSSSC Recruitment 2026: 1712 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6771140987217521001",
       "category": "Jobs & Recruitment Desk",
       "title": "NIPER Ahmedabad Research Associate III Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-355524830128169371",
+      "id": "art-top-3863994364183471821",
       "category": "Jobs & Recruitment Desk",
       "title": "OSSSC Pharmacy Officer Recruitment 2026 – Apply Online for 1108 Posts",
       "tag": "CONFIRMED",
@@ -285,12 +298,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4784806025137815507",
+      "id": "art-top-7310734640027142525",
       "category": "Jobs & Recruitment Desk",
-      "title": "APHC Recruitment 2026: 54 Vacancies, Apply Online",
+      "title": "AP High Court Field Assistant Recruitment 2026 – Apply Online for 85 Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "APHC Recruitment 2026: 54 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AP High Court Field Assistant Recruitment 2026 – Apply Online for 85 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 1 hour ago",
@@ -298,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3273849572011395653",
+      "id": "art-top-1430675319212182234",
+      "category": "Jobs & Recruitment Desk",
+      "title": "APHC Recruitment 2026: 54 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "APHC Recruitment 2026: 54 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6024777050552814305",
       "category": "Jobs & Recruitment Desk",
       "title": "PGICH Recruitment 2026 – Apply Offline for 2 Chief Nursing Officer, Nursing Superintendent Posts",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5021327715231570717",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KGMU Recruitment 2026: 3 Vacancies, Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KGMU Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-482609117401689774",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APHC Process Server Recruitment 2026 – Apply Online for 213 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APHC Process Server Recruitment 2026 – Apply Online for 213 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5120720871429358377",
+      "id": "art-edt-839630671343729200",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7734259656408558007",
+      "id": "art-edt-6889017957671217538",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Mains 2027 Exam Centre or City - What will Be Mentioned on City Slip?",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5115838501037325502",
+      "id": "art-edt-8526660580748872344",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5675388204933585746",
+      "id": "art-edt-1765195586918725072",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5016466342512202299",
+      "id": "art-edt-2299032263931043787",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8139368912919120320",
+      "id": "art-edt-4066270863072449055",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-7026094581616979596",
+      "id": "art-eco-3026343255174674656",
       "category": "Economy & Industry Hiring",
       "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
       "tag": "REPORTED",
@@ -421,67 +421,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5568466790631367995",
+      "id": "art-eco-8601346066314167172",
       "category": "Economy & Industry Hiring",
-      "title": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa",
+      "title": "More data centres, fewer jobs? India’s 2027 dilemma",
       "tag": "REPORTED",
       "sources": "The Economic Times",
-      "body": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "More data centres, fewer jobs? India’s 2027 dilemma. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 5 hours ago"
+        "Timeline: 8 hours ago"
       ]
     },
     {
-      "id": "art-eco-1733232336845687520",
+      "id": "art-eco-1091870892633878313",
       "category": "Economy & Industry Hiring",
-      "title": "IIT graduate earns 10 times her father's salary, but says his Railway job was better",
+      "title": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government",
       "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "IIT graduate earns 10 times her father's salary, but says his Railway job was better. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "ETHRWorld",
+      "body": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: India Today",
+        "Source: ETHRWorld",
         "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-4079531834438814862",
+      "id": "art-eco-8682788372080139247",
       "category": "Economy & Industry Hiring",
-      "title": "Minimum Salary Changes Announced",
+      "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
-      "sources": "Fragomen",
-      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The New Indian Express",
+      "body": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Fragomen",
-        "Timeline: 15 hours ago"
+        "Source: The New Indian Express",
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-2142088150831347546",
+      "id": "art-eco-4225886443281193643",
       "category": "Economy & Industry Hiring",
-      "title": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy",
+      "title": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Statesman",
+      "body": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Education Times",
+        "Source: The Statesman",
         "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-6847896857597356083",
+      "id": "art-eco-2049110755345746753",
       "category": "Economy & Industry Hiring",
-      "title": "Budget 2027: Graduating In 2027? Here's What The Job Market Really Looks Like",
+      "title": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
       "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "Budget 2027: Graduating In 2027? Here's What The Job Market Really Looks Like. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Hindu",
+      "body": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: Yesterday"
+        "Source: The Hindu",
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-9091255629842094189",
+      "id": "art-gov-5857320483445906428",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8438465123502859979",
+      "id": "art-gov-6741753411125036558",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8934229988183264415",
+      "id": "art-gov-7240340212393198137",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-9012372025986925626",
+      "id": "art-gov-7335832267825220952",
       "category": "Governance & Schemes Desk",
       "title": "PSEB Date Sheet 2027 Out for Class 8, 10, 12: Punjabi Paper on April 3 Falls in JEE Main Window",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5944637666121958099",
+      "id": "art-gov-7915088425001970643",
       "category": "Governance & Schemes Desk",
       "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9014736277134387870",
+      "id": "art-gov-5644342957538797710",
       "category": "Governance & Schemes Desk",
       "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
       "tag": "CONFIRMED",

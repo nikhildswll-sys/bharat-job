@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 11
+        "count": 12
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -569,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Graduate, B.Com, Diploma, PG Diploma",
         "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
         "apply_url": "https://uppbpb.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-hbch-rc-30-12-2630-12-2026",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "HBCH&RC",
+        "post_name": "HBCH&RC Vacancy 2026 - 62 Pharmacist, Medical Officer and More PostsHBCH&RC Vacancy 2026",
+        "vacancies": "Pharmacist, Medical Officer and More – 62 Posts",
+        "qualification": "62 Posts",
+        "last_date": "MBBS, MS/MD, DNB, DM, B.Pharma, Diploma",
+        "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=ibdtvAtgTTq7gPq489FZrQ==",
+        "apply_url": "https://tmc.gov.in",
         "status": "Application Open"
     },
     {
