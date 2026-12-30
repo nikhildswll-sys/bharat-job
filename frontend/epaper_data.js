@@ -246,20 +246,33 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1790656637624735348",
+      "id": "art-top-1704157391575474662",
       "category": "Jobs & Recruitment Desk",
-      "title": "Raiganj University Junior Research Fellow (JRF) Recruitment 2026: Apply Online",
+      "title": "Tripura ICA Young Professional Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Raiganj University Junior Research Fellow (JRF) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "Tripura ICA Young Professional Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 10 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1076468865603819852",
+      "id": "art-top-7387614334207545079",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Raiganj University Junior Research Fellow Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Raiganj University Junior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1887398842558581553",
       "category": "Jobs & Recruitment Desk",
       "title": "MPA Sr Accounts Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,20 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-332170879831722517",
+      "id": "art-top-8263932752973235377",
       "category": "Jobs & Recruitment Desk",
-      "title": "NHIDCL Recruitment 2026 – Apply Online for 13 Senior Expert, Expert Posts",
+      "title": "IAV Accountant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NHIDCL Recruitment 2026 – Apply Online for 13 Senior Expert, Expert Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IAV Accountant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4695148009045607098",
+      "id": "art-top-3452599214421662395",
       "category": "Jobs & Recruitment Desk",
       "title": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5605626937876707416",
+      "id": "art-top-4637688359301193810",
       "category": "Jobs & Recruitment Desk",
       "title": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts",
       "tag": "CONFIRMED",
@@ -311,20 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6188705391463645220",
-      "category": "Jobs & Recruitment Desk",
-      "title": "OPTCL Chief General Manager Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "OPTCL Chief General Manager Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6114067871849586639",
+      "id": "art-top-148703848584574999",
       "category": "Jobs & Recruitment Desk",
       "title": "OSSSC Pharmacy Officer Recruitment 2026 – Apply Online for 1108 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5018330627232705390",
+      "id": "art-edt-1360366062288938196",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2023628958146415295",
+      "id": "art-edt-737579775814637999",
       "category": "Admit Cards & Exam Desk",
       "title": "CBSE Private Candidate Admit Card 2027 (Class 10, 12): Release Date & Steps to Download",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-870566127988514286",
+      "id": "art-edt-5440622958296597361",
       "category": "Admit Cards & Exam Desk",
       "title": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 12 hours ago"
+        "Published: 13 hours ago"
       ]
     },
     {
-      "id": "art-edt-4559035664283656420",
+      "id": "art-edt-9017878237259629106",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3916409618277331518",
+      "id": "art-edt-56014951524095388",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2229410219955337199",
+      "id": "art-edt-92313738855777725",
       "category": "Admit Cards & Exam Desk",
       "title": "TNPSC Group 4 hall ticket 2027 out; check steps and direct link to download admit card here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-253975953815404537",
+      "id": "art-eco-6818442667900110621",
       "category": "Economy & Industry Hiring",
       "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1797337511532117739",
+      "id": "art-eco-1579422866287730934",
       "category": "Economy & Industry Hiring",
       "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1988083552743670121",
+      "id": "art-eco-2202392380083790444",
       "category": "Economy & Industry Hiring",
       "title": "India plans policy roadmap to bring senior citizens back to work",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India plans policy roadmap to bring senior citizens back to work. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 45 minutes ago"
+        "Timeline: 55 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1718225931403380387",
+      "id": "art-eco-4623557224941130009",
       "category": "Economy & Industry Hiring",
       "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
@@ -457,31 +457,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9216974945598034815",
+      "id": "art-eco-7221711839578907841",
       "category": "Economy & Industry Hiring",
-      "title": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government",
+      "title": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt",
       "tag": "REPORTED",
-      "sources": "ANI News",
-      "body": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Statesman",
+      "body": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ANI News",
+        "Source: The Statesman",
         "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-3429673015688546197",
+      "id": "art-eco-5013801823068604690",
       "category": "Economy & Industry Hiring",
-      "title": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’",
+      "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
       "tag": "REPORTED",
-      "sources": "The Hindu",
-      "body": "‘GCCs drive one-third of tech jobs as India’s workforce grows 4.3%’. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Business Today",
+      "body": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Hindu",
-        "Timeline: 6 hours ago"
+        "Source: Business Today",
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-2051744436251257002",
+      "id": "art-gov-2075498084538221007",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 9 hours ago"
+        "Update: 10 hours ago"
       ]
     },
     {
-      "id": "art-gov-5255292046602180418",
+      "id": "art-gov-8629396448475014730",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4675878275195140164",
+      "id": "art-gov-7688828379568519193",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-20150471844258943",
+      "id": "art-gov-8076583094475654347",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3268285963520602411",
+      "id": "art-gov-5625623310923983468",
       "category": "Governance & Schemes Desk",
       "title": "PSEB Date Sheet 2027 Out for Class 8, 10, 12: Punjabi Paper on April 3 Falls in JEE Main Window",
       "tag": "CONFIRMED",
@@ -537,19 +537,19 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PSEB Date Sheet 2027 Out for Class 8, 10, 12: Punjabi Paper on April 3 Falls in JEE Main Window. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 6 hours ago"
+        "Update: 7 hours ago"
       ]
     },
     {
-      "id": "art-gov-697661595741328620",
+      "id": "art-gov-2539339365753139489",
       "category": "Governance & Schemes Desk",
-      "title": "RRB ALP Result 2026 Out: Cut-Off, CBT 2 on February 2-3",
+      "title": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "RRB ALP Result 2026 Out: Cut-Off, CBT 2 on February 2-3. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "MSME Africa",
+      "body": "CDCFIB 30,000 Recruitment: Physical Documentation Begins Today as FG Targets 90,000 More Paramilitary Recruits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 13 hours ago"
+        "Source: MSME Africa",
+        "Update: Yesterday"
       ]
     }
   ]
