@@ -836,7 +836,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_date": "30/12/2630/12/2026",
         "title": "MPPSC",
         "post_name": "MPPSC Vacancy 2026 - 72 Mining Inspector PostsMPPSC Mining Inspector Vacancy 2026",
-        "vacancies": "Mining Inspector – 72 Posts",
+        "vacancies": "Mining Inspector – 72 PostsPay: ₹28,700-91,300 a month",
         "qualification": "72 Posts",
         "last_date": "Diploma",
         "notification_url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt__Mining_Inspector__2027_Dated_30_12_2026.pdf",
