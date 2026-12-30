@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 10
+        "count": 11
     }
 };
 
@@ -1487,6 +1487,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.B.A, BCA, B.Com, B.Sc",
         "notification_url": "https://ranchiuniversity.ac.in/assets/notification/advertisement-online-applications-graduate-apprenticeship-training-ranchi-university.pdf",
         "apply_url": "https://ranchiuniversity.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-aiims-rishikesh-30-12-2630-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "30/12/2630/12/2026",
+        "title": "AIIMS Rishikesh",
+        "post_name": "AIIMS Rishikesh Vacancy 2026 - 30 Tutor/Demonstrator PostsAIIMS Rishikesh Tutor/Demonstrator Vacancy 2026",
+        "vacancies": "Tutor/Demonstrator – 30 Posts",
+        "qualification": "30 Posts",
+        "last_date": "MBBS, Post Graduate",
+        "notification_url": "https://aiimsrishikesh.edu.in/images/upload_documents/Final%20Advt%20Tutor-Demonstrator%20of%20AIIMS%20Rishikesh-upldate%2030122026.pdf",
+        "apply_url": "https://aiimsrishikesh.edu.in",
         "status": "Application Open"
     },
     {
