@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "OSSSC Pharmacist Officer Recruitment 2027 Notification Out For 1108 Posts, Apply Online",
+    "title": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Your Exam City and Exam Date",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "Adda247 • 01 January 2027",
-    "content": "OSSSC Pharmacist Officer Recruitment 2027 Notification Out For 1108 Posts, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "RRB NTPC UG City Intimation Slip 2026-27 Out, Check Your Exam City and Exam Date. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,98 +246,98 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6557402862172346277",
+      "id": "art-top-1052143410114951047",
       "category": "Jobs & Recruitment Desk",
-      "title": "District Health Society, Tiruvannamalai Recruitment 2027: 31 Posts, Offline Form",
+      "title": "RRB NTPC Undergraduate (UG) Admit Card 2026-27 Out for 2 and 4 January Exams, Direct Download Link",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Health Society, Tiruvannamalai Recruitment 2027: 31 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB NTPC Undergraduate (UG) Admit Card 2026-27 Out for 2 and 4 January Exams, Direct Download Link. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Career Power",
         "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8979299285872212456",
+      "id": "art-top-5994462387274006393",
       "category": "Jobs & Recruitment Desk",
-      "title": "HSSC Group C Posts (CET Phase-II) Recruitment 2027: Apply Online",
+      "title": "Top 10 Upcoming Government Jobs for Graduates in 2027, Check Latest Opportunities",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "HSSC Group C Posts (CET Phase-II) Recruitment 2027: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "PW",
+      "body": "Top 10 Upcoming Government Jobs for Graduates in 2027, Check Latest Opportunities. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Source: PW",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5181484141060443316",
+      "id": "art-top-7009685419812435569",
       "category": "Jobs & Recruitment Desk",
-      "title": "WBPSC Sub-Inspector of Schools Recruitment 2026 – Apply Online for 296 Posts",
+      "title": "RRB Annual Exam Calendar 2027 Out, Check Recruitment Schedule for ALP, NTPC, Technician and Group D",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "WBPSC Sub-Inspector of Schools Recruitment 2026 – Apply Online for 296 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Career Power",
+      "body": "RRB Annual Exam Calendar 2027 Out, Check Recruitment Schedule for ALP, NTPC, Technician and Group D. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3221809374003838731",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KSSM Recruitment 2026 – Apply Offline for 2 State Programme Manager, Confidential Assistant Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KSSM Recruitment 2026 – Apply Offline for 2 State Programme Manager, Confidential Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2833111176793470038",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
+        "Source: Career Power",
         "Reported: 9 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-806365489442014609",
+      "id": "art-top-6337187031529959235",
       "category": "Jobs & Recruitment Desk",
-      "title": "CSIR-IIIM Recruitment 2026 – Walkin for 3 Principal Project Associate, Project Associate Posts",
+      "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSIR-IIIM Recruitment 2026 – Walkin for 3 Principal Project Associate, Project Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Adda247",
+      "body": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Source: Adda247",
+        "Reported: 2 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8243069378545725352",
+      "id": "art-top-3808910444161182768",
       "category": "Jobs & Recruitment Desk",
-      "title": "CUH Project Associate (Biotechnology) Recruitment 2026 – Walkin",
+      "title": "RRC SER Apprentice Recruitment 2027: 3565 Posts Apply Online, Eligibility, Selection Process",
       "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CUH Project Associate (Biotechnology) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "sources": "Careers360",
+      "body": "RRC SER Apprentice Recruitment 2027: 3565 Posts Apply Online, Eligibility, Selection Process. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Source: Careers360",
+        "Reported: 16 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5875453343339839907",
+      "id": "art-top-2085079062218948083",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IBPS RRB Clerk 3rd Reserve List 2026 Out: Check Provisional Allotment (CRP XIV)",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "IBPS RRB Clerk 3rd Reserve List 2026 Out: Check Provisional Allotment (CRP XIV). Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Career Power",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8670473695031815577",
+      "category": "Jobs & Recruitment Desk",
+      "title": "RRB Kolkata ALP Result 2026 (Announced) - Check Scorecard, Merit List, Cutoff",
+      "tag": "CONFIRMED",
+      "sources": "Careers360",
+      "body": "RRB Kolkata ALP Result 2026 (Announced) - Check Scorecard, Merit List, Cutoff. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Careers360",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-9191928515085567758",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8585076712249662414",
+      "id": "art-edt-8913560823156358878",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8024915722480931290",
+      "id": "art-edt-909941466607371561",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-4321048531860417063",
+      "id": "art-edt-3265337217263721746",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9201987475765992534",
+      "id": "art-edt-5402055673421543841",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5694889774029075190",
+      "id": "art-edt-7491994630707259558",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-2469216599684883393",
+      "id": "art-eco-5292906390042991084",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-645788224450401249",
+      "id": "art-eco-2834188220066441597",
       "category": "Economy & Industry Hiring",
       "title": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1155471372072208902",
+      "id": "art-eco-6564599369549481313",
       "category": "Economy & Industry Hiring",
       "title": "An Indian-origin man paid NZ$52,000 for a job in New Zealand through his cousin; an employment authority",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6258256695504786453",
+      "id": "art-eco-8828844531080337124",
       "category": "Economy & Industry Hiring",
       "title": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ET Edge Insights",
-        "Timeline: 12 hours ago"
+        "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-8089141418289026392",
+      "id": "art-eco-1391286070946864856",
       "category": "Economy & Industry Hiring",
       "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5754897016848512593",
+      "id": "art-eco-742220852046967653",
       "category": "Economy & Industry Hiring",
       "title": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market",
       "tag": "REPORTED",
@@ -477,11 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: News18",
-        "Timeline: 13 hours ago"
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-5694398526521917857",
+      "id": "art-gov-6651981209721574077",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: NDTV",
-        "Update: 11 hours ago"
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-4732694500425568388",
+      "id": "art-gov-4059370004532119263",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 2 hours ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-3813964432096664031",
+      "id": "art-gov-1819245369176113796",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-851336554917385113",
+      "id": "art-gov-8612664237840563778",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here",
       "tag": "CONFIRMED",
@@ -525,23 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 15 hours ago"
+        "Update: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-7060597501736140233",
-      "category": "Governance & Schemes Desk",
-      "title": "Hong Kong police recruitment app hacked, about 540 accounts affected",
-      "tag": "CONFIRMED",
-      "sources": "China Labour Bulletin",
-      "body": "Hong Kong police recruitment app hacked, about 540 accounts affected. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: China Labour Bulletin",
-        "Update: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6884948690646029844",
+      "id": "art-gov-4153735718290248780",
       "category": "Governance & Schemes Desk",
       "title": "BECIL Recruitment 2026: Apply for 24 MTS, Lab Technician and Other Posts, Salary Up to Rs. 51,635",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Sakshi Education",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-588584271386802975",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Technician Grade 3 Result 2026 Out: Cut-Off",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "RRB Technician Grade 3 Result 2026 Out: Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 19 hours ago"
       ]
     }
   ]
