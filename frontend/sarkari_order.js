@@ -53,11 +53,12 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-71th-2026"
   ],
   "results": [
-    "upsssc-junior-engineer-je-electrical-2026",
-    "upsssc-junior-engineer-je-mechanical-2026",
     "upsssc-pet-2026",
     "rrb-alp-cen-01-2025-result",
     "rrb-technician-02-2024",
+    "upsc-engg-2024",
+    "upsssc-junior-engineer-je-electrical-2026",
+    "upsssc-junior-engineer-je-mechanical-2026",
     "isro-2026",
     "upsc-cds-ii-2025",
     "sbi-po-2026",
@@ -76,8 +77,7 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-tgt-2026",
     "ssc-dp-head-constable-min-2025",
     "ncl-various-post-2026",
-    "delhi-high-court-spa-pa-2026",
-    "upsssc-regional-youth-welfare-officer-2026"
+    "delhi-high-court-spa-pa-2026"
   ],
   "answer_keys": [
     "cisf-asi-paramedical-staff",
