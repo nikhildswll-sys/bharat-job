@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-navy-ssc-officer-january-2028-batch"
   ],
   "admit_cards": [
+    "allahabad-hc-private-secretary-gr-i-2026",
     "nta-jee-mains-session-i-2027",
     "rrb-ntpc-graduate-level-2026",
     "up-special-tet-exam",
@@ -39,7 +40,6 @@ window.SARKARI_SLUG_ORDER = {
     "ssc-chsl-sep-2026",
     "isro-ursc-various-post-2026",
     "upsc-principal-2026",
-    "railway-rrb-je-03-2018",
     "upsssc-inter-12th-level-2026",
     "ibps-clerk-16th-2026",
     "rrb-section-controller-04-2025",
