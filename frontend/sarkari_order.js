@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "dsssb-group-b-c-various-post-2027",
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
     "upsrtc-bus-conductor-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "allahabad-high-court-uphjs-2027",
     "indian-navy-102-b-tech-july-2027",
     "indian-army-ssc-technical-69th-women-oct2027",
-    "indian-army-ssc-technical-69th-men-oct27",
-    "indian-navy-ssc-officer-january-2028-batch"
+    "indian-army-ssc-technical-69th-men-oct27"
   ],
   "admit_cards": [
     "allahabad-hc-private-secretary-gr-i-2026",
