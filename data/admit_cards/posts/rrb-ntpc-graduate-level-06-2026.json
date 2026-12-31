@@ -3,12 +3,12 @@
   "slug": "rrb-ntpc-graduate-level-06-2026",
   "source_url": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
   "category_id": "admit_cards",
-  "title": "RRB NTPC Graduate Level Online Application Status 2026",
-  "short_title": "RRB NTPC Graduate Level Online Application Status 2026",
+  "title": "RRB NTPC Graduate Level Admit Card 2026",
+  "short_title": "RRB NTPC Graduate Level Admit Card 2026",
   "organization": "Railway Recruitment Board (RRB)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Railway Recruitment Board (RRB),has releasedthe Application Statuson itsofficial websitefor the recruitment ofNon-Technical Popular Categories (NTPC) Graduate Level Posts.This recruitment is for3548 positions.TheRRBapplication form has started on08 October 2026,and candidates can apply until08 November 2026 Extended.The minimum age is18 Years & the maximum age is 33 years as on 01 January 2027.Candidates must check the complete details for theRRB NTPC Graduate Level Recruitment 2026provided below.(Advt No : CEN 06/2026)",
+  "short_info": "Railway Recruitment Board (RRB),has releasedthe Admit Cardon itsofficial websitefor the recruitment ofNon-Technical Popular Categories (NTPC) Graduate Level Posts.Theexamwill be conducted on23, 24, 28, 29, 30 & 31 December 2026,and the last date to submit the application form was08 November 2026.Candidates can also check theirAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.(Advt No : CEN 06/2026)",
   "total_vacancies": "3548 Posts",
   "important_dates": {
     "Online Apply Start Date": "08 October 2026",
@@ -16,9 +16,9 @@
     "Last Date For Fee Payment": "08 November 2026",
     "Correction Date": "09 – 18 November 2026",
     "Application Status": "26 November 2026",
-    "Exam Date": "4th Week Of December",
-    "Exam City Details": "10 Days Before Exam",
-    "Admit Card": "04 Days Before Exam"
+    "Exam Date": "23, 24, 28, 29, 30 & 31 December 2026",
+    "Exam City Details": "13 December 2026 Available",
+    "Admit Card": "19 December 2026 Available Now"
   },
   "application_fee": {
     "General / OBC / EWS": "₹ 500/",
@@ -55,6 +55,20 @@
     ],
     "download_notification": [
       {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1796988633780Notice_regarding_city_intimation_slip_&_helpdesk_link_for_CBT-1_under_CEN-06_2026_(English).pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1796126438652Notice_regarding_Tentative_CBT-1_Exam_dates_under_CEN-06_2026_(NTPC_Graduate).pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
         "label": "Check Application Status Notice",
         "text": "Download PDF",
         "url": "https://rrb.indianrailways.gov.in/-/image/1795638880094Notice_on_Application_Status_CEN-06-2026.pdf/examsDocuments",
@@ -90,18 +104,19 @@
         "is_official_portal": true
       }
     ],
-    "download_admit_card": [],
+    "download_admit_card": [
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://rrb.digialm.com//EForms/configuredHtml/33244/103578/P0yYAaUiDZQ58NasWI/login.html",
+        "is_pdf": false,
+        "is_official_portal": false
+      }
+    ],
     "download_answer_key": [],
     "download_result": [],
     "download_syllabus": [],
     "official_website": [
-      {
-        "label": "official website of RRB",
-        "text": "Click Here",
-        "url": "https://rrb.indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
       {
         "label": "RRB Official Website",
         "text": "Click Here",
@@ -136,17 +151,38 @@
       "is_official_portal": false
     },
     {
-      "label": "official website of RRB",
+      "label": "Download Admit Card",
       "text": "Click Here",
-      "url": "https://rrb.indianrailways.gov.in/",
+      "url": "https://rrb.digialm.com//EForms/configuredHtml/33244/103578/P0yYAaUiDZQ58NasWI/login.html",
       "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Download Exam City Details",
+      "text": "Click Here",
+      "url": "https://rrb.digialm.com//EForms/configuredHtml/33244/103578/P0yYAaUiDZQ58NasWI/login.html",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Online Mock Test Link",
+      "text": "Click Here",
+      "url": "https://cdn4.digialm.com//OnlineAssessment/index.html?2667@@M13",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "Check Exam City Notice",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1796988633780Notice_regarding_city_intimation_slip_&_helpdesk_link_for_CBT-1_under_CEN-06_2026_(English).pdf/examsDocuments",
+      "is_pdf": true,
       "is_official_portal": true
     },
     {
-      "label": "2026.",
-      "text": "Click Here",
-      "url": "https://rrb.indianrailways.gov.in/",
-      "is_pdf": false,
+      "label": "Check Exam Date Notice",
+      "text": "Download PDF",
+      "url": "https://rrb.indianrailways.gov.in/-/image/1796126438652Notice_regarding_Tentative_CBT-1_Exam_dates_under_CEN-06_2026_(NTPC_Graduate).pdf/examsDocuments",
+      "is_pdf": true,
       "is_official_portal": true
     },
     {

@@ -3,19 +3,19 @@
   "slug": "upsc-principal-2026",
   "source_url": "https://sarkariresult.com.cm/upsc-principal-2026/",
   "category_id": "admit_cards",
-  "title": "UPSC Principal, Vice Principal Exam Date 2026",
-  "short_title": "UPSC Principal, Vice Principal Exam Date 2026",
+  "title": "UPSC Principal, Vice Principal Admit Card 2026",
+  "short_title": "UPSC Principal, Vice Principal Admit Card 2026",
   "organization": "Union Public Service Commission (UPSC)",
   "post_date": "",
   "update_date": "",
-  "short_info": "Union Public Service Commission UPSC,has released theExam Dateon itsofficial websitefor the Recruitment ofExamination of Principal, Vice Principal Posts.Theexamwill be conducted on09 January 2027,and thelast dateto submit the application form was14 August 2026.Candidates can also check theirExam Dateusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal.The direct linkis provided below.(Advt. No. 51/2026)",
+  "short_info": "Union Public Service Commission UPSC,has released theAdmit Cardon itsofficial websitefor the Recruitment ofExamination of Principal, Vice Principal Posts.Theexamwill be conducted on09 January 2027,and thelast dateto submit the application form was14 August 2026.Candidates can also check theirAdmit Cardusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal.The direct linkis provided below.(Advt. No. 51/2026)",
   "total_vacancies": "828 Posts",
   "important_dates": {
     "Online Apply Start Date": "25 July 2026",
     "Online Apply Last Date": "14 August 2026",
     "Last Date For Fee Payment": "14 August 2026",
     "Exam Date": "09 January 2027",
-    "Admit Card": "Available Soon",
+    "Admit Card": "24 December 2026 Available Now",
     "Result Date": "Will Be Updated Here Soon"
   },
   "application_fee": {
@@ -35,18 +35,19 @@
   "vacancy_details": [
     {
       "post_name": "Vice Principal",
-      "total": "704",
+      "total": "828 Posts",
       "eligibility": "Candidates must have a Master’s Degree and B.Ed., along with 2 years of experience as a PGT or 3 years of experience as a TGT."
     },
     {
       "post_name": "Principal",
-      "total": "124",
+      "total": "828 Posts",
       "eligibility": "Candidates must have a Master’s Degree and B.Ed., along with 10 years of teaching experience as a PGT or TGT."
     }
   ],
   "category_wise_vacancies": [],
   "eligibility_summary": [],
   "how_to_apply": [],
+  "selection_procedure": "Shortlisting Personal Interview Document Verification",
   "important_links": {
     "apply_online": [
       {
@@ -58,6 +59,13 @@
       }
     ],
     "download_notification": [
+      {
+        "label": "Check Exam Time Table Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/RT-TT-124Prncpl704VcPrncpl-Engl-231226-1.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
       {
         "label": "Check Exam Date Notice",
         "text": "Download PDF",
@@ -73,7 +81,22 @@
         "is_official_portal": true
       }
     ],
-    "download_admit_card": [],
+    "download_admit_card": [
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F58a6986d-e3d8-4005-f4ea-317cae8af059&response_type=code&scope=openid",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Admit Card Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/eACNotice-124Principal-704VcPrncpl-Engl-241226-1.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      }
+    ],
     "download_answer_key": [],
     "download_result": [],
     "download_syllabus": [],
@@ -110,6 +133,27 @@
       "url": "https://upsc.gov.in/whats-new",
       "is_pdf": false,
       "is_official_portal": true
+    },
+    {
+      "label": "Download Admit Card",
+      "text": "Click Here",
+      "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F58a6986d-e3d8-4005-f4ea-317cae8af059&response_type=code&scope=openid",
+      "is_pdf": false,
+      "is_official_portal": true
+    },
+    {
+      "label": "Check Admit Card Notice",
+      "text": "Download PDF",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/eACNotice-124Principal-704VcPrncpl-Engl-241226-1.pdf",
+      "is_pdf": true,
+      "is_official_portal": false
+    },
+    {
+      "label": "Check Exam Time Table Notice",
+      "text": "Download PDF",
+      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/10/RT-TT-124Prncpl704VcPrncpl-Engl-231226-1.pdf",
+      "is_pdf": true,
+      "is_official_portal": false
     },
     {
       "label": "Check Exam Date Notice",
