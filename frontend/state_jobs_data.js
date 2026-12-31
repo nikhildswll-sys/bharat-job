@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 10
+        "count": 11
     }
 };
 
@@ -1555,6 +1555,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.B.A, BCA, B.Com, B.Sc",
         "notification_url": "https://ranchiuniversity.ac.in/assets/notification/advertisement-online-applications-graduate-apprenticeship-training-ranchi-university.pdf",
         "apply_url": "https://ranchiuniversity.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-ukpsc-31-12-2631-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "UKPSC",
+        "post_name": "UKPSC Vacancy 2026 - 74 Review Officer and Assistant Review Officer PostsUKPSC Vacancy 2026",
+        "vacancies": "Review Officer and Assistant Review Officer – 74 Posts",
+        "qualification": "74 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://pscuk.net.in/public/advertisements/1798708092_6b361b7c6bcfbRO%20&%20ARO%20ADVERTISEMENT%202026.docxxx.pdf",
+        "apply_url": "https://psc.uk.gov.in",
         "status": "Application Open"
     },
     {
