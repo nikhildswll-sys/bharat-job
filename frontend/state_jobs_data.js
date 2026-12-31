@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-ssc-31-12-2631-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "SSC",
+        "post_name": "SSC Vacancy 2026 - 320 Stenographers Grade C PostsSSC Stenographers Grade C Vacancy 2026",
+        "vacancies": "Stenographers Grade C – 320 Posts",
+        "qualification": "320 Posts",
+        "last_date": "Any Graduate",
+        "notification_url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+        "apply_url": "https://ssc.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-rrb-31-12-2631-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "-",
         "notification_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
         "apply_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-sfio-22-12-2622-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "22/12/2622/12/2026",
-        "title": "SFIO",
-        "post_name": "SFIO Vacancy 2026 - 42 Deputy Director, Senior Assistant Director and More PostsSFIO Vacancy 2026",
-        "vacancies": "Deputy Director, Senior Assistant Director and More – 42 Posts",
-        "qualification": "42 Posts",
-        "last_date": "MBA/PGDM, LLB, CA, CS, ICWA, PGDM, ICSI",
-        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3d51b416788b6ee70eb0c381c06efc9f1/uploads/2026/11/202612221437363532.pdf",
-        "apply_url": "https://sfio.gov.in",
         "status": "Application Open"
     },
     {

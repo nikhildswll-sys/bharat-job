@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "31 Dec 2026 | 03:51 PM IST",
+    "timestamp": "31 Dec 2026 | 04:01 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,18 +61,18 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 99.05,
-            "change": "-0.23",
-            "percent": "-0.23%",
+            "rate": 99.02,
+            "change": "-0.26",
+            "percent": "-0.26%",
             "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 118.77,
+            "rate": 118.78,
             "change": "-0.16",
-            "percent": "-0.14%",
+            "percent": "-0.13%",
             "is_up": false
         },
         {
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹122,830",
-            "raw_price": 122830.0,
+            "price": "₹122,710",
+            "raw_price": 122710.0,
             "percent": "+0.30%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹112,510",
-            "raw_price": 112510.0,
+            "price": "₹112,400",
+            "raw_price": 112400.0,
             "percent": "+0.30%",
             "is_up": true
         },
