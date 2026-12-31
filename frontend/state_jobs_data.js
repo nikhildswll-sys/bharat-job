@@ -73,7 +73,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Uttarakhand",
         "color": "purple",
         "portal": "https://sssc.uk.gov.in",
-        "count": 11
+        "count": 12
     }
 };
 
@@ -1606,6 +1606,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.A, B.B.A, BCA, B.Com, B.Sc",
         "notification_url": "https://ranchiuniversity.ac.in/assets/notification/advertisement-online-applications-graduate-apprenticeship-training-ranchi-university.pdf",
         "apply_url": "https://ranchiuniversity.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "uttarakhand-uksssc-31-12-2631-12-2026",
+        "state_id": "uttarakhand",
+        "state_name": "Uttarakhand",
+        "state_badge": "Uttarakhand",
+        "state_color": "purple",
+        "official_portal": "https://sssc.uk.gov.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "UKSSSC",
+        "post_name": "UKSSSC Vacancy 2026 - 297 Instructor Electrician, Instructor and More PostsUKSSSC Vacancy 2026",
+        "vacancies": "Instructor Electrician, Instructor and More – 297 Posts",
+        "qualification": "297 Posts",
+        "last_date": "ITI, Diploma, B.Tech/B.E, MBA/PGDM, B.B.A, CA, CS, PGDCA, B.Voc",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261231556416573.pdf",
+        "apply_url": "https://www.sssc.uk.gov.in",
         "status": "Application Open"
     },
     {
