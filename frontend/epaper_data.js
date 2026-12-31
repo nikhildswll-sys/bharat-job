@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5637137913327107858",
+      "id": "art-top-5394516357544601",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Guwahati Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IIT Guwahati Recruitment 2026: 4 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2720607070113692318",
+      "id": "art-top-1250189655862320443",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Group D Recruitment 2027 - 35,600 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1514102260796572379",
+      "id": "art-top-8915651531088111277",
       "category": "Jobs & Recruitment Desk",
       "title": "KVASU Computer Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6754908980291227124",
+      "id": "art-top-6555541377820462117",
       "category": "Jobs & Recruitment Desk",
       "title": "CDPD Recruitment 2026 – Walkin for 7 Creche Worker, Creche Helper Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDPD Recruitment 2026 – Walkin for 7 Creche Worker, Creche Helper Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7795756245874090085",
+      "id": "art-top-6652195022231828685",
       "category": "Jobs & Recruitment Desk",
       "title": "NABCONS Recruitment 2026: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NABCONS Recruitment 2026: 3 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5067129212442819688",
+      "id": "art-top-6600047490071382536",
       "category": "Jobs & Recruitment Desk",
       "title": "TISS Junior Research Fellow (JRF) Recruitment 2026: Apply Online",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TISS Junior Research Fellow (JRF) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2464209385887167497",
+      "id": "art-top-7378341364495122684",
       "category": "Jobs & Recruitment Desk",
       "title": "East Godavari District Court Head Clerk Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "East Godavari District Court Head Clerk Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5826535373939754046",
+      "id": "art-edt-8006679101189295239",
       "category": "Admit Cards & Exam Desk",
       "title": "NIFT 2027 Admit Card Date & Time: Will NTA Release NIFT Stage 1 Hall Ticket During Night?",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NIFT 2027 Admit Card Date & Time: Will NTA Release NIFT Stage 1 Hall Ticket During Night?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 17 minutes ago"
+        "Published: 27 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5601082503624780326",
+      "id": "art-edt-8832697833148971359",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 3 hours ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-6638973829688113919",
+      "id": "art-edt-2802907217132704622",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2541109305390981988",
-      "category": "Admit Cards & Exam Desk",
-      "title": "BSEB Inter Practical Admit Card 2027 Out: Download Here",
-      "tag": "REPORTED",
-      "sources": "Sakshi Education",
-      "body": "BSEB Inter Practical Admit Card 2027 Out: Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Published: 20 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-4005516677273869317",
+      "id": "art-edt-551919243432735391",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1107473981459062265",
+      "id": "art-edt-2956216314918081522",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admission Process 2027-28 - How to Apply at upsainikschool.org",
       "tag": "REPORTED",
@@ -409,19 +397,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6382376226162850652",
-      "category": "Economy & Industry Hiring",
-      "title": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government",
+      "id": "art-edt-5629164071192302422",
+      "category": "Admit Cards & Exam Desk",
+      "title": "JEE Main 2027 City Slip Out: Session 1 Download Link",
       "tag": "REPORTED",
-      "sources": "cfo.economictimes.indiatimes.com",
-      "body": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "AglaSem News",
+      "body": "JEE Main 2027 City Slip Out: Session 1 Download Link. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: cfo.economictimes.indiatimes.com",
-        "Timeline: 3 hours ago"
+        "Source: AglaSem News",
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-3379867251693423656",
+      "id": "art-eco-5111135349465630370",
+      "category": "Economy & Industry Hiring",
+      "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-1373621546601593149",
+      "category": "Economy & Industry Hiring",
+      "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
+      "tag": "REPORTED",
+      "sources": "People Matters - HR News",
+      "body": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: People Matters - HR News",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-2647083974516526308",
       "category": "Economy & Industry Hiring",
       "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8496602513746930991",
+      "id": "art-eco-5129861911139802969",
       "category": "Economy & Industry Hiring",
       "title": "India plans policy roadmap to bring senior citizens back to work",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2165258998256786521",
+      "id": "art-eco-4750457714934598296",
       "category": "Economy & Industry Hiring",
       "title": "Over 5,000 youths to get jobs abroad in next two years: CM Sukhvinder Singh Sukhu",
       "tag": "REPORTED",
@@ -457,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-112959536335862883",
+      "id": "art-eco-5099928348701644065",
       "category": "Economy & Industry Hiring",
       "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7525176774723224517",
-      "category": "Economy & Industry Hiring",
-      "title": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt",
-      "tag": "REPORTED",
-      "sources": "The Statesman",
-      "body": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Statesman",
-        "Timeline: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7410258729065745347",
+      "id": "art-gov-5967203470185568748",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1194191961479664751",
+      "id": "art-gov-5669137611231790017",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 3 hours ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-6971977067418228812",
+      "id": "art-gov-2533378116435886991",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 3 Result 2026 Out: Cut-Off",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Technician Grade 3 Result 2026 Out: Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 2 hours ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-5253725015402075467",
+      "id": "art-gov-751335465084798098",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2330363007502714998",
+      "id": "art-gov-2383464794947012141",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
@@ -537,18 +537,18 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 18 hours ago"
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-4999571169277042588",
+      "id": "art-gov-6422776162323021191",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison",
+      "title": "RRB Technician Admit Card 2026, CBT Held 6-9 October, Grade 1 Result Out",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Group D 2026: Check Year-Wise Vacancy, Age & Salary Comparison. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Career Power",
+      "body": "RRB Technician Admit Card 2026, CBT Held 6-9 October, Grade 1 Result Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
+        "Source: Career Power",
         "Update: Yesterday"
       ]
     }
