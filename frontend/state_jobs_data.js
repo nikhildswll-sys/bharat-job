@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-rgnau-31-12-2631-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "RGNAU",
+        "post_name": "RGNAU Vacancy 2026 - 32 UDC, Programmer and More PostsRGNAU Vacancy 2026",
+        "vacancies": "UDC, Programmer and More – 32 PostsAge: up to 56 | Pay: ₹25,500-1,42,400 a month",
+        "qualification": "32 Posts",
+        "last_date": "B.Tech/B.E, Diploma, M.Sc, MCA, PG Diploma",
+        "notification_url": "https://rgnau.ac.in/sites/default/files/inline-files/Final%20-%20Goup-B&C%20including%20backlog-31.12.2026.pdf",
+        "apply_url": "https://www.rgnau.ac.in",
+        "status": "Application Open"
+    },
+    {
         "id": "up-district-programme-officer-ambedkar-31-12-2631-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -552,23 +569,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, B.Tech/B.E, BAMS, Diploma, M.Pharma, M.Phil/Ph.D, M.Sc",
         "notification_url": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
         "apply_url": "https://nbri.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-asmc-bahraich-17-12-2617-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "17/12/2617/12/2026",
-        "title": "ASMC Bahraich",
-        "post_name": "ASMC Bahraich Vacancy 2026 - 56 Professor, Associate Professor and More PostsASMC Bahraich Vacancy 2026",
-        "vacancies": "Professor, Associate Professor and More – 56 PostsAge: up to 70 | Pay: ₹1,20,000-2,20,000 a month",
-        "qualification": "56 Posts",
-        "last_date": "Post Graduate",
-        "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/12/17974889361492.pdf",
-        "apply_url": "https://www.asmcbrh.edu.in/",
         "status": "Application Open"
     },
     {
