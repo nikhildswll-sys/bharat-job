@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Tripura ICA Young Professional Recruitment 2026 – Apply Online",
+    "title": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "FreeJobAlert.Com • 31 December 2026",
-    "content": "Tripura ICA Young Professional Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Jagran Josh • 31 December 2026",
+    "content": "RRB Group D Short Notice 2026-27 Out: Apply Online for 35,600 Posts; Check Vacancy, Eligibility & More. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,7 +246,59 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1479177375587149924",
+      "id": "art-top-6114594433839619184",
+      "category": "Jobs & Recruitment Desk",
+      "title": "DSSSB Nursing Officer Recruitment 2027 Notification Out For 1355 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "DSSSB Nursing Officer Recruitment 2027 Notification Out For 1355 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: 11 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-775156351625270663",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MP Anganwadi Recruitment 2027: Apply Online for 3,125 Worker and Helper Posts from December 31, Check Eligibility and Last Date",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "MP Anganwadi Recruitment 2027: Apply Online for 3,125 Worker and Helper Posts from December 31, Check Eligibility and Last Date. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: 17 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-395566699593226805",
+      "category": "Jobs & Recruitment Desk",
+      "title": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "JK Police Constable Recruitment 2026: Notification Out for 1346 Posts; Check Eligibility & Other Details Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8587334295549013847",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Tripura ICA Young Professional Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Tripura ICA Young Professional Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 4 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5256709830595104694",
       "category": "Jobs & Recruitment Desk",
       "title": "Raiganj University Junior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,33 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3383105167216217880",
-      "category": "Jobs & Recruitment Desk",
-      "title": "IAV Accountant Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "IAV Accountant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8048515778704614385",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPA Sr Accounts Officer Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPA Sr Accounts Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 6 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2182720321207633647",
+      "id": "art-top-7217629785274072552",
       "category": "Jobs & Recruitment Desk",
       "title": "NHIDCL Recruitment 2026 – Apply Online for 13 Senior Expert, Expert Posts",
       "tag": "CONFIRMED",
@@ -298,46 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7635673334133215506",
+      "id": "art-top-6025509966925973640",
       "category": "Jobs & Recruitment Desk",
-      "title": "OPTCL Chief General Manager Recruitment 2026 – Apply Offline",
+      "title": "IAV Accountant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "OPTCL Chief General Manager Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IAV Accountant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8431866074050685281",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2273567916149546195",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-3867927352841543599",
+      "id": "art-edt-5694003216815314022",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2771667159204625247",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CBSE Private Candidate Admit Card 2027 (Class 10, 12): Release Date & Steps to Download",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CBSE Private Candidate Admit Card 2027 (Class 10, 12): Release Date & Steps to Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1272793611602960909",
+      "id": "art-edt-3948906564370264972",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -373,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6968612858606885364",
+      "id": "art-edt-4861087088320042556",
       "category": "Admit Cards & Exam Desk",
       "title": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here",
       "tag": "REPORTED",
@@ -385,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-947931862768558547",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 46 minutes ago"
-      ]
-    },
-    {
-      "id": "art-edt-397688505067665420",
+      "id": "art-edt-6152354072529776576",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
@@ -409,19 +385,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1617656593830777317",
-      "category": "Economy & Industry Hiring",
-      "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
+      "id": "art-edt-4051696155895056214",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Adda247",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: The Times of India",
-        "Timeline: 6 hours ago"
+        "Source: Adda247",
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-8898956652016870690",
+      "id": "art-edt-2564224741218876839",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
+      "tag": "REPORTED",
+      "sources": "News18",
+      "body": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: News18",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-1729648089577865451",
       "category": "Economy & Industry Hiring",
       "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
       "tag": "REPORTED",
@@ -433,55 +421,67 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2484281231010821287",
+      "id": "art-eco-6201277474181147018",
       "category": "Economy & Industry Hiring",
-      "title": "India plans policy roadmap to bring senior citizens back to work",
+      "title": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa",
       "tag": "REPORTED",
       "sources": "The Economic Times",
-      "body": "India plans policy roadmap to bring senior citizens back to work. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2905503315237794332",
-      "category": "Economy & Industry Hiring",
-      "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
-      "tag": "REPORTED",
-      "sources": "The New Indian Express",
-      "body": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The New Indian Express",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-650480229727612849",
-      "category": "Economy & Industry Hiring",
-      "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
-      "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Business Today",
         "Timeline: 13 hours ago"
       ]
     },
     {
-      "id": "art-eco-4268697034629774632",
+      "id": "art-eco-1983053181565425647",
       "category": "Economy & Industry Hiring",
-      "title": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government",
+      "title": "IIT graduate earns 10 times her father's salary, but says his Railway job was better",
       "tag": "REPORTED",
-      "sources": "ANI News",
-      "body": "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "India Today",
+      "body": "IIT graduate earns 10 times her father's salary, but says his Railway job was better. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ANI News",
-        "Timeline: 12 hours ago"
+        "Source: India Today",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-5495658520769617465",
+      "id": "art-eco-4191304493728638694",
+      "category": "Economy & Industry Hiring",
+      "title": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "IIT Patna graduate earns 10 times more than her railway employee father, but reveals why his government job offered something money cannot buy. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Education Times",
+        "Timeline: 11 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8820734538273343815",
+      "category": "Economy & Industry Hiring",
+      "title": "Minimum Salary Changes Announced",
+      "tag": "REPORTED",
+      "sources": "Fragomen",
+      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Fragomen",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-7143489157429792730",
+      "category": "Economy & Industry Hiring",
+      "title": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges",
+      "tag": "REPORTED",
+      "sources": "Deccan Herald",
+      "body": "India’s job growth shifts beyond metros as Tier-2, Tier-3 hiring surges. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Deccan Herald",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-3350509355352381258",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4609852695637014059",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 14 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3417051755175091860",
+      "id": "art-gov-6508606314621245553",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -517,7 +505,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3073272311293113161",
+      "id": "art-gov-1292019134687070803",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1292270526746663346",
+      "category": "Governance & Schemes Desk",
+      "title": "UPSC Recruitment Results November 2026 Out – Check",
+      "tag": "CONFIRMED",
+      "sources": "Howl.Link",
+      "body": "UPSC Recruitment Results November 2026 Out – Check. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Howl.Link",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3796495198885590495",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
@@ -529,26 +541,14 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3324150283767701207",
+      "id": "art-gov-7078982551152967569",
       "category": "Governance & Schemes Desk",
-      "title": "PSEB Date Sheet 2027 Out for Class 8, 10, 12: Punjabi Paper on April 3 Falls in JEE Main Window",
+      "title": "NOTICE OF VACANCY | The following positions at the Department of the Interior and Local Government - Central Office in Quezon City are open for application:\n\n📍Administrative Assistant II (OSEC-DILGB-ADAS2-26-2005/SG-8)\n📍Planning Officer II (OSEC-DILGB-PEO2-5-1998/SG-15)\n📍Project Evaluation Officer II (OSEC-DILGB-ADAS2-21-2013/SG-8)\n📍Administrative Officer I (OSEC-DILGB-ADOF1-23-2005/ SG-10)\n\nInterested applicants may check the DILG website at https://careers.dilg.gov.ph/ for full details (including job application requirements, qualifications, and other instructions).\n\nThe deadline for submission is January 7, 2026.\n\n#DILGNatin",
       "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "PSEB Date Sheet 2027 Out for Class 8, 10, 12: Punjabi Paper on April 3 Falls in JEE Main Window. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Facebook",
+      "body": "NOTICE OF VACANCY | The following positions at the Department of the Interior and Local Government - Central Office in Quezon City are open for application:\n\n📍Administrative Assistant II (OSEC-DILGB-ADAS2-26-2005/SG-8)\n📍Planning Officer II (OSEC-DILGB-PEO2-5-1998/SG-15)\n📍Project Evaluation Officer II (OSEC-DILGB-ADAS2-21-2013/SG-8)\n📍Administrative Officer I (OSEC-DILGB-ADOF1-23-2005/ SG-10)\n\nInterested applicants may check the DILG website at https://careers.dilg.gov.ph/ for full details (including job application requirements, qualifications, and other instructions).\n\nThe deadline for submission is January 7, 2026.\n\n#DILGNatin. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: AglaSem News",
-        "Update: 11 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7789107932760161166",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB ALP CBT 1 Result 2026 Out, Download CEN 01/2026 Zone-Wise Result PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
+        "Source: Facebook",
         "Update: Yesterday"
       ]
     }
