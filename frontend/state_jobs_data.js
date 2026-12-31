@@ -853,7 +853,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_date": "31/12/2631/12/2026",
         "title": "DME MP",
         "post_name": "DME MP Vacancy 2026 - 462 Assistant Professor PostsDME MP Assistant Professor Vacancy 2026",
-        "vacancies": "Assistant Professor – 462 Posts",
+        "vacancies": "Assistant Professor – 462 PostsAge: 21-50 | Pay: ₹68,900-2,05,500 a month",
         "qualification": "462 Posts",
         "last_date": "Post Graduate, MS/MD",
         "notification_url": "https://medicaleducation.mp.gov.in/uploads/%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%AA%E0%A4%A8%2029.12.2026.pdf",
