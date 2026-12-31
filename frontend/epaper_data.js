@@ -97,28 +97,7 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UKPSC Junior Engineer Recruitment 2027",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "DSSSB Group B, C Various Post Recruitment 2027",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "Railway RRB Group D Recruitment 2027",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UPSRTC Bus Conductor Recruitment 2027",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -128,13 +107,6 @@ window.ROZGAR_EPAPER_DATA = {
       "recruitment": "UP Police Constable Final Result 2020",
       "posts": "Check Notice",
       "key_date": "Application Closed",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UP Police SI Confidential, ASI Clerk & ASI Accounts Online Form 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
     },
@@ -153,7 +125,7 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "UKSSSC SI & Other Post Recruitment 2026",
+      "recruitment": "DSSSB Group B, C Various Post Recruitment 2027",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -161,6 +133,41 @@ window.ROZGAR_EPAPER_DATA = {
     },
     {
       "recruitment": "ASRB ICAR Technical Assistant Recruitment 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UKPSC Assistant Engineer Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UKPSC Junior Engineer Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPSRTC Bus Conductor Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UP Police SI Confidential, ASI Clerk & ASI Accounts Online Form 2026",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UKSSSC SI & Other Post Recruitment 2026",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "United Insurance UIIC Assistant Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-3774362430960629279",
+      "id": "art-top-1901371415963007628",
       "category": "Jobs & Recruitment Desk",
       "title": "INST Project Research Scientist-I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6797593397191821110",
+      "id": "art-top-4396968650493768921",
       "category": "Jobs & Recruitment Desk",
       "title": "IndiaAI General Manager – Compute Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5188453250532184839",
+      "id": "art-top-7656984258876814882",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KVASU Registrar Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KVASU Registrar Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7949958444218014313",
       "category": "Jobs & Recruitment Desk",
       "title": "H&UDD Chairperson Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "H&UDD Chairperson Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2451092665954923771",
+      "id": "art-top-1241190619997741337",
       "category": "Jobs & Recruitment Desk",
       "title": "ZP Latur Part Time Lady Attendant Recruitment 2026 – Apply Offline for 35 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5611534244824600848",
+      "id": "art-top-8581110826668516495",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Guwahati Product Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8866155190123938550",
+      "id": "art-top-7986491571544603311",
       "category": "Jobs & Recruitment Desk",
       "title": "MPUAT Recruitment 2026: Walk-in for 6 Vacancies",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5639139015691060710",
-      "category": "Jobs & Recruitment Desk",
-      "title": "MAKAUT Finance Officer Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "MAKAUT Finance Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8738671621799728892",
+      "id": "art-edt-7880282696509818206",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-4328215828898897739",
+      "id": "art-edt-8142322731176046317",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2673771132404570970",
+      "id": "art-edt-310376450710079537",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7060785852428413017",
+      "id": "art-edt-2012445562637297721",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-758521908873909572",
+      "id": "art-edt-7406895717999363261",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7846847330701753533",
+      "id": "art-edt-4393026526546080052",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5157588663378361201",
+      "id": "art-eco-3637816377754128147",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1226137094383112795",
+      "id": "art-eco-555531246873792842",
       "category": "Economy & Industry Hiring",
       "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8176531949570475598",
+      "id": "art-eco-8016248875697178717",
       "category": "Economy & Industry Hiring",
       "title": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4899601062256495422",
+      "id": "art-eco-5136103585812780907",
       "category": "Economy & Industry Hiring",
       "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2880221692811309059",
+      "id": "art-eco-440107306896875766",
       "category": "Economy & Industry Hiring",
       "title": "40, experienced and out of work: Here’s your 90-day comeback plan",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "40, experienced and out of work: Here’s your 90-day comeback plan. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Financial Express",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-8950794692717706841",
+      "id": "art-eco-683452852851705446",
       "category": "Economy & Industry Hiring",
       "title": "AI could displace up to 20 lakh tech jobs in India by 2031, create 40 lakh new opportunities: Govt",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2111468118579161045",
+      "id": "art-gov-8451856141637537662",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3598242750132509342",
+      "id": "art-gov-463343968495352248",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7388836040287924100",
+      "id": "art-gov-2636433989112059387",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1501791689623104041",
+      "id": "art-gov-7711710576212195432",
       "category": "Governance & Schemes Desk",
       "title": "Scope After Qualifying CTET Exam 2027, Career Opportunities",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1441884654546067569",
+      "id": "art-gov-3810062402801571112",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 3 Result 2026 Out: Cut-Off",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Technician Grade 3 Result 2026 Out: Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 8 hours ago"
+        "Update: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-1817786652785858494",
+      "id": "art-gov-6935536535855048905",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",

@@ -2,16 +2,17 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "up-cm-kamal-yojana",
-    "ukpsc-junior-engineer-2027",
-    "dsssb-group-b-c-various-post-2027",
     "rrb-group-d-2027",
-    "upsrtc-bus-conductor-2027",
     "up-police-constable",
-    "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "bseb-deled-2027",
     "bpsc-aedo-nov26",
-    "uksssc-si-other-post-2026",
+    "dsssb-group-b-c-various-post-2027",
     "asrb-icar-technical-assistant-2026",
+    "ukpsc-assistant-engineer-2027",
+    "ukpsc-junior-engineer-2027",
+    "upsrtc-bus-conductor-2027",
+    "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
+    "uksssc-si-other-post-2026",
     "bank-of-maharashtra-generalist-officer-2026",
     "cgpsc-sse-2027",
     "rrc-ser-apprentice-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "uiic-assistant-2027",
     "crpf-paramedical-staff-2027",
     "allahabad-high-court-uphjs-2027",
-    "indian-navy-102-b-tech-july-2027",
-    "indian-army-ssc-technical-69th-women-oct2027"
+    "indian-navy-102-b-tech-july-2027"
   ],
   "admit_cards": [
     "allahabad-hc-private-secretary-gr-i-2026",
@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bpsc-aes-2025"
   ],
   "results": [
+    "nta-ugc-net-december-2026-2",
     "upsssc-pet-2026",
     "rrb-alp-cen-01-2025-result",
     "rrb-technician-02-2024",
@@ -77,10 +78,10 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-ntpc-graduate-level-2026",
     "uiicl-ao-2026",
     "upessc-up-tgt-2026",
-    "ssc-dp-head-constable-min-2025",
-    "ncl-various-post-2026"
+    "ssc-dp-head-constable-min-2025"
   ],
   "answer_keys": [
+    "nta-csir-ugc-net-december",
     "cisf-asi-paramedical-staff",
     "nta-ugc-net-december-2026",
     "haryana-htet-online-form",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-veterinary-pharmacist",
     "upsssc-leo",
     "upsssc-computer-operator",
-    "up-pgt-teacher",
-    "rssb-cet-12th-level"
+    "up-pgt-teacher"
   ],
   "syllabus": [
     "asrb-icar-technical-assistant",
