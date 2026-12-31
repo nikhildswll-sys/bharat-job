@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5852092352444055406",
+      "id": "art-top-3793221041845023018",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS Gorakhpur Project Scientist Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Gorakhpur Project Scientist Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5261241317123685178",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-753143327666951798",
+      "id": "art-top-7230084103308938750",
       "category": "Jobs & Recruitment Desk",
       "title": "INST Project Research Scientist-I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8500031173086102740",
+      "id": "art-top-9119721593553915777",
       "category": "Jobs & Recruitment Desk",
       "title": "ICMR-NIRWoH Project Technical Support- III Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ICMR-NIRWoH Project Technical Support- III Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4177004807243160853",
+      "id": "art-top-4738480888989823243",
       "category": "Jobs & Recruitment Desk",
       "title": "IndiaAI General Manager – Compute Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8769256815754783677",
+      "id": "art-top-594891670649208166",
+      "category": "Jobs & Recruitment Desk",
+      "title": "ICMR-NIRWOH Project Technical Support-III Recruitment 2026 – Apply Online for 2 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "ICMR-NIRWOH Project Technical Support-III Recruitment 2026 – Apply Online for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-5417046499349262632",
       "category": "Jobs & Recruitment Desk",
       "title": "UPMSCL Manager Finance (Finance & Accounts) Recruitment 2026: Apply Offline",
       "tag": "CONFIRMED",
@@ -306,38 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPMSCL Manager Finance (Finance & Accounts) Recruitment 2026: Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1084414380536296149",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KVASU Registrar Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KVASU Registrar Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 41 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6202303853467735155",
-      "category": "Jobs & Recruitment Desk",
-      "title": "H&UDD Chairperson Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "H&UDD Chairperson Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6306674086594165901",
+      "id": "art-edt-3453812665364799890",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-846684504968447447",
+      "id": "art-edt-1140948023043708418",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-101987486453044415",
+      "id": "art-edt-6068767228935052653",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5264464380227219106",
+      "id": "art-edt-1736108111701680686",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-750278299745516296",
+      "id": "art-edt-43741170013313667",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-5841206368088754886",
+      "id": "art-edt-5015288439853743299",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-868490916499284423",
+      "id": "art-eco-7036876080205568512",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4241603274715229298",
-      "category": "Economy & Industry Hiring",
-      "title": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?",
-      "tag": "REPORTED",
-      "sources": "ET Edge Insights",
-      "body": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ET Edge Insights",
-        "Timeline: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-311067866833296785",
+      "id": "art-eco-3890460411993286322",
       "category": "Economy & Industry Hiring",
       "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
       "tag": "REPORTED",
@@ -445,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1726695776983424623",
+      "id": "art-eco-6688229489091899133",
       "category": "Economy & Industry Hiring",
       "title": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9090243313127517461",
+      "id": "art-eco-4259971189202696481",
       "category": "Economy & Industry Hiring",
       "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
       "tag": "REPORTED",
@@ -469,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1753772206007939319",
+      "id": "art-eco-5465900949106700413",
       "category": "Economy & Industry Hiring",
       "title": "40, experienced and out of work: Here’s your 90-day comeback plan",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7922159954829645027",
+      "id": "art-eco-4287733357058191488",
+      "category": "Economy & Industry Hiring",
+      "title": "AI could displace up to 20 lakh tech jobs in India by 2031, create 40 lakh new opportunities: Govt",
+      "tag": "REPORTED",
+      "sources": "SME Futures",
+      "body": "AI could displace up to 20 lakh tech jobs in India by 2031, create 40 lakh new opportunities: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: SME Futures",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3752446834143207120",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-380904557863541530",
+      "id": "art-gov-1096283863347310357",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3505674024804982413",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -505,19 +517,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1463576643733625291",
+      "id": "art-gov-828883405031802891",
       "category": "Governance & Schemes Desk",
-      "title": "UPSSSC JE Result 2026 (OUT): Download Mechanical & Electrical Main Score Card PDF at upsssc.gov.in",
+      "title": "Scope After Qualifying CTET Exam 2027, Career Opportunities",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UPSSSC JE Result 2026 (OUT): Download Mechanical & Electrical Main Score Card PDF at upsssc.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Scope After Qualifying CTET Exam 2027, Career Opportunities. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 7 hours ago"
+        "Source: Adda247",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-1109855549178496591",
+      "id": "art-gov-4632744678855697865",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 3 Result 2026 Out: Cut-Off",
       "tag": "CONFIRMED",
@@ -529,19 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-242592423589916430",
-      "category": "Governance & Schemes Desk",
-      "title": "UP TGT Answer Key 2026 Out @upessc.up.gov.in, Download Subject Wise Official PDF",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UP TGT Answer Key 2026 Out @upessc.up.gov.in, Download Subject Wise Official PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-1955004063159339054",
+      "id": "art-gov-7648456790627465220",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
