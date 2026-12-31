@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 4
+        "count": 3
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -733,7 +733,7 @@ window.ROZGAR_STATE_JOBS = [
         "official_portal": "https://rsmssb.rajasthan.gov.in",
         "post_date": "31/12/2631/12/2026",
         "title": "WAPCOS",
-        "post_name": "WAPCOS Vacancy 2026 - 33 Civil Engineer, GIS Expert and More PostsWAPCOS Vacancy 2026",
+        "post_name": "WAPCOS Vacancy 2027 - 33 Civil Engineer, GIS Expert and More PostsWAPCOS Vacancy 2027",
         "vacancies": "Civil Engineer, GIS Expert and More – 33 Posts",
         "qualification": "33 Posts",
         "last_date": "B.Tech/B.E, Diploma, ITI, M.E/M.Tech",
@@ -750,7 +750,7 @@ window.ROZGAR_STATE_JOBS = [
         "official_portal": "https://rsmssb.rajasthan.gov.in",
         "post_date": "31/12/2631/12/2026",
         "title": "WAPCOS",
-        "post_name": "WAPCOS Vacancy 2026 - 195 Structure Engineer, Computer operator and More PostsWAPCOS Vacancy 2026",
+        "post_name": "WAPCOS Vacancy 2027 - 195 Structure Engineer, Computer operator and More PostsWAPCOS Vacancy 2027",
         "vacancies": "Structure Engineer, Computer operator and More – 195 Posts",
         "qualification": "195 Posts",
         "last_date": "10TH, B.A, B.Com, B.Tech/B.E, BCA, CA, Diploma, ITI, M.E/M.Tech, MBA/PGDM",
@@ -767,29 +767,12 @@ window.ROZGAR_STATE_JOBS = [
         "official_portal": "https://rsmssb.rajasthan.gov.in",
         "post_date": "11/12/2611/12/2026",
         "title": "IIIT Kota",
-        "post_name": "IIIT Kota Vacancy 2026 - 30 Junior Assistant, Junior Technician and More PostsIIIT Kota Vacancy 2026",
+        "post_name": "IIIT Kota Vacancy 2027 - 30 Junior Assistant, Junior Technician and More PostsIIIT Kota Vacancy 2027",
         "vacancies": "Junior Assistant, Junior Technician and More – 30 Posts",
         "qualification": "30 Posts",
         "last_date": "Graduate",
         "notification_url": "https://www.iiitkota.ac.in",
         "apply_url": "https://www.iiitkota.ac.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "rajasthan-sihfw-jaipur-11-12-2611-12-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "11/12/2611/12/2026",
-        "title": "SIHFW Jaipur",
-        "post_name": "SIHFW Jaipur Vacancy 2026 - 252 Midwifery Educators and Nurse Practitioner Midwifery PostsSIHFW Jaipur Vacancy 2026",
-        "vacancies": "Midwifery Educators and Nurse Practitioner Midwifery – 252 Posts",
-        "qualification": "252 Posts",
-        "last_date": "B.Sc, GNM, M.Sc",
-        "notification_url": "https://rajswasthya.rajasthan.gov.in/admin/upload/cho_file/2026/12/DETAILED%20ADVT.pdf",
-        "apply_url": "https://rajswasthya.rajasthan.gov.in/",
         "status": "Application Open"
     },
     {
