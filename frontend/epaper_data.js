@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7104604406602289574",
-      "category": "Jobs & Recruitment Desk",
-      "title": "APS Chandimandir Recruitment 2026 – Apply Offline for 22 PRT, TGT and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "APS Chandimandir Recruitment 2026 – Apply Offline for 22 PRT, TGT and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-6131330841081277506",
+      "id": "art-top-5386704119186317481",
       "category": "Jobs & Recruitment Desk",
       "title": "TAFCOFED Recruitment 2026 – Apply Offline for 7 Accountant, Regional Project Lead and More Posts",
       "tag": "CONFIRMED",
@@ -267,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TAFCOFED Recruitment 2026 – Apply Offline for 7 Accountant, Regional Project Lead and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 25 minutes ago",
+        "Reported: 34 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8853485148542149260",
+      "id": "art-top-5954624656744793176",
       "category": "Jobs & Recruitment Desk",
       "title": "CCI Temporary Multi-Tasking Staff Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -280,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CCI Temporary Multi-Tasking Staff Recruitment 2026 – Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-2267375587705203065",
+      "id": "art-top-1262793355663961045",
       "category": "Jobs & Recruitment Desk",
       "title": "DFPD Assistant Professor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -293,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DFPD Assistant Professor Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 38 minutes ago",
+        "Reported: 47 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6754306625572073129",
+      "id": "art-top-6745214932244481237",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Research Associate – I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -306,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AIIMS Research Associate – I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 30 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-252455932435891535",
+      "id": "art-top-967299723649104476",
       "category": "Jobs & Recruitment Desk",
       "title": "Pandu College Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -319,12 +306,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Pandu College Recruitment 2026: Walk-in for 5 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8524671756146302188",
+      "id": "art-top-5414629772867990541",
+      "category": "Jobs & Recruitment Desk",
+      "title": "KPESRB Operator (Electrician) Recruitment 2026: Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "KPESRB Operator (Electrician) Recruitment 2026: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-9025162686425616908",
       "category": "Jobs & Recruitment Desk",
       "title": "Kashi Naresh University Director Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Kashi Naresh University Director Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 47 minutes ago",
+        "Reported: 57 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2497716163166529459",
+      "id": "art-edt-5448834353963343769",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4823420142529662447",
+      "id": "art-edt-629318714996863531",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-6097083846296638141",
+      "id": "art-edt-6950132769661689317",
       "category": "Admit Cards & Exam Desk",
       "title": "NIFT 2027 Admit Card Date & Time: Will NTA Release NIFT Stage 1 Hall Ticket During Night?",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2435687677625599636",
+      "id": "art-edt-8367633356219593849",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3766974665075582490",
+      "id": "art-edt-2873670003940394093",
       "category": "Admit Cards & Exam Desk",
       "title": "Bihar Board 12th Practical Admit Card 2027 Out, Download Inter Hall Ticket At biharboardonline.org",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1700899429721026438",
+      "id": "art-edt-8599386656491651669",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admission Process 2027-28 - How to Apply at upsainikschool.org",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4886148502411141745",
+      "id": "art-eco-5990769096353284957",
       "category": "Economy & Industry Hiring",
       "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5207067110809327363",
-      "category": "Economy & Industry Hiring",
-      "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
-      "tag": "REPORTED",
-      "sources": "Global South Opportunities",
-      "body": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Global South Opportunities",
-        "Timeline: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-eco-3254815739186079734",
+      "id": "art-eco-5903835135462034208",
       "category": "Economy & Industry Hiring",
       "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
       "tag": "REPORTED",
@@ -445,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-555446386681562998",
+      "id": "art-eco-2832097942937051773",
       "category": "Economy & Industry Hiring",
       "title": "40, experienced and out of work: Here’s your 90-day comeback plan",
       "tag": "REPORTED",
@@ -457,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3311942134938636214",
+      "id": "art-eco-4944579909932565413",
       "category": "Economy & Industry Hiring",
       "title": "India's tech sector added around 260,000 jobs in 2026, GCCs up to 150,000",
       "tag": "REPORTED",
@@ -465,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's tech sector added around 260,000 jobs in 2026, GCCs up to 150,000. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Moneycontrol.com",
-        "Timeline: 56 minutes ago"
+        "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-8644606887466849463",
+      "id": "art-eco-7143864666414147202",
       "category": "Economy & Industry Hiring",
       "title": "India plans policy roadmap to bring senior citizens back to work",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1194583383920534296",
+      "id": "art-eco-3372724048282514406",
+      "category": "Economy & Industry Hiring",
+      "title": "Over 5,000 youths to get jobs abroad in next two years: CM Sukhvinder Singh Sukhu",
+      "tag": "REPORTED",
+      "sources": "The Tribune",
+      "body": "Over 5,000 youths to get jobs abroad in next two years: CM Sukhvinder Singh Sukhu. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Tribune",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1353882127297103983",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3773552313150574673",
+      "id": "art-gov-6959133329993296582",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1261303857332665090",
+      "id": "art-gov-6201318061384558831",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-8868873618017077540",
+      "id": "art-gov-4965958265050885935",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 3 Result 2026 Out: Cut-Off",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2537864285340105394",
+      "id": "art-gov-2818249163428824186",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-410578693229928377",
+      "id": "art-gov-1620008869212950427",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
