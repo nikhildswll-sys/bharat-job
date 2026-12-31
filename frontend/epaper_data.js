@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7529558190886141280",
+      "id": "art-top-5757405940232134699",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC Sub-Inspector of Schools Recruitment 2026 – Apply Online for 296 Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1700135691019593873",
+      "id": "art-top-7741280727971163838",
       "category": "Jobs & Recruitment Desk",
       "title": "KSSM Recruitment 2026 – Apply Offline for 2 State Programme Manager, Confidential Assistant Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KSSM Recruitment 2026 – Apply Offline for 2 State Programme Manager, Confidential Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7186102470386792942",
+      "id": "art-top-5560670531199766231",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5579075721817120867",
+      "id": "art-top-4158853460986652739",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-IIIM Recruitment 2026 – Walkin for 3 Principal Project Associate, Project Associate Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6422170722590604337",
+      "id": "art-top-4370573053612220561",
       "category": "Jobs & Recruitment Desk",
       "title": "CUH Project Associate (Biotechnology) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8023450175955335262",
+      "id": "art-top-1597469825949298971",
       "category": "Jobs & Recruitment Desk",
       "title": "CRIS Assistant Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-638250704658523455",
+      "id": "art-top-8846233726557172337",
       "category": "Jobs & Recruitment Desk",
       "title": "NCAHP Senior Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-395390902016130070",
+      "id": "art-edt-401988230293629367",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7044007595301691938",
+      "id": "art-edt-3065797320886428668",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5298722447951646906",
+      "id": "art-edt-8844499119049680065",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-6084024279863973579",
+      "id": "art-edt-3963726883751242200",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1716427638848618449",
+      "id": "art-edt-5066779671638087055",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website",
       "tag": "REPORTED",
@@ -393,11 +393,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 7 hours ago"
+        "Published: 8 hours ago"
       ]
     },
     {
-      "id": "art-edt-3167164850957013072",
+      "id": "art-edt-3574263795834433809",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admission Process 2027-28 - How to Apply at upsainikschool.org",
       "tag": "REPORTED",
@@ -409,43 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4971403944151651379",
+      "id": "art-eco-4956438231857709989",
       "category": "Economy & Industry Hiring",
-      "title": "India's tech sector added around 260,000 jobs in 2026, GCCs up to 150,000",
+      "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "India's tech sector added around 260,000 jobs in 2026, GCCs up to 150,000. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Global South Opportunities",
+      "body": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 10 hours ago"
+        "Source: Global South Opportunities",
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-3857655295118526190",
-      "category": "Economy & Industry Hiring",
-      "title": "40, experienced and out of work: Here’s your 90-day comeback plan",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "40, experienced and out of work: Here’s your 90-day comeback plan. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3920793839655051236",
-      "category": "Economy & Industry Hiring",
-      "title": "Meet Srishti Shreya Singh, an IIT Patna graduate earning 5-10 times more than her Indian Railways father",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "Meet Srishti Shreya Singh, an IIT Patna graduate earning 5-10 times more than her Indian Railways father. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Times of India",
-        "Timeline: 8 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4926765468238872870",
+      "id": "art-eco-7386318601135737314",
       "category": "Economy & Industry Hiring",
       "title": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?",
       "tag": "REPORTED",
@@ -457,31 +433,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8457600649385494785",
+      "id": "art-eco-8043215818722433919",
       "category": "Economy & Industry Hiring",
-      "title": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa",
+      "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
       "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "People Matters - HR News",
+      "body": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: Yesterday"
+        "Source: People Matters - HR News",
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-3686962177054764572",
+      "id": "art-eco-8123370160626961456",
       "category": "Economy & Industry Hiring",
-      "title": "Minimum Salary Changes Announced",
+      "title": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market",
       "tag": "REPORTED",
-      "sources": "Fragomen",
-      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "News18",
+      "body": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Fragomen",
-        "Timeline: 2 days ago"
+        "Source: News18",
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-gov-7914528583992762882",
+      "id": "art-eco-1012127946831567086",
+      "category": "Economy & Industry Hiring",
+      "title": "40, experienced and out of work: Here’s your 90-day comeback plan",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "40, experienced and out of work: Here’s your 90-day comeback plan. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4411426929045868634",
+      "category": "Economy & Industry Hiring",
+      "title": "AI could displace up to 20 lakh tech jobs in India by 2031, create 40 lakh new opportunities: Govt",
+      "tag": "REPORTED",
+      "sources": "SME Futures",
+      "body": "AI could displace up to 20 lakh tech jobs in India by 2031, create 40 lakh new opportunities: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: SME Futures",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8548432401946885890",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7204922122336573628",
+      "id": "art-gov-9220050928633787794",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-8640080440467551292",
+      "id": "art-gov-8991427432308700211",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8921377963811071906",
+      "id": "art-gov-1875513304999844897",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -529,19 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-330638078077424221",
+      "id": "art-gov-1775371605083247548",
       "category": "Governance & Schemes Desk",
       "title": "Hong Kong police recruitment app hacked, about 540 accounts affected",
       "tag": "CONFIRMED",
-      "sources": "China Labour Bulletin",
+      "sources": "clb.org.hk",
       "body": "Hong Kong police recruitment app hacked, about 540 accounts affected. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: China Labour Bulletin",
+        "Source: clb.org.hk",
         "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-7828840447288450279",
+      "id": "art-gov-4984541326392351405",
       "category": "Governance & Schemes Desk",
       "title": "BECIL Recruitment 2026: Apply for 24 MTS, Lab Technician and Other Posts, Salary Up to Rs. 51,635",
       "tag": "CONFIRMED",
