@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 9
+        "count": 11
     },
     "haryana": {
         "name": "Haryana",
@@ -78,6 +78,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 };
 
 window.ROZGAR_STATE_JOBS = [
+    {
+        "id": "delhi-gtbh-31-12-2631-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "GTBH",
+        "post_name": "GTBH Vacancy 2026 - 39 Junior Resident (MBBS) PostsGTBH Junior Resident (MBBS) Vacancy 2026",
+        "vacancies": "Junior Resident (MBBS) – 39 Posts",
+        "qualification": "39 Posts",
+        "last_date": "MBBS",
+        "notification_url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wgtb_37.pdf",
+        "apply_url": "https://health.delhi.gov.in",
+        "status": "Application Open"
+    },
     {
         "id": "delhi-ssc-31-12-2631-12-2026",
         "state_id": "delhi",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Com, B.Tech/B.E, MBBS, Diploma, B.Lib, BPEd, CA, M.Com, M.Sc, M.E/M.Tech, MBA/PGDM, MCA, M.Lib",
         "notification_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/5401340488.pdf",
         "apply_url": "https://home.iitd.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ippb-23-12-2623-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "23/12/2623/12/2026",
-        "title": "IPPB",
-        "post_name": "IPPB Vacancy 2026 - 285 Junior Associate and Assistant Manager PostsIPPB Vacancy 2026",
-        "vacancies": "Junior Associate and Assistant Manager – 285 Posts",
-        "qualification": "285 Posts",
-        "last_date": "-",
-        "notification_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
-        "apply_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
         "status": "Application Open"
     },
     {
@@ -836,10 +836,44 @@ window.ROZGAR_STATE_JOBS = [
         "post_date": "31/12/2631/12/2026",
         "title": "DME MP",
         "post_name": "DME MP Vacancy 2026 - 174 Professor PostsDME MP Professor Vacancy 2026",
-        "vacancies": "Professor – 174 Posts",
+        "vacancies": "Professor – 174 PostsAge: up to 65 | Pay: ₹1,44,200-2,18,200 a month",
         "qualification": "174 Posts",
         "last_date": "Post Graduate",
         "notification_url": "https://medicaleducation.mp.gov.in/uploads/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%AA%E0%A4%A8%2029.12.2026.pdf",
+        "apply_url": "https://medicaleducation.mp.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-dme-mp-31-12-2631-12-2026-2",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "DME MP",
+        "post_name": "DME MP Vacancy 2026 - 462 Assistant Professor PostsDME MP Assistant Professor Vacancy 2026",
+        "vacancies": "Assistant Professor – 462 Posts",
+        "qualification": "462 Posts",
+        "last_date": "Post Graduate, MS/MD",
+        "notification_url": "https://medicaleducation.mp.gov.in/uploads/%E0%A4%B8%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%95%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%AA%E0%A4%A8%2029.12.2026.pdf",
+        "apply_url": "https://medicaleducation.mp.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-dme-mp-31-12-2631-12-2026-3",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "DME MP",
+        "post_name": "DME MP Vacancy 2026 - 375 Associate Professor PostsDME MP Associate Professor Vacancy 2026",
+        "vacancies": "Associate Professor – 375 PostsAge: up to 65 | Pay: ₹1,31,400-2,17,100 a month",
+        "qualification": "375 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://medicaleducation.mp.gov.in/uploads/%E0%A4%B8%E0%A4%B9%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%AA%E0%A4%A8%2029.12.2026.pdf",
         "apply_url": "https://medicaleducation.mp.gov.in",
         "status": "Application Open"
     },
