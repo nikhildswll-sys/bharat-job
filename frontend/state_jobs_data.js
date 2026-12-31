@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 3
+        "count": 4
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -756,6 +756,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Any Graduate",
         "notification_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Agriculture-Advt-No.-17-to-21-2026_BPSC-20261126-mj9cbs.pdf",
         "apply_url": "https://bpsconline.bihar.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "rajasthan-wapcos-31-12-2631-12-2026",
+        "state_id": "rajasthan",
+        "state_name": "Rajasthan",
+        "state_badge": "Rajasthan",
+        "state_color": "orange",
+        "official_portal": "https://rsmssb.rajasthan.gov.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "WAPCOS",
+        "post_name": "WAPCOS Vacancy 2026 - 195 Structure Engineer, Computer operator and More PostsWAPCOS Vacancy 2026",
+        "vacancies": "Structure Engineer, Computer operator and More – 195 Posts",
+        "qualification": "195 Posts",
+        "last_date": "10TH, B.A, B.Com, B.Tech/B.E, BCA, CA, Diploma, ITI, M.E/M.Tech, MBA/PGDM",
+        "notification_url": "https://www.wapcos.co.in/media/docs/Career/ae02544e1d254a819666f4d084193738_Terms__Conditions__2wrws_fXdOuU.pdf#view=FitH",
+        "apply_url": "https://www.wapcos.co.in/media/docs/Career/ae02544e1d254a819666f4d084193738_Terms__Conditions__2wrws_fXdOuU.pdf#view=FitH",
         "status": "Application Open"
     },
     {
