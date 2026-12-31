@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 6
+        "count": 7
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-programme-officer-ambedkar-31-12-2631-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "District Programme Officer, Ambedkar Nagar",
+        "post_name": "District Programme Officer, Ambedkar Nagar Vacancy 2026 - 154 Anganwadi Worker PostsDistrict Programme Officer, Ambedkar Nagar Anganwadi Worker Vacancy 2026",
+        "vacancies": "Anganwadi Worker – 154 Posts",
+        "qualification": "154 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://cdn.s3waas.gov.in/s3bd686fd640be98efaae0091fa301e613/uploads/2026/12/17986980625531.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s3bd686fd640be98efaae0091fa301e613/uploads/2026/12/17986980625531.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-esic-varanasi-31-12-2631-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -552,23 +569,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Post Graduate",
         "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/12/17974889361492.pdf",
         "apply_url": "https://www.asmcbrh.edu.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-upprpb-17-12-2617-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "17/12/2617/12/2026",
-        "title": "UPPRPB",
-        "post_name": "UPPRPB Vacancy 2026 - 151 Police Sub Inspector, Police Assistant Sub Inspector and More PostsUPPRPB Vacancy 2026",
-        "vacancies": "Police Sub Inspector, Police Assistant Sub Inspector and More – 151 PostsAge: 21-28 | Pay: ₹29,200-1,12,400 a month",
-        "qualification": "151 Posts",
-        "last_date": "Graduate, B.Com, Diploma, PG Diploma",
-        "notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
-        "apply_url": "https://uppbpb.gov.in",
         "status": "Application Open"
     },
     {
@@ -1150,6 +1150,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-zp-latur-31-12-2631-12-2026",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "ZP Latur",
+        "post_name": "ZP Latur Vacancy 2026 - 35 Part Time Lady Attendant PostsZP Latur Part Time Lady Attendant Vacancy 2026",
+        "vacancies": "Part Time Lady Attendant – 35 PostsAge: 18-45 | Pay: ₹6,000 a month",
+        "qualification": "35 Posts",
+        "last_date": "-",
+        "notification_url": "https://cdnbbsr.s3waas.gov.in/s3b557b8d9acc4c2257c1e4a8766012ccc/uploads/2026/12/202612311451875853.pdf",
+        "apply_url": "http://zplatur.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-idemi-30-12-2630-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1371,20 +1388,20 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "maharashtra-bank-of-maharashtra-21-12-2621-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "21/12/2621/12/2026",
-        "title": "Bank of Maharashtra",
-        "post_name": "Bank of Maharashtra Vacancy 2026 - 500 Generalist Officer PostsBank of Maharashtra Generalist Officer Vacancy 2026",
-        "vacancies": "Generalist Officer – 500 PostsAge: 22-35 | Pay: ₹64,820-93,960 a month",
-        "qualification": "500 Posts",
-        "last_date": "CA, ICWA",
-        "notification_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
-        "apply_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+        "id": "punjab-aiims-bathinda-31-12-2631-12-2026",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "AIIMS Bathinda",
+        "post_name": "AIIMS Bathinda Vacancy 2026 - 38 Additional Professor, Associate Professor and More PostsAIIMS Bathinda Vacancy 2026",
+        "vacancies": "Additional Professor, Associate Professor and More – 38 Posts",
+        "qualification": "38 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://aiimsbathinda.edu.in/images/Reqruitment/20261231014910.pdf",
+        "apply_url": "https://www.aiimsbathinda.edu.in",
         "status": "Application Open"
     },
     {
