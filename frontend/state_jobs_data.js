@@ -343,7 +343,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_date": "31/12/2631/12/2026",
         "title": "District Programme Officer, Ambedkar Nagar",
         "post_name": "District Programme Officer, Ambedkar Nagar Vacancy 2026 - 154 Anganwadi Worker PostsDistrict Programme Officer, Ambedkar Nagar Anganwadi Worker Vacancy 2026",
-        "vacancies": "Anganwadi Worker – 154 Posts",
+        "vacancies": "Anganwadi Worker – 154 PostsAge: 18-35",
         "qualification": "154 Posts",
         "last_date": "12TH, Intermediate",
         "notification_url": "https://cdn.s3waas.gov.in/s3bd686fd640be98efaae0091fa301e613/uploads/2026/12/17986980625531.pdf",
