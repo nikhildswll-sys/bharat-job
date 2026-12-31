@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-141616588709857194",
+      "id": "art-top-7155824446477159359",
       "category": "Jobs & Recruitment Desk",
       "title": "Tripura ICA Young Professional Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7136319608831315453",
+      "id": "art-top-5411820235436878137",
       "category": "Jobs & Recruitment Desk",
       "title": "Raiganj University Junior Research Fellow Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9127259706572208688",
+      "id": "art-top-9003776970902173327",
       "category": "Jobs & Recruitment Desk",
       "title": "OPTCL Chief General Manager Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5868047780368235989",
+      "id": "art-top-952834572706191763",
       "category": "Jobs & Recruitment Desk",
       "title": "MPA Sr Accounts Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6551281361531447758",
+      "id": "art-top-2885659946541473805",
       "category": "Jobs & Recruitment Desk",
       "title": "IAV Accountant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4050400608790775540",
+      "id": "art-top-2716739422217717818",
       "category": "Jobs & Recruitment Desk",
       "title": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2713946201672783410",
+      "id": "art-top-71417753863483442",
       "category": "Jobs & Recruitment Desk",
       "title": "NHIDCL Recruitment 2026 – Apply Online for 13 Senior Expert, Expert Posts",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6243462549467498065",
+      "id": "art-edt-8655161592237080746",
       "category": "Admit Cards & Exam Desk",
       "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2754804021000601964",
+      "id": "art-edt-7985847820236409271",
       "category": "Admit Cards & Exam Desk",
       "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3656622476337738333",
+      "id": "art-edt-1462541317175892676",
       "category": "Admit Cards & Exam Desk",
       "title": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 20 hours ago"
+        "Published: 21 hours ago"
       ]
     },
     {
-      "id": "art-edt-2296623918023024550",
+      "id": "art-edt-3411402430495390824",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 1 hour ago"
+        "Published: 46 minutes ago"
       ]
     },
     {
-      "id": "art-edt-1512977133834722225",
+      "id": "art-edt-7007865126967637674",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4455123066445881107",
+      "id": "art-edt-1545938733042875060",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7040651996103795337",
+      "id": "art-eco-1692322205390422650",
       "category": "Economy & Industry Hiring",
       "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4974824357934911172",
+      "id": "art-eco-6894197778398154692",
       "category": "Economy & Industry Hiring",
       "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1967955506102906386",
+      "id": "art-eco-8378270003064069220",
       "category": "Economy & Industry Hiring",
       "title": "India plans policy roadmap to bring senior citizens back to work",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7634901490511132192",
+      "id": "art-eco-7004920786316872497",
       "category": "Economy & Industry Hiring",
       "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5604868867587135069",
+      "id": "art-eco-454987616537736268",
       "category": "Economy & Industry Hiring",
       "title": "Over 5,000 youths to get jobs abroad in next two years: CM Sukhvinder Singh Sukhu",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3406117244222263794",
+      "id": "art-eco-7708019800703936847",
       "category": "Economy & Industry Hiring",
       "title": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6111734388494060139",
+      "id": "art-gov-802264218132343511",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Update: 17 hours ago"
+        "Update: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-7745125911727140837",
+      "id": "art-gov-4067052168248845732",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -501,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-4514067386305852349",
+      "id": "art-gov-3978589182164572552",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6925351707331917342",
+      "id": "art-gov-303559690854435127",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 3 Result 2026 Out: Cut-Off",
       "tag": "CONFIRMED",
@@ -525,11 +525,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB Technician Grade 3 Result 2026 Out: Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 30 minutes ago"
+        "Update: 38 minutes ago"
       ]
     },
     {
-      "id": "art-gov-7009431645629843004",
+      "id": "art-gov-1585292589971878429",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7384993473932636124",
+      "id": "art-gov-7807105909376871760",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Admit Card 2026, CBT Held 6-9 October, Grade 1 Result Out",
       "tag": "CONFIRMED",

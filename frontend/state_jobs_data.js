@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-rrb-31-12-2631-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "RRB",
+        "post_name": "RRB Vacancy 2026 - 35600 Group D PostsRRB Group D Vacancy 2026",
+        "vacancies": "Group D – 35600 Posts",
+        "qualification": "35600 Posts",
+        "last_date": "10TH",
+        "notification_url": "https://rrb.indianrailways.gov.in/",
+        "apply_url": "https://rrb.indianrailways.gov.in/",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-dsssb-30-12-2630-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -178,23 +195,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Other",
         "notification_url": "https://incometaxdelhi.gov.in/pdf/whatsnewfiles/122826110856Steno%20Deputation%202026.pdf",
         "apply_url": "https://incometaxdelhi.gov.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-rrb-28-12-2628-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "28/12/2628/12/2026",
-        "title": "RRB",
-        "post_name": "RRB Vacancy 2026 - 35600 Group D PostsRRB Group D Vacancy 2026",
-        "vacancies": "Group D – 35600 Posts",
-        "qualification": "35600 Posts",
-        "last_date": "10TH",
-        "notification_url": "https://rrb.indianrailways.gov.in/",
-        "apply_url": "https://rrb.indianrailways.gov.in/",
         "status": "Application Open"
     },
     {
