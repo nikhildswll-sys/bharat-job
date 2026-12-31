@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4233362528692141709",
+      "id": "art-top-7873454775564576230",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2824031138695844381",
+      "id": "art-top-6163923194668473832",
       "category": "Jobs & Recruitment Desk",
       "title": "INST Project Research Scientist-I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "INST Project Research Scientist-I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 3 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5131488307924015683",
+      "id": "art-top-7021136230557333598",
       "category": "Jobs & Recruitment Desk",
       "title": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2190050492851126832",
+      "id": "art-top-8162687909373063993",
       "category": "Jobs & Recruitment Desk",
       "title": "ICMR-NIRWOH Project Technical Support-III Recruitment 2026 – Apply Online for 2 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5681840145662187392",
+      "id": "art-top-9060927465119591585",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NCAHP Senior Consultant Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NCAHP Senior Consultant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8108385949347735539",
       "category": "Jobs & Recruitment Desk",
       "title": "IndiaAI General Manager – Compute Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6640951882909944791",
+      "id": "art-top-1165279106558009457",
       "category": "Jobs & Recruitment Desk",
       "title": "UPMRC Director Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,92 +337,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2789493284781113022",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KVASU Registrar Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KVASU Registrar Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-7936558944471923536",
+      "id": "art-edt-6968178213677118212",
       "category": "Admit Cards & Exam Desk",
-      "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
+      "title": "RBI Financial Stability Report December 2026: Key Highlights, Banking Data, Stress Tests and New Regulations",
       "tag": "REPORTED",
-      "sources": "Deccan Herald",
-      "body": "IIT JAM 2027 on February 14; admit card to be released on January 5. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "RBI Financial Stability Report December 2026: Key Highlights, Banking Data, Stress Tests and New Regulations. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Deccan Herald",
-        "Published: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6591013978047893951",
-      "category": "Admit Cards & Exam Desk",
-      "title": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
+        "Source: StudyIQ",
         "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-2159988618521637672",
+      "id": "art-edt-2361801750570852818",
       "category": "Admit Cards & Exam Desk",
-      "title": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply",
+      "title": "UPI Completes 10 Years: Records 24,161 Crore Transactions Worth ₹314 Lakh Crore",
       "tag": "REPORTED",
-      "sources": "Education Times",
-      "body": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "StudyIQ",
+      "body": "UPI Completes 10 Years: Records 24,161 Crore Transactions Worth ₹314 Lakh Crore. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Education Times",
-        "Published: 7 hours ago"
+        "Source: StudyIQ",
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-773714926816981780",
+      "id": "art-edt-9127067245784854418",
       "category": "Admit Cards & Exam Desk",
-      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
+      "title": "UKPSC JE Recruitment 2027 Notification Out, Apply Online For 289 Vacancies",
       "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UKPSC JE Recruitment 2027 Notification Out, Apply Online For 289 Vacancies. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-5438988098110280690",
+      "id": "art-edt-7765344996297275324",
       "category": "Admit Cards & Exam Desk",
-      "title": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences",
+      "title": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "FreeJobAlert.Com",
+      "body": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 4 hours ago"
+        "Source: FreeJobAlert.Com",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-edt-3925389649292890477",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-1588900776708109732",
+      "id": "art-eco-6827811756746066814",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -421,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3293459621042933286",
+      "id": "art-eco-8042724345012657514",
       "category": "Economy & Industry Hiring",
       "title": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?",
       "tag": "REPORTED",
@@ -433,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7900596629992535797",
+      "id": "art-eco-9003227984092089032",
       "category": "Economy & Industry Hiring",
       "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
       "tag": "REPORTED",
@@ -445,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6450464491043791301",
+      "id": "art-eco-6630311932229022065",
       "category": "Economy & Industry Hiring",
       "title": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market",
       "tag": "REPORTED",
@@ -457,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5943658492863906754",
+      "id": "art-eco-9065779948218374787",
       "category": "Economy & Industry Hiring",
       "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
       "tag": "REPORTED",
@@ -469,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2969763480236398342",
+      "id": "art-eco-7660648863457085075",
       "category": "Economy & Industry Hiring",
       "title": "40, experienced and out of work: Here’s your 90-day comeback plan",
       "tag": "REPORTED",
@@ -481,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1479077607311288296",
+      "id": "art-gov-3605641123555063188",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -493,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8042137149861131452",
+      "id": "art-gov-3739492900727210187",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here",
       "tag": "CONFIRMED",
@@ -505,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7652382897874755719",
+      "id": "art-gov-1379480679981850925",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -517,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6046358119554342706",
+      "id": "art-gov-1084926913091613478",
       "category": "Governance & Schemes Desk",
       "title": "Scope After Qualifying CTET Exam 2027, Career Opportunities",
       "tag": "CONFIRMED",
@@ -529,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8584255958399194151",
+      "id": "art-gov-79469641235385702",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 3 Result 2026 Out: Cut-Off",
       "tag": "CONFIRMED",
@@ -541,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4372446629307424694",
+      "id": "art-gov-8219298288954489506",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
