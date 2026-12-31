@@ -104,6 +104,13 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
+      "recruitment": "UPTET February Exam Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "UP Police Constable Final Result 2020",
       "posts": "Check Notice",
       "key_date": "Application Closed",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "LIC HFL Junior Assistant Recruitment 2027",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-926568306392584846",
+      "id": "art-top-8527550855240811166",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC Sub-Inspector of Schools Recruitment 2026 – Apply Online for 296 Posts",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WBPSC Sub-Inspector of Schools Recruitment 2026 – Apply Online for 296 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3531099951001105759",
+      "id": "art-top-1402928871623384745",
       "category": "Jobs & Recruitment Desk",
       "title": "Regional Mental Hospital Ratnagiri Recruitment 2026: 3 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5685765487815241162",
+      "id": "art-top-2640149212588375816",
       "category": "Jobs & Recruitment Desk",
       "title": "KSSM Recruitment 2026 – Apply Offline for 2 State Programme Manager, Confidential Assistant Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4505085927499756340",
+      "id": "art-top-4062665456376190126",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-920307533685747721",
+      "id": "art-top-3388003384523499095",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OPSC Recruitment 2026: 187 Vacancies, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "OPSC Recruitment 2026: 187 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7884933221174884472",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-IIIM Recruitment 2026 – Walkin for 3 Principal Project Associate, Project Associate Posts",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6816311125963656330",
+      "id": "art-top-4137618591404822353",
       "category": "Jobs & Recruitment Desk",
       "title": "CRIS Assistant Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7534960568391865805",
-      "category": "Jobs & Recruitment Desk",
-      "title": "UKSSSC Recruitment 2026 – Apply Online for 20 Deputy Librarian, Library Clerk Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "UKSSSC Recruitment 2026 – Apply Online for 20 Deputy Librarian, Library Clerk Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6431227150657072845",
+      "id": "art-edt-8745002617449792515",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8926888813824016257",
+      "id": "art-edt-1683862593384212656",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3085748946935946538",
+      "id": "art-edt-4477272622158834948",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5814117418016322198",
+      "id": "art-edt-4707768002637757057",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-8772921246341420779",
+      "id": "art-edt-6103932239193841510",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7119038479013199665",
+      "id": "art-edt-1033494613005689518",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admission Process 2027-28 - How to Apply at upsainikschool.org",
       "tag": "REPORTED",
@@ -409,7 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2110623128448981091",
+      "id": "art-eco-5733703983353180837",
+      "category": "Economy & Industry Hiring",
+      "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
+      "tag": "REPORTED",
+      "sources": "Global South Opportunities",
+      "body": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Global South Opportunities",
+        "Timeline: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-294743216187832394",
       "category": "Economy & Industry Hiring",
       "title": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?",
       "tag": "REPORTED",
@@ -421,43 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7753088295565895013",
-      "category": "Economy & Industry Hiring",
-      "title": "India Services Sector Poised to Drive Economic Growth and Employment",
-      "tag": "REPORTED",
-      "sources": "Asianet Newsable",
-      "body": "India Services Sector Poised to Drive Economic Growth and Employment. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Asianet Newsable",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-275253913960644345",
-      "category": "Economy & Industry Hiring",
-      "title": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market",
-      "tag": "REPORTED",
-      "sources": "News18",
-      "body": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: News18",
-        "Timeline: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-5676450243379872566",
-      "category": "Economy & Industry Hiring",
-      "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
-      "tag": "REPORTED",
-      "sources": "People Matters - HR News",
-      "body": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: People Matters - HR News",
-        "Timeline: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2218801561093013645",
+      "id": "art-eco-5334938387922297454",
       "category": "Economy & Industry Hiring",
       "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
       "tag": "REPORTED",
@@ -469,19 +445,43 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8168002734383684939",
+      "id": "art-eco-6162283657633288662",
       "category": "Economy & Industry Hiring",
-      "title": "The AI Jobs Paradox: Why India Could Gain More Than It Loses",
+      "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
       "tag": "REPORTED",
-      "sources": "Republic World",
-      "body": "The AI Jobs Paradox: Why India Could Gain More Than It Loses. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "People Matters - HR News",
+      "body": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Republic World",
-        "Timeline: 5 hours ago"
+        "Source: People Matters - HR News",
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-6654277202728787838",
+      "id": "art-eco-1331680878365290748",
+      "category": "Economy & Industry Hiring",
+      "title": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market",
+      "tag": "REPORTED",
+      "sources": "News18",
+      "body": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: News18",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-7707950564981339302",
+      "category": "Economy & Industry Hiring",
+      "title": "40, experienced and out of work: Here’s your 90-day comeback plan",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "40, experienced and out of work: Here’s your 90-day comeback plan. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4345524093131573790",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -493,19 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-510506710549743836",
+      "id": "art-gov-2438025174305570571",
       "category": "Governance & Schemes Desk",
-      "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
+      "title": "SARKARI JOBS: DSSSB announces 1,994 vacancies for teaching and non-teaching posts, check details",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Education Times",
+      "body": "SARKARI JOBS: DSSSB announces 1,994 vacancies for teaching and non-teaching posts, check details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 3 hours ago"
+        "Source: Education Times",
+        "Update: 4 hours ago"
       ]
     },
     {
-      "id": "art-gov-4239343749113465540",
+      "id": "art-gov-3289484642148928017",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3472376585198660966",
+      "id": "art-gov-6809785577583291038",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -529,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3001511435343649700",
+      "id": "art-gov-718241866881984582",
+      "category": "Governance & Schemes Desk",
+      "title": "New recruitment rules for Cyber Forensic cadres in NIA effective from today",
+      "tag": "CONFIRMED",
+      "sources": "ANI News",
+      "body": "New recruitment rules for Cyber Forensic cadres in NIA effective from today. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ANI News",
+        "Update: 9 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7085431274158837453",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 3 Result 2026 Out: Cut-Off",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: AglaSem News",
         "Update: 12 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6317962522395174468",
-      "category": "Governance & Schemes Desk",
-      "title": "Scope After Qualifying CTET Exam 2027, Career Opportunities",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Scope After Qualifying CTET Exam 2027, Career Opportunities. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 5 hours ago"
       ]
     }
   ]

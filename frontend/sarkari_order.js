@@ -3,6 +3,7 @@ window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "up-cm-kamal-yojana",
     "rrb-group-d-2027",
+    "uptet-2027-feb-exam",
     "up-police-constable",
     "bseb-deled-2027",
     "bpsc-aedo-nov26",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "lic-hfl-junior-assistant-2027",
     "uiic-assistant-2027",
     "crpf-paramedical-staff-2027",
-    "allahabad-high-court-uphjs-2027",
-    "indian-navy-102-b-tech-july-2027"
+    "allahabad-high-court-uphjs-2027"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-cen-06-2026",
@@ -81,6 +81,8 @@ window.SARKARI_SLUG_ORDER = {
     "upessc-up-tgt-2026"
   ],
   "answer_keys": [
+    "upsssc-fsl",
+    "upsssc-forest-guard-wildlife-guard",
     "nta-csir-ugc-net-december",
     "cisf-asi-paramedical-staff",
     "nta-ugc-net-december-2026",
@@ -93,9 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "upsssc-vidhan-bhawan-guard-fire-guard",
     "upsssc-auditor-assistant-accountant",
     "upsssc-veterinary-pharmacist",
-    "upsssc-leo",
-    "upsssc-computer-operator",
-    "up-pgt-teacher"
+    "upsssc-leo"
   ],
   "syllabus": [
     "asrb-icar-technical-assistant",
