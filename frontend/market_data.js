@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "31 Dec 2026 | 09:01 PM IST",
+    "timestamp": "31 Dec 2026 | 09:11 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -70,9 +70,9 @@ window.ROZGAR_MARKET = {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 118.81,
-            "change": "-0.12",
-            "percent": "-0.10%",
+            "rate": 118.78,
+            "change": "-0.16",
+            "percent": "-0.13%",
             "is_up": false
         },
         {
@@ -88,18 +88,18 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.83,
-            "change": "-0.07",
-            "percent": "-0.11%",
+            "rate": 64.84,
+            "change": "-0.06",
+            "percent": "-0.10%",
             "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.71,
+            "rate": 60.72,
             "change": "+0.09",
-            "percent": "+0.14%",
+            "percent": "+0.15%",
             "is_up": true
         },
         {
@@ -107,8 +107,8 @@ window.ROZGAR_MARKET = {
             "code": "SGD",
             "symbol": "S$",
             "rate": 71.84,
-            "change": "-0.06",
-            "percent": "-0.09%",
+            "change": "-0.07",
+            "percent": "-0.10%",
             "is_up": false
         },
         {
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹123,990",
-            "raw_price": 123990.0,
+            "price": "₹123,830",
+            "raw_price": 123830.0,
             "percent": "+1.97%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹113,570",
-            "raw_price": 113570.0,
+            "price": "₹113,430",
+            "raw_price": 113430.0,
             "percent": "+1.97%",
             "is_up": true
         },
