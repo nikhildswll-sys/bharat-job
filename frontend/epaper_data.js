@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "OSSSC Pharmacist Officer Recruitment 2027 Notification Out For 1108 Posts, Apply Online",
+    "title": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 31 December 2026",
-    "content": "OSSSC Pharmacist Officer Recruitment 2027 Notification Out For 1108 Posts, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 31 December 2026",
+    "content": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-455260512022169011",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1507921617227139473",
+      "id": "art-top-757398781154905936",
       "category": "Jobs & Recruitment Desk",
       "title": "KSSM Recruitment 2026: 2 State Programme Manager & Confidential Assistant Posts",
       "tag": "CONFIRMED",
@@ -267,12 +254,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "KSSM Recruitment 2026: 2 State Programme Manager & Confidential Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5449249092388959810",
+      "id": "art-top-4477015380649826541",
+      "category": "Jobs & Recruitment Desk",
+      "title": "UKSSSC Recruitment 2026 – Apply Online for 20 Deputy Librarian, Library Clerk Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "UKSSSC Recruitment 2026 – Apply Online for 20 Deputy Librarian, Library Clerk Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-935134435024326775",
       "category": "Jobs & Recruitment Desk",
       "title": "INST Project Research Scientist-I Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,20 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7978450783697851692",
+      "id": "art-top-1252664768136926858",
       "category": "Jobs & Recruitment Desk",
-      "title": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts",
+      "title": "CSIR-IIIM Recruitment 2026: Walk-in for 3 Principal Project Associate & Project Associate Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "Delhi University Recruitment 2026 Last Date Extended – Apply Online for 126 Senior Assistant, Assistant Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "CSIR-IIIM Recruitment 2026: Walk-in for 3 Principal Project Associate & Project Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5840516995987388497",
+      "id": "art-top-3487723089421403900",
       "category": "Jobs & Recruitment Desk",
       "title": "ICMR-NIRWOH Project Technical Support-III Recruitment 2026 – Apply Online for 2 Posts",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5804722491992611141",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CSIR-IIIM Recruitment 2026: Walk-in for 3 Principal Project Associate & Project Associate Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CSIR-IIIM Recruitment 2026: Walk-in for 3 Principal Project Associate & Project Associate Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1369910133413361934",
+      "id": "art-top-8275755144894213364",
       "category": "Jobs & Recruitment Desk",
       "title": "NCAHP Senior Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NCAHP Senior Consultant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-2802153725461712088",
+      "id": "art-top-1559039620200160510",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CRIS Assistant Manager Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CRIS Assistant Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 31 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-5391094537353969119",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8273132121041715104",
+      "id": "art-edt-3025903035211122799",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6991296955311923213",
+      "id": "art-edt-2017275886907012320",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3509049600187941720",
+      "id": "art-edt-8419713610837998313",
       "category": "Admit Cards & Exam Desk",
       "title": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences",
       "tag": "REPORTED",
@@ -381,11 +381,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: PW",
-        "Published: 4 hours ago"
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-edt-35986466059241199",
+      "id": "art-edt-4972108711732482234",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6501073862366697626",
+      "id": "art-edt-1242583734786117455",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admission Process 2027-28 - How to Apply at upsainikschool.org",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2870998059194707905",
+      "id": "art-eco-2396499448764275228",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5311332885271662908",
+      "id": "art-eco-8442116638851794533",
       "category": "Economy & Industry Hiring",
       "title": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5903578586173618861",
+      "id": "art-eco-8121173783385817826",
       "category": "Economy & Industry Hiring",
       "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3669473450296336658",
+      "id": "art-eco-7521181518545780566",
       "category": "Economy & Industry Hiring",
       "title": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8712230499166509080",
+      "id": "art-eco-9053498840973580393",
       "category": "Economy & Industry Hiring",
       "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-376645888571510594",
+      "id": "art-eco-108450703445988139",
       "category": "Economy & Industry Hiring",
       "title": "40, experienced and out of work: Here’s your 90-day comeback plan",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8444306130890795027",
+      "id": "art-gov-5238300760144858694",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-329064505420692758",
+      "id": "art-gov-5552616760279835480",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7837997937750313346",
+      "id": "art-gov-1767421551840385853",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6337488470819764381",
+      "id": "art-gov-302997590684543159",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 3 Result 2026 Out: Cut-Off",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2883329027088402860",
+      "id": "art-gov-5371599726159580709",
       "category": "Governance & Schemes Desk",
       "title": "Scope After Qualifying CTET Exam 2027, Career Opportunities",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Scope After Qualifying CTET Exam 2027, Career Opportunities. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 4 hours ago"
+        "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-8458970237074348089",
+      "id": "art-gov-4308073284979055952",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
