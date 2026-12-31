@@ -27,7 +27,6 @@ window.SARKARI_SLUG_ORDER = {
     "indian-navy-ssc-officer-january-2028-batch"
   ],
   "admit_cards": [
-    "upsssc-pet-2026",
     "nta-jee-mains-session-i-2027",
     "rrb-ntpc-graduate-level-2026",
     "up-special-tet-exam",
@@ -50,7 +49,8 @@ window.SARKARI_SLUG_ORDER = {
     "cbse-group-abc-2025",
     "sidbi-asst-manager-nov23",
     "bihar-board-2027",
-    "ukpsc-lower-pcs-2026"
+    "ukpsc-lower-pcs-2026",
+    "bpsc-71th-2026"
   ],
   "results": [
     "upsssc-pet-2026",
