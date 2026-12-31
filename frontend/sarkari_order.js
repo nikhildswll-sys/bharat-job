@@ -27,9 +27,10 @@ window.SARKARI_SLUG_ORDER = {
     "indian-navy-102-b-tech-july-2027"
   ],
   "admit_cards": [
+    "rrb-ntpc-graduate-cen-06-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "nta-jee-mains-session-i-2027",
-    "rrb-ntpc-inter-level-07-2026",
+    "rrb-ntpc-graduate-level-06-2026",
     "haryana-htet-2027",
     "haryana-police-constable-2026",
     "bpsc-school-teacher-tre-4-0-2026",
@@ -47,7 +48,6 @@ window.SARKARI_SLUG_ORDER = {
     "isro-sdsc-shar-various-post-2026",
     "nta-niftee-2027",
     "nbems-various-post-2026",
-    "rrb-ntpc-graduate-level-06-2026",
     "sidbi-bank-grade-a-b-2026",
     "bihar-board-class-10th-12th-2027",
     "ukpsc-lower-pcs-2026",

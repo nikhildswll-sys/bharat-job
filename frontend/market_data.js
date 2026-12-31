@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "31 Dec 2026 | 06:01 PM IST",
+    "timestamp": "31 Dec 2026 | 06:11 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,10 +13,10 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "82,249.19",
-            "change": "+67.19",
-            "percent": "+0.08%",
-            "is_up": true
+            "price": "82,115.24",
+            "change": "-66.76",
+            "percent": "-0.08%",
+            "is_up": false
         },
         {
             "name": "NIFTY 50",
@@ -134,16 +134,16 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹122,790",
-            "raw_price": 122790.0,
+            "price": "₹122,860",
+            "raw_price": 122860.0,
             "percent": "+0.08%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹112,480",
-            "raw_price": 112480.0,
+            "price": "₹112,540",
+            "raw_price": 112540.0,
             "percent": "+0.08%",
             "is_up": true
         },
