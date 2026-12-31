@@ -59,6 +59,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-technician-02-2024",
     "upsc-engg-2024",
     "upsssc-junior-engineer-je-electrical-2026",
+    "upsssc-stenographer-09-2023",
     "upsssc-junior-engineer-je-mechanical-2026",
     "isro-2026",
     "upsc-cds-ii-2025",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "uiicl-ao-2026",
     "upessc-up-tgt-2026",
     "ssc-dp-head-constable-min-2025",
-    "ncl-various-post-2026",
-    "delhi-high-court-spa-pa-2026"
+    "ncl-various-post-2026"
   ],
   "answer_keys": [
     "cisf-asi-paramedical-staff",
