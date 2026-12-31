@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments",
+    "title": "Tripura ICA Young Professional Recruitment 2026 – Apply Online",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "RozgarOne Daily Bureau • 31 December 2026",
-    "content": "Central & State Recruitment Boards Release Fresh Vacancies Across Departments. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "FreeJobAlert.Com • 31 December 2026",
+    "content": "Tripura ICA Young Professional Recruitment 2026 – Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -244,5 +244,313 @@ window.ROZGAR_EPAPER_DATA = {
       "finding": "CAUTION. Official exam fees must ONLY be deposited directly through authorized government payment gateways."
     }
   ],
-  "articles": []
+  "articles": [
+    {
+      "id": "art-top-1954713991490569235",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Raiganj University Junior Research Fellow Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Raiganj University Junior Research Fellow Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2866185395742001936",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IAV Accountant Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IAV Accountant Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6007885539091818719",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OPTCL Chief General Manager Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "OPTCL Chief General Manager Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 13 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8264921161014680917",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPA Sr Accounts Officer Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPA Sr Accounts Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7152509313947336951",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NHIDCL Recruitment 2026 – Apply Online for 13 Senior Expert, Expert Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NHIDCL Recruitment 2026 – Apply Online for 13 Senior Expert, Expert Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 8 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2942462282798355076",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPPSC Assistant Registrar Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3281977423145856723",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPPSC Recruitment 2026 – Apply Online for 16 Assistant Engineer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 9 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-8377616513971546279",
+      "category": "Admit Cards & Exam Desk",
+      "title": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in",
+      "tag": "REPORTED",
+      "sources": "Careers360",
+      "body": "OAV Entrance Test Admit Card 2027 Link Today at oav.edu.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Careers360",
+        "Published: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-4917840573475220555",
+      "category": "Admit Cards & Exam Desk",
+      "title": "Army Cadet College January 2027 Exam Admit Card Released, Check Details",
+      "tag": "REPORTED",
+      "sources": "NDTV",
+      "body": "Army Cadet College January 2027 Exam Admit Card Released, Check Details. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: NDTV",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-1854353684966078320",
+      "category": "Admit Cards & Exam Desk",
+      "title": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "NHM MP Staff Nurse Admit Card 2027 Out at iforms.mponline.gov.in: Download Hall Ticket PDF Link -Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6072390054083495709",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3811889566909908292",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps",
+      "tag": "REPORTED",
+      "sources": "News18",
+      "body": "RRB NTPC Undergraduate Exam Admit Card 2026 Releasing Today; Check Download Steps. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: News18",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-edt-2201524382297001041",
+      "category": "Admit Cards & Exam Desk",
+      "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-482004925161358711",
+      "category": "Economy & Industry Hiring",
+      "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5456043790674438382",
+      "category": "Economy & Industry Hiring",
+      "title": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "India drove 60% of global job growth in 2026. Can it sustain the momentum in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4717395880931048844",
+      "category": "Economy & Industry Hiring",
+      "title": "India plans policy roadmap to bring senior citizens back to work",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India plans policy roadmap to bring senior citizens back to work. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-9131052149654965605",
+      "category": "Economy & Industry Hiring",
+      "title": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body",
+      "tag": "REPORTED",
+      "sources": "The New Indian Express",
+      "body": "Jobs in India, particularly Delhi-NCR, will be at risk due to Trump’s offshore crackdown: Trade body. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The New Indian Express",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4777131012591643697",
+      "category": "Economy & Industry Hiring",
+      "title": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027",
+      "tag": "REPORTED",
+      "sources": "Business Today",
+      "body": "With up to 3.6 lakh more jobs and 175 new GCCs, India’s tech hiring set to rebound in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Business Today",
+        "Timeline: 15 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-575558672191546380",
+      "category": "Economy & Industry Hiring",
+      "title": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt",
+      "tag": "REPORTED",
+      "sources": "The Statesman",
+      "body": "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Statesman",
+        "Timeline: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8219720659906514435",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
+      "tag": "CONFIRMED",
+      "sources": "jeevanutsahnews.in",
+      "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: jeevanutsahnews.in",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5323449836416594421",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-1626858324645599077",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4669275327823689900",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7240545701190148935",
+      "category": "Governance & Schemes Desk",
+      "title": "PSEB Date Sheet 2027 Out for Class 8, 10, 12: Punjabi Paper on April 3 Falls in JEE Main Window",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "PSEB Date Sheet 2027 Out for Class 8, 10, 12: Punjabi Paper on April 3 Falls in JEE Main Window. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8633217368218493851",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Technician Admit Card 2026, CBT Held 6-9 October, Grade 1 Result Out",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "RRB Technician Admit Card 2026, CBT Held 6-9 October, Grade 1 Result Out. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: Yesterday"
+      ]
+    }
+  ]
 };
