@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "31 Dec 2026 | 03:41 PM IST",
+    "timestamp": "31 Dec 2026 | 03:51 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,9 +13,9 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "82,105.71",
-            "change": "-76.29",
-            "percent": "-0.09%",
+            "price": "82,115.24",
+            "change": "-66.76",
+            "percent": "-0.08%",
             "is_up": false
         },
         {
@@ -61,18 +61,18 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 99.06,
-            "change": "-0.22",
-            "percent": "-0.22%",
+            "rate": 99.05,
+            "change": "-0.23",
+            "percent": "-0.23%",
             "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 118.78,
-            "change": "-0.15",
-            "percent": "-0.13%",
+            "rate": 118.77,
+            "change": "-0.16",
+            "percent": "-0.14%",
             "is_up": false
         },
         {
@@ -88,27 +88,27 @@ window.ROZGAR_MARKET = {
             "name": "Canadian Dollar (CAD)",
             "code": "CAD",
             "symbol": "C$",
-            "rate": 64.74,
-            "change": "-0.17",
-            "percent": "-0.26%",
+            "rate": 64.72,
+            "change": "-0.19",
+            "percent": "-0.29%",
             "is_up": false
         },
         {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.59,
-            "change": "-0.04",
-            "percent": "-0.07%",
+            "rate": 60.57,
+            "change": "-0.06",
+            "percent": "-0.10%",
             "is_up": false
         },
         {
             "name": "Singapore Dollar (SGD)",
             "code": "SGD",
             "symbol": "S$",
-            "rate": 71.73,
-            "change": "-0.17",
-            "percent": "-0.24%",
+            "rate": 71.72,
+            "change": "-0.18",
+            "percent": "-0.26%",
             "is_up": false
         },
         {
@@ -134,17 +134,17 @@ window.ROZGAR_MARKET = {
         {
             "name": "Gold 24K (Pure)",
             "unit": "10 Grams",
-            "price": "₹123,080",
-            "raw_price": 123080.0,
-            "percent": "+0.31%",
+            "price": "₹122,830",
+            "raw_price": 122830.0,
+            "percent": "+0.30%",
             "is_up": true
         },
         {
             "name": "Gold 22K (Jewellery)",
             "unit": "10 Grams",
-            "price": "₹112,740",
-            "raw_price": 112740.0,
-            "percent": "+0.31%",
+            "price": "₹112,510",
+            "raw_price": 112510.0,
+            "percent": "+0.30%",
             "is_up": true
         },
         {
@@ -152,15 +152,15 @@ window.ROZGAR_MARKET = {
             "unit": "1 Kilogram",
             "price": "₹229,900",
             "raw_price": 229900.0,
-            "percent": "+2.43%",
+            "percent": "+2.55%",
             "is_up": true
         },
         {
             "name": "Brent Crude Oil",
             "unit": "1 Barrel",
-            "price": "$88.89 (₹8,308)",
-            "raw_price": 88.89,
-            "percent": "+1.96%",
+            "price": "$88.90 (₹8,309)",
+            "raw_price": 88.9,
+            "percent": "+1.97%",
             "is_up": true
         }
     ],
@@ -200,9 +200,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹431.85",
-            "change": "+3.05",
-            "percent": "+0.71%",
+            "price": "₹431.80",
+            "change": "+3.00",
+            "percent": "+0.70%",
             "is_up": true
         }
     ],
