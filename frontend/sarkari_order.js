@@ -6,13 +6,10 @@ window.SARKARI_SLUG_ORDER = {
     "upsrtc-bus-conductor-2027",
     "up-police-constable",
     "cgpsc-sse-2027",
-    "uptet-2027-feb-exam",
-    "uksssc-police-constable-2026",
     "rrc-ser-apprentice-2027",
     "assam-rifles-technical-tradesman-2026",
     "up-police-sub-inspector-dec26",
     "bpsc-aedo-nov26",
-    "sbi-sco-rajbhasha-adhikari-2026",
     "mppsc-pre-2027",
     "oicl-administrative-officer-2027",
     "lic-hfl-junior-assistant-2027",
@@ -24,7 +21,9 @@ window.SARKARI_SLUG_ORDER = {
     "indian-navy-102-b-tech-july-2027",
     "indian-army-ssc-technical-69th-women-oct2027",
     "indian-army-ssc-technical-69th-men-oct27",
-    "indian-navy-ssc-officer-january-2028-batch"
+    "indian-navy-ssc-officer-january-2028-batch",
+    "ippb-ja-am-2027",
+    "bpsc-district-arts-culture-officer-2026"
   ],
   "admit_cards": [
     "nta-jee-mains-session-i-2027",
