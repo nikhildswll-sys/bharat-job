@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2043152417096764973",
+      "id": "art-top-17755946316785560",
       "category": "Jobs & Recruitment Desk",
       "title": "TAFCOFED Recruitment 2026 – Apply Offline for 7 Accountant, Regional Project Lead and More Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1292449568017611906",
+      "id": "art-top-6439997887229493893",
       "category": "Jobs & Recruitment Desk",
       "title": "CCI Temporary Multi-Tasking Staff Recruitment 2026 – Walk-in",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2543900220447760466",
+      "id": "art-top-7271214033590581295",
       "category": "Jobs & Recruitment Desk",
       "title": "DFPD Assistant Professor Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-307343359562853954",
+      "id": "art-top-1991722019680348897",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MPUAT Recruitment 2026: Walk-in for 6 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MPUAT Recruitment 2026: Walk-in for 6 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8072034922755469036",
+      "category": "Jobs & Recruitment Desk",
+      "title": "IIT Gandhinagar Project Associate I (Computer Science and Engineering) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "IIT Gandhinagar Project Associate I (Computer Science and Engineering) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 32 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6175547561111522241",
       "category": "Jobs & Recruitment Desk",
       "title": "Lucknow University Research Assistant Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8908380389187784942",
+      "id": "art-top-9150761166228035433",
       "category": "Jobs & Recruitment Desk",
       "title": "Pandu College Recruitment 2026: Walk-in for 5 Vacancies",
       "tag": "CONFIRMED",
@@ -311,105 +337,91 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6641161217624737283",
-      "category": "Jobs & Recruitment Desk",
-      "title": "KPESRB Operator (Industries and Commerce) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "KPESRB Operator (Industries and Commerce) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 50 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3049560449744300971",
-      "category": "Jobs & Recruitment Desk",
-      "title": "AIIMS Research Associate – I Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "AIIMS Research Associate – I Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1298293040229370147",
+      "id": "art-edt-2895157765508085087",
       "category": "Admit Cards & Exam Desk",
-      "title": "CGPSC Notification 2026 Out for 143 Posts, Apply Online from 4 January 2027",
+      "title": "OSCSC Admit Card 2027 at oscsc.in: Download Accounts Executive Hall Ticket PDF Link shortly",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "CGPSC Notification 2026 Out for 143 Posts, Apply Online from 4 January 2027. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "OSCSC Admit Card 2027 at oscsc.in: Download Accounts Executive Hall Ticket PDF Link shortly. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
+        "Source: Jagran Josh",
+        "Published: 54 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3435034136375371209",
+      "id": "art-edt-1191192232843666503",
       "category": "Admit Cards & Exam Desk",
-      "title": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable",
+      "title": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "KPSC Gazetted Probationer Mains Exam 2027 Out, Check Revised Exam Date and Subject-Wise Timetable. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Education Times",
+      "body": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: Yesterday"
+        "Source: Education Times",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-1121652937677650432",
+      "id": "art-edt-5967681144711987904",
       "category": "Admit Cards & Exam Desk",
-      "title": "UKPSC JE Recruitment 2027 Notification Out, Apply Online For 289 Vacancies",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "UKPSC JE Recruitment 2027 Notification Out, Apply Online For 289 Vacancies. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: Yesterday"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-6843607185298082101",
+      "id": "art-edt-5712655993551359637",
       "category": "Admit Cards & Exam Desk",
-      "title": "Public Spending on Health and Education in India: Jobs, GDP",
+      "title": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Public Spending on Health and Education in India: Jobs, GDP. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "PW",
+      "body": "JEE Main 2027 City Intimation Slip vs Admit Card: Know the Key Differences. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
+        "Source: PW",
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-2864210506859433811",
+      "id": "art-edt-1665778735594323564",
       "category": "Admit Cards & Exam Desk",
-      "title": "Outcome-Based Budgeting: Aligning State Budgets with SDGs",
+      "title": "NIFT 2027 Admit Card Date & Time: Will NTA Release NIFT Stage 1 Hall Ticket During Night?",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "Outcome-Based Budgeting: Aligning State Budgets with SDGs. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Shiksha.com",
+      "body": "NIFT 2027 Admit Card Date & Time: Will NTA Release NIFT Stage 1 Hall Ticket During Night?. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: Yesterday"
+        "Source: Shiksha.com",
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-658698164752132611",
+      "id": "art-edt-3282891797732272639",
       "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule",
+      "title": "BSEB Inter Practical Admit Card 2027 Out: Download Here",
       "tag": "REPORTED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TNPSC Group 4 Exam Date 2026 Out - Check Date & Schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Sakshi Education",
+      "body": "BSEB Inter Practical Admit Card 2027 Out: Download Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Published: Yesterday"
+        "Source: Sakshi Education",
+        "Published: 23 hours ago"
       ]
     },
     {
-      "id": "art-eco-5815467634051079443",
+      "id": "art-eco-6863587317380466137",
+      "category": "Economy & Industry Hiring",
+      "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
+      "tag": "REPORTED",
+      "sources": "Global South Opportunities",
+      "body": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Global South Opportunities",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8287683657713581147",
       "category": "Economy & Industry Hiring",
       "title": "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031",
       "tag": "REPORTED",
@@ -421,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8148885989072893910",
+      "id": "art-eco-9193855736864081045",
       "category": "Economy & Industry Hiring",
       "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
       "tag": "REPORTED",
@@ -433,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3830872177670772974",
+      "id": "art-eco-7590323123763134958",
+      "category": "Economy & Industry Hiring",
+      "title": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market",
+      "tag": "REPORTED",
+      "sources": "News18",
+      "body": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: News18",
+        "Timeline: 31 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-2078575275422901303",
       "category": "Economy & Industry Hiring",
       "title": "40, experienced and out of work: Here’s your 90-day comeback plan",
       "tag": "REPORTED",
@@ -445,43 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2206438610239393812",
+      "id": "art-eco-6962704514507225359",
       "category": "Economy & Industry Hiring",
-      "title": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market",
+      "title": "AI could displace up to 20 lakh tech jobs in India by 2031, create 40 lakh new opportunities: Govt",
       "tag": "REPORTED",
-      "sources": "News18",
-      "body": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "SME Futures",
+      "body": "AI could displace up to 20 lakh tech jobs in India by 2031, create 40 lakh new opportunities: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: News18",
-        "Timeline: 20 minutes ago"
-      ]
-    },
-    {
-      "id": "art-eco-6631986693095817911",
-      "category": "Economy & Industry Hiring",
-      "title": "India's tech sector added around 260,000 jobs in 2026, GCCs up to 150,000",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "India's tech sector added around 260,000 jobs in 2026, GCCs up to 150,000. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
+        "Source: SME Futures",
         "Timeline: 1 hour ago"
       ]
     },
     {
-      "id": "art-eco-3330767170631039004",
-      "category": "Economy & Industry Hiring",
-      "title": "India plans policy roadmap to bring senior citizens back to work",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India plans policy roadmap to bring senior citizens back to work. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7376838059332549775",
+      "id": "art-gov-9217856283868325599",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5158281211975282521",
+      "id": "art-gov-1304064284837143229",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1685958883598676884",
+      "id": "art-gov-5184037797339231878",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 2 hours ago"
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-7135201698827007173",
+      "id": "art-gov-3968116144244311969",
       "category": "Governance & Schemes Desk",
       "title": "RRB Technician Grade 3 Result 2026 Out: Cut-Off",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-905740048903223632",
+      "id": "art-gov-5027688622997942431",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Indicative Notice 2027 Out, 35,600 Vacancies, Check Apply Dates",
       "tag": "CONFIRMED",
@@ -541,15 +541,15 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7761672662447440710",
+      "id": "art-gov-2408747991742060780",
       "category": "Governance & Schemes Desk",
-      "title": "Scope After Qualifying CTET Exam 2027, Career Opportunities",
+      "title": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Scope After Qualifying CTET Exam 2027, Career Opportunities. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB Group D Bharti 2027: Notice Out for 35,600 Posts, Check New Rules Before Applying. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 6 hours ago"
+        "Source: Jagran Josh",
+        "Update: 23 hours ago"
       ]
     }
   ]
