@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1942939701647429641",
+      "id": "art-top-1754374005306367648",
       "category": "Jobs & Recruitment Desk",
       "title": "KSSM Recruitment 2026 – Apply Offline for 2 State Programme Manager, Confidential Assistant Posts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-566851918637823028",
+      "id": "art-top-742478889603400071",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3478473104457380084",
+      "id": "art-top-3546468266026955667",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-IIIM Recruitment 2026 – Walkin for 3 Principal Project Associate, Project Associate Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4606439776730371912",
+      "id": "art-top-1686942913697253362",
       "category": "Jobs & Recruitment Desk",
       "title": "CUH Project Associate (Biotechnology) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8889153939095718833",
+      "id": "art-top-1859017041197983449",
       "category": "Jobs & Recruitment Desk",
       "title": "NCAHP Senior Consultant Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4982841360470947363",
+      "id": "art-top-6199170554836321744",
       "category": "Jobs & Recruitment Desk",
       "title": "CRIS Assistant Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4081708130211486898",
+      "id": "art-top-6323716635680358623",
       "category": "Jobs & Recruitment Desk",
       "title": "BCKV Young Professional I (Agronomy) Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4106396883495769618",
+      "id": "art-edt-7081250196182437854",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8376122205404281452",
+      "id": "art-edt-6061709127471451173",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-894784817858217131",
+      "id": "art-edt-7810728470941907187",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-4988129829620152919",
+      "id": "art-edt-9195172750228202368",
       "category": "Admit Cards & Exam Desk",
       "title": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1705021201930524245",
+      "id": "art-edt-6963026145903759969",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8333360841465414011",
+      "id": "art-edt-3882982065827174975",
       "category": "Admit Cards & Exam Desk",
       "title": "UP Sainik School Admission Process 2027-28 - How to Apply at upsainikschool.org",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8755813997265891407",
+      "id": "art-eco-5702529964176596497",
       "category": "Economy & Industry Hiring",
       "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2525269105048859642",
+      "id": "art-eco-1855523334520967199",
       "category": "Economy & Industry Hiring",
       "title": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ANI News",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-4703083030497033205",
+      "id": "art-eco-6946601669660865075",
       "category": "Economy & Industry Hiring",
       "title": "An Indian-origin man paid NZ$52,000 for a job in New Zealand through his cousin; an employment authority",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-492709008806281112",
+      "id": "art-eco-1850409779058967822",
       "category": "Economy & Industry Hiring",
       "title": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2570632217801610196",
+      "id": "art-eco-2156106273276469487",
       "category": "Economy & Industry Hiring",
       "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4040378931624049789",
+      "id": "art-eco-3114404000196838198",
       "category": "Economy & Industry Hiring",
       "title": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-182145515022850911",
+      "id": "art-gov-7589464651009494896",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1851756115236094460",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Lecturer Answer Key 2026 (OUT): Download Subject-Wise Response Sheet PDF at erd.punjab.gov.in",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Punjab Lecturer Answer Key 2026 (OUT): Download Subject-Wise Response Sheet PDF at erd.punjab.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7862112882740230024",
+      "id": "art-gov-9037002313898874552",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -517,7 +505,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7588456809356279515",
+      "id": "art-gov-8931241856475727252",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Group D New Vacancy 2027 Out, Official Short Notification Out for 35600 Level 1 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Career Power",
+      "body": "RRB Group D New Vacancy 2027 Out, Official Short Notification Out for 35600 Level 1 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Career Power",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-487328549432317593",
+      "category": "Governance & Schemes Desk",
+      "title": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "DSSSB Recruitment 2027 Notification OUT For 1994 Posts, Check Eligibility Criteria and Apply Online Link Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8138471026847262175",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -529,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-443851226434359175",
+      "id": "art-gov-4756512451996712378",
       "category": "Governance & Schemes Desk",
       "title": "Hong Kong police recruitment app hacked, about 540 accounts affected",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: China Labour Bulletin",
         "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2839736190042137568",
-      "category": "Governance & Schemes Desk",
-      "title": "BECIL Recruitment 2026: Apply for 24 MTS, Lab Technician and Other Posts, Salary Up to Rs. 51,635",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "BECIL Recruitment 2026: Apply for 24 MTS, Lab Technician and Other Posts, Salary Up to Rs. 51,635. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
       ]
     }
   ]
