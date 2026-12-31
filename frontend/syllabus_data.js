@@ -1,6 +1,6 @@
 window.ROZGAR_SYLLABUS = {
-  "updated_at": "31 December 2026, 12:21 IST",
-  "total": 6,
+  "updated_at": "31 December 2026, 12:31 IST",
+  "total": 5,
   "syllabus": [
     {
       "title": "ASRB ICAR Technical Assistant Online Form 2026 – Last Date Today",
@@ -59,19 +59,6 @@ window.ROZGAR_SYLLABUS = {
       "category": "Official Exam Syllabus",
       "url": "https://sarkariresult.com.cm/nielit-ccc-exam-2026/",
       "slug": "nielit-ccc-exam",
-      "pattern": "Tier 1 & Tier 2 / Scheme",
-      "subjects": [
-        "General Awareness",
-        "Reasoning",
-        "Quantitative Aptitude",
-        "Technical Subject"
-      ]
-    },
-    {
-      "title": "Bank Of Baroda LBO Admit Card 2026 – Out",
-      "category": "Official Exam Syllabus",
-      "url": "posts/2026-bank-of-baroda-lbo-aug26.html",
-      "slug": "2026-bank-of-baroda-lbo-aug26",
       "pattern": "Tier 1 & Tier 2 / Scheme",
       "subjects": [
         "General Awareness",

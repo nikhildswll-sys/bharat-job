@@ -54,7 +54,8 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-bpsc-aes-2025"
   ],
   "results": [
-    "nta-ugc-net-december-2026-2",
+    "2026-bank-of-baroda-lbo-aug26",
+    "nta-csir-ugc-net-december-2026",
     "upsssc-pet-2026",
     "rrb-alp-cen-01-2025-result",
     "rrb-technician-02-2024",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "mp-police-hc-and-asi-2026",
     "rrb-ntpc-graduate-level-2026",
     "uiicl-ao-2026",
-    "upessc-up-tgt-2026",
-    "ssc-dp-head-constable-min-2025"
+    "upessc-up-tgt-2026"
   ],
   "answer_keys": [
     "nta-csir-ugc-net-december",
@@ -102,8 +102,7 @@ window.SARKARI_SLUG_ORDER = {
     "ctet-september",
     "uppsc-various-posts",
     "aai-junior-executive-manager",
-    "nielit-ccc-exam",
-    "2026-bank-of-baroda-lbo-aug26"
+    "nielit-ccc-exam"
   ],
   "admission": [
     "up-cm-kamal-yojana",

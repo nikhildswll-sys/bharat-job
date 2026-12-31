@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 8
+        "count": 9
     },
     "haryana": {
         "name": "Haryana",
@@ -824,6 +824,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, GNM, M.Sc",
         "notification_url": "https://rajswasthya.rajasthan.gov.in/admin/upload/cho_file/2026/12/DETAILED%20ADVT.pdf",
         "apply_url": "https://rajswasthya.rajasthan.gov.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-dme-mp-31-12-2631-12-2026",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "31/12/2631/12/2026",
+        "title": "DME MP",
+        "post_name": "DME MP Vacancy 2026 - 174 Professor PostsDME MP Professor Vacancy 2026",
+        "vacancies": "Professor – 174 Posts",
+        "qualification": "174 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://medicaleducation.mp.gov.in/uploads/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%AA%E0%A4%A8%2029.12.2026.pdf",
+        "apply_url": "https://medicaleducation.mp.gov.in",
         "status": "Application Open"
     },
     {
