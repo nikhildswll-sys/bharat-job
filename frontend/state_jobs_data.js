@@ -31,7 +31,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Rajasthan",
         "color": "orange",
         "portal": "https://rsmssb.rajasthan.gov.in",
-        "count": 3
+        "count": 2
     },
     "mp": {
         "name": "Madhya Pradesh",
@@ -756,23 +756,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, B.A, B.Com, B.Tech/B.E, BCA, CA, Diploma, ITI, M.E/M.Tech, MBA/PGDM",
         "notification_url": "https://www.wapcos.co.in/media/docs/Career/ae02544e1d254a819666f4d084193738_Terms__Conditions__2wrws_fXdOuU.pdf#view=FitH",
         "apply_url": "https://www.wapcos.co.in/media/docs/Career/ae02544e1d254a819666f4d084193738_Terms__Conditions__2wrws_fXdOuU.pdf#view=FitH",
-        "status": "Application Open"
-    },
-    {
-        "id": "rajasthan-iiit-kota-11-12-2611-12-2026",
-        "state_id": "rajasthan",
-        "state_name": "Rajasthan",
-        "state_badge": "Rajasthan",
-        "state_color": "orange",
-        "official_portal": "https://rsmssb.rajasthan.gov.in",
-        "post_date": "11/12/2611/12/2026",
-        "title": "IIIT Kota",
-        "post_name": "IIIT Kota Vacancy 2027 - 30 Junior Assistant, Junior Technician and More PostsIIIT Kota Vacancy 2027",
-        "vacancies": "Junior Assistant, Junior Technician and More – 30 Posts",
-        "qualification": "30 Posts",
-        "last_date": "Graduate",
-        "notification_url": "https://www.iiitkota.ac.in",
-        "apply_url": "https://www.iiitkota.ac.in",
         "status": "Application Open"
     },
     {
