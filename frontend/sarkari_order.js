@@ -1,8 +1,9 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "indian-airforce-agniveer-vayu-intake-01-2028",
     "up-cm-kamal-yojana",
+    "indian-airforce-group-y-medical-assistant-airmen-intake-01-2028",
+    "indian-airforce-agniveer-vayu-intake-01-2028",
     "rrb-group-d-2027",
     "up-police-constable",
     "dsssb-group-b-c-various-post-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "crpf-paramedical-staff-2027",
     "allahabad-high-court-uphjs-2027",
     "indian-navy-102-b-tech-july-2027",
-    "indian-army-ssc-technical-69th-women-oct2027",
-    "indian-army-ssc-technical-69th-men-oct27"
+    "indian-army-ssc-technical-69th-women-oct2027"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-cen-06-2026",
