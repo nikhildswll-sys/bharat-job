@@ -5,15 +5,11 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-group-d-2027",
     "uptet-2027-feb-exam",
     "up-police-constable",
-    "bseb-deled-2027",
-    "bpsc-aedo-nov26",
     "dsssb-group-b-c-various-post-2027",
-    "asrb-icar-technical-assistant-2026",
     "ukpsc-assistant-engineer-2027",
     "ukpsc-junior-engineer-2027",
     "upsrtc-bus-conductor-2027",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
-    "uksssc-si-other-post-2026",
     "bank-of-maharashtra-generalist-officer-2026",
     "cgpsc-sse-2027",
     "rrc-ser-apprentice-2027",
@@ -24,7 +20,11 @@ window.SARKARI_SLUG_ORDER = {
     "lic-hfl-junior-assistant-2027",
     "uiic-assistant-2027",
     "crpf-paramedical-staff-2027",
-    "allahabad-high-court-uphjs-2027"
+    "allahabad-high-court-uphjs-2027",
+    "indian-navy-102-b-tech-july-2027",
+    "indian-army-ssc-technical-69th-women-oct2027",
+    "indian-army-ssc-technical-69th-men-oct27",
+    "indian-navy-ssc-officer-january-2028-batch"
   ],
   "admit_cards": [
     "rrb-ntpc-graduate-cen-06-2026",
@@ -106,7 +106,6 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admission": [
     "up-cm-kamal-yojana",
-    "bseb-deled",
     "nta-cmat",
     "kvs-class-1",
     "cuet-pg",
@@ -119,6 +118,7 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
     "up-polytechnic-jeecup-online-counseling",
     "muit-diploma-admissions-online-form",
-    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form"
+    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form",
+    "central-sanskrit-university-csu-prak-shastri-online-form"
   ]
 };
