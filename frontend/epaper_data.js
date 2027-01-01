@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5004973661263669348",
+      "id": "art-top-4332952741080723388",
       "category": "Jobs & Recruitment Desk",
       "title": "Maharashtra Home Department Enquiry Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8969990810958927446",
+      "id": "art-top-331135551237760968",
+      "category": "Jobs & Recruitment Desk",
+      "title": "MoEF&CC Recruitment 2026: 4 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "MoEF&CC Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2682842257836322086",
       "category": "Jobs & Recruitment Desk",
       "title": "National Library Recruitment 2026: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7212668007032203320",
+      "id": "art-top-6758279996772049397",
       "category": "Jobs & Recruitment Desk",
       "title": "SSCBS Guest Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SSCBS Guest Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 46 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-349240447591507350",
+      "id": "art-top-7274095420901817015",
       "category": "Jobs & Recruitment Desk",
       "title": "NBCFDC Recruitment 2026: 2 Young Professional & Field Officer Posts",
       "tag": "CONFIRMED",
@@ -293,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NBCFDC Recruitment 2026: 2 Young Professional & Field Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 minutes ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-917519426462253342",
+      "id": "art-top-773746721679630626",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala House Photographer Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,20 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-87378144011593104",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Assam University Project Technical Support III Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Assam University Project Technical Support III Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2295100929580778962",
+      "id": "art-top-4474644312764333131",
       "category": "Jobs & Recruitment Desk",
       "title": "District Homoeopathic Medical Officer, Sultanpur Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "District Homoeopathic Medical Officer, Sultanpur Recruitment 2026: 5 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 6 minutes ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-3972301684740714727",
+      "id": "art-edt-8405339815941504419",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Admit Card Out: Download Hall Ticket at exams.nta.nic.in, Get Direct Link Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1333364746997703077",
+      "id": "art-edt-26696481421663038",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3595696530670165676",
+      "id": "art-edt-8898612814574271470",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6237955388604274127",
+      "id": "art-edt-8631412669986573319",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4275418511323949721",
+      "id": "art-edt-5560561725280977731",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED Admit Card 2027 Released; Download IIT Bombay Design Exam Hall Ticket @uceed.iitb.ac.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6426088641906594724",
+      "id": "art-edt-4174495859147383912",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -405,23 +405,23 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 9 hours ago"
+        "Published: 10 hours ago"
       ]
     },
     {
-      "id": "art-eco-1068290058759648560",
+      "id": "art-eco-5563316255515407552",
       "category": "Economy & Industry Hiring",
-      "title": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years",
+      "title": "Planning To Switch Jobs In 2027? These Sectors Could Pay You More",
       "tag": "REPORTED",
-      "sources": "KNN India",
-      "body": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "Planning To Switch Jobs In 2027? These Sectors Could Pay You More. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: KNN India",
-        "Timeline: 4 hours ago"
+        "Source: NDTV",
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-eco-708687338265587601",
+      "id": "art-eco-1923125740085673121",
       "category": "Economy & Industry Hiring",
       "title": "More jobs beyond IT? What India's employment market could look like in 2027",
       "tag": "REPORTED",
@@ -429,71 +429,59 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "More jobs beyond IT? What India's employment market could look like in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: India Today",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-1581414896448755701",
+      "id": "art-eco-3333463179714813216",
       "category": "Economy & Industry Hiring",
-      "title": "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt",
+      "title": "Denmark's new work visa: Check salary, eligibility and how to apply for Indians",
       "tag": "REPORTED",
-      "sources": "BW Businessworld",
-      "body": "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Economic Times",
+      "body": "Denmark's new work visa: Check salary, eligibility and how to apply for Indians. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: BW Businessworld",
+        "Source: The Economic Times",
         "Timeline: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-5720344566547268785",
+      "id": "art-eco-5692296596553566674",
       "category": "Economy & Industry Hiring",
-      "title": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?",
+      "title": "Top BBA Specialization - Courses, Subjects, BBA Scope and Career Prospects",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "Top BBA Specialization - Courses, Subjects, BBA Scope and Career Prospects. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Timeline: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3550441016145807044",
+      "category": "Economy & Industry Hiring",
+      "title": "An Indian-origin man paid NZ$52,000 for a job in New Zealand through his cousin; an employment authority",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "An Indian-origin man paid NZ$52,000 for a job in New Zealand through his cousin; an employment authority. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3158769808375633030",
+      "category": "Economy & Industry Hiring",
+      "title": "40, experienced and out of work: Here’s your 90-day comeback plan",
       "tag": "REPORTED",
       "sources": "The Financial Express",
-      "body": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "40, experienced and out of work: Here’s your 90-day comeback plan. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Financial Express",
-        "Timeline: 51 minutes ago"
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-8489675869797274738",
-      "category": "Economy & Industry Hiring",
-      "title": "India Inc's 2027 target: Hire, higher; create greater value with AI",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "India Inc's 2027 target: Hire, higher; create greater value with AI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 13 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-3511033930959922142",
-      "category": "Economy & Industry Hiring",
-      "title": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-7744587415095599188",
-      "category": "Governance & Schemes Desk",
-      "title": "Top 10 Government Job Options After B.Tech CSE",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 10 Government Job Options After B.Tech CSE. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4895066766145454956",
+      "id": "art-gov-1989993681425669924",
       "category": "Governance & Schemes Desk",
       "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3916388785214589437",
+      "id": "art-gov-7998378948813871413",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -517,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4714395399345616366",
+      "id": "art-gov-5094340165319640008",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
@@ -529,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2436714704581150010",
+      "id": "art-gov-5429470233165136480",
       "category": "Governance & Schemes Desk",
       "title": "RRB Exam Calendar 2027 (OUT): Check NTPC, Group D, ALP &, Technician Exam Dates Here",
       "tag": "CONFIRMED",
@@ -541,15 +529,27 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1001840727488117860",
+      "id": "art-gov-4413205488509061560",
       "category": "Governance & Schemes Desk",
-      "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
+      "title": "Top 10 Government Job Options After B.Tech CSE",
       "tag": "CONFIRMED",
       "sources": "PW",
-      "body": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Top 10 Government Job Options After B.Tech CSE. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 13 hours ago"
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-42301249847105749",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 1 hour ago"
       ]
     }
   ]

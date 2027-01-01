@@ -334,6 +334,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "up-district-programme-officer-icds-mau-01-01-2701-01-2027",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "01/01/2701/01/2027",
+        "title": "District Programme Officer (ICDS), Mau",
+        "post_name": "District Programme Officer (ICDS), Mau Vacancy 2027 - 200 Anganwadi Sahayika PostsDistrict Programme Officer (ICDS), Mau Anganwadi Sahayika Vacancy 2027",
+        "vacancies": "Anganwadi Sahayika – 200 PostsAge: 18-35",
+        "qualification": "200 Posts",
+        "last_date": "12TH, Intermediate",
+        "notification_url": "https://cdn.s3waas.gov.in/s3ec8956637a99787bd197eacd77acce5e/uploads/2027/01/17988021016065.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s3ec8956637a99787bd197eacd77acce5e/uploads/2027/01/17988021016065.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "up-rgnau-31-12-2631-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -552,23 +569,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, B.Tech/B.E, BAMS, Diploma, M.Pharma, M.Phil/Ph.D, M.Sc",
         "notification_url": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
         "apply_url": "https://nbri.res.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-asmc-bahraich-17-12-2617-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "17/12/2617/12/2026",
-        "title": "ASMC Bahraich",
-        "post_name": "ASMC Bahraich Vacancy 2027 - 56 Professor, Associate Professor and More PostsASMC Bahraich Vacancy 2027",
-        "vacancies": "Professor, Associate Professor and More – 56 PostsAge: up to 70 | Pay: ₹1,20,000-2,20,000 a month",
-        "qualification": "56 Posts",
-        "last_date": "Post Graduate",
-        "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/12/17974889361492.pdf",
-        "apply_url": "https://www.asmcbrh.edu.in/",
         "status": "Application Open"
     },
     {
