@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-647274363967816326",
+      "id": "art-top-1134345816044328467",
       "category": "Jobs & Recruitment Desk",
       "title": "Railway RRB Exam Calendar 2027 Out, Check ALP, NTPC, JE, Technician and Group D Schedule PDF",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-506386393975328549",
+      "id": "art-top-9014480541105572190",
       "category": "Jobs & Recruitment Desk",
       "title": "CDB Recruitment 2026 – Apply Offline for 9 UDC, Deputy Director and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6771292534193603644",
+      "id": "art-top-1707213581643313800",
       "category": "Jobs & Recruitment Desk",
       "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-936896552236487058",
+      "id": "art-top-6991596639926543570",
       "category": "Jobs & Recruitment Desk",
       "title": "National Library Recruitment 2026: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -298,20 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1664057241589972094",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Maharashtra Home Department Enquiry Officer Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Maharashtra Home Department Enquiry Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-8526551445168437304",
+      "id": "art-top-6551149742566529689",
       "category": "Jobs & Recruitment Desk",
       "title": "BRIC-NABI Recruitment 2027 – Apply Online for 5 Scientist-D, Scientist-C Posts",
       "tag": "CONFIRMED",
@@ -324,7 +311,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1013267912167131078",
+      "id": "art-top-1548034887088469899",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Maharashtra Home Department Enquiry Officer Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Maharashtra Home Department Enquiry Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 7 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-1623463834938102460",
       "category": "Jobs & Recruitment Desk",
       "title": "SSCBS Guest Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -337,7 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8842638264628622820",
+      "id": "art-edt-3626473031617990716",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Admit Card Out: Download Hall Ticket at exams.nta.nic.in, Get Direct Link Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8942417356654115177",
+      "id": "art-edt-3037987874061543472",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3679468993028483557",
+      "id": "art-edt-6063631155762980702",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4657414111465000871",
+      "id": "art-edt-3940526295704938741",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5848142411125878378",
+      "id": "art-edt-1856361732036344774",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3240814834000415108",
+      "id": "art-edt-5551153042423374667",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
       "tag": "REPORTED",
@@ -409,7 +409,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1486060680819660826",
+      "id": "art-eco-5422853662363978246",
+      "category": "Economy & Industry Hiring",
+      "title": "Looking For A Job? 16 Lakh Youth, One Lakh Employers To Benefit From PM Modi's Rs 3,900-Crore Payout",
+      "tag": "REPORTED",
+      "sources": "NDTV Profit",
+      "body": "Looking For A Job? 16 Lakh Youth, One Lakh Employers To Benefit From PM Modi's Rs 3,900-Crore Payout. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: NDTV Profit",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5812613333563661162",
       "category": "Economy & Industry Hiring",
       "title": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years",
       "tag": "REPORTED",
@@ -417,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: KNN India",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-6601313342642096075",
+      "id": "art-eco-7572502140439187201",
       "category": "Economy & Industry Hiring",
       "title": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?",
       "tag": "REPORTED",
@@ -433,7 +445,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9014946947666202339",
+      "id": "art-eco-2225855812847329876",
+      "category": "Economy & Industry Hiring",
+      "title": "More jobs beyond IT? What India's employment market could look like in 2027",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "More jobs beyond IT? What India's employment market could look like in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 18 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8897241826787700077",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi to distribute over 71,000 appointment letters to new recruits on Saturday; Rs 3,900 crore employm",
       "tag": "REPORTED",
@@ -445,19 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8254824268203804164",
-      "category": "Economy & Industry Hiring",
-      "title": "More jobs beyond IT? What India's employment market could look like in 2027",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "More jobs beyond IT? What India's employment market could look like in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-22191600934228861",
+      "id": "art-eco-1110066151272518954",
       "category": "Economy & Industry Hiring",
       "title": "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt",
       "tag": "REPORTED",
@@ -469,19 +481,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6694870450503422300",
-      "category": "Economy & Industry Hiring",
-      "title": "Air India registers FIR against former employees for 7.7-crore fraud",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "Air India registers FIR against former employees for 7.7-crore fraud. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "id": "art-gov-8643436458888481739",
+      "category": "Governance & Schemes Desk",
+      "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: The Economic Times",
-        "Timeline: 1 hour ago"
+        "Source: Adda247",
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-3079121918108481811",
+      "id": "art-gov-5973335569563293863",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Job Options After B.Tech CSE",
       "tag": "CONFIRMED",
@@ -489,11 +501,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Top 10 Government Job Options After B.Tech CSE. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 12 hours ago"
+        "Update: 13 hours ago"
       ]
     },
     {
-      "id": "art-gov-7876987724661673874",
+      "id": "art-gov-5791511192589912406",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -505,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1655636299673375821",
-      "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-7465845399890163022",
+      "id": "art-gov-4944837125123408934",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2068244670630239781",
+      "id": "art-gov-4038895287565786642",
+      "category": "Governance & Schemes Desk",
+      "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 19 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-211949752942291361",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: NDTV",
         "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3601505100459887698",
-      "category": "Governance & Schemes Desk",
-      "title": "UP Police SI Recruitment 2027: Last Date to Apply Online Soon, Check Eligibility Criteria and Other Details Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "UP Police SI Recruitment 2027: Last Date to Apply Online Soon, Check Eligibility Criteria and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 7 hours ago"
       ]
     }
   ]
