@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "01 जनवरी 2027",
   "date_en": "01 January 2027",
   "day_hi": "शुक्रवार",
-  "updated_at": "2027-01-01 10:21:40 IST",
+  "updated_at": "2027-01-01 10:32:08 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (01 जनवरी 2027): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (01 January 2027): Top 5 Vacancy & Result Alerts",
   "bullets": [
@@ -23,7 +23,7 @@ window.ROZGAR_DAILY_DIGEST = {
     {
       "badge": "STATE & TECHNICAL",
       "badge_color": "indigo",
-      "title_hi": "UPTET February Exam Recruitment 2027 भर्ती सूचना जारी",
+      "title_hi": "UP Police Constable Final Result 2020 भर्ती सूचना जारी",
       "desc_hi": "पात्र युवा अंतिम तिथि से पूर्व आवेदन फॉर्म भरें ताकि सर्वर कंजेशन से बचा जा सके।",
       "url": "https://rozgarone.online/latest-jobs"
     },
@@ -42,5 +42,5 @@ window.ROZGAR_DAILY_DIGEST = {
       "url": "https://rozgarone.online/posts/rrb-ntpc-graduate-level-06-2026"
     }
   ],
-  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 01 जनवरी 2027 (शुक्रवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP CM Kamal Yojana Online Form 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRB Group D Recruitment 2027 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *UPTET February Exam Recruitment 2027 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Bank Of Baroda LBO Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/2026-bank-of-baroda-lbo-aug26\n\n5️⃣ *RRB NTPC Graduate Level Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/rrb-ntpc-graduate-level-06-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
+  "share_text": "🌅 *रोजगार वन दैनिक बुलेटिन | 01 जनवरी 2027 (शुक्रवार)*\n🇮🇳 *आज की 5 सबसे बड़ी सरकारी नौकरियां व रिजल्ट्स*\n\n1️⃣ *UP CM Kamal Yojana Online Form 2026 (Various पद) के लिए आवेदन प्रक्रिया सक्रिय*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n2️⃣ *Railway RRB Group D Recruitment 2027 के लिए ऑनलाइन रजिस्ट्रेशन शुरू*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n3️⃣ *UP Police Constable Final Result 2020 भर्ती सूचना जारी*\n   👉 लिंक: https://rozgarone.online/latest-jobs\n\n4️⃣ *Bank Of Baroda LBO Result 2026 आधिकारिक पोर्टल पर घोषित*\n   👉 लिंक: https://rozgarone.online/posts/2026-bank-of-baroda-lbo-aug26\n\n5️⃣ *RRB NTPC Graduate Level Admit Card 2026 परीक्षा के लिए हॉल टिकट जारी*\n   👉 लिंक: https://rozgarone.online/posts/rrb-ntpc-graduate-level-06-2026\n\n⚡ *सभी ऑफिशियल पीडीएफ व ऑनलाइन आवेदन लिंक:*\n🌐 https://rozgarone.online\n\n📢 *अपने सभी दोस्तों और ग्रुप्स में तुरंत शेयर करें!*"
 };

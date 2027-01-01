@@ -512,155 +512,6 @@
     "status": "Application Open"
   },
   {
-    "id": "uptet-2027-feb-exam",
-    "slug": "uptet-2027-feb-exam",
-    "source_url": "https://sarkariresult.com.cm/uptet-2027-feb-exam/",
-    "category_id": "latest_jobs",
-    "title": "UPTET February Exam Recruitment 2027",
-    "short_title": "UPTET Exam 2027 Online Form - Start",
-    "organization": "UPTET February Exam",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Uttar Pradesh Education Service Selection Commission (UPESSC)has released ashort noticeon itsofficial websitefor theUttar Pradesh Teacher Eligibility Test (UPTET) February 2027.UPESSC Application Formhas started on24 November 2026& the candidates can apply until the23 December 2026. Candidates must check the complete details forUP TET Recruitment 2027.Link are given below.(Adv. No. 10/2026)",
-    "total_vacancies": "N/A",
-    "important_dates": {
-      "Online Apply Start Date": "24 November 2026",
-      "Online Apply Last Date": "23 December 2026",
-      "Fee Payment Last Date": "23 December 2026",
-      "Form Correction Last Date": "27 December 2026",
-      "Exam Date (TET)": "26 – 27 February 2027",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General/ EWS/ OBC": "₹ 1000/",
-      "SC/ ST": "₹ 500/",
-      "PH Candidates": "₹ 300/"
-    },
-    "age_limit": {
-      "Minimum Age": "N/A",
-      "Maximum Age": "N/A",
-      "Age Rule": "UPESSC provides age relaxation for the UP TET position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "TET Primary Teacher (Class 1-5)",
-        "total": "N/A",
-        "eligibility": "Candidates must have a Bachelor’s degree from an NCTE-recognized institution along with a valid teacher training qualification such as BTC, B.El.Ed, or equivalent. Final-year candidates are also eligible. In general, a minimum of 50% marks in graduation or the relevant training program is required."
-      },
-      {
-        "post_name": "TET Upper Primary Teacher (Class 6-8)",
-        "total": "N/A",
-        "eligibility": "Candidates must have a Bachelor’s degree with at least 50% marks (45% in some cases as per rules) from an NCTE-recognized institution along with a valid teacher training qualification such as B.Ed, BTC, B.El.Ed, or equivalent. Final-year candidates of these courses are also eligible. Additionally, candidates with specialized education qualifications (like Special Education) from RCI-recognized institutes are eligible. In some cases, candidates with 50% marks in intermediate and a 4-year integrated teaching program can also apply."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://apply.upessc.org/register",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://apply.upessc.org/login",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Short Notice",
-          "text": "Download PDF",
-          "url": "https://www.upessc.up.gov.in/Notice/58a4-ee39-4750-9f09-cc44.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of UPESSC",
-          "text": "Click Here",
-          "url": "https://upessc.up.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "UPESSC Official Website",
-          "text": "Click Here",
-          "url": "https://www.upessc.up.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
-        "text": "Click Here",
-        "url": "https://www.upessc.up.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of UPESSC",
-        "text": "Click Here",
-        "url": "https://upessc.up.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://apply.upessc.org/register",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://apply.upessc.org/login",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Short Notice",
-        "text": "Download PDF",
-        "url": "https://www.upessc.up.gov.in/Notice/58a4-ee39-4750-9f09-cc44.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "UPESSC Official Website",
-        "text": "Click Here",
-        "url": "https://www.upessc.up.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
     "id": "up-police-constable-2027",
     "slug": "up-police-constable-2027",
     "source_url": "https://sarkariresult.com.cm/up-police-constable-2027/",
@@ -1069,66 +920,77 @@
     "status": "Application Open"
   },
   {
-    "id": "ukpsc-assistant-engineer-2027",
-    "slug": "ukpsc-assistant-engineer-2027",
-    "source_url": "https://sarkariresult.com.cm/ukpsc-assistant-engineer-2027/",
+    "id": "uptet-2027-feb-exam",
+    "slug": "uptet-2027-feb-exam",
+    "source_url": "https://sarkariresult.com.cm/uptet-2027-feb-exam/",
     "category_id": "latest_jobs",
-    "title": "UKPSC Assistant Engineer Recruitment 2027",
-    "short_title": "UKPSC Assistant Engineer Online Form 2027",
-    "organization": "UKPSC Assistant Engineer",
+    "title": "UPTET February Exam Recruitment 2027",
+    "short_title": "UPTET Exam 2027 Online Form - Start",
+    "organization": "UPTET February Exam",
     "post_date": "",
     "update_date": "",
-    "short_info": "Uttarakhand Public Service Commission (UKPSC),has released anotificationon itsofficial websitefor the recruitment ofAssistant Engineer Posts.This recruitment is for198 positions.UKPSCApplication Form has started on30 December 2026& the candidates can apply until19 January 2027. TheMinimum age required is 18 – 21 Years & The Maximum Age Is 42 Years as on 01 July 2026.Candidates must check the complete details forUKPSC Assistant Engineer Recruitment 2027which has given below.(Advt No. : A-2/E-4/AE/2025-26)",
-    "total_vacancies": "198 Posts",
+    "short_info": "Uttar Pradesh Education Service Selection Commission (UPESSC)has released ashort noticeon itsofficial websitefor theUttar Pradesh Teacher Eligibility Test (UPTET) February 2027.UPESSC Application Formhas started on24 November 2026& the candidates can apply until the23 December 2026. Candidates must check the complete details forUP TET Recruitment 2027.Link are given below.(Adv. No. 10/2026)",
+    "total_vacancies": "N/A",
     "important_dates": {
-      "Online Apply Start Date": "30 December 2026",
-      "Online Apply Last Date": "19 January 2027",
-      "Last Date For Fee Payment": "19 January 2027",
-      "Correction Date": "24 January – 02 February 2027",
-      "Exam Date": "Notified Soon",
+      "Online Apply Start Date": "24 November 2026",
+      "Online Apply Last Date": "23 December 2026",
+      "Fee Payment Last Date": "23 December 2026",
+      "Form Correction Last Date": "27 December 2026",
+      "Exam Date (TET)": "26 – 27 February 2027",
       "Admit Card": "Before Exam",
       "Result Date": "Will Be Updated Here Soon"
     },
     "application_fee": {
-      "General / OBC (Uttarakhand)": "₹ 316.36/",
-      "SC / ST": "₹ 166.36/",
-      "PH Candidates": "₹ 166.36/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+      "General/ EWS/ OBC": "₹ 1000/",
+      "SC/ ST": "₹ 500/",
+      "PH Candidates": "₹ 300/"
     },
     "age_limit": {
-      "Minimum Age": "18 – 21 Years",
-      "Maximum Age": "42 Years",
-      "Age Rule": "UKPSC provides age relaxation for the Junior Engineer as per their regulations."
+      "Minimum Age": "N/A",
+      "Maximum Age": "N/A",
+      "Age Rule": "UPESSC provides age relaxation for the UP TET position as per their regulations."
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "UKPSC Junior Engineer",
-        "total": "198 Posts",
-        "eligibility": "Candidates must haves a B.E / B.Tech in Related Engineering Stream. Check Full Vacancy Details on official notification."
+        "post_name": "TET Primary Teacher (Class 1-5)",
+        "total": "N/A",
+        "eligibility": "Candidates must have a Bachelor’s degree from an NCTE-recognized institution along with a valid teacher training qualification such as BTC, B.El.Ed, or equivalent. Final-year candidates are also eligible. In general, a minimum of 50% marks in graduation or the relevant training program is required."
+      },
+      {
+        "post_name": "TET Upper Primary Teacher (Class 6-8)",
+        "total": "N/A",
+        "eligibility": "Candidates must have a Bachelor’s degree with at least 50% marks (45% in some cases as per rules) from an NCTE-recognized institution along with a valid teacher training qualification such as B.Ed, BTC, B.El.Ed, or equivalent. Final-year candidates of these courses are also eligible. Additionally, candidates with specialized education qualifications (like Special Education) from RCI-recognized institutes are eligible. In some cases, candidates with 50% marks in intermediate and a 4-year integrated teaching program can also apply."
       }
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [],
     "how_to_apply": [],
-    "selection_procedure": "Written Exam Document Verification Medical Examination",
+    "selection_procedure": "Written Examination",
     "important_links": {
       "apply_online": [
         {
           "label": "Apply Online Link",
           "text": "Click Here",
-          "url": "https://pscuk.net.in/notification?postid=eyJpdiI6ImtQa2NRT2VGTU9QTGNsSE0iLCJ2YWx1ZSI6InhPOU44d0k9IiwibWFjIjoiIiwidGFnIjoiWDI4YWtXczBWVVJNQ1VIRmRCcUJRQT09In0=",
+          "url": "https://apply.upessc.org/register",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://apply.upessc.org/login",
           "is_pdf": false,
           "is_official_portal": false
         }
       ],
       "download_notification": [
         {
-          "label": "Check Official Notification",
+          "label": "Check Short Notice",
           "text": "Download PDF",
-          "url": "https://pscuk.net.in/public/advertisements/1798629029_6b34e6a5bcad7AE%20-%20ADVERTISEMENT%20-Final.pdf",
+          "url": "https://www.upessc.up.gov.in/Notice/58a4-ee39-4750-9f09-cc44.pdf",
           "is_pdf": true,
-          "is_official_portal": false
+          "is_official_portal": true
         }
       ],
       "download_admit_card": [],
@@ -1137,16 +999,16 @@
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "official website of UKPSC",
+          "label": "official website of UPESSC",
           "text": "Click Here",
-          "url": "https://psc.uk.gov.in/",
+          "url": "https://upessc.up.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         },
         {
-          "label": "UKPSC Official Website",
+          "label": "UPESSC Official Website",
           "text": "Click Here",
-          "url": "https://psc.uk.gov.in/",
+          "url": "https://www.upessc.up.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         }
@@ -1162,168 +1024,44 @@
         "is_official_portal": false
       },
       {
-        "label": "Uttarakhand Public Service Commission (UKPSC),",
+        "label": "Uttar Pradesh Education Service Selection Commission (UPESSC)",
         "text": "Click Here",
-        "url": "https://psc.uk.gov.in/",
+        "url": "https://www.upessc.up.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "official website of UKPSC",
+        "label": "official website of UPESSC",
         "text": "Click Here",
-        "url": "https://psc.uk.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://pscuk.net.in/notification?postid=eyJpdiI6ImtQa2NRT2VGTU9QTGNsSE0iLCJ2YWx1ZSI6InhPOU44d0k9IiwibWFjIjoiIiwidGFnIjoiWDI4YWtXczBWVVJNQ1VIRmRCcUJRQT09In0=",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://pscuk.net.in/public/advertisements/1798629029_6b34e6a5bcad7AE%20-%20ADVERTISEMENT%20-Final.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "UKPSC Official Website",
-        "text": "Click Here",
-        "url": "https://psc.uk.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
-    "id": "ukpsc-junior-engineer-2027",
-    "slug": "ukpsc-junior-engineer-2027",
-    "source_url": "https://sarkariresult.com.cm/ukpsc-junior-engineer-2027/",
-    "category_id": "latest_jobs",
-    "title": "UKPSC Junior Engineer Recruitment 2027",
-    "short_title": "UKPSC Junior Engineer Online Form 2027",
-    "organization": "UKPSC Junior Engineer",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Uttarakhand Public Service Commission (UKPSC),has released anotificationon itsofficial websitefor the recruitment ofJunior Engineer Posts.This recruitment is for289 positions.UKPSCApplication Form has started on30 December 2026& the candidates can apply until19 January 2027. TheMinimum age required is 18 – 21 Years & The Maximum Age Is 42 Years as on 01 July 2026.Candidates must check the complete details forUKPSC Junior Engineer Recruitment 2027which has given below.(Advt No. : A-1/JE/E-4/2025-26)",
-    "total_vacancies": "289 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "30 December 2026",
-      "Online Apply Last Date": "19 January 2027",
-      "Last Date For Fee Payment": "19 January 2027",
-      "Correction Date": "24 January – 02 February 2027",
-      "Exam Date": "Notified Soon",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {
-      "General / OBC (Uttarakhand)": "₹ 316.36/",
-      "SC / ST": "₹ 166.36/",
-      "PH Candidates": "₹ 166.36/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "18 – 21 Years",
-      "Maximum Age": "42 Years",
-      "Age Rule": "UKPSC provides age relaxation for the Junior Engineer as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "UKPSC Junior Engineer",
-        "total": "289 Posts",
-        "eligibility": "Candidates must haves a Diploma in Related Engineering Stream. Check Full Vacancy Details on official notification."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Exam Document Verification Medical Examination",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://pscuk.net.in/notification?postid=eyJpdiI6IjNSZTJOVGhJS2MrcllTWG4iLCJ2YWx1ZSI6IklYS1NDaEk9IiwibWFjIjoiIiwidGFnIjoidG9ocS83MnNlYzU1T2x3eUNDMkVCdz09In0=",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://pscuk.net.in/public/advertisements/1798628789_6b34e5b5727aaAdvertisement.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of UKPSC",
-          "text": "Click Here",
-          "url": "https://psc.uk.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "UKPSC Official Website",
-          "text": "Click Here",
-          "url": "https://psc.uk.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Uttarakhand Public Service Commission (UKPSC),",
-        "text": "Click Here",
-        "url": "https://psc.uk.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of UKPSC",
-        "text": "Click Here",
-        "url": "https://psc.uk.gov.in/",
+        "url": "https://upessc.up.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
         "label": "Apply Online Link",
         "text": "Click Here",
-        "url": "https://pscuk.net.in/notification?postid=eyJpdiI6IjNSZTJOVGhJS2MrcllTWG4iLCJ2YWx1ZSI6IklYS1NDaEk9IiwibWFjIjoiIiwidGFnIjoidG9ocS83MnNlYzU1T2x3eUNDMkVCdz09In0=",
+        "url": "https://apply.upessc.org/register",
         "is_pdf": false,
         "is_official_portal": false
       },
       {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://pscuk.net.in/public/advertisements/1798628789_6b34e5b5727aaAdvertisement.pdf",
-        "is_pdf": true,
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://apply.upessc.org/login",
+        "is_pdf": false,
         "is_official_portal": false
       },
       {
-        "label": "UKPSC Official Website",
+        "label": "Check Short Notice",
+        "text": "Download PDF",
+        "url": "https://www.upessc.up.gov.in/Notice/58a4-ee39-4750-9f09-cc44.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UPESSC Official Website",
         "text": "Click Here",
-        "url": "https://psc.uk.gov.in/",
+        "url": "https://www.upessc.up.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -1692,74 +1430,597 @@
     "status": "Application Open"
   },
   {
-    "id": "uksssc-si-other-post-2026",
-    "slug": "uksssc-si-other-post-2026",
-    "source_url": "https://sarkariresult.com.cm/uksssc-si-other-post-2026/",
+    "id": "up-police-si-2027",
+    "slug": "up-police-si-2027",
+    "source_url": "https://sarkariresult.com.cm/up-police-si-2027/",
     "category_id": "latest_jobs",
-    "title": "UKSSSC SI & Other Post Recruitment 2026",
-    "short_title": "UKSSSC SI & Other Post Online Form 2026 - Start",
-    "organization": "Staff Selection Commission (SSC)",
+    "title": "UP Police SI Recruitment 2026",
+    "short_title": "UP Police SI Online Form 2026",
+    "organization": "UP Police SI",
     "post_date": "",
     "update_date": "",
-    "short_info": "Uttarakhand Subordinate Service Selection Commission (UKSSSC),has releaseda notificationon itsofficial websitefor the Recruitment ofUttarakhand Sub-Inspector SI & Other Various Posts.This recruitment is for200 positions.TheUKSSSCapplication form has started on01 December 2026,and candidates can apply until31 December 2026.The minimum age required is21 years & the maximum age is 35 – 42 years as of 01 July 2026.Candidates must check the complete details for theUKSSSC SI & Other Post Recruitment 2026provided below.(Advt. No. 85/UKSSSC/2026)",
-    "total_vacancies": "200 Posts",
+    "short_info": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB),has releaseda Notificationon itsofficial websitefor the recruitment ofSub Inspector and Platoon Commander posts.This recruitment is for1668 posts.UP PoliceApplication Form will start on05 December 2026& the candidates can apply until04 January 2027. TheMinimum age required is 21 Years & The Maximum Age Is 28 Years as on 01 July 2026.Candidates must check the complete details forUP Police SIRecruitment 2026which has given below.(Advt. No. 25/2026)",
+    "total_vacancies": "4543 Post",
     "important_dates": {
-      "Online Apply Start Date": "01 December 2026",
-      "Online Apply Last Date": "31 December 2026",
-      "Fee Payment Last Date": "31 December 2026",
-      "Correction Date": "04 – 06 January 2027",
-      "Exam Date": "Notify Later",
-      "Admit Card": "Before Exam",
-      "Result Declared Date": "Will Be Updated Here Soon"
+      "Short Notice Date": "28 March 2025",
+      "Online Apply Start Date": "12 August 2025",
+      "Online Apply Last Date": "11 September 2025",
+      "Last Date For Fee Payment": "15 September 2025",
+      "Correction Date": "12 – 15 September 2025",
+      "Exam Date": "14-15 March 2026",
+      "Exam City Details": "06 March 2026",
+      "Admit Card": "05 June 2026",
+      "Answer Key": "Available Now",
+      "Result Date": "07 May 2026",
+      "DV & PST Date": "15 -16 June 2026",
+      "PET Date": "29 – 30 June – 01 July 2026 (Postponed)",
+      "New PET Date": "01, 02 & 03 July 2026",
+      "PET Admit Card": "23 June 2026",
+      "Final Result": "15 April 2026",
+      "Normalised Marks / Score Card": "22 July 2026 Available Now"
     },
     "application_fee": {
-      "General / OBC Candidates": "₹ 300/–",
-      "EWS / SC / ST / PWD Candidates": "₹ 150/",
+      "General/ EWS/ OBC": "₹ 500/",
+      "SC / ST": "₹ 400/",
       "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
     },
     "age_limit": {
       "Minimum Age": "21 Years",
-      "Maximum Age": "42 years (For Deputy Excise Inspector)",
-      "Age Rule": "Uttarakhand provides age relaxation for the UKSSSC SI & Other position as per their regulations."
+      "Maximum Age": "28 Years",
+      "Age Rule": "UP Police provides age relaxation for the Sub Inspector SI position as per their regulations."
     },
     "vacancies": [],
     "vacancy_details": [
       {
-        "post_name": "Sub-Inspector Civil Police",
-        "total": "200 Posts",
-        "eligibility": "Candidate must have a Bachelor’s Degree from a University established by law in India or an equivalent qualification recognized by the Government. Educational Qualification for Ex-Servicemen: Intermediate (12th) or an equivalent qualification. Must have completed at least 2 years of service in the Territorial Army. Must have obtained a ‘B’ or ‘C’ Certificate from the National Cadet Corps (NCC)."
+        "post_name": "UP Police Sub Inspector SI",
+        "total": "4543",
+        "eligibility": "Candidates must hold a Graduation (Bachelor’s) degree from a recognized university or institution in India or an equivalent qualification recognized by the Government. Important points : It is mandatory to upload the graduation mark sheet. If the graduation degree (certificate) is not available, then the provisional graduation degree must be uploaded. If the provisional graduation degree is also not available, the candidate should upload their mark sheets in its place. During document verification and physical standard test, it will be mandatory for the candidates to present the original graduation degree (certificate) along with the graduation mark sheets. Preference Qualification (Not Mandatory) : Passing the “O” Level Computer Examination conducted by NIELIT (formerly DOEACC) or an equivalent, recognized certification A minimum of two years of service in the Territorial Army. A “B” certificate from the National Cadet Corps (NCC). All candidates must read the official information completely before applying."
       },
       {
-        "post_name": "Sub-Inspector Intelligence",
-        "total": "200 Posts",
-        "eligibility": "Candidate must have a Bachelor’s Degree from a University established by law in India or an equivalent qualification recognized by the Government. Educational Qualification for Ex-Servicemen: Intermediate (12th) or an equivalent qualification. Must have completed at least 2 years of service in the Territorial Army. Must have obtained a ‘B’ or ‘C’ Certificate from the National Cadet Corps (NCC)."
+        "post_name": "Sub Inspector (Civil Police)",
+        "total": "4242",
+        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
       },
       {
-        "post_name": "Platoon Commander (Male) PAC / IRB",
-        "total": "200 Posts",
-        "eligibility": "Candidate must have a Bachelor’s Degree from a University established by law in India or an equivalent qualification recognized by the Government. Educational Qualification for Ex-Servicemen: Intermediate (12th) or an equivalent qualification. Must have completed at least two years of service in the Territorial Army. Must have obtained a ‘B’ or ‘C’ Certificate from the National Cadet Corps (NCC)."
+        "post_name": "Sub Inspector (Civil Police)- Female",
+        "total": "106",
+        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
       },
       {
-        "post_name": "Fire Station Second Officer",
-        "total": "200 Posts",
-        "eligibility": "Candidate must have a Bachelor’s Degree from a University established by law in India or an equivalent qualification recognized by the Government. Educational Qualification for Ex-Servicemen: Intermediate (12th) or an equivalent qualification. Preference will be given to candidates possessing a Certificate in Computer Applications of at least 6 months’ duration from an institution recognized by the Central or State Government. Must have completed at least 2 years of service in the Territorial Army. Must have obtained a ‘B’ or ‘C’ Certificate from the National Cadet Corps (NCC)."
+        "post_name": "Platoon Commander / Sub Inspector (Civil Police)",
+        "total": "135",
+        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
       },
       {
-        "post_name": "Deputy Excise Inspector",
-        "total": "200 Posts",
-        "eligibility": "Candidates must have passed their Class 12th (Intermediate) examination or an equivalent qualification from any recognized board in India will be eligible for this recruitment. Must have completed at least 2 years of service in the Territorial Army. Must have obtained a ‘B’ or ‘C’ Certificate from the National Cadet Corps (NCC)."
+        "post_name": "SI / Platoon Commander (Special Security Force)",
+        "total": "60",
+        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
+      },
+      {
+        "post_name": "UR / OBC / SC",
+        "total": "168 CM",
+        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
+      },
+      {
+        "post_name": "ST",
+        "total": "160 CM",
+        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
+      },
+      {
+        "post_name": "UR / OBC / SC",
+        "total": "152 CM",
+        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
+      },
+      {
+        "post_name": "ST",
+        "total": "147 CM",
+        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
+      },
+      {
+        "post_name": "Male",
+        "total": "4.8 KM",
+        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
+      },
+      {
+        "post_name": "Female",
+        "total": "2.4 KM",
+        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
       }
     ],
     "category_wise_vacancies": [],
     "eligibility_summary": [],
     "how_to_apply": [],
-    "selection_procedure": "Written Exam Physical Test (PET/ PST) Document Verification Medical Examination",
+    "selection_procedure": "Written Exam Physical Efficiency Test (PET) Physical Standard Test (PST) Document Verification Medical Test",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online",
+          "text": "Click Here",
+          "url": "https://www.upprpb.in/#/auth/landing",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check PET New Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Vig.%20PET%20DATE%20AND%20VENUE%20CHANGE_SI2528ce7223-b91f-4242-b070-2832891b1c7f.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check PET Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260617_173601189e86b2a6-e914-4405-b700-2dd2e09425ba.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Re-Print Form Notice",
+          "text": "Download PDF",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_SI_Application_info467dba80-0917-4a32-a018-b8630c9a86b2.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check PET Notice",
+          "text": "Download PDF",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/PET_Noticeae4b9873-42bb-483a-967a-476faf0ef642.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "DV & PST Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/VIG-DVPST-DATES7d4d638f-2d9f-4e8e-8860-c87582092584.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Final Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/UPSI%20ANS%20KEY%2007%20May%20202605b0d6e3-5102-463c-aedf-1a6997d3f991.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam City Details Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/City-Intimation-Notice.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/20251203180111581ce5c379f-6d7e-4f4e-9397-95098d1dc262.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Correction Date Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/UP-Police-SI-Application-Form-Correction-Notice-2025.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Degree Related Notice",
+          "text": "Download PDF",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SI-Form-Clarification312c6d42-dfe4-49a6-9f97-a4e1d6f52940.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SI_vigyapti_202567e84cf2-8d04-4072-bdbc-56f3c8e1ccbe.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download PET Admit Card",
+          "text": "Click Here",
+          "url": "https://www.siupexam25.com/si2025petadmitcard/loginpage.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check PET Admit Card Notice",
+          "text": "Download PDF",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260623_1303452919242cc1-ebfd-49dc-9344-340794f156c7.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download DV / PST Admit Card",
+          "text": "Click Here",
+          "url": "https://www.siupexam25.com/districtintimation/loginpage.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://www.siupexam25.com/districtintimation/loginpage.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Admit Card Notice",
+          "text": "Download PDF",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SICP-Admit-Cards8bfea044-776e-4fd3-902a-e8c0eebbd606.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Normalised Marks / Score Card",
+          "text": "Click Here",
+          "url": "https://www.siupexam25.com/sinormscore25/loginpage.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Marks Notice",
+          "text": "Download PDF",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/25SI_normalised_marks_noticec123b905-7353-4ab1-a961-58cdb7c22013.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Final Result",
+          "text": "Click Here",
+          "url": "https://www.siupexam25.com/sifinalresults/loginpage.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Final Result Notice",
+          "text": "Download PDF",
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/14-07-2026%20UPSI2025%20VIGYPTI944a5675-a3d4-4ac6-a52f-f476f72e81c1.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Result (Login)",
+          "text": "Click Here",
+          "url": "https://www.siupexam25.com/si2025writtentestresults/loginpage.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Check Result With PDF",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/ShortlistedforDVPST.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "UP Police Official Website",
+          "text": "Click Here",
+          "url": "https://uppbpb.gov.in/Home/Index",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Download Final Answer Key",
+          "text": "Click Here",
+          "url": "https://www.siupexam25.com/si2025writtentestresults/loginpage.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Answer Key",
+          "text": "Click Here",
+          "url": "https://www.siupexam25.com/si2025questionobjections/Login.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        },
+        {
+          "label": "Fee Payment Date Extend Notice",
+          "text": "Click Here",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/Application-fees-Last-Date.webp",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
+        "text": "Click Here",
+        "url": "https://uppbpb.gov.in/Home/Index",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Normalised Marks / Score Card",
+        "text": "Click Here",
+        "url": "https://www.siupexam25.com/sinormscore25/loginpage.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Marks Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/25SI_normalised_marks_noticec123b905-7353-4ab1-a961-58cdb7c22013.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Final Result",
+        "text": "Click Here",
+        "url": "https://www.siupexam25.com/sifinalresults/loginpage.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Final Result Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/14-07-2026%20UPSI2025%20VIGYPTI944a5675-a3d4-4ac6-a52f-f476f72e81c1.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check PET New Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Vig.%20PET%20DATE%20AND%20VENUE%20CHANGE_SI2528ce7223-b91f-4242-b070-2832891b1c7f.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download PET Admit Card",
+        "text": "Click Here",
+        "url": "https://www.siupexam25.com/si2025petadmitcard/loginpage.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check PET Admit Card Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260623_1303452919242cc1-ebfd-49dc-9344-340794f156c7.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check PET Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260617_173601189e86b2a6-e914-4405-b700-2dd2e09425ba.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download DV / PST Admit Card",
+        "text": "Click Here",
+        "url": "https://www.siupexam25.com/districtintimation/loginpage.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Re-Print Form Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_SI_Application_info467dba80-0917-4a32-a018-b8630c9a86b2.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check PET Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/PET_Noticeae4b9873-42bb-483a-967a-476faf0ef642.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "DV & PST Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/VIG-DVPST-DATES7d4d638f-2d9f-4e8e-8860-c87582092584.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Result (Login)",
+        "text": "Click Here",
+        "url": "https://www.siupexam25.com/si2025writtentestresults/loginpage.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Result With PDF",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/ShortlistedforDVPST.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Cutoff",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/UPSI%20DVPST%20QUAL%2007%20May%202026ab113fb6-7987-425a-a119-f7b3bd2a1064.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Final Answer Key",
+        "text": "Click Here",
+        "url": "https://www.siupexam25.com/si2025writtentestresults/loginpage.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Final Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/UPSI%20ANS%20KEY%2007%20May%20202605b0d6e3-5102-463c-aedf-1a6997d3f991.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://www.siupexam25.com/si2025questionobjections/Login.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://www.siupexam25.com/districtintimation/loginpage.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Admit Card Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SICP-Admit-Cards8bfea044-776e-4fd3-902a-e8c0eebbd606.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Exam City Details",
+        "text": "Click Here",
+        "url": "https://www.siupexam25.com/districtintimation/loginpage.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Exam City Details Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/City-Intimation-Notice.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Download OMR Sheet",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/VK-SI-omr-nOTICE11d5a429-62f9-46d6-b01c-0957d21b2919.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/20251203180111581ce5c379f-6d7e-4f4e-9397-95098d1dc262.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Correction / Edit Form Link",
+        "text": "Click Here",
+        "url": "https://www.upprpb.in/",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Apply Online",
+        "text": "Click Here",
+        "url": "https://www.upprpb.in/#/auth/landing",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Fee Payment Date Extend Notice",
+        "text": "Click Here",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/Application-fees-Last-Date.webp",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Correction Date Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/UP-Police-SI-Application-Form-Correction-Notice-2025.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Degree Related Notice",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SI-Form-Clarification312c6d42-dfe4-49a6-9f97-a4e1d6f52940.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SI_vigyapti_202567e84cf2-8d04-4072-bdbc-56f3c8e1ccbe.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UP Police Official Website",
+        "text": "Click Here",
+        "url": "https://uppbpb.gov.in/Home/Index",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
+    "id": "ukpsc-assistant-engineer-2027",
+    "slug": "ukpsc-assistant-engineer-2027",
+    "source_url": "https://sarkariresult.com.cm/ukpsc-assistant-engineer-2027/",
+    "category_id": "latest_jobs",
+    "title": "UKPSC Assistant Engineer Recruitment 2027",
+    "short_title": "UKPSC Assistant Engineer Online Form 2027",
+    "organization": "UKPSC Assistant Engineer",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttarakhand Public Service Commission (UKPSC),has released anotificationon itsofficial websitefor the recruitment ofAssistant Engineer Posts.This recruitment is for198 positions.UKPSCApplication Form has started on30 December 2026& the candidates can apply until19 January 2027. TheMinimum age required is 18 – 21 Years & The Maximum Age Is 42 Years as on 01 July 2026.Candidates must check the complete details forUKPSC Assistant Engineer Recruitment 2027which has given below.(Advt No. : A-2/E-4/AE/2025-26)",
+    "total_vacancies": "198 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "30 December 2026",
+      "Online Apply Last Date": "19 January 2027",
+      "Last Date For Fee Payment": "19 January 2027",
+      "Correction Date": "24 January – 02 February 2027",
+      "Exam Date": "Notified Soon",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General / OBC (Uttarakhand)": "₹ 316.36/",
+      "SC / ST": "₹ 166.36/",
+      "PH Candidates": "₹ 166.36/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 – 21 Years",
+      "Maximum Age": "42 Years",
+      "Age Rule": "UKPSC provides age relaxation for the Junior Engineer as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "UKPSC Junior Engineer",
+        "total": "198 Posts",
+        "eligibility": "Candidates must haves a B.E / B.Tech in Related Engineering Stream. Check Full Vacancy Details on official notification."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Document Verification Medical Examination",
     "important_links": {
       "apply_online": [
         {
           "label": "Apply Online Link",
           "text": "Click Here",
-          "url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
+          "url": "https://pscuk.net.in/notification?postid=eyJpdiI6ImtQa2NRT2VGTU9QTGNsSE0iLCJ2YWx1ZSI6InhPOU44d0k9IiwibWFjIjoiIiwidGFnIjoiWDI4YWtXczBWVVJNQ1VIRmRCcUJRQT09In0=",
           "is_pdf": false,
           "is_official_portal": false
         }
@@ -1768,9 +2029,9 @@
         {
           "label": "Check Official Notification",
           "text": "Download PDF",
-          "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
+          "url": "https://pscuk.net.in/public/advertisements/1798629029_6b34e6a5bcad7AE%20-%20ADVERTISEMENT%20-Final.pdf",
           "is_pdf": true,
-          "is_official_portal": true
+          "is_official_portal": false
         }
       ],
       "download_admit_card": [],
@@ -1779,16 +2040,16 @@
       "download_syllabus": [],
       "official_website": [
         {
-          "label": "official website of UKSSSC",
+          "label": "official website of UKPSC",
           "text": "Click Here",
-          "url": "https://sssc.uk.gov.in/",
+          "url": "https://psc.uk.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         },
         {
-          "label": "UKSSSC Official Website",
+          "label": "UKPSC Official Website",
           "text": "Click Here",
-          "url": "https://sssc.uk.gov.in/",
+          "url": "https://psc.uk.gov.in/",
           "is_pdf": false,
           "is_official_portal": true
         }
@@ -1804,37 +2065,168 @@
         "is_official_portal": false
       },
       {
-        "label": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+        "label": "Uttarakhand Public Service Commission (UKPSC),",
         "text": "Click Here",
-        "url": "https://sssc.uk.gov.in/",
+        "url": "https://psc.uk.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "official website of UKSSSC",
+        "label": "official website of UKPSC",
         "text": "Click Here",
-        "url": "https://sssc.uk.gov.in/",
+        "url": "https://psc.uk.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       },
       {
         "label": "Apply Online Link",
         "text": "Click Here",
-        "url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
+        "url": "https://pscuk.net.in/notification?postid=eyJpdiI6ImtQa2NRT2VGTU9QTGNsSE0iLCJ2YWx1ZSI6InhPOU44d0k9IiwibWFjIjoiIiwidGFnIjoiWDI4YWtXczBWVVJNQ1VIRmRCcUJRQT09In0=",
         "is_pdf": false,
         "is_official_portal": false
       },
       {
         "label": "Check Official Notification",
         "text": "Download PDF",
-        "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
+        "url": "https://pscuk.net.in/public/advertisements/1798629029_6b34e6a5bcad7AE%20-%20ADVERTISEMENT%20-Final.pdf",
         "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "UKPSC Official Website",
+        "text": "Click Here",
+        "url": "https://psc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
+    "id": "ukpsc-junior-engineer-2027",
+    "slug": "ukpsc-junior-engineer-2027",
+    "source_url": "https://sarkariresult.com.cm/ukpsc-junior-engineer-2027/",
+    "category_id": "latest_jobs",
+    "title": "UKPSC Junior Engineer Recruitment 2027",
+    "short_title": "UKPSC Junior Engineer Online Form 2027",
+    "organization": "UKPSC Junior Engineer",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttarakhand Public Service Commission (UKPSC),has released anotificationon itsofficial websitefor the recruitment ofJunior Engineer Posts.This recruitment is for289 positions.UKPSCApplication Form has started on30 December 2026& the candidates can apply until19 January 2027. TheMinimum age required is 18 – 21 Years & The Maximum Age Is 42 Years as on 01 July 2026.Candidates must check the complete details forUKPSC Junior Engineer Recruitment 2027which has given below.(Advt No. : A-1/JE/E-4/2025-26)",
+    "total_vacancies": "289 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "30 December 2026",
+      "Online Apply Last Date": "19 January 2027",
+      "Last Date For Fee Payment": "19 January 2027",
+      "Correction Date": "24 January – 02 February 2027",
+      "Exam Date": "Notified Soon",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General / OBC (Uttarakhand)": "₹ 316.36/",
+      "SC / ST": "₹ 166.36/",
+      "PH Candidates": "₹ 166.36/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "18 – 21 Years",
+      "Maximum Age": "42 Years",
+      "Age Rule": "UKPSC provides age relaxation for the Junior Engineer as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "UKPSC Junior Engineer",
+        "total": "289 Posts",
+        "eligibility": "Candidates must haves a Diploma in Related Engineering Stream. Check Full Vacancy Details on official notification."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://pscuk.net.in/notification?postid=eyJpdiI6IjNSZTJOVGhJS2MrcllTWG4iLCJ2YWx1ZSI6IklYS1NDaEk9IiwibWFjIjoiIiwidGFnIjoidG9ocS83MnNlYzU1T2x3eUNDMkVCdz09In0=",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://pscuk.net.in/public/advertisements/1798628789_6b34e5b5727aaAdvertisement.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of UKPSC",
+          "text": "Click Here",
+          "url": "https://psc.uk.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "UKPSC Official Website",
+          "text": "Click Here",
+          "url": "https://psc.uk.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttarakhand Public Service Commission (UKPSC),",
+        "text": "Click Here",
+        "url": "https://psc.uk.gov.in/",
+        "is_pdf": false,
         "is_official_portal": true
       },
       {
-        "label": "UKSSSC Official Website",
+        "label": "official website of UKPSC",
         "text": "Click Here",
-        "url": "https://sssc.uk.gov.in/",
+        "url": "https://psc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://pscuk.net.in/notification?postid=eyJpdiI6IjNSZTJOVGhJS2MrcllTWG4iLCJ2YWx1ZSI6IklYS1NDaEk9IiwibWFjIjoiIiwidGFnIjoidG9ocS83MnNlYzU1T2x3eUNDMkVCdz09In0=",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://pscuk.net.in/public/advertisements/1798628789_6b34e5b5727aaAdvertisement.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "UKPSC Official Website",
+        "text": "Click Here",
+        "url": "https://psc.uk.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -2597,548 +2989,6 @@
         "label": "Railway RRC WR Official Website",
         "text": "Click Here",
         "url": "https://indianrailways.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open"
-  },
-  {
-    "id": "up-police-si-2027",
-    "slug": "up-police-si-2027",
-    "source_url": "https://sarkariresult.com.cm/up-police-si-2027/",
-    "category_id": "latest_jobs",
-    "title": "UP Police SI Recruitment 2026",
-    "short_title": "UP Police SI Online Form 2026",
-    "organization": "UP Police SI",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB),has releaseda Notificationon itsofficial websitefor the recruitment ofSub Inspector and Platoon Commander posts.This recruitment is for1668 posts.UP PoliceApplication Form will start on05 December 2026& the candidates can apply until04 January 2027. TheMinimum age required is 21 Years & The Maximum Age Is 28 Years as on 01 July 2026.Candidates must check the complete details forUP Police SIRecruitment 2026which has given below.(Advt. No. 25/2026)",
-    "total_vacancies": "4543 Post",
-    "important_dates": {
-      "Short Notice Date": "28 March 2025",
-      "Online Apply Start Date": "12 August 2025",
-      "Online Apply Last Date": "11 September 2025",
-      "Last Date For Fee Payment": "15 September 2025",
-      "Correction Date": "12 – 15 September 2025",
-      "Exam Date": "14-15 March 2026",
-      "Exam City Details": "06 March 2026",
-      "Admit Card": "05 June 2026",
-      "Answer Key": "Available Now",
-      "Result Date": "07 May 2026",
-      "DV & PST Date": "15 -16 June 2026",
-      "PET Date": "29 – 30 June – 01 July 2026 (Postponed)",
-      "New PET Date": "01, 02 & 03 July 2026",
-      "PET Admit Card": "23 June 2026",
-      "Final Result": "15 April 2026",
-      "Normalised Marks / Score Card": "22 July 2026 Available Now"
-    },
-    "application_fee": {
-      "General/ EWS/ OBC": "₹ 500/",
-      "SC / ST": "₹ 400/",
-      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "28 Years",
-      "Age Rule": "UP Police provides age relaxation for the Sub Inspector SI position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "UP Police Sub Inspector SI",
-        "total": "4543",
-        "eligibility": "Candidates must hold a Graduation (Bachelor’s) degree from a recognized university or institution in India or an equivalent qualification recognized by the Government. Important points : It is mandatory to upload the graduation mark sheet. If the graduation degree (certificate) is not available, then the provisional graduation degree must be uploaded. If the provisional graduation degree is also not available, the candidate should upload their mark sheets in its place. During document verification and physical standard test, it will be mandatory for the candidates to present the original graduation degree (certificate) along with the graduation mark sheets. Preference Qualification (Not Mandatory) : Passing the “O” Level Computer Examination conducted by NIELIT (formerly DOEACC) or an equivalent, recognized certification A minimum of two years of service in the Territorial Army. A “B” certificate from the National Cadet Corps (NCC). All candidates must read the official information completely before applying."
-      },
-      {
-        "post_name": "Sub Inspector (Civil Police)",
-        "total": "4242",
-        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
-      },
-      {
-        "post_name": "Sub Inspector (Civil Police)- Female",
-        "total": "106",
-        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
-      },
-      {
-        "post_name": "Platoon Commander / Sub Inspector (Civil Police)",
-        "total": "135",
-        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
-      },
-      {
-        "post_name": "SI / Platoon Commander (Special Security Force)",
-        "total": "60",
-        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
-      },
-      {
-        "post_name": "UR / OBC / SC",
-        "total": "168 CM",
-        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
-      },
-      {
-        "post_name": "ST",
-        "total": "160 CM",
-        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
-      },
-      {
-        "post_name": "UR / OBC / SC",
-        "total": "152 CM",
-        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
-      },
-      {
-        "post_name": "ST",
-        "total": "147 CM",
-        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
-      },
-      {
-        "post_name": "Male",
-        "total": "4.8 KM",
-        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
-      },
-      {
-        "post_name": "Female",
-        "total": "2.4 KM",
-        "eligibility": "Bachelor Degree in Any Stream from a Recognized University in India."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Exam Physical Efficiency Test (PET) Physical Standard Test (PST) Document Verification Medical Test",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online",
-          "text": "Click Here",
-          "url": "https://www.upprpb.in/#/auth/landing",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check PET New Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Vig.%20PET%20DATE%20AND%20VENUE%20CHANGE_SI2528ce7223-b91f-4242-b070-2832891b1c7f.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check PET Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260617_173601189e86b2a6-e914-4405-b700-2dd2e09425ba.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Re-Print Form Notice",
-          "text": "Download PDF",
-          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_SI_Application_info467dba80-0917-4a32-a018-b8630c9a86b2.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check PET Notice",
-          "text": "Download PDF",
-          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/PET_Noticeae4b9873-42bb-483a-967a-476faf0ef642.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "DV & PST Date Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/VIG-DVPST-DATES7d4d638f-2d9f-4e8e-8860-c87582092584.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Final Answer Key Notice",
-          "text": "Download PDF",
-          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/UPSI%20ANS%20KEY%2007%20May%20202605b0d6e3-5102-463c-aedf-1a6997d3f991.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam City Details Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/City-Intimation-Notice.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/20251203180111581ce5c379f-6d7e-4f4e-9397-95098d1dc262.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Correction Date Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/UP-Police-SI-Application-Form-Correction-Notice-2025.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Degree Related Notice",
-          "text": "Download PDF",
-          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SI-Form-Clarification312c6d42-dfe4-49a6-9f97-a4e1d6f52940.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Official Notification",
-          "text": "Download PDF",
-          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SI_vigyapti_202567e84cf2-8d04-4072-bdbc-56f3c8e1ccbe.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download PET Admit Card",
-          "text": "Click Here",
-          "url": "https://www.siupexam25.com/si2025petadmitcard/loginpage.aspx",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check PET Admit Card Notice",
-          "text": "Download PDF",
-          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260623_1303452919242cc1-ebfd-49dc-9344-340794f156c7.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download DV / PST Admit Card",
-          "text": "Click Here",
-          "url": "https://www.siupexam25.com/districtintimation/loginpage.aspx",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://www.siupexam25.com/districtintimation/loginpage.aspx",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Admit Card Notice",
-          "text": "Download PDF",
-          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SICP-Admit-Cards8bfea044-776e-4fd3-902a-e8c0eebbd606.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download Normalised Marks / Score Card",
-          "text": "Click Here",
-          "url": "https://www.siupexam25.com/sinormscore25/loginpage.aspx",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Marks Notice",
-          "text": "Download PDF",
-          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/25SI_normalised_marks_noticec123b905-7353-4ab1-a961-58cdb7c22013.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Final Result",
-          "text": "Click Here",
-          "url": "https://www.siupexam25.com/sifinalresults/loginpage.aspx",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Final Result Notice",
-          "text": "Download PDF",
-          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/14-07-2026%20UPSI2025%20VIGYPTI944a5675-a3d4-4ac6-a52f-f476f72e81c1.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Result (Login)",
-          "text": "Click Here",
-          "url": "https://www.siupexam25.com/si2025writtentestresults/loginpage.aspx",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Check Result With PDF",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/ShortlistedforDVPST.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "UP Police Official Website",
-          "text": "Click Here",
-          "url": "https://uppbpb.gov.in/Home/Index",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Download Final Answer Key",
-          "text": "Click Here",
-          "url": "https://www.siupexam25.com/si2025writtentestresults/loginpage.aspx",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Answer Key",
-          "text": "Click Here",
-          "url": "https://www.siupexam25.com/si2025questionobjections/Login.aspx",
-          "is_pdf": false,
-          "is_official_portal": false
-        },
-        {
-          "label": "Fee Payment Date Extend Notice",
-          "text": "Click Here",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/Application-fees-Last-Date.webp",
-          "is_pdf": false,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB)",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/Home/Index",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Normalised Marks / Score Card",
-        "text": "Click Here",
-        "url": "https://www.siupexam25.com/sinormscore25/loginpage.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Marks Notice",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/25SI_normalised_marks_noticec123b905-7353-4ab1-a961-58cdb7c22013.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Final Result",
-        "text": "Click Here",
-        "url": "https://www.siupexam25.com/sifinalresults/loginpage.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Final Result Notice",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/14-07-2026%20UPSI2025%20VIGYPTI944a5675-a3d4-4ac6-a52f-f476f72e81c1.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check PET New Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Vig.%20PET%20DATE%20AND%20VENUE%20CHANGE_SI2528ce7223-b91f-4242-b070-2832891b1c7f.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download PET Admit Card",
-        "text": "Click Here",
-        "url": "https://www.siupexam25.com/si2025petadmitcard/loginpage.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check PET Admit Card Notice",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260623_1303452919242cc1-ebfd-49dc-9344-340794f156c7.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check PET Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/img20260617_173601189e86b2a6-e914-4405-b700-2dd2e09425ba.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download DV / PST Admit Card",
-        "text": "Click Here",
-        "url": "https://www.siupexam25.com/districtintimation/loginpage.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Re-Print Form Notice",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_SI_Application_info467dba80-0917-4a32-a018-b8630c9a86b2.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check PET Notice",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/PET_Noticeae4b9873-42bb-483a-967a-476faf0ef642.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "DV & PST Date Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/VIG-DVPST-DATES7d4d638f-2d9f-4e8e-8860-c87582092584.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Result (Login)",
-        "text": "Click Here",
-        "url": "https://www.siupexam25.com/si2025writtentestresults/loginpage.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Result With PDF",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/05/ShortlistedforDVPST.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Cutoff",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/UPSI%20DVPST%20QUAL%2007%20May%202026ab113fb6-7987-425a-a119-f7b3bd2a1064.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Final Answer Key",
-        "text": "Click Here",
-        "url": "https://www.siupexam25.com/si2025writtentestresults/loginpage.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Final Answer Key Notice",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/UPSI%20ANS%20KEY%2007%20May%20202605b0d6e3-5102-463c-aedf-1a6997d3f991.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Answer Key",
-        "text": "Click Here",
-        "url": "https://www.siupexam25.com/si2025questionobjections/Login.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://www.siupexam25.com/districtintimation/loginpage.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Admit Card Notice",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SICP-Admit-Cards8bfea044-776e-4fd3-902a-e8c0eebbd606.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Exam City Details",
-        "text": "Click Here",
-        "url": "https://www.siupexam25.com/districtintimation/loginpage.aspx",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Exam City Details Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/01/City-Intimation-Notice.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Download OMR Sheet",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/VK-SI-omr-nOTICE11d5a429-62f9-46d6-b01c-0957d21b2919.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/20251203180111581ce5c379f-6d7e-4f4e-9397-95098d1dc262.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Correction / Edit Form Link",
-        "text": "Click Here",
-        "url": "https://www.upprpb.in/",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Apply Online",
-        "text": "Click Here",
-        "url": "https://www.upprpb.in/#/auth/landing",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Fee Payment Date Extend Notice",
-        "text": "Click Here",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/Application-fees-Last-Date.webp",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Correction Date Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2025/09/UP-Police-SI-Application-Form-Correction-Notice-2025.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Degree Related Notice",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SI-Form-Clarification312c6d42-dfe4-49a6-9f97-a4e1d6f52940.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Official Notification",
-        "text": "Download PDF",
-        "url": "https://uppbpb.gov.in/FilesUploaded/Notice/SI_vigyapti_202567e84cf2-8d04-4072-bdbc-56f3c8e1ccbe.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "UP Police Official Website",
-        "text": "Click Here",
-        "url": "https://uppbpb.gov.in/Home/Index",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -4318,6 +4168,159 @@
         "label": "Indian Army Official Website",
         "text": "Click Here",
         "url": "https://joinindianarmy.nic.in/Authentication.aspx",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
+    "id": "indian-navy-ssc-officer-january-2028-batch",
+    "slug": "indian-navy-ssc-officer-january-2028-batch",
+    "source_url": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
+    "category_id": "latest_jobs",
+    "title": "Indian Navy SSC Officer January 2028 Batch Recruitment 2027",
+    "short_title": "Indian Navy SSC Officer January 2028 Batch Online Form",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Join Indian Navy (Nausena Bharti),has releaseda notificationon itsofficial websitefor the recruitment ofSSC Officer January 2028 Batch. This recruitment is for270 positions. Indian Navy Application Form will start on01 January 2027& the candidates can apply until the04 February 2027. Candidates born Between02 January 2003 to 01 July 2008Candidates must check the complete details forIndian Navy SSC Officer January 2028 Batch Recruitment 2027.which has given below.",
+    "total_vacancies": "270 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "01 January 2027",
+      "Online Apply Last Date": "04 February 2027",
+      "Last Date For Fee Payment": "04 February 2027",
+      "Exam Date": "Notify Soon",
+      "Admit Card": "Before Exam",
+      "Result Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {},
+    "age_limit": {
+      "Age Rule": "Indian Navy provides age relaxation for the Navy SSC Officers position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "SSC General Service (GS/X)",
+        "total": "270 Posts",
+        "eligibility": "BE / B.Tech in Any Discipline with (60% Marks). Age Limit : 02/01/2003 to 01/07/2008"
+      },
+      {
+        "post_name": "Air Traffic Controller (ATC)",
+        "total": "270 Posts",
+        "eligibility": "B.Tech in Any Discipline (60% Marks). (60% Marks in 10th, 12th Class Also 60% Marks in English in 10th, 12th Class). Age Limit : 02/01/2003 to 01/01/2007"
+      },
+      {
+        "post_name": "Naval Air Operations Officer NAOO",
+        "total": "270 Posts",
+        "eligibility": "BE / B.Tech in Any Stream (60% Marks). (60% Marks in 10th, 12th Class Also 60% Marks in English in 10th, 12th Class). Age Limit : 02/01/2004 to 01/01/2009"
+      },
+      {
+        "post_name": "SSC Pilot",
+        "total": "270 Posts",
+        "eligibility": "BE / B.Tech in Any Stream (60% Marks). (60% Marks in 10th, 12th Class Also 60% Marks in English in 10th, 12th Class). Age Limit : 02/01/2004 to 01/01/2009"
+      },
+      {
+        "post_name": "SSC Logistics",
+        "total": "270 Posts",
+        "eligibility": "BE / B.Tech in Any Stream OR MBA / MCA / M.Sc (IT) OR B.Sc / B.Com / B.Sc (IT) with PG Diploma in Finance with 1st Class Marks. Age Limit : 02/01/2003 to 01/07/2008"
+      },
+      {
+        "post_name": "Engineering Branch General Service",
+        "total": "270 Posts",
+        "eligibility": "BE / B.Tech (60% Marks) in Mechanical / Marine / Instrumentation / Production / Aeronautical / Industrial Engineering & Management / Control Engineering / Aero Space / Automobiles / Metallurgy / Mechatronics / Instrumentation & Control. Age Limit : 02/01/2003 to 01/07/2008"
+      },
+      {
+        "post_name": "Submarine Tech Engineering",
+        "total": "270 Posts",
+        "eligibility": "BE / B.Tech with minimum 60% marks in any of the following disciplines: Production Engineering, Control Engineering, Aeronautical Engineering, Industrial Engineering & Management, Instrumentation & Control Engineering, Mechanical Engineering, or Mechanical Engineering with Automation. Age Limit : 02/01/2003 to 01/07/2008"
+      },
+      {
+        "post_name": "Electrical Branch General Service",
+        "total": "270 Posts",
+        "eligibility": "BE / B.Tech (60% Marks) in Electrical / Electronics / Electrical & Electronics / Electronics & Com. / Applied Electronics and Com. (AEC) / Electronics & Tele Com. / Tele Com. / Instrumentation / Electronics & Inst. / Applied Electronics & Inst. / Inst. & Control / Power Engineering / Power Electronics. Age Limit : 02/01/2003 to 01/07/2008"
+      },
+      {
+        "post_name": "Submarine Tech Electrical",
+        "total": "270 Posts",
+        "eligibility": "BE / B.Tech with minimum 60% marks in any of the following disciplines: Electrical & Electronics Engineering, Electronics & Communication Engineering, Instrumentation & Control Engineering, Electronics & Telecommunication Engineering, Applied Electronics & Instrumentation Engineering, or Electronics & Instrumentation Engineering. Age Limit : 02/01/2003 to 01/07/2008"
+      },
+      {
+        "post_name": "Education",
+        "total": "270 Posts",
+        "eligibility": "M.Sc with 60% Marks (Maths / Operational Research) with Physics in B.Sc. OR M.Sc. with 60% Marks (Physics / Applied Physics) with Maths in B.Sc OR M.Sc. (60% Marks) in Chemistry & Physics in B.Sc. Age Limit : 02/01/2003 to 01/01/2007"
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Based On Merit List SSB Interview",
+    "important_links": {
+      "apply_online": [],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of Indian Navy",
+          "text": "Click Here",
+          "url": "https://www.joinindiannavy.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Indian Navy Official Website",
+          "text": "Click Here",
+          "url": "https://www.joinindiannavy.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Join Indian Navy (Nausena Bharti),",
+        "text": "Click Here",
+        "url": "https://www.joinindiannavy.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of Indian Navy",
+        "text": "Click Here",
+        "url": "https://www.joinindiannavy.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Indian Navy Official Website",
+        "text": "Click Here",
+        "url": "https://www.joinindiannavy.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -23183,6 +23186,156 @@
     "deadline_display": "07 September 2026"
   },
   {
+    "id": "uksssc-si-other-post-2026",
+    "slug": "uksssc-si-other-post-2026",
+    "source_url": "https://sarkariresult.com.cm/uksssc-si-other-post-2026/",
+    "category_id": "latest_jobs",
+    "title": "UKSSSC SI & Other Post Recruitment 2026",
+    "short_title": "UKSSSC SI & Other Post Online Form 2026 - Start",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Uttarakhand Subordinate Service Selection Commission (UKSSSC),has releaseda notificationon itsofficial websitefor the Recruitment ofUttarakhand Sub-Inspector SI & Other Various Posts.This recruitment is for200 positions.TheUKSSSCapplication form has started on01 December 2026,and candidates can apply until31 December 2026.The minimum age required is21 years & the maximum age is 35 – 42 years as of 01 July 2026.Candidates must check the complete details for theUKSSSC SI & Other Post Recruitment 2026provided below.(Advt. No. 85/UKSSSC/2026)",
+    "total_vacancies": "200 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "01 December 2026",
+      "Online Apply Last Date": "31 December 2026",
+      "Fee Payment Last Date": "31 December 2026",
+      "Correction Date": "04 – 06 January 2027",
+      "Exam Date": "Notify Later",
+      "Admit Card": "Before Exam",
+      "Result Declared Date": "Will Be Updated Here Soon"
+    },
+    "application_fee": {
+      "General / OBC Candidates": "₹ 300/–",
+      "EWS / SC / ST / PWD Candidates": "₹ 150/",
+      "Payment Mode": "Online (Net Banking / Debit / Credit / UPI)"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "42 years (For Deputy Excise Inspector)",
+      "Age Rule": "Uttarakhand provides age relaxation for the UKSSSC SI & Other position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Sub-Inspector Civil Police",
+        "total": "200 Posts",
+        "eligibility": "Candidate must have a Bachelor’s Degree from a University established by law in India or an equivalent qualification recognized by the Government. Educational Qualification for Ex-Servicemen: Intermediate (12th) or an equivalent qualification. Must have completed at least 2 years of service in the Territorial Army. Must have obtained a ‘B’ or ‘C’ Certificate from the National Cadet Corps (NCC)."
+      },
+      {
+        "post_name": "Sub-Inspector Intelligence",
+        "total": "200 Posts",
+        "eligibility": "Candidate must have a Bachelor’s Degree from a University established by law in India or an equivalent qualification recognized by the Government. Educational Qualification for Ex-Servicemen: Intermediate (12th) or an equivalent qualification. Must have completed at least 2 years of service in the Territorial Army. Must have obtained a ‘B’ or ‘C’ Certificate from the National Cadet Corps (NCC)."
+      },
+      {
+        "post_name": "Platoon Commander (Male) PAC / IRB",
+        "total": "200 Posts",
+        "eligibility": "Candidate must have a Bachelor’s Degree from a University established by law in India or an equivalent qualification recognized by the Government. Educational Qualification for Ex-Servicemen: Intermediate (12th) or an equivalent qualification. Must have completed at least two years of service in the Territorial Army. Must have obtained a ‘B’ or ‘C’ Certificate from the National Cadet Corps (NCC)."
+      },
+      {
+        "post_name": "Fire Station Second Officer",
+        "total": "200 Posts",
+        "eligibility": "Candidate must have a Bachelor’s Degree from a University established by law in India or an equivalent qualification recognized by the Government. Educational Qualification for Ex-Servicemen: Intermediate (12th) or an equivalent qualification. Preference will be given to candidates possessing a Certificate in Computer Applications of at least 6 months’ duration from an institution recognized by the Central or State Government. Must have completed at least 2 years of service in the Territorial Army. Must have obtained a ‘B’ or ‘C’ Certificate from the National Cadet Corps (NCC)."
+      },
+      {
+        "post_name": "Deputy Excise Inspector",
+        "total": "200 Posts",
+        "eligibility": "Candidates must have passed their Class 12th (Intermediate) examination or an equivalent qualification from any recognized board in India will be eligible for this recruitment. Must have completed at least 2 years of service in the Territorial Army. Must have obtained a ‘B’ or ‘C’ Certificate from the National Cadet Corps (NCC)."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Physical Test (PET/ PST) Document Verification Medical Examination",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
+          "is_pdf": false,
+          "is_official_portal": false
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Official Notification",
+          "text": "Download PDF",
+          "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [],
+      "download_answer_key": [],
+      "download_result": [],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "official website of UKSSSC",
+          "text": "Click Here",
+          "url": "https://sssc.uk.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "UKSSSC Official Website",
+          "text": "Click Here",
+          "url": "https://sssc.uk.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": []
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+        "text": "Click Here",
+        "url": "https://sssc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "official website of UKSSSC",
+        "text": "Click Here",
+        "url": "https://sssc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ukssscrecruitment.in/UKSSSC_PAGES/Instructions.aspx",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Official Notification",
+        "text": "Download PDF",
+        "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/202611251036354999.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "UKSSSC Official Website",
+        "text": "Click Here",
+        "url": "https://sssc.uk.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Application Open"
+  },
+  {
     "id": "bseb-deled-2027",
     "slug": "bseb-deled-2027",
     "source_url": "https://sarkariresult.com.cm/bseb-deled-2027/",
@@ -23935,159 +24088,6 @@
       }
     ],
     "status": "Result Declared"
-  },
-  {
-    "id": "indian-navy-ssc-officer-january-2028-batch",
-    "slug": "indian-navy-ssc-officer-january-2028-batch",
-    "source_url": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
-    "category_id": "latest_jobs",
-    "title": "Indian Navy SSC Officer January 2028 Batch Recruitment 2027",
-    "short_title": "Indian Navy SSC Officer January 2028 Batch Online Form",
-    "organization": "Staff Selection Commission (SSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Join Indian Navy (Nausena Bharti),has releaseda notificationon itsofficial websitefor the recruitment ofSSC Officer January 2028 Batch. This recruitment is for270 positions. Indian Navy Application Form will start on01 January 2027& the candidates can apply until the04 February 2027. Candidates born Between02 January 2003 to 01 July 2008Candidates must check the complete details forIndian Navy SSC Officer January 2028 Batch Recruitment 2027.which has given below.",
-    "total_vacancies": "270 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "01 January 2027",
-      "Online Apply Last Date": "04 February 2027",
-      "Last Date For Fee Payment": "04 February 2027",
-      "Exam Date": "Notify Soon",
-      "Admit Card": "Before Exam",
-      "Result Date": "Will Be Updated Here Soon"
-    },
-    "application_fee": {},
-    "age_limit": {
-      "Age Rule": "Indian Navy provides age relaxation for the Navy SSC Officers position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "SSC General Service (GS/X)",
-        "total": "270 Posts",
-        "eligibility": "BE / B.Tech in Any Discipline with (60% Marks). Age Limit : 02/01/2003 to 01/07/2008"
-      },
-      {
-        "post_name": "Air Traffic Controller (ATC)",
-        "total": "270 Posts",
-        "eligibility": "B.Tech in Any Discipline (60% Marks). (60% Marks in 10th, 12th Class Also 60% Marks in English in 10th, 12th Class). Age Limit : 02/01/2003 to 01/01/2007"
-      },
-      {
-        "post_name": "Naval Air Operations Officer NAOO",
-        "total": "270 Posts",
-        "eligibility": "BE / B.Tech in Any Stream (60% Marks). (60% Marks in 10th, 12th Class Also 60% Marks in English in 10th, 12th Class). Age Limit : 02/01/2004 to 01/01/2009"
-      },
-      {
-        "post_name": "SSC Pilot",
-        "total": "270 Posts",
-        "eligibility": "BE / B.Tech in Any Stream (60% Marks). (60% Marks in 10th, 12th Class Also 60% Marks in English in 10th, 12th Class). Age Limit : 02/01/2004 to 01/01/2009"
-      },
-      {
-        "post_name": "SSC Logistics",
-        "total": "270 Posts",
-        "eligibility": "BE / B.Tech in Any Stream OR MBA / MCA / M.Sc (IT) OR B.Sc / B.Com / B.Sc (IT) with PG Diploma in Finance with 1st Class Marks. Age Limit : 02/01/2003 to 01/07/2008"
-      },
-      {
-        "post_name": "Engineering Branch General Service",
-        "total": "270 Posts",
-        "eligibility": "BE / B.Tech (60% Marks) in Mechanical / Marine / Instrumentation / Production / Aeronautical / Industrial Engineering & Management / Control Engineering / Aero Space / Automobiles / Metallurgy / Mechatronics / Instrumentation & Control. Age Limit : 02/01/2003 to 01/07/2008"
-      },
-      {
-        "post_name": "Submarine Tech Engineering",
-        "total": "270 Posts",
-        "eligibility": "BE / B.Tech with minimum 60% marks in any of the following disciplines: Production Engineering, Control Engineering, Aeronautical Engineering, Industrial Engineering & Management, Instrumentation & Control Engineering, Mechanical Engineering, or Mechanical Engineering with Automation. Age Limit : 02/01/2003 to 01/07/2008"
-      },
-      {
-        "post_name": "Electrical Branch General Service",
-        "total": "270 Posts",
-        "eligibility": "BE / B.Tech (60% Marks) in Electrical / Electronics / Electrical & Electronics / Electronics & Com. / Applied Electronics and Com. (AEC) / Electronics & Tele Com. / Tele Com. / Instrumentation / Electronics & Inst. / Applied Electronics & Inst. / Inst. & Control / Power Engineering / Power Electronics. Age Limit : 02/01/2003 to 01/07/2008"
-      },
-      {
-        "post_name": "Submarine Tech Electrical",
-        "total": "270 Posts",
-        "eligibility": "BE / B.Tech with minimum 60% marks in any of the following disciplines: Electrical & Electronics Engineering, Electronics & Communication Engineering, Instrumentation & Control Engineering, Electronics & Telecommunication Engineering, Applied Electronics & Instrumentation Engineering, or Electronics & Instrumentation Engineering. Age Limit : 02/01/2003 to 01/07/2008"
-      },
-      {
-        "post_name": "Education",
-        "total": "270 Posts",
-        "eligibility": "M.Sc with 60% Marks (Maths / Operational Research) with Physics in B.Sc. OR M.Sc. with 60% Marks (Physics / Applied Physics) with Maths in B.Sc OR M.Sc. (60% Marks) in Chemistry & Physics in B.Sc. Age Limit : 02/01/2003 to 01/01/2007"
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Based On Merit List SSB Interview",
-    "important_links": {
-      "apply_online": [],
-      "download_notification": [
-        {
-          "label": "Check Official Notification",
-          "text": "Download PDF",
-          "url": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [],
-      "download_answer_key": [],
-      "download_result": [],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "official website of Indian Navy",
-          "text": "Click Here",
-          "url": "https://www.joinindiannavy.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Indian Navy Official Website",
-          "text": "Click Here",
-          "url": "https://www.joinindiannavy.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": []
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Join Indian Navy (Nausena Bharti),",
-        "text": "Click Here",
-        "url": "https://www.joinindiannavy.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "official website of Indian Navy",
-        "text": "Click Here",
-        "url": "https://www.joinindiannavy.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Official Notification",
-        "text": "Download PDF",
-        "url": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Indian Navy Official Website",
-        "text": "Click Here",
-        "url": "https://www.joinindiannavy.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Application Open"
   },
   {
     "id": "delhi-high-court-spa-pa-2026",
