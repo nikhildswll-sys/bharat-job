@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6354275888064771512",
+      "id": "art-top-8855246162139880191",
       "category": "Jobs & Recruitment Desk",
       "title": "National Library Recruitment 2026: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2920950545000049066",
+      "id": "art-top-7366128128229562482",
       "category": "Jobs & Recruitment Desk",
       "title": "Maharashtra Home Department Enquiry Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -272,20 +272,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5401518212277460075",
+      "id": "art-top-795163654642789872",
       "category": "Jobs & Recruitment Desk",
-      "title": "MoEF&CC Recruitment 2026: 4 Posts, Offline Form",
+      "title": "NBCFDC Recruitment 2026: 2 Young Professional & Field Officer Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "MoEF&CC Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NBCFDC Recruitment 2026: 2 Young Professional & Field Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
+        "Reported: 41 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-1378688923399684158",
+      "id": "art-top-4904148378834452819",
       "category": "Jobs & Recruitment Desk",
       "title": "SSCBS Guest Faculty Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -298,38 +298,12 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3078057917909239454",
+      "id": "art-top-8030172754795026497",
       "category": "Jobs & Recruitment Desk",
-      "title": "NBCFDC Recruitment 2026: 2 Young Professional & Field Officer Posts",
+      "title": "MoEF&CC Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "NBCFDC Recruitment 2026: 2 Young Professional & Field Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-1757722598771558510",
-      "category": "Jobs & Recruitment Desk",
-      "title": "District Homoeopathic Medical Officer, Sultanpur Recruitment 2026: 5 Posts, Offline Form",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "District Homoeopathic Medical Officer, Sultanpur Recruitment 2026: 5 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7703134366891078530",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Kerala House Photographer Recruitment 2027 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Kerala House Photographer Recruitment 2027 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "MoEF&CC Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
         "Reported: 2 hours ago",
@@ -337,7 +311,33 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8562079009197625906",
+      "id": "art-top-8883350504066551131",
+      "category": "Jobs & Recruitment Desk",
+      "title": "District Homoeopathic Medical Officer, Sultanpur Recruitment 2026: 5 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "District Homoeopathic Medical Officer, Sultanpur Recruitment 2026: 5 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 41 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-8841121731130894029",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GGSGH Recruitment 2027: Walk-in for 4 Vacancies",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GGSGH Recruitment 2027: Walk-in for 4 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 1 hour ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-2587227260442922535",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Admit Card Out: Download Hall Ticket at exams.nta.nic.in, Get Direct Link Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9202284840792036618",
+      "id": "art-edt-4191371184096916831",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -361,19 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2525598651875050534",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 6 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1021475680528618887",
+      "id": "art-edt-6109438621272017540",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
       "tag": "REPORTED",
@@ -385,19 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7251225106644600717",
+      "id": "art-edt-6213659334302897813",
       "category": "Admit Cards & Exam Desk",
-      "title": "UCEED Admit Card 2027 Released; Download IIT Bombay Design Exam Hall Ticket @uceed.iitb.ac.in",
+      "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
       "sources": "Shiksha.com",
-      "body": "UCEED Admit Card 2027 Released; Download IIT Bombay Design Exam Hall Ticket @uceed.iitb.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
         "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-6493043456762204701",
+      "id": "art-edt-2937264649904096521",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -409,7 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2273577053765801473",
+      "id": "art-edt-2145215749696445128",
+      "category": "Admit Cards & Exam Desk",
+      "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
+      "tag": "REPORTED",
+      "sources": "Deccan Herald",
+      "body": "IIT JAM 2027 on February 14; admit card to be released on January 5. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Deccan Herald",
+        "Published: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-4708256187295563128",
       "category": "Economy & Industry Hiring",
       "title": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3639782122497155275",
+      "id": "art-eco-4091657330911207093",
       "category": "Economy & Industry Hiring",
       "title": "More jobs beyond IT? What India's employment market could look like in 2027",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9156928973321692433",
+      "id": "art-eco-6042381802643076664",
       "category": "Economy & Industry Hiring",
       "title": "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4708797568603480218",
+      "id": "art-eco-2645258276977873196",
       "category": "Economy & Industry Hiring",
       "title": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4738886939813151608",
+      "id": "art-eco-3348900698527683214",
       "category": "Economy & Industry Hiring",
       "title": "India Inc's 2027 target: Hire, higher; create greater value with AI",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India Inc's 2027 target: Hire, higher; create greater value with AI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 13 hours ago"
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-225804356765715559",
+      "id": "art-eco-8770531902535641064",
       "category": "Economy & Industry Hiring",
       "title": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3949920424635094021",
+      "id": "art-gov-6574258378442261622",
       "category": "Governance & Schemes Desk",
       "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-931761815453557102",
+      "id": "art-gov-2917315756199931309",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3576773146314785266",
+      "id": "art-gov-4251276740192397819",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5592340854963231146",
+      "id": "art-gov-7712218522704650353",
       "category": "Governance & Schemes Desk",
       "title": "RRB Exam Calendar 2027 (OUT): Check NTPC, Group D, ALP &, Technician Exam Dates Here",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-789565158142416414",
+      "id": "art-gov-2609329586619760876",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Job Options After B.Tech CSE",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5772709284838565780",
+      "id": "art-gov-983717761503886981",
       "category": "Governance & Schemes Desk",
       "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 13 hours ago"
+        "Update: 14 hours ago"
       ]
     }
   ]
