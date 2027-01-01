@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-army-ssc-technical-69th-women-oct2027"
   ],
   "admit_cards": [
+    "ssc-stenographer-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "nta-jee-mains-session-i-2027",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "nbems-various-post-2026",
     "sidbi-bank-grade-a-b-2026",
     "bihar-board-class-10th-12th-2027",
-    "ukpsc-lower-pcs-2026",
-    "bihar-bpsc-aes-2025"
+    "ukpsc-lower-pcs-2026"
   ],
   "results": [
     "2026-bank-of-baroda-lbo-aug26",

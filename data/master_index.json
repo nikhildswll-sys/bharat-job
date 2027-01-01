@@ -4265,6 +4265,322 @@
     "status": "Application Open"
   },
   {
+    "id": "ssc-stenographer-2026",
+    "slug": "ssc-stenographer-2026",
+    "source_url": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
+    "category_id": "admit_cards",
+    "title": "SSC Stenographer Grade C & D Skill Test Date 2026",
+    "short_title": "SSC Stenographer Grade C & D Skill Test Date 2026 - Out",
+    "organization": "Staff Selection Commission (SSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Staff Selection Commission (SSC),has released theSkill Test Dateon itsofficial websitefor the recruitment ofStenographerGrade C & D posts.TheSkill Testwill be conducted on28 – 29 January 2027.and thelast dateto submit the application form was15 May 2026.Candidates can also check theirGrade C & D Skill Test Dateby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+    "total_vacancies": "1275 Posts",
+    "important_dates": {
+      "Online Apply Start Date": "24 April 2026",
+      "Online Apply Last Date": "15 May 2026",
+      "Last Date For Fee Payment": "16 May 2026",
+      "Correction Date": "20 – 21 May 2026",
+      "Exam Date": "09 – 15 September 2026",
+      "Exam City Details": "31 August 2026",
+      "Admit Card": "06 September 2026",
+      "Answer Key": "23 September 2026",
+      "Result Date": "23 December 2026",
+      "Skill Test Date": "01 January 2027"
+    },
+    "application_fee": {
+      "General/ OBC/ EWS": "₹ 100/",
+      "SC/ ST/ Female": "₹ 0/",
+      "PH Candidates": "₹ 0/"
+    },
+    "age_limit": {
+      "Minimum Age": "18 Years",
+      "Maximum Age": "30 Years (Grade-C)",
+      "Age Rule": "SSC provides age relaxation for the Stenographer Grade C, D position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Stenographer Grade C",
+        "total": "1275 Posts",
+        "eligibility": "Candidates must have passed the 10+2 (Intermediate) examination from a recognized board in India and should possess transcription skills, with a transcription time of 40 minutes for English and 55 minutes for Hindi."
+      },
+      {
+        "post_name": "Stenographer Grade D",
+        "total": "1275 Posts",
+        "eligibility": "Candidates must have passed the 10+2 (Intermediate) examination from a recognized board in India and should possess transcription skills, with a transcription time of 50 minutes for English and 65 minutes for Hindi."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "CBT Descriptive Skill Test",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Cutoff Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_steno_2026_23122026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Approved_WriteUp_23092026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Revised Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Steno_2026_Dates_31082026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam City Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_31082026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_12082026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Revised Vacancy Notice",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/Revised-Tentative-Vacancies-Steno-2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        },
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_steno_2026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Result",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list1_23122026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Result",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list2_23122026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Result",
+          "text": "Download PDF",
+          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list3_23122026.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "SSC Official Website",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Download Answer Key",
+          "text": "Click Here",
+          "url": "https://ssc.gov.in/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Syllabus & Exam Pattern",
+          "text": "Download PDF",
+          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/04/Notice_of_adv_steno_2026-18-20.pdf",
+          "is_pdf": true,
+          "is_official_portal": false
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Staff Selection Commission (SSC),",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Skill Test Date",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_steno2026_01012027.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list1_23122026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list2_23122026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list3_23122026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Cutoff Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_steno_2026_23122026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Approved_WriteUp_23092026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Exam City Details",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Revised Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Steno_2026_Dates_31082026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_31082026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_12082026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Revised Vacancy Notice",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/Revised-Tentative-Vacancies-Steno-2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "Check Tentative Vacancy Details",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/tentative_vacancy_04062026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_steno_2026.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Syllabus & Exam Pattern",
+        "text": "Download PDF",
+        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/04/Notice_of_adv_steno_2026-18-20.pdf",
+        "is_pdf": true,
+        "is_official_portal": false
+      },
+      {
+        "label": "SSC Official Website",
+        "text": "Click Here",
+        "url": "https://ssc.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out"
+  },
+  {
     "id": "rrb-ntpc-graduate-level-06-2026",
     "slug": "rrb-ntpc-graduate-level-06-2026",
     "source_url": "https://sarkariresult.com.cm/rrb-ntpc-graduate-level-06-2026/",
@@ -9737,285 +10053,6 @@
         "label": "UKPSC Official Website",
         "text": "Click Here",
         "url": "https://www.psc.uk.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Admit Card Out"
-  },
-  {
-    "id": "bihar-bpsc-aes-2025",
-    "slug": "bihar-bpsc-aes-2025",
-    "source_url": "https://sarkariresult.com.cm/bihar-bpsc-aes-2025/",
-    "category_id": "admit_cards",
-    "title": "BPSC AES Interview Schedule 2026",
-    "short_title": "BPSC AES Interview Schedule 2026",
-    "organization": "Bihar Public Service Commission (BPSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Bihar Public Service Commission (BPSC),has released theInterview Scheduleon theofficial websitefor the recruitment ofAssistant Environmental Scientist (AES) posts.The exam was conducted on11 June 2026. TheBPSC application processstarted on27 August 2025, and candidates were able to submit their applications until19 September 2025. Candidates can check theirInterview Scheduleusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
-    "total_vacancies": "17 Post",
-    "important_dates": {
-      "Online Apply Start Date": "27 August 2025",
-      "Online Apply Last Date": "19 September 2025",
-      "Last Date For Fee Payment": "19 September 2025",
-      "Exam Date": "11 June 2026",
-      "Admit Card": "04 June 2026",
-      "Answer Key": "07 July 2026",
-      "Result Date": "30 October 2026",
-      "Interview Schedule": "04 – 05 January 2027"
-    },
-    "application_fee": {
-      "All Candidates": "₹ 100/"
-    },
-    "age_limit": {
-      "Minimum Age": "21 Years",
-      "Maximum Age": "42 Years (SC/ ST-Male & Female)",
-      "Age Rule": "Bihar BPSC provides age relaxation for the Bihar BPSC AES position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Bihar BPSC AES",
-        "total": "17 Post",
-        "eligibility": "Candidates must have Bachelor’s Degree in Chemistry, Life Science, Environmental Science, or Physics from a recognized university/institution. For full details, refer to the official notification."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "Written Exam Interview",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://bpsconline.bihar.gov.in/candidate/login",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Answer Key Notice",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Invitation-of-Objection-882025_BPSC-20260707-i7ypgz.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-882025-Date-of-Asst.-Environmental-Scientist-Exam_BPSC-20260415-9ptsuy.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Official Notification",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/22-8-25-5-Advertisement-882025-Assistant-Environmental-Scientist-Environment-Forest-Climate-Change-Dept_BPSC-20250823-326r9c.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://bpsconline.bihar.gov.in/candidate/login",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Admit Card Notice",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-882025-Asst.-Environmental-Scientist-Admit-Card_BPSC-20260602-se6ft5.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download Result",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-882025-Assistant-Environmental-Scientist-Written-Exam_BPSC-20261030-rvdpno.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "Bihar BPSC Official Website",
-          "text": "Click Here",
-          "url": "https://bpsc.bihar.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Download Final Answer Key",
-          "text": "Click Here",
-          "url": "https://bpsc.bihar.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Answer Key",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO3_BPSC-20260707-w8xz41.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Answer Key",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advt.-No.-88-2025-Envirionmental-Scientist-Physics-Paper-II_BPSC-20260707-pw9lgm.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Answer Key",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO1_BPSC-20260707-rq20lt.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Answer Key",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO4_BPSC-20260707-zl9e3t.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Answer Key",
-          "text": "Download PDF",
-          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO2_BPSC-20260707-x94ckn.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Bihar Public Service Commission (BPSC),",
-        "text": "Click Here",
-        "url": "http://www.bpsc.bih.nic.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Interview Schedule",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Interview-Program-88-2025_BPSC-20261218-ilahmn.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Result",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-882025-Assistant-Environmental-Scientist-Written-Exam_BPSC-20261030-rvdpno.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Final Answer Key",
-        "text": "Click Here",
-        "url": "https://bpsc.bihar.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Answer Key",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO3_BPSC-20260707-w8xz41.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Answer Key",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advt.-No.-88-2025-Envirionmental-Scientist-Physics-Paper-II_BPSC-20260707-pw9lgm.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Answer Key",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO1_BPSC-20260707-rq20lt.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Answer Key",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO4_BPSC-20260707-zl9e3t.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Answer Key",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO2_BPSC-20260707-x94ckn.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Answer Key Notice",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Invitation-of-Objection-882025_BPSC-20260707-i7ypgz.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://bpsconline.bihar.gov.in/candidate/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Admit Card Notice",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-882025-Asst.-Environmental-Scientist-Admit-Card_BPSC-20260602-se6ft5.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-882025-Date-of-Asst.-Environmental-Scientist-Exam_BPSC-20260415-9ptsuy.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://bpsconline.bihar.gov.in/candidate/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Official Notification",
-        "text": "Download PDF",
-        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/22-8-25-5-Advertisement-882025-Assistant-Environmental-Scientist-Environment-Forest-Climate-Change-Dept_BPSC-20250823-326r9c.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Bihar BPSC Official Website",
-        "text": "Click Here",
-        "url": "https://bpsc.bihar.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -23123,6 +23160,285 @@
     "deadline_display": "07 September 2026"
   },
   {
+    "id": "bihar-bpsc-aes-2025",
+    "slug": "bihar-bpsc-aes-2025",
+    "source_url": "https://sarkariresult.com.cm/bihar-bpsc-aes-2025/",
+    "category_id": "admit_cards",
+    "title": "BPSC AES Interview Schedule 2026",
+    "short_title": "BPSC AES Interview Schedule 2026",
+    "organization": "Bihar Public Service Commission (BPSC)",
+    "post_date": "",
+    "update_date": "",
+    "short_info": "Bihar Public Service Commission (BPSC),has released theInterview Scheduleon theofficial websitefor the recruitment ofAssistant Environmental Scientist (AES) posts.The exam was conducted on11 June 2026. TheBPSC application processstarted on27 August 2025, and candidates were able to submit their applications until19 September 2025. Candidates can check theirInterview Scheduleusing theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
+    "total_vacancies": "17 Post",
+    "important_dates": {
+      "Online Apply Start Date": "27 August 2025",
+      "Online Apply Last Date": "19 September 2025",
+      "Last Date For Fee Payment": "19 September 2025",
+      "Exam Date": "11 June 2026",
+      "Admit Card": "04 June 2026",
+      "Answer Key": "07 July 2026",
+      "Result Date": "30 October 2026",
+      "Interview Schedule": "04 – 05 January 2027"
+    },
+    "application_fee": {
+      "All Candidates": "₹ 100/"
+    },
+    "age_limit": {
+      "Minimum Age": "21 Years",
+      "Maximum Age": "42 Years (SC/ ST-Male & Female)",
+      "Age Rule": "Bihar BPSC provides age relaxation for the Bihar BPSC AES position as per their regulations."
+    },
+    "vacancies": [],
+    "vacancy_details": [
+      {
+        "post_name": "Bihar BPSC AES",
+        "total": "17 Post",
+        "eligibility": "Candidates must have Bachelor’s Degree in Chemistry, Life Science, Environmental Science, or Physics from a recognized university/institution. For full details, refer to the official notification."
+      }
+    ],
+    "category_wise_vacancies": [],
+    "eligibility_summary": [],
+    "how_to_apply": [],
+    "selection_procedure": "Written Exam Interview",
+    "important_links": {
+      "apply_online": [
+        {
+          "label": "Apply Online Link",
+          "text": "Click Here",
+          "url": "https://bpsconline.bihar.gov.in/candidate/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "download_notification": [
+        {
+          "label": "Check Answer Key Notice",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Invitation-of-Objection-882025_BPSC-20260707-i7ypgz.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Exam Date Notice",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-882025-Date-of-Asst.-Environmental-Scientist-Exam_BPSC-20260415-9ptsuy.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Official Notification",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/22-8-25-5-Advertisement-882025-Assistant-Environmental-Scientist-Environment-Forest-Climate-Change-Dept_BPSC-20250823-326r9c.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_admit_card": [
+        {
+          "label": "Download Admit Card",
+          "text": "Click Here",
+          "url": "https://bpsconline.bihar.gov.in/candidate/login",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Check Admit Card Notice",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-882025-Asst.-Environmental-Scientist-Admit-Card_BPSC-20260602-se6ft5.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_answer_key": [],
+      "download_result": [
+        {
+          "label": "Download Result",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-882025-Assistant-Environmental-Scientist-Written-Exam_BPSC-20261030-rvdpno.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ],
+      "download_syllabus": [],
+      "official_website": [
+        {
+          "label": "Bihar BPSC Official Website",
+          "text": "Click Here",
+          "url": "https://bpsc.bihar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        }
+      ],
+      "other_links": [
+        {
+          "label": "Download Final Answer Key",
+          "text": "Click Here",
+          "url": "https://bpsc.bihar.gov.in/",
+          "is_pdf": false,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Answer Key",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO3_BPSC-20260707-w8xz41.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Answer Key",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advt.-No.-88-2025-Envirionmental-Scientist-Physics-Paper-II_BPSC-20260707-pw9lgm.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Answer Key",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO1_BPSC-20260707-rq20lt.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Answer Key",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO4_BPSC-20260707-zl9e3t.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
+          "label": "Download Answer Key",
+          "text": "Download PDF",
+          "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO2_BPSC-20260707-x94ckn.pdf",
+          "is_pdf": true,
+          "is_official_portal": true
+        }
+      ]
+    },
+    "all_links": [
+      {
+        "label": "Skip to content",
+        "text": "Click Here",
+        "url": "#content",
+        "is_pdf": false,
+        "is_official_portal": false
+      },
+      {
+        "label": "Bihar Public Service Commission (BPSC),",
+        "text": "Click Here",
+        "url": "http://www.bpsc.bih.nic.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Interview Schedule",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Interview-Program-88-2025_BPSC-20261218-ilahmn.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Result",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-882025-Assistant-Environmental-Scientist-Written-Exam_BPSC-20261030-rvdpno.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Final Answer Key",
+        "text": "Click Here",
+        "url": "https://bpsc.bihar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO3_BPSC-20260707-w8xz41.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advt.-No.-88-2025-Envirionmental-Scientist-Physics-Paper-II_BPSC-20260707-pw9lgm.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO1_BPSC-20260707-rq20lt.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO4_BPSC-20260707-zl9e3t.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Answer Key",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/ADVTNO2_BPSC-20260707-x94ckn.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Answer Key Notice",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Invitation-of-Objection-882025_BPSC-20260707-i7ypgz.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Admit Card",
+        "text": "Click Here",
+        "url": "https://bpsconline.bihar.gov.in/candidate/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Admit Card Notice",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-882025-Asst.-Environmental-Scientist-Admit-Card_BPSC-20260602-se6ft5.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Check Exam Date Notice",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-882025-Date-of-Asst.-Environmental-Scientist-Exam_BPSC-20260415-9ptsuy.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Apply Online Link",
+        "text": "Click Here",
+        "url": "https://bpsconline.bihar.gov.in/candidate/login",
+        "is_pdf": false,
+        "is_official_portal": true
+      },
+      {
+        "label": "Download Official Notification",
+        "text": "Download PDF",
+        "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/22-8-25-5-Advertisement-882025-Assistant-Environmental-Scientist-Environment-Forest-Climate-Change-Dept_BPSC-20250823-326r9c.pdf",
+        "is_pdf": true,
+        "is_official_portal": true
+      },
+      {
+        "label": "Bihar BPSC Official Website",
+        "text": "Click Here",
+        "url": "https://bpsc.bihar.gov.in/",
+        "is_pdf": false,
+        "is_official_portal": true
+      }
+    ],
+    "status": "Admit Card Out"
+  },
+  {
     "id": "indian-army-ssc-technical-69th-men-oct27",
     "slug": "indian-army-ssc-technical-69th-men-oct27",
     "source_url": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-men-oct27/",
@@ -26987,314 +27303,6 @@
         "label": "UPSSSC Official Website",
         "text": "Click Here",
         "url": "https://upsssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      }
-    ],
-    "status": "Result Declared"
-  },
-  {
-    "id": "ssc-stenographer-2026",
-    "slug": "ssc-stenographer-2026",
-    "source_url": "https://sarkariresult.com.cm/ssc-stenographer-2026/",
-    "category_id": "results",
-    "title": "SSC Stenographer Result 2026",
-    "short_title": "SSC Stenographer Result 2026 - Out",
-    "organization": "Staff Selection Commission (SSC)",
-    "post_date": "",
-    "update_date": "",
-    "short_info": "Staff Selection Commission (SSC),has released theresulton itsofficial websitefor the recruitment ofStenographerGrade C & D posts.Theexamwas conducted on09 – 15 September 2026.and thelast dateto submit the application form was15 May 2026.Candidates can also check theirResultby using theirEnrollment Number, Registration Number, or Date of Birthby logging into theportal. The direct linkis provided below.",
-    "total_vacancies": "1275 Posts",
-    "important_dates": {
-      "Online Apply Start Date": "24 April 2026",
-      "Online Apply Last Date": "15 May 2026",
-      "Last Date For Fee Payment": "16 May 2026",
-      "Correction Date": "20 – 21 May 2026",
-      "Exam Date": "09 – 15 September 2026",
-      "Exam City Details": "31 August 2026",
-      "Admit Card": "06 September 2026",
-      "Answer Key": "23 September 2026",
-      "Result Date": "23 December 2026 Available Now"
-    },
-    "application_fee": {
-      "General/ OBC/ EWS": "₹ 100/",
-      "SC/ ST/ Female": "₹ 0/",
-      "PH Candidates": "₹ 0/"
-    },
-    "age_limit": {
-      "Minimum Age": "18 Years",
-      "Maximum Age": "30 Years (Grade-C)",
-      "Age Rule": "SSC provides age relaxation for the Stenographer Grade C, D position as per their regulations."
-    },
-    "vacancies": [],
-    "vacancy_details": [
-      {
-        "post_name": "Stenographer Grade C",
-        "total": "1275 Posts",
-        "eligibility": "Candidates must have passed the 10+2 (Intermediate) examination from a recognized board in India and should possess transcription skills, with a transcription time of 40 minutes for English and 55 minutes for Hindi."
-      },
-      {
-        "post_name": "Stenographer Grade D",
-        "total": "1275 Posts",
-        "eligibility": "Candidates must have passed the 10+2 (Intermediate) examination from a recognized board in India and should possess transcription skills, with a transcription time of 50 minutes for English and 65 minutes for Hindi."
-      }
-    ],
-    "category_wise_vacancies": [],
-    "eligibility_summary": [],
-    "how_to_apply": [],
-    "selection_procedure": "CBT Descriptive Skill Test",
-    "important_links": {
-      "apply_online": [
-        {
-          "label": "Apply Online Link",
-          "text": "Click Here",
-          "url": "https://ssc.gov.in/login",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_notification": [
-        {
-          "label": "Check Cutoff Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_steno_2026_23122026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Answer Key Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Approved_WriteUp_23092026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Revised Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Steno_2026_Dates_31082026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam City Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_31082026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Exam Date Notice",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_12082026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Revised Vacancy Notice",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/Revised-Tentative-Vacancies-Steno-2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        },
-        {
-          "label": "Download Official Notification",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_steno_2026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_admit_card": [
-        {
-          "label": "Download Admit Card",
-          "text": "Click Here",
-          "url": "https://ssc.gov.in/login",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "download_answer_key": [],
-      "download_result": [
-        {
-          "label": "Download Result",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list1_23122026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Result",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list2_23122026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        },
-        {
-          "label": "Download Result",
-          "text": "Download PDF",
-          "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list3_23122026.pdf",
-          "is_pdf": true,
-          "is_official_portal": true
-        }
-      ],
-      "download_syllabus": [],
-      "official_website": [
-        {
-          "label": "SSC Official Website",
-          "text": "Click Here",
-          "url": "https://ssc.gov.in/",
-          "is_pdf": false,
-          "is_official_portal": true
-        }
-      ],
-      "other_links": [
-        {
-          "label": "Download Answer Key",
-          "text": "Click Here",
-          "url": "https://ssc.gov.in/login",
-          "is_pdf": false,
-          "is_official_portal": true
-        },
-        {
-          "label": "Check Syllabus & Exam Pattern",
-          "text": "Download PDF",
-          "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/04/Notice_of_adv_steno_2026-18-20.pdf",
-          "is_pdf": true,
-          "is_official_portal": false
-        }
-      ]
-    },
-    "all_links": [
-      {
-        "label": "Skip to content",
-        "text": "Click Here",
-        "url": "#content",
-        "is_pdf": false,
-        "is_official_portal": false
-      },
-      {
-        "label": "Staff Selection Commission (SSC),",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Result",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list1_23122026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Result",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list2_23122026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Result",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/Results/steno_2026_list3_23122026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Cutoff Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_steno_2026_23122026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Answer Key",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Answer Key Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Approved_WriteUp_23092026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Admit Card",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Exam City Details",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Revised Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Steno_2026_Dates_31082026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam City Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_31082026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Exam Date Notice",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_12082026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Revised Vacancy Notice",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/06/Revised-Tentative-Vacancies-Steno-2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "Check Tentative Vacancy Details",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/tentative_vacancy_04062026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Link",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/login",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Download Official Notification",
-        "text": "Download PDF",
-        "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_steno_2026.pdf",
-        "is_pdf": true,
-        "is_official_portal": true
-      },
-      {
-        "label": "Check Syllabus & Exam Pattern",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/04/Notice_of_adv_steno_2026-18-20.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
-        "label": "SSC Official Website",
-        "text": "Click Here",
-        "url": "https://ssc.gov.in/",
         "is_pdf": false,
         "is_official_portal": true
       }
