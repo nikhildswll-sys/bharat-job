@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-2185126039479306732",
+      "id": "art-top-1151276364196411637",
       "category": "Jobs & Recruitment Desk",
       "title": "District Health Society, Tiruvannamalai Recruitment 2027: 31 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1624003578892102101",
+      "id": "art-top-5717803831164681764",
       "category": "Jobs & Recruitment Desk",
       "title": "WBPSC Sub-Inspector of Schools Recruitment 2026 – Apply Online for 296 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-40716374604757326",
+      "id": "art-top-1542172787093408058",
       "category": "Jobs & Recruitment Desk",
       "title": "HSSC Group C Posts Recruitment 2027 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3839141812336586437",
+      "id": "art-top-1714374957073163594",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Gorakhpur Project Scientist (Community & Family Medicine) Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7976433108438116154",
+      "id": "art-top-8030638090118717193",
       "category": "Jobs & Recruitment Desk",
       "title": "KSSM Recruitment 2026 – Apply Offline for 2 State Programme Manager, Confidential Assistant Posts",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2099731123078527956",
+      "id": "art-top-5917247012794165370",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-IIIM Recruitment 2026 – Walkin for 3 Principal Project Associate, Project Associate Posts",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6929771929387060823",
+      "id": "art-top-6241974704116449562",
       "category": "Jobs & Recruitment Desk",
       "title": "RGNAU Recruitment 2026 – Apply Online for 32 UDC, Programmer and More Posts",
       "tag": "CONFIRMED",
@@ -337,79 +337,103 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8129556777257088665",
+      "id": "art-edt-604663938276766996",
       "category": "Admit Cards & Exam Desk",
-      "title": "APPSC AEE Exam Date 2026 Out, Check Official Schedule for 503 Assistant Executive Engineer Posts",
+      "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
       "tag": "REPORTED",
-      "sources": "Career Power",
-      "body": "APPSC AEE Exam Date 2026 Out, Check Official Schedule for 503 Assistant Executive Engineer Posts. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Deccan Herald",
+      "body": "IIT JAM 2027 on February 14; admit card to be released on January 5. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Career Power",
-        "Published: 3 hours ago"
+        "Source: Deccan Herald",
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-864321504972533938",
+      "id": "art-edt-6320556676395242978",
       "category": "Admit Cards & Exam Desk",
-      "title": "RBI Financial Stability Report December 2026: Key Highlights, Banking Data, Stress Tests and New Regulations",
+      "title": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "RBI Financial Stability Report December 2026: Key Highlights, Banking Data, Stress Tests and New Regulations. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: 13 hours ago"
+        "Source: Jagran Josh",
+        "Published: 14 hours ago"
       ]
     },
     {
-      "id": "art-edt-2893957225443347169",
+      "id": "art-edt-761453121454107819",
       "category": "Admit Cards & Exam Desk",
-      "title": "Important Atmospheric and Optical Phenomena in Polar Regions",
-      "tag": "REPORTED",
-      "sources": "GK Today",
-      "body": "Important Atmospheric and Optical Phenomena in Polar Regions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: GK Today",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-3960184962076552672",
-      "category": "Admit Cards & Exam Desk",
-      "title": "TNPSC Group 4 Hall Ticket 2027 Out at tnpsc.gov.in, Download CCSE-IV Exam Call Letter PDF",
+      "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "TNPSC Group 4 Hall Ticket 2027 Out at tnpsc.gov.in, Download CCSE-IV Exam Call Letter PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-8490967260456601549",
+      "category": "Admit Cards & Exam Desk",
+      "title": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "BPSC TRE-4: Bihar Commission announces teacher recruitment exam schedule; over 10 lakh candidates apply. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-3402879423950530707",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 14 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-985574157637912656",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
         "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-3524267019250706646",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UPI Completes 10 Years: Records 24,161 Crore Transactions Worth ₹314 Lakh Crore",
+      "id": "art-eco-8396631001692647980",
+      "category": "Economy & Industry Hiring",
+      "title": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "UPI Completes 10 Years: Records 24,161 Crore Transactions Worth ₹314 Lakh Crore. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Global South Opportunities",
+      "body": "GOOD NEWS! Ministry of Labour and Employment India Recruitment 2027: Young Professionals Jobs Paying ₹60,000 Monthly. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: StudyIQ",
-        "Published: 15 hours ago"
+        "Source: Global South Opportunities",
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-edt-526851036518201907",
-      "category": "Admit Cards & Exam Desk",
-      "title": "UKPSC JE Recruitment 2027 Notification Out, Apply Online For 289 Vacancies",
+      "id": "art-eco-7002723512664319095",
+      "category": "Economy & Industry Hiring",
+      "title": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities",
       "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "UKPSC JE Recruitment 2027 Notification Out, Apply Online For 289 Vacancies. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "ANI News",
+      "body": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Adda247",
-        "Published: Yesterday"
+        "Source: ANI News",
+        "Timeline: 14 hours ago"
       ]
     },
     {
-      "id": "art-eco-8471417520204593289",
+      "id": "art-eco-4394663353401261000",
       "category": "Economy & Industry Hiring",
       "title": "An Indian-origin man paid NZ$52,000 for a job in New Zealand through his cousin; an employment authority",
       "tag": "REPORTED",
@@ -417,47 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "An Indian-origin man paid NZ$52,000 for a job in New Zealand through his cousin; an employment authority. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-1403097179700730601",
-      "category": "Economy & Industry Hiring",
-      "title": "India's tech sector added around 260,000 jobs in 2026, GCCs up to 150,000",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "India's tech sector added around 260,000 jobs in 2026, GCCs up to 150,000. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 17 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-2903816534483640771",
-      "category": "Economy & Industry Hiring",
-      "title": "40, experienced and out of work: Here’s your 90-day comeback plan",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "40, experienced and out of work: Here’s your 90-day comeback plan. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8531715459388290898",
-      "category": "Economy & Industry Hiring",
-      "title": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa",
-      "tag": "REPORTED",
-      "sources": "The Economic Times",
-      "body": "'Constant fear of job loss, no work timings': IIT-XLRI graduate despite earning 10 times more than her fa. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Economic Times",
-        "Timeline: Yesterday"
-      ]
-    },
-    {
-      "id": "art-eco-8952388802075131685",
+      "id": "art-eco-8918124589385436899",
       "category": "Economy & Industry Hiring",
       "title": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?",
       "tag": "REPORTED",
@@ -469,87 +457,99 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6683445522597176951",
+      "id": "art-eco-8156436715704526670",
       "category": "Economy & Industry Hiring",
-      "title": "Minimum Salary Changes Announced",
+      "title": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters",
       "tag": "REPORTED",
-      "sources": "Fragomen",
-      "body": "Minimum Salary Changes Announced. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "People Matters - HR News",
+      "body": "GCCs drive 33.9% of India’s tech job additions as workforce grows 4.3% to 6.3 million - People Matters. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: Fragomen",
-        "Timeline: 2 days ago"
+        "Source: People Matters - HR News",
+        "Timeline: 18 hours ago"
       ]
     },
     {
-      "id": "art-gov-592859545909714673",
-      "category": "Governance & Schemes Desk",
-      "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
-      "tag": "CONFIRMED",
-      "sources": "NDTV",
-      "body": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "id": "art-eco-8762762676095885821",
+      "category": "Economy & Industry Hiring",
+      "title": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market",
+      "tag": "REPORTED",
+      "sources": "News18",
+      "body": "What Will Employers Look For In 2027? Five Skills That Could Shape India's Job Market. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV",
-        "Update: 14 hours ago"
+        "Source: News18",
+        "Timeline: 16 hours ago"
       ]
     },
     {
-      "id": "art-gov-7863159329823964788",
+      "id": "art-gov-8908527584143994604",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "title": "Delhi to launch four schemes targeting children, women and youth | Latest News Delhi",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Hindustan Times",
+      "body": "Delhi to launch four schemes targeting children, women and youth | Latest News Delhi. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
+        "Source: Hindustan Times",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-3665631538861400679",
+      "id": "art-gov-6613927111784077027",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
+      "title": "Lokesh Leads AP's Education and Skill Reforms, Secures 2.62 Lakh Jobs",
       "tag": "CONFIRMED",
-      "sources": "jeevanutsahnews.in",
-      "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Lokesh Leads AP's Education and Skill Reforms, Secures 2.62 Lakh Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: jeevanutsahnews.in",
+        "Source: Deccan Chronicle",
+        "Update: 8 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-7529960431231989886",
+      "category": "Governance & Schemes Desk",
+      "title": "BITS Pilani, Paras Defence set up ₹10 crore fund for defence, space and deep-tech startups",
+      "tag": "CONFIRMED",
+      "sources": "ET Education",
+      "body": "BITS Pilani, Paras Defence set up ₹10 crore fund for defence, space and deep-tech startups. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: ET Education",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-3844678698558845922",
+      "category": "Governance & Schemes Desk",
+      "title": "Yogi Govt linking education with tech, employment & culture: Higher Education Minister Yogendra Upadhyay",
+      "tag": "CONFIRMED",
+      "sources": "Hindusthan Samachar English",
+      "body": "Yogi Govt linking education with tech, employment & culture: Higher Education Minister Yogendra Upadhyay. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Hindusthan Samachar English",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-8657087238145512426",
+      "category": "Governance & Schemes Desk",
+      "title": "Odisha Drafts Youth Policy 2027, Targets 90% Coverage By 2030",
+      "tag": "CONFIRMED",
+      "sources": "BW Education",
+      "body": "Odisha Drafts Youth Policy 2027, Targets 90% Coverage By 2030. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: BW Education",
+        "Update: 20 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6403854490933757796",
+      "category": "Governance & Schemes Desk",
+      "title": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship",
+      "tag": "CONFIRMED",
+      "sources": "The New Indian Express",
+      "body": "Odisha to roll out Youth Policy 2027, Youth Mission to boost education, jobs and entrepreneurship. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: The New Indian Express",
         "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-172994640757448823",
-      "category": "Governance & Schemes Desk",
-      "title": "Punjab Lecturer Answer Key 2026 (OUT): Download Subject-Wise Response Sheet PDF at erd.punjab.gov.in",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Punjab Lecturer Answer Key 2026 (OUT): Download Subject-Wise Response Sheet PDF at erd.punjab.gov.in. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: 10 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-6198913936934249640",
-      "category": "Governance & Schemes Desk",
-      "title": "BECIL Recruitment 2026: Apply for 24 MTS, Lab Technician and Other Posts, Salary Up to Rs. 51,635",
-      "tag": "CONFIRMED",
-      "sources": "Sakshi Education",
-      "body": "BECIL Recruitment 2026: Apply for 24 MTS, Lab Technician and Other Posts, Salary Up to Rs. 51,635. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Sakshi Education",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-6087114636625584946",
-      "category": "Governance & Schemes Desk",
-      "title": "RRB Technician Grade 3 Result 2026 Out: Cut-Off",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "RRB Technician Grade 3 Result 2026 Out: Cut-Off. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 21 hours ago"
       ]
     }
   ]
