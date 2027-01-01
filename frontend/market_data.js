@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "01 Jan 2027 | 03:41 PM IST",
+    "timestamp": "01 Jan 2027 | 03:51 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,9 +13,9 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "82,249.19",
-            "change": "+702.79",
-            "percent": "+0.86%",
+            "price": "82,178.69",
+            "change": "+632.29",
+            "percent": "+0.78%",
             "is_up": true
         },
         {
@@ -200,9 +200,9 @@ window.ROZGAR_MARKET = {
         {
             "name": "IRCTC (Indian Railway)",
             "sector": "Railway PSU",
-            "price": "₹427.00",
-            "change": "-4.80",
-            "percent": "-1.11%",
+            "price": "₹426.95",
+            "change": "-4.85",
+            "percent": "-1.12%",
             "is_up": false
         }
     ],
