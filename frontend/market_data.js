@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "01 Jan 2027 | 08:41 AM IST",
+    "timestamp": "01 Jan 2027 | 08:51 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -61,19 +61,19 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 98.95,
-            "change": "+0.00",
-            "percent": "+0.00%",
-            "is_up": true
+            "rate": 98.54,
+            "change": "-0.41",
+            "percent": "-0.41%",
+            "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 118.78,
-            "change": "+0.00",
-            "percent": "+0.00%",
-            "is_up": true
+            "rate": 118.43,
+            "change": "-0.35",
+            "percent": "-0.29%",
+            "is_up": false
         },
         {
             "name": "UAE Dirham (AED)",
@@ -97,10 +97,10 @@ window.ROZGAR_MARKET = {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.72,
-            "change": "+0.00",
-            "percent": "+0.00%",
-            "is_up": true
+            "rate": 60.53,
+            "change": "-0.19",
+            "percent": "-0.30%",
+            "is_up": false
         },
         {
             "name": "Singapore Dollar (SGD)",
