@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "OSSSC Pharmacist Officer Recruitment 2027 Notification Out For 1108 Posts, Apply Online",
+    "title": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
-    "sources": "Adda247 • 01 January 2027",
-    "content": "OSSSC Pharmacist Officer Recruitment 2027 Notification Out For 1108 Posts, Apply Online. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "sources": "Jagran Josh • 01 January 2027",
+    "content": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -89,6 +89,13 @@ window.ROZGAR_EPAPER_DATA = {
     ]
   },
   "jobs_table": [
+    {
+      "recruitment": "Indian Airforce Agniveer Vayu Intake 01/2028 Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
     {
       "recruitment": "UP CM Kamal Yojana Online Form 2026",
       "posts": "Check Notice",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "Allahabad High Court UPHJS Recruitment 2027",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,20 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-123305095797861440",
+      "id": "art-top-8362943098270283207",
+      "category": "Jobs & Recruitment Desk",
+      "title": "OSSSC Pharmacist Officer Recruitment 2027 Notification Out For 1108 Posts, Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "OSSSC Pharmacist Officer Recruitment 2027 Notification Out For 1108 Posts, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: Adda247",
+        "Reported: Yesterday",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4593580625874203951",
       "category": "Jobs & Recruitment Desk",
       "title": "CSIR-NIDSA Recruitment 2026: Walk-in for 7 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6989713952282855743",
+      "id": "art-top-8109547775630228802",
       "category": "Jobs & Recruitment Desk",
       "title": "ESIC MCH Asramam Recruitment 2026: Walk-in for 95 Vacancies",
       "tag": "CONFIRMED",
@@ -272,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2826018845192713663",
+      "id": "art-top-2987436629039218375",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2027: Walk-in for 68 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-887900387251327515",
+      "id": "art-top-1987934726576899010",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa Ayush Recruitment 2027: Walk-in for 74 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3022957873035236783",
+      "id": "art-top-5741637933195004635",
       "category": "Jobs & Recruitment Desk",
       "title": "SMPA Senior Deputy Manager Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4584385705250254133",
+      "id": "art-top-7821646084413597262",
       "category": "Jobs & Recruitment Desk",
       "title": "ICAR-IARI Assam Young Professional I Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2252728186812901381",
-      "category": "Jobs & Recruitment Desk",
-      "title": "JIPMER Project Technical Support III (Obstetrics and Gynecology) Recruitment 2026 – Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "JIPMER Project Technical Support III (Obstetrics and Gynecology) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-1799646243524358069",
+      "id": "art-edt-2456154299293360031",
       "category": "Admit Cards & Exam Desk",
       "title": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here",
       "tag": "REPORTED",
@@ -349,19 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-506300956450598994",
-      "category": "Admit Cards & Exam Desk",
-      "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
-      "tag": "REPORTED",
-      "sources": "Deccan Herald",
-      "body": "IIT JAM 2027 on February 14; admit card to be released on January 5. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Deccan Herald",
-        "Published: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-9042842173935377746",
+      "id": "art-edt-6582615681877008970",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -373,7 +361,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8614582496741023557",
+      "id": "art-edt-2170424176745396637",
+      "category": "Admit Cards & Exam Desk",
+      "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
+      "tag": "REPORTED",
+      "sources": "Deccan Herald",
+      "body": "IIT JAM 2027 on February 14; admit card to be released on January 5. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Deccan Herald",
+        "Published: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-632878338803419970",
       "category": "Admit Cards & Exam Desk",
       "title": "RRB NTPC UG Admit Card 2026 Released! Check direct link to download CEN 07/2026 undergraduate hall ticket here",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8172787071397397002",
+      "id": "art-edt-3511380647887319127",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED 2027 Admit Card Releasing Tomorrow; Check Hall Ticket Download Time, Steps And Official Website",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-140203278395281607",
+      "id": "art-edt-328382562693408827",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -405,11 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 6 hours ago"
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-1983971749870043129",
+      "id": "art-eco-7190365750748490055",
       "category": "Economy & Industry Hiring",
       "title": "More jobs beyond IT? What India's employment market could look like in 2027",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8793926825434789597",
+      "id": "art-eco-4783105757902467683",
       "category": "Economy & Industry Hiring",
       "title": "India Inc's 2027 target: Hire, higher; create greater value with AI",
       "tag": "REPORTED",
@@ -429,11 +429,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India Inc's 2027 target: Hire, higher; create greater value with AI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 6 hours ago"
+        "Timeline: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-7222619784809209417",
+      "id": "art-eco-745340032446772952",
       "category": "Economy & Industry Hiring",
       "title": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6991833557804883038",
+      "id": "art-eco-400006164332263755",
       "category": "Economy & Industry Hiring",
       "title": "An Indian-origin man paid NZ$52,000 for a job in New Zealand through his cousin; an employment authority",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2516961248891848812",
+      "id": "art-eco-7992135509221595761",
       "category": "Economy & Industry Hiring",
       "title": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?",
       "tag": "REPORTED",
@@ -465,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: ET Edge Insights",
-        "Timeline: 21 hours ago"
+        "Timeline: 22 hours ago"
       ]
     },
     {
-      "id": "art-eco-5245623142381596483",
+      "id": "art-eco-7718654671674351019",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts jobs at risk in India: Trade body",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1362096910228301617",
+      "id": "art-gov-8929893475943253338",
       "category": "Governance & Schemes Desk",
-      "title": "Top 10 Upcoming Government Jobs for Graduates in 2027, Check Latest Opportunities",
+      "title": "PM to distribute 71,000 job letters in Rozgar Mela on Jan 2",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "Top 10 Upcoming Government Jobs for Graduates in 2027, Check Latest Opportunities. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Daily Excelsior",
+      "body": "PM to distribute 71,000 job letters in Rozgar Mela on Jan 2. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: 13 hours ago"
+        "Source: Daily Excelsior",
+        "Update: 8 hours ago"
       ]
     },
     {
-      "id": "art-gov-240619084985564841",
+      "id": "art-gov-6705268198235034642",
       "category": "Governance & Schemes Desk",
-      "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
+      "title": "Delhi to launch four schemes targeting children, women and youth | Latest News Delhi",
       "tag": "CONFIRMED",
-      "sources": "NDTV",
-      "body": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Hindustan Times",
+      "body": "Delhi to launch four schemes targeting children, women and youth | Latest News Delhi. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: NDTV",
-        "Update: 20 hours ago"
+        "Source: Hindustan Times",
+        "Update: 15 hours ago"
       ]
     },
     {
-      "id": "art-gov-1906825666179716610",
+      "id": "art-gov-5019048820040797072",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Exam Calendar 2027 (OUT): Check NTPC, Group D, ALP &, Technician Exam Dates Here",
+      "title": "Bharsha Scheme 2027: How to Get Up to Rs 3000 Monthly? Check Eligibility, Age Limit, Benefits, Application Process",
       "tag": "CONFIRMED",
       "sources": "Jagran Josh",
-      "body": "RRB Exam Calendar 2027 (OUT): Check NTPC, Group D, ALP &, Technician Exam Dates Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Bharsha Scheme 2027: How to Get Up to Rs 3000 Monthly? Check Eligibility, Age Limit, Benefits, Application Process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 25 minutes ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-5146143522112607344",
+      "id": "art-gov-3365812144315151292",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "title": "Lokesh Leads AP's Education and Skill Reforms, Secures 2.62 Lakh Jobs",
       "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Deccan Chronicle",
+      "body": "Lokesh Leads AP's Education and Skill Reforms, Secures 2.62 Lakh Jobs. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
+        "Source: Deccan Chronicle",
+        "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-8723411308329393836",
+      "id": "art-gov-8109594014269380616",
       "category": "Governance & Schemes Desk",
-      "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
+      "title": "BITS Pilani, Paras Defence set up ₹10 crore fund for defence, space and deep-tech startups",
       "tag": "CONFIRMED",
-      "sources": "jeevanutsahnews.in",
-      "body": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "ET Education",
+      "body": "BITS Pilani, Paras Defence set up ₹10 crore fund for defence, space and deep-tech startups. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: jeevanutsahnews.in",
-        "Update: Yesterday"
+        "Source: ET Education",
+        "Update: 19 hours ago"
       ]
     },
     {
-      "id": "art-gov-6042779680590873055",
+      "id": "art-gov-6226485944157213461",
       "category": "Governance & Schemes Desk",
-      "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
+      "title": "Yogi Govt linking education with tech, employment & culture: Higher Education Minister Yogendra Upadhyay",
       "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Hindusthan Samachar English",
+      "body": "Yogi Govt linking education with tech, employment & culture: Higher Education Minister Yogendra Upadhyay. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: PW",
-        "Update: 6 hours ago"
+        "Source: Hindusthan Samachar English",
+        "Update: 19 hours ago"
       ]
     }
   ]
