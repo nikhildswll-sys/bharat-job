@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-becil-01-01-2701-01-2027",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "01/01/2701/01/2027",
+        "title": "BECIL",
+        "post_name": "BECIL Vacancy 2027 - 46 Dental Technician, Mortuary Attendant and More PostsBECIL Vacancy 2027",
+        "vacancies": "Dental Technician, Mortuary Attendant and More – 46 Posts",
+        "qualification": "46 Posts",
+        "last_date": "10TH, 12TH, M.Sc, Diploma, DMLT, Graduate",
+        "notification_url": "https://www.becil.com/sites/default/files/2027-01/advt575aiims-capfims1jan27.pdf",
+        "apply_url": "https://www.becil.com/sites/default/files/2027-01/advt575aiims-capfims1jan27.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-gtbh-31-12-2631-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Com, B.Tech/B.E, MBBS, Diploma, B.Lib, BPEd, CA, M.Com, M.Sc, M.E/M.Tech, MBA/PGDM, MCA, M.Lib",
         "notification_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/5401340488.pdf",
         "apply_url": "https://home.iitd.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ippb-23-12-2623-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "23/12/2623/12/2026",
-        "title": "IPPB",
-        "post_name": "IPPB Vacancy 2027 - 285 Junior Associate and Assistant Manager PostsIPPB Vacancy 2027",
-        "vacancies": "Junior Associate and Assistant Manager – 285 Posts",
-        "qualification": "285 Posts",
-        "last_date": "-",
-        "notification_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
-        "apply_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
         "status": "Application Open"
     },
     {
