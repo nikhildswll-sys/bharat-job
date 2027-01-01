@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6964340931015932666",
+      "id": "art-top-211193772547239460",
       "category": "Jobs & Recruitment Desk",
       "title": "National Library Recruitment 2026: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -254,12 +254,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "National Library Recruitment 2026: 8 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-836868752432674701",
+      "id": "art-top-578585410496509354",
       "category": "Jobs & Recruitment Desk",
       "title": "MoEF&CC Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MoEF&CC Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6762680355388215137",
+      "id": "art-top-2708138691387238554",
       "category": "Jobs & Recruitment Desk",
       "title": "Kerala House Photographer Recruitment 2027 – Apply Offline",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5506640384225009719",
+      "id": "art-top-8127256125095029566",
       "category": "Jobs & Recruitment Desk",
       "title": "Assam University Project Technical Support III Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Assam University Project Technical Support III Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 30 minutes ago",
+        "Reported: 40 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5320877142637852573",
+      "id": "art-top-7740808264357820933",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Bhubaneswar Recruitment 2026: 2 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7081774512968782573",
+      "id": "art-top-8982173520666757795",
       "category": "Jobs & Recruitment Desk",
       "title": "IIT Delhi Recruitment 2026: 4 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7549320802171556516",
+      "id": "art-top-2332935598467998754",
       "category": "Jobs & Recruitment Desk",
       "title": "SVNIT Site Engineer Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SVNIT Site Engineer Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5999342252740550309",
+      "id": "art-edt-7585229365104613765",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2486482594312074706",
+      "id": "art-edt-4913196385444987971",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: The Times of India",
-        "Published: 1 hour ago"
+        "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-503575200530799628",
+      "id": "art-edt-8970125749646305631",
       "category": "Admit Cards & Exam Desk",
       "title": "UPSC Geo-Scientist Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPSC Geo-Scientist Admit Card 2027 OUT: Download Hall Ticket PDF at upsconline.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 23 minutes ago"
+        "Published: 33 minutes ago"
       ]
     },
     {
-      "id": "art-edt-3656556596477403325",
+      "id": "art-edt-8230623623331263457",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED Admit Card 2027 Released; Download IIT Bombay Design Exam Hall Ticket @uceed.iitb.ac.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2828223729618206863",
+      "id": "art-edt-8199631358423232446",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4481561243995683484",
+      "id": "art-edt-783179494378707011",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4718725194649900796",
+      "id": "art-eco-150268046598263151",
       "category": "Economy & Industry Hiring",
       "title": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1015166913040923887",
+      "id": "art-eco-6664302435317850819",
       "category": "Economy & Industry Hiring",
       "title": "More jobs beyond IT? What India's employment market could look like in 2027",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-755319864070205274",
+      "id": "art-eco-4956060679531320338",
       "category": "Economy & Industry Hiring",
       "title": "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5528483808920957813",
+      "id": "art-eco-8974013420583496645",
       "category": "Economy & Industry Hiring",
       "title": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7396782365674677387",
+      "id": "art-eco-1605477929756652996",
       "category": "Economy & Industry Hiring",
       "title": "India Inc's 2027 target: Hire, higher; create greater value with AI",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6561717026988947629",
+      "id": "art-eco-5064027001600139767",
       "category": "Economy & Industry Hiring",
       "title": "Recap 2026: The stories that defined rural India's struggles",
       "tag": "REPORTED",
@@ -477,79 +477,79 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Recap 2026: The stories that defined rural India's struggles. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Down To Earth",
-        "Timeline: 5 hours ago"
+        "Timeline: 6 hours ago"
       ]
     },
     {
-      "id": "art-gov-8221549182355630964",
+      "id": "art-gov-8724725749376763156",
       "category": "Governance & Schemes Desk",
-      "title": "UP has provided 10.25 lakh govt jobs since 2017, more than any other state: CM Adityanath",
+      "title": "Top 10 Government Job Options After B.Tech CSE",
       "tag": "CONFIRMED",
-      "sources": "ET Government",
-      "body": "UP has provided 10.25 lakh govt jobs since 2017, more than any other state: CM Adityanath. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "PW",
+      "body": "Top 10 Government Job Options After B.Tech CSE. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: ET Government",
-        "Update: 54 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-4294936695113668020",
-      "category": "Governance & Schemes Desk",
-      "title": "PM Modi to distribute appointment letters under the 21st Rozgar Mela",
-      "tag": "CONFIRMED",
-      "sources": "NarendraModi.in",
-      "body": "PM Modi to distribute appointment letters under the 21st Rozgar Mela. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: NarendraModi.in",
-        "Update: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-484948402294626138",
-      "category": "Governance & Schemes Desk",
-      "title": "India’s Employability and Skills Gap",
-      "tag": "CONFIRMED",
-      "sources": "Drishti IAS",
-      "body": "India’s Employability and Skills Gap. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Drishti IAS",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4393411028976002954",
-      "category": "Governance & Schemes Desk",
-      "title": "Uttarakhand CM Pushkar Singh Dhami Launches 15 Development Projects Worth ₹75.84 Crore in Someshwar",
-      "tag": "CONFIRMED",
-      "sources": "Indian Masterminds",
-      "body": "Uttarakhand CM Pushkar Singh Dhami Launches 15 Development Projects Worth ₹75.84 Crore in Someshwar. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Indian Masterminds",
+        "Source: PW",
         "Update: 5 hours ago"
       ]
     },
     {
-      "id": "art-gov-4215066177155960109",
+      "id": "art-gov-9105930500996389539",
       "category": "Governance & Schemes Desk",
-      "title": "Bharsha Scheme 2027: How to Get Up to Rs 3000 Monthly? Check Eligibility, Age Limit, Benefits, Application Process",
+      "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
       "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "Bharsha Scheme 2027: How to Get Up to Rs 3000 Monthly? Check Eligibility, Age Limit, Benefits, Application Process. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Update: 7 hours ago"
+        "Source: Adda247",
+        "Update: 1 hour ago"
       ]
     },
     {
-      "id": "art-gov-1979890380690076934",
+      "id": "art-gov-1657859639911567065",
       "category": "Governance & Schemes Desk",
-      "title": "Delhi to launch four schemes targeting children, women and youth | Latest News Delhi",
+      "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
-      "sources": "Hindustan Times",
-      "body": "Delhi to launch four schemes targeting children, women and youth | Latest News Delhi. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "NDTV",
+      "body": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Hindustan Times",
-        "Update: 20 hours ago"
+        "Source: NDTV",
+        "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-8420660644950284645",
+      "category": "Governance & Schemes Desk",
+      "title": "RRB Exam Calendar 2027 (OUT): Check NTPC, Group D, ALP &, Technician Exam Dates Here",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "RRB Exam Calendar 2027 (OUT): Check NTPC, Group D, ALP &, Technician Exam Dates Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5840172898201039072",
+      "category": "Governance & Schemes Desk",
+      "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6350202525219633091",
+      "category": "Governance & Schemes Desk",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 2 hours ago"
       ]
     }
   ]
