@@ -300,23 +300,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "delhi-rml-hospital-26-12-2626-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "26/12/2626/12/2026",
-        "title": "RML Hospital",
-        "post_name": "RML Hospital Vacancy 2027 - 58 Assistant Professor PostsRML Hospital Assistant Professor Vacancy 2027",
-        "vacancies": "Assistant Professor – 58 Posts",
-        "qualification": "58 Posts",
-        "last_date": "MBBS",
-        "notification_url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/document%20(21)_removed71d8ac89-f740-4319-aadd-a1ecaee89cd9.pdf",
-        "apply_url": "https://rmlh.mohfw.gov.in/",
-        "status": "Application Open"
-    },
-    {
         "id": "delhi-iit-delhi-23-12-2623-12-2026",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -331,6 +314,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Com, B.Tech/B.E, MBBS, Diploma, B.Lib, BPEd, CA, M.Com, M.Sc, M.E/M.Tech, MBA/PGDM, MCA, M.Lib",
         "notification_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/5401340488.pdf",
         "apply_url": "https://home.iitd.ac.in/",
+        "status": "Application Open"
+    },
+    {
+        "id": "delhi-ippb-23-12-2623-12-2026",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "23/12/2623/12/2026",
+        "title": "IPPB",
+        "post_name": "IPPB Vacancy 2027 - 285 Junior Associate and Assistant Manager PostsIPPB Vacancy 2027",
+        "vacancies": "Junior Associate and Assistant Manager – 285 Posts",
+        "qualification": "285 Posts",
+        "last_date": "-",
+        "notification_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
+        "apply_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
         "status": "Application Open"
     },
     {
