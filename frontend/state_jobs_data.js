@@ -66,7 +66,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Jharkhand",
         "color": "teal",
         "portal": "https://jssc.nic.in",
-        "count": 3
+        "count": 4
     },
     "uttarakhand": {
         "name": "Uttarakhand",
@@ -1487,6 +1487,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "Diploma, B.Tech/B.E, B.Sc, B.Com, B.A",
         "notification_url": "https://nats.education.gov.in/register.php",
         "apply_url": "https://nats.education.gov.in/register.php",
+        "status": "Application Open"
+    },
+    {
+        "id": "jharkhand-atma-palamu-01-01-2701-01-2027",
+        "state_id": "jharkhand",
+        "state_name": "Jharkhand",
+        "state_badge": "Jharkhand",
+        "state_color": "teal",
+        "official_portal": "https://jssc.nic.in",
+        "post_date": "01/01/2701/01/2027",
+        "title": "ATMA Palamu",
+        "post_name": "ATMA Palamu Vacancy 2027 - 60 Block Technical Manager (BTM), Assistant Technical Manager (ATM) PostsATMA Palamu Vacancy 2027",
+        "vacancies": "Block Technical Manager (BTM), Assistant Technical Manager (ATM) – 60 Posts",
+        "qualification": "60 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://cdn.s3waas.gov.in/s365658fde58ab3c2b6e5132a39fae7cb9/uploads/2027/01/17987912624627.pdf",
+        "apply_url": "https://cdn.s3waas.gov.in/s365658fde58ab3c2b6e5132a39fae7cb9/uploads/2027/01/17987912624627.pdf",
         "status": "Application Open"
     },
     {
