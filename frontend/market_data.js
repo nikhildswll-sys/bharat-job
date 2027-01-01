@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "01 Jan 2027 | 03:51 PM IST",
+    "timestamp": "01 Jan 2027 | 04:01 PM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -13,9 +13,9 @@ window.ROZGAR_MARKET = {
     "indices": [
         {
             "name": "BSE SENSEX",
-            "price": "82,178.69",
-            "change": "+632.29",
-            "percent": "+0.78%",
+            "price": "82,228.83",
+            "change": "+682.43",
+            "percent": "+0.84%",
             "is_up": true
         },
         {
