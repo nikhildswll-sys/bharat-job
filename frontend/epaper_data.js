@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-33685376520990413",
+      "id": "art-top-7767713661171698878",
       "category": "Jobs & Recruitment Desk",
       "title": "ESIC MCH Asramam Recruitment 2026: Walk-in for 95 Vacancies",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2904499568234052782",
+      "id": "art-top-8046980851289308040",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Project Technical Support III (Obstetrics and Gynecology) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-641671549395293374",
+      "id": "art-top-7599249849762005664",
       "category": "Jobs & Recruitment Desk",
       "title": "Jalandhar District Court Recruitment 2027: 23 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Jalandhar District Court Recruitment 2027: 23 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6166682642608856933",
+      "id": "art-top-8555910477313410285",
       "category": "Jobs & Recruitment Desk",
       "title": "DHS Goa Recruitment 2027: Walk-in for 68 Vacancies",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6146054175697095172",
+      "id": "art-top-1224978093927755170",
       "category": "Jobs & Recruitment Desk",
       "title": "Goa Ayush Recruitment 2027: Walk-in for 74 Vacancies",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1925602262072584879",
+      "id": "art-top-5216145870867622463",
       "category": "Jobs & Recruitment Desk",
       "title": "TMC-ACTREC Project Co-ordinator Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -319,25 +319,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "TMC-ACTREC Project Co-ordinator Recruitment 2026 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 40 minutes ago",
+        "Reported: 51 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4881565735188479546",
+      "id": "art-top-7674828733621165849",
       "category": "Jobs & Recruitment Desk",
-      "title": "SMPA Senior Deputy Manager Recruitment 2026 – Apply Online",
+      "title": "AIIMS Raipur Field Worker Recruitment 2027 – Apply Online",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "SMPA Senior Deputy Manager Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "AIIMS Raipur Field Worker Recruitment 2027 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 3 hours ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-274296974085682204",
+      "id": "art-edt-6409015080263110216",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 24 minutes ago"
+        "Published: 34 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5745252570228650885",
+      "id": "art-edt-6652392919692267156",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED, UCEED 2027 Admit Card Released, Get Direct Link to Download PDF",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CEED, UCEED 2027 Admit Card Released, Get Direct Link to Download PDF. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 9 minutes ago"
+        "Published: 19 minutes ago"
       ]
     },
     {
-      "id": "art-edt-648036349193469515",
+      "id": "art-edt-229477953809197631",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED Admit Card 2027 Released; Download IIT Bombay Design Exam Hall Ticket @uceed.iitb.ac.in",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UCEED Admit Card 2027 Released; Download IIT Bombay Design Exam Hall Ticket @uceed.iitb.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Shiksha.com",
-        "Published: 29 minutes ago"
+        "Published: 39 minutes ago"
       ]
     },
     {
-      "id": "art-edt-5645065959500949415",
+      "id": "art-edt-398968263879956306",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3129251482138212138",
+      "id": "art-edt-1014476999618846715",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
       "tag": "REPORTED",
@@ -397,19 +397,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8270506202041631898",
+      "id": "art-edt-5751169906133241439",
       "category": "Admit Cards & Exam Desk",
-      "title": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here",
+      "title": "JEE Main Admit Card 2027: Hall Ticket Release Date is Jan 13, Direct Link at jeemain.nta.nic.in",
       "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "OAVET Admit Card 2027 Out at oav.edu.in: Download OMAVET Hall Ticket PDF Link- Active Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "JEE Main Admit Card 2027: Hall Ticket Release Date is Jan 13, Direct Link at jeemain.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Jagran Josh",
-        "Published: 21 hours ago"
+        "Source: Careers360",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-813467142789516055",
+      "id": "art-eco-164896328820360505",
       "category": "Economy & Industry Hiring",
       "title": "More jobs beyond IT? What India's employment market could look like in 2027",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-444106776656899996",
+      "id": "art-eco-286866652580883186",
       "category": "Economy & Industry Hiring",
       "title": "India Inc's 2027 target: Hire, higher; create greater value with AI",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-9136047492831715888",
+      "id": "art-eco-1461789831623090793",
       "category": "Economy & Industry Hiring",
       "title": "An Indian-origin man paid NZ$52,000 for a job in New Zealand through his cousin; an employment authority",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5864951030611427569",
+      "id": "art-eco-7250414443264271218",
       "category": "Economy & Industry Hiring",
       "title": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5405680251896605346",
+      "id": "art-eco-3833879209502702513",
       "category": "Economy & Industry Hiring",
       "title": "Tier 2 and Tier 3 cities are driving India’s hiring growth. What does it mean for businesses?",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6660354495024174903",
+      "id": "art-eco-5802802419067952684",
       "category": "Economy & Industry Hiring",
       "title": "Trump’s offshoring review puts jobs at risk in India: Trade body",
       "tag": "REPORTED",
@@ -481,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7247783794192339491",
-      "category": "Governance & Schemes Desk",
-      "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-620711815204509946",
+      "id": "art-gov-3673457343252227743",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -505,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2602831827067707792",
+      "id": "art-gov-6672351547721252385",
       "category": "Governance & Schemes Desk",
       "title": "RRB Exam Calendar 2027 (OUT): Check NTPC, Group D, ALP &, Technician Exam Dates Here",
       "tag": "CONFIRMED",
@@ -517,19 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-33326620559950583",
-      "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4626171523009453446",
+      "id": "art-gov-2731468279873208661",
       "category": "Governance & Schemes Desk",
       "title": "RRB Group D Recruitment 2027: 35,600 Expected Vacancies | Jeevan Utsah News",
       "tag": "CONFIRMED",
@@ -541,7 +517,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7621351862117025390",
+      "id": "art-gov-7242019379578352985",
+      "category": "Governance & Schemes Desk",
+      "title": "Top 10 Government Job Options After B.Tech CSE",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Top 10 Government Job Options After B.Tech CSE. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-8900373470003125229",
+      "category": "Governance & Schemes Desk",
+      "title": "Scope After Qualifying CTET Exam 2027, Career Opportunities",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Scope After Qualifying CTET Exam 2027, Career Opportunities. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4147544408192381949",
       "category": "Governance & Schemes Desk",
       "title": "BECIL Recruitment 2026: Apply for 24 MTS, Lab Technician and Other Posts, Salary Up to Rs. 51,635",
       "tag": "CONFIRMED",
