@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-7611026178455433402",
+      "id": "art-top-3400697038794438298",
       "category": "Jobs & Recruitment Desk",
       "title": "Railway RRB Exam Calendar 2027 Out, Check ALP, NTPC, JE, Technician and Group D Schedule PDF",
       "tag": "CONFIRMED",
@@ -259,33 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7490492486781880830",
-      "category": "Jobs & Recruitment Desk",
-      "title": "CDB Recruitment 2026 – Apply Offline for 9 UDC, Deputy Director and More Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CDB Recruitment 2026 – Apply Offline for 9 UDC, Deputy Director and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5805502979191656368",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Innovsource Technician (CSSD) Recruitment 2026: Walk-in for 2 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Innovsource Technician (CSSD) Recruitment 2026: Walk-in for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5792450742887551621",
+      "id": "art-top-7637884560773537551",
       "category": "Jobs & Recruitment Desk",
       "title": "National Library Recruitment 2026: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -298,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7218161077110990577",
+      "id": "art-top-8430255353959276935",
       "category": "Jobs & Recruitment Desk",
       "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -311,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1949666232760919357",
+      "id": "art-top-623794497583243969",
       "category": "Jobs & Recruitment Desk",
       "title": "Maharashtra Home Department Enquiry Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -324,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6955732907458953311",
+      "id": "art-top-8087360656561044400",
       "category": "Jobs & Recruitment Desk",
       "title": "MoEF&CC Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -332,12 +306,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "MoEF&CC Recruitment 2026: 4 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
+        "Reported: 5 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7371826714442139880",
+      "category": "Jobs & Recruitment Desk",
+      "title": "NBCFDC Recruitment 2026 – Apply Offline for 2 Young Professional, Field Officer Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "NBCFDC Recruitment 2026 – Apply Offline for 2 Young Professional, Field Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4311878713306980018",
+      "category": "Jobs & Recruitment Desk",
+      "title": "SSCBS Guest Faculty Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "SSCBS Guest Faculty Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
         "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-86107883119964317",
+      "id": "art-edt-4551487365980139188",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Admit Card Out: Download Hall Ticket at exams.nta.nic.in, Get Direct Link Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5197555819811904158",
+      "id": "art-edt-7137298568701986467",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6177976594585635899",
+      "id": "art-edt-8566702754518684505",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2261917246872523122",
+      "id": "art-edt-7638086065477836722",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3245731539633349",
+      "id": "art-edt-3127546459126723574",
       "category": "Admit Cards & Exam Desk",
       "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-635319631067583113",
+      "id": "art-edt-6318215234962788589",
       "category": "Admit Cards & Exam Desk",
       "title": "UCEED Admit Card 2027 Released; Download IIT Bombay Design Exam Hall Ticket @uceed.iitb.ac.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1716299047007883736",
+      "id": "art-eco-5876662030050111783",
       "category": "Economy & Industry Hiring",
       "title": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years",
       "tag": "REPORTED",
@@ -421,19 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3388957059554962375",
-      "category": "Economy & Industry Hiring",
-      "title": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4264986336675479805",
+      "id": "art-eco-5698386334427190960",
       "category": "Economy & Industry Hiring",
       "title": "More jobs beyond IT? What India's employment market could look like in 2027",
       "tag": "REPORTED",
@@ -445,7 +433,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6451222027527845791",
+      "id": "art-eco-827736366646744711",
+      "category": "Economy & Industry Hiring",
+      "title": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-922830016540459232",
+      "category": "Economy & Industry Hiring",
+      "title": "PM Modi to distribute over 71,000 appointment letters to new recruits on Saturday; Rs 3,900 crore employm",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "PM Modi to distribute over 71,000 appointment letters to new recruits on Saturday; Rs 3,900 crore employm. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-2998665598921690740",
       "category": "Economy & Industry Hiring",
       "title": "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt",
       "tag": "REPORTED",
@@ -453,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: BW Businessworld",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-306089840292001085",
+      "id": "art-eco-6905856567743978402",
       "category": "Economy & Industry Hiring",
       "title": "India Inc's 2027 target: Hire, higher; create greater value with AI",
       "tag": "REPORTED",
@@ -469,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7570477831976895748",
-      "category": "Economy & Industry Hiring",
-      "title": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities",
-      "tag": "REPORTED",
-      "sources": "ETHRWorld",
-      "body": "Services sector to remain central to India's economic transformation; unlock fresh employment opportunities. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: ETHRWorld",
-        "Timeline: 19 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-3128475643787183258",
+      "id": "art-gov-8090535580173827604",
       "category": "Governance & Schemes Desk",
       "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5535371211697936421",
+      "id": "art-gov-332099891054889736",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4743489193639992132",
+      "id": "art-gov-1379873728949688477",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-851247648127928057",
+      "id": "art-gov-179733843249879604",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4587892265872125038",
+      "id": "art-gov-3798569469628870240",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Job Options After B.Tech CSE",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6219191549462950007",
+      "id": "art-gov-2257509645469551965",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
       "tag": "CONFIRMED",
