@@ -436,23 +436,6 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
-        "id": "up-gsvm-medical-college-28-12-2628-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "28/12/2628/12/2026",
-        "title": "GSVM Medical College",
-        "post_name": "GSVM Medical College Vacancy 2027 - 132 Professor, Associate Professor and More PostsGSVM Medical College Vacancy 2027",
-        "vacancies": "Professor, Associate Professor and More – 132 PostsAge: up to 68 | Pay: ₹1,20,000-2,20,000 a month",
-        "qualification": "132 Posts",
-        "last_date": "M.Phil/Ph.D",
-        "notification_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/notice-no-317.pdf",
-        "apply_url": "https://gsvmmedicalcollege.com/wp-content/uploads/2026/12/notice-no-317.pdf",
-        "status": "Application Open"
-    },
-    {
         "id": "up-upsrtc-24-12-2624-12-2026",
         "state_id": "up",
         "state_name": "Uttar Pradesh",
@@ -569,6 +552,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, B.Tech/B.E, BAMS, Diploma, M.Pharma, M.Phil/Ph.D, M.Sc",
         "notification_url": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
         "apply_url": "https://nbri.res.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-asmc-bahraich-17-12-2617-12-2026",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "17/12/2617/12/2026",
+        "title": "ASMC Bahraich",
+        "post_name": "ASMC Bahraich Vacancy 2027 - 56 Professor, Associate Professor and More PostsASMC Bahraich Vacancy 2027",
+        "vacancies": "Professor, Associate Professor and More – 56 PostsAge: up to 70 | Pay: ₹1,20,000-2,20,000 a month",
+        "qualification": "56 Posts",
+        "last_date": "Post Graduate",
+        "notification_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/12/17974889361492.pdf",
+        "apply_url": "https://www.asmcbrh.edu.in/",
         "status": "Application Open"
     },
     {
