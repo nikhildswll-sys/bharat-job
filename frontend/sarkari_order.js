@@ -29,6 +29,8 @@ window.SARKARI_SLUG_ORDER = {
   "admit_cards": [
     "sscjht",
     "ssc-stenographer-2026",
+    "upsssc-senior-instructor-21-2026",
+    "upsssc-junior-engineer-je-agriculture-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "nta-jee-mains-session-i-2027",
@@ -49,9 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "isro-sdsc-shar-various-post-2026",
     "nta-niftee-2027",
     "nbems-various-post-2026",
-    "sidbi-bank-grade-a-b-2026",
-    "bihar-board-class-10th-12th-2027",
-    "ukpsc-lower-pcs-2026"
+    "sidbi-bank-grade-a-b-2026"
   ],
   "results": [
     "2026-bank-of-baroda-lbo-aug26",
