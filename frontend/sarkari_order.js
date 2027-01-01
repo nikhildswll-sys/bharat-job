@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "nbems-various-post-2026"
   ],
   "results": [
+    "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "2026-bank-of-baroda-lbo-aug26",
     "nta-csir-ugc-net-december-2026",
     "upsssc-pet-2026",
@@ -77,10 +78,10 @@ window.SARKARI_SLUG_ORDER = {
     "ongc-apprentice",
     "mp-police-hc-and-asi-2026",
     "rrb-ntpc-graduate-level-2026",
-    "uiicl-ao-2026",
-    "upessc-up-tgt-2026"
+    "uiicl-ao-2026"
   ],
   "answer_keys": [
+    "cisf-constable-driver-trade-test-dv-admit-card",
     "upsssc-fsl",
     "upsssc-forest-guard-wildlife-guard",
     "nta-csir-ugc-net-december",
@@ -94,8 +95,7 @@ window.SARKARI_SLUG_ORDER = {
     "supreme-court-assistant",
     "upsssc-vidhan-bhawan-guard-fire-guard",
     "upsssc-auditor-assistant-accountant",
-    "upsssc-veterinary-pharmacist",
-    "upsssc-leo"
+    "upsssc-veterinary-pharmacist"
   ],
   "syllabus": [
     "asrb-icar-technical-assistant",
