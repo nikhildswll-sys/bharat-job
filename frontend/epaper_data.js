@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8442544053749710849",
+      "id": "art-top-620210084365967112",
       "category": "Jobs & Recruitment Desk",
       "title": "Railway RRB Exam Calendar 2027 Out, Check ALP, NTPC, JE, Technician and Group D Schedule PDF",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6835085375261076009",
+      "id": "art-top-7860920305196679386",
       "category": "Jobs & Recruitment Desk",
       "title": "CDB Recruitment 2026 – Apply Offline for 9 UDC, Deputy Director and More Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1106110229695861042",
+      "id": "art-top-3113895027336812556",
       "category": "Jobs & Recruitment Desk",
       "title": "National Library Recruitment 2026: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4130811032705089554",
+      "id": "art-top-3427340078159019271",
       "category": "Jobs & Recruitment Desk",
       "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5254700756175550430",
+      "id": "art-top-2286849561172359770",
       "category": "Jobs & Recruitment Desk",
       "title": "Maharashtra Home Department Enquiry Officer Recruitment 2026 – Apply Offline",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1144982078798387908",
+      "id": "art-top-1308313020204013917",
       "category": "Jobs & Recruitment Desk",
       "title": "MoEF&CC Recruitment 2026: 4 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7412178479363793345",
+      "id": "art-top-1649122280950321015",
       "category": "Jobs & Recruitment Desk",
-      "title": "BRIC-NABI Recruitment 2027 – Apply Online for 5 Scientist-D, Scientist-C Posts",
+      "title": "NBCFDC Recruitment 2026 – Apply Offline for 2 Young Professional, Field Officer Posts",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "BRIC-NABI Recruitment 2027 – Apply Online for 5 Scientist-D, Scientist-C Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "NBCFDC Recruitment 2026 – Apply Offline for 2 Young Professional, Field Officer Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 1 hour ago",
+        "Reported: 4 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5335573975999082351",
+      "id": "art-edt-6865158129858837022",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Admit Card Out: Download Hall Ticket at exams.nta.nic.in, Get Direct Link Here",
       "tag": "REPORTED",
@@ -349,43 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5044726942971253425",
-      "category": "Admit Cards & Exam Desk",
-      "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-6621805713737872673",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
-      "tag": "REPORTED",
-      "sources": "The Times of India",
-      "body": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: The Times of India",
-        "Published: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-1865030002432483639",
-      "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
-      "tag": "REPORTED",
-      "sources": "Adda247",
-      "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Adda247",
-        "Published: 3 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5282906159718592070",
+      "id": "art-edt-8012352593850716991",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -397,31 +361,55 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6351351486177566230",
+      "id": "art-edt-5539689996508072714",
       "category": "Admit Cards & Exam Desk",
-      "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
+      "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
-      "sources": "Deccan Herald",
-      "body": "IIT JAM 2027 on February 14; admit card to be released on January 5. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Deccan Herald",
-        "Published: Yesterday"
+        "Source: Careers360",
+        "Published: 5 hours ago"
       ]
     },
     {
-      "id": "art-eco-3468619614767835118",
-      "category": "Economy & Industry Hiring",
-      "title": "Active tech job openings in India rise 28% to 132,000 in Jan: Xpheno",
+      "id": "art-edt-7614284085754451258",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
       "tag": "REPORTED",
-      "sources": "Business Standard",
-      "body": "Active tech job openings in India rise 28% to 132,000 in Jan: Xpheno. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "The Times of India",
+      "body": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Business Standard",
-        "Timeline: 39 minutes ago"
+        "Source: The Times of India",
+        "Published: 7 hours ago"
       ]
     },
     {
-      "id": "art-eco-7250635398063678747",
+      "id": "art-edt-5513931061672146682",
+      "category": "Admit Cards & Exam Desk",
+      "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
+      "tag": "REPORTED",
+      "sources": "Adda247",
+      "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Adda247",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-5760627879409849171",
+      "category": "Admit Cards & Exam Desk",
+      "title": "UCEED Admit Card 2027 Released; Download IIT Bombay Design Exam Hall Ticket @uceed.iitb.ac.in",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "UCEED Admit Card 2027 Released; Download IIT Bombay Design Exam Hall Ticket @uceed.iitb.ac.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 10 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4546639627637829490",
       "category": "Economy & Industry Hiring",
       "title": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years",
       "tag": "REPORTED",
@@ -429,35 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: KNN India",
-        "Timeline: 8 hours ago"
+        "Timeline: 9 hours ago"
       ]
     },
     {
-      "id": "art-eco-2066343536413134853",
-      "category": "Economy & Industry Hiring",
-      "title": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?",
-      "tag": "REPORTED",
-      "sources": "The Financial Express",
-      "body": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: The Financial Express",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-6990479038048752906",
-      "category": "Economy & Industry Hiring",
-      "title": "More jobs beyond IT? What India's employment market could look like in 2027",
-      "tag": "REPORTED",
-      "sources": "India Today",
-      "body": "More jobs beyond IT? What India's employment market could look like in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: India Today",
-        "Timeline: 15 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-471835262404642090",
+      "id": "art-eco-5693523724465857007",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi to distribute over 71,000 appointment letters to new recruits on Saturday; Rs 3,900 crore employm",
       "tag": "REPORTED",
@@ -469,7 +433,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3514181185538866322",
+      "id": "art-eco-2947897467034059753",
+      "category": "Economy & Industry Hiring",
+      "title": "More jobs beyond IT? What India's employment market could look like in 2027",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "More jobs beyond IT? What India's employment market could look like in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: 16 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-5049901347237920329",
+      "category": "Economy & Industry Hiring",
+      "title": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?",
+      "tag": "REPORTED",
+      "sources": "The Financial Express",
+      "body": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Financial Express",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-8563088249956674771",
       "category": "Economy & Industry Hiring",
       "title": "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt",
       "tag": "REPORTED",
@@ -481,7 +469,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4768278669914065617",
+      "id": "art-eco-6706355483476935771",
+      "category": "Economy & Industry Hiring",
+      "title": "India Inc's 2027 target: Hire, higher; create greater value with AI",
+      "tag": "REPORTED",
+      "sources": "The Economic Times",
+      "body": "India Inc's 2027 target: Hire, higher; create greater value with AI. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Economic Times",
+        "Timeline: 17 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-2847603164741696778",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Job Options After B.Tech CSE",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Top 10 Government Job Options After B.Tech CSE. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: PW",
-        "Update: 10 hours ago"
+        "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-8732835248624809780",
+      "id": "art-gov-8374671045313619686",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3937849437438849874",
+      "id": "art-gov-2438323738313769074",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     },
     {
-      "id": "art-gov-5452689459278346439",
+      "id": "art-gov-7634530443165581200",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7408419500775387933",
+      "id": "art-gov-1007832746059735432",
       "category": "Governance & Schemes Desk",
       "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3152594826403727848",
+      "id": "art-gov-8608964243278249424",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
       "tag": "CONFIRMED",
