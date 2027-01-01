@@ -1150,6 +1150,23 @@ window.ROZGAR_STATE_JOBS = [
         "status": "Application Open"
     },
     {
+        "id": "maharashtra-rcf-01-01-2701-01-2027",
+        "state_id": "maharashtra",
+        "state_name": "Maharashtra",
+        "state_badge": "Maharashtra",
+        "state_color": "blue",
+        "official_portal": "https://mpsc.gov.in",
+        "post_date": "01/01/2701/01/2027",
+        "title": "RCF",
+        "post_name": "RCF Vacancy 2027 - 36 Honorary Doctors (Specialist, Super-Specialist) and More PostsRCF Vacancy 2027",
+        "vacancies": "Honorary Doctors (Specialist, Super-Specialist) and More – 36 Posts",
+        "qualification": "36 Posts",
+        "last_date": "MBBS, MS/MD, BDS, BAMS, BHMS, DNB, DM, Diploma",
+        "notification_url": "https://www.rcfltd.com/files/Honorary%20and%20Panel%20Doctors%20Thal%20Unit.pdf",
+        "apply_url": "https://www.rcfltd.com/files/Honorary%20and%20Panel%20Doctors%20Thal%20Unit.pdf",
+        "status": "Application Open"
+    },
+    {
         "id": "maharashtra-zp-latur-31-12-2631-12-2026",
         "state_id": "maharashtra",
         "state_name": "Maharashtra",
@@ -1368,23 +1385,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
-        "status": "Application Open"
-    },
-    {
-        "id": "maharashtra-krcl-19-12-2619-12-2026",
-        "state_id": "maharashtra",
-        "state_name": "Maharashtra",
-        "state_badge": "Maharashtra",
-        "state_color": "blue",
-        "official_portal": "https://mpsc.gov.in",
-        "post_date": "19/12/2619/12/2026",
-        "title": "KRCL",
-        "post_name": "KRCL Vacancy 2027 - 30 Senior Technical Assistant (Signal & Telecommunication, Civil Engineering, Electrical Engineering), Junior Technical Assistant (Signal & Telecommunication) PostsKRCL Vacancy 2027",
-        "vacancies": "Senior Technical Assistant (Signal & Telecommunication, Civil Engineering, Electrical Engineering), Junior Technical Assistant (Signal & Telecommunication) – 30 PostsAge: up to 33 | Pay: ₹41,380-50,060 a month",
-        "qualification": "30 Posts",
-        "last_date": "Diploma, B.Tech/B.E, M.Sc",
-        "notification_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20STA%20JTA%20Signal%20and%20Telecommunication.pdf",
-        "apply_url": "https://konkanrailway.com/sites/default/files/2026-12/Notification%20STA%20JTA%20Signal%20and%20Telecommunication.pdf",
         "status": "Application Open"
     },
     {
