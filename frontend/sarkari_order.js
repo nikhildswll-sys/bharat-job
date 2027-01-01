@@ -29,6 +29,7 @@ window.SARKARI_SLUG_ORDER = {
   "admit_cards": [
     "sscjht",
     "ssc-stenographer-2026",
+    "upsc-geo-scientist-2027",
     "upsssc-senior-instructor-21-2026",
     "upsssc-junior-engineer-je-agriculture-2026",
     "rrb-ntpc-graduate-cen-06-2026",
@@ -50,8 +51,7 @@ window.SARKARI_SLUG_ORDER = {
     "bpsc-72nd-pre-2026",
     "isro-sdsc-shar-various-post-2026",
     "nta-niftee-2027",
-    "nbems-various-post-2026",
-    "sidbi-bank-grade-a-b-2026"
+    "nbems-various-post-2026"
   ],
   "results": [
     "2026-bank-of-baroda-lbo-aug26",
