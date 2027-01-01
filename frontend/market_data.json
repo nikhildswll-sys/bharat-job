@@ -1,5 +1,5 @@
 {
-  "timestamp": "01 Jan 2027 | 10:32 AM IST",
+  "timestamp": "01 Jan 2027 | 10:41 AM IST",
   "market_status": {
     "status": "OPEN",
     "badge_color": "emerald",
@@ -8,31 +8,31 @@
   "indices": [
     {
       "name": "BSE SENSEX",
-      "price": "82,165.33",
-      "change": "-83.86",
+      "price": "82,164.98",
+      "change": "-84.21",
       "percent": "-0.10%",
       "is_up": false
     },
     {
       "name": "NIFTY 50",
-      "price": "25,269.40",
-      "change": "-40.50",
-      "percent": "-0.16%",
+      "price": "25,265.40",
+      "change": "-44.50",
+      "percent": "-0.18%",
       "is_up": false
     },
     {
       "name": "BANK NIFTY",
-      "price": "62,860.35",
-      "change": "-99.20",
-      "percent": "-0.16%",
+      "price": "62,873.45",
+      "change": "-86.10",
+      "percent": "-0.14%",
       "is_up": false
     },
     {
       "name": "NIFTY IT",
-      "price": "32,114.05",
-      "change": "+17.00",
-      "percent": "+0.05%",
-      "is_up": true
+      "price": "32,079.95",
+      "change": "-17.10",
+      "percent": "-0.05%",
+      "is_up": false
     },
     {
       "name": "BSE MIDCAP",
@@ -47,17 +47,17 @@
       "name": "US Dollar (USD)",
       "code": "USD",
       "symbol": "$",
-      "rate": 93.55,
-      "change": "-0.03",
-      "percent": "-0.03%",
+      "rate": 93.56,
+      "change": "-0.02",
+      "percent": "-0.02%",
       "is_up": false
     },
     {
       "name": "Euro (EUR)",
       "code": "EUR",
       "symbol": "€",
-      "rate": 98.64,
-      "change": "-0.31",
+      "rate": 98.65,
+      "change": "-0.30",
       "percent": "-0.31%",
       "is_up": false
     },
@@ -65,8 +65,8 @@
       "name": "British Pound (GBP)",
       "code": "GBP",
       "symbol": "£",
-      "rate": 118.55,
-      "change": "-0.23",
+      "rate": 118.56,
+      "change": "-0.22",
       "percent": "-0.19%",
       "is_up": false
     },
@@ -83,27 +83,27 @@
       "name": "Canadian Dollar (CAD)",
       "code": "CAD",
       "symbol": "C$",
-      "rate": 64.65,
-      "change": "-0.20",
-      "percent": "-0.30%",
+      "rate": 64.66,
+      "change": "-0.18",
+      "percent": "-0.28%",
       "is_up": false
     },
     {
       "name": "Australian Dollar (AUD)",
       "code": "AUD",
       "symbol": "A$",
-      "rate": 60.59,
+      "rate": 60.6,
       "change": "-0.12",
-      "percent": "-0.21%",
+      "percent": "-0.20%",
       "is_up": false
     },
     {
       "name": "Singapore Dollar (SGD)",
       "code": "SGD",
       "symbol": "S$",
-      "rate": 71.73,
-      "change": "-0.11",
-      "percent": "-0.15%",
+      "rate": 71.74,
+      "change": "-0.09",
+      "percent": "-0.13%",
       "is_up": false
     },
     {
@@ -119,7 +119,7 @@
       "name": "Kuwaiti Dinar (KWD)",
       "code": "KWD",
       "symbol": "KD",
-      "rate": 304.05,
+      "rate": 304.06,
       "change": "-1.05",
       "percent": "-0.34%",
       "is_up": false
@@ -163,41 +163,41 @@
     {
       "name": "State Bank of India",
       "sector": "Banking / PSU",
-      "price": "₹1,073.30",
-      "change": "-9.70",
+      "price": "₹1,073.20",
+      "change": "-9.80",
       "percent": "-0.90%",
       "is_up": false
     },
     {
       "name": "Reliance Industries",
       "sector": "Energy & Telecom",
-      "price": "₹1,227.50",
-      "change": "-3.50",
-      "percent": "-0.28%",
+      "price": "₹1,226.30",
+      "change": "-4.70",
+      "percent": "-0.38%",
       "is_up": false
     },
     {
       "name": "Tata Consultancy Services",
       "sector": "IT Services",
-      "price": "₹2,513.00",
-      "change": "-5.90",
-      "percent": "-0.23%",
+      "price": "₹2,510.90",
+      "change": "-8.00",
+      "percent": "-0.32%",
       "is_up": false
     },
     {
       "name": "HDFC Bank",
       "sector": "Banking / Finance",
-      "price": "₹840.00",
-      "change": "-7.90",
-      "percent": "-0.93%",
+      "price": "₹839.70",
+      "change": "-8.20",
+      "percent": "-0.97%",
       "is_up": false
     },
     {
       "name": "IRCTC (Indian Railway)",
       "sector": "Railway PSU",
-      "price": "₹426.20",
-      "change": "-5.60",
-      "percent": "-1.30%",
+      "price": "₹426.15",
+      "change": "-5.65",
+      "percent": "-1.31%",
       "is_up": false
     }
   ],
