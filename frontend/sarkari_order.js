@@ -27,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "indian-army-ssc-technical-69th-women-oct2027"
   ],
   "admit_cards": [
+    "sscjht",
     "ssc-stenographer-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
@@ -35,7 +36,6 @@ window.SARKARI_SLUG_ORDER = {
     "haryana-htet-2027",
     "haryana-police-constable-2026",
     "bpsc-school-teacher-tre-4-0-2026",
-    "sscjht",
     "rrb-isolated-categories-2026",
     "upessc-up-principal-inter-level-2026",
     "upessc-up-headmaster-2026",
