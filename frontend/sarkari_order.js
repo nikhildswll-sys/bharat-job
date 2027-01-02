@@ -1,13 +1,13 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "up-cm-kamal-yojana",
+    "cm-kamal-yojana",
     "rrb-group-d-2027",
     "up-police-constable",
     "indian-navy-ssc-officer-january-2028-batch",
     "upsrtc-bus-conductor-2027",
     "dsssb-group-b-c-various-post-2027",
-    "cm-kamal-yojana",
-    "up-cm-kamal-yojana",
     "indian-airforce-group-y-medical-assistant-airmen-intake-01-2028",
     "indian-airforce-agniveer-vayu-intake-01-2028",
     "uptet-2027-feb-exam",
@@ -27,15 +27,15 @@ window.SARKARI_SLUG_ORDER = {
     "allahabad-high-court-uphjs-2027"
   ],
   "admit_cards": [
+    "rrb-ntpc-inter-level-07-2026",
+    "upsc-geo-scientist-2027",
     "sscjht",
     "ssc-stenographer-2026",
-    "upsc-geo-scientist-2027",
     "upsssc-senior-instructor-21-2026",
     "upsssc-junior-engineer-je-agriculture-2026",
     "rrb-ntpc-graduate-cen-06-2026",
     "allahabad-hc-private-secretary-gr-i-2026",
     "nta-jee-mains-session-i-2027",
-    "rrb-ntpc-graduate-level-06-2026",
     "haryana-htet-2027",
     "haryana-police-constable-2026",
     "bpsc-school-teacher-tre-4-0-2026",
@@ -105,8 +105,8 @@ window.SARKARI_SLUG_ORDER = {
     "nielit-ccc-exam"
   ],
   "admission": [
-    "cm-kamal-yojana",
     "up-cm-kamal-yojana",
+    "cm-kamal-yojana",
     "nta-cmat",
     "kvs-class-1",
     "cuet-pg",

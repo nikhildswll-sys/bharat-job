@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2027-01-02 06:41:31 UTC
+ * Last Updated: 2027-01-02 06:51:43 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3442,26 +3442,6 @@ window.ROZGAR_SCHEMES_DATA = [
         ]
     },
     {
-        "id": "cm-kamal-yojana",
-        "title": "CM Kamal Yojana UP (2nd Installment)",
-        "hindi_title": "CM Kamal Yojana UP (2nd Installment)",
-        "category": "all",
-        "ministry": "Government of India / State Administration",
-        "badge": "Public Service",
-        "stipend": "Government Scheme / Verification Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "CM Kamal Yojana UP (2nd Installment) ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://cmkamal.up.gov.in/",
-        "status_url": "https://cmkamal.up.gov.in/",
-        "guidelines_pdf": "https://cmkamal.up.gov.in/",
-        "tags": [
-            "all",
-            "yojana",
-            "sarkari",
-            "cm kamal yojana"
-        ]
-    },
-    {
         "id": "up-cm-kamal-yojana-2026",
         "title": "CM Kamal Yojana UP 2027",
         "hindi_title": "CM Kamal Yojana UP 2027",
@@ -3479,6 +3459,26 @@ window.ROZGAR_SCHEMES_DATA = [
             "yojana",
             "sarkari",
             "up cm kamal yojana 2026"
+        ]
+    },
+    {
+        "id": "cm-kamal-yojana",
+        "title": "CM Kamal Yojana UP (2nd Installment)",
+        "hindi_title": "CM Kamal Yojana UP (2nd Installment)",
+        "category": "all",
+        "ministry": "Government of India / State Administration",
+        "badge": "Public Service",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "CM Kamal Yojana UP (2nd Installment) ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://cmkamal.up.gov.in/",
+        "status_url": "https://cmkamal.up.gov.in/",
+        "guidelines_pdf": "https://cmkamal.up.gov.in/",
+        "tags": [
+            "all",
+            "yojana",
+            "sarkari",
+            "cm kamal yojana"
         ]
     },
     {
