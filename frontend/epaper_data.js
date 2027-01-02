@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5021851020131914521",
+      "id": "art-top-225356538065640535",
       "category": "Jobs & Recruitment Desk",
       "title": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2913351916042669778",
+      "id": "art-top-6133767796025285159",
       "category": "Jobs & Recruitment Desk",
       "title": "OPSC OCS Recruitment 2026-27 Notification Out - Apply Online For 187 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4303489702884437396",
+      "id": "art-top-8411950190895285874",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Karwar Para Legal Volunteers Recruitment 2026 – Apply Offline for 100 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2688788431802386434",
+      "id": "art-top-1198548617770789267",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2027: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8599373797095917596",
+      "id": "art-top-5293039345133433308",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5649503227217122013",
+      "id": "art-top-118959475241023907",
       "category": "Jobs & Recruitment Desk",
       "title": "EPI Recruitment 2027 – Apply Online for 5 Senior Manager, Manager Posts",
       "tag": "CONFIRMED",
@@ -324,20 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3747183225258192276",
+      "id": "art-top-2053346841157438081",
       "category": "Jobs & Recruitment Desk",
-      "title": "CSAUK Recruitment 2027 – Apply Online for 8 Assistant Professor Posts",
+      "title": "IPGME&R Project Technical Support - III Recruitment 2027: Walk-in",
       "tag": "CONFIRMED",
       "sources": "FreeJobAlert.Com",
-      "body": "CSAUK Recruitment 2027 – Apply Online for 8 Assistant Professor Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "body": "IPGME&R Project Technical Support - III Recruitment 2027: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
+        "Reported: 11 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-5181877468135800062",
+      "id": "art-edt-4351151958334902881",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6389204995363842710",
+      "id": "art-edt-6064887131347300417",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Admit Card Issued for Semester Exams in January - Check Important Instructions",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-1749392201567958399",
+      "id": "art-edt-7744709944293859259",
       "category": "Admit Cards & Exam Desk",
       "title": "GSSSB MPHW Admit Card 2026 OUT at gsssb.gujarat.gov.in: Download Multi-Purpose Health Worker Admit Card Link Active",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7014795219629563218",
+      "id": "art-edt-4043944649102730574",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6203549834393817516",
+      "id": "art-edt-261162383480147464",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4403944076839759164",
+      "id": "art-edt-5793444939468829990",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC GD Medical Admit Card 2027 (OUT): Download Constable DV/ DME Hall Ticket PDF at ssc.gov.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4846739895990936651",
+      "id": "art-eco-8356931269948072139",
       "category": "Economy & Industry Hiring",
       "title": "‘Markets abroad, jobs at home’: PM Modi spells out what India's trade agreements mean for...",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7101688009658336770",
+      "id": "art-eco-4776335800476791161",
       "category": "Economy & Industry Hiring",
       "title": "47 lakh private-sector jobs in 17 months: Is India's ₹1 lakh crore employment experiment working?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1696647163123805177",
+      "id": "art-eco-6754182201007995752",
       "category": "Economy & Industry Hiring",
       "title": "As traditional destinations tighten, India looks for new routes for its workers",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7146295733007887278",
+      "id": "art-eco-1107805869109252904",
       "category": "Economy & Industry Hiring",
       "title": "'Markets abroad, jobs at home': PM Modi hails mega trade deals at Rozgar Mela",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7273062808073240263",
+      "id": "art-eco-2623429524050766216",
       "category": "Economy & Industry Hiring",
       "title": "\"Trade Deals Will Open Markets Abroad, Create Jobs At Home\": PM Modi",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3138482855179698901",
+      "id": "art-eco-664643057348350184",
       "category": "Economy & Industry Hiring",
       "title": "Has India's ₹1 lakh crore job push created 47 lakh private jobs in 17 months?",
       "tag": "REPORTED",
@@ -481,75 +481,75 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-901499119499357144",
+      "id": "art-gov-3757496840415962342",
       "category": "Governance & Schemes Desk",
-      "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
+      "title": "RRB NTPC Graduate CBT 2 Exam Date 2027: Check Complete Schedule PDF for CEN 6/2026",
       "tag": "CONFIRMED",
-      "sources": "NDTV",
-      "body": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Jagran Josh",
+      "body": "RRB NTPC Graduate CBT 2 Exam Date 2027: Check Complete Schedule PDF for CEN 6/2026. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: NDTV",
-        "Update: 19 hours ago"
+        "Source: Jagran Josh",
+        "Update: 3 hours ago"
       ]
     },
     {
-      "id": "art-gov-2076637617925245641",
+      "id": "art-gov-3610757605866756401",
       "category": "Governance & Schemes Desk",
-      "title": "PM Modi Rozgar Mela 2027: 71,000+ government jobs, Rs 3,900 crore incentives under PM Viksit Bharat Rozgar Yojana; check benefits",
+      "title": "Delhi Govt announces 1,994 posts; online applications open on January 7",
       "tag": "CONFIRMED",
-      "sources": "Education Times",
-      "body": "PM Modi Rozgar Mela 2027: 71,000+ government jobs, Rs 3,900 crore incentives under PM Viksit Bharat Rozgar Yojana; check benefits. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "The Tribune",
+      "body": "Delhi Govt announces 1,994 posts; online applications open on January 7. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Education Times",
-        "Update: 2 hours ago"
+        "Source: The Tribune",
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-8027514690388863682",
+      "id": "art-gov-6476703767769297305",
       "category": "Governance & Schemes Desk",
-      "title": "PPSC Assistant Professor Recruitment 2027 OUT, 1091 Vacancies | Notification PDF, Eligibility and Apply Online",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "PPSC Assistant Professor Recruitment 2027 OUT, 1091 Vacancies | Notification PDF, Eligibility and Apply Online. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 59 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-2287672092303331235",
-      "category": "Governance & Schemes Desk",
-      "title": "HSSC CET Group C Notification 2027 Out for 9513 Posts, Check Post-wise Vacancy & Eligibility",
-      "tag": "CONFIRMED",
-      "sources": "Career Power",
-      "body": "HSSC CET Group C Notification 2027 Out for 9513 Posts, Check Post-wise Vacancy & Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Career Power",
-        "Update: 48 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-4351746188758772677",
-      "category": "Governance & Schemes Desk",
-      "title": "CRPF Paramedical Recruitment 2027: 502 Posts",
+      "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
       "sources": "AglaSem News",
-      "body": "CRPF Paramedical Recruitment 2027: 502 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "WB Police Constable Recruitment 2027: 11,056 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 4 hours ago"
+        "Update: 22 hours ago"
       ]
     },
     {
-      "id": "art-gov-7259250346945068470",
+      "id": "art-gov-4195273947070735869",
       "category": "Governance & Schemes Desk",
-      "title": "CCI Recruitment 2027: 29 Director General Office Vacancies on Deputation | Salary Up to ₹2.16 Lakh",
+      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
-      "sources": "Legal Maestros",
-      "body": "CCI Recruitment 2027: 29 Director General Office Vacancies on Deputation | Salary Up to ₹2.16 Lakh. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "sources": "Adda247",
+      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
-        "Source: Legal Maestros",
-        "Update: 18 hours ago"
+        "Source: Adda247",
+        "Update: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-gov-2752095130716722670",
+      "category": "Governance & Schemes Desk",
+      "title": "Rozgar Mela 2027: PM Modi to Distribute 71,000 Appointment Letters Today, Check Details",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Rozgar Mela 2027: PM Modi to Distribute 71,000 Appointment Letters Today, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 7 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-5373505483695376981",
+      "category": "Governance & Schemes Desk",
+      "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: Yesterday"
       ]
     }
   ]
