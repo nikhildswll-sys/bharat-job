@@ -4,7 +4,7 @@
  */
 
 window.ROZGAR_MARKET = {
-    "timestamp": "02 Jan 2027 | 08:51 AM IST",
+    "timestamp": "02 Jan 2027 | 09:01 AM IST",
     "market_status": {
         "status": "CLOSED",
         "badge_color": "slate",
@@ -52,8 +52,8 @@ window.ROZGAR_MARKET = {
             "name": "US Dollar (USD)",
             "code": "USD",
             "symbol": "$",
-            "rate": 93.56,
-            "change": "-0.02",
+            "rate": 93.55,
+            "change": "-0.03",
             "percent": "-0.03%",
             "is_up": false
         },
@@ -61,18 +61,18 @@ window.ROZGAR_MARKET = {
             "name": "Euro (EUR)",
             "code": "EUR",
             "symbol": "€",
-            "rate": 98.64,
-            "change": "-0.30",
-            "percent": "-0.31%",
+            "rate": 98.6,
+            "change": "-0.35",
+            "percent": "-0.35%",
             "is_up": false
         },
         {
             "name": "British Pound (GBP)",
             "code": "GBP",
             "symbol": "£",
-            "rate": 118.55,
-            "change": "-0.23",
-            "percent": "-0.19%",
+            "rate": 118.57,
+            "change": "-0.20",
+            "percent": "-0.17%",
             "is_up": false
         },
         {
@@ -97,9 +97,9 @@ window.ROZGAR_MARKET = {
             "name": "Australian Dollar (AUD)",
             "code": "AUD",
             "symbol": "A$",
-            "rate": 60.58,
-            "change": "-0.13",
-            "percent": "-0.22%",
+            "rate": 60.57,
+            "change": "-0.15",
+            "percent": "-0.24%",
             "is_up": false
         },
         {
@@ -124,7 +124,7 @@ window.ROZGAR_MARKET = {
             "name": "Kuwaiti Dinar (KWD)",
             "code": "KWD",
             "symbol": "KD",
-            "rate": 304.05,
+            "rate": 304.04,
             "change": "-1.05",
             "percent": "-0.34%",
             "is_up": false
