@@ -46,11 +46,11 @@ window.ROZGAR_EPAPER_DATA = {
   "lead_story": {
     "id": "daily-lead-recruitment-roundup",
     "category": "Lead Story • National Recruitment",
-    "title": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details",
+    "title": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details",
     "tag": "CONFIRMED",
     "tag_color": "emerald",
     "sources": "Jagran Josh • 02 January 2027",
-    "content": "MP Assistant Professor Recruitment 2027: Notification Out for 889 Posts; Check Subject-Wise Vacancy & Other Details. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
+    "content": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details. Verified notification details have been published on official recruitment boards. Aspirants are advised to review eligibility criteria, educational qualifications, age limits, and application deadlines on RozgarOne before submitting online forms.",
     "confirmed_box": {
       "title": "WHAT IS KNOWN / VERIFIED",
       "confirmed": [
@@ -246,20 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-4849433309393246424",
-      "category": "Jobs & Recruitment Desk",
-      "title": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 21 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2965345386807235312",
+      "id": "art-top-6578117652235194723",
       "category": "Jobs & Recruitment Desk",
       "title": "Railway RRB Exam Calendar 2027 Out, Check ALP, NTPC, JE, Technician and Group D Schedule PDF",
       "tag": "CONFIRMED",
@@ -272,46 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2810132116436404317",
-      "category": "Jobs & Recruitment Desk",
-      "title": "WB Police Recruitment 2027: Notification Out for 11,056 Constable & Lady Constable Posts; Check Vacancy & Other Details",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "WB Police Recruitment 2027: Notification Out for 11,056 Constable & Lady Constable Posts; Check Vacancy & Other Details. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 21 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7349204408882646519",
-      "category": "Jobs & Recruitment Desk",
-      "title": "RRB Exam Calendar 2027 (OUT): Check NTPC, Group D, ALP &, Technician Exam Dates Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "RRB Exam Calendar 2027 (OUT): Check NTPC, Group D, ALP &, Technician Exam Dates Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: 19 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-7848522858699588445",
-      "category": "Jobs & Recruitment Desk",
-      "title": "OSSSC Junior Assistant Recruitment 2027: Notification Out for 1712 Vacancies, Check Eligibility and Apply Online Here",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "OSSSC Junior Assistant Recruitment 2027: Notification Out for 1712 Vacancies, Check Eligibility and Apply Online Here. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Reported: Yesterday",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3844654791396936177",
+      "id": "art-top-5000530494708500987",
       "category": "Jobs & Recruitment Desk",
       "title": "CDB Recruitment 2026 – Apply Offline for 9 UDC, Deputy Director and More Posts",
       "tag": "CONFIRMED",
@@ -319,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDB Recruitment 2026 – Apply Offline for 9 UDC, Deputy Director and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 hours ago",
+        "Reported: 11 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-4103145085578734819",
+      "id": "art-top-6744815939884666197",
       "category": "Jobs & Recruitment Desk",
       "title": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies",
       "tag": "CONFIRMED",
@@ -337,7 +285,59 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-660510790411488439",
+      "id": "art-top-8749751297452678311",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Innovsource Technician (CSSD) Recruitment 2026: Walk-in for 2 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Innovsource Technician (CSSD) Recruitment 2026: Walk-in for 2 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6968918009243947193",
+      "category": "Jobs & Recruitment Desk",
+      "title": "National Library Recruitment 2026: 8 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "National Library Recruitment 2026: 8 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 14 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-7184503801167030594",
+      "category": "Jobs & Recruitment Desk",
+      "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "GKK Recruitment 2027: 8 Posts, Offline Form. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 10 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-3522765644829422092",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Maharashtra Home Department Enquiry Officer Recruitment 2026 – Apply Offline",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Maharashtra Home Department Enquiry Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 13 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-3612671414621457502",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Admit Card Out: Download Hall Ticket at exams.nta.nic.in, Get Direct Link Here",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5943476113116134920",
+      "id": "art-edt-8378220670197169863",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2116449092251103368",
+      "id": "art-edt-3181123730314521510",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8773292627339211701",
+      "id": "art-edt-1675691225162500027",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
       "tag": "REPORTED",
@@ -385,19 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8801572129750958750",
+      "id": "art-edt-6990308800430368722",
       "category": "Admit Cards & Exam Desk",
-      "title": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in",
+      "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
       "sources": "Adda247",
-      "body": "AP DSC Hall Ticket 2026 Out, Download Admit Card PDF @apdsc.apcfss.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 11 hours ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-8617682723204301697",
+      "id": "art-edt-7935495426456379704",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT JAM 2027 on February 14; admit card to be released on January 5",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8584852794903128562",
+      "id": "art-eco-4744544903408548282",
       "category": "Economy & Industry Hiring",
       "title": "Looking For A Job? 16 Lakh Youth, One Lakh Employers To Benefit From PM Modi's Rs 3,900-Crore Payout",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5197227803588064786",
+      "id": "art-eco-197474177051333741",
       "category": "Economy & Industry Hiring",
       "title": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-7877879271952226283",
+      "id": "art-eco-7003292276238666368",
       "category": "Economy & Industry Hiring",
       "title": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8650050266671837823",
+      "id": "art-eco-5371551301752078213",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi to distribute over 71,000 appointment letters to new recruits on Saturday; Rs 3,900 crore employm",
       "tag": "REPORTED",
@@ -453,11 +453,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "PM Modi to distribute over 71,000 appointment letters to new recruits on Saturday; Rs 3,900 crore employm. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Times of India",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-2816496344141564351",
+      "id": "art-eco-5386127042522246754",
       "category": "Economy & Industry Hiring",
       "title": "AI Could Displace 20 Lakh Tech Jobs In India By 2031, Create 40 Lakh New Roles: Govt",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4991385416244620016",
+      "id": "art-eco-4735908358705193881",
       "category": "Economy & Industry Hiring",
       "title": "Air India registers FIR against former employees for 7.7-crore fraud",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6474350398028918851",
+      "id": "art-gov-6118779321036686923",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-662783669448916539",
+      "id": "art-gov-2312958384251730879",
       "category": "Governance & Schemes Desk",
       "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1758525586107442086",
+      "id": "art-gov-5688479052080568941",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6372147877306636745",
+      "id": "art-gov-3422419939494365928",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Job Options After B.Tech CSE",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1577654478378083578",
+      "id": "art-gov-5146572121378606611",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
       "tag": "CONFIRMED",
@@ -537,11 +537,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: NDTV",
-        "Update: 10 hours ago"
+        "Update: 11 hours ago"
       ]
     },
     {
-      "id": "art-gov-1177255520994655913",
+      "id": "art-gov-2159767705061487524",
       "category": "Governance & Schemes Desk",
       "title": "UP Police SI Recruitment 2027: Last Date to Apply Online Soon, Check Eligibility Criteria and Other Details Here",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP Police SI Recruitment 2027: Last Date to Apply Online Soon, Check Eligibility Criteria and Other Details Here. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Jagran Josh",
-        "Update: 13 hours ago"
+        "Update: 14 hours ago"
       ]
     }
   ]
