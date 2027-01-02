@@ -1,5 +1,5 @@
 {
-  "timestamp": "02 Jan 2027 | 09:11 AM IST",
+  "timestamp": "02 Jan 2027 | 09:21 AM IST",
   "market_status": {
     "status": "CLOSED",
     "badge_color": "slate",
@@ -9,30 +9,30 @@
     {
       "name": "BSE SENSEX",
       "price": "82,228.83",
-      "change": "+682.43",
-      "percent": "+0.84%",
-      "is_up": true
+      "change": "-20.36",
+      "percent": "-0.02%",
+      "is_up": false
     },
     {
       "name": "NIFTY 50",
       "price": "25,275.50",
-      "change": "+196.80",
-      "percent": "+0.78%",
-      "is_up": true
+      "change": "-34.40",
+      "percent": "-0.14%",
+      "is_up": false
     },
     {
       "name": "BANK NIFTY",
       "price": "62,838.00",
-      "change": "+184.60",
-      "percent": "+0.29%",
-      "is_up": true
+      "change": "-121.55",
+      "percent": "-0.19%",
+      "is_up": false
     },
     {
       "name": "NIFTY IT",
       "price": "31,888.05",
-      "change": "+138.45",
-      "percent": "+0.44%",
-      "is_up": true
+      "change": "-209.00",
+      "percent": "-0.65%",
+      "is_up": false
     },
     {
       "name": "BSE MIDCAP",
