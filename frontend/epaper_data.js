@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-8613832202789147607",
+      "id": "art-top-4953858096027608040",
       "category": "Jobs & Recruitment Desk",
       "title": "Railway RRB Exam Calendar 2027 Out, Check ALP, NTPC, JE, Technician and Group D Schedule PDF",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6317971465904336186",
+      "id": "art-top-5360396211284106596",
       "category": "Jobs & Recruitment Desk",
       "title": "Haryana HSSC CET Phase-II Group C and TGT Recruitment 2027 Notification Out – Apply Online for 10,983 Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Haryana HSSC CET Phase-II Group C and TGT Recruitment 2027 Notification Out – Apply Online for 10,983 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 53 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5218230549727649974",
+      "id": "art-top-2965087305754207810",
       "category": "Jobs & Recruitment Desk",
       "title": "ACTREC Senior Resident Recruitment 2027 – Walkin",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "ACTREC Senior Resident Recruitment 2027 – Walkin. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 51 minutes ago",
+        "Reported: 1 hour ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5888175805365165243",
+      "id": "art-top-5543861174736735461",
       "category": "Jobs & Recruitment Desk",
       "title": "SWR Recruitment 2027: 2 Instrument-Harmonium Player & Light Vocal Musician Posts",
       "tag": "CONFIRMED",
@@ -293,12 +293,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SWR Recruitment 2027: 2 Instrument-Harmonium Player & Light Vocal Musician Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 21 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3075510627184486916",
+      "id": "art-top-8617380849156091811",
       "category": "Jobs & Recruitment Desk",
       "title": "CDB Recruitment 2026 – Apply Offline for 9 UDC, Deputy Director and More Posts",
       "tag": "CONFIRMED",
@@ -306,12 +306,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDB Recruitment 2026 – Apply Offline for 9 UDC, Deputy Director and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 13 hours ago",
+        "Reported: 14 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-3467126441860759120",
+      "id": "art-top-4071744844484212475",
       "category": "Jobs & Recruitment Desk",
       "title": "HSSC SI Recruitment 2027 Notification Out – Apply Online for 374 Sub-Inspector Posts",
       "tag": "CONFIRMED",
@@ -319,12 +319,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "HSSC SI Recruitment 2027 Notification Out – Apply Online for 374 Sub-Inspector Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 45 minutes ago",
+        "Reported: 55 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6322678505537894935",
+      "id": "art-top-4454253043613642011",
       "category": "Jobs & Recruitment Desk",
       "title": "VBSPU Professor of Practice Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "VBSPU Professor of Practice Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 7 hours ago",
+        "Reported: 8 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-107607981835934294",
+      "id": "art-edt-7107758123918610425",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5279867536350266889",
+      "id": "art-edt-8352982479276852269",
       "category": "Admit Cards & Exam Desk",
       "title": "GSSSB MPHW Admit Card 2026 OUT at gsssb.gujarat.gov.in: Download Multi-Purpose Health Worker Admit Card Link Active",
       "tag": "REPORTED",
@@ -357,11 +357,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "GSSSB MPHW Admit Card 2026 OUT at gsssb.gujarat.gov.in: Download Multi-Purpose Health Worker Admit Card Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Jagran Josh",
-        "Published: 58 minutes ago"
+        "Published: 1 hour ago"
       ]
     },
     {
-      "id": "art-edt-3498853186541670735",
+      "id": "art-edt-8106079804179969353",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -373,7 +373,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5351618726856310042",
+      "id": "art-edt-4126408156594820798",
+      "category": "Admit Cards & Exam Desk",
+      "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
+      "tag": "REPORTED",
+      "sources": "Shiksha.com",
+      "body": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Shiksha.com",
+        "Published: 21 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-860316259588676106",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
       "tag": "REPORTED",
@@ -385,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6793574443429766981",
+      "id": "art-edt-7116854917206972481",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -393,23 +405,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Adda247",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-8489571939739439189",
-      "category": "Admit Cards & Exam Desk",
-      "title": "SWAYAM July 2026 Admit Card Out: Download Hall Ticket at exams.nta.nic.in, Get Direct Link Here",
-      "tag": "REPORTED",
-      "sources": "Jagran Josh",
-      "body": "SWAYAM July 2026 Admit Card Out: Download Hall Ticket at exams.nta.nic.in, Get Direct Link Here. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Published: 16 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-7450062462229368005",
+      "id": "art-eco-6571177976556224420",
       "category": "Economy & Industry Hiring",
       "title": "47 lakh private-sector jobs in 17 months: Is India's ₹1 lakh crore employment experiment working?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4344214308534669196",
+      "id": "art-eco-9215400018569290356",
       "category": "Economy & Industry Hiring",
       "title": "Has India's ₹1 lakh crore job push created 47 lakh private jobs in 17 months?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4429902931606304909",
+      "id": "art-eco-8540021985107588657",
       "category": "Economy & Industry Hiring",
       "title": "As traditional destinations tighten, India looks for new routes for its workers",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "As traditional destinations tighten, India looks for new routes for its workers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 2 hours ago"
+        "Timeline: 3 hours ago"
       ]
     },
     {
-      "id": "art-eco-6389832365405421517",
+      "id": "art-eco-8064250224112374972",
       "category": "Economy & Industry Hiring",
       "title": "Looking For A Job? 16 Lakh Youth, One Lakh Employers To Benefit From PM Modi's Rs 3,900-Crore Payout",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3803047504060337233",
+      "id": "art-eco-5876201812956707151",
       "category": "Economy & Industry Hiring",
       "title": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8583510371311459977",
+      "id": "art-eco-6148403526825200679",
       "category": "Economy & Industry Hiring",
       "title": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1120878212603343876",
+      "id": "art-gov-1489280719074467615",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
       "tag": "CONFIRMED",
@@ -489,23 +489,35 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: NDTV",
-        "Update: 13 hours ago"
+        "Update: 14 hours ago"
       ]
     },
     {
-      "id": "art-gov-424037837546066114",
+      "id": "art-gov-7188318927174769123",
       "category": "Governance & Schemes Desk",
-      "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
+      "title": "Rozgar Mela 2027: PM Modi to Distribute 71,000 Appointment Letters Today, Check Details",
+      "tag": "CONFIRMED",
+      "sources": "Jagran Josh",
+      "body": "Rozgar Mela 2027: PM Modi to Distribute 71,000 Appointment Letters Today, Check Details. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Update: 2 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6304248510893407986",
+      "category": "Governance & Schemes Desk",
+      "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
       "tag": "CONFIRMED",
       "sources": "Adda247",
-      "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "body": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 12 hours ago"
       ]
     },
     {
-      "id": "art-gov-4264300110941355595",
+      "id": "art-gov-6192369659145369772",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
@@ -517,31 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3512943341723003371",
-      "category": "Governance & Schemes Desk",
-      "title": "Federal employees brace for another year of change",
-      "tag": "CONFIRMED",
-      "sources": "Federal News Network",
-      "body": "Federal employees brace for another year of change. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Federal News Network",
-        "Update: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-914037647540420948",
-      "category": "Governance & Schemes Desk",
-      "title": "CTET 2026 Exam: CBSE Records Over 77 Per Cent Attendance, 138 Fake Social Media Posts and Videos Removed",
-      "tag": "CONFIRMED",
-      "sources": "Jagran Josh",
-      "body": "CTET 2026 Exam: CBSE Records Over 77 Per Cent Attendance, 138 Fake Social Media Posts and Videos Removed. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Jagran Josh",
-        "Update: Yesterday"
-      ]
-    },
-    {
-      "id": "art-gov-4487233922017799401",
+      "id": "art-gov-7462038551950337860",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -550,6 +538,18 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: NDTV",
         "Update: Yesterday"
+      ]
+    },
+    {
+      "id": "art-gov-5582941475934543062",
+      "category": "Governance & Schemes Desk",
+      "title": "Top 10 Government Job Options After B.Tech CSE",
+      "tag": "CONFIRMED",
+      "sources": "PW",
+      "body": "Top 10 Government Job Options After B.Tech CSE. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: PW",
+        "Update: 22 hours ago"
       ]
     }
   ]

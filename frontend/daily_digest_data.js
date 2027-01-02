@@ -2,7 +2,7 @@ window.ROZGAR_DAILY_DIGEST = {
   "date_hi": "02 जनवरी 2027",
   "date_en": "02 January 2027",
   "day_hi": "शनिवार",
-  "updated_at": "2027-01-02 10:51:40 IST",
+  "updated_at": "2027-01-02 11:01:51 IST",
   "headline_hi": "दैनिक सरकारी रोजगार बुलेटिन (02 जनवरी 2027): रेलवे, यूपीएसएसएससी और रक्षा भर्ती में 5 बड़े अपडेट",
   "headline_en": "Daily Sarkari Employment Digest (02 January 2027): Top 5 Vacancy & Result Alerts",
   "bullets": [
