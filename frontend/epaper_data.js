@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1903933151268302205",
+      "id": "art-top-4574572141665997964",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB NTPC UG Exam Analysis 2027, 2 January Shift 1 Difficulty Level & Good Attempts",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3479666516086884194",
+      "id": "art-top-5490210198716591724",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB Annual Exam Calendar 2027-28 Released; ALP, JE, NTPC, Group D Recruitment Schedule Announced",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6260513512523684223",
+      "id": "art-top-6327785979657265918",
       "category": "Jobs & Recruitment Desk",
       "title": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "RRB NTPC UG Admit Card 2027 Out, Download Hall Ticket PDF Date Wise. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: Adda247",
-        "Reported: 25 minutes ago",
+        "Reported: 34 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8162997719095013237",
+      "id": "art-top-1913920994466137582",
       "category": "Jobs & Recruitment Desk",
       "title": "Top 10 Upcoming Government Jobs for Graduates in 2027, Check Latest Opportunities",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1989478662445091122",
+      "id": "art-top-1490559806756816635",
       "category": "Jobs & Recruitment Desk",
       "title": "Railway Calendar 2027 Out, Check ALP, NTPC, JE, Technician and Group D Schedule PDF",
       "tag": "CONFIRMED",
@@ -311,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5724158346820346820",
+      "id": "art-top-5058277678142074789",
       "category": "Jobs & Recruitment Desk",
       "title": "Haryana Police SI Recruitment 2027 Notification Out for 374 Posts, Check Eligibility, Physical Standards and Salary",
       "tag": "CONFIRMED",
@@ -324,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-9124126049147274720",
+      "id": "art-top-3328862733304802507",
       "category": "Jobs & Recruitment Desk",
       "title": "UPSSSC Assistant Deputy Controller Recruitment 2027 Notification Out For 105 Posts, Apply Online",
       "tag": "CONFIRMED",
@@ -337,55 +337,79 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8882789285256906393",
+      "id": "art-edt-8473903468832496481",
       "category": "Admit Cards & Exam Desk",
-      "title": "19th Pravasi Bharatiya Divas 2027: Theme, Chief Guest, Venue and Key Highlights",
+      "title": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download",
       "tag": "REPORTED",
-      "sources": "StudyIQ",
-      "body": "19th Pravasi Bharatiya Divas 2027: Theme, Chief Guest, Venue and Key Highlights. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "NDTV",
+      "body": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: StudyIQ",
+        "Source: NDTV",
+        "Published: 6 hours ago"
+      ]
+    },
+    {
+      "id": "art-edt-6675094010924690915",
+      "category": "Admit Cards & Exam Desk",
+      "title": "SWAYAM July 2026 Admit Card Issued for Semester Exams in January - Check Important Instructions",
+      "tag": "REPORTED",
+      "sources": "Telegraph India",
+      "body": "SWAYAM July 2026 Admit Card Issued for Semester Exams in January - Check Important Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Telegraph India",
         "Published: 2 hours ago"
       ]
     },
     {
-      "id": "art-edt-8972451923558436802",
+      "id": "art-edt-6808604521643492075",
       "category": "Admit Cards & Exam Desk",
-      "title": "UPSC Geo Scientist Admit Card 2027 OUT: Download Prelims Hall Ticket at upsconline.nic.in",
+      "title": "GSSSB MPHW Admit Card 2026 OUT at gsssb.gujarat.gov.in: Download Multi-Purpose Health Worker Admit Card Link Active",
       "tag": "REPORTED",
-      "sources": "PW",
-      "body": "UPSC Geo Scientist Admit Card 2027 OUT: Download Prelims Hall Ticket at upsconline.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Jagran Josh",
+      "body": "GSSSB MPHW Admit Card 2026 OUT at gsssb.gujarat.gov.in: Download Multi-Purpose Health Worker Admit Card Link Active. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: PW",
-        "Published: 1 hour ago"
+        "Source: Jagran Josh",
+        "Published: 4 hours ago"
       ]
     },
     {
-      "id": "art-edt-6510202831581498092",
+      "id": "art-edt-2973096462963077151",
       "category": "Admit Cards & Exam Desk",
-      "title": "Top 10 Current Affairs December 2026 for UPSC, SSC, Banking & Other Competitive Exams",
+      "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
-      "sources": "Finology Legal",
-      "body": "Top 10 Current Affairs December 2026 for UPSC, SSC, Banking & Other Competitive Exams. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Careers360",
+      "body": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Finology Legal",
-        "Published: 21 hours ago"
+        "Source: Careers360",
+        "Published: 20 hours ago"
       ]
     },
     {
-      "id": "art-edt-4033364227264555841",
+      "id": "art-edt-4273849378994865323",
       "category": "Admit Cards & Exam Desk",
-      "title": "CUTN Subject Experts Recruitment 2027 – Apply Online",
+      "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
-      "sources": "FreeJobAlert.Com",
-      "body": "CUTN Subject Experts Recruitment 2027 – Apply Online. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "sources": "Shiksha.com",
+      "body": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Published: 18 hours ago"
+        "Source: Shiksha.com",
+        "Published: Yesterday"
       ]
     },
     {
-      "id": "art-eco-3746546030962593788",
+      "id": "art-edt-2570677616913635991",
+      "category": "Admit Cards & Exam Desk",
+      "title": "SSC GD Medical Admit Card 2027 (OUT): Download Constable DV/ DME Hall Ticket PDF at ssc.gov.in",
+      "tag": "REPORTED",
+      "sources": "Jagran Josh",
+      "body": "SSC GD Medical Admit Card 2027 (OUT): Download Constable DV/ DME Hall Ticket PDF at ssc.gov.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Jagran Josh",
+        "Published: 3 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-4325191954388168804",
       "category": "Economy & Industry Hiring",
       "title": "‘Markets abroad, jobs at home’: PM Modi spells out what India's trade agreements mean for...",
       "tag": "REPORTED",
@@ -397,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-617804710794334741",
+      "id": "art-eco-1001020639019454062",
       "category": "Economy & Industry Hiring",
       "title": "47 lakh private-sector jobs in 17 months: Is India's ₹1 lakh crore employment experiment working?",
       "tag": "REPORTED",
@@ -409,19 +433,31 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4110632430682744483",
+      "id": "art-eco-2924563966642977549",
       "category": "Economy & Industry Hiring",
       "title": "India's trade deals mean markets abroad, jobs at home: PM Modi",
       "tag": "REPORTED",
-      "sources": "ET Government",
+      "sources": "The Hindu",
       "body": "India's trade deals mean markets abroad, jobs at home: PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: ET Government",
+        "Source: The Hindu",
         "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-5969754644801395332",
+      "id": "art-eco-201213238137601634",
+      "category": "Economy & Industry Hiring",
+      "title": "'Markets abroad, jobs at home': PM Modi hails mega trade deals at Rozgar Mela",
+      "tag": "REPORTED",
+      "sources": "The Times of India",
+      "body": "'Markets abroad, jobs at home': PM Modi hails mega trade deals at Rozgar Mela. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Times of India",
+        "Timeline: 1 hour ago"
+      ]
+    },
+    {
+      "id": "art-eco-8433782169977126589",
       "category": "Economy & Industry Hiring",
       "title": "Has India's ₹1 lakh crore job push created 47 lakh private jobs in 17 months?",
       "tag": "REPORTED",
@@ -433,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3867059899876585002",
+      "id": "art-eco-608823950157735142",
       "category": "Economy & Industry Hiring",
       "title": "As traditional destinations tighten, India looks for new routes for its workers",
       "tag": "REPORTED",
@@ -445,19 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1063971187121839389",
-      "category": "Economy & Industry Hiring",
-      "title": "India 2027: Major Job Boost and ISRO’s Space Roadmap",
-      "tag": "REPORTED",
-      "sources": "jeevanutsahnews.in",
-      "body": "India 2027: Major Job Boost and ISRO’s Space Roadmap. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: jeevanutsahnews.in",
-        "Timeline: 2 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4128919110976690475",
+      "id": "art-gov-2239473178245000218",
       "category": "Governance & Schemes Desk",
       "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
       "tag": "CONFIRMED",
@@ -469,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-26175906249501221",
+      "id": "art-gov-5541707054367582494",
       "category": "Governance & Schemes Desk",
       "title": "Rozgar Mela 2027: PM Modi to Distribute 71,000 Appointment Letters Today, Check Details",
       "tag": "CONFIRMED",
@@ -481,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-339780490236555683",
+      "id": "art-gov-7240505894841847348",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
@@ -493,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2933223373934170047",
+      "id": "art-gov-9215101850716783197",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -505,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7146999196311387889",
+      "id": "art-gov-1142407875342519684",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -517,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5785782771496166194",
+      "id": "art-gov-7540869166957131030",
       "category": "Governance & Schemes Desk",
       "title": "UP Police SI Recruitment 2027: Last Date to Apply Online Soon, Check Eligibility Criteria and Other Details Here",
       "tag": "CONFIRMED",
