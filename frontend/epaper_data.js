@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-5844361862120552498",
+      "id": "art-top-4476718898794240002",
       "category": "Jobs & Recruitment Desk",
       "title": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4523494720912999607",
+      "id": "art-top-8060997436525029619",
       "category": "Jobs & Recruitment Desk",
       "title": "OPSC OCS Recruitment 2026-27 Notification Out - Apply Online For 187 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2969565388767210870",
+      "id": "art-top-2486472259936366816",
       "category": "Jobs & Recruitment Desk",
       "title": "Deendayal Port Authority Deputy Chief Engineer Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -285,7 +285,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-7575206571352683439",
+      "id": "art-top-4725632918555382453",
       "category": "Jobs & Recruitment Desk",
       "title": "AAU IT Expert Recruitment 2026 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1686453759829213892",
+      "id": "art-top-6016143329203011347",
       "category": "Jobs & Recruitment Desk",
       "title": "AIIMS Nagpur Project Technical Support III (Transfusion Medicine & Blood Centre) Recruitment 2026 – Apply Online",
       "tag": "CONFIRMED",
@@ -311,20 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8951004844221452998",
-      "category": "Jobs & Recruitment Desk",
-      "title": "SKIMS Senior Resident Recruitment 2026 – Walk-in for 3 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "SKIMS Senior Resident Recruitment 2026 – Walk-in for 3 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-5590268591576890731",
+      "id": "art-top-455342350546276720",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Karwar Para Legal Volunteers Recruitment 2026 – Apply Offline for 100 Posts",
       "tag": "CONFIRMED",
@@ -337,7 +324,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-9043861414104530028",
+      "id": "art-top-787394821489551642",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Punjab Master Cadre Recruitment 2027 Notification Out – Apply Online for 5,051 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Punjab Master Cadre Recruitment 2027 Notification Out – Apply Online for 5,051 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 28 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-edt-6569376830037705774",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7185069895427076809",
+      "id": "art-edt-8772703438867628191",
       "category": "Admit Cards & Exam Desk",
       "title": "IIT Bombay Opens CEED, UCEED 2027 Admit Card Download Window",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6215100075201858317",
+      "id": "art-edt-4300431449187928414",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Admit Card Issued for Semester Exams in January - Check Important Instructions",
       "tag": "REPORTED",
@@ -369,11 +369,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SWAYAM July 2026 Admit Card Issued for Semester Exams in January - Check Important Instructions. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: Telegraph India",
-        "Published: 5 hours ago"
+        "Published: 6 hours ago"
       ]
     },
     {
-      "id": "art-edt-4464827210859544595",
+      "id": "art-edt-5231044393127788877",
       "category": "Admit Cards & Exam Desk",
       "title": "GSSSB MPHW Admit Card 2026 OUT at gsssb.gujarat.gov.in: Download Multi-Purpose Health Worker Admit Card Link Active",
       "tag": "REPORTED",
@@ -385,7 +385,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5165589672277147478",
+      "id": "art-edt-6487360772382939485",
+      "category": "Admit Cards & Exam Desk",
+      "title": "HPCET Exam Date 2027 announced: HPTU entrance test on May 9 for BTech, BPharmacy, MBA and MCA; check course-wise schedule",
+      "tag": "REPORTED",
+      "sources": "Education Times",
+      "body": "HPCET Exam Date 2027 announced: HPTU entrance test on May 9 for BTech, BPharmacy, MBA and MCA; check course-wise schedule. Candidates can download hall tickets and check objection windows following the verified guidelines.",
+      "bullets": [
+        "Source: Education Times",
+        "Published: 13 minutes ago"
+      ]
+    },
+    {
+      "id": "art-edt-9128935980815607082",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -397,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4293223591642153485",
-      "category": "Admit Cards & Exam Desk",
-      "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
-      "tag": "REPORTED",
-      "sources": "Careers360",
-      "body": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Careers360",
-        "Published: 23 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-8499132462880438837",
+      "id": "art-eco-5715637605528573864",
       "category": "Economy & Industry Hiring",
       "title": "47 lakh private-sector jobs in 17 months: Is India's ₹1 lakh crore employment experiment working?",
       "tag": "REPORTED",
@@ -417,11 +417,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "47 lakh private-sector jobs in 17 months: Is India's ₹1 lakh crore employment experiment working?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: Business Today",
-        "Timeline: 11 hours ago"
+        "Timeline: 12 hours ago"
       ]
     },
     {
-      "id": "art-eco-7615796905615019896",
+      "id": "art-eco-2669230030690553909",
       "category": "Economy & Industry Hiring",
       "title": "‘Markets abroad, jobs at home’: PM Modi spells out what India's trade agreements mean for...",
       "tag": "REPORTED",
@@ -433,7 +433,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1409666603912399530",
+      "id": "art-eco-6349625598032127255",
+      "category": "Economy & Industry Hiring",
+      "title": "India's trade deals mean markets abroad, jobs at home: PM Modi",
+      "tag": "REPORTED",
+      "sources": "The Hindu",
+      "body": "India's trade deals mean markets abroad, jobs at home: PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: The Hindu",
+        "Timeline: 5 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-3114931784170384270",
       "category": "Economy & Industry Hiring",
       "title": "As traditional destinations tighten, India looks for new routes for its workers",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1650703855862227549",
+      "id": "art-eco-8477345449892246825",
       "category": "Economy & Industry Hiring",
       "title": "Has India's ₹1 lakh crore job push created 47 lakh private jobs in 17 months?",
       "tag": "REPORTED",
@@ -453,23 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Has India's ₹1 lakh crore job push created 47 lakh private jobs in 17 months?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: FlipItMoney",
-        "Timeline: 10 hours ago"
+        "Timeline: 11 hours ago"
       ]
     },
     {
-      "id": "art-eco-6353412038143496479",
-      "category": "Economy & Industry Hiring",
-      "title": "\"Trade Deals Will Open Markets Abroad, Create Jobs At Home\": PM Modi",
-      "tag": "REPORTED",
-      "sources": "NDTV",
-      "body": "\"Trade Deals Will Open Markets Abroad, Create Jobs At Home\": PM Modi. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: NDTV",
-        "Timeline: 5 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4752903164781380021",
+      "id": "art-eco-5014682032578448254",
       "category": "Economy & Industry Hiring",
       "title": "PM Modi distributes over 71,000 appointment letters at 21st Rozgar Mela, says nearly 50 lakh jobs created under PM Viksit Bharat Rozgar Yojana",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1583295836458619319",
+      "id": "art-gov-536971987049746791",
       "category": "Governance & Schemes Desk",
       "title": "DSSSB Recruitment 2027 Out for 1,994 Vacancies, Download Post-Wise Notification PDF",
       "tag": "CONFIRMED",
@@ -489,11 +489,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DSSSB Recruitment 2027 Out for 1,994 Vacancies, Download Post-Wise Notification PDF. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 43 minutes ago"
+        "Update: 52 minutes ago"
       ]
     },
     {
-      "id": "art-gov-460796227598797164",
+      "id": "art-gov-7083006054957897781",
       "category": "Governance & Schemes Desk",
       "title": "Rozgar Mela 2027: PM Modi to Distribute 71,000 Appointment Letters Today, Check Details",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7008148868735465609",
+      "id": "art-gov-5071414465706667760",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
@@ -513,11 +513,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "WB Police Constable Recruitment 2027: 11,056 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: AglaSem News",
-        "Update: 23 hours ago"
+        "Update: Yesterday"
       ]
     },
     {
-      "id": "art-gov-7223453314683999198",
+      "id": "art-gov-441850202234340094",
       "category": "Governance & Schemes Desk",
       "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7372520364008038238",
+      "id": "art-gov-3237695330398712365",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Recruitment 2027: Notification Out for 11,056 Constable & Lady Constable Posts; Check Vacancy & Other Details",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-455632329347050390",
+      "id": "art-gov-2193734462731436106",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: Adda247",
-        "Update: 1 hour ago"
+        "Update: 2 hours ago"
       ]
     }
   ]
