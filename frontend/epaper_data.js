@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-225356538065640535",
+      "id": "art-top-7477183400347199863",
       "category": "Jobs & Recruitment Desk",
       "title": "HSSC Recruitment 2027: 11,317 Vacancies Announced Across 9 Notifications, Check Posts and Details",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6133767796025285159",
+      "id": "art-top-2101131212720930",
       "category": "Jobs & Recruitment Desk",
       "title": "OPSC OCS Recruitment 2026-27 Notification Out - Apply Online For 187 Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "OPSC OCS Recruitment 2026-27 Notification Out - Apply Online For 187 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 5 hours ago",
+        "Reported: 6 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8411950190895285874",
+      "id": "art-top-1215620055003968074",
       "category": "Jobs & Recruitment Desk",
       "title": "DLSA Karwar Para Legal Volunteers Recruitment 2026 – Apply Offline for 100 Posts",
       "tag": "CONFIRMED",
@@ -285,7 +285,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1198548617770789267",
+      "id": "art-top-568440413613421106",
+      "category": "Jobs & Recruitment Desk",
+      "title": "AIIMS Nagpur Project Technical Support III (Transfusion Medicine & Blood Centre) Recruitment 2026 – Apply Online",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "AIIMS Nagpur Project Technical Support III (Transfusion Medicine & Blood Centre) Recruitment 2026 – Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 11 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-31259403336921732",
       "category": "Jobs & Recruitment Desk",
       "title": "JIPMER Recruitment 2027: 3 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5293039345133433308",
+      "id": "art-top-7411695626140965846",
       "category": "Jobs & Recruitment Desk",
       "title": "KGMU Recruitment 2026: 5 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -311,20 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-118959475241023907",
-      "category": "Jobs & Recruitment Desk",
-      "title": "EPI Recruitment 2027 – Apply Online for 5 Senior Manager, Manager Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "EPI Recruitment 2027 – Apply Online for 5 Senior Manager, Manager Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 4 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-2053346841157438081",
+      "id": "art-top-1903231572075866094",
       "category": "Jobs & Recruitment Desk",
       "title": "IPGME&R Project Technical Support - III Recruitment 2027: Walk-in",
       "tag": "CONFIRMED",
@@ -332,12 +332,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "IPGME&R Project Technical Support - III Recruitment 2027: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-edt-4351151958334902881",
+      "id": "art-edt-5444695690092922298",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6064887131347300417",
+      "id": "art-edt-7547677912673526994",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Admit Card Issued for Semester Exams in January - Check Important Instructions",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7744709944293859259",
+      "id": "art-edt-8716968707908425692",
       "category": "Admit Cards & Exam Desk",
       "title": "GSSSB MPHW Admit Card 2026 OUT at gsssb.gujarat.gov.in: Download Multi-Purpose Health Worker Admit Card Link Active",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4043944649102730574",
+      "id": "art-edt-1539214108086717606",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-261162383480147464",
+      "id": "art-edt-1521556499524726656",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5793444939468829990",
+      "id": "art-edt-2958465170247885199",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC GD Medical Admit Card 2027 (OUT): Download Constable DV/ DME Hall Ticket PDF at ssc.gov.in",
       "tag": "REPORTED",
@@ -409,19 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8356931269948072139",
-      "category": "Economy & Industry Hiring",
-      "title": "‘Markets abroad, jobs at home’: PM Modi spells out what India's trade agreements mean for...",
-      "tag": "REPORTED",
-      "sources": "Moneycontrol.com",
-      "body": "‘Markets abroad, jobs at home’: PM Modi spells out what India's trade agreements mean for.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: Moneycontrol.com",
-        "Timeline: 4 hours ago"
-      ]
-    },
-    {
-      "id": "art-eco-4776335800476791161",
+      "id": "art-eco-6037949383968644301",
       "category": "Economy & Industry Hiring",
       "title": "47 lakh private-sector jobs in 17 months: Is India's ₹1 lakh crore employment experiment working?",
       "tag": "REPORTED",
@@ -433,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6754182201007995752",
+      "id": "art-eco-5355495116445192809",
+      "category": "Economy & Industry Hiring",
+      "title": "‘Markets abroad, jobs at home’: PM Modi spells out what India's trade agreements mean for...",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "‘Markets abroad, jobs at home’: PM Modi spells out what India's trade agreements mean for.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 4 hours ago"
+      ]
+    },
+    {
+      "id": "art-eco-14696003792306435",
       "category": "Economy & Industry Hiring",
       "title": "As traditional destinations tighten, India looks for new routes for its workers",
       "tag": "REPORTED",
@@ -445,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-1107805869109252904",
+      "id": "art-eco-5952154642382058313",
       "category": "Economy & Industry Hiring",
       "title": "'Markets abroad, jobs at home': PM Modi hails mega trade deals at Rozgar Mela",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-2623429524050766216",
+      "id": "art-eco-6043332636804854899",
       "category": "Economy & Industry Hiring",
       "title": "\"Trade Deals Will Open Markets Abroad, Create Jobs At Home\": PM Modi",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-664643057348350184",
+      "id": "art-eco-8975636213960497384",
       "category": "Economy & Industry Hiring",
       "title": "Has India's ₹1 lakh crore job push created 47 lakh private jobs in 17 months?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3757496840415962342",
+      "id": "art-gov-469346471243339726",
       "category": "Governance & Schemes Desk",
       "title": "RRB NTPC Graduate CBT 2 Exam Date 2027: Check Complete Schedule PDF for CEN 6/2026",
       "tag": "CONFIRMED",
@@ -493,7 +493,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3610757605866756401",
+      "id": "art-gov-4143509837452679635",
+      "category": "Governance & Schemes Desk",
+      "title": "PM Modi To Distribute 71,000 Government Job Letters",
+      "tag": "CONFIRMED",
+      "sources": "BW People",
+      "body": "PM Modi To Distribute 71,000 Government Job Letters. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: BW People",
+        "Update: 12 minutes ago"
+      ]
+    },
+    {
+      "id": "art-gov-2294042224910201080",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Govt announces 1,994 posts; online applications open on January 7",
       "tag": "CONFIRMED",
@@ -505,19 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-6476703767769297305",
-      "category": "Governance & Schemes Desk",
-      "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
-      "tag": "CONFIRMED",
-      "sources": "AglaSem News",
-      "body": "WB Police Constable Recruitment 2027: 11,056 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: AglaSem News",
-        "Update: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-4195273947070735869",
+      "id": "art-gov-6409194643205757806",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -529,7 +529,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2752095130716722670",
+      "id": "art-gov-4408846907657763859",
+      "category": "Governance & Schemes Desk",
+      "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
+      "tag": "CONFIRMED",
+      "sources": "AglaSem News",
+      "body": "WB Police Constable Recruitment 2027: 11,056 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: AglaSem News",
+        "Update: 22 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-4074894417885565859",
       "category": "Governance & Schemes Desk",
       "title": "Rozgar Mela 2027: PM Modi to Distribute 71,000 Appointment Letters Today, Check Details",
       "tag": "CONFIRMED",
@@ -538,18 +550,6 @@ window.ROZGAR_EPAPER_DATA = {
       "bullets": [
         "Source: Jagran Josh",
         "Update: 7 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-5373505483695376981",
-      "category": "Governance & Schemes Desk",
-      "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
-      "tag": "CONFIRMED",
-      "sources": "PW",
-      "body": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: PW",
-        "Update: Yesterday"
       ]
     }
   ]
