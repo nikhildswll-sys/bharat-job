@@ -79,6 +79,23 @@ window.ROZGAR_STATE_SUMMARIES = {
 
 window.ROZGAR_STATE_JOBS = [
     {
+        "id": "delhi-dge-02-01-2702-01-2027",
+        "state_id": "delhi",
+        "state_name": "Delhi NCR",
+        "state_badge": "Delhi",
+        "state_color": "sky",
+        "official_portal": "https://dsssb.delhi.gov.in",
+        "post_date": "02/01/2702/01/2027",
+        "title": "DGE",
+        "post_name": "DGE Vacancy 2027 - 140 Young Professionals PostsDGE Young Professionals Vacancy 2027",
+        "vacancies": "Young Professionals – 140 Posts",
+        "qualification": "140 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://employment.tripura.gov.in/sites/default/files/yp_recruitment_ad_Eng.pdf",
+        "apply_url": "https://www.ncs.gov.in",
+        "status": "Application Open"
+    },
+    {
         "id": "delhi-becil-01-01-2701-01-2027",
         "state_id": "delhi",
         "state_name": "Delhi NCR",
@@ -314,23 +331,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Com, B.Tech/B.E, MBBS, Diploma, B.Lib, BPEd, CA, M.Com, M.Sc, M.E/M.Tech, MBA/PGDM, MCA, M.Lib",
         "notification_url": "https://g03.tcsion.com//per/g03/pub/726/EForms/image/ImageDocUpload/71161/8/5401340488.pdf",
         "apply_url": "https://home.iitd.ac.in/",
-        "status": "Application Open"
-    },
-    {
-        "id": "delhi-ippb-23-12-2623-12-2026",
-        "state_id": "delhi",
-        "state_name": "Delhi NCR",
-        "state_badge": "Delhi",
-        "state_color": "sky",
-        "official_portal": "https://dsssb.delhi.gov.in",
-        "post_date": "23/12/2623/12/2026",
-        "title": "IPPB",
-        "post_name": "IPPB Vacancy 2027 - 285 Junior Associate and Assistant Manager PostsIPPB Vacancy 2027",
-        "vacancies": "Junior Associate and Assistant Manager – 285 Posts",
-        "qualification": "285 Posts",
-        "last_date": "-",
-        "notification_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
-        "apply_url": "https://ippbonline.bank.in/documents/20133/133019/1797669188153.pdf",
         "status": "Application Open"
     },
     {

@@ -1,8 +1,8 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "up-cm-kamal-yojana",
     "cm-kamal-yojana",
+    "up-cm-kamal-yojana",
     "indian-airforce-group-y-medical-assistant-airmen-intake-01-2028",
     "indian-airforce-agniveer-vayu-intake-01-2028",
     "rrb-group-d-2027",
@@ -105,8 +105,8 @@ window.SARKARI_SLUG_ORDER = {
     "nielit-ccc-exam"
   ],
   "admission": [
-    "up-cm-kamal-yojana",
     "cm-kamal-yojana",
+    "up-cm-kamal-yojana",
     "nta-cmat",
     "kvs-class-1",
     "cuet-pg",

@@ -3,9 +3,9 @@
   "slug": "cm-kamal-yojana",
   "source_url": "https://sarkariresult.com.cm/cm-kamal-yojana/",
   "category_id": "latest_jobs",
-  "title": "CM Kamal Yojana 2027",
+  "title": "CM Kamal Yojana UP 2027 (2nd Installment - Rs 10,000)",
   "short_title": "CM Kamal Yojana UP (2nd Installment)",
-  "organization": "CM Kamal Yojana 2027",
+  "organization": "CM Kamal Yojana UP 2027 (2nd Installment - Rs 10,000)",
   "post_date": "",
   "update_date": "",
   "short_info": "Official Website of ™ – .com.cm | Since 2009 | Trademark Applications for “” Accepted and Advertised by the Controller General of Patents, Designs and Trade Marks, Government of India, under Application Nos. 6921399 (Class 35) and 6921398 (Class 41).",
@@ -139,30 +139,9 @@
         "is_official_portal": true
       },
       {
-        "label": "Form-6 ऑनलाइन आवेदन",
-        "text": "Click Here",
-        "url": "https://voters.eci.gov.in/",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Form-6 ऑफलाइन आवेदन",
-        "text": "Download PDF",
-        "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Form_6_English.pdf",
-        "is_pdf": true,
-        "is_official_portal": false
-      },
-      {
         "label": "Apply Online (Self)",
         "text": "Click Here",
         "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx",
-        "is_pdf": false,
-        "is_official_portal": true
-      },
-      {
-        "label": "Apply Online Other Person",
-        "text": "Click Here",
-        "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya",
         "is_pdf": false,
         "is_official_portal": true
       }
@@ -248,27 +227,6 @@
       "is_official_portal": false
     },
     {
-      "label": "Form-6 कैसे भरें",
-      "text": "Download PDF",
-      "url": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
-      "is_pdf": true,
-      "is_official_portal": true
-    },
-    {
-      "label": "Form-6 ऑनलाइन आवेदन",
-      "text": "Click Here",
-      "url": "https://voters.eci.gov.in/",
-      "is_pdf": false,
-      "is_official_portal": true
-    },
-    {
-      "label": "Form-6 ऑफलाइन आवेदन",
-      "text": "Download PDF",
-      "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/Form_6_English.pdf",
-      "is_pdf": true,
-      "is_official_portal": false
-    },
-    {
       "label": "बैंक खाते में DBT / NPCI आधार सीडिंग कैसे लिंक करें?",
       "text": "Download PDF",
       "url": "http://sarkariresult.com.cm/wp-content/uploads/2026/12/DBT-के-लिए-बैंक-खाते-में-आधार-लिंक-कैसे-करें.pdf",
@@ -279,13 +237,6 @@
       "label": "Apply Online (Self)",
       "text": "Click Here",
       "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx",
-      "is_pdf": false,
-      "is_official_portal": true
-    },
-    {
-      "label": "Apply Online Other Person",
-      "text": "Click Here",
-      "url": "https://cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya",
       "is_pdf": false,
       "is_official_portal": true
     },
