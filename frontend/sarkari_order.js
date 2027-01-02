@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "upsssc-lower-pcs-2027",
     "up-cm-kamal-yojana",
     "cm-kamal-yojana",
     "rrb-group-d-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrc-ser-apprentice-2027",
     "assam-rifles-technical-tradesman-2026",
     "mppsc-pre-2027",
-    "oicl-administrative-officer-2027",
-    "lic-hfl-junior-assistant-2027"
+    "oicl-administrative-officer-2027"
   ],
   "admit_cards": [
     "rrb-isolated-categories-2026",

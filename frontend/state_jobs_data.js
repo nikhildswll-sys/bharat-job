@@ -345,7 +345,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_name": "UPSSSC Vacancy 2027 - 667 Combined Junior Assistant (Graduate Level) Main Examination PostsUPSSSC Combined Junior Assistant (Graduate Level) Main Examination Vacancy 2027",
         "vacancies": "Combined Junior Assistant (Graduate Level) Main Examination – 667 Posts",
         "qualification": "667 Posts",
-        "last_date": "Graduate, B.A, B.Com, B.Sc",
+        "last_date": "Any Graduate, B.A, B.Com, B.Sc",
         "notification_url": "https://upsssc.gov.in/ViewPdf.aspx?v/tGqb73DSH3/t+bGs858YtrWDn9ydTgzA9gYhiTApk=",
         "apply_url": "https://upsssc.gov.in",
         "status": "Application Open"
