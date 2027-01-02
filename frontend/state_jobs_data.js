@@ -24,7 +24,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Bihar",
         "color": "rose",
         "portal": "https://bpsc.bih.nic.in",
-        "count": 9
+        "count": 10
     },
     "rajasthan": {
         "name": "Rajasthan",
@@ -569,6 +569,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, B.Tech/B.E, BAMS, Diploma, M.Pharma, M.Phil/Ph.D, M.Sc",
         "notification_url": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
         "apply_url": "https://nbri.res.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "bihar-hbch-rc-muzaffarpur-02-01-2702-01-2027",
+        "state_id": "bihar",
+        "state_name": "Bihar",
+        "state_badge": "Bihar",
+        "state_color": "rose",
+        "official_portal": "https://bpsc.bih.nic.in",
+        "post_date": "02/01/2702/01/2027",
+        "title": "HBCH&RC Muzaffarpur",
+        "post_name": "HBCH&RC Muzaffarpur Vacancy 2027 - 128 Multi-Tasking Staff (MTS), Nurse PostsHBCH&RC Muzaffarpur Vacancy 2027",
+        "vacancies": "Multi-Tasking Staff (MTS), Nurse – 128 Posts",
+        "qualification": "128 Posts",
+        "last_date": "10TH, B.Sc, GNM",
+        "notification_url": "https://tmc.gov.in/postmaster/ViewFile.aspx?FileId=I8SXrCn26knMRFF6HjY0ww==",
+        "apply_url": "https://tmc.gov.in",
         "status": "Application Open"
     },
     {
