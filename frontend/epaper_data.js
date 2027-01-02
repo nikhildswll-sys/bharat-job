@@ -97,6 +97,13 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
+      "recruitment": "CM Kamal Yojana 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "Indian Airforce Group-Y / Medical Assistant Airmen Intake 01/2028 Recruitment",
       "posts": "Check Notice",
       "key_date": "Application Open",
@@ -221,13 +228,6 @@ window.ROZGAR_EPAPER_DATA = {
       "key_date": "Application Open",
       "site": "Official Recruiter",
       "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "United Insurance UIIC Assistant Recruitment 2026",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
     }
   ],
   "fact_checks": [
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-115097940349686671",
+      "id": "art-top-4992268349086252971",
       "category": "Jobs & Recruitment Desk",
       "title": "Railway RRB Exam Calendar 2027 Out, Check ALP, NTPC, JE, Technician and Group D Schedule PDF",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3080712607917507799",
+      "id": "art-top-1538939199242537528",
       "category": "Jobs & Recruitment Desk",
       "title": "Haryana HSSC CET Phase-II Group C and TGT Recruitment 2027 Notification Out – Apply Online for 10,983 Posts",
       "tag": "CONFIRMED",
@@ -272,7 +272,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-4881672843676448705",
+      "id": "art-top-3074506860793827098",
       "category": "Jobs & Recruitment Desk",
       "title": "NCI Jhajjar Project Technical Support - III Recruitment 2027: Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,25 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "NCI Jhajjar Project Technical Support - III Recruitment 2027: Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 20 minutes ago",
+        "Reported: 31 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-7109895414880883383",
+      "id": "art-top-5479984568686789031",
+      "category": "Jobs & Recruitment Desk",
+      "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 38 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2488305748375503174",
       "category": "Jobs & Recruitment Desk",
       "title": "ACTREC Senior Resident Recruitment 2027 – Walkin",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-5047227844067917047",
+      "id": "art-top-9090199766213108052",
       "category": "Jobs & Recruitment Desk",
       "title": "CDB Recruitment 2026 – Apply Offline for 9 UDC, Deputy Director and More Posts",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-8686625128338094436",
+      "id": "art-top-3211676202108727416",
       "category": "Jobs & Recruitment Desk",
       "title": "HSSC SI Recruitment 2027 Notification Out – Apply Online for 374 Sub-Inspector Posts",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-1409299590366906471",
-      "category": "Jobs & Recruitment Desk",
-      "title": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 8 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-6599038952945196891",
+      "id": "art-edt-1878411327226977319",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download",
       "tag": "REPORTED",
@@ -345,11 +345,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
         "Source: NDTV",
-        "Published: 2 hours ago"
+        "Published: 3 hours ago"
       ]
     },
     {
-      "id": "art-edt-6561846009291145388",
+      "id": "art-edt-6759064135884540301",
       "category": "Admit Cards & Exam Desk",
       "title": "GSSSB MPHW Admit Card 2026 OUT at gsssb.gujarat.gov.in: Download Multi-Purpose Health Worker Admit Card Link Active",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-8318034521304942517",
+      "id": "art-edt-6570686852262114258",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -373,19 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3594853404506940996",
-      "category": "Admit Cards & Exam Desk",
-      "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
-      "tag": "REPORTED",
-      "sources": "Shiksha.com",
-      "body": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket. Candidates can download hall tickets and check objection windows following the verified guidelines.",
-      "bullets": [
-        "Source: Shiksha.com",
-        "Published: 22 hours ago"
-      ]
-    },
-    {
-      "id": "art-edt-5605568641035430587",
+      "id": "art-edt-3516225088199934966",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
       "tag": "REPORTED",
@@ -397,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2399802775101703132",
+      "id": "art-edt-8038252410560608423",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -409,79 +397,91 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8159890965240974446",
-      "category": "Economy & Industry Hiring",
-      "title": "47 lakh private-sector jobs in 17 months: Is India's ₹1 lakh crore employment experiment working?",
+      "id": "art-edt-6656541962869330350",
+      "category": "Admit Cards & Exam Desk",
+      "title": "TRTI Agniveer Admit Card 2027 for Police, Military Posts at cpetp.trti-maha.in: Download Exam Hall Ticket PDF - Link soon",
       "tag": "REPORTED",
-      "sources": "Business Today",
-      "body": "47 lakh private-sector jobs in 17 months: Is India's ₹1 lakh crore employment experiment working?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Jagran Josh",
+      "body": "TRTI Agniveer Admit Card 2027 for Police, Military Posts at cpetp.trti-maha.in: Download Exam Hall Ticket PDF - Link soon. Candidates can download hall tickets and check objection windows following the verified guidelines.",
       "bullets": [
-        "Source: Business Today",
-        "Timeline: 5 hours ago"
+        "Source: Jagran Josh",
+        "Published: 54 minutes ago"
       ]
     },
     {
-      "id": "art-eco-7747766253824360874",
+      "id": "art-eco-3645585543586631211",
       "category": "Economy & Industry Hiring",
-      "title": "Has India's ₹1 lakh crore job push created 47 lakh private jobs in 17 months?",
+      "title": "Planning To Switch Jobs In 2027? These Sectors Could Pay You More",
       "tag": "REPORTED",
-      "sources": "FlipItMoney",
-      "body": "Has India's ₹1 lakh crore job push created 47 lakh private jobs in 17 months?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "NDTV",
+      "body": "Planning To Switch Jobs In 2027? These Sectors Could Pay You More. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: FlipItMoney",
-        "Timeline: 4 hours ago"
+        "Source: NDTV",
+        "Timeline: 22 hours ago"
       ]
     },
     {
-      "id": "art-eco-1952670193903308172",
+      "id": "art-eco-9174878552860557381",
       "category": "Economy & Industry Hiring",
-      "title": "As traditional destinations tighten, India looks for new routes for its workers",
+      "title": "More jobs beyond IT? What India's employment market could look like in 2027",
+      "tag": "REPORTED",
+      "sources": "India Today",
+      "body": "More jobs beyond IT? What India's employment market could look like in 2027. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: India Today",
+        "Timeline: Yesterday"
+      ]
+    },
+    {
+      "id": "art-eco-3606790091644971045",
+      "category": "Economy & Industry Hiring",
+      "title": "Denmark's new work visa: Check salary, eligibility and how to apply for Indians",
       "tag": "REPORTED",
       "sources": "The Economic Times",
-      "body": "As traditional destinations tighten, India looks for new routes for its workers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "Denmark's new work visa: Check salary, eligibility and how to apply for Indians. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 3 hours ago"
+        "Timeline: 21 hours ago"
       ]
     },
     {
-      "id": "art-eco-4397741061471769483",
+      "id": "art-eco-7851861738966866579",
       "category": "Economy & Industry Hiring",
-      "title": "Looking For A Job? 16 Lakh Youth, One Lakh Employers To Benefit From PM Modi's Rs 3,900-Crore Payout",
+      "title": "RBI Is Hiring A Chief Artificial Intelligence Officer With A \"Market-Linked\" Salary",
       "tag": "REPORTED",
-      "sources": "NDTV Profit",
-      "body": "Looking For A Job? 16 Lakh Youth, One Lakh Employers To Benefit From PM Modi's Rs 3,900-Crore Payout. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "OfficeChai",
+      "body": "RBI Is Hiring A Chief Artificial Intelligence Officer With A \"Market-Linked\" Salary. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: NDTV Profit",
-        "Timeline: 14 hours ago"
+        "Source: OfficeChai",
+        "Timeline: 53 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1660867223444463317",
+      "id": "art-eco-6957971958029940821",
       "category": "Economy & Industry Hiring",
-      "title": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years",
+      "title": "India's tech sector added around 260,000 jobs in 2026, GCCs up to 150,000",
       "tag": "REPORTED",
-      "sources": "KNN India",
-      "body": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "sources": "Moneycontrol.com",
+      "body": "India's tech sector added around 260,000 jobs in 2026, GCCs up to 150,000. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
-        "Source: KNN India",
-        "Timeline: 20 hours ago"
+        "Source: Moneycontrol.com",
+        "Timeline: Yesterday"
       ]
     },
     {
-      "id": "art-eco-7283045976721482325",
+      "id": "art-eco-942682312339326786",
       "category": "Economy & Industry Hiring",
-      "title": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?",
+      "title": "40, experienced and out of work: Here’s your 90-day comeback plan",
       "tag": "REPORTED",
       "sources": "The Financial Express",
-      "body": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "body": "40, experienced and out of work: Here’s your 90-day comeback plan. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Financial Express",
-        "Timeline: 16 hours ago"
+        "Timeline: 2 days ago"
       ]
     },
     {
-      "id": "art-gov-5471922588857730833",
+      "id": "art-gov-3334469109917715359",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1764227272649129381",
-      "category": "Governance & Schemes Desk",
-      "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 47 minutes ago"
-      ]
-    },
-    {
-      "id": "art-gov-6210357782194843265",
+      "id": "art-gov-6904241581519731714",
       "category": "Governance & Schemes Desk",
       "title": "Rozgar Mela 2027: PM Modi to Distribute 71,000 Appointment Letters Today, Check Details",
       "tag": "CONFIRMED",
@@ -517,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4955662040333998791",
+      "id": "art-gov-7847834334231819207",
+      "category": "Governance & Schemes Desk",
+      "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 12 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-6751125711655528713",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-2115540994677025184",
+      "id": "art-gov-4581632837873176785",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-8665532199076603204",
+      "id": "art-gov-2473475131763346623",
       "category": "Governance & Schemes Desk",
       "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
       "tag": "CONFIRMED",

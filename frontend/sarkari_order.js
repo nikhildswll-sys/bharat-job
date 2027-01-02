@@ -2,6 +2,7 @@
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
     "up-cm-kamal-yojana",
+    "cm-kamal-yojana",
     "indian-airforce-group-y-medical-assistant-airmen-intake-01-2028",
     "indian-airforce-agniveer-vayu-intake-01-2028",
     "rrb-group-d-2027",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "uiic-assistant-2027",
     "crpf-paramedical-staff-2027",
     "allahabad-high-court-uphjs-2027",
-    "indian-navy-102-b-tech-july-2027",
-    "indian-army-ssc-technical-69th-women-oct2027"
+    "indian-navy-102-b-tech-july-2027"
   ],
   "admit_cards": [
     "sscjht",
@@ -106,6 +106,7 @@ window.SARKARI_SLUG_ORDER = {
   ],
   "admission": [
     "up-cm-kamal-yojana",
+    "cm-kamal-yojana",
     "nta-cmat",
     "kvs-class-1",
     "cuet-pg",
@@ -118,7 +119,6 @@ window.SARKARI_SLUG_ORDER = {
     "bihar-iti-cat-2025-offline-mop-up-counselling-date-extended",
     "up-polytechnic-jeecup-online-counseling",
     "muit-diploma-admissions-online-form",
-    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form",
-    "central-sanskrit-university-csu-prak-shastri-online-form"
+    "muit-noida-majmc-bajmc-bachelor-of-animation-online-form"
   ]
 };

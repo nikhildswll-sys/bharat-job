@@ -248,6 +248,13 @@
       "is_official_portal": false
     },
     {
+      "label": "How To Check Application Status",
+      "text": "Click Here",
+      "url": "https://youtu.be/7n7KWWap6dE",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
       "label": "Form-6 कैसे भरें",
       "text": "Download PDF",
       "url": "https://voters.eci.gov.in/guidelines/Form-6_en.pdf",
@@ -300,6 +307,13 @@
       "label": "How To Fill Form",
       "text": "Click Here",
       "url": "https://youtu.be/7fz6NcruTWM",
+      "is_pdf": false,
+      "is_official_portal": false
+    },
+    {
+      "label": "How To Check Application Status",
+      "text": "Click Here",
+      "url": "https://youtu.be/7n7KWWap6dE",
       "is_pdf": false,
       "is_official_portal": false
     },
