@@ -4661,6 +4661,13 @@
       ],
       "download_notification": [
         {
+          "label": "Check Exam City Notice",
+          "text": "Download PDF",
+          "url": "https://rrb.indianrailways.gov.in/-/image/1798880364491Notice_regarding_city_intimation_slip_&_helpdesk_link_for_CBT_for_CEN-06_2026_(English).pdf/examsDocuments",
+          "is_pdf": true,
+          "is_official_portal": true
+        },
+        {
           "label": "Check Exam Date Notice",
           "text": "Download PDF",
           "url": "https://rrb.indianrailways.gov.in/-/image/1797426658044RRB_Guwahati_CEN_09-2026_CBT_Notice_English.pdf/examsDocuments",
@@ -4733,6 +4740,13 @@
         "url": "https://rrb.digialm.com//EForms/configuredHtml/33244/104089/somdEQ5wx5sKaU9G6Z/login.html",
         "is_pdf": false,
         "is_official_portal": false
+      },
+      {
+        "label": "Check Exam City Notice",
+        "text": "Download PDF",
+        "url": "https://rrb.indianrailways.gov.in/-/image/1798880364491Notice_regarding_city_intimation_slip_&_helpdesk_link_for_CBT_for_CEN-06_2026_(English).pdf/examsDocuments",
+        "is_pdf": true,
+        "is_official_portal": true
       },
       {
         "label": "Download Application Status",
