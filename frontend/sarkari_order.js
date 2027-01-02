@@ -1,6 +1,7 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "indian-navy-ssc-officer-january-2028-batch",
     "cm-kamal-yojana",
     "up-cm-kamal-yojana",
     "indian-airforce-group-y-medical-assistant-airmen-intake-01-2028",
@@ -23,8 +24,7 @@ window.SARKARI_SLUG_ORDER = {
     "lic-hfl-junior-assistant-2027",
     "uiic-assistant-2027",
     "crpf-paramedical-staff-2027",
-    "allahabad-high-court-uphjs-2027",
-    "indian-navy-102-b-tech-july-2027"
+    "allahabad-high-court-uphjs-2027"
   ],
   "admit_cards": [
     "sscjht",
