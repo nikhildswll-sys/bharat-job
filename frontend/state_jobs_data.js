@@ -343,7 +343,7 @@ window.ROZGAR_STATE_JOBS = [
         "post_date": "02/01/2702/01/2027",
         "title": "UPSSSC",
         "post_name": "UPSSSC Vacancy 2027 - 105 Assistant Deputy Controller PostsUPSSSC Assistant Deputy Controller Vacancy 2027",
-        "vacancies": "Assistant Deputy Controller – 105 Posts",
+        "vacancies": "Assistant Deputy Controller – 105 PostsAge: 21-40 | Pay: ₹35,400-1,12,400 a month",
         "qualification": "105 Posts",
         "last_date": "Graduate",
         "notification_url": "https://upsssc.gov.in/ViewPdf.aspx?ropTJRYN83gVoPTV+148LjPqsrs45NedcnQ+dPA1aTA=",
