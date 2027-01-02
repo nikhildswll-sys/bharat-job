@@ -1,15 +1,14 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
-    "upsssc-lower-pcs-2027",
     "up-cm-kamal-yojana",
     "cm-kamal-yojana",
+    "upsssc-lower-pcs-2027",
     "rrb-group-d-2027",
     "up-police-constable",
-    "uptet-2027-feb-exam",
-    "crpf-paramedical-staff-2027",
     "upsssc-assistant-deputy-controller-2027",
     "ukpsc-ro-aro-2027",
+    "uptet-2027-feb-exam",
     "indian-navy-ssc-officer-january-2028-batch",
     "upsrtc-bus-conductor-2027",
     "dsssb-group-b-c-various-post-2027",
