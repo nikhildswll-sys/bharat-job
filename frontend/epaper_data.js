@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-1421335448181874112",
+      "id": "art-top-8713173345453654237",
       "category": "Jobs & Recruitment Desk",
       "title": "Railway RRB Exam Calendar 2027 Out, Check ALP, NTPC, JE, Technician and Group D Schedule PDF",
       "tag": "CONFIRMED",
@@ -259,7 +259,20 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6671699020395673975",
+      "id": "art-top-8034934663054680593",
+      "category": "Jobs & Recruitment Desk",
+      "title": "Haryana HSSC CET Phase-II Group C and TGT Recruitment 2027 Notification Out – Apply Online for 10,983 Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "Haryana HSSC CET Phase-II Group C and TGT Recruitment 2027 Notification Out – Apply Online for 10,983 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 3 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-2127312668930017190",
       "category": "Jobs & Recruitment Desk",
       "title": "CDB Recruitment 2026 – Apply Offline for 9 UDC, Deputy Director and More Posts",
       "tag": "CONFIRMED",
@@ -267,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CDB Recruitment 2026 – Apply Offline for 9 UDC, Deputy Director and More Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 hours ago",
+        "Reported: 13 hours ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-9043940392083721535",
+      "id": "art-top-2368636999484495634",
       "category": "Jobs & Recruitment Desk",
       "title": "VBSPU Recruitment 2027: Walk-in for 7 Vacancies",
       "tag": "CONFIRMED",
@@ -285,7 +298,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3230790451842236500",
+      "id": "art-top-4845841948877681891",
       "category": "Jobs & Recruitment Desk",
       "title": "Innovsource Technician (CSSD) Recruitment 2026: Walk-in for 2 Posts",
       "tag": "CONFIRMED",
@@ -298,7 +311,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-256517116334256972",
+      "id": "art-top-3544979313068180302",
       "category": "Jobs & Recruitment Desk",
       "title": "National Library Recruitment 2026: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -311,7 +324,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-607586728926626251",
+      "id": "art-top-287758199351696655",
       "category": "Jobs & Recruitment Desk",
       "title": "GKK Recruitment 2027: 8 Posts, Offline Form",
       "tag": "CONFIRMED",
@@ -324,20 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-6238720140809883608",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Maharashtra Home Department Enquiry Officer Recruitment 2026 – Apply Offline",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Maharashtra Home Department Enquiry Officer Recruitment 2026 – Apply Offline. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 15 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-5770426859764480520",
+      "id": "art-edt-2979752651145838854",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5524367854358439307",
+      "id": "art-edt-1542560077005852113",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Admit Card Out: Download Hall Ticket at exams.nta.nic.in, Get Direct Link Here",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-7530444145392078476",
+      "id": "art-edt-3172555691714503923",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-6883520158518366312",
+      "id": "art-edt-4241397184014417396",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4311113765072334690",
+      "id": "art-edt-5686816846874602902",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED, UCEED Admit Card 2027 released: Check download link and exam schedule",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4566820601218316721",
+      "id": "art-edt-2505814979348118157",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-3279791810189406231",
+      "id": "art-eco-2709786630545244928",
       "category": "Economy & Industry Hiring",
       "title": "47 lakh private-sector jobs in 17 months: Is India's ₹1 lakh crore employment experiment working?",
       "tag": "REPORTED",
@@ -421,7 +421,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4468279329443786098",
+      "id": "art-eco-1259961877015597241",
       "category": "Economy & Industry Hiring",
       "title": "Has India's ₹1 lakh crore job push created 47 lakh private jobs in 17 months?",
       "tag": "REPORTED",
@@ -433,7 +433,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4956330707304614139",
+      "id": "art-eco-2907652019858524859",
       "category": "Economy & Industry Hiring",
       "title": "As traditional destinations tighten, India looks for new routes for its workers",
       "tag": "REPORTED",
@@ -441,11 +441,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "As traditional destinations tighten, India looks for new routes for its workers. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: The Economic Times",
-        "Timeline: 1 hour ago"
+        "Timeline: 2 hours ago"
       ]
     },
     {
-      "id": "art-eco-1130667520178188560",
+      "id": "art-eco-7811077687028046105",
       "category": "Economy & Industry Hiring",
       "title": "Looking For A Job? 16 Lakh Youth, One Lakh Employers To Benefit From PM Modi's Rs 3,900-Crore Payout",
       "tag": "REPORTED",
@@ -457,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5788297379201206657",
+      "id": "art-eco-1406758361220253267",
       "category": "Economy & Industry Hiring",
       "title": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years",
       "tag": "REPORTED",
@@ -469,7 +469,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-6281437021434982359",
+      "id": "art-eco-4673664438399727402",
       "category": "Economy & Industry Hiring",
       "title": "Rs 9,886 crore budget, Rs 1,031 crore spent: Can India get its youth job-ready in 2027?",
       "tag": "REPORTED",
@@ -481,7 +481,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-9186423330926855056",
+      "id": "art-gov-1797768603802468989",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -493,7 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1293553684460398803",
+      "id": "art-gov-7780380627940970100",
       "category": "Governance & Schemes Desk",
       "title": "UPESSC Principal Recruitment 2026 Out For 2647 Posts, Apply Link , Eligibility",
       "tag": "CONFIRMED",
@@ -505,7 +505,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-4484240919090432129",
+      "id": "art-gov-6330827445256710183",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
@@ -517,7 +517,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-1384200038482483052",
+      "id": "art-gov-6306823095819037046",
       "category": "Governance & Schemes Desk",
       "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5080380974182898276",
+      "id": "art-gov-8962868406067911430",
       "category": "Governance & Schemes Desk",
       "title": "Top 10 Government Job Options After B.Tech CSE",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-45672900984338889",
+      "id": "art-gov-6988599237339173062",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
       "tag": "CONFIRMED",
@@ -549,7 +549,7 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
       "bullets": [
         "Source: NDTV",
-        "Update: 12 hours ago"
+        "Update: 13 hours ago"
       ]
     }
   ]

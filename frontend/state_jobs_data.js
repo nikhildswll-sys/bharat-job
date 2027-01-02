@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 11
+        "count": 12
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -926,6 +926,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "B.Sc, B.Tech/B.E",
         "notification_url": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
         "apply_url": "https://www.mponline.gov.in/portal/",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-hssc-02-01-2702-01-2027",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "02/01/2702/01/2027",
+        "title": "HSSC",
+        "post_name": "HSSC Vacancy 2027 - 10983 Group C Posts (CET Phase-II) PostsHSSC Group C Posts (CET Phase-II) Vacancy 2027",
+        "vacancies": "Group C Posts (CET Phase-II) – 10983 Posts",
+        "qualification": "10983 Posts",
+        "last_date": "Any Graduate, B.Ed, B.Pharma, Diploma, ITI, 12TH, D.Pharm, D.El.Ed",
+        "notification_url": "https://www.hssc.gov.in/advertisement",
+        "apply_url": "https://www.hssc.gov.in/",
         "status": "Application Open"
     },
     {
