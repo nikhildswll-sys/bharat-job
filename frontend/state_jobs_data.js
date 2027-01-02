@@ -45,7 +45,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Haryana",
         "color": "indigo",
         "portal": "https://hssc.gov.in",
-        "count": 12
+        "count": 13
     },
     "maharashtra": {
         "name": "Maharashtra",
@@ -930,6 +930,23 @@ window.ROZGAR_STATE_JOBS = [
     },
     {
         "id": "haryana-hssc-02-01-2702-01-2027",
+        "state_id": "haryana",
+        "state_name": "Haryana",
+        "state_badge": "Haryana",
+        "state_color": "indigo",
+        "official_portal": "https://hssc.gov.in",
+        "post_date": "02/01/2702/01/2027",
+        "title": "HSSC",
+        "post_name": "HSSC Vacancy 2027 - 374 Sub-Inspector (Male) PostsHSSC Sub-Inspector (Male) Vacancy 2027",
+        "vacancies": "Sub-Inspector (Male) – 374 Posts",
+        "qualification": "374 Posts",
+        "last_date": "Graduate",
+        "notification_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdfb09910054/advertisements",
+        "apply_url": "https://hssc.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "haryana-hssc-02-01-2702-01-2027-2",
         "state_id": "haryana",
         "state_name": "Haryana",
         "state_badge": "Haryana",
