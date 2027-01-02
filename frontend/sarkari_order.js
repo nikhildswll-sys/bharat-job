@@ -5,9 +5,10 @@ window.SARKARI_SLUG_ORDER = {
     "cm-kamal-yojana",
     "rrb-group-d-2027",
     "up-police-constable",
+    "uptet-2027-feb-exam",
+    "crpf-paramedical-staff-2027",
     "upsssc-assistant-deputy-controller-2027",
     "ukpsc-ro-aro-2027",
-    "uptet-2027-feb-exam",
     "indian-navy-ssc-officer-january-2028-batch",
     "upsrtc-bus-conductor-2027",
     "dsssb-group-b-c-various-post-2027",
@@ -26,6 +27,7 @@ window.SARKARI_SLUG_ORDER = {
     "lic-hfl-junior-assistant-2027"
   ],
   "admit_cards": [
+    "rrb-isolated-categories-2026",
     "rrb-ntpc-inter-level-07-2026",
     "upsc-geo-scientist-2027",
     "sscjht",
@@ -38,7 +40,6 @@ window.SARKARI_SLUG_ORDER = {
     "haryana-htet-2027",
     "haryana-police-constable-2026",
     "bpsc-school-teacher-tre-4-0-2026",
-    "rrb-isolated-categories-2026",
     "upessc-up-principal-inter-level-2026",
     "upessc-up-headmaster-2026",
     "ssc-chsl-sep-2026",
