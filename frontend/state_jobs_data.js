@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 11
+        "count": 12
     },
     "haryana": {
         "name": "Haryana",
@@ -756,6 +756,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, B.A, B.Com, B.Tech/B.E, BCA, CA, Diploma, ITI, M.E/M.Tech, MBA/PGDM",
         "notification_url": "https://www.wapcos.co.in/media/docs/Career/ae02544e1d254a819666f4d084193738_Terms__Conditions__2wrws_fXdOuU.pdf#view=FitH",
         "apply_url": "https://www.wapcos.co.in/media/docs/Career/ae02544e1d254a819666f4d084193738_Terms__Conditions__2wrws_fXdOuU.pdf#view=FitH",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-rvskvv-02-01-2702-01-2027",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "02/01/2702/01/2027",
+        "title": "RVSKVV",
+        "post_name": "RVSKVV Vacancy 2027 - 55 Stenographer, Peon/Chaukidar and More PostsRVSKVV Vacancy 2027",
+        "vacancies": "Stenographer, Peon/Chaukidar and More – 55 PostsAge: up to 40 | Pay: ₹15,500-1,35,100 a month",
+        "qualification": "55 Posts",
+        "last_date": "10TH, 12TH, Graduate, M.E/M.Tech, 8TH, Diploma",
+        "notification_url": "https://rvskvv.net/images/Vacancies/Advt%20No.%2043-%20AICRP%20Technical.pdf",
+        "apply_url": "https://chayan.mponline.gov.in",
         "status": "Application Open"
     },
     {
