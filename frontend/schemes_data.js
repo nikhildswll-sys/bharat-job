@@ -1,7 +1,7 @@
 /**
  * RozgarOne Official Sarkari Yojana & Government Schemes Database
  * Auto-generated & verified periodically
- * Last Updated: 2027-01-02 05:41:22 UTC
+ * Last Updated: 2027-01-02 05:51:25 UTC
  */
 
 window.ROZGAR_SCHEMES_DATA = [
@@ -3442,6 +3442,26 @@ window.ROZGAR_SCHEMES_DATA = [
         ]
     },
     {
+        "id": "cm-kamal-yojana",
+        "title": "CM Kamal Yojana UP (2nd Installment)",
+        "hindi_title": "CM Kamal Yojana UP (2nd Installment)",
+        "category": "all",
+        "ministry": "Government of India / State Administration",
+        "badge": "Public Service",
+        "stipend": "Government Scheme / Verification Portal",
+        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
+        "summary": "CM Kamal Yojana UP (2nd Installment) ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
+        "apply_url": "https://cmkamal.up.gov.in/",
+        "status_url": "https://cmkamal.up.gov.in/",
+        "guidelines_pdf": "https://cmkamal.up.gov.in/",
+        "tags": [
+            "all",
+            "yojana",
+            "sarkari",
+            "cm kamal yojana"
+        ]
+    },
+    {
         "id": "up-cm-kamal-yojana-2026",
         "title": "CM Kamal Yojana UP 2027",
         "hindi_title": "CM Kamal Yojana UP 2027",
@@ -3539,26 +3559,6 @@ window.ROZGAR_SCHEMES_DATA = [
             "yojana",
             "sarkari",
             "bihar iti cat 2025 offline mop up counselling date extended"
-        ]
-    },
-    {
-        "id": "muit-diploma-admissions-online-form-2025",
-        "title": "MUIT Diploma Admissions Online Form 2025",
-        "hindi_title": "MUIT Diploma Admissions Online Form 2025",
-        "category": "student",
-        "ministry": "Government of India / State Administration",
-        "badge": "Student Welfare",
-        "stipend": "Direct Central / State Entrance & Admission Portal",
-        "eligibility": "Eligible candidates can check notification details, educational qualifications and age requirements on the official portal.",
-        "summary": "MUIT Diploma Admissions Online Form 2025 ke liye official online portal, form registration, eligibility criteria aur latest guidelines yahan dekhein.",
-        "apply_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "status_url": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "guidelines_pdf": "https://play.google.com/store/apps/details?id=com.vinod.sarkarinaukri&hl=en_IN",
-        "tags": [
-            "student",
-            "yojana",
-            "sarkari",
-            "muit diploma admissions online form 2025"
         ]
     }
 ];
