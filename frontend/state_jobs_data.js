@@ -38,7 +38,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "MP",
         "color": "emerald",
         "portal": "https://esb.mp.gov.in",
-        "count": 10
+        "count": 11
     },
     "haryana": {
         "name": "Haryana",
@@ -756,6 +756,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH, B.A, B.Com, B.Tech/B.E, BCA, CA, Diploma, ITI, M.E/M.Tech, MBA/PGDM",
         "notification_url": "https://www.wapcos.co.in/media/docs/Career/ae02544e1d254a819666f4d084193738_Terms__Conditions__2wrws_fXdOuU.pdf#view=FitH",
         "apply_url": "https://www.wapcos.co.in/media/docs/Career/ae02544e1d254a819666f4d084193738_Terms__Conditions__2wrws_fXdOuU.pdf#view=FitH",
+        "status": "Application Open"
+    },
+    {
+        "id": "mp-ordnance-factory-khamari-02-01-2702-01-2027",
+        "state_id": "mp",
+        "state_name": "Madhya Pradesh",
+        "state_badge": "MP",
+        "state_color": "emerald",
+        "official_portal": "https://esb.mp.gov.in",
+        "post_date": "02/01/2702/01/2027",
+        "title": "Ordnance Factory Khamari",
+        "post_name": "Ordnance Factory Khamari Vacancy 2027 - 54 Tenure Based DBW (Danger Building Worker) PostsOrdnance Factory Khamari Tenure Based DBW (Danger Building Worker) Vacancy 2027",
+        "vacancies": "Tenure Based DBW (Danger Building Worker) – 54 PostsAge: 18-40 | Pay: ₹19,900 a month",
+        "qualification": "54 Posts",
+        "last_date": "ITI",
+        "notification_url": "https://ddpdoo.gov.in/storage/document/6b1bea29effbc.pdf",
+        "apply_url": "https://ddpdoo.gov.in/storage/document/6b1bea29effbc.pdf",
         "status": "Application Open"
     },
     {

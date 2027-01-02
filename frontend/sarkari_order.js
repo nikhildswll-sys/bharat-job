@@ -54,6 +54,7 @@ window.SARKARI_SLUG_ORDER = {
     "nbems-various-post-2026"
   ],
   "results": [
+    "upsc-capf-ac-2025",
     "cisf-constable-driver-trade-test-dv-admit-card-2025",
     "2026-bank-of-baroda-lbo-aug26",
     "nta-csir-ugc-net-december-2026",
@@ -77,8 +78,7 @@ window.SARKARI_SLUG_ORDER = {
     "nta-ugc-net-december2026",
     "ongc-apprentice",
     "mp-police-hc-and-asi-2026",
-    "rrb-ntpc-graduate-level-2026",
-    "uiicl-ao-2026"
+    "rrb-ntpc-graduate-level-2026"
   ],
   "answer_keys": [
     "cisf-constable-driver-trade-test-dv-admit-card",
