@@ -6,6 +6,7 @@ window.SARKARI_SLUG_ORDER = {
     "rrb-group-d-2027",
     "up-police-constable",
     "uptet-2027-feb-exam",
+    "crpf-paramedical-staff-2027",
     "indian-navy-ssc-officer-january-2028-batch",
     "upsrtc-bus-conductor-2027",
     "dsssb-group-b-c-various-post-2027",
@@ -23,7 +24,6 @@ window.SARKARI_SLUG_ORDER = {
     "oicl-administrative-officer-2027",
     "lic-hfl-junior-assistant-2027",
     "uiic-assistant-2027",
-    "crpf-paramedical-staff-2027",
     "allahabad-high-court-uphjs-2027"
   ],
   "admit_cards": [
