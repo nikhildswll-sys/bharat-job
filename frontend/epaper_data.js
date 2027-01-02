@@ -90,7 +90,35 @@ window.ROZGAR_EPAPER_DATA = {
   },
   "jobs_table": [
     {
+      "recruitment": "Railway RRB Group D Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UP Police Constable Final Result 2020",
+      "posts": "Check Notice",
+      "key_date": "Application Closed",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
       "recruitment": "Indian Navy SSC Officer January 2028 Batch Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "UPSRTC Bus Conductor Recruitment 2027",
+      "posts": "Check Notice",
+      "key_date": "Application Open",
+      "site": "Official Recruiter",
+      "tag": "CONFIRMED"
+    },
+    {
+      "recruitment": "DSSSB Group B, C Various Post Recruitment 2027",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -125,35 +153,7 @@ window.ROZGAR_EPAPER_DATA = {
       "tag": "CONFIRMED"
     },
     {
-      "recruitment": "Railway RRB Group D Recruitment 2027",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UP Police Constable Final Result 2020",
-      "posts": "Check Notice",
-      "key_date": "Application Closed",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "DSSSB Group B, C Various Post Recruitment 2027",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
       "recruitment": "UPTET February Exam Recruitment 2027",
-      "posts": "Check Notice",
-      "key_date": "Application Open",
-      "site": "Official Recruiter",
-      "tag": "CONFIRMED"
-    },
-    {
-      "recruitment": "UPSRTC Bus Conductor Recruitment 2027",
       "posts": "Check Notice",
       "key_date": "Application Open",
       "site": "Official Recruiter",
@@ -246,7 +246,7 @@ window.ROZGAR_EPAPER_DATA = {
   ],
   "articles": [
     {
-      "id": "art-top-6324226693565812956",
+      "id": "art-top-1903632600628743059",
       "category": "Jobs & Recruitment Desk",
       "title": "Railway RRB Exam Calendar 2027 Out, Check ALP, NTPC, JE, Technician and Group D Schedule PDF",
       "tag": "CONFIRMED",
@@ -259,7 +259,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-2821893225481818462",
+      "id": "art-top-7264935739081066817",
       "category": "Jobs & Recruitment Desk",
       "title": "DGE Young Professionals Recruitment 2027 – Apply Online for 140 Posts",
       "tag": "CONFIRMED",
@@ -267,12 +267,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "DGE Young Professionals Recruitment 2027 – Apply Online for 140 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 12 minutes ago",
+        "Reported: 21 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-5008083674596307469",
+      "id": "art-top-8612469970761693927",
       "category": "Jobs & Recruitment Desk",
       "title": "CSAUK Recruitment 2027: 8 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -280,12 +280,12 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSAUK Recruitment 2027: 8 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 11 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-6832192377809015819",
+      "id": "art-top-4759324118917373128",
       "category": "Jobs & Recruitment Desk",
       "title": "CSAUK Recruitment 2027: 10 Vacancies, Apply Online",
       "tag": "CONFIRMED",
@@ -293,12 +293,38 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "CSAUK Recruitment 2027: 10 Vacancies, Apply Online. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
       "bullets": [
         "Source: FreeJobAlert.Com",
-        "Reported: 10 minutes ago",
+        "Reported: 20 minutes ago",
         "Verified by RozgarOne Exam Intelligence Desk"
       ]
     },
     {
-      "id": "art-top-8477522718160988224",
+      "id": "art-top-6206357022780262966",
+      "category": "Jobs & Recruitment Desk",
+      "title": "HSSC SI Recruitment 2027 Notification Out – Apply Online for 374 Sub-Inspector Posts",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "HSSC SI Recruitment 2027 Notification Out – Apply Online for 374 Sub-Inspector Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 2 hours ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-4069022540330732013",
+      "category": "Jobs & Recruitment Desk",
+      "title": "TMC Senior Resident (Interventional Radiology/Radio-Diagnosis) Recruitment 2026: Walk-in",
+      "tag": "CONFIRMED",
+      "sources": "FreeJobAlert.Com",
+      "body": "TMC Senior Resident (Interventional Radiology/Radio-Diagnosis) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
+      "bullets": [
+        "Source: FreeJobAlert.Com",
+        "Reported: 40 minutes ago",
+        "Verified by RozgarOne Exam Intelligence Desk"
+      ]
+    },
+    {
+      "id": "art-top-6572409630674113579",
       "category": "Jobs & Recruitment Desk",
       "title": "NCI Jhajjar Project Technical Support - III Recruitment 2027: Apply Online",
       "tag": "CONFIRMED",
@@ -311,33 +337,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-top-3292467355965586661",
-      "category": "Jobs & Recruitment Desk",
-      "title": "TMC Senior Resident (Interventional Radiology/Radio-Diagnosis) Recruitment 2026: Walk-in",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "TMC Senior Resident (Interventional Radiology/Radio-Diagnosis) Recruitment 2026: Walk-in. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 31 minutes ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-top-3242789555065869752",
-      "category": "Jobs & Recruitment Desk",
-      "title": "Haryana HSSC CET Phase-II Group C and TGT Recruitment 2027 Notification Out – Apply Online for 10,983 Posts",
-      "tag": "CONFIRMED",
-      "sources": "FreeJobAlert.Com",
-      "body": "Haryana HSSC CET Phase-II Group C and TGT Recruitment 2027 Notification Out – Apply Online for 10,983 Posts. Detailed application procedures, eligibility rules, and official links available directly on RozgarOne portal.",
-      "bullets": [
-        "Source: FreeJobAlert.Com",
-        "Reported: 2 hours ago",
-        "Verified by RozgarOne Exam Intelligence Desk"
-      ]
-    },
-    {
-      "id": "art-edt-8404722985175201768",
+      "id": "art-edt-6302644281290052213",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 Semester Exam Admit Card Released: Check Direct Link To Download",
       "tag": "REPORTED",
@@ -349,7 +349,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-3061189730812081851",
+      "id": "art-edt-5372795882601366180",
       "category": "Admit Cards & Exam Desk",
       "title": "GSSSB MPHW Admit Card 2026 OUT at gsssb.gujarat.gov.in: Download Multi-Purpose Health Worker Admit Card Link Active",
       "tag": "REPORTED",
@@ -361,7 +361,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-5954452355480406547",
+      "id": "art-edt-7484500462580022412",
       "category": "Admit Cards & Exam Desk",
       "title": "SWAYAM July 2026 semester exam admit card out at exams.nta.nic.in",
       "tag": "REPORTED",
@@ -373,7 +373,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4541122213422776815",
+      "id": "art-edt-3770005518293253945",
       "category": "Admit Cards & Exam Desk",
       "title": "CEED Admit Card 2027 Released; Direct Link to Download Hall Ticket",
       "tag": "REPORTED",
@@ -385,7 +385,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-2685449299179952155",
+      "id": "art-edt-5764928700093365455",
       "category": "Admit Cards & Exam Desk",
       "title": "UP TGT Exam City 2026 Out @upessc.up.gov.in, Check Your Exam City Intimation Slip",
       "tag": "REPORTED",
@@ -397,7 +397,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-edt-4320999988461792793",
+      "id": "art-edt-7839747250047315228",
       "category": "Admit Cards & Exam Desk",
       "title": "SSC GD Medical Admit Card 2027 (OUT): Download Constable DV/ DME Hall Ticket PDF at ssc.gov.in",
       "tag": "REPORTED",
@@ -409,7 +409,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-8353363171826940552",
+      "id": "art-eco-3150270152697140736",
       "category": "Economy & Industry Hiring",
       "title": "47 lakh private-sector jobs in 17 months: Is India's ₹1 lakh crore employment experiment working?",
       "tag": "REPORTED",
@@ -421,7 +421,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-885044085679559019",
+      "id": "art-eco-2620501509565740774",
+      "category": "Economy & Industry Hiring",
+      "title": "‘Markets abroad, jobs at home’: PM Modi spells out what India's trade agreements mean for...",
+      "tag": "REPORTED",
+      "sources": "Moneycontrol.com",
+      "body": "‘Markets abroad, jobs at home’: PM Modi spells out what India's trade agreements mean for.... Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
+      "bullets": [
+        "Source: Moneycontrol.com",
+        "Timeline: 6 minutes ago"
+      ]
+    },
+    {
+      "id": "art-eco-3770947395413275254",
       "category": "Economy & Industry Hiring",
       "title": "Has India's ₹1 lakh crore job push created 47 lakh private jobs in 17 months?",
       "tag": "REPORTED",
@@ -433,7 +445,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-5889368746917089253",
+      "id": "art-eco-155315006460033930",
       "category": "Economy & Industry Hiring",
       "title": "As traditional destinations tighten, India looks for new routes for its workers",
       "tag": "REPORTED",
@@ -445,7 +457,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-eco-4757264920174424319",
+      "id": "art-eco-2185495081704393084",
       "category": "Economy & Industry Hiring",
       "title": "India 2027: Major Job Boost and ISRO’s Space Roadmap | Jeevan Utsah News",
       "tag": "REPORTED",
@@ -453,11 +465,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "India 2027: Major Job Boost and ISRO’s Space Roadmap | Jeevan Utsah News. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: jeevanutsahnews.in",
-        "Timeline: 27 minutes ago"
+        "Timeline: 37 minutes ago"
       ]
     },
     {
-      "id": "art-eco-1429610894474685350",
+      "id": "art-eco-2587113391789337455",
       "category": "Economy & Industry Hiring",
       "title": "Looking For A Job? 16 Lakh Youth, One Lakh Employers To Benefit From PM Modi's Rs 3,900-Crore Payout",
       "tag": "REPORTED",
@@ -465,23 +477,11 @@ window.ROZGAR_EPAPER_DATA = {
       "body": "Looking For A Job? 16 Lakh Youth, One Lakh Employers To Benefit From PM Modi's Rs 3,900-Crore Payout. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
       "bullets": [
         "Source: NDTV Profit",
-        "Timeline: 14 hours ago"
+        "Timeline: 15 hours ago"
       ]
     },
     {
-      "id": "art-eco-855378343225428785",
-      "category": "Economy & Industry Hiring",
-      "title": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years",
-      "tag": "REPORTED",
-      "sources": "KNN India",
-      "body": "India's Services Sector Generates Nearly 40 Million Jobs In Six Years. Industry and corporate hiring indicators reflect positive hiring trajectory for technical and graduate talent.",
-      "bullets": [
-        "Source: KNN India",
-        "Timeline: 21 hours ago"
-      ]
-    },
-    {
-      "id": "art-gov-2026954892104191555",
+      "id": "art-gov-4710817642994126100",
       "category": "Governance & Schemes Desk",
       "title": "Government Jobs In 2027: Over 25,000 Vacancies, Check Last Dates To Apply",
       "tag": "CONFIRMED",
@@ -493,19 +493,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-7971875341506630196",
-      "category": "Governance & Schemes Desk",
-      "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
-      "tag": "CONFIRMED",
-      "sources": "Adda247",
-      "body": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
-      "bullets": [
-        "Source: Adda247",
-        "Update: 1 hour ago"
-      ]
-    },
-    {
-      "id": "art-gov-1044635459460189477",
+      "id": "art-gov-3650897434624293312",
       "category": "Governance & Schemes Desk",
       "title": "Rozgar Mela 2027: PM Modi to Distribute 71,000 Appointment Letters Today, Check Details",
       "tag": "CONFIRMED",
@@ -517,7 +505,19 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-632187715392991241",
+      "id": "art-gov-1468934817166949308",
+      "category": "Governance & Schemes Desk",
+      "title": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts",
+      "tag": "CONFIRMED",
+      "sources": "Adda247",
+      "body": "Karnataka PU Lecturer Recruitment 2026, Last Date Extended to 31 December, Apply for 814 Posts. Official policy guidelines and candidate welfare schemes detailed for eligible applicants.",
+      "bullets": [
+        "Source: Adda247",
+        "Update: 13 hours ago"
+      ]
+    },
+    {
+      "id": "art-gov-1006083357848743410",
       "category": "Governance & Schemes Desk",
       "title": "WB Police Constable Recruitment 2027: 11,056 Posts",
       "tag": "CONFIRMED",
@@ -529,7 +529,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-5575547650047955647",
+      "id": "art-gov-3288316334456954065",
       "category": "Governance & Schemes Desk",
       "title": "Delhi Announces 1,994 Vacancies; Check Posts, Salary, Age Limit And Dates",
       "tag": "CONFIRMED",
@@ -541,7 +541,7 @@ window.ROZGAR_EPAPER_DATA = {
       ]
     },
     {
-      "id": "art-gov-3493432926683506779",
+      "id": "art-gov-6457313781177011021",
       "category": "Governance & Schemes Desk",
       "title": "8 New Government Jobs January 2027 , 10th Pass to Graduate | Male & Female Both Eligible",
       "tag": "CONFIRMED",

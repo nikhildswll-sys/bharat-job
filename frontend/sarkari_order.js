@@ -1,16 +1,16 @@
 // SarkariResult 1-to-1 Exact Live Column Sequences
 window.SARKARI_SLUG_ORDER = {
   "latest_jobs": [
+    "rrb-group-d-2027",
+    "up-police-constable",
     "indian-navy-ssc-officer-january-2028-batch",
+    "upsrtc-bus-conductor-2027",
+    "dsssb-group-b-c-various-post-2027",
     "cm-kamal-yojana",
     "up-cm-kamal-yojana",
     "indian-airforce-group-y-medical-assistant-airmen-intake-01-2028",
     "indian-airforce-agniveer-vayu-intake-01-2028",
-    "rrb-group-d-2027",
-    "up-police-constable",
-    "dsssb-group-b-c-various-post-2027",
     "uptet-2027-feb-exam",
-    "upsrtc-bus-conductor-2027",
     "up-police-si-confidential-asi-clerk-asi-accounts-dec-2026",
     "up-police-sub-inspector-dec26",
     "ukpsc-assistant-engineer-2027",
