@@ -59,7 +59,7 @@ window.ROZGAR_STATE_SUMMARIES = {
         "badge": "Punjab",
         "color": "yellow",
         "portal": "https://sssb.punjab.gov.in",
-        "count": 6
+        "count": 7
     },
     "jharkhand": {
         "name": "Jharkhand",
@@ -342,6 +342,23 @@ window.ROZGAR_STATE_JOBS = [
         "official_portal": "https://uppsc.up.nic.in",
         "post_date": "02/01/2702/01/2027",
         "title": "UPSSSC",
+        "post_name": "UPSSSC Vacancy 2027 - 667 Combined Junior Assistant (Graduate Level) Main Examination PostsUPSSSC Combined Junior Assistant (Graduate Level) Main Examination Vacancy 2027",
+        "vacancies": "Combined Junior Assistant (Graduate Level) Main Examination – 667 Posts",
+        "qualification": "667 Posts",
+        "last_date": "Graduate, B.A, B.Com, B.Sc",
+        "notification_url": "https://upsssc.gov.in/ViewPdf.aspx?v/tGqb73DSH3/t+bGs858YtrWDn9ydTgzA9gYhiTApk=",
+        "apply_url": "https://upsssc.gov.in",
+        "status": "Application Open"
+    },
+    {
+        "id": "up-upsssc-02-01-2702-01-2027-2",
+        "state_id": "up",
+        "state_name": "Uttar Pradesh",
+        "state_badge": "UP",
+        "state_color": "amber",
+        "official_portal": "https://uppsc.up.nic.in",
+        "post_date": "02/01/2702/01/2027",
+        "title": "UPSSSC",
         "post_name": "UPSSSC Vacancy 2027 - 105 Assistant Deputy Controller PostsUPSSSC Assistant Deputy Controller Vacancy 2027",
         "vacancies": "Assistant Deputy Controller – 105 PostsAge: 21-40 | Pay: ₹35,400-1,12,400 a month",
         "qualification": "105 Posts",
@@ -552,23 +569,6 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "MBBS, DNB, MS/MD, M.Ch, DM",
         "notification_url": "https://www.aiimsrbl.edu.in",
         "apply_url": "https://www.aiimsrbl.edu.in",
-        "status": "Application Open"
-    },
-    {
-        "id": "up-csir-nbri-18-12-2618-12-2026",
-        "state_id": "up",
-        "state_name": "Uttar Pradesh",
-        "state_badge": "UP",
-        "state_color": "amber",
-        "official_portal": "https://uppsc.up.nic.in",
-        "post_date": "18/12/2618/12/2026",
-        "title": "CSIR NBRI",
-        "post_name": "CSIR NBRI Vacancy 2027 - 38 Project Associate, Project Assistant and More PostsCSIR NBRI Vacancy 2027",
-        "vacancies": "Project Associate, Project Assistant and More – 38 PostsAge: up to 40 | Pay: ₹18,000-56,000 a month",
-        "qualification": "38 Posts",
-        "last_date": "B.Sc, B.Tech/B.E, BAMS, Diploma, M.Pharma, M.Phil/Ph.D, M.Sc",
-        "notification_url": "https://nbri.res.in/uploads/RecruitmentFile/1797256804.pdf",
-        "apply_url": "https://nbri.res.in",
         "status": "Application Open"
     },
     {
@@ -1436,6 +1436,23 @@ window.ROZGAR_STATE_JOBS = [
         "last_date": "10TH",
         "notification_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
         "apply_url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977796727513.pdf",
+        "status": "Application Open"
+    },
+    {
+        "id": "punjab-erd-punjab-02-01-2702-01-2027",
+        "state_id": "punjab",
+        "state_name": "Punjab",
+        "state_badge": "Punjab",
+        "state_color": "yellow",
+        "official_portal": "https://sssb.punjab.gov.in",
+        "post_date": "02/01/2702/01/2027",
+        "title": "ERD Punjab",
+        "post_name": "ERD Punjab Vacancy 2027 - 5051 Master Cadre Teacher and Special Educator Teacher PostsERD Punjab Vacancy 2027",
+        "vacancies": "Master Cadre Teacher and Special Educator Teacher – 5051 Posts",
+        "qualification": "5051 Posts",
+        "last_date": "B.Ed, BPEd, D.P.Ed",
+        "notification_url": "https://erd.punjab.gov.in/adv_mastercadre_fresh.aspx",
+        "apply_url": "https://erd.punjab.gov.in/",
         "status": "Application Open"
     },
     {
